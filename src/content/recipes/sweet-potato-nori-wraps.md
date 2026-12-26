@@ -84,23 +84,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2070
-    protein_g: 15.8
+    energyKcal: 482
+    energyKj: 2015
+    protein_g: 15.4
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 115.9
-    fiber_g: 17.8
-    sugar_g: 28.1
+    carbs_g: 111.1
+    fiber_g: 17.3
+    sugar_g: 27
     sodium_mg: 459
-    availableCarb_g: 97
+    availableCarb_g: 92.8
   glycemic:
     gi: 45
-    gl: 43
+    gl: 41
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -1
@@ -114,17 +114,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 159.1
-    nr: 163.8
-    lim: 4.6
+    nrf: 162.9
+    nr: 167.7
+    lim: 4.8
     penalties:
       satFat: 0.3
       freeSugar: 0.3
-      sodium: 4
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 78
+        pct: 76
       - name: "red bell pepper"
         pct: 6
       - name: "nori sheets"
@@ -168,7 +168,7 @@ nutrition:
     ratios:
       oligos: 2.663
       fructose: 2.799
-      polyols: 0.6
+      polyols: 0.195
       lactose: 0
     perServing:
       fructan_g: 0.525
@@ -176,8 +176,8 @@ nutrition:
       excessFructose_g: 0.42
       lactose_g: 0
       sorbitol_g: 0.039
-      mannitol_g: 0.12
-      total_g: 1.111
+      mannitol_g: 0.009
+      total_g: 1
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -185,7 +185,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

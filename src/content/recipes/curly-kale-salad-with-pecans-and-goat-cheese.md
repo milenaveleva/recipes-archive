@@ -121,23 +121,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1504
-    protein_g: 11
+    energyKcal: 360
+    energyKj: 1507
+    protein_g: 10.7
     fat_g: 23.4
     satFat_g: 6
-    carbs_g: 32
-    fiber_g: 8.8
-    sugar_g: 22.4
+    carbs_g: 31.1
+    fiber_g: 8.6
+    sugar_g: 22.3
     sodium_mg: 246
-    availableCarb_g: 22.8
+    availableCarb_g: 22.2
   glycemic:
-    gi: 49
+    gi: 50
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 2
@@ -145,27 +145,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 62.7
+    nrf: 45.2
+    nr: 62.1
     lim: 16.9
     penalties:
       satFat: 8.3
-      freeSugar: 5.7
+      freeSugar: 5.6
       sodium: 3
     coverage: 1
     energySources:
       - name: "pecans"
-        pct: 34
+        pct: 35
       - name: "goat cheese"
         pct: 23
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -187,7 +187,7 @@ nutrition:
     zinc: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 76.7
+    minimallyProcessedPct: 76.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -196,21 +196,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.88
+    load: 18.185
     estimatedShare: 0
     ratios:
       oligos: 0.563
       fructose: 16.792
-      polyols: 1.088
+      polyols: 1.393
       lactose: 0.945
     perServing:
       fructan_g: 0.118
       gos_g: 0.037
       excessFructose_g: 2.519
       lactose_g: 0.945
-      sorbitol_g: 0.218
+      sorbitol_g: 0.279
       mannitol_g: 0
-      total_g: 3.837
+      total_g: 3.898
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -218,9 +218,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

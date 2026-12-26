@@ -90,7 +90,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 227 g Brussels sprouts, trimmed
@@ -125,23 +125,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 419
-    energyKj: 1755
+    energyKcal: 433
+    energyKj: 1811
     protein_g: 26
     fat_g: 18.6
-    satFat_g: 2.6
-    carbs_g: 45.2
+    satFat_g: 2.7
+    carbs_g: 46.1
     fiber_g: 11.5
     sugar_g: 15.7
     sodium_mg: 546
-    availableCarb_g: 33.6
+    availableCarb_g: 34.5
   glycemic:
-    gi: 68
+    gi: 66
     gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: 0
@@ -156,19 +156,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 87.5
-    nr: 100.7
-    lim: 13.2
+    nrf: 84.9
+    nr: 97.8
+    lim: 12.9
     penalties:
       satFat: 3.1
-      freeSugar: 4.4
-      sodium: 5.7
+      freeSugar: 4.3
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 34
+        pct: 35
       - name: "baby yellow potatoes"
-        pct: 21
+        pct: 20
       - name: "olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,10 +190,10 @@ nutrition:
     folate: 27
     zinc: 24
     riboflavin: 19
+    vitE: 17
     pantothenicAcid: 17
-    vitE: 16
   processing:
-    minimallyProcessedPct: 57.9
+    minimallyProcessedPct: 56.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

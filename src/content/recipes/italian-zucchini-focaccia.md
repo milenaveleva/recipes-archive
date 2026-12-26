@@ -97,8 +97,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 385
-    energyKj: 1610
+    energyKcal: 383
+    energyKj: 1603
     protein_g: 10.2
     fat_g: 14.2
     satFat_g: 2
@@ -128,17 +128,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.9
-    nr: 34.4
-    lim: 9.5
+    nrf: 25
+    nr: 34.6
+    lim: 9.6
     penalties:
       satFat: 2.6
       freeSugar: 0.4
-      sodium: 6.5
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 69
+        pct: 68
       - name: "extra virgin olive oil"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,21 +161,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.645
+    load: 3.644
     estimatedShare: 0.289
     ratios:
-      oligos: 3.645
+      oligos: 3.644
       fructose: 1.079
-      polyols: 0.005
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.76
+      fructan_g: 0.759
       gos_g: 0.309
       excessFructose_g: 0.162
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.231
+      total_g: 1.23
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

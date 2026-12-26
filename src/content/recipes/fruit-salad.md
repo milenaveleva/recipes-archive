@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 455
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 4 clementines, peeled and segmented
@@ -42,16 +42,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 79
-    energyKj: 330
+    energyKcal: 81
+    energyKj: 339
     protein_g: 1.3
-    fat_g: 0.4
+    fat_g: 0.3
     satFat_g: 0
     carbs_g: 19.4
     fiber_g: 2.5
-    sugar_g: 15.5
+    sugar_g: 16
     sodium_mg: 2
-    availableCarb_g: 17
+    availableCarb_g: 16.9
   glycemic:
     gi: 50
     gl: 8
@@ -72,9 +72,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 129.9
-    nr: 130.3
-    lim: 0.4
+    nrf: 138.4
+    nr: 138.6
+    lim: 0.2
     penalties:
       satFat: 0.2
       freeSugar: 0
@@ -82,15 +82,15 @@ nutrition:
     coverage: 1
     energySources:
       - name: "seedless grapes"
-        pct: 44
+        pct: 46
       - name: "strawberries"
-        pct: 31
+        pct: 29
       - name: "clementines"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 72
+    vitC: 86
     manganese: 15
     copper: 14
   processing:
@@ -100,24 +100,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.542
+    load: 3.772
     estimatedShare: 0
     ratios:
       oligos: 0.191
-      fructose: 5.542
+      fructose: 3.772
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.038
       gos_g: 0
-      excessFructose_g: 0.831
+      excessFructose_g: 0.566
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.869
+      total_g: 0.604
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

@@ -79,8 +79,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 91
-    energyKj: 380
+    energyKcal: 89
+    energyKj: 373
     protein_g: 6.6
     fat_g: 5.8
     satFat_g: 2.2
@@ -109,21 +109,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.8
-    nr: 98.9
-    lim: 16.1
+    nrf: 84.3
+    nr: 100.7
+    lim: 16.4
     penalties:
-      satFat: 11.9
+      satFat: 12.1
       freeSugar: 0
-      sodium: 4.2
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 66
+        pct: 65
       - name: "cheddar"
         pct: 19
       - name: "red bell pepper"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -135,8 +135,8 @@ nutrition:
     vitB12: 13
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 81.5
-    ultraProcessedPct: 18.5
+    minimallyProcessedPct: 81.3
+    ultraProcessedPct: 18.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -56,16 +56,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 909
+    energyKcal: 224
+    energyKj: 937
     protein_g: 3.2
     fat_g: 11.8
     satFat_g: 2.2
-    carbs_g: 29.3
-    fiber_g: 7.1
+    carbs_g: 30.6
+    fiber_g: 8.5
     sugar_g: 16.3
     sodium_mg: 2
-    availableCarb_g: 22.1
+    availableCarb_g: 22.2
   glycemic:
     gi: 44
     gl: 10
@@ -87,11 +87,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.7
-    nr: 82.8
-    lim: 5.1
+    nrf: 77.4
+    nr: 82.3
+    lim: 4.9
     penalties:
-      satFat: 5.1
+      satFat: 4.9
       freeSugar: 0
       sodium: 0
     coverage: 1
@@ -147,7 +147,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

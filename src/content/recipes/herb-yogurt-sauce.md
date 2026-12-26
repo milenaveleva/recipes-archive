@@ -81,7 +81,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 54
-    energyKj: 225
+    energyKj: 228
     protein_g: 4.3
     fat_g: 2.5
     satFat_g: 1.1
@@ -111,17 +111,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.8
-    nr: 40.6
-    lim: 12.8
+    nrf: 27.5
+    nr: 40.1
+    lim: 12.6
     penalties:
-      satFat: 10.3
+      satFat: 10.2
       freeSugar: 0.7
-      sodium: 1.8
-    coverage: 1
+      sodium: 1.7
+    coverage: 0.99
     energySources:
       - name: "Greek yogurt"
-        pct: 81
+        pct: 80
       - name: "oat milk"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -130,37 +130,36 @@ nutrition:
     vitB12: 14
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 87.4
+    minimallyProcessedPct: 87.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.174
-    estimatedShare: 0
+    load: 1.8
+    estimatedShare: 1
     ratios:
       oligos: 0.72
       fructose: 0.067
       polyols: 0
-      lactose: 1.174
+      lactose: 1.8
     perServing:
       fructan_g: 0.14
       gos_g: 0.008
       excessFructose_g: 0.01
-      lactose_g: 1.174
+      lactose_g: 1.8
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.331
+      total_g: 1.958
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

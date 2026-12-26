@@ -196,8 +196,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1332
+    energyKcal: 332
+    energyKj: 1390
     protein_g: 3.9
     fat_g: 2
     satFat_g: 0.3
@@ -226,13 +226,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.7
-    nr: 24.9
-    lim: 15.2
+    nrf: 9.3
+    nr: 23.8
+    lim: 14.5
     penalties:
       satFat: 0.5
-      freeSugar: 13.5
-      sodium: 1.1
+      freeSugar: 13
+      sodium: 1
     coverage: 1
     energySources:
       - name: "deglet noor dates"
@@ -240,7 +240,7 @@ nutrition:
       - name: "raw honey"
         pct: 18
       - name: "frozen bananas"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -254,7 +254,7 @@ nutrition:
     potassium: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -263,21 +263,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.087
-    estimatedShare: 0.132
+    load: 7.129
+    estimatedShare: 0.131
     ratios:
       oligos: 1.656
       fructose: 6.359
-      polyols: 0.728
+      polyols: 0.77
       lactose: 0
     perServing:
       fructan_g: 0.296
       gos_g: 0.067
       excessFructose_g: 0.954
       lactose_g: 0
-      sorbitol_g: 0.146
+      sorbitol_g: 0.154
       mannitol_g: 0
-      total_g: 1.462
+      total_g: 1.471
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -287,6 +287,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

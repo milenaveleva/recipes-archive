@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 147
-    energyKj: 614
+    energyKcal: 150
+    energyKj: 626
     protein_g: 0.9
     fat_g: 0.2
     satFat_g: 0.1
@@ -95,34 +95,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -21
-    nr: 26.5
-    lim: 47.5
+    nrf: -20.6
+    nr: 26
+    lim: 46.6
     penalties:
       satFat: 0.2
-      freeSugar: 45.7
+      freeSugar: 44.8
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "simple syrup"
-        pct: 88
-      - name: "cucumber juice"
-        pct: 5
+        pct: 86
       - name: "lime juice"
+        pct: 7
+      - name: "cucumber juice"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 13
   processing:
-    minimallyProcessedPct: 98.8
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 98.9
+    ultraProcessedPct: 1.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -137,7 +137,7 @@ nutrition:
     ratios:
       oligos: 0.067
       fructose: 0.094
-      polyols: 0.05
+      polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.013
@@ -145,14 +145,12 @@ nutrition:
       excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.01
-      total_g: 0.038
+      mannitol_g: 0.001
+      total_g: 0.028
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

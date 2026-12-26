@@ -144,8 +144,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 641
-    energyKj: 2682
+    energyKcal: 650
+    energyKj: 2718
     protein_g: 10.3
     fat_g: 42.1
     satFat_g: 5.2
@@ -174,21 +174,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2.8
-    nr: 19.2
-    lim: 16.4
+    nrf: 2.7
+    nr: 18.9
+    lim: 16.2
     penalties:
-      satFat: 4.1
-      freeSugar: 11.9
+      satFat: 4
+      freeSugar: 11.7
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "pecans"
-        pct: 32
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 19
-      - name: "rice malt syrup"
-        pct: 12
+        pct: 18
+      - name: "brown rice flour"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -207,8 +207,8 @@ nutrition:
     choline: 16
     iron: 12
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 94
+    ultraProcessedPct: 6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

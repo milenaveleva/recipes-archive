@@ -134,8 +134,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 122
-    energyKj: 511
+    energyKcal: 123
+    energyKj: 514
     protein_g: 3.3
     fat_g: 3
     satFat_g: 1.2
@@ -153,7 +153,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 9
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -165,19 +165,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.2
-    nr: 45
-    lim: 15.7
+    nrf: 29
+    nr: 44.6
+    lim: 15.6
     penalties:
       satFat: 4.8
       freeSugar: 4.1
-      sodium: 6.8
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 36
+        pct: 38
       - name: "chickpea flour"
-        pct: 32
+        pct: 29
       - name: "dark chocolate chips"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,8 +189,8 @@ nutrition:
     phosphorus: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 81
-    ultraProcessedPct: 19
+    minimallyProcessedPct: 81.1
+    ultraProcessedPct: 18.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -203,18 +203,18 @@ nutrition:
     load: 3.046
     estimatedShare: 0.126
     ratios:
-      oligos: 1.345
+      oligos: 0.821
       fructose: 2.749
       polyols: 0.297
       lactose: 0
     perServing:
-      fructan_g: 0.221
+      fructan_g: 0.063
       gos_g: 0.158
       excessFructose_g: 0.412
       lactose_g: 0
       sorbitol_g: 0.059
       mannitol_g: 0
-      total_g: 0.85
+      total_g: 0.693
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

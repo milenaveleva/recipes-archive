@@ -56,7 +56,7 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: extra virgin olive oil
-    grams: 57.4
+    grams: 54
     milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
@@ -89,26 +89,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 569
-    energyKj: 2380
-    protein_g: 18.9
-    fat_g: 24.2
-    satFat_g: 5.1
-    carbs_g: 75.8
-    fiber_g: 10.4
-    sugar_g: 5.4
+    energyKcal: 552
+    energyKj: 2309
+    protein_g: 18.8
+    fat_g: 23.3
+    satFat_g: 4.9
+    carbs_g: 71.8
+    fiber_g: 10.2
+    sugar_g: 5
     sodium_mg: 190
-    availableCarb_g: 65.3
+    availableCarb_g: 61.6
   glycemic:
     gi: 51
-    gl: 33
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -120,11 +120,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.3
-    nr: 53.2
-    lim: 5.9
+    nrf: 47.6
+    nr: 53.5
+    lim: 6
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 0
       sodium: 1.5
     coverage: 1
@@ -143,7 +143,7 @@ nutrition:
     vitA: 72
     niacin: 57
     copper: 55
-    vitE: 45
+    vitE: 39
     magnesium: 34
     phosphorus: 32
     thiamin: 28
@@ -155,11 +155,11 @@ nutrition:
     iron: 19
     folate: 18
     riboflavin: 16
-    vitK: 13
+    vitK: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 83
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 82.7
+    ultraProcessedPct: 6.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -195,6 +195,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

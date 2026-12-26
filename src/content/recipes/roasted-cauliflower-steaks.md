@@ -30,7 +30,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp garlic powder
@@ -86,11 +86,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 76
-    energyKj: 318
+    energyKcal: 77
+    energyKj: 321
     protein_g: 4.7
     fat_g: 2.8
-    satFat_g: 0.4
+    satFat_g: 0.5
     carbs_g: 11.8
     fiber_g: 5
     sugar_g: 4.5
@@ -117,17 +117,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 181.3
-    nr: 185
-    lim: 3.7
+    nrf: 180.8
+    nr: 184.7
+    lim: 3.9
     penalties:
-      satFat: 2.8
+      satFat: 3.1
       freeSugar: 0
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "medium-large heads cauliflower"
-        pct: 67
+        pct: 66
       - name: "olive oil"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,18 +157,18 @@ nutrition:
     load: 30.518
     estimatedShare: 0
     ratios:
-      oligos: 2.715
+      oligos: 2.73
       fructose: 1.416
       polyols: 30.518
       lactose: 0
     perServing:
-      fructan_g: 0.504
+      fructan_g: 0.507
       gos_g: 0.039
       excessFructose_g: 0.212
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 6.104
-      total_g: 6.86
+      total_g: 6.863
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

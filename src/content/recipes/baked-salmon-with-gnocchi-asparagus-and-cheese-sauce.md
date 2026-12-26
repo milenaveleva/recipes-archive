@@ -69,19 +69,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 730
-    energyKj: 3054
-    protein_g: 35.1
-    fat_g: 43.4
-    satFat_g: 8.7
-    carbs_g: 50.5
+    energyKcal: 688
+    energyKj: 2880
+    protein_g: 34
+    fat_g: 40.7
+    satFat_g: 8.1
+    carbs_g: 48.3
     fiber_g: 3.6
-    sugar_g: 6.4
+    sugar_g: 6.2
     sodium_mg: 589
-    availableCarb_g: 46.9
+    availableCarb_g: 44.7
   glycemic:
     gi: 64
-    gl: 30
+    gl: 28
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -93,32 +93,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 23.6
-    nr: 33
-    lim: 9.4
+    nrf: 25.1
+    nr: 34.7
+    lim: 9.6
     penalties:
       satFat: 5.9
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 30
+        pct: 31
       - name: "salmon fillet"
-        pct: 28
+        pct: 25
       - name: "plant-based cooking cream"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 118
-    niacin: 93
+    niacin: 92
     vitE: 73
     selenium: 51
     vitD: 44
@@ -139,8 +139,8 @@ nutrition:
     iron: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 41.9
-    ultraProcessedPct: 20.8
+    minimallyProcessedPct: 39.6
+    ultraProcessedPct: 22.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -150,21 +150,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.377
-    estimatedShare: 0.726
+    load: 9.351
+    estimatedShare: 0.725
     ratios:
-      oligos: 9.377
+      oligos: 9.351
       fructose: 0.933
-      polyols: 0.18
-      lactose: 0.019
+      polyols: 0.186
+      lactose: 0.113
     perServing:
-      fructan_g: 1.529
+      fructan_g: 1.524
       gos_g: 0.535
       excessFructose_g: 0.14
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
-      mannitol_g: 0.036
-      total_g: 2.259
+      mannitol_g: 0.037
+      total_g: 2.349
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

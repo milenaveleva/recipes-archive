@@ -101,9 +101,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1576
-    protein_g: 13.3
+    energyKcal: 378
+    energyKj: 1581
+    protein_g: 12.8
     fat_g: 29.2
     satFat_g: 10.3
     carbs_g: 17.8
@@ -132,17 +132,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.2
-    nr: 82.8
-    lim: 19.6
+    nrf: 62.8
+    nr: 82.3
+    lim: 19.5
     penalties:
       satFat: 13.7
       freeSugar: 2.3
-      sodium: 3.6
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "gorgonzola"
-        pct: 32
+        pct: 31
       - name: "walnuts"
         pct: 23
       - name: "extra virgin olive oil"
@@ -154,7 +154,7 @@ nutrition:
     vitA: 38
     riboflavin: 33
     copper: 31
-    niacin: 30
+    niacin: 29
     vitB6: 29
     manganese: 29
     vitE: 25
@@ -168,8 +168,8 @@ nutrition:
     magnesium: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 53.4
-    ultraProcessedPct: 14.9
+    minimallyProcessedPct: 53.8
+    ultraProcessedPct: 14.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

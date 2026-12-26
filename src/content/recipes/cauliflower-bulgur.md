@@ -112,19 +112,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1925
-    protein_g: 18.9
-    fat_g: 13.1
+    energyKcal: 453
+    energyKj: 1897
+    protein_g: 18.8
+    fat_g: 13
     satFat_g: 3.4
-    carbs_g: 71.2
-    fiber_g: 8.5
-    sugar_g: 8.8
+    carbs_g: 69.8
+    fiber_g: 8.3
+    sugar_g: 7.7
     sodium_mg: 106
-    availableCarb_g: 61.8
+    availableCarb_g: 60.6
   glycemic:
     gi: 45
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -136,14 +136,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 37.1
-    nr: 41.8
+    nrf: 37.4
+    nr: 42.2
     lim: 4.7
     penalties:
       satFat: 3.7
@@ -152,9 +152,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 60
+        pct: 61
       - name: "eggs"
-        pct: 16
+        pct: 15
       - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -169,7 +169,7 @@ nutrition:
     choline: 32
     zinc: 32
     phosphorus: 31
-    pantothenicAcid: 26
+    pantothenicAcid: 27
     riboflavin: 25
     vitB12: 22
     magnesium: 22
@@ -194,18 +194,18 @@ nutrition:
     load: 8.803
     estimatedShare: 0
     ratios:
-      oligos: 4.161
+      oligos: 4.165
       fructose: 2.451
       polyols: 8.803
       lactose: 1.108
     perServing:
-      fructan_g: 0.915
+      fructan_g: 0.916
       gos_g: 0.295
       excessFructose_g: 0.368
       lactose_g: 1.108
       sorbitol_g: 0
       mannitol_g: 1.761
-      total_g: 4.447
+      total_g: 4.448
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -101,8 +101,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1092
+    energyKcal: 262
+    energyKj: 1094
     protein_g: 7
     fat_g: 17.3
     satFat_g: 9.2
@@ -135,13 +135,13 @@ nutrition:
     nr: 29.4
     lim: 23.2
     penalties:
-      satFat: 17.6
+      satFat: 17.5
       freeSugar: 0.4
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "sheet puff pastry"
-        pct: 51
+        pct: 50
       - name: "cream cheese"
         pct: 25
       - name: "cheese"
@@ -156,8 +156,8 @@ nutrition:
     riboflavin: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 11.5
-    ultraProcessedPct: 86
+    minimallyProcessedPct: 11.9
+    ultraProcessedPct: 85.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -169,21 +169,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.125
-    estimatedShare: 0
+    load: 3.165
+    estimatedShare: 0.017
     ratios:
-      oligos: 0.717
+      oligos: 0.718
       fructose: 3.125
-      polyols: 0.075
+      polyols: 0.389
       lactose: 0.801
     perServing:
       fructan_g: 0.127
       gos_g: 0.075
       excessFructose_g: 0.469
       lactose_g: 0.801
-      sorbitol_g: 0
-      mannitol_g: 0.015
-      total_g: 1.487
+      sorbitol_g: 0.008
+      mannitol_g: 0.078
+      total_g: 1.558
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

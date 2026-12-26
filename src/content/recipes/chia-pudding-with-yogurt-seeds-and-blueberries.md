@@ -104,8 +104,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2137
+    energyKcal: 524
+    energyKj: 2192
     protein_g: 22.8
     fat_g: 30.3
     satFat_g: 4.9
@@ -134,20 +134,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 47.7
-    lim: 5.4
+    nrf: 41.3
+    nr: 46.5
+    lim: 5.2
     penalties:
-      satFat: 4.8
+      satFat: 4.7
       freeSugar: 0
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 25
-      - name: "plain Greek yogurt"
-        pct: 14
+        pct: 24
       - name: "hemp seeds"
+        pct: 15
+      - name: "plain Greek yogurt"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -169,7 +169,7 @@ nutrition:
     pantothenicAcid: 14
     folate: 13
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 89.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -184,15 +184,15 @@ nutrition:
       oligos: 4.529
       fructose: 0.427
       polyols: 0.346
-      lactose: 1.965
+      lactose: 3.009
     perServing:
       fructan_g: 0.499
       gos_g: 0.844
       excessFructose_g: 0.064
-      lactose_g: 1.965
+      lactose_g: 3.009
       sorbitol_g: 0.069
       mannitol_g: 0
-      total_g: 3.441
+      total_g: 4.485
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

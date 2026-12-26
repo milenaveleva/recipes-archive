@@ -67,23 +67,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 740
-    energyKj: 3095
+    energyKcal: 730
+    energyKj: 3054
     protein_g: 41.4
     fat_g: 44.8
     satFat_g: 24
-    carbs_g: 43.5
+    carbs_g: 43.9
     fiber_g: 7.4
     sugar_g: 12.4
     sodium_mg: 2862
-    availableCarb_g: 36
+    availableCarb_g: 36.5
   glycemic:
-    gi: 48
+    gi: 47
     gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 94
   nutriScore:
     grade: E
     points: 21
@@ -98,18 +98,18 @@ nutrition:
     score: 3
     band: low
     nrf: 2.5
-    nr: 37.7
-    lim: 35.2
+    nr: 38.2
+    lim: 35.7
     penalties:
-      satFat: 16.2
+      satFat: 16.4
       freeSugar: 2.2
-      sodium: 16.8
+      sodium: 17
     coverage: 1
     energySources:
       - name: "plain cream cheese"
-        pct: 47
+        pct: 48
       - name: "whole-wheat tortillas or lavash breads"
-        pct: 27
+        pct: 26
       - name: "smoked salmon"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,8 +134,8 @@ nutrition:
     manganese: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 3.7
-    ultraProcessedPct: 74.2
+    minimallyProcessedPct: 4.1
+    ultraProcessedPct: 73.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

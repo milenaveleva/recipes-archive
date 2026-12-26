@@ -178,39 +178,39 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1580
-    protein_g: 13
+    energyKcal: 377
+    energyKj: 1579
+    protein_g: 12.9
     fat_g: 20.8
     satFat_g: 2.7
-    carbs_g: 40.7
-    fiber_g: 9
-    sugar_g: 15.3
+    carbs_g: 40
+    fiber_g: 10.7
+    sugar_g: 12.9
     sodium_mg: 109
-    availableCarb_g: 31.7
+    availableCarb_g: 29.3
   glycemic:
-    gi: 41
-    gl: 12
+    gi: 40
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 47
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 45.9
-    nr: 51.5
+    nrf: 47.5
+    nr: 53.1
     lim: 5.6
     penalties:
       satFat: 3.5
@@ -219,11 +219,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 28
+        pct: 29
       - name: "chickpeas"
-        pct: 22
+        pct: 20
       - name: "pecans"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -243,6 +243,7 @@ nutrition:
     pantothenicAcid: 16
     calcium: 13
     potassium: 13
+    selenium: 11
     choline: 10
   processing:
     minimallyProcessedPct: 99

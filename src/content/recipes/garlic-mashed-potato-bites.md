@@ -91,38 +91,38 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 95
-    energyKj: 397
+    energyKj: 398
     protein_g: 2.2
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 21.8
-    fiber_g: 11.3
+    carbs_g: 22.1
+    fiber_g: 2.2
     sugar_g: 0.7
     sodium_mg: 18
-    availableCarb_g: 10.5
+    availableCarb_g: 19.9
   glycemic:
-    gi: 55
-    gl: 5
-    giBand: low
-    glBand: low
+    gi: 77
+    gl: 14
+    giBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -5
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 8
-    band: high
-    nrf: 84.6
-    nr: 85.9
+    score: 7
+    band: moderate
+    nrf: 50.2
+    nr: 51.5
     lim: 1.3
     penalties:
       satFat: 0.4
@@ -131,9 +131,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "yellow potatoes"
-        pct: 57
+        pct: 55
       - name: "cassava flour"
-        pct: 28
+        pct: 30
       - name: "garlic"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,6 +184,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

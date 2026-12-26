@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: boiled
   - raw: 64 g spring onion greens, finely chopped
@@ -195,8 +195,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 61
-    energyKj: 254
+    energyKcal: 60
+    energyKj: 252
     protein_g: 0.3
     fat_g: 2.7
     satFat_g: 0.4
@@ -204,7 +204,7 @@ nutrition:
     fiber_g: 0.3
     sugar_g: 7.3
     sodium_mg: 167
-    availableCarb_g: 8.4
+    availableCarb_g: 8.5
   glycemic:
     gi: 62
     gl: 5
@@ -219,23 +219,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 7.7
-    nr: 42.7
-    lim: 35.1
+    nrf: 8.3
+    nr: 45.3
+    lim: 36.9
     penalties:
-      satFat: 3.1
-      freeSugar: 20.1
-      sodium: 11.9
+      satFat: 3.5
+      freeSugar: 21.4
+      sodium: 12
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 37
+        pct: 38
       - name: "light brown sugar"
         pct: 22
       - name: "molasses"
@@ -243,8 +243,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 77.3
-    ultraProcessedPct: 11.8
+    minimallyProcessedPct: 78.8
+    ultraProcessedPct: 12.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -260,18 +260,18 @@ nutrition:
     load: 0.798
     estimatedShare: 0.008
     ratios:
-      oligos: 0.366
+      oligos: 0.377
       fructose: 0.793
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 0.067
+      fructan_g: 0.068
       gos_g: 0.007
       excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.193
+      total_g: 0.195
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -279,11 +279,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

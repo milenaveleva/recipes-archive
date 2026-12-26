@@ -65,7 +65,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
@@ -101,11 +101,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 619
-    energyKj: 2588
-    protein_g: 19
-    fat_g: 46.5
-    satFat_g: 5.2
+    energyKcal: 611
+    energyKj: 2558
+    protein_g: 18.2
+    fat_g: 45.1
+    satFat_g: 5
     carbs_g: 41.4
     fiber_g: 16.2
     sugar_g: 14.8
@@ -125,28 +125,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.033
   balance:
     score: 8
     band: high
-    nrf: 88.9
-    nr: 93.3
-    lim: 4.4
+    nrf: 87.2
+    nr: 91.5
+    lim: 4.3
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 28
+        pct: 29
+      - name: "sunflower oil"
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 22
-      - name: "Brussels sprouts"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -155,9 +155,9 @@ nutrition:
     copper: 153
     manganese: 95
     selenium: 82
-    vitE: 77
     riboflavin: 75
-    niacin: 65
+    niacin: 64
+    vitE: 60
     pantothenicAcid: 60
     vitB6: 54
     thiamin: 45
@@ -184,16 +184,16 @@ nutrition:
     ratios:
       oligos: 19.603
       fructose: 0.06
-      polyols: 12.595
+      polyols: 13.449
       lactose: 0
     perServing:
       fructan_g: 3.768
       gos_g: 0.195
       excessFructose_g: 0.009
       lactose_g: 0
-      sorbitol_g: 0.536
-      mannitol_g: 2.519
-      total_g: 7.026
+      sorbitol_g: 0.535
+      mannitol_g: 2.69
+      total_g: 7.196
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

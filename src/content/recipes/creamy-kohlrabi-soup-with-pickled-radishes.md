@@ -129,7 +129,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: extra virgin olive oil
-    grams: 3.8
+    grams: 4.5
     milliliters: 4.92892
     fdcId: 92008112
     matchConfidence: high
@@ -238,15 +238,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1179
+    energyKcal: 279
+    energyKj: 1169
     protein_g: 10
-    fat_g: 13.8
-    satFat_g: 2
+    fat_g: 14
+    satFat_g: 2.1
     carbs_g: 32.1
     fiber_g: 6.9
     sugar_g: 12.5
-    sodium_mg: 897
+    sodium_mg: 899
     availableCarb_g: 24.6
   glycemic:
     gi: 47
@@ -269,44 +269,44 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70.5
-    nr: 89.5
-    lim: 19
+    nrf: 73.7
+    nr: 92.9
+    lim: 19.2
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 1.5
-      sodium: 13.8
+      sodium: 14
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "kohlrabi"
         pct: 20
       - name: "slices whole-wheat sourdough bread"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 108
-    copper: 42
-    manganese: 36
-    vitE: 30
-    vitK: 24
+    vitC: 115
+    copper: 43
+    manganese: 37
+    vitE: 27
+    vitK: 26
     vitB6: 24
+    potassium: 24
     niacin: 23
-    potassium: 22
-    thiamin: 19
-    magnesium: 18
-    phosphorus: 14
+    thiamin: 20
+    magnesium: 19
+    pantothenicAcid: 15
+    phosphorus: 15
     selenium: 14
     riboflavin: 13
-    pantothenicAcid: 13
+    folate: 13
     iron: 13
-    folate: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 61.5
-    ultraProcessedPct: 20.6
+    minimallyProcessedPct: 61.6
+    ultraProcessedPct: 21.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -321,17 +321,17 @@ nutrition:
     estimatedShare: 0.249
     ratios:
       oligos: 8.231
-      fructose: 0.577
-      polyols: 1.634
-      lactose: 0.198
+      fructose: 0.587
+      polyols: 1.514
+      lactose: 0.302
     perServing:
       fructan_g: 1.425
       gos_g: 0.3
-      excessFructose_g: 0.087
-      lactose_g: 0.198
-      sorbitol_g: 0.327
-      mannitol_g: 0.278
-      total_g: 2.615
+      excessFructose_g: 0.088
+      lactose_g: 0.302
+      sorbitol_g: 0.303
+      mannitol_g: 0
+      total_g: 2.418
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -110,19 +110,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 426
-    energyKj: 1782
-    protein_g: 11.9
-    fat_g: 6.2
+    energyKcal: 394
+    energyKj: 1647
+    protein_g: 11.5
+    fat_g: 5.9
     satFat_g: 1
-    carbs_g: 81
-    fiber_g: 7.6
+    carbs_g: 77.4
+    fiber_g: 7.4
     sugar_g: 3.3
     sodium_mg: 7
-    availableCarb_g: 73.1
+    availableCarb_g: 69.6
   glycemic:
     gi: 61
-    gl: 44
+    gl: 42
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -134,18 +134,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
-    nr: 46.2
+    nrf: 48
+    nr: 49.3
     lim: 1.3
     penalties:
-      satFat: 1.2
+      satFat: 1.3
       freeSugar: 0
       sodium: 0.1
     coverage: 1
@@ -153,15 +153,15 @@ nutrition:
       - name: "long-grain brown rice"
         pct: 69
       - name: "black beans"
-        pct: 20
+        pct: 19
       - name: "extra virgin olive oil"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 114
     vitC: 63
-    niacin: 50
+    niacin: 49
     copper: 47
     thiamin: 43
     vitB6: 33
@@ -172,8 +172,8 @@ nutrition:
     zinc: 21
     pantothenicAcid: 18
     iron: 16
-    vitE: 13
     riboflavin: 13
+    vitE: 12
     potassium: 12
   processing:
     minimallyProcessedPct: 100

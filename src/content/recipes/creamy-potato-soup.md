@@ -88,15 +88,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 214
-    energyKj: 896
+    energyKcal: 208
+    energyKj: 872
     protein_g: 4.7
     fat_g: 5.5
     satFat_g: 0.8
     carbs_g: 38.1
     fiber_g: 5.8
     sugar_g: 5.7
-    sodium_mg: 68
+    sodium_mg: 72
     availableCarb_g: 31.6
   glycemic:
     gi: 64
@@ -118,38 +118,39 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.7
-    nr: 81
-    lim: 3.3
+    nrf: 81.7
+    nr: 85.1
+    lim: 3.4
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "potatoes"
         pct: 54
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "carrots"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 70
-    vitC: 43
+    vitC: 45
     vitA: 39
     vitB6: 33
-    copper: 23
-    potassium: 20
+    copper: 25
+    potassium: 22
     niacin: 19
-    manganese: 15
-    vitE: 13
-    magnesium: 13
-    thiamin: 12
+    manganese: 16
+    magnesium: 14
+    thiamin: 13
+    pantothenicAcid: 13
+    vitE: 11
     iron: 11
     phosphorus: 11
-    pantothenicAcid: 10
+    folate: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -160,33 +161,31 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.235
+    load: 5.24
     estimatedShare: 0.001
     ratios:
-      oligos: 5.235
-      fructose: 0.3
-      polyols: 4.02
+      oligos: 5.24
+      fructose: 0.474
+      polyols: 5.083
       lactose: 0
     perServing:
-      fructan_g: 0.984
+      fructan_g: 0.985
       gos_g: 0.064
-      excessFructose_g: 0.045
+      excessFructose_g: 0.071
       lactose_g: 0
-      sorbitol_g: 0.055
-      mannitol_g: 0.804
-      total_g: 1.951
+      sorbitol_g: 0.079
+      mannitol_g: 1.017
+      total_g: 2.214
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

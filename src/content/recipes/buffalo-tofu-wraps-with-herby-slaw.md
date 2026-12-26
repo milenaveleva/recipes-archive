@@ -41,7 +41,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp cayenne pepper
@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 559
-    energyKj: 2338
+    energyKcal: 563
+    energyKj: 2357
     protein_g: 38.9
     fat_g: 29.8
-    satFat_g: 7
-    carbs_g: 40.9
+    satFat_g: 7.1
+    carbs_g: 41
     fiber_g: 12.3
     sugar_g: 6.3
-    sodium_mg: 1302
-    availableCarb_g: 28.7
+    sodium_mg: 1301
+    availableCarb_g: 28.8
   glycemic:
     gi: 47
     gl: 13
@@ -144,19 +144,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.1
-    nr: 64.9
+    nrf: 47.7
+    nr: 64.5
     lim: 16.8
     penalties:
       satFat: 6.3
       freeSugar: 0.4
-      sodium: 10.1
+      sodium: 10
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 44
+        pct: 46
       - name: "whole-wheat tortillas"
-        pct: 39
+        pct: 36
       - name: "garlic-infused olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,18 +170,18 @@ nutrition:
     niacin: 67
     phosphorus: 49
     folate: 43
-    vitK: 41
     magnesium: 41
+    vitK: 40
     zinc: 39
     iron: 38
     riboflavin: 35
     vitB6: 27
     vitC: 24
     potassium: 16
-    vitE: 12
+    vitE: 13
   processing:
     minimallyProcessedPct: 16.7
-    ultraProcessedPct: 38.8
+    ultraProcessedPct: 36.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -197,15 +197,15 @@ nutrition:
       oligos: 2.935
       fructose: 0.052
       polyols: 0.142
-      lactose: 0.522
+      lactose: 0.8
     perServing:
       fructan_g: 0.378
       gos_g: 0.45
       excessFructose_g: 0.008
-      lactose_g: 0.522
+      lactose_g: 0.8
       sorbitol_g: 0.028
       mannitol_g: 0
-      total_g: 1.386
+      total_g: 1.664
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

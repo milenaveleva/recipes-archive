@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 red bell pepper
@@ -141,26 +141,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 824
-    energyKj: 3450
-    protein_g: 29.4
-    fat_g: 39.8
+    energyKcal: 850
+    energyKj: 3556
+    protein_g: 29.6
+    fat_g: 39.9
     satFat_g: 7.8
-    carbs_g: 99.1
-    fiber_g: 15.5
-    sugar_g: 25.2
-    sodium_mg: 364
-    availableCarb_g: 82.8
+    carbs_g: 101.1
+    fiber_g: 15.2
+    sugar_g: 26.3
+    sodium_mg: 362
+    availableCarb_g: 85.1
   glycemic:
     gi: 41
-    gl: 33
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -172,47 +172,47 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.1
-    nr: 72.9
-    lim: 6.8
+    nrf: 66
+    nr: 72.6
+    lim: 6.6
     penalties:
-      satFat: 4.7
+      satFat: 4.6
       freeSugar: 0.1
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
       - name: "sun-dried tomatoes"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 206
+    vitC: 213
     manganese: 163
     copper: 132
     vitK: 99
     niacin: 94
+    vitE: 58
     magnesium: 58
     phosphorus: 55
-    vitE: 53
     potassium: 52
     zinc: 50
-    iron: 47
+    iron: 46
     thiamin: 44
     folate: 42
+    vitA: 40
+    pantothenicAcid: 40
     riboflavin: 39
-    pantothenicAcid: 39
     calcium: 37
-    vitA: 34
     vitB6: 34
     selenium: 22
     choline: 17
     vitB12: 13
   processing:
-    minimallyProcessedPct: 88.1
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -224,18 +224,18 @@ nutrition:
     load: 23.635
     estimatedShare: 0.009
     ratios:
-      oligos: 5.974
+      oligos: 5.98
       fructose: 23.475
       polyols: 0.16
       lactose: 0.028
     perServing:
-      fructan_g: 1.258
+      fructan_g: 1.259
       gos_g: 0.352
       excessFructose_g: 3.521
       lactose_g: 0.028
       sorbitol_g: 0.032
       mannitol_g: 0
-      total_g: 5.191
+      total_g: 5.192
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

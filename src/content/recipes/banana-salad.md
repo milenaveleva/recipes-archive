@@ -87,8 +87,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 611
-    energyKj: 2554
+    energyKcal: 639
+    energyKj: 2673
     protein_g: 11.6
     fat_g: 2.7
     satFat_g: 0.7
@@ -96,7 +96,7 @@ nutrition:
     fiber_g: 19.1
     sugar_g: 87.5
     sodium_mg: 179
-    availableCarb_g: 132
+    availableCarb_g: 132.1
   glycemic:
     gi: 50
     gl: 65
@@ -111,19 +111,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 65.6
-    nr: 74.7
-    lim: 9.1
+    nrf: 62.6
+    nr: 71.4
+    lim: 8.7
     penalties:
       satFat: 0.6
-      freeSugar: 7.3
-      sodium: 1.3
+      freeSugar: 6.9
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "bananas"
@@ -170,16 +170,16 @@ nutrition:
     ratios:
       oligos: 18.694
       fructose: 10.253
-      polyols: 4.65
+      polyols: 4.046
       lactose: 0
     perServing:
       fructan_g: 3.52
       gos_g: 0.219
       excessFructose_g: 1.538
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.93
-      total_g: 6.207
+      sorbitol_g: 0.067
+      mannitol_g: 0.809
+      total_g: 6.154
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -187,8 +187,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

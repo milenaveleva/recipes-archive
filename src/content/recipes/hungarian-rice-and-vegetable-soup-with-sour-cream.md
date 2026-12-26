@@ -144,23 +144,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 982
-    protein_g: 6.3
+    energyKcal: 225
+    energyKj: 940
+    protein_g: 6.2
     fat_g: 7.2
     satFat_g: 1.1
-    carbs_g: 37
-    fiber_g: 4.4
+    carbs_g: 36
+    fiber_g: 4.3
     sugar_g: 5.7
-    sodium_mg: 739
-    availableCarb_g: 32.5
+    sodium_mg: 741
+    availableCarb_g: 31.6
   glycemic:
     gi: 58
-    gl: 18
+    gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 2
@@ -175,19 +175,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 62.2
-    lim: 16.5
+    nrf: 47.4
+    nr: 64.6
+    lim: 17.2
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 0.4
-      sodium: 13.7
+      sodium: 14.3
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "whole-wheat flour"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -201,17 +201,17 @@ nutrition:
     copper: 23
     thiamin: 19
     vitB6: 16
-    vitE: 15
-    magnesium: 15
+    magnesium: 16
+    vitE: 13
     phosphorus: 12
     selenium: 12
     pantothenicAcid: 11
+    potassium: 11
+    zinc: 11
     iron: 10
-    potassium: 10
-    zinc: 10
   processing:
-    minimallyProcessedPct: 87.9
-    ultraProcessedPct: 12.1
+    minimallyProcessedPct: 87.5
+    ultraProcessedPct: 12.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -222,33 +222,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.993
+    load: 8.998
     estimatedShare: 0.199
     ratios:
-      oligos: 8.993
-      fructose: 0.31
-      polyols: 1.22
+      oligos: 8.998
+      fructose: 0.317
+      polyols: 2.074
       lactose: 0.068
     perServing:
-      fructan_g: 1.658
+      fructan_g: 1.659
       gos_g: 0.206
-      excessFructose_g: 0.046
+      excessFructose_g: 0.048
       lactose_g: 0.068
-      sorbitol_g: 0.002
-      mannitol_g: 0.244
-      total_g: 2.224
+      sorbitol_g: 0.045
+      mannitol_g: 0.415
+      total_g: 2.44
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -36,8 +36,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 43
-    energyKj: 181
+    energyKcal: 42
+    energyKj: 175
     protein_g: 1.7
     fat_g: 1.5
     satFat_g: 0.2
@@ -60,32 +60,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 27.5
-    nr: 38.7
-    lim: 11.3
+    nrf: 28.5
+    nr: 40.2
+    lim: 11.7
     penalties:
-      satFat: 2.8
-      freeSugar: 2.3
-      sodium: 6.1
+      satFat: 3
+      freeSugar: 2.4
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "whole-wheat bread"
-        pct: 78
+        pct: 77
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 13
   processing:
-    minimallyProcessedPct: 22.1
-    ultraProcessedPct: 77.9
+    minimallyProcessedPct: 23
+    ultraProcessedPct: 77
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

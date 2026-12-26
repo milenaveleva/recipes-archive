@@ -104,9 +104,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1020
-    energyKj: 4269
-    protein_g: 27
+    energyKcal: 1043
+    energyKj: 4364
+    protein_g: 26.5
     fat_g: 36.6
     satFat_g: 9.5
     carbs_g: 156.5
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 3
-    nr: 22.3
-    lim: 19.3
+    nrf: 2.9
+    nr: 21.8
+    lim: 18.9
     penalties:
-      satFat: 4.6
-      freeSugar: 12.6
-      sodium: 2.1
+      satFat: 4.5
+      freeSugar: 12.3
+      sodium: 2
     coverage: 1
     energySources:
+      - name: "honey"
+        pct: 24
       - name: "whole-wheat braided sweet bread"
         pct: 23
-      - name: "honey"
-        pct: 22
       - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,8 +157,8 @@ nutrition:
     copper: 50
     niacin: 47
     vitE: 46
-    thiamin: 36
-    pantothenicAcid: 32
+    thiamin: 35
+    pantothenicAcid: 31
     riboflavin: 30
     choline: 27
     phosphorus: 27
@@ -173,8 +173,8 @@ nutrition:
     folate: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 68.3
-    ultraProcessedPct: 23.4
+    minimallyProcessedPct: 68.6
+    ultraProcessedPct: 23.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,21 +184,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 62.822
+    load: 63.67
     estimatedShare: 0
     ratios:
       oligos: 2.097
       fructose: 60.946
-      polyols: 1.875
+      polyols: 2.723
       lactose: 1.887
     perServing:
       fructan_g: 0.354
       gos_g: 0.263
       excessFructose_g: 9.142
       lactose_g: 1.887
-      sorbitol_g: 0.375
+      sorbitol_g: 0.545
       mannitol_g: 0
-      total_g: 12.021
+      total_g: 12.191
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

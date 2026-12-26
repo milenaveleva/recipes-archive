@@ -134,8 +134,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1275
+    energyKcal: 304
+    energyKj: 1270
     protein_g: 8.3
     fat_g: 25.3
     satFat_g: 5.2
@@ -184,8 +184,8 @@ nutrition:
   micronutrients:
     copper: 72
     manganese: 51
-    vitE: 45
-    magnesium: 32
+    vitE: 44
+    magnesium: 31
     zinc: 17
     niacin: 16
     iron: 16
@@ -193,8 +193,8 @@ nutrition:
     thiamin: 14
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 83.6
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 84.2
+    ultraProcessedPct: 15.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -208,17 +208,17 @@ nutrition:
     estimatedShare: 0.751
     ratios:
       oligos: 1.086
-      fructose: 0.765
+      fructose: 0.737
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.216
       gos_g: 0.11
-      excessFructose_g: 0.115
+      excessFructose_g: 0.111
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.441
+      total_g: 0.436
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

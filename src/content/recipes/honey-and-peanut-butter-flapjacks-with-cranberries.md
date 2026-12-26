@@ -74,51 +74,51 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 223
-    energyKj: 935
-    protein_g: 5
-    fat_g: 9.2
-    satFat_g: 1.6
-    carbs_g: 31.9
-    fiber_g: 3.2
-    sugar_g: 10.3
+    energyKcal: 217
+    energyKj: 909
+    protein_g: 4.8
+    fat_g: 8.9
+    satFat_g: 1.5
+    carbs_g: 30.8
+    fiber_g: 4.3
+    sugar_g: 8.7
     sodium_mg: 2
-    availableCarb_g: 28.7
+    availableCarb_g: 26.5
   glycemic:
     gi: 51
-    gl: 15
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 9
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 15.7
-    nr: 24.5
-    lim: 8.7
+    score: 5
+    band: moderate
+    nrf: 17.9
+    nr: 26.7
+    lim: 8.8
     penalties:
       satFat: 3.5
-      freeSugar: 5.1
+      freeSugar: 5.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "fine rolled oats"
-        pct: 51
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 15
       - name: "peanut butter"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -161,7 +161,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

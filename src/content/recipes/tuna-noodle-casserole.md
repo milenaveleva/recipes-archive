@@ -43,7 +43,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 36 g leek greens, finely chopped
@@ -175,7 +175,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 1 ½ tbsp Parmesan, grated
@@ -191,26 +191,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1475
-    protein_g: 20.1
+    energyKcal: 348
+    energyKj: 1455
+    protein_g: 19.9
     fat_g: 17
-    satFat_g: 4.6
-    carbs_g: 31.7
+    satFat_g: 4.8
+    carbs_g: 30.9
     fiber_g: 3.9
-    sugar_g: 3.1
+    sugar_g: 3
     sodium_mg: 522
-    availableCarb_g: 27.7
+    availableCarb_g: 27
   glycemic:
     gi: 57
-    gl: 16
+    gl: 15
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -222,19 +222,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.7
-    nr: 34.1
-    lim: 13.3
+    nrf: 20.6
+    nr: 34.3
+    lim: 13.7
     penalties:
-      satFat: 6.6
+      satFat: 6.9
       freeSugar: 0.3
-      sodium: 6.4
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "whole-wheat elbow pasta"
         pct: 25
       - name: "canned tuna in oil"
-        pct: 20
+        pct: 19
       - name: "sharp cheddar"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -246,7 +246,7 @@ nutrition:
     vitB12: 36
     phosphorus: 26
     copper: 25
-    vitK: 24
+    vitK: 23
     zinc: 19
     riboflavin: 18
     thiamin: 17
@@ -258,8 +258,8 @@ nutrition:
     calcium: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 51.4
-    ultraProcessedPct: 24.7
+    minimallyProcessedPct: 52
+    ultraProcessedPct: 24.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -276,22 +276,23 @@ nutrition:
     ratios:
       oligos: 1.276
       fructose: 0.348
-      polyols: 0.1
-      lactose: 0.018
+      polyols: 0.125
+      lactose: 0.025
     perServing:
       fructan_g: 0.247
       gos_g: 0.05
       excessFructose_g: 0.052
-      lactose_g: 0.018
+      lactose_g: 0.025
       sorbitol_g: 0.005
-      mannitol_g: 0.02
-      total_g: 0.392
+      mannitol_g: 0.025
+      total_g: 0.404
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

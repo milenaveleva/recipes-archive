@@ -45,7 +45,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
@@ -61,11 +61,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 549
-    energyKj: 2296
-    protein_g: 31
-    fat_g: 45.6
-    satFat_g: 8.2
+    energyKcal: 545
+    energyKj: 2282
+    protein_g: 29.5
+    fat_g: 46.9
+    satFat_g: 8.3
     carbs_g: 1.7
     fiber_g: 0.5
     sugar_g: 0.1
@@ -92,34 +92,34 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.6
-    nr: 32.8
-    lim: 8.2
+    nrf: 22.6
+    nr: 30.9
+    lim: 8.4
     penalties:
-      satFat: 7.4
+      satFat: 7.6
       freeSugar: 0
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "skin-on salmon fillets"
-        pct: 57
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 151
-    niacin: 114
-    vitE: 67
+    niacin: 112
     vitD: 66
     selenium: 66
+    vitE: 59
     vitB6: 54
     pantothenicAcid: 38
     phosphorus: 30
     thiamin: 23
     choline: 22
     riboflavin: 20
-    vitK: 13
+    vitK: 14
     potassium: 12
     copper: 11
     vitC: 10

@@ -128,16 +128,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 586
-    energyKj: 2454
+    energyKcal: 593
+    energyKj: 2482
     protein_g: 21.8
     fat_g: 23.8
     satFat_g: 4
-    carbs_g: 80.3
-    fiber_g: 13.3
+    carbs_g: 79.7
+    fiber_g: 13.4
     sugar_g: 16.5
     sodium_mg: 446
-    availableCarb_g: 66.7
+    availableCarb_g: 66
   glycemic:
     gi: 49
     gl: 32
@@ -159,21 +159,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.6
-    nr: 55.5
-    lim: 8.9
+    nrf: 46.2
+    nr: 54.9
+    lim: 8.8
     penalties:
-      satFat: 3.4
+      satFat: 3.3
       freeSugar: 2.2
       sodium: 3.3
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 49
+        pct: 48
       - name: "smooth peanut butter"
-        pct: 22
-      - name: "savoy cabbage"
-        pct: 9
+        pct: 23
+      - name: "roasted cashews"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -191,15 +191,15 @@ nutrition:
     thiamin: 36
     iron: 28
     riboflavin: 27
+    pantothenicAcid: 26
     potassium: 26
-    pantothenicAcid: 23
     selenium: 21
     choline: 17
     vitA: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 96.2
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -209,21 +209,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.164
-    estimatedShare: 0.053
+    load: 3.014
+    estimatedShare: 0.743
     ratios:
       oligos: 3.014
-      fructose: 1.721
-      polyols: 1.444
+      fructose: 1.704
+      polyols: 1.034
       lactose: 0
     perServing:
       fructan_g: 0.354
       gos_g: 0.531
-      excessFructose_g: 0.258
+      excessFructose_g: 0.256
       lactose_g: 0
-      sorbitol_g: 0.289
+      sorbitol_g: 0.207
       mannitol_g: 0.075
-      total_g: 1.507
+      total_g: 1.422
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -238,6 +238,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

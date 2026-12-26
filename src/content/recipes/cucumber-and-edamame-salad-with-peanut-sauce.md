@@ -139,16 +139,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 512
-    energyKj: 2143
-    protein_g: 25.7
-    fat_g: 35.1
+    energyKcal: 524
+    energyKj: 2194
+    protein_g: 24.7
+    fat_g: 34.6
     satFat_g: 6.5
-    carbs_g: 33.5
-    fiber_g: 9.2
-    sugar_g: 16.5
+    carbs_g: 32.9
+    fiber_g: 8.9
+    sugar_g: 16.3
     sodium_mg: 437
-    availableCarb_g: 24.3
+    availableCarb_g: 24
   glycemic:
     gi: 29
     gl: 7
@@ -163,33 +163,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
-    nrf: 35.5
-    nr: 48
-    lim: 12.5
+    nrf: 34.1
+    nr: 46.3
+    lim: 12.1
     penalties:
-      satFat: 6.4
+      satFat: 6.2
       freeSugar: 2.4
-      sodium: 3.7
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 56
+        pct: 58
       - name: "shelled edamame"
-        pct: 19
+        pct: 17
       - name: "salted roasted peanuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 98
-    niacin: 83
+    niacin: 82
     folate: 61
     copper: 61
     vitK: 57
@@ -207,7 +207,7 @@ nutrition:
     choline: 17
     calcium: 10
   processing:
-    minimallyProcessedPct: 85.1
+    minimallyProcessedPct: 84.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -220,26 +220,26 @@ nutrition:
     estimatedShare: 0.567
     ratios:
       oligos: 2.53
-      fructose: 1.849
-      polyols: 0.375
+      fructose: 1.832
+      polyols: 0.096
       lactose: 0
     perServing:
       fructan_g: 0.428
       gos_g: 0.327
-      excessFructose_g: 0.277
+      excessFructose_g: 0.275
       lactose_g: 0
       sorbitol_g: 0.019
-      mannitol_g: 0.075
-      total_g: 1.127
+      mannitol_g: 0.005
+      total_g: 1.055
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

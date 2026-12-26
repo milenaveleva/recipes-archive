@@ -84,7 +84,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp garlic-infused olive oil, for drizzling
@@ -95,7 +95,7 @@ ingredients:
     note: for drizzling
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: grilled
   - raw: 10 g mint, fresh, coarsely chopped
@@ -138,11 +138,11 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1273
-    protein_g: 6.9
+    energyKcal: 305
+    energyKj: 1277
+    protein_g: 6.7
     fat_g: 19.9
-    satFat_g: 4.8
+    satFat_g: 4.9
     carbs_g: 26
     fiber_g: 2.1
     sugar_g: 1.9
@@ -157,7 +157,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 5
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -170,10 +170,10 @@ nutrition:
     score: 4
     band: low
     nrf: 8.9
-    nr: 23.6
-    lim: 14.7
+    nr: 23.7
+    lim: 14.8
     penalties:
-      satFat: 7.9
+      satFat: 8
       freeSugar: 0
       sodium: 6.8
     coverage: 1
@@ -183,14 +183,14 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 20
       - name: "feta cheese"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 29
     copper: 25
     niacin: 22
-    vitE: 16
+    vitE: 17
     vitK: 16
     selenium: 15
     phosphorus: 14
@@ -198,8 +198,9 @@ nutrition:
     thiamin: 12
     magnesium: 12
     zinc: 12
+    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 79.4
+    minimallyProcessedPct: 79.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

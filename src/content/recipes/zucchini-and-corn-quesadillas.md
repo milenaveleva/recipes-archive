@@ -100,9 +100,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 835
-    energyKj: 3492
-    protein_g: 33.5
+    energyKcal: 819
+    energyKj: 3427
+    protein_g: 32.4
     fat_g: 50.3
     satFat_g: 21
     carbs_g: 66.1
@@ -131,27 +131,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19
+    nrf: 18.4
     nr: 43.5
-    lim: 24.6
+    lim: 25
     penalties:
-      satFat: 12.6
+      satFat: 12.8
       freeSugar: 0.4
-      sodium: 11.6
+      sodium: 11.8
     coverage: 1
     energySources:
       - name: "cheddar"
-        pct: 36
+        pct: 37
       - name: "whole-wheat tortillas"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 102
     thiamin: 74
-    niacin: 74
+    niacin: 73
     phosphorus: 66
     riboflavin: 63
     calcium: 62
@@ -162,16 +162,16 @@ nutrition:
     magnesium: 39
     vitC: 38
     manganese: 35
-    vitE: 32
     vitA: 30
+    vitE: 27
     potassium: 23
     iron: 22
     vitK: 21
     vitB12: 19
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 26.3
-    ultraProcessedPct: 73.7
+    minimallyProcessedPct: 27.6
+    ultraProcessedPct: 72.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -183,21 +183,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.419
+    load: 13.413
     estimatedShare: 0.006
     ratios:
-      oligos: 13.419
+      oligos: 13.413
       fructose: 3.1
       polyols: 1.424
       lactose: 0.225
     perServing:
-      fructan_g: 2.397
+      fructan_g: 2.395
       gos_g: 0.502
       excessFructose_g: 0.465
       lactose_g: 0.225
       sorbitol_g: 0.285
       mannitol_g: 0
-      total_g: 3.874
+      total_g: 3.872
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

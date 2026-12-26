@@ -40,7 +40,7 @@ ingredients:
     note: divided
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, chopped
@@ -153,15 +153,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1410
+    energyKcal: 354
+    energyKj: 1480
     protein_g: 20.1
     fat_g: 24.7
-    satFat_g: 10
+    satFat_g: 10.1
     carbs_g: 15.4
     fiber_g: 5.5
     sugar_g: 8.6
-    sodium_mg: 533
+    sodium_mg: 535
     availableCarb_g: 9.9
   glycemic:
     gi: 35
@@ -177,32 +177,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
     score: 7
     band: moderate
-    nrf: 56.5
-    nr: 79.6
-    lim: 23.1
+    nrf: 53.9
+    nr: 76.1
+    lim: 22.2
     penalties:
-      satFat: 14.8
-      freeSugar: 1.4
-      sodium: 6.9
+      satFat: 14.3
+      freeSugar: 1.3
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 43
+        pct: 44
       - name: "reduced-fat coconut milk"
         pct: 24
       - name: "garlic-infused olive oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 81
+    manganese: 82
     copper: 63
     calcium: 58
     vitA: 52
@@ -212,50 +212,51 @@ nutrition:
     iron: 27
     magnesium: 26
     phosphorus: 22
+    thiamin: 21
+    vitB6: 21
     zinc: 20
-    thiamin: 18
-    vitC: 17
-    folate: 17
-    vitE: 14
-    potassium: 14
-    vitB6: 13
-    riboflavin: 12
+    vitC: 19
+    folate: 18
+    riboflavin: 15
+    potassium: 15
+    vitE: 13
   processing:
-    minimallyProcessedPct: 32.3
-    ultraProcessedPct: 23.9
+    minimallyProcessedPct: 31
+    ultraProcessedPct: 24.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.77
-    estimatedShare: 0.583
+    load: 2.372
+    estimatedShare: 0.975
     ratios:
-      oligos: 1.77
-      fructose: 0.517
-      polyols: 0.458
+      oligos: 1.775
+      fructose: 0.507
+      polyols: 2.372
       lactose: 0
     perServing:
-      fructan_g: 0.258
+      fructan_g: 0.259
       gos_g: 0.198
-      excessFructose_g: 0.077
+      excessFructose_g: 0.076
       lactose_g: 0
-      sorbitol_g: 0.013
-      mannitol_g: 0.092
-      total_g: 0.639
+      sorbitol_g: 0.063
+      mannitol_g: 0.474
+      total_g: 1.071
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

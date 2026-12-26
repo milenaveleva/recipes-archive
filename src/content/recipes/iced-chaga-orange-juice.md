@@ -81,10 +81,10 @@ nutrition:
       satFat: 0.3
       freeSugar: 35.8
       sodium: 0.2
-    coverage: 0.96
+    coverage: 0.97
     energySources:
       - name: "orange juice"
-        pct: 96
+        pct: 97
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -109,7 +109,7 @@ nutrition:
     ratios:
       oligos: 0.672
       fructose: 6.709
-      polyols: 0.169
+      polyols: 0.132
       lactose: 0
     perServing:
       fructan_g: 0.134
@@ -117,8 +117,8 @@ nutrition:
       excessFructose_g: 1.006
       lactose_g: 0
       sorbitol_g: 0.005
-      mannitol_g: 0.034
-      total_g: 1.18
+      mannitol_g: 0.026
+      total_g: 1.172
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

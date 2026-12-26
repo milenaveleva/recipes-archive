@@ -76,7 +76,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -140,23 +140,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1015
-    protein_g: 7.7
-    fat_g: 10.7
-    satFat_g: 1.7
-    carbs_g: 31.8
-    fiber_g: 8
-    sugar_g: 12.2
+    energyKcal: 225
+    energyKj: 942
+    protein_g: 7.5
+    fat_g: 10.3
+    satFat_g: 1.6
+    carbs_g: 29.5
+    fiber_g: 7.5
+    sugar_g: 11.1
     sodium_mg: 633
-    availableCarb_g: 23.8
+    availableCarb_g: 22
   glycemic:
     gi: 38
-    gl: 8
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: 0
@@ -164,28 +164,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 9
     band: high
-    nrf: 117.1
-    nr: 132.2
-    lim: 15.1
+    nrf: 125.1
+    nr: 141.3
+    lim: 16.2
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 0.4
-      sodium: 11.3
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "carrots"
-        pct: 34
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 20
       - name: "pumpkin seeds"
-        pct: 17
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -207,8 +207,8 @@ nutrition:
     iron: 13
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 89.7
-    ultraProcessedPct: 10.3
+    minimallyProcessedPct: 89.2
+    ultraProcessedPct: 10.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -219,26 +219,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.243
-    estimatedShare: 0.134
+    load: 11.266
+    estimatedShare: 0.133
     ratios:
-      oligos: 11.243
+      oligos: 11.266
       fructose: 0.065
-      polyols: 2
+      polyols: 10.37
       lactose: 0.068
     perServing:
-      fructan_g: 2.085
+      fructan_g: 2.09
       gos_g: 0.271
       excessFructose_g: 0.01
       lactose_g: 0.068
-      sorbitol_g: 0
-      mannitol_g: 0.4
-      total_g: 2.833
+      sorbitol_g: 0.215
+      mannitol_g: 2.074
+      total_g: 4.727
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -246,6 +245,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

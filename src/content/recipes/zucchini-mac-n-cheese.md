@@ -109,26 +109,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1732
-    protein_g: 15.2
+    energyKcal: 407
+    energyKj: 1704
+    protein_g: 15.1
     fat_g: 12.4
     satFat_g: 4.9
-    carbs_g: 65.5
+    carbs_g: 62.9
     fiber_g: 8.1
-    sugar_g: 5.7
+    sugar_g: 5.6
     sodium_mg: 128
-    availableCarb_g: 57.4
+    availableCarb_g: 54.8
   glycemic:
     gi: 50
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -139,19 +139,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.8
-    nr: 32
-    lim: 7.2
+    nrf: 24.9
+    nr: 32.3
+    lim: 7.3
     penalties:
-      satFat: 5.9
+      satFat: 6
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 68
       - name: "gouda"
-        pct: 9
+        pct: 10
       - name: "plain cream cheese"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,7 +159,7 @@ nutrition:
   micronutrients:
     selenium: 117
     manganese: 110
-    niacin: 46
+    niacin: 45
     copper: 45
     zinc: 27
     phosphorus: 26
@@ -171,8 +171,8 @@ nutrition:
     iron: 14
     folate: 13
   processing:
-    minimallyProcessedPct: 77.7
-    ultraProcessedPct: 17.9
+    minimallyProcessedPct: 77.5
+    ultraProcessedPct: 18
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -183,15 +183,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.814
+    load: 4.813
     estimatedShare: 0.248
     ratios:
-      oligos: 4.814
+      oligos: 4.813
       fructose: 0.959
       polyols: 0
       lactose: 0.356
     perServing:
-      fructan_g: 0.949
+      fructan_g: 0.948
       gos_g: 0.079
       excessFructose_g: 0.144
       lactose_g: 0.356

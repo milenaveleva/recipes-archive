@@ -120,8 +120,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 564
+    energyKcal: 134
+    energyKj: 562
     protein_g: 6.3
     fat_g: 6.6
     satFat_g: 1.6
@@ -150,9 +150,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.6
-    nr: 50.6
-    lim: 13
+    nrf: 37
+    nr: 50.1
+    lim: 13.1
     penalties:
       satFat: 6.1
       freeSugar: 0
@@ -160,10 +160,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 27
-      - name: "Parmesan"
-        pct: 15
+        pct: 26
       - name: "canned sweetcorn kernels"
+        pct: 16
+      - name: "Parmesan"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -175,8 +175,8 @@ nutrition:
     copper: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 56.7
-    ultraProcessedPct: 6.6
+    minimallyProcessedPct: 55.5
+    ultraProcessedPct: 6.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -208,7 +208,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -122,7 +122,7 @@ ingredients:
     group: Roasted garlic sauce
     item: a few drops truffle oil
     grams: 1
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch white pepper
@@ -169,16 +169,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 507
-    energyKj: 2122
-    protein_g: 16.7
+    energyKcal: 500
+    energyKj: 2094
+    protein_g: 16.5
     fat_g: 29
     satFat_g: 9.4
-    carbs_g: 46.8
+    carbs_g: 46.7
     fiber_g: 6.2
-    sugar_g: 5.1
+    sugar_g: 6.1
     sodium_mg: 176
-    availableCarb_g: 40.7
+    availableCarb_g: 39.6
   glycemic:
     gi: 73
     gl: 25
@@ -200,11 +200,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.5
-    nr: 43.3
-    lim: 10.8
+    nrf: 32.8
+    nr: 43.8
+    lim: 10.9
     penalties:
-      satFat: 9.3
+      satFat: 9.4
       freeSugar: 0
       sodium: 1.5
     coverage: 1
@@ -238,9 +238,10 @@ nutrition:
     vitK: 18
     magnesium: 18
     iron: 16
+    calcium: 10
   processing:
-    minimallyProcessedPct: 84.2
-    ultraProcessedPct: 15.4
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 15.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -256,7 +257,7 @@ nutrition:
     ratios:
       oligos: 32.652
       fructose: 0.501
-      polyols: 4.878
+      polyols: 4.122
       lactose: 2.012
     perServing:
       fructan_g: 6.243
@@ -264,8 +265,8 @@ nutrition:
       excessFructose_g: 0.075
       lactose_g: 2.012
       sorbitol_g: 0.053
-      mannitol_g: 0.976
-      total_g: 9.744
+      mannitol_g: 0.824
+      total_g: 9.592
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

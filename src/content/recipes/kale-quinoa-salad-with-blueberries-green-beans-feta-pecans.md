@@ -125,23 +125,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 242
-    energyKj: 1011
-    protein_g: 8
-    fat_g: 18.2
+    energyKcal: 241
+    energyKj: 1009
+    protein_g: 7.9
+    fat_g: 18.1
     satFat_g: 5.4
-    carbs_g: 13.8
+    carbs_g: 13.3
     fiber_g: 3.4
-    sugar_g: 4.5
+    sugar_g: 4.4
     sodium_mg: 571
-    availableCarb_g: 10.4
+    availableCarb_g: 9.9
   glycemic:
     gi: 50
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: C
     points: 7
@@ -156,9 +156,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21
-    nr: 43.2
-    lim: 22.1
+    nrf: 20.9
+    nr: 43.1
+    lim: 22.2
     penalties:
       satFat: 11.2
       freeSugar: 0.6
@@ -166,9 +166,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "feta"
-        pct: 31
+        pct: 32
       - name: "pecan halves"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -193,7 +193,7 @@ nutrition:
     magnesium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 67.4
+    minimallyProcessedPct: 67.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -226,7 +226,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

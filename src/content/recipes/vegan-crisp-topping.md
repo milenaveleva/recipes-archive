@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 74
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 1/4 tsp ground cinnamon
@@ -54,21 +54,21 @@ ingredients:
     item: olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 283
     energyKj: 1184
-    protein_g: 2.2
-    fat_g: 14.6
-    satFat_g: 2.1
-    carbs_g: 37.3
+    protein_g: 2.1
+    fat_g: 14.4
+    satFat_g: 2.3
+    carbs_g: 36.8
     fiber_g: 1.5
     sugar_g: 19.9
-    sodium_mg: 3
-    availableCarb_g: 35.8
+    sodium_mg: 2
+    availableCarb_g: 35.4
   glycemic:
     gi: 69
     gl: 24
@@ -78,7 +78,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: E
-    points: 19
+    points: 21
     category: general
     version: "2023"
     coverage: 1
@@ -89,17 +89,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.4
-    nr: 13.3
-    lim: 17.7
+    nrf: -4.6
+    nr: 13.4
+    lim: 18.1
     penalties:
-      satFat: 3.6
+      satFat: 4
       freeSugar: 14
       sodium: 0
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 42
+        pct: 43
       - name: "light brown sugar"
         pct: 28
       - name: "brown rice flour"
@@ -107,8 +107,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 24
-    vitE: 15
+    manganese: 35
+    vitE: 17
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -119,31 +119,36 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.232
+    load: 0.245
     estimatedShare: 0
     ratios:
-      oligos: 0.232
+      oligos: 0.245
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.032
+      fructan_g: 0.037
       gos_g: 0.037
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.07
+      total_g: 0.074
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

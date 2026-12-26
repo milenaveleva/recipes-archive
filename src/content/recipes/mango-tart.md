@@ -77,8 +77,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1063
+    energyKcal: 265
+    energyKj: 1109
     protein_g: 4.9
     fat_g: 0.5
     satFat_g: 0.1
@@ -107,19 +107,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 98.8
-    nr: 104.2
-    lim: 5.5
+    nrf: 94.8
+    nr: 100
+    lim: 5.2
     penalties:
       satFat: 0.1
-      freeSugar: 4.9
+      freeSugar: 4.7
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "dried mulberries"
-        pct: 44
+        pct: 43
       - name: "Medjool dates"
-        pct: 41
+        pct: 42
       - name: "mango"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -144,11 +144,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.823
+    load: 12.824
     estimatedShare: 0.156
     ratios:
       oligos: 0.378
-      fructose: 12.119
+      fructose: 12.12
       polyols: 0.704
       lactose: 0
     perServing:
@@ -158,12 +158,11 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.141
       mannitol_g: 0
-      total_g: 2.034
+      total_g: 2.035
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

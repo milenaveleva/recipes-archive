@@ -63,8 +63,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 118
-    energyKj: 493
+    energyKcal: 119
+    energyKj: 497
     protein_g: 0.3
     fat_g: 0.4
     satFat_g: 0.1
@@ -93,12 +93,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -26.6
-    nr: 15.4
-    lim: 41.9
+    nrf: -26.3
+    nr: 15.2
+    lim: 41.6
     penalties:
       satFat: 0.5
-      freeSugar: 41.1
+      freeSugar: 40.7
       sodium: 0.4
     coverage: 1
     energySources:
@@ -118,26 +118,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 55.271
-    estimatedShare: 0.078
+    load: 55.689
+    estimatedShare: 0
     ratios:
       oligos: 0
       fructose: 51.99
-      polyols: 3.281
+      polyols: 3.698
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 7.799
       lactose_g: 0
-      sorbitol_g: 0.656
+      sorbitol_g: 0.74
       mannitol_g: 0
-      total_g: 8.455
+      total_g: 8.538
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

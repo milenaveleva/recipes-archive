@@ -47,8 +47,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1652
+    energyKcal: 412
+    energyKj: 1726
     protein_g: 4
     fat_g: 1.2
     satFat_g: 0.3
@@ -77,9 +77,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.7
-    nr: 37.2
-    lim: 0.6
+    nrf: 35.1
+    nr: 35.6
+    lim: 0.5
     penalties:
       satFat: 0.4
       freeSugar: 0
@@ -88,9 +88,9 @@ nutrition:
     energySources:
       - name: "ripe bananas"
         pct: 53
-      - name: "apple"
-        pct: 24
       - name: "raisins"
+        pct: 24
+      - name: "apple"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -116,29 +116,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 53.154
+    load: 54.557
     estimatedShare: 0
     ratios:
       oligos: 4.283
       fructose: 50.424
-      polyols: 2.73
+      polyols: 4.134
       lactose: 0
     perServing:
       fructan_g: 0.84
       gos_g: 0.016
       excessFructose_g: 7.564
       lactose_g: 0
-      sorbitol_g: 0.546
+      sorbitol_g: 0.827
       mannitol_g: 0
-      total_g: 8.966
+      total_g: 9.247
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

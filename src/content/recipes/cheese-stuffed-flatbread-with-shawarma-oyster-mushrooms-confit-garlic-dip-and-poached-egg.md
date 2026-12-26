@@ -212,16 +212,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1069
-    energyKj: 4471
-    protein_g: 51.2
+    energyKcal: 1050
+    energyKj: 4393
+    protein_g: 50.2
     fat_g: 51.7
     satFat_g: 18.3
     carbs_g: 103.8
     fiber_g: 15.7
     sugar_g: 17.7
     sodium_mg: 628
-    availableCarb_g: 87.5
+    availableCarb_g: 87.9
   glycemic:
     gi: 67
     gl: 56
@@ -243,17 +243,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25
-    nr: 38
-    lim: 13
+    nrf: 24.5
+    nr: 37.7
+    lim: 13.2
     penalties:
-      satFat: 8.6
-      freeSugar: 1.8
+      satFat: 8.7
+      freeSugar: 1.9
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 19
       - name: "gouda"
@@ -262,7 +262,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 181
-    niacin: 131
+    niacin: 130
     selenium: 105
     copper: 105
     phosphorus: 99
@@ -274,9 +274,9 @@ nutrition:
     magnesium: 50
     iron: 47
     vitB12: 46
-    vitE: 45
     choline: 42
     vitB6: 39
+    vitE: 38
     potassium: 30
     folate: 25
     vitA: 20
@@ -295,21 +295,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.979
+    load: 12.978
     estimatedShare: 0.048
     ratios:
-      oligos: 12.979
+      oligos: 12.978
       fructose: 4.031
-      polyols: 1.2
-      lactose: 4.186
+      polyols: 1.5
+      lactose: 5.3
     perServing:
       fructan_g: 2.692
       gos_g: 0.401
       excessFructose_g: 0.605
-      lactose_g: 4.186
+      lactose_g: 5.3
       sorbitol_g: 0.066
-      mannitol_g: 0.24
-      total_g: 8.19
+      mannitol_g: 0.3
+      total_g: 9.364
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -95,8 +95,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1235
+    energyKcal: 293
+    energyKj: 1226
     protein_g: 3.4
     fat_g: 17.5
     satFat_g: 5
@@ -126,16 +126,16 @@ nutrition:
     score: 2
     band: poor
     nrf: -0.1
-    nr: 20.3
-    lim: 20.4
+    nr: 20.4
+    lim: 20.6
     penalties:
       satFat: 8.5
-      freeSugar: 11
+      freeSugar: 11.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "dark chocolate (60–70 % cacao)"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
         pct: 21
       - name: "brown rice flour"
@@ -150,8 +150,8 @@ nutrition:
     iron: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 71.3
-    ultraProcessedPct: 28.7
+    minimallyProcessedPct: 72.1
+    ultraProcessedPct: 27.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

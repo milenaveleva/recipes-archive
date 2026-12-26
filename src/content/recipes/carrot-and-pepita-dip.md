@@ -36,10 +36,10 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp balsamic vinegar
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: balsamic vinegar
-    grams: 32
-    milliliters: 29.5736
+    grams: 43.3
+    milliliters: 40
     fdcId: 94975471
     matchConfidence: high
     cooking: baked
@@ -76,7 +76,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 92 g pumpkin seeds
@@ -107,18 +107,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 118
-    energyKj: 496
+    energyKcal: 120
+    energyKj: 503
     protein_g: 3.3
     fat_g: 9.6
-    satFat_g: 2
-    carbs_g: 6
+    satFat_g: 2.1
+    carbs_g: 6.1
     fiber_g: 2
-    sugar_g: 2.8
+    sugar_g: 3
     sodium_mg: 123
-    availableCarb_g: 4
+    availableCarb_g: 4.2
   glycemic:
-    gi: 35
+    gi: 36
     gl: 1
     giBand: low
     glBand: low
@@ -126,19 +126,19 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 64.6
-    nr: 77.6
+    nrf: 63.7
+    nr: 76.8
     lim: 13
     penalties:
       satFat: 8.5
@@ -147,9 +147,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 31
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
       - name: "garlic-infused olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,42 +158,42 @@ nutrition:
     vitA: 42
     manganese: 18
     copper: 13
+    vitE: 11
     magnesium: 11
-    vitE: 10
   processing:
-    minimallyProcessedPct: 88.9
+    minimallyProcessedPct: 89.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.932
-    estimatedShare: 0.221
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.444
+    estimatedShare: 1
     ratios:
-      oligos: 0.932
-      fructose: 0.155
-      polyols: 0.471
+      oligos: 0.937
+      fructose: 0.207
+      polyols: 2.444
       lactose: 0.001
     perServing:
-      fructan_g: 0.159
+      fructan_g: 0.16
       gos_g: 0.063
-      excessFructose_g: 0.023
+      excessFructose_g: 0.031
       lactose_g: 0.001
-      sorbitol_g: 0
-      mannitol_g: 0.094
-      total_g: 0.342
+      sorbitol_g: 0.051
+      mannitol_g: 0.489
+      total_g: 0.796
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

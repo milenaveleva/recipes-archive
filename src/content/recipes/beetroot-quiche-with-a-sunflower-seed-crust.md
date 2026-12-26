@@ -65,26 +65,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 579
-    protein_g: 6.8
+    energyKcal: 136
+    energyKj: 568
+    protein_g: 6.6
     fat_g: 10.3
     satFat_g: 2.5
-    carbs_g: 5.8
+    carbs_g: 5.5
     fiber_g: 2.9
-    sugar_g: 2.5
+    sugar_g: 2.3
     sodium_mg: 257
-    availableCarb_g: 2.9
+    availableCarb_g: 2.6
   glycemic:
-    gi: 49
+    gi: 48
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -95,21 +95,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.8
-    nr: 73
-    lim: 17.2
+    nrf: 56.5
+    nr: 74
+    lim: 17.5
     penalties:
-      satFat: 9.1
+      satFat: 9.3
       freeSugar: 0
-      sodium: 8.1
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "sunflower seeds"
-        pct: 62
+        pct: 63
       - name: "feta cheese"
-        pct: 24
+        pct: 25
       - name: "beetroot"
-        pct: 10
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -124,8 +124,8 @@ nutrition:
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 71.6
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 71.5
+    ultraProcessedPct: 3.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

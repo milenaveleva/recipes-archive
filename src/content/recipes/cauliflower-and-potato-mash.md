@@ -73,19 +73,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1586
-    protein_g: 12.4
+    energyKcal: 352
+    energyKj: 1474
+    protein_g: 11.8
     fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 85.4
-    fiber_g: 12.6
-    sugar_g: 6.5
+    carbs_g: 81.3
+    fiber_g: 11.9
+    sugar_g: 6.2
     sodium_mg: 37
-    availableCarb_g: 70.9
+    availableCarb_g: 67.6
   glycemic:
     gi: 74
-    gl: 52
+    gl: 50
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -104,13 +104,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81
-    nr: 81.7
+    nrf: 86.1
+    nr: 86.8
     lim: 0.7
     penalties:
       satFat: 0.3
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -149,18 +149,18 @@ nutrition:
     load: 18.663
     estimatedShare: 0.001
     ratios:
-      oligos: 12.131
+      oligos: 12.14
       fructose: 1.146
       polyols: 18.663
       lactose: 0
     perServing:
-      fructan_g: 2.34
+      fructan_g: 2.342
       gos_g: 0.086
       excessFructose_g: 0.172
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 3.733
-      total_g: 6.333
+      total_g: 6.335
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -176,7 +176,6 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

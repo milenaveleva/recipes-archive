@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 1 red onion
@@ -127,18 +127,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 626
-    energyKj: 2620
-    protein_g: 17.8
+    energyKcal: 628
+    energyKj: 2627
+    protein_g: 17.9
     fat_g: 31.9
     satFat_g: 5.9
-    carbs_g: 74.3
-    fiber_g: 10.8
-    sugar_g: 8.7
-    sodium_mg: 438
-    availableCarb_g: 63.1
+    carbs_g: 72.6
+    fiber_g: 10.7
+    sugar_g: 9.1
+    sodium_mg: 437
+    availableCarb_g: 61.6
   glycemic:
-    gi: 47
+    gi: 46
     gl: 29
     giBand: low
     glBand: high
@@ -157,8 +157,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 51.2
+    nrf: 44.6
+    nr: 52.3
     lim: 7.8
     penalties:
       satFat: 4.7
@@ -167,7 +167,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 14
       - name: "basil pesto"
@@ -177,10 +177,10 @@ nutrition:
   micronutrients:
     manganese: 149
     selenium: 118
-    vitC: 85
+    vitC: 88
     copper: 77
-    niacin: 55
-    vitE: 53
+    vitE: 56
+    niacin: 56
     vitK: 41
     magnesium: 35
     zinc: 33
@@ -191,12 +191,12 @@ nutrition:
     vitB6: 27
     pantothenicAcid: 24
     folate: 22
-    vitA: 16
+    vitA: 19
     potassium: 15
     calcium: 14
     vitB12: 13
   processing:
-    minimallyProcessedPct: 73.6
+    minimallyProcessedPct: 73.7
     ultraProcessedPct: 9
     band: minimally-processed
     containsUltraProcessed: true
@@ -207,10 +207,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.668
+    load: 6.669
     estimatedShare: 0.201
     ratios:
-      oligos: 6.668
+      oligos: 6.669
       fructose: 3.032
       polyols: 0.067
       lactose: 1.849
@@ -228,9 +228,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

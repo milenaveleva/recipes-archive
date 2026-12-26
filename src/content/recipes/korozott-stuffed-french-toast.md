@@ -131,12 +131,12 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 787
-    energyKj: 3293
-    protein_g: 34.5
+    energyKcal: 775
+    energyKj: 3241
+    protein_g: 33.8
     fat_g: 51.6
     satFat_g: 13.2
-    carbs_g: 47.4
+    carbs_g: 47.3
     fiber_g: 7
     sugar_g: 10.6
     sodium_mg: 529
@@ -162,33 +162,33 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.1
-    nr: 38.1
-    lim: 12
+    nrf: 24
+    nr: 36.2
+    lim: 12.2
     penalties:
-      satFat: 8.4
+      satFat: 8.5
       freeSugar: 0.8
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "slices whole-grain sourdough bread"
-        pct: 26
+        pct: 25
       - name: "sunflower oil"
-        pct: 23
+        pct: 24
       - name: "quark"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 94
     manganese: 87
     selenium: 81
+    vitE: 76
     niacin: 60
     riboflavin: 39
     choline: 39
     copper: 36
     thiamin: 32
-    pantothenicAcid: 32
+    pantothenicAcid: 31
     phosphorus: 29
     vitK: 27
     zinc: 25
@@ -201,7 +201,7 @@ nutrition:
     vitA: 19
     potassium: 14
   processing:
-    minimallyProcessedPct: 71.6
+    minimallyProcessedPct: 72.4
     ultraProcessedPct: 1.4
     band: minimally-processed
     containsUltraProcessed: true

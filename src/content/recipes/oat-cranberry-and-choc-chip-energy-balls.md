@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 80
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 90 g dried cranberries
@@ -41,10 +41,10 @@ ingredients:
     cooking: raw
   - raw: 3 tbsp maple syrup
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: maple syrup
-    grams: 60
-    milliliters: 44.3604
+    grams: 81.2
+    milliliters: 60
     fdcId: 169661
     matchConfidence: high
     cooking: raw
@@ -66,26 +66,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 111
-    energyKj: 466
+    energyKcal: 114
+    energyKj: 478
     protein_g: 2.5
-    fat_g: 4.3
+    fat_g: 4.2
     satFat_g: 1.2
-    carbs_g: 17.4
-    fiber_g: 1.7
-    sugar_g: 8.7
+    carbs_g: 18.4
+    fiber_g: 3
+    sugar_g: 8
     sodium_mg: 2
-    availableCarb_g: 14.9
+    availableCarb_g: 14.5
   glycemic:
     gi: 52
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 72
   nutriScore:
-    grade: D
-    points: 13
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -96,28 +96,28 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.1
-    nr: 27.3
-    lim: 13.2
+    nrf: 15.5
+    nr: 30.3
+    lim: 14.8
     penalties:
-      satFat: 5.5
-      freeSugar: 7.7
+      satFat: 5.3
+      freeSugar: 9.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "peanut butter"
         pct: 29
       - name: "rolled oats"
-        pct: 23
+        pct: 22
       - name: "dried cranberries"
-        pct: 21
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 16
+    manganese: 26
   processing:
-    minimallyProcessedPct: 88.6
-    ultraProcessedPct: 11.4
+    minimallyProcessedPct: 88.9
+    ultraProcessedPct: 11.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -127,31 +127,37 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.282
-    estimatedShare: 0.473
+    load: 0.292
+    estimatedShare: 0.457
     ratios:
-      oligos: 0.282
+      oligos: 0.292
       fructose: 0.001
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.058
+      fructan_g: 0.062
       gos_g: 0.026
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.085
+      total_g: 0.088
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

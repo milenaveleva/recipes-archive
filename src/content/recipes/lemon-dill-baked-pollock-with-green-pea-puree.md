@@ -42,7 +42,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: plant-based cooking cream, to taste
@@ -108,14 +108,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 332
-    energyKj: 1391
-    protein_g: 25.2
+    energyKcal: 318
+    energyKj: 1332
+    protein_g: 24.2
     fat_g: 18.3
-    satFat_g: 2.6
+    satFat_g: 2.8
     carbs_g: 17.2
     fiber_g: 6.1
-    sugar_g: 6.7
+    sugar_g: 6.5
     sodium_mg: 515
     availableCarb_g: 11.2
   glycemic:
@@ -132,28 +132,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 7
     band: moderate
-    nrf: 53.4
-    nr: 64.2
-    lim: 10.8
+    nrf: 55.3
+    nr: 67
+    lim: 11.6
     penalties:
-      satFat: 3.9
+      satFat: 4.4
       freeSugar: 0.2
-      sodium: 6.7
+      sodium: 7
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 36
+        pct: 38
       - name: "pollock fillets"
-        pct: 25
-      - name: "green peas"
         pct: 24
+      - name: "green peas"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -161,10 +161,10 @@ nutrition:
     vitC: 57
     selenium: 48
     vitK: 46
-    niacin: 46
+    niacin: 45
     phosphorus: 45
     copper: 31
-    vitE: 28
+    vitE: 30
     thiamin: 27
     manganese: 26
     riboflavin: 20
@@ -172,12 +172,12 @@ nutrition:
     vitB6: 19
     zinc: 17
     magnesium: 16
-    iron: 14
+    iron: 13
     potassium: 13
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 88.6
-    ultraProcessedPct: 11.4
+    minimallyProcessedPct: 88
+    ultraProcessedPct: 12
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,7 +206,6 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -20,7 +20,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp apple cider vinegar
@@ -52,11 +52,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 518
+    energyKcal: 125
+    energyKj: 522
     protein_g: 0
     fat_g: 13.6
-    satFat_g: 1.9
+    satFat_g: 2.1
     carbs_g: 0.6
     fiber_g: 0
     sugar_g: 0.6
@@ -71,7 +71,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -82,21 +82,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2.6
-    nr: 11.5
-    lim: 8.9
+    nrf: 3
+    nr: 12.8
+    lim: 9.8
     penalties:
-      satFat: 7.6
+      satFat: 8.4
       freeSugar: 0.8
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 96
+        pct: 97
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 13
+    vitE: 15
   processing:
     minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
@@ -108,7 +108,7 @@ nutrition:
     band: low
     lowFodmap: true
     load: 0.1
-    estimatedShare: 0.001
+    estimatedShare: 0.002
     ratios:
       oligos: 0
       fructose: 0.1
@@ -127,7 +127,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -36,8 +36,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 26
-    energyKj: 108
+    energyKcal: 27
+    energyKj: 113
     protein_g: 0.6
     fat_g: 0.2
     satFat_g: 0
@@ -66,12 +66,12 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.8
-    nr: 74.8
-    lim: 11
+    nrf: 61.3
+    nr: 71.9
+    lim: 10.6
     penalties:
       satFat: 0.2
-      freeSugar: 10.8
+      freeSugar: 10.3
       sodium: 0
     coverage: 1
     energySources:

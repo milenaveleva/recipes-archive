@@ -65,23 +65,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 699
-    protein_g: 6.2
+    energyKcal: 162
+    energyKj: 680
+    protein_g: 5.9
     fat_g: 8.4
     satFat_g: 4.5
-    carbs_g: 16.8
+    carbs_g: 16.2
     fiber_g: 0.8
     sugar_g: 1
     sodium_mg: 276
-    availableCarb_g: 16
+    availableCarb_g: 15.3
   glycemic:
-    gi: 55
-    gl: 9
+    gi: 54
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 16
+    measuredGiPct: 17
   nutriScore:
     grade: C
     points: 7
@@ -97,16 +97,16 @@ nutrition:
     score: 4
     band: low
     nrf: 15.1
-    nr: 35.9
-    lim: 20.9
+    nr: 36.6
+    lim: 21.5
     penalties:
-      satFat: 13.4
+      satFat: 13.8
       freeSugar: 0.3
-      sodium: 7.2
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 46
+        pct: 47
       - name: "rice paper sheets"
         pct: 32
       - name: "extra virgin olive oil"
@@ -119,7 +119,7 @@ nutrition:
     vitA: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 12.8
+    minimallyProcessedPct: 13.1
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -149,7 +149,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

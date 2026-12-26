@@ -181,7 +181,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 182.3
     milliliters: 199.6218
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: black pepper, to taste
@@ -204,26 +204,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 990
+    energyKcal: 238
+    energyKj: 995
     protein_g: 2.9
     fat_g: 14.7
-    satFat_g: 1.9
-    carbs_g: 24.8
-    fiber_g: 1.8
-    sugar_g: 5.4
+    satFat_g: 2
+    carbs_g: 24.7
+    fiber_g: 2.4
+    sugar_g: 4.7
     sodium_mg: 106
-    availableCarb_g: 23
+    availableCarb_g: 22.3
   glycemic:
     gi: 66
     gl: 15
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 4
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -234,17 +234,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.7
-    nr: 21.1
-    lim: 8.4
+    nrf: 13.6
+    nr: 22.2
+    lim: 8.6
     penalties:
-      satFat: 4
-      freeSugar: 2.4
-      sodium: 2
+      satFat: 4.3
+      freeSugar: 2.3
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 28
+        pct: 29
       - name: "fine yellow cornmeal"
         pct: 15
       - name: "wild rice"
@@ -253,7 +253,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 21
-    vitE: 16
+    vitE: 17
     vitK: 15
     phosphorus: 11
   processing:

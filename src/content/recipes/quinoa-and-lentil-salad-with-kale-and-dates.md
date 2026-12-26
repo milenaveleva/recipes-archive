@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 639
-    energyKj: 2674
+    energyKcal: 635
+    energyKj: 2659
     protein_g: 19.6
     fat_g: 29.4
     satFat_g: 3.5
-    carbs_g: 80.1
-    fiber_g: 11.8
+    carbs_g: 79.1
+    fiber_g: 11.9
     sugar_g: 14.7
     sodium_mg: 195
-    availableCarb_g: 68.3
+    availableCarb_g: 67.2
   glycemic:
     gi: 48
     gl: 32
@@ -153,17 +153,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 45.6
-    lim: 4.8
+    nrf: 41
+    nr: 45.9
+    lim: 4.9
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0.8
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 19
       - name: "walnuts"
@@ -185,7 +185,7 @@ nutrition:
     niacin: 36
     zinc: 34
     iron: 29
-    pantothenicAcid: 21
+    pantothenicAcid: 24
     potassium: 20
     choline: 15
     selenium: 15

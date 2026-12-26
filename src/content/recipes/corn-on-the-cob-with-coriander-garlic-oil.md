@@ -53,7 +53,7 @@ ingredients:
     item: lemon zest
     grams: 4
     milliliters: 9.85784
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: fried
   - raw: 4 ears sweet corn
@@ -99,19 +99,19 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1137
-    protein_g: 5
-    fat_g: 17.9
+    energyKcal: 274
+    energyKj: 1146
+    protein_g: 4.5
+    fat_g: 17.7
     satFat_g: 2.4
-    carbs_g: 28.1
-    fiber_g: 3.1
-    sugar_g: 9.3
+    carbs_g: 25.6
+    fiber_g: 3
+    sugar_g: 8.4
     sodium_mg: 21
-    availableCarb_g: 25
+    availableCarb_g: 22.6
   glycemic:
     gi: 53
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -123,18 +123,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 28.3
-    nr: 33.3
-    lim: 5
+    nrf: 25
+    nr: 29.9
+    lim: 4.9
     penalties:
-      satFat: 4.5
+      satFat: 4.4
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
@@ -148,14 +148,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 33
-    niacin: 20
+    vitE: 25
+    niacin: 19
     thiamin: 17
     pantothenicAcid: 15
     magnesium: 12
     manganese: 12
+    vitC: 11
     folate: 11
-    vitC: 10
     vitB6: 10
     phosphorus: 10
   processing:
@@ -168,21 +168,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.572
+    load: 3.573
     estimatedShare: 0.059
     ratios:
-      oligos: 3.572
-      fructose: 0.154
+      oligos: 3.573
+      fructose: 0.16
       polyols: 3.293
       lactose: 0
     perServing:
-      fructan_g: 0.659
+      fructan_g: 0.66
       gos_g: 0.055
-      excessFructose_g: 0.023
+      excessFructose_g: 0.024
       lactose_g: 0
       sorbitol_g: 0.659
       mannitol_g: 0
-      total_g: 1.396
+      total_g: 1.397
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -190,7 +190,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

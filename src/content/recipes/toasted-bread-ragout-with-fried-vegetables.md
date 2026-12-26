@@ -115,9 +115,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 648
-    energyKj: 2709
-    protein_g: 24.7
+    energyKcal: 623
+    energyKj: 2605
+    protein_g: 24.5
     fat_g: 20.8
     satFat_g: 3.3
     carbs_g: 92.9
@@ -146,13 +146,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.4
-    nr: 76.4
-    lim: 10
+    nrf: 68.3
+    nr: 78.6
+    lim: 10.4
     penalties:
-      satFat: 2.5
-      freeSugar: 1.7
-      sodium: 5.7
+      satFat: 2.6
+      freeSugar: 1.8
+      sodium: 6
     coverage: 1
     energySources:
       - name: "stale whole-wheat sourdough bread"
@@ -160,7 +160,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 19
       - name: "mixed vegetables"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,7 +171,7 @@ nutrition:
     selenium: 73
     copper: 64
     thiamin: 62
-    vitE: 59
+    vitE: 54
     vitB6: 43
     magnesium: 39
     phosphorus: 36
@@ -185,8 +185,8 @@ nutrition:
     potassium: 27
     choline: 12
   processing:
-    minimallyProcessedPct: 36.4
-    ultraProcessedPct: 5.2
+    minimallyProcessedPct: 37.1
+    ultraProcessedPct: 5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,33 +196,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.717
+    load: 16.74
     estimatedShare: 0.062
     ratios:
-      oligos: 16.717
+      oligos: 16.74
       fructose: 0.353
-      polyols: 2
+      polyols: 10.37
       lactose: 0.15
     perServing:
-      fructan_g: 2.982
+      fructan_g: 2.987
       gos_g: 0.59
       excessFructose_g: 0.053
       lactose_g: 0.15
-      sorbitol_g: 0.004
-      mannitol_g: 0.4
-      total_g: 4.18
+      sorbitol_g: 0.219
+      mannitol_g: 2.074
+      total_g: 6.073
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

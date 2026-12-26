@@ -68,7 +68,7 @@ ingredients:
     unit: tbsp
     item: olive oil
     grams: 100.4
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -113,11 +113,11 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2051
+    energyKcal: 495
+    energyKj: 2069
     protein_g: 7.7
     fat_g: 39.5
-    satFat_g: 4.9
+    satFat_g: 5.3
     carbs_g: 31.6
     fiber_g: 8.9
     sugar_g: 13.8
@@ -144,42 +144,42 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.5
-    nr: 33
-    lim: 5.4
+    nrf: 27.6
+    nr: 33.5
+    lim: 5.8
     penalties:
-      satFat: 5
+      satFat: 5.3
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 45
+        pct: 46
       - name: "hazelnuts"
         pct: 26
       - name: "oat milk"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 87
-    copper: 65
-    vitE: 51
+    copper: 66
+    vitE: 55
     vitK: 47
     vitB6: 24
     thiamin: 22
     niacin: 20
     magnesium: 18
     pantothenicAcid: 17
+    potassium: 17
     folate: 16
-    potassium: 16
+    vitC: 13
     phosphorus: 13
-    vitC: 12
     riboflavin: 11
-    iron: 11
+    iron: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -193,21 +193,20 @@ nutrition:
     ratios:
       oligos: 8.307
       fructose: 0.067
-      polyols: 1.1
-      lactose: 0.228
+      polyols: 0
+      lactose: 0.35
     perServing:
       fructan_g: 1.63
       gos_g: 0.118
       excessFructose_g: 0.01
-      lactose_g: 0.228
-      sorbitol_g: 0.22
+      lactose_g: 0.35
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.206
+      total_g: 2.108
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

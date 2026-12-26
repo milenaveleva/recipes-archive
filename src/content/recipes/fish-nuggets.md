@@ -73,6 +73,7 @@ ingredients:
     milliliters: 29.5736
     fdcId: 171017
     matchConfidence: high
+    eatenFraction: 0.807
     cooking: fried
   - raw: black pepper, to taste
     group: Pantry staples
@@ -84,11 +85,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1701
-    protein_g: 32.5
-    fat_g: 25
-    satFat_g: 5.4
+    energyKcal: 370
+    energyKj: 1549
+    protein_g: 31
+    fat_g: 22.4
+    satFat_g: 5.1
     carbs_g: 12.3
     fiber_g: 2.2
     sugar_g: 1.6
@@ -115,32 +116,32 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34
-    nr: 44.8
-    lim: 10.7
+    nrf: 33
+    nr: 44.4
+    lim: 11.4
     penalties:
-      satFat: 6.6
-      freeSugar: 0.4
-      sodium: 3.7
+      satFat: 6.9
+      freeSugar: 0.5
+      sodium: 4
     coverage: 1
     energySources:
       - name: "fish fillet"
-        pct: 39
+        pct: 40
       - name: "cold-pressed sunflower oil"
-        pct: 29
+        pct: 26
       - name: "grated cheese"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 198
-    niacin: 104
+    niacin: 102
     selenium: 93
     vitD: 62
-    vitE: 46
     vitB6: 45
     vitK: 42
     phosphorus: 36
+    vitE: 31
     manganese: 26
     pantothenicAcid: 25
     choline: 23
@@ -153,8 +154,8 @@ nutrition:
     potassium: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 70.3
-    ultraProcessedPct: 29.1
+    minimallyProcessedPct: 68.2
+    ultraProcessedPct: 31.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

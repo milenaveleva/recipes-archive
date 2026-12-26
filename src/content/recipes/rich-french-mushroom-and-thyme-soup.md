@@ -89,7 +89,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -155,10 +155,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 328
-    energyKj: 1372
-    protein_g: 10.1
-    fat_g: 13.3
+    energyKcal: 323
+    energyKj: 1352
+    protein_g: 9.9
+    fat_g: 12.7
     satFat_g: 1.8
     carbs_g: 44.6
     fiber_g: 4.8
@@ -186,21 +186,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.7
-    nr: 39.5
-    lim: 15.7
+    nrf: 22.5
+    nr: 38.3
+    lim: 15.9
     penalties:
-      satFat: 2.8
-      freeSugar: 0.4
-      sodium: 12.5
+      satFat: 2.7
+      freeSugar: 0.5
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 33
       - name: "cremini mushrooms"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -213,17 +213,17 @@ nutrition:
     pantothenicAcid: 39
     folate: 30
     phosphorus: 23
-    vitE: 22
     vitB6: 22
     zinc: 22
     potassium: 19
+    vitE: 17
     manganese: 15
     magnesium: 14
     vitC: 13
     iron: 12
   processing:
-    minimallyProcessedPct: 50.9
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 51.6
+    ultraProcessedPct: 3.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -238,7 +238,7 @@ nutrition:
     ratios:
       oligos: 15.459
       fructose: 0.53
-      polyols: 10.496
+      polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 2.997
@@ -246,8 +246,8 @@ nutrition:
       excessFructose_g: 0.08
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
-      total_g: 5.477
+      mannitol_g: 2.242
+      total_g: 5.62
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -255,11 +255,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

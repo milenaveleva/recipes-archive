@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -141,16 +141,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 467
-    energyKj: 1953
-    protein_g: 20.5
-    fat_g: 26.9
+    energyKcal: 466
+    energyKj: 1950
+    protein_g: 20.3
+    fat_g: 27
     satFat_g: 4.7
     carbs_g: 41
-    fiber_g: 11.2
+    fiber_g: 11.1
     sugar_g: 4.9
-    sodium_mg: 178
-    availableCarb_g: 29.9
+    sodium_mg: 177
+    availableCarb_g: 30
   glycemic:
     gi: 30
     gl: 8
@@ -165,16 +165,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 45.1
-    nr: 51.8
-    lim: 6.7
+    nrf: 46.8
+    nr: 53.6
+    lim: 6.8
     penalties:
       satFat: 5
       freeSugar: 0.1
@@ -182,24 +182,24 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 33
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 26
-      - name: "eggs"
-        pct: 15
+      - name: "tahini"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 111
     copper: 68
     manganese: 55
-    selenium: 40
+    selenium: 45
     folate: 37
+    vitC: 34
     iron: 32
-    vitC: 31
+    vitE: 30
     thiamin: 30
     niacin: 29
-    vitE: 28
     riboflavin: 28
     choline: 28
     phosphorus: 28
@@ -207,10 +207,10 @@ nutrition:
     magnesium: 23
     pantothenicAcid: 21
     potassium: 19
+    vitA: 17
     vitB6: 17
     vitB12: 16
     calcium: 15
-    vitA: 14
   processing:
     minimallyProcessedPct: 95.4
     ultraProcessedPct: 0
@@ -221,10 +221,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.963
+    load: 8.966
     estimatedShare: 0.049
     ratios:
-      oligos: 8.963
+      oligos: 8.966
       fructose: 1.127
       polyols: 0
       lactose: 0
@@ -240,7 +240,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -36,28 +36,28 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
+    grams: 36.5
+    milliliters: 40
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp mustard seeds
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: mustard seeds
-    grams: 8
-    milliliters: 14.7868
+    grams: 8.5
+    milliliters: 20
     fdcId: 170929
     matchConfidence: medium
     cooking: fried
@@ -130,12 +130,12 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 830
-    protein_g: 3.8
-    fat_g: 10.3
-    satFat_g: 1.5
-    carbs_g: 26.4
+    energyKcal: 232
+    energyKj: 969
+    protein_g: 3.9
+    fat_g: 13.4
+    satFat_g: 2
+    carbs_g: 26.5
     fiber_g: 5.2
     sugar_g: 11.9
     sodium_mg: 559
@@ -161,44 +161,44 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 149.2
-    nr: 165.5
-    lim: 16.3
+    nrf: 128.8
+    nr: 143.9
+    lim: 15.1
     penalties:
-      satFat: 3.7
+      satFat: 4.4
       freeSugar: 0.3
-      sodium: 12.2
+      sodium: 10.5
     coverage: 1
     energySources:
-      - name: "carrots"
-        pct: 28
+      - name: "garlic-infused olive oil"
+        pct: 24
+      - name: "extra virgin olive oil"
+        pct: 23
       - name: "pumpkin"
         pct: 22
-      - name: "extra virgin olive oil"
-        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 195
     copper: 36
-    vitE: 30
+    vitE: 34
     manganese: 27
+    vitK: 23
     potassium: 23
     vitC: 22
-    vitK: 22
     riboflavin: 22
-    niacin: 19
+    niacin: 20
     pantothenicAcid: 18
     vitB6: 18
     thiamin: 17
-    iron: 15
+    iron: 14
     folate: 11
     magnesium: 11
     phosphorus: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 96.1
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 96.4
+    ultraProcessedPct: 3.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -208,27 +208,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.965
-    estimatedShare: 0.833
+    load: 13.545
+    estimatedShare: 1
     ratios:
-      oligos: 2.789
-      fructose: 0.019
-      polyols: 7.965
+      oligos: 2.807
+      fructose: 2.241
+      polyols: 13.545
       lactose: 0
     perServing:
-      fructan_g: 0.512
-      gos_g: 0.046
-      excessFructose_g: 0.003
+      fructan_g: 0.515
+      gos_g: 0.047
+      excessFructose_g: 0.336
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 1.593
-      total_g: 2.154
+      sorbitol_g: 0.144
+      mannitol_g: 2.709
+      total_g: 3.75
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

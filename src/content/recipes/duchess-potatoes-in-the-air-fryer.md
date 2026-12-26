@@ -91,13 +91,13 @@ ingredients:
     item: olive oil spray
     note: a light coating
     grams: 3
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 942
+    energyKcal: 223
+    energyKj: 934
     protein_g: 5.1
     fat_g: 8.5
     satFat_g: 2.1
@@ -127,11 +127,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.2
-    nr: 29.5
+    nrf: 23.4
+    nr: 29.7
     lim: 6.3
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0
       sodium: 1.6
     coverage: 1
@@ -151,8 +151,8 @@ nutrition:
     choline: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 29
-    ultraProcessedPct: 42.8
+    minimallyProcessedPct: 29.1
+    ultraProcessedPct: 42.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -181,10 +181,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

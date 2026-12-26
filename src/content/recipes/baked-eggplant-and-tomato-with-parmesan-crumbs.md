@@ -65,7 +65,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 125 g mozzarella cheese
@@ -87,11 +87,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1188
-    protein_g: 13.5
+    energyKcal: 280
+    energyKj: 1173
+    protein_g: 13
     fat_g: 20
-    satFat_g: 8.3
+    satFat_g: 8.4
     carbs_g: 14.5
     fiber_g: 4.9
     sugar_g: 6.7
@@ -117,11 +117,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.9
-    nr: 51.8
-    lim: 19.9
+    nrf: 32
+    nr: 52.5
+    lim: 20.4
     penalties:
-      satFat: 14.6
+      satFat: 15
       freeSugar: 0.3
       sodium: 5.1
     coverage: 1
@@ -129,7 +129,7 @@ nutrition:
       - name: "mozzarella cheese"
         pct: 38
       - name: "olive oil"
-        pct: 28
+        pct: 29
       - name: "grated parmesan cheese"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -137,15 +137,15 @@ nutrition:
   micronutrients:
     manganese: 27
     vitK: 26
-    niacin: 25
+    niacin: 24
     riboflavin: 21
     calcium: 21
     vitA: 20
     copper: 20
     phosphorus: 19
+    vitE: 18
     vitB12: 18
     vitC: 17
-    vitE: 17
     zinc: 17
     vitB6: 13
     selenium: 13
@@ -155,39 +155,39 @@ nutrition:
     potassium: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 43.5
-    ultraProcessedPct: 9.1
+    minimallyProcessedPct: 44
+    ultraProcessedPct: 8.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.35
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.8
     estimatedShare: 0
     ratios:
       oligos: 0.18
       fructose: 0.8
-      polyols: 0.55
-      lactose: 0.158
+      polyols: 0
+      lactose: 0.208
     perServing:
       fructan_g: 0.032
       gos_g: 0.019
       excessFructose_g: 0.12
-      lactose_g: 0.158
-      sorbitol_g: 0.11
+      lactose_g: 0.208
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.439
+      total_g: 0.379
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

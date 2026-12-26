@@ -58,7 +58,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 bunch radishes
@@ -175,16 +175,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 886
-    energyKj: 3709
+    energyKcal: 891
+    energyKj: 3728
     protein_g: 31.6
-    fat_g: 43.8
+    fat_g: 43.9
     satFat_g: 11.9
-    carbs_g: 101.9
-    fiber_g: 21.2
-    sugar_g: 28.5
-    sodium_mg: 1213
-    availableCarb_g: 80.6
+    carbs_g: 102.8
+    fiber_g: 20.9
+    sugar_g: 29.5
+    sodium_mg: 1211
+    availableCarb_g: 81.9
   glycemic:
     gi: 45
     gl: 35
@@ -204,15 +204,15 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.5
-    nr: 60.7
+    nrf: 49
+    nr: 62.2
     lim: 13.2
     penalties:
       satFat: 6.7
       freeSugar: 0.6
-      sodium: 6
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -220,34 +220,34 @@ nutrition:
       - name: "whole-wheat pitas"
         pct: 19
       - name: "chickpeas"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 314
     manganese: 165
     folate: 115
-    vitA: 93
+    vitA: 99
+    vitC: 95
     copper: 90
-    vitC: 88
     selenium: 70
     riboflavin: 63
     niacin: 62
     thiamin: 60
+    vitE: 59
     vitB6: 58
-    vitE: 55
     pantothenicAcid: 55
-    iron: 53
+    iron: 51
     phosphorus: 46
     zinc: 46
     magnesium: 39
-    potassium: 38
+    potassium: 39
     vitB12: 35
     calcium: 34
     choline: 19
   processing:
-    minimallyProcessedPct: 65.6
-    ultraProcessedPct: 19.1
+    minimallyProcessedPct: 65.5
+    ultraProcessedPct: 19.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -257,26 +257,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.908
+    load: 14.914
     estimatedShare: 0.002
     ratios:
-      oligos: 14.908
+      oligos: 14.914
       fructose: 14.074
-      polyols: 1.05
+      polyols: 0.22
       lactose: 0.023
     perServing:
-      fructan_g: 2.66
+      fructan_g: 2.661
       gos_g: 0.66
       excessFructose_g: 2.111
       lactose_g: 0.023
-      sorbitol_g: 0.089
-      mannitol_g: 0.21
-      total_g: 5.752
+      sorbitol_g: 0.044
+      mannitol_g: 0.011
+      total_g: 5.51
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

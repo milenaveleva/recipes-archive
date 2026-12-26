@@ -141,15 +141,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2018
-    protein_g: 10.5
+    energyKcal: 494
+    energyKj: 2066
+    protein_g: 10.4
     fat_g: 13.5
     satFat_g: 9.5
     carbs_g: 89.8
     fiber_g: 14.6
     sugar_g: 22.3
-    sodium_mg: 79
+    sodium_mg: 82
     availableCarb_g: 75.2
   glycemic:
     gi: 62
@@ -172,45 +172,45 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.1
-    nr: 90.4
-    lim: 11.4
+    nrf: 79.9
+    nr: 91.1
+    lim: 11.1
     penalties:
-      satFat: 9.8
+      satFat: 9.6
       freeSugar: 0.8
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 36
+        pct: 34
       - name: "kabocha squash"
-        pct: 24
+        pct: 26
       - name: "reduced-fat coconut milk"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 105
-    vitA: 100
+    vitC: 111
+    vitA: 102
     vitB6: 52
-    vitE: 51
-    copper: 50
-    manganese: 47
-    potassium: 41
+    copper: 51
+    vitE: 50
+    manganese: 49
+    potassium: 45
     niacin: 33
-    magnesium: 31
-    iron: 26
+    magnesium: 32
+    iron: 27
     thiamin: 20
+    pantothenicAcid: 20
     vitK: 19
-    phosphorus: 18
-    pantothenicAcid: 16
-    folate: 13
-    zinc: 12
+    phosphorus: 19
+    folate: 15
+    zinc: 13
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 80.7
-    ultraProcessedPct: 19.3
-    band: moderately-processed
+    minimallyProcessedPct: 79.8
+    ultraProcessedPct: 20.2
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
@@ -219,21 +219,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.651
-    estimatedShare: 0.025
+    load: 17.734
+    estimatedShare: 1
     ratios:
-      oligos: 15.651
-      fructose: 0.895
-      polyols: 14.317
+      oligos: 15.661
+      fructose: 0.881
+      polyols: 17.734
       lactose: 0
     perServing:
-      fructan_g: 2.988
+      fructan_g: 2.99
       gos_g: 0.175
-      excessFructose_g: 0.134
+      excessFructose_g: 0.132
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 2.863
-      total_g: 6.161
+      sorbitol_g: 0.088
+      mannitol_g: 3.547
+      total_g: 6.932
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:

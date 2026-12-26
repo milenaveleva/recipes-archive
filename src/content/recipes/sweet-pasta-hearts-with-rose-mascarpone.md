@@ -89,7 +89,7 @@ ingredients:
     unit: g
     item: lemon zest
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 10 g edible flowers
@@ -110,19 +110,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 611
-    energyKj: 2556
+    energyKcal: 591
+    energyKj: 2473
     protein_g: 18.4
     fat_g: 31.9
     satFat_g: 18
-    carbs_g: 63.4
-    fiber_g: 7.4
-    sugar_g: 17.9
+    carbs_g: 61.4
+    fiber_g: 7.5
+    sugar_g: 17.8
     sodium_mg: 80
-    availableCarb_g: 56
+    availableCarb_g: 54
   glycemic:
     gi: 69
-    gl: 38
+    gl: 36
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -140,19 +140,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.8
-    nr: 29.9
-    lim: 20.1
+    nrf: 10.2
+    nr: 31
+    lim: 20.7
     penalties:
-      satFat: 14.7
-      freeSugar: 4.8
+      satFat: 15.2
+      freeSugar: 4.9
       sodium: 0.6
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 38
       - name: "mascarpone"
-        pct: 38
+        pct: 39
+      - name: "whole-wheat flour"
+        pct: 36
       - name: "eggs"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,7 +176,7 @@ nutrition:
     vitB6: 14
     calcium: 10
   processing:
-    minimallyProcessedPct: 62.3
+    minimallyProcessedPct: 60.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -185,17 +185,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.974
+    load: 5.963
     estimatedShare: 0
     ratios:
-      oligos: 3.342
-      fructose: 5.974
+      oligos: 3.35
+      fructose: 5.963
       polyols: 0
       lactose: 1.869
     perServing:
-      fructan_g: 0.735
+      fructan_g: 0.736
       gos_g: 0.23
-      excessFructose_g: 0.896
+      excessFructose_g: 0.894
       lactose_g: 1.869
       sorbitol_g: 0
       mannitol_g: 0
@@ -206,7 +206,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

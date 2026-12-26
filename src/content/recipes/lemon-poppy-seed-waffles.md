@@ -57,7 +57,7 @@ ingredients:
     item: finely grated lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -91,15 +91,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 389
-    energyKj: 1627
+    energyKj: 1630
     protein_g: 6.4
     fat_g: 18.9
     satFat_g: 3
     carbs_g: 49.8
     fiber_g: 2.4
-    sugar_g: 7.1
+    sugar_g: 7
     sodium_mg: 290
-    availableCarb_g: 47.4
+    availableCarb_g: 47.3
   glycemic:
     gi: 75
     gl: 35
@@ -120,8 +120,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.3
-    nr: 26.8
+    nrf: 17.2
+    nr: 26.7
     lim: 9.5
     penalties:
       satFat: 3.9
@@ -141,7 +141,7 @@ nutrition:
     manganese: 93
     phosphorus: 43
     vitE: 28
-    niacin: 25
+    niacin: 24
     vitB6: 21
     calcium: 21
     copper: 19
@@ -160,21 +160,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.322
-    estimatedShare: 0.232
+    load: 0.32
+    estimatedShare: 0.233
     ratios:
-      oligos: 0.322
-      fructose: 0.013
+      oligos: 0.32
+      fructose: 0.006
       polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.037
       gos_g: 0.059
-      excessFructose_g: 0.002
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.099
+      total_g: 0.097
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

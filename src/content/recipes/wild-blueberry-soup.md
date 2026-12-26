@@ -52,7 +52,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -108,14 +108,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 948
+    energyKcal: 216
+    energyKj: 904
     protein_g: 0.2
     fat_g: 0.4
     satFat_g: 0.1
     carbs_g: 57.9
     fiber_g: 9.7
-    sugar_g: 40.9
+    sugar_g: 40.8
     sodium_mg: 8
     availableCarb_g: 48.2
   glycemic:
@@ -138,19 +138,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.3
-    nr: 28.5
-    lim: 23.3
+    nrf: 5.5
+    nr: 29.9
+    lim: 24.4
     penalties:
       satFat: 0.2
-      freeSugar: 23
+      freeSugar: 24.1
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "wild blueberries"
-        pct: 53
       - name: "raw honey"
-        pct: 42
+        pct: 48
+      - name: "wild blueberries"
+        pct: 47
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,21 +166,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.264
+    load: 16.261
     estimatedShare: 0
     ratios:
-      oligos: 0.045
-      fructose: 16.264
+      oligos: 0.044
+      fructose: 16.261
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.011
       gos_g: 0.002
-      excessFructose_g: 2.44
+      excessFructose_g: 2.439
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.452
+      total_g: 2.451
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

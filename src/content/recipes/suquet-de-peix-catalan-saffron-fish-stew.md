@@ -159,14 +159,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 397
-    energyKj: 1659
+    energyKj: 1661
     protein_g: 33.4
     fat_g: 15.4
     satFat_g: 1.9
     carbs_g: 34.2
     fiber_g: 6
     sugar_g: 6.3
-    sodium_mg: 608
+    sodium_mg: 598
     availableCarb_g: 28.2
   glycemic:
     gi: 61
@@ -182,20 +182,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
     score: 7
     band: moderate
-    nrf: 54.8
-    nr: 64.1
-    lim: 9.3
+    nrf: 54.2
+    nr: 63.4
+    lim: 9.2
     penalties:
       satFat: 2.5
       freeSugar: 0.2
-      sodium: 6.7
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "cod fillets"
@@ -209,21 +209,22 @@ nutrition:
   micronutrients:
     vitK: 79
     niacin: 51
-    vitE: 43
     copper: 42
-    vitC: 38
+    vitC: 39
+    vitE: 39
     vitB6: 33
     potassium: 28
-    manganese: 27
-    magnesium: 26
+    manganese: 28
+    magnesium: 25
     riboflavin: 17
     iron: 17
     thiamin: 16
-    pantothenicAcid: 13
+    pantothenicAcid: 14
     phosphorus: 12
+    folate: 10
   processing:
-    minimallyProcessedPct: 94.2
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 1.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -252,13 +253,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -124,9 +124,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 598
-    energyKj: 2503
-    protein_g: 19.5
+    energyKcal: 582
+    energyKj: 2437
+    protein_g: 19
     fat_g: 37.3
     satFat_g: 10
     carbs_g: 47
@@ -155,19 +155,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.3
-    nr: 34.4
-    lim: 10.1
+    nrf: 24.8
+    nr: 35.2
+    lim: 10.4
     penalties:
-      satFat: 8.4
+      satFat: 8.6
       freeSugar: 0
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 39
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 30
       - name: "ricotta"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,8 +175,8 @@ nutrition:
   micronutrients:
     manganese: 90
     vitE: 44
-    niacin: 41
     selenium: 41
+    niacin: 40
     copper: 38
     phosphorus: 33
     riboflavin: 29
@@ -194,8 +194,8 @@ nutrition:
     folate: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 76.1
-    ultraProcessedPct: 15.7
+    minimallyProcessedPct: 75.9
+    ultraProcessedPct: 16
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -210,23 +210,22 @@ nutrition:
     ratios:
       oligos: 3.712
       fructose: 0.02
-      polyols: 0.55
+      polyols: 0
       lactose: 2.695
     perServing:
       fructan_g: 0.798
       gos_g: 0.181
       excessFructose_g: 0.003
       lactose_g: 2.695
-      sorbitol_g: 0.11
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.787
+      total_g: 3.677
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

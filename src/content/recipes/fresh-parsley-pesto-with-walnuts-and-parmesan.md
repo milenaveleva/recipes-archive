@@ -69,8 +69,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1190
+    energyKcal: 285
+    energyKj: 1191
     protein_g: 4.3
     fat_g: 28.9
     satFat_g: 4.8
@@ -100,7 +100,7 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.9
+    nrf: 20.8
     nr: 31.4
     lim: 10.6
     penalties:
@@ -124,7 +124,7 @@ nutrition:
     copper: 16
     manganese: 12
   processing:
-    minimallyProcessedPct: 89.1
+    minimallyProcessedPct: 89.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -139,15 +139,15 @@ nutrition:
       oligos: 0.806
       fructose: 0.038
       polyols: 0
-      lactose: 0.011
+      lactose: 0.068
     perServing:
       fructan_g: 0.161
       gos_g: 0.013
       excessFructose_g: 0.006
-      lactose_g: 0.011
+      lactose_g: 0.068
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.191
+      total_g: 0.247
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -155,7 +155,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

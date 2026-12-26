@@ -69,26 +69,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 725
-    energyKj: 3034
-    protein_g: 19.8
+    energyKcal: 711
+    energyKj: 2975
+    protein_g: 19.5
     fat_g: 40.1
     satFat_g: 5.1
-    carbs_g: 78.1
+    carbs_g: 76.3
     fiber_g: 16
-    sugar_g: 21.5
+    sugar_g: 21.1
     sodium_mg: 673
-    availableCarb_g: 61.5
+    availableCarb_g: 59.7
   glycemic:
     gi: 40
-    gl: 24
+    gl: 23
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -100,21 +100,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.6
-    nr: 58.1
-    lim: 7.5
+    nrf: 51.5
+    nr: 59.2
+    lim: 7.7
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0
-      sodium: 4
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 37
+        pct: 35
       - name: "low-FODMAP basil pesto"
-        pct: 33
+        pct: 34
       - name: "spaghetti squash"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -138,7 +138,7 @@ nutrition:
     vitA: 18
     calcium: 16
   processing:
-    minimallyProcessedPct: 66.5
+    minimallyProcessedPct: 65.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -166,7 +166,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

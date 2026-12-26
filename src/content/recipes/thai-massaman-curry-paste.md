@@ -131,50 +131,49 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 471
+    energyKcal: 114
+    energyKj: 479
     protein_g: 3.9
     fat_g: 1.3
     satFat_g: 0.2
     carbs_g: 25
-    fiber_g: 7.2
-    sugar_g: 9.2
+    fiber_g: 6.7
+    sugar_g: 8.7
     sodium_mg: 465
-    availableCarb_g: 17.8
+    availableCarb_g: 18.4
   glycemic:
-    gi: 27
+    gi: 26
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 4
   nutriScore:
-    grade: B
-    points: 1
+    withheld: true
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.75
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 8
     band: high
-    nrf: 87
-    nr: 106.6
-    lim: 19.6
+    nrf: 83.5
+    nr: 102.9
+    lim: 19.4
     penalties:
       satFat: 0.9
-      freeSugar: 0.7
-      sodium: 17.9
-    coverage: 1
+      freeSugar: 0.9
+      sodium: 17.7
+    coverage: 0.8
     energySources:
       - name: "dried red chillies"
-        pct: 43
+        pct: 42
       - name: "lemongrass"
-        pct: 18
+        pct: 20
       - name: "shallot"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,7 +191,7 @@ nutrition:
     magnesium: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 96.4
+    minimallyProcessedPct: 96.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -205,22 +204,21 @@ nutrition:
     estimatedShare: 0.003
     ratios:
       oligos: 17.596
-      fructose: 3.075
+      fructose: 3.035
       polyols: 0.307
       lactose: 0
     perServing:
       fructan_g: 3.441
       gos_g: 0.078
-      excessFructose_g: 0.461
+      excessFructose_g: 0.455
       lactose_g: 0
       sorbitol_g: 0.061
       mannitol_g: 0
-      total_g: 4.042
+      total_g: 4.036
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: fried
   - raw: 2 dates
@@ -67,19 +67,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 405
-    energyKj: 1694
-    protein_g: 9.8
-    fat_g: 12.3
+    energyKcal: 394
+    energyKj: 1650
+    protein_g: 9.3
+    fat_g: 11.8
     satFat_g: 2.8
-    carbs_g: 69.4
-    fiber_g: 8.6
-    sugar_g: 25.7
+    carbs_g: 66.9
+    fiber_g: 8.2
+    sugar_g: 25.5
     sodium_mg: 27
-    availableCarb_g: 60.9
+    availableCarb_g: 58.7
   glycemic:
     gi: 55
-    gl: 33
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -95,10 +95,10 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.8
-    nr: 34.6
+    nrf: 29.2
+    nr: 33
     lim: 3.8
     penalties:
       satFat: 3.5
@@ -107,25 +107,28 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 47
+        pct: 44
       - name: "dates"
-        pct: 16
+        pct: 18
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    manganese: 69
+    copper: 33
     vitK: 28
-    magnesium: 26
-    vitB6: 17
-    vitE: 16
-    iron: 16
-    niacin: 15
-    copper: 15
-    potassium: 14
+    magnesium: 23
+    vitB6: 22
+    pantothenicAcid: 20
+    niacin: 18
+    phosphorus: 18
+    thiamin: 17
+    zinc: 15
+    vitE: 13
     riboflavin: 13
-    pantothenicAcid: 11
-    manganese: 10
+    iron: 13
+    potassium: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -136,31 +139,36 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.353
-    estimatedShare: 0.031
+    load: 2.426
+    estimatedShare: 0.03
     ratios:
-      oligos: 2.353
+      oligos: 2.426
       fructose: 0
-      polyols: 0.451
+      polyols: 0.493
       lactose: 1.741
     perServing:
-      fructan_g: 0.412
-      gos_g: 0.169
+      fructan_g: 0.438
+      gos_g: 0.165
       excessFructose_g: 0
       lactose_g: 1.741
-      sorbitol_g: 0.09
+      sorbitol_g: 0.099
       mannitol_g: 0
-      total_g: 2.411
+      total_g: 2.442
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -92,16 +92,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 364
-    energyKj: 1522
-    protein_g: 9.7
-    fat_g: 8.3
-    satFat_g: 3
-    carbs_g: 65.2
-    fiber_g: 7.4
+    energyKcal: 350
+    energyKj: 1464
+    protein_g: 9.4
+    fat_g: 8
+    satFat_g: 2.9
+    carbs_g: 63.7
+    fiber_g: 7.2
     sugar_g: 21.8
     sodium_mg: 153
-    availableCarb_g: 57.8
+    availableCarb_g: 56.5
   glycemic:
     gi: 57
     gl: 32
@@ -122,19 +122,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.6
-    nr: 33.3
-    lim: 11.7
+    nrf: 22.1
+    nr: 34.2
+    lim: 12.1
     penalties:
-      satFat: 4.1
-      freeSugar: 5.8
-      sodium: 1.8
+      satFat: 4.2
+      freeSugar: 6
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "quick-cooking rolled oats"
-        pct: 47
+        pct: 44
       - name: "ripe bananas"
-        pct: 15
+        pct: 16
       - name: "oat milk"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,8 +155,8 @@ nutrition:
     calcium: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 76
-    ultraProcessedPct: 12.3
+    minimallyProcessedPct: 75.5
+    ultraProcessedPct: 12.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,21 +166,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.671
+    load: 3.714
     estimatedShare: 0
     ratios:
-      oligos: 2.197
+      oligos: 2.198
       fructose: 3.671
-      polyols: 0
+      polyols: 0.043
       lactose: 0
     perServing:
       fructan_g: 0.391
       gos_g: 0.167
       excessFructose_g: 0.551
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 1.108
+      total_g: 1.117
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

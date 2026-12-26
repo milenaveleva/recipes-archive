@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 980
+    energyKcal: 236
+    energyKj: 987
     protein_g: 4.1
     fat_g: 7.1
     satFat_g: 1.4
@@ -101,17 +101,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -12.6
-    nr: 13.1
-    lim: 25.6
+    nrf: -12.5
+    nr: 13
+    lim: 25.5
     penalties:
       satFat: 3.1
-      freeSugar: 21.1
+      freeSugar: 20.9
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 41
+        pct: 42
       - name: "oat milk"
         pct: 23
       - name: "eggs"
@@ -124,7 +124,7 @@ nutrition:
     vitE: 10
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 76.7
+    minimallyProcessedPct: 76.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

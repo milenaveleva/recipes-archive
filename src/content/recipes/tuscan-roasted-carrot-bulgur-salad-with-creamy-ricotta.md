@@ -111,19 +111,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 604
-    energyKj: 2527
-    protein_g: 18.3
-    fat_g: 26.5
+    energyKcal: 595
+    energyKj: 2489
+    protein_g: 17.9
+    fat_g: 26.3
     satFat_g: 6.4
-    carbs_g: 79.5
-    fiber_g: 10.1
+    carbs_g: 76.6
+    fiber_g: 9.8
     sugar_g: 10.7
     sodium_mg: 136
-    availableCarb_g: 69.4
+    availableCarb_g: 66.8
   glycemic:
-    gi: 46
-    gl: 31
+    gi: 45
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
-    nr: 50.5
-    lim: 7.9
+    nrf: 43
+    nr: 50.9
+    lim: 8
     penalties:
-      satFat: 5.3
-      freeSugar: 1.5
+      satFat: 5.4
+      freeSugar: 1.6
       sodium: 1
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 46
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 20
       - name: "ricotta"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -181,8 +181,8 @@ nutrition:
     vitC: 13
     folate: 13
   processing:
-    minimallyProcessedPct: 87.6
-    ultraProcessedPct: 12.4
+    minimallyProcessedPct: 87.3
+    ultraProcessedPct: 12.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,21 +192,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.759
+    load: 5.77
     estimatedShare: 0.058
     ratios:
-      oligos: 5.759
+      oligos: 5.77
       fructose: 1.942
-      polyols: 1
+      polyols: 5.185
       lactose: 2.145
     perServing:
-      fructan_g: 1.185
+      fructan_g: 1.187
       gos_g: 0.414
       excessFructose_g: 0.291
       lactose_g: 2.145
-      sorbitol_g: 0
-      mannitol_g: 0.2
-      total_g: 4.235
+      sorbitol_g: 0.107
+      mannitol_g: 1.037
+      total_g: 5.182
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -217,7 +217,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

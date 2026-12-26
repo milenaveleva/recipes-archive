@@ -29,19 +29,19 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 633
-    protein_g: 5.9
-    fat_g: 2.6
+    energyKcal: 141
+    energyKj: 591
+    protein_g: 5.6
+    fat_g: 2.3
     satFat_g: 0.3
-    carbs_g: 27.6
-    fiber_g: 2.9
+    carbs_g: 25.9
+    fiber_g: 2.8
     sugar_g: 1.3
     sodium_mg: 0
-    availableCarb_g: 24.7
+    availableCarb_g: 23.1
   glycemic:
     gi: 53
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -59,8 +59,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 42.5
+    nrf: 43.9
+    nr: 44.8
     lim: 1
     penalties:
       satFat: 1
@@ -113,7 +113,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

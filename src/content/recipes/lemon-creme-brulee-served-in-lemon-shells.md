@@ -77,8 +77,8 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 171
-    energyKj: 715
+    energyKcal: 175
+    energyKj: 733
     protein_g: 3.9
     fat_g: 11.7
     satFat_g: 2.1
@@ -107,21 +107,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.6
-    nr: 31.1
-    lim: 20.5
+    nrf: 10.3
+    nr: 30.3
+    lim: 20
     penalties:
-      satFat: 6.3
-      freeSugar: 13.7
+      satFat: 6.1
+      freeSugar: 13.3
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 50
+        pct: 49
       - name: "honey"
-        pct: 25
+        pct: 26
       - name: "egg yolks"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -129,8 +129,8 @@ nutrition:
     choline: 15
     selenium: 13
   processing:
-    minimallyProcessedPct: 49.9
-    ultraProcessedPct: 50.1
+    minimallyProcessedPct: 50.8
+    ultraProcessedPct: 49.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

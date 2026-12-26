@@ -164,21 +164,21 @@ ingredients:
     quantity: 12
     item: cherry tomatoes
     grams: 180
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 597
-    energyKj: 2499
-    protein_g: 22.9
+    energyKcal: 586
+    energyKj: 2454
+    protein_g: 22.6
     fat_g: 38.7
     satFat_g: 11.2
-    carbs_g: 41.8
-    fiber_g: 8.5
-    sugar_g: 6.7
-    sodium_mg: 952
-    availableCarb_g: 33.2
+    carbs_g: 41
+    fiber_g: 8.4
+    sugar_g: 7
+    sodium_mg: 951
+    availableCarb_g: 32.7
   glycemic:
     gi: 17
     gl: 5
@@ -200,39 +200,39 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.1
-    nr: 39.4
-    lim: 16.3
+    nrf: 24.7
+    nr: 41.2
+    lim: 16.6
     penalties:
-      satFat: 9.3
+      satFat: 9.5
       freeSugar: 0
-      sodium: 6.9
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 41
       - name: "green lentils"
-        pct: 29
+        pct: 28
       - name: "feta cheese"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 59
-    vitE: 45
+    vitE: 47
     folate: 45
     manganese: 44
     riboflavin: 43
     copper: 38
     thiamin: 36
-    niacin: 36
+    niacin: 35
     vitB12: 35
     vitB6: 32
+    vitA: 29
     zinc: 29
     pantothenicAcid: 27
     phosphorus: 27
-    vitA: 26
-    vitC: 22
+    vitC: 25
     iron: 22
     calcium: 20
     selenium: 15
@@ -240,7 +240,7 @@ nutrition:
     choline: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 77.4
+    minimallyProcessedPct: 76.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -249,21 +249,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.545
+    load: 9.549
     estimatedShare: 0.339
     ratios:
-      oligos: 9.545
+      oligos: 9.549
       fructose: 2.784
-      polyols: 0.163
+      polyols: 0.843
       lactose: 0.015
     perServing:
-      fructan_g: 1.611
+      fructan_g: 1.612
       gos_g: 0.525
       excessFructose_g: 0.418
       lactose_g: 0.015
-      sorbitol_g: 0
-      mannitol_g: 0.033
-      total_g: 2.601
+      sorbitol_g: 0.017
+      mannitol_g: 0.169
+      total_g: 2.756
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

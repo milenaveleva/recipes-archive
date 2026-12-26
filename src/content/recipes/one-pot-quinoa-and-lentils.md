@@ -185,26 +185,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 703
-    energyKj: 2939
-    protein_g: 28.6
-    fat_g: 22.4
-    satFat_g: 3.8
-    carbs_g: 105.4
-    fiber_g: 19.7
-    sugar_g: 12.9
+    energyKcal: 677
+    energyKj: 2833
+    protein_g: 27.8
+    fat_g: 21.8
+    satFat_g: 3.7
+    carbs_g: 103
+    fiber_g: 21.1
+    sugar_g: 12.3
     sodium_mg: 796
-    availableCarb_g: 85.5
+    availableCarb_g: 81.7
   glycemic:
     gi: 38
-    gl: 32
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -216,36 +216,36 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 52
-    lim: 7.8
+    nrf: 46.7
+    nr: 54.7
+    lim: 8
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0.1
-      sodium: 4.9
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 41
+        pct: 39
       - name: "green lentils"
         pct: 24
       - name: "avocados"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 119
-    copper: 113
-    folate: 76
+    copper: 115
+    folate: 79
     niacin: 61
+    pantothenicAcid: 58
     vitB6: 58
-    thiamin: 55
-    pantothenicAcid: 54
-    magnesium: 54
+    thiamin: 56
+    magnesium: 55
     phosphorus: 48
-    zinc: 46
+    zinc: 47
     riboflavin: 44
-    iron: 42
+    iron: 43
     potassium: 37
     vitK: 36
     vitE: 35
@@ -255,8 +255,8 @@ nutrition:
     selenium: 14
     calcium: 10
   processing:
-    minimallyProcessedPct: 95.9
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 95.8
+    ultraProcessedPct: 2.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -267,21 +267,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.404
-    estimatedShare: 0.388
+    load: 15.407
+    estimatedShare: 0.387
     ratios:
-      oligos: 15.404
+      oligos: 15.407
       fructose: 1.233
-      polyols: 1.878
+      polyols: 2.882
       lactose: 0.027
     perServing:
-      fructan_g: 2.551
+      fructan_g: 2.552
       gos_g: 0.944
       excessFructose_g: 0.185
       lactose_g: 0.027
-      sorbitol_g: 0.162
-      mannitol_g: 0.376
-      total_g: 4.244
+      sorbitol_g: 0.187
+      mannitol_g: 0.576
+      total_g: 4.472
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -96,8 +96,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 212
-    energyKj: 886
+    energyKcal: 213
+    energyKj: 891
     protein_g: 3.3
     fat_g: 11
     satFat_g: 1.1
@@ -127,20 +127,20 @@ nutrition:
     score: 3
     band: low
     nrf: 7
-    nr: 18.8
-    lim: 11.8
+    nr: 18.7
+    lim: 11.7
     penalties:
       satFat: 2.7
-      freeSugar: 7
+      freeSugar: 6.9
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 27
       - name: "toasted walnuts"
-        pct: 24
+        pct: 23
       - name: "canola oil"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -163,16 +163,16 @@ nutrition:
     ratios:
       oligos: 0.514
       fructose: 0
-      polyols: 0
+      polyols: 0.015
       lactose: 0
     perServing:
       fructan_g: 0.099
       gos_g: 0.019
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.118
+      total_g: 0.121
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

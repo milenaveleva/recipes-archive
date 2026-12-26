@@ -115,8 +115,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 871
-    energyKj: 3644
+    energyKcal: 858
+    energyKj: 3588
     protein_g: 16.1
     fat_g: 62.3
     satFat_g: 18.3
@@ -145,12 +145,12 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.2
-    nr: 30.8
-    lim: 16.6
+    nrf: 13.6
+    nr: 30.5
+    lim: 16.9
     penalties:
-      satFat: 10.5
-      freeSugar: 5.7
+      satFat: 10.7
+      freeSugar: 5.8
       sodium: 0.4
     coverage: 1
     energySources:
@@ -159,13 +159,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 19
       - name: "whole-wheat flour"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 136
     manganese: 106
-    vitE: 79
+    vitE: 72
     iron: 47
     magnesium: 45
     selenium: 43
@@ -182,8 +182,8 @@ nutrition:
     vitB6: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 56.9
-    ultraProcessedPct: 43.1
+    minimallyProcessedPct: 57.4
+    ultraProcessedPct: 42.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

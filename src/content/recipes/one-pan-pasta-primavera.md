@@ -22,7 +22,7 @@ ingredients:
     item: onion-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 24 g chives, fresh, chopped
@@ -93,7 +93,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 85 g Parmesan, finely grated
@@ -121,7 +121,7 @@ ingredients:
     note: finely grated
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -152,26 +152,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1787
-    protein_g: 18
-    fat_g: 14.4
-    satFat_g: 3.9
-    carbs_g: 62.3
-    fiber_g: 8.6
-    sugar_g: 3.5
+    energyKcal: 421
+    energyKj: 1762
+    protein_g: 17.8
+    fat_g: 14.3
+    satFat_g: 4.1
+    carbs_g: 59.5
+    fiber_g: 8.5
+    sugar_g: 3.2
     sodium_mg: 261
-    availableCarb_g: 53.7
+    availableCarb_g: 50.9
   glycemic:
     gi: 49
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -183,37 +183,37 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.5
-    nr: 41.8
-    lim: 7.3
+    nrf: 34.4
+    nr: 41.9
+    lim: 7.6
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0.1
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 66
+        pct: 65
       - name: "Parmesan"
         pct: 14
       - name: "onion-infused olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 120
     manganese: 113
     vitK: 85
-    niacin: 50
+    niacin: 49
     copper: 49
     phosphorus: 29
     magnesium: 28
     zinc: 28
-    thiamin: 23
+    thiamin: 24
     calcium: 20
     riboflavin: 19
     folate: 19
-    iron: 19
+    iron: 18
     pantothenicAcid: 16
     vitB6: 15
     vitA: 14
@@ -229,21 +229,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.757
+    load: 2.751
     estimatedShare: 0.93
     ratios:
-      oligos: 2.757
-      fructose: 0.633
-      polyols: 0.038
-      lactose: 0.021
+      oligos: 2.751
+      fructose: 0.631
+      polyols: 0.039
+      lactose: 0.128
     perServing:
-      fructan_g: 0.563
+      fructan_g: 0.562
       gos_g: 0.044
       excessFructose_g: 0.095
-      lactose_g: 0.021
+      lactose_g: 0.128
       sorbitol_g: 0
       mannitol_g: 0.008
-      total_g: 0.731
+      total_g: 0.836
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

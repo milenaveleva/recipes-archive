@@ -148,16 +148,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1945
+    energyKcal: 460
+    energyKj: 1923
     protein_g: 19.2
     fat_g: 29.1
     satFat_g: 11.5
-    carbs_g: 36.4
-    fiber_g: 11.4
+    carbs_g: 37.1
+    fiber_g: 12.1
     sugar_g: 7.8
     sodium_mg: 1237
-    availableCarb_g: 22.8
+    availableCarb_g: 22.9
   glycemic:
     gi: 32
     gl: 8
@@ -172,26 +172,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
-    nr: 66.2
-    lim: 24.3
+    nrf: 42.9
+    nr: 67.5
+    lim: 24.6
     penalties:
-      satFat: 12.4
+      satFat: 12.5
       freeSugar: 0.4
-      sodium: 11.6
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "feta"
         pct: 29
       - name: "whole-wheat tortillas"
-        pct: 27
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -219,8 +219,8 @@ nutrition:
     choline: 18
     iron: 17
   processing:
-    minimallyProcessedPct: 39.9
-    ultraProcessedPct: 31
+    minimallyProcessedPct: 41.1
+    ultraProcessedPct: 29.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -231,21 +231,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.278
-    estimatedShare: 0.002
+    load: 21.905
+    estimatedShare: 0.041
     ratios:
-      oligos: 3.987
+      oligos: 3.999
       fructose: 1.922
-      polyols: 21.278
+      polyols: 21.905
       lactose: 0.096
     perServing:
-      fructan_g: 0.636
+      fructan_g: 0.638
       gos_g: 0.267
       excessFructose_g: 0.288
       lactose_g: 0.096
-      sorbitol_g: 0.007
-      mannitol_g: 4.256
-      total_g: 5.549
+      sorbitol_g: 0.023
+      mannitol_g: 4.381
+      total_g: 5.693
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

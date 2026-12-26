@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 16 tbsp garlic-infused olive oil
@@ -40,7 +40,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 216
     milliliters: 236.5888
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml fresh lemon juice
@@ -87,42 +87,42 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 396
-    energyKj: 1659
-    protein_g: 1.6
-    fat_g: 43
-    satFat_g: 5.9
+    energyKcal: 404
+    energyKj: 1689
+    protein_g: 1.5
+    fat_g: 42.9
+    satFat_g: 6.7
     carbs_g: 3.4
     fiber_g: 1.2
     sugar_g: 0.7
-    sodium_mg: 10
-    availableCarb_g: 2
+    sodium_mg: 9
+    availableCarb_g: 2.2
   glycemic:
-    gi: 36
+    gi: 40
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 4
     band: low
-    nrf: 8.6
-    nr: 16.3
-    lim: 7.7
+    nrf: 8.4
+    nr: 16.8
+    lim: 8.4
     penalties:
-      satFat: 7.5
+      satFat: 8.3
       freeSugar: 0.1
       sodium: 0.1
     coverage: 1
@@ -132,10 +132,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 41
-    vitK: 22
+    vitE: 46
+    vitK: 21
     niacin: 15
-    copper: 13
+    copper: 14
     riboflavin: 12
     pantothenicAcid: 11
   processing:
@@ -148,12 +148,12 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.373
-    estimatedShare: 0.205
+    load: 0.467
+    estimatedShare: 0.171
     ratios:
       oligos: 0.009
       fructose: 0.038
-      polyols: 0.373
+      polyols: 0.467
       lactose: 0
     perServing:
       fructan_g: 0.002
@@ -161,8 +161,8 @@ nutrition:
       excessFructose_g: 0.006
       lactose_g: 0
       sorbitol_g: 0.019
-      mannitol_g: 0.075
-      total_g: 0.101
+      mannitol_g: 0.093
+      total_g: 0.12
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -170,9 +170,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

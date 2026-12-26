@@ -131,16 +131,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 518
+    energyKcal: 121
+    energyKj: 506
     protein_g: 5.6
     fat_g: 1.7
     satFat_g: 0.5
-    carbs_g: 23.3
+    carbs_g: 22.5
     fiber_g: 3.5
     sugar_g: 4.2
     sodium_mg: 26
-    availableCarb_g: 19.7
+    availableCarb_g: 19
   glycemic:
     gi: 48
     gl: 9
@@ -155,17 +155,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 63.9
-    nr: 68.5
-    lim: 4.6
+    nrf: 65.3
+    nr: 70.1
+    lim: 4.7
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 1.6
       sodium: 0.9
     coverage: 1
@@ -193,24 +193,24 @@ nutrition:
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.429
-    estimatedShare: 0
+    load: 0.73
+    estimatedShare: 0.567
     ratios:
-      oligos: 0.352
+      oligos: 0.353
       fructose: 0.283
-      polyols: 0.371
-      lactose: 0.429
+      polyols: 0.73
+      lactose: 0.653
     perServing:
-      fructan_g: 0.066
+      fructan_g: 0.067
       gos_g: 0.024
       excessFructose_g: 0.042
-      lactose_g: 0.429
-      sorbitol_g: 0.022
-      mannitol_g: 0.074
-      total_g: 0.658
+      lactose_g: 0.653
+      sorbitol_g: 0.031
+      mannitol_g: 0.146
+      total_g: 0.964
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -220,6 +220,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

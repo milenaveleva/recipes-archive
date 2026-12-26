@@ -84,8 +84,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1813
+    energyKcal: 434
+    energyKj: 1817
     protein_g: 7.3
     fat_g: 25.6
     satFat_g: 6.1
@@ -114,8 +114,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.1
-    nr: 26.6
+    nrf: 11
+    nr: 26.5
     lim: 15.5
     penalties:
       satFat: 7
@@ -123,9 +123,9 @@ nutrition:
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 21
       - name: "pecans"
+        pct: 21
+      - name: "whole-wheat flour"
         pct: 20
       - name: "extra virgin olive oil"
         pct: 19
@@ -143,8 +143,8 @@ nutrition:
     thiamin: 15
     selenium: 15
   processing:
-    minimallyProcessedPct: 82.7
-    ultraProcessedPct: 17.3
+    minimallyProcessedPct: 83.4
+    ultraProcessedPct: 16.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -175,7 +175,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

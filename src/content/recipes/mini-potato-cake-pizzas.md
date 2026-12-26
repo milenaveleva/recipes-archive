@@ -161,19 +161,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 850
-    protein_g: 6.1
+    energyKcal: 191
+    energyKj: 799
+    protein_g: 5.9
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 46
-    fiber_g: 6.2
+    carbs_g: 43.9
+    fiber_g: 5.9
     sugar_g: 5.4
     sodium_mg: 26
-    availableCarb_g: 39.8
+    availableCarb_g: 37.9
   glycemic:
     gi: 74
-    gl: 29
+    gl: 27
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -185,33 +185,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 7
     band: moderate
-    nrf: 70.1
-    nr: 72.1
-    lim: 2
+    nrf: 73.8
+    nr: 75.9
+    lim: 2.1
     penalties:
-      satFat: 0.2
-      freeSugar: 1.2
+      satFat: 0.3
+      freeSugar: 1.3
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 85
+        pct: 84
       - name: "tomato paste"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 45
     vitB6: 43
     copper: 39
-    niacin: 27
+    niacin: 26
     potassium: 24
     manganese: 20
     vitK: 16
@@ -232,12 +232,12 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.576
+    load: 3.575
     estimatedShare: 0
     ratios:
-      oligos: 3.576
+      oligos: 3.575
       fructose: 0.713
-      polyols: 0.702
+      polyols: 0.594
       lactose: 0
     perServing:
       fructan_g: 0.687
@@ -245,15 +245,15 @@ nutrition:
       excessFructose_g: 0.107
       lactose_g: 0
       sorbitol_g: 0.008
-      mannitol_g: 0.14
-      total_g: 0.97
+      mannitol_g: 0.119
+      total_g: 0.948
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

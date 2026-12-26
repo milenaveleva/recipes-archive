@@ -130,7 +130,7 @@ nutrition:
       - name: "whole spelt flour"
         pct: 46
       - name: "sunflower oil"
-        pct: 26
+        pct: 27
       - name: "eggs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,31 +147,30 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.436
-    estimatedShare: 0
+    load: 4.609
+    estimatedShare: 0.012
     ratios:
-      oligos: 1.115
+      oligos: 1.116
       fructose: 4.165
-      polyols: 0.27
+      polyols: 0.444
       lactose: 0
     perServing:
       fructan_g: 0.23
       gos_g: 0.075
       excessFructose_g: 0.625
       lactose_g: 0
-      sorbitol_g: 0.054
-      mannitol_g: 0.016
-      total_g: 0.999
+      sorbitol_g: 0.089
+      mannitol_g: 0.083
+      total_g: 1.101
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

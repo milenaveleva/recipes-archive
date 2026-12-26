@@ -102,14 +102,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 26.6
-    nr: 30.4
+    nrf: 24.1
+    nr: 28
     lim: 3.9
     penalties:
       satFat: 3.2
@@ -118,7 +118,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 21
       - name: "sunflower oil"
@@ -126,7 +126,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 31
+    vitE: 24
     magnesium: 13
     iron: 10
   processing:

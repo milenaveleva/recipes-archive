@@ -69,7 +69,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -178,15 +178,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1042
-    protein_g: 21.1
-    fat_g: 13.6
+    energyKcal: 247
+    energyKj: 1036
+    protein_g: 20.7
+    fat_g: 13.4
     satFat_g: 1.9
     carbs_g: 12
     fiber_g: 1.9
     sugar_g: 6.6
-    sodium_mg: 843
+    sodium_mg: 840
     availableCarb_g: 10.1
   glycemic:
     gi: 34
@@ -202,20 +202,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 7
     band: moderate
-    nrf: 49.6
-    nr: 69.9
+    nrf: 49.5
+    nr: 69.8
     lim: 20.3
     penalties:
       satFat: 3.8
-      freeSugar: 1.7
-      sodium: 14.7
+      freeSugar: 1.8
+      sodium: 14.8
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
@@ -223,7 +223,7 @@ nutrition:
       - name: "cod fillet"
         pct: 19
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -239,8 +239,8 @@ nutrition:
     vitB6: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 64.8
-    ultraProcessedPct: 35.2
+    minimallyProcessedPct: 64
+    ultraProcessedPct: 36
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -251,21 +251,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.62
+    load: 9.624
     estimatedShare: 0.183
     ratios:
-      oligos: 9.62
+      oligos: 9.624
       fructose: 0.261
-      polyols: 0.8
+      polyols: 2.056
       lactose: 0
     perServing:
-      fructan_g: 1.67
+      fructan_g: 1.671
       gos_g: 0.349
       excessFructose_g: 0.039
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.16
-      total_g: 2.22
+      sorbitol_g: 0.035
+      mannitol_g: 0.411
+      total_g: 2.504
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -274,6 +274,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

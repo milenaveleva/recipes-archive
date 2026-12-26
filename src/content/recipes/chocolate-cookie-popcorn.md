@@ -54,8 +54,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1618
+    energyKcal: 381
+    energyKj: 1594
     protein_g: 6.5
     fat_g: 25.9
     satFat_g: 7.2
@@ -84,19 +84,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.5
-    nr: 26.5
-    lim: 14
+    nrf: 12.7
+    nr: 26.9
+    lim: 14.2
     penalties:
-      satFat: 9.3
-      freeSugar: 4.3
+      satFat: 9.4
+      freeSugar: 4.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "cocoa oat biscuits"
-        pct: 46
+        pct: 45
       - name: "dark chocolate"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -109,8 +109,8 @@ nutrition:
     vitE: 14
     niacin: 11
   processing:
-    minimallyProcessedPct: 18.6
-    ultraProcessedPct: 21.6
+    minimallyProcessedPct: 18.9
+    ultraProcessedPct: 21.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

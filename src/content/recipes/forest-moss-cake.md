@@ -126,7 +126,7 @@ ingredients:
     note: from 3 lemons
     grams: 18
     milliliters: 44.3604
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
     prep: blended
@@ -191,16 +191,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2232
+    energyKcal: 539
+    energyKj: 2256
     protein_g: 12.1
     fat_g: 29.6
     satFat_g: 8.8
-    carbs_g: 58.7
-    fiber_g: 5.2
+    carbs_g: 58.8
+    fiber_g: 5.3
     sugar_g: 34.3
     sodium_mg: 183
-    availableCarb_g: 53.6
+    availableCarb_g: 53.5
   glycemic:
     gi: 62
     gl: 33
@@ -221,19 +221,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.2
-    nr: 40.1
-    lim: 20.9
+    nrf: 19.3
+    nr: 40
+    lim: 20.7
     penalties:
-      satFat: 8.2
-      freeSugar: 11.2
+      satFat: 8.1
+      freeSugar: 11.1
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 21
+        pct: 22
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 19
       - name: "mascarpone"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -250,9 +250,9 @@ nutrition:
     riboflavin: 24
     folate: 24
     magnesium: 21
+    vitC: 20
     choline: 19
     iron: 19
-    vitC: 18
     zinc: 18
     pantothenicAcid: 16
     thiamin: 15
@@ -261,7 +261,7 @@ nutrition:
     calcium: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 79.7
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 5.9
     band: minimally-processed
     containsUltraProcessed: true
@@ -272,21 +272,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.789
+    load: 13.799
     estimatedShare: 0
     ratios:
-      oligos: 1.994
-      fructose: 13.789
+      oligos: 1.997
+      fructose: 13.799
       polyols: 0
       lactose: 0.625
     perServing:
-      fructan_g: 0.362
+      fructan_g: 0.363
       gos_g: 0.214
-      excessFructose_g: 2.068
+      excessFructose_g: 2.07
       lactose_g: 0.625
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.27
+      total_g: 3.272
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -294,7 +294,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

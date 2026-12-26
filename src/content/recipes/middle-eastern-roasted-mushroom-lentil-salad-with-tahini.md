@@ -151,18 +151,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 560
-    energyKj: 2341
-    protein_g: 22.6
+    energyKcal: 551
+    energyKj: 2305
+    protein_g: 22.2
     fat_g: 28.6
     satFat_g: 3.6
-    carbs_g: 58.7
+    carbs_g: 57.1
     fiber_g: 11.7
     sugar_g: 9.4
     sodium_mg: 23
-    availableCarb_g: 47.1
+    availableCarb_g: 45.4
   glycemic:
-    gi: 23
+    gi: 24
     gl: 10
     giBand: low
     glBand: low
@@ -182,19 +182,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.1
-    nr: 37.6
+    nrf: 33.5
+    nr: 37.1
     lim: 3.5
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 39
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -208,12 +208,12 @@ nutrition:
     folate: 49
     pantothenicAcid: 43
     riboflavin: 42
-    selenium: 38
+    selenium: 42
     zinc: 34
     phosphorus: 31
     iron: 30
     vitB6: 27
-    vitE: 25
+    vitE: 20
     potassium: 20
     vitC: 19
     magnesium: 17
@@ -233,7 +233,7 @@ nutrition:
     ratios:
       oligos: 10.75
       fructose: 3.478
-      polyols: 6.297
+      polyols: 6.725
       lactose: 0
     perServing:
       fructan_g: 1.776
@@ -241,8 +241,8 @@ nutrition:
       excessFructose_g: 0.522
       lactose_g: 0
       sorbitol_g: 0.069
-      mannitol_g: 1.259
-      total_g: 4.371
+      mannitol_g: 1.345
+      total_g: 4.457
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

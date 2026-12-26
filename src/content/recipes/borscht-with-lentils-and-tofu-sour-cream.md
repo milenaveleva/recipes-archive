@@ -183,16 +183,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1763
-    protein_g: 32.5
+    energyKcal: 431
+    energyKj: 1803
+    protein_g: 32.3
     fat_g: 10.6
     satFat_g: 1.6
-    carbs_g: 59.5
+    carbs_g: 58.8
     fiber_g: 14.2
-    sugar_g: 25.5
-    sodium_mg: 920
-    availableCarb_g: 45.4
+    sugar_g: 25.4
+    sodium_mg: 927
+    availableCarb_g: 44.6
   glycemic:
     gi: 40
     gl: 17
@@ -214,44 +214,44 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.6
-    nr: 82.6
-    lim: 16
+    nrf: 65.6
+    nr: 81.4
+    lim: 15.7
     penalties:
       satFat: 1.8
-      freeSugar: 4.7
-      sodium: 9.5
+      freeSugar: 4.6
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 34
+        pct: 36
       - name: "French lentils"
-        pct: 28
+        pct: 26
       - name: "beets"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 78
-    copper: 65
+    manganese: 80
+    copper: 66
     calcium: 59
     vitA: 55
     niacin: 48
     selenium: 44
     thiamin: 41
-    folate: 37
+    folate: 40
     iron: 33
-    magnesium: 31
-    phosphorus: 30
+    magnesium: 32
+    phosphorus: 31
     zinc: 29
-    vitC: 24
+    potassium: 26
+    vitC: 25
     vitB6: 24
-    potassium: 24
     riboflavin: 20
-    pantothenicAcid: 12
+    pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 59.7
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 58.1
+    ultraProcessedPct: 2.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -261,21 +261,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.079
+    load: 18.086
     estimatedShare: 0.209
     ratios:
-      oligos: 18.079
+      oligos: 18.086
       fructose: 5.559
-      polyols: 0.61
+      polyols: 3.163
       lactose: 0
     perServing:
-      fructan_g: 3.329
+      fructan_g: 3.33
       gos_g: 0.746
       excessFructose_g: 0.834
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.122
-      total_g: 5.032
+      sorbitol_g: 0.066
+      mannitol_g: 0.633
+      total_g: 5.609
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -283,7 +283,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

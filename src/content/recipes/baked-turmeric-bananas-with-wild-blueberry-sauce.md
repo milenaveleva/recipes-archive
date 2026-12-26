@@ -75,26 +75,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 323
-    energyKj: 1353
+    energyKcal: 320
+    energyKj: 1339
     protein_g: 2.1
     fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 83.5
-    fiber_g: 9.5
-    sugar_g: 55.2
+    carbs_g: 80.5
+    fiber_g: 8.5
+    sugar_g: 53.7
     sodium_mg: 6
-    availableCarb_g: 74
+    availableCarb_g: 71.9
   glycemic:
-    gi: 55
-    gl: 41
-    giBand: low
+    gi: 56
+    gl: 40
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -106,21 +106,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.7
-    nr: 29.3
-    lim: 16.6
+    nrf: 11.8
+    nr: 28.6
+    lim: 16.8
     penalties:
       satFat: 0.4
-      freeSugar: 16.1
+      freeSugar: 16.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 49
+        pct: 52
       - name: "raw honey"
-        pct: 30
+        pct: 33
       - name: "frozen wild blueberries"
-        pct: 19
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -144,21 +144,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.665
+    load: 13.791
     estimatedShare: 0
     ratios:
       oligos: 3.034
       fructose: 13.665
-      polyols: 0
+      polyols: 0.127
       lactose: 0
     perServing:
       fructan_g: 0.608
       gos_g: 0.002
       excessFructose_g: 2.05
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.025
       mannitol_g: 0
-      total_g: 2.66
+      total_g: 2.685
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -167,6 +167,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

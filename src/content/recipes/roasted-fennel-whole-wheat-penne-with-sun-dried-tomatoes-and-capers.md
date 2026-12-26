@@ -62,7 +62,7 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
+    grams: 33.8
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -94,19 +94,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2071
-    protein_g: 20.3
-    fat_g: 15.6
-    satFat_g: 3.9
-    carbs_g: 76.7
+    energyKcal: 486
+    energyKj: 2035
+    protein_g: 20.1
+    fat_g: 15
+    satFat_g: 3.8
+    carbs_g: 74.1
     fiber_g: 12.6
-    sugar_g: 12.2
+    sugar_g: 12.1
     sodium_mg: 410
-    availableCarb_g: 64.1
+    availableCarb_g: 61.6
   glycemic:
     gi: 47
-    gl: 29
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -125,21 +125,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.7
-    nr: 46.3
+    nrf: 38.4
+    nr: 46
     lim: 7.6
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 57
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 15
       - name: "sun-dried tomatoes"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -147,22 +147,22 @@ nutrition:
     selenium: 122
     copper: 84
     vitK: 66
-    niacin: 65
+    niacin: 64
     phosphorus: 36
     magnesium: 35
     zinc: 31
-    thiamin: 28
+    thiamin: 27
     pantothenicAcid: 26
     iron: 25
     potassium: 25
     riboflavin: 24
-    vitE: 20
     vitB6: 20
     calcium: 19
-    vitC: 17
     folate: 17
+    vitC: 16
+    vitE: 15
   processing:
-    minimallyProcessedPct: 89.2
+    minimallyProcessedPct: 89
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -177,15 +177,15 @@ nutrition:
       oligos: 3.58
       fructose: 10.364
       polyols: 0.254
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 0.684
       gos_g: 0.088
       excessFructose_g: 1.555
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0.051
-      total_g: 2.396
+      total_g: 2.49
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -105,23 +105,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2594
-    protein_g: 28.7
+    energyKcal: 613
+    energyKj: 2563
+    protein_g: 28.6
     fat_g: 45.8
     satFat_g: 10.7
-    carbs_g: 24.3
-    fiber_g: 5
-    sugar_g: 10.3
+    carbs_g: 24
+    fiber_g: 4.9
+    sugar_g: 10.1
     sodium_mg: 838
-    availableCarb_g: 19.3
+    availableCarb_g: 19
   glycemic:
     gi: 33
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 18
+    measuredGiPct: 17
   nutriScore:
     grade: C
     points: 3
@@ -129,24 +129,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 6
     band: moderate
-    nrf: 36
-    nr: 50.5
-    lim: 14.5
+    nrf: 34
+    nr: 48.7
+    lim: 14.7
     penalties:
-      satFat: 8.7
+      satFat: 8.8
       freeSugar: 0
       sodium: 5.9
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 46
+        pct: 45
       - name: "sunflower oil"
         pct: 29
       - name: "tikka masala paste"
@@ -156,8 +156,8 @@ nutrition:
   micronutrients:
     selenium: 117
     choline: 89
-    vitE: 83
     riboflavin: 75
+    vitE: 70
     vitB12: 63
     pantothenicAcid: 56
     vitA: 42
@@ -177,8 +177,8 @@ nutrition:
     calcium: 15
     vitK: 13
   processing:
-    minimallyProcessedPct: 86.6
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 86.4
+    ultraProcessedPct: 3.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,22 +192,21 @@ nutrition:
     estimatedShare: 0.081
     ratios:
       oligos: 22.828
-      fructose: 0.944
+      fructose: 0.86
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 4.344
       gos_g: 0.228
-      excessFructose_g: 0.142
+      excessFructose_g: 0.129
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.714
+      total_g: 4.702
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

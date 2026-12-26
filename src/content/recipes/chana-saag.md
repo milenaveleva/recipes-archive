@@ -36,7 +36,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1/4 tsp garlic powder
@@ -284,18 +284,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 256
-    energyKj: 1071
-    protein_g: 11.8
-    fat_g: 6
+    energyKcal: 251
+    energyKj: 1050
+    protein_g: 11.3
+    fat_g: 5.9
     satFat_g: 0.9
-    carbs_g: 43.6
-    fiber_g: 9
-    sugar_g: 18.1
+    carbs_g: 42.4
+    fiber_g: 8.8
+    sugar_g: 17.8
     sodium_mg: 194
-    availableCarb_g: 34.6
+    availableCarb_g: 33.6
   glycemic:
-    gi: 40
+    gi: 41
     gl: 12
     giBand: low
     glBand: medium
@@ -315,19 +315,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 94
-    nr: 99.2
-    lim: 5.2
+    nrf: 95.2
+    nr: 100.6
+    lim: 5.4
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.2
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 42
+        pct: 40
       - name: "Medjool dates"
-        pct: 17
+        pct: 19
       - name: "spinach"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -353,7 +353,7 @@ nutrition:
     pantothenicAcid: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 89.2
+    minimallyProcessedPct: 89
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -366,17 +366,17 @@ nutrition:
     estimatedShare: 0.044
     ratios:
       oligos: 11.974
-      fructose: 0.74
+      fructose: 0.727
       polyols: 0.308
       lactose: 0
     perServing:
       fructan_g: 2.189
       gos_g: 0.392
-      excessFructose_g: 0.111
+      excessFructose_g: 0.109
       lactose_g: 0
       sorbitol_g: 0.062
       mannitol_g: 0
-      total_g: 2.754
+      total_g: 2.752
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

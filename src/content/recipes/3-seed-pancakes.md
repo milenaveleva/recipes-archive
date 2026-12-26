@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 74
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: fried
   - raw: 54 g brown rice flour
@@ -123,16 +123,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 404
-    protein_g: 2.6
-    fat_g: 5
+    energyKcal: 95
+    energyKj: 395
+    protein_g: 2.5
+    fat_g: 4.9
     satFat_g: 0.6
-    carbs_g: 11.2
+    carbs_g: 10.8
     fiber_g: 1.5
     sugar_g: 1.6
     sodium_mg: 98
-    availableCarb_g: 9.6
+    availableCarb_g: 9.3
   glycemic:
     gi: 65
     gl: 6
@@ -153,17 +153,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.5
-    nr: 33.6
-    lim: 10
+    nrf: 22.2
+    nr: 32.4
+    lim: 10.2
     penalties:
       satFat: 2.9
       freeSugar: 2.7
-      sodium: 4.4
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 27
+        pct: 25
       - name: "canola oil"
         pct: 24
       - name: "brown rice flour"
@@ -171,7 +171,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 15
+    manganese: 23
+    copper: 10
   processing:
     minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
@@ -182,21 +183,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.332
-    estimatedShare: 0.311
+    load: 0.342
+    estimatedShare: 0.302
     ratios:
-      oligos: 0.332
+      oligos: 0.342
       fructose: 0.017
       polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.05
+      fructan_g: 0.054
       gos_g: 0.049
       excessFructose_g: 0.003
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.103
+      total_g: 0.105
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -211,8 +212,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -79,7 +79,7 @@ ingredients:
     quantity: 1
     item: horseradish root
     grams: 100
-    fdcId: 173472
+    fdcId: 81006270
     matchConfidence: high
     cooking: raw
   - raw: 2 onions
@@ -150,23 +150,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 45
-    energyKj: 187
-    protein_g: 1
+    energyKcal: 46
+    energyKj: 191
+    protein_g: 1.1
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 10.1
+    carbs_g: 10.2
     fiber_g: 1.1
-    sugar_g: 7
-    sodium_mg: 101
-    availableCarb_g: 9
+    sugar_g: 6.9
+    sodium_mg: 87
+    availableCarb_g: 9.1
   glycemic:
     gi: 46
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 54
   nutriScore:
     grade: A
     points: -4
@@ -174,68 +174,70 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 54.9
-    nr: 83.8
-    lim: 28.9
+    nrf: 64.8
+    nr: 91.8
+    lim: 26.9
     penalties:
       satFat: 0.6
-      freeSugar: 18.4
-      sodium: 9.9
+      freeSugar: 18
+      sodium: 8.3
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 34
       - name: "pickling cucumbers"
-        pct: 34
+        pct: 38
+      - name: "honey"
+        pct: 36
       - name: "carrots"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 15
     vitA: 10
+    vitC: 10
   processing:
-    minimallyProcessedPct: 96.4
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "horseradish root"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.689
-    estimatedShare: 0
+    load: 2.743
+    estimatedShare: 0.026
     ratios:
-      oligos: 1.372
+      oligos: 1.374
       fructose: 2.689
-      polyols: 0.6
+      polyols: 0.554
       lactose: 0
     perServing:
       fructan_g: 0.258
       gos_g: 0.017
       excessFructose_g: 0.403
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.12
-      total_g: 0.798
+      sorbitol_g: 0.011
+      mannitol_g: 0.111
+      total_g: 0.8
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -97,26 +97,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1729
+    energyKcal: 406
+    energyKj: 1699
     protein_g: 20.2
     fat_g: 22.1
     satFat_g: 5.2
-    carbs_g: 35
-    fiber_g: 8.5
+    carbs_g: 36.7
+    fiber_g: 9.8
     sugar_g: 5.7
     sodium_mg: 576
-    availableCarb_g: 26.3
+    availableCarb_g: 26.6
   glycemic:
-    gi: 65
+    gi: 64
     gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -128,19 +128,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.7
-    nr: 51.3
-    lim: 13.5
+    nrf: 39.6
+    nr: 53.3
+    lim: 13.7
     penalties:
-      satFat: 6.3
-      freeSugar: 1.1
-      sodium: 6.1
+      satFat: 6.4
+      freeSugar: 1.2
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
-        pct: 37
+        pct: 35
       - name: "ripe avocados"
-        pct: 29
+        pct: 30
       - name: "eggs"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,8 +168,8 @@ nutrition:
     vitA: 17
     calcium: 14
   processing:
-    minimallyProcessedPct: 60.7
-    ultraProcessedPct: 36.6
+    minimallyProcessedPct: 61.7
+    ultraProcessedPct: 35.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -185,15 +185,15 @@ nutrition:
       oligos: 1.141
       fructose: 5.076
       polyols: 1
-      lactose: 0.202
+      lactose: 0.306
     perServing:
       fructan_g: 0.203
       gos_g: 0.114
       excessFructose_g: 0.761
-      lactose_g: 0.202
+      lactose_g: 0.306
       sorbitol_g: 0
       mannitol_g: 0.2
-      total_g: 1.481
+      total_g: 1.585
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

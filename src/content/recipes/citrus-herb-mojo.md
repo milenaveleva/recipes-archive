@@ -91,23 +91,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 371
+    energyKcal: 87
+    energyKj: 366
     protein_g: 0.2
     fat_g: 9
     satFat_g: 1.3
     carbs_g: 1.5
     fiber_g: 0.2
-    sugar_g: 1
+    sugar_g: 0.9
     sodium_mg: 3
     availableCarb_g: 1.3
   glycemic:
-    gi: 38
+    gi: 36
     gl: 0
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 60
   nutriScore:
     grade: C
     points: 4
@@ -121,17 +121,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.3
-    nr: 38.1
-    lim: 8.8
+    nrf: 27.7
+    nr: 36.6
+    lim: 9
     penalties:
-      satFat: 7.1
-      freeSugar: 1.5
-      sodium: 0.1
+      satFat: 7.2
+      freeSugar: 1.6
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 90
+        pct: 92
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -149,7 +149,7 @@ nutrition:
     band: low
     lowFodmap: true
     load: 0.43
-    estimatedShare: 0
+    estimatedShare: 0.001
     ratios:
       oligos: 0.073
       fructose: 0.43
@@ -169,11 +169,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

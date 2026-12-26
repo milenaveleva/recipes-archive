@@ -80,23 +80,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 554
+    energyKcal: 130
+    energyKj: 545
     protein_g: 4.6
     fat_g: 4.6
     satFat_g: 2
-    carbs_g: 18
+    carbs_g: 17.9
     fiber_g: 0.6
     sugar_g: 12.8
     sodium_mg: 60
-    availableCarb_g: 17.5
+    availableCarb_g: 17.4
   glycemic:
-    gi: 67
+    gi: 66
     gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 5
@@ -110,19 +110,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.7
-    nr: 21.7
-    lim: 26.4
+    nrf: -4.8
+    nr: 22
+    lim: 26.9
     penalties:
-      satFat: 7.6
-      freeSugar: 16.9
+      satFat: 7.7
+      freeSugar: 17.2
       sodium: 2
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 29
+        pct: 31
       - name: "dark chocolate"
-        pct: 23
+        pct: 22
       - name: "egg yolks"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -132,8 +132,8 @@ nutrition:
     copper: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 64.5
-    ultraProcessedPct: 22.6
+    minimallyProcessedPct: 64.8
+    ultraProcessedPct: 22.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

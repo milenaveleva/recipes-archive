@@ -105,19 +105,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1078
-    protein_g: 8.1
+    energyKcal: 244
+    energyKj: 1021
+    protein_g: 7.6
     fat_g: 11.4
     satFat_g: 1.2
-    carbs_g: 35.2
-    fiber_g: 9.9
-    sugar_g: 5.8
+    carbs_g: 32.5
+    fiber_g: 9.3
+    sugar_g: 5.2
     sodium_mg: 69
-    availableCarb_g: 25.1
+    availableCarb_g: 23
   glycemic:
     gi: 62
-    gl: 15
+    gl: 14
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -136,33 +136,33 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.4
-    nr: 85.9
-    lim: 3.5
+    nrf: 82.9
+    nr: 86.6
+    lim: 3.7
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 35
+        pct: 38
       - name: "potatoes"
-        pct: 30
+        pct: 28
       - name: "savoy cabbage"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 119
     vitC: 60
     vitB6: 42
-    vitE: 34
     copper: 32
     manganese: 32
     folate: 30
-    niacin: 21
+    vitE: 27
     magnesium: 21
+    niacin: 20
     potassium: 19
     thiamin: 18
     vitA: 15
@@ -187,16 +187,16 @@ nutrition:
     ratios:
       oligos: 3.093
       fructose: 0.503
-      polyols: 1.333
+      polyols: 0.923
       lactose: 0.045
     perServing:
       fructan_g: 0.573
       gos_g: 0.085
       excessFructose_g: 0.075
       lactose_g: 0.045
-      sorbitol_g: 0.267
+      sorbitol_g: 0.185
       mannitol_g: 0
-      total_g: 1.045
+      total_g: 0.963
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

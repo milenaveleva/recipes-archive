@@ -162,8 +162,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 826
+    energyKcal: 203
+    energyKj: 848
     protein_g: 2.6
     fat_g: 8.7
     satFat_g: 1
@@ -193,16 +193,16 @@ nutrition:
     score: 2
     band: poor
     nrf: -1.6
-    nr: 16.7
-    lim: 18.3
+    nr: 16.2
+    lim: 17.9
     penalties:
-      satFat: 2.6
-      freeSugar: 15.6
+      satFat: 2.5
+      freeSugar: 15.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 27
+        pct: 29
       - name: "raw walnuts"
         pct: 22
       - name: "extra virgin olive oil"

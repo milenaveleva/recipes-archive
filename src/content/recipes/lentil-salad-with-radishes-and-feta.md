@@ -104,23 +104,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 652
-    energyKj: 2729
-    protein_g: 25.9
+    energyKcal: 657
+    energyKj: 2747
+    protein_g: 25.7
     fat_g: 41.9
     satFat_g: 12
-    carbs_g: 51.1
-    fiber_g: 14.9
+    carbs_g: 52.6
+    fiber_g: 16.7
     sugar_g: 18.6
     sodium_mg: 1261
-    availableCarb_g: 36.1
+    availableCarb_g: 35.7
   glycemic:
     gi: 33
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -1
@@ -128,18 +128,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 24.2
-    nr: 46.3
-    lim: 22.1
+    nrf: 24.9
+    nr: 46.9
+    lim: 22
     penalties:
-      satFat: 9.2
+      satFat: 9.1
       freeSugar: 4.5
       sodium: 8.4
     coverage: 1
@@ -149,13 +149,13 @@ nutrition:
       - name: "feta cheese"
         pct: 21
       - name: "French lentils"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 54
     riboflavin: 53
-    niacin: 47
+    niacin: 46
     pantothenicAcid: 45
     vitB6: 45
     folate: 42
@@ -183,21 +183,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.104
+    load: 6.64
     estimatedShare: 0
     ratios:
       oligos: 4.133
       fructose: 6.228
-      polyols: 0.876
+      polyols: 0.412
       lactose: 0.015
     perServing:
       fructan_g: 0.877
       gos_g: 0.36
       excessFructose_g: 0.934
       lactose_g: 0.015
-      sorbitol_g: 0.175
-      mannitol_g: 0.125
-      total_g: 2.486
+      sorbitol_g: 0.082
+      mannitol_g: 0
+      total_g: 2.268
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

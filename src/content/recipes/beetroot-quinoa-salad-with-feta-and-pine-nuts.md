@@ -100,19 +100,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 712
-    energyKj: 2978
-    protein_g: 23.6
-    fat_g: 33.7
+    energyKcal: 696
+    energyKj: 2912
+    protein_g: 23.1
+    fat_g: 33.2
     satFat_g: 9.4
-    carbs_g: 84.2
-    fiber_g: 11
-    sugar_g: 24
+    carbs_g: 81.5
+    fiber_g: 10.7
+    sugar_g: 23.9
     sodium_mg: 1265
-    availableCarb_g: 73.1
+    availableCarb_g: 70.8
   glycemic:
     gi: 54
-    gl: 39
+    gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -130,21 +130,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.4
-    nr: 49.8
-    lim: 17.4
+    nrf: 32.9
+    nr: 50.6
+    lim: 17.8
     penalties:
-      satFat: 6.6
-      freeSugar: 3
-      sodium: 7.7
+      satFat: 6.8
+      freeSugar: 3.1
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "white quinoa"
-        pct: 41
+        pct: 39
       - name: "feta cheese"
         pct: 19
       - name: "pine nuts"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -159,8 +159,8 @@ nutrition:
     iron: 46
     vitB6: 43
     vitE: 41
-    niacin: 41
     vitA: 40
+    niacin: 40
     thiamin: 35
     vitB12: 35
     pantothenicAcid: 30
@@ -170,7 +170,7 @@ nutrition:
     selenium: 18
   processing:
     minimallyProcessedPct: 66.3
-    ultraProcessedPct: 8.2
+    ultraProcessedPct: 7.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,7 +206,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

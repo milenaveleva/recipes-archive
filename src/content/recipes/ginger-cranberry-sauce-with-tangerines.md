@@ -72,23 +72,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 541
-    protein_g: 0.6
+    energyKcal: 123
+    energyKj: 515
+    protein_g: 0.5
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 32.7
-    fiber_g: 1.9
-    sugar_g: 28.5
+    carbs_g: 30.6
+    fiber_g: 1.6
+    sugar_g: 27.2
     sodium_mg: 3
-    availableCarb_g: 30.8
+    availableCarb_g: 29
   glycemic:
-    gi: 61
-    gl: 19
+    gi: 62
+    gl: 18
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: C
     points: 5
@@ -101,23 +101,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -3.2
-    nr: 33.8
-    lim: 37
+    nrf: -3.9
+    nr: 34.4
+    lim: 38.3
     penalties:
       satFat: 0.1
-      freeSugar: 36.8
+      freeSugar: 38.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 67
-      - name: "cranberries"
-        pct: 13
+        pct: 72
       - name: "tangerines"
-        pct: 12
+        pct: 11
+      - name: "cranberries"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -132,11 +132,11 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.086
+    load: 1.084
     estimatedShare: 0
     ratios:
       oligos: 0.155
-      fructose: 1.086
+      fructose: 1.084
       polyols: 0
       lactose: 0
     perServing:
@@ -155,6 +155,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -77,7 +77,7 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45.6
+    grams: 47.3
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -102,26 +102,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 568
-    energyKj: 2376
-    protein_g: 19
-    fat_g: 25.5
+    energyKcal: 563
+    energyKj: 2356
+    protein_g: 18.5
+    fat_g: 25.7
     satFat_g: 5.7
-    carbs_g: 73
-    fiber_g: 11.5
-    sugar_g: 13.1
+    carbs_g: 70.1
+    fiber_g: 11.2
+    sugar_g: 12.8
     sodium_mg: 385
-    availableCarb_g: 61.5
+    availableCarb_g: 58.9
   glycemic:
     gi: 60
-    gl: 36
+    gl: 34
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 91
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -132,19 +132,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.3
-    nr: 44.4
+    nrf: 36.4
+    nr: 44.5
     lim: 8.1
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 0.1
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "shelled plain pistachios"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,8 +156,8 @@ nutrition:
     niacin: 56
     magnesium: 36
     zinc: 36
+    vitE: 33
     phosphorus: 33
-    vitE: 32
     thiamin: 32
     vitB6: 31
     folate: 29
@@ -170,7 +170,7 @@ nutrition:
     vitA: 15
     riboflavin: 15
   processing:
-    minimallyProcessedPct: 89.6
+    minimallyProcessedPct: 89.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

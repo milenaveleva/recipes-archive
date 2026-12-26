@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
     starchForm: biscuit
@@ -103,19 +103,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 202
-    energyKj: 847
-    protein_g: 4
-    fat_g: 9.3
+    energyKcal: 199
+    energyKj: 834
+    protein_g: 3.9
+    fat_g: 9.2
     satFat_g: 1.3
-    carbs_g: 27.2
+    carbs_g: 26.8
     fiber_g: 3.1
     sugar_g: 8.9
     sodium_mg: 106
-    availableCarb_g: 24.1
+    availableCarb_g: 23.7
   glycemic:
     gi: 49
-    gl: 12
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -133,28 +133,28 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13
-    nr: 27.1
-    lim: 14.1
+    nrf: 12.6
+    nr: 26.9
+    lim: 14.3
     penalties:
-      satFat: 3.2
-      freeSugar: 8.6
+      satFat: 3.3
+      freeSugar: 8.7
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 35
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 29
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 29
+    manganese: 38
+    copper: 14
     vitE: 13
-    copper: 11
-    niacin: 10
+    niacin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -168,18 +168,18 @@ nutrition:
     load: 3.651
     estimatedShare: 0
     ratios:
-      oligos: 1.052
+      oligos: 1.064
       fructose: 3.651
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.219
-      gos_g: 0.096
+      fructan_g: 0.223
+      gos_g: 0.095
       excessFructose_g: 0.548
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.862
+      total_g: 0.866
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -187,7 +187,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -195,8 +194,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

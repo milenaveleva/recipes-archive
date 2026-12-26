@@ -186,16 +186,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2443
-    protein_g: 19.1
-    fat_g: 27.5
+    energyKcal: 599
+    energyKj: 2508
+    protein_g: 18.6
+    fat_g: 27.4
     satFat_g: 9
-    carbs_g: 76.5
+    carbs_g: 75.7
     fiber_g: 12.4
     sugar_g: 22.5
     sodium_mg: 428
-    availableCarb_g: 64.1
+    availableCarb_g: 63.3
   glycemic:
     gi: 54
     gl: 34
@@ -204,8 +204,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -217,21 +217,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.2
-    nr: 80.3
-    lim: 11.1
+    nrf: 67.2
+    nr: 78
+    lim: 10.8
     penalties:
-      satFat: 7.7
+      satFat: 7.5
       freeSugar: 0.2
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 33
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
       - name: "halloumi"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -253,7 +253,7 @@ nutrition:
     thiamin: 12
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 80.2
+    minimallyProcessedPct: 81
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -288,7 +288,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

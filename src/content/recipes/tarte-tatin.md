@@ -82,8 +82,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 569
-    energyKj: 2379
+    energyKcal: 564
+    energyKj: 2361
     protein_g: 7.9
     fat_g: 29.4
     satFat_g: 4.2
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.7
-    nr: 23.6
-    lim: 10.9
+    nrf: 12.8
+    nr: 23.8
+    lim: 11
     penalties:
       satFat: 3.7
-      freeSugar: 7.2
+      freeSugar: 7.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 44
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 31
       - name: "honey"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -152,21 +152,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.338
+    load: 36.073
     estimatedShare: 0
     ratios:
       oligos: 2.368
       fructose: 33.713
-      polyols: 1.625
+      polyols: 2.36
       lactose: 0
     perServing:
       fructan_g: 0.534
       gos_g: 0.176
       excessFructose_g: 5.057
       lactose_g: 0
-      sorbitol_g: 0.325
+      sorbitol_g: 0.472
       mannitol_g: 0
-      total_g: 6.092
+      total_g: 6.239
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -174,9 +174,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

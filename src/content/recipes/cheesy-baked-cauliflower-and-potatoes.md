@@ -84,9 +84,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 962
-    protein_g: 10.8
+    energyKcal: 228
+    energyKj: 954
+    protein_g: 10.4
     fat_g: 15
     satFat_g: 9.3
     carbs_g: 15
@@ -114,11 +114,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.6
-    nr: 62.8
-    lim: 24.3
+    nrf: 38.5
+    nr: 63
+    lim: 24.5
     penalties:
-      satFat: 20.3
+      satFat: 20.5
       freeSugar: 0
       sodium: 4
     coverage: 1
@@ -128,7 +128,7 @@ nutrition:
       - name: "mozzarella"
         pct: 35
       - name: "potatoes"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -149,7 +149,7 @@ nutrition:
     manganese: 10
   processing:
     minimallyProcessedPct: 27.3
-    ultraProcessedPct: 37.8
+    ultraProcessedPct: 37.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -162,18 +162,18 @@ nutrition:
     load: 10.564
     estimatedShare: 0.003
     ratios:
-      oligos: 0.368
+      oligos: 0.374
       fructose: 0.907
       polyols: 10.564
       lactose: 1.002
     perServing:
-      fructan_g: 0.062
+      fructan_g: 0.063
       gos_g: 0.012
       excessFructose_g: 0.136
       lactose_g: 1.002
       sorbitol_g: 0.007
       mannitol_g: 2.113
-      total_g: 3.331
+      total_g: 3.332
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

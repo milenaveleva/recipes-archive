@@ -76,8 +76,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1231
+    energyKcal: 290
+    energyKj: 1215
     protein_g: 5.2
     fat_g: 15.2
     satFat_g: 2.2
@@ -107,17 +107,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 43.8
+    nrf: 40.4
+    nr: 44.4
     lim: 4
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "waxy potatoes"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 34
       - name: "plant-based cooking cream"
@@ -139,8 +139,8 @@ nutrition:
     vitK: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 87.1
-    ultraProcessedPct: 12.9
+    minimallyProcessedPct: 86.8
+    ultraProcessedPct: 13.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -171,6 +171,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

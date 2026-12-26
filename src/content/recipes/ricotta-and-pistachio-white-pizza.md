@@ -113,9 +113,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1033
-    energyKj: 4323
-    protein_g: 47.6
+    energyKcal: 1003
+    energyKj: 4196
+    protein_g: 46.4
     fat_g: 48.6
     satFat_g: 20.6
     carbs_g: 102.7
@@ -143,17 +143,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.1
-    nr: 37
-    lim: 12.9
+    nrf: 24.6
+    nr: 37.9
+    lim: 13.3
     penalties:
-      satFat: 10
+      satFat: 10.3
       freeSugar: 0.3
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 45
+        pct: 43
       - name: "mozzarella"
         pct: 16
       - name: "ricotta"
@@ -162,7 +162,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 197
-    niacin: 97
+    niacin: 95
     selenium: 78
     phosphorus: 71
     copper: 69
@@ -182,8 +182,8 @@ nutrition:
     potassium: 20
     choline: 10
   processing:
-    minimallyProcessedPct: 63.9
-    ultraProcessedPct: 14.5
+    minimallyProcessedPct: 63.3
+    ultraProcessedPct: 14.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -198,16 +198,16 @@ nutrition:
     ratios:
       oligos: 8.409
       fructose: 0.657
-      polyols: 0.023
-      lactose: 4.534
+      polyols: 0.016
+      lactose: 4.646
     perServing:
       fructan_g: 1.426
       gos_g: 1.097
       excessFructose_g: 0.099
-      lactose_g: 4.534
-      sorbitol_g: 0.005
+      lactose_g: 4.646
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 7.16
+      total_g: 7.271
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

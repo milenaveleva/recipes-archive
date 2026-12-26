@@ -117,9 +117,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 690
-    energyKj: 2888
-    protein_g: 31.9
+    energyKcal: 681
+    energyKj: 2850
+    protein_g: 31.2
     fat_g: 25.5
     satFat_g: 9.9
     carbs_g: 83.1
@@ -147,17 +147,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28
-    nr: 48.8
-    lim: 20.8
+    nrf: 27.8
+    nr: 48.9
+    lim: 21.1
     penalties:
-      satFat: 7.2
-      freeSugar: 10
+      satFat: 7.3
+      freeSugar: 10.1
       sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat braided loaf"
-        pct: 37
+        pct: 35
       - name: "quark"
         pct: 22
       - name: "eggs"
@@ -168,11 +168,11 @@ nutrition:
     vitC: 132
     manganese: 99
     selenium: 75
-    niacin: 62
-    thiamin: 36
-    vitE: 32
+    niacin: 61
+    thiamin: 35
     copper: 32
     riboflavin: 31
+    vitE: 30
     pantothenicAcid: 26
     choline: 26
     phosphorus: 26
@@ -187,8 +187,8 @@ nutrition:
     vitA: 10
     vitK: 10
   processing:
-    minimallyProcessedPct: 28.4
-    ultraProcessedPct: 46.2
+    minimallyProcessedPct: 29.3
+    ultraProcessedPct: 45.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

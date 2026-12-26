@@ -36,16 +36,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 120
-    energyKj: 500
-    protein_g: 6
+    energyKcal: 114
+    energyKj: 477
+    protein_g: 5.9
     fat_g: 3.9
     satFat_g: 0.4
-    carbs_g: 15.8
+    carbs_g: 15.1
     fiber_g: 2.7
     sugar_g: 0.3
     sodium_mg: 2
-    availableCarb_g: 13.1
+    availableCarb_g: 12.4
   glycemic:
     gi: 16
     gl: 2
@@ -55,36 +55,35 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -7
+    points: -8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 37.2
-    nr: 39.1
-    lim: 1.9
+    nrf: 36.8
+    nr: 38.7
+    lim: 2
     penalties:
-      satFat: 1.8
+      satFat: 1.9
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 75
+        pct: 73
       - name: "sunflower oil"
-        pct: 25
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 25
     manganese: 19
-    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -114,7 +113,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

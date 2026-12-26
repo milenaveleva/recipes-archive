@@ -140,8 +140,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 996
+    energyKcal: 246
+    energyKj: 1031
     protein_g: 13.8
     fat_g: 15.7
     satFat_g: 3.2
@@ -171,19 +171,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.6
-    nr: 81.6
-    lim: 8
+    nrf: 71.2
+    nr: 78.9
+    lim: 7.8
     penalties:
-      satFat: 6.6
+      satFat: 6.4
       freeSugar: 0.2
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 25
+        pct: 24
       - name: "hemp hearts"
-        pct: 23
+        pct: 24
       - name: "pumpkin seeds"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -202,9 +202,9 @@ nutrition:
     zinc: 23
     vitB12: 19
     vitB6: 17
+    selenium: 16
     folate: 14
     iron: 13
-    selenium: 13
     potassium: 12
     pantothenicAcid: 11
     calcium: 11
@@ -218,21 +218,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.527
+    load: 2.53
     estimatedShare: 0.296
     ratios:
-      oligos: 2.527
+      oligos: 2.53
       fructose: 0.151
-      polyols: 0.305
-      lactose: 1.604
+      polyols: 1.581
+      lactose: 2.457
     perServing:
-      fructan_g: 0.398
+      fructan_g: 0.399
       gos_g: 0.251
       excessFructose_g: 0.023
-      lactose_g: 1.604
-      sorbitol_g: 0.043
-      mannitol_g: 0.061
-      total_g: 2.379
+      lactose_g: 2.457
+      sorbitol_g: 0.075
+      mannitol_g: 0.316
+      total_g: 3.521
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

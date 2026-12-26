@@ -32,7 +32,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, finely chopped
@@ -134,19 +134,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 505
-    energyKj: 2111
-    protein_g: 28.7
+    energyKcal: 500
+    energyKj: 2092
+    protein_g: 27.9
     fat_g: 14.8
-    satFat_g: 2.4
-    carbs_g: 71.5
-    fiber_g: 9.9
-    sugar_g: 10.8
+    satFat_g: 2.5
+    carbs_g: 68.9
+    fiber_g: 9.8
+    sugar_g: 10.7
     sodium_mg: 512
-    availableCarb_g: 61.7
+    availableCarb_g: 59
   glycemic:
     gi: 51
-    gl: 31
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -158,24 +158,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.6
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 50.8
-    lim: 8.2
+    nrf: 43.1
+    nr: 51.5
+    lim: 8.4
     penalties:
-      satFat: 2.3
+      satFat: 2.5
       freeSugar: 1.4
-      sodium: 4.4
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "whole-wheat capellini"
-        pct: 56
+        pct: 55
       - name: "garlic-infused olive oil"
         pct: 18
       - name: "large shrimp"
@@ -185,11 +185,11 @@ nutrition:
   micronutrients:
     manganese: 115
     selenium: 114
-    niacin: 67
+    niacin: 66
     copper: 63
-    vitK: 55
+    vitK: 54
+    vitE: 38
     magnesium: 37
-    vitE: 36
     iron: 33
     thiamin: 26
     zinc: 25
@@ -202,8 +202,8 @@ nutrition:
     folate: 15
     calcium: 15
   processing:
-    minimallyProcessedPct: 93
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 92.5
+    ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -232,13 +232,13 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

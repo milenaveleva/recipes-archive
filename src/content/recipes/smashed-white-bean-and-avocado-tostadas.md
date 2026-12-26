@@ -94,7 +94,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 3 corn tostada shells
@@ -116,18 +116,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1145
-    protein_g: 8.7
+    energyKcal: 275
+    energyKj: 1150
+    protein_g: 8.6
     fat_g: 15.4
     satFat_g: 2.7
-    carbs_g: 29.7
-    fiber_g: 8.6
-    sugar_g: 2.4
+    carbs_g: 30.3
+    fiber_g: 9.8
+    sugar_g: 2.1
     sodium_mg: 49
-    availableCarb_g: 21.1
+    availableCarb_g: 20.6
   glycemic:
-    gi: 35
+    gi: 36
     gl: 7
     giBand: low
     glBand: low
@@ -135,7 +135,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -6
+    points: -7
     category: general
     version: "2023"
     coverage: 1
@@ -147,19 +147,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.1
-    nr: 45
-    lim: 6
+    nrf: 40.4
+    nr: 46.5
+    lim: 6.1
     penalties:
-      satFat: 4.8
+      satFat: 5
       freeSugar: 0.3
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 39
+        pct: 40
       - name: "white beans"
-        pct: 30
+        pct: 29
       - name: "olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,16 +174,16 @@ nutrition:
     vitB6: 18
     vitK: 16
     magnesium: 16
+    vitE: 15
     potassium: 15
-    vitE: 14
     phosphorus: 14
     zinc: 14
     vitC: 12
     riboflavin: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 88.8
-    ultraProcessedPct: 11.2
+    minimallyProcessedPct: 88.9
+    ultraProcessedPct: 11.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,14 +199,14 @@ nutrition:
     ratios:
       oligos: 5.101
       fructose: 0.228
-      polyols: 0.004
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.926
       gos_g: 0.233
       excessFructose_g: 0.034
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
       total_g: 1.194
     method: FODMAP v2 (Varney 2017 cut-offs)

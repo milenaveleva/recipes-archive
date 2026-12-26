@@ -41,7 +41,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 48 g spring onion greens, finely chopped
@@ -183,18 +183,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 909
+    energyKcal: 232
+    energyKj: 970
     protein_g: 15.2
     fat_g: 8.2
-    satFat_g: 1.1
-    carbs_g: 25.4
+    satFat_g: 1.2
+    carbs_g: 28.5
     fiber_g: 8.2
-    sugar_g: 6.6
+    sugar_g: 6.2
     sodium_mg: 201
-    availableCarb_g: 17.2
+    availableCarb_g: 20.3
   glycemic:
-    gi: 33
+    gi: 31
     gl: 6
     giBand: low
     glBand: low
@@ -207,35 +207,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 8
     band: high
-    nrf: 81.7
-    nr: 88.3
-    lim: 6.6
+    nrf: 77
+    nr: 83.3
+    lim: 6.3
     penalties:
-      satFat: 2.6
+      satFat: 2.5
       freeSugar: 0
-      sodium: 4
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 46
+        pct: 49
       - name: "canned crushed tomatoes"
         pct: 15
       - name: "lentils"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 65
     manganese: 51
     niacin: 37
-    vitA: 28
+    vitA: 29
     riboflavin: 23
     vitK: 22
     vitB6: 22
@@ -246,40 +246,42 @@ nutrition:
     phosphorus: 18
     vitC: 17
     potassium: 15
-    pantothenicAcid: 13
-    folate: 13
+    pantothenicAcid: 14
+    folate: 14
     zinc: 12
+    calcium: 10
   processing:
-    minimallyProcessedPct: 85.4
+    minimallyProcessedPct: 85.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.475
-    estimatedShare: 0.093
+    load: 2.536
+    estimatedShare: 0.122
     ratios:
-      oligos: 1.204
+      oligos: 1.205
       fructose: 2.465
-      polyols: 1.943
+      polyols: 2.414
       lactose: 0
     perServing:
       fructan_g: 0.201
       gos_g: 0.084
       excessFructose_g: 0.37
       lactose_g: 0
-      sorbitol_g: 0.002
-      mannitol_g: 0.389
-      total_g: 1.045
+      sorbitol_g: 0.014
+      mannitol_g: 0.483
+      total_g: 1.152
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 820
+    energyKcal: 207
+    energyKj: 864
     protein_g: 3.8
     fat_g: 9.3
     satFat_g: 1.8
@@ -82,21 +82,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 0
-    nr: 20.6
-    lim: 20.6
+    nrf: -0.1
+    nr: 19.5
+    lim: 19.6
     penalties:
-      satFat: 4.7
-      freeSugar: 15.8
+      satFat: 4.5
+      freeSugar: 15
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw cashew butter"
         pct: 57
       - name: "raw honey"
-        pct: 29
+        pct: 30
       - name: "puffed brown rice cereal"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

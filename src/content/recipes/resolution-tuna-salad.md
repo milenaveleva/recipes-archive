@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: ripe tomatoes or cherry tomatoes
     grams: 240
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 50 g olives
@@ -109,23 +109,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1653
-    protein_g: 22.3
-    fat_g: 29.9
+    energyKcal: 398
+    energyKj: 1663
+    protein_g: 22.4
+    fat_g: 30
     satFat_g: 4.5
-    carbs_g: 9.7
-    fiber_g: 2.5
-    sugar_g: 4.8
-    sodium_mg: 397
-    availableCarb_g: 7.1
+    carbs_g: 10.8
+    fiber_g: 2.3
+    sugar_g: 5.5
+    sodium_mg: 395
+    availableCarb_g: 8.4
   glycemic:
-    gi: 33
-    gl: 2
+    gi: 32
+    gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 32
+    measuredGiPct: 44
   nutriScore:
     grade: A
     points: -1
@@ -140,19 +140,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.9
-    nr: 44.1
+    nrf: 36.1
+    nr: 46.3
     lim: 10.2
     penalties:
       satFat: 5.7
       freeSugar: 0.2
-      sodium: 4.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 52
+        pct: 51
       - name: "canned tuna in oil (2 cans)"
-        pct: 35
+        pct: 34
+      - name: "ripe tomatoes or cherry tomatoes"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -160,12 +162,13 @@ nutrition:
     niacin: 81
     vitK: 71
     vitB12: 64
-    vitE: 42
-    vitC: 28
+    vitE: 44
+    vitC: 32
     vitD: 23
     phosphorus: 22
     copper: 19
-    iron: 15
+    iron: 14
+    vitA: 13
     pantothenicAcid: 13
     riboflavin: 12
     vitB6: 11
@@ -174,7 +177,7 @@ nutrition:
     potassium: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 61.4
+    minimallyProcessedPct: 63
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -186,9 +189,9 @@ nutrition:
     load: 2.212
     estimatedShare: 0.057
     ratios:
-      oligos: 0.192
+      oligos: 0.196
       fructose: 2.116
-      polyols: 0.439
+      polyols: 0.096
       lactose: 0
     perServing:
       fructan_g: 0.015
@@ -196,19 +199,18 @@ nutrition:
       excessFructose_g: 0.317
       lactose_g: 0
       sorbitol_g: 0.019
-      mannitol_g: 0.088
-      total_g: 0.463
+      mannitol_g: 0.018
+      total_g: 0.394
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

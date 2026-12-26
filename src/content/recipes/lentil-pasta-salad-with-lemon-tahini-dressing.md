@@ -97,7 +97,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 90 ml red wine vinegar
@@ -146,7 +146,7 @@ ingredients:
     item: olive oil
     grams: 72
     milliliters: 78.8580044
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper to taste
@@ -158,21 +158,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2470
-    protein_g: 26.5
+    energyKcal: 586
+    energyKj: 2451
+    protein_g: 26.4
     fat_g: 24.9
-    satFat_g: 3.2
-    carbs_g: 74
+    satFat_g: 3.4
+    carbs_g: 71.8
     fiber_g: 15.3
-    sugar_g: 10.4
+    sugar_g: 10.3
     sodium_mg: 895
-    availableCarb_g: 58.8
+    availableCarb_g: 56.5
   glycemic:
     gi: 35
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 26
   nutriScore:
@@ -189,12 +189,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.3
-    nr: 43
-    lim: 10.7
+    nrf: 32.6
+    nr: 43.6
+    lim: 11
     penalties:
-      satFat: 2.7
-      freeSugar: 1.4
+      satFat: 2.9
+      freeSugar: 1.5
       sodium: 6.6
     coverage: 1
     energySources:
@@ -202,7 +202,7 @@ nutrition:
         pct: 43
       - name: "olive oil"
         pct: 18
-      - name: "Puy lentils"
+      - name: "kalamata olives"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -214,7 +214,7 @@ nutrition:
     iron: 30
     thiamin: 25
     manganese: 25
-    vitE: 23
+    vitE: 24
     magnesium: 18
     folate: 16
     potassium: 14
@@ -225,7 +225,7 @@ nutrition:
     vitB6: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 88.7
+    minimallyProcessedPct: 88.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -238,13 +238,13 @@ nutrition:
     estimatedShare: 0.692
     ratios:
       oligos: 7.18
-      fructose: 3.663
+      fructose: 3.665
       polyols: 0.036
       lactose: 0
     perServing:
       fructan_g: 0.993
       gos_g: 0.91
-      excessFructose_g: 0.549
+      excessFructose_g: 0.55
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0
@@ -255,9 +255,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

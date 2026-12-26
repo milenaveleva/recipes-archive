@@ -21,7 +21,7 @@ ingredients:
     item: lemon peel
     note: from 6 unwaxed lemons
     grams: 180
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -82,43 +82,43 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 15
-    energyKj: 61
+    energyKcal: 8
+    energyKj: 32
     protein_g: 0.2
     fat_g: 0
     satFat_g: 0
-    carbs_g: 3.8
+    carbs_g: 2.4
     fiber_g: 1.6
-    sugar_g: 2.2
+    sugar_g: 0.6
     sodium_mg: 573
-    availableCarb_g: 2.2
+    availableCarb_g: 0.8
   glycemic:
-    gi: 45
-    gl: 1
+    gi: 0
+    gl: 0
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 13
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 3.4
-    nr: 174.7
-    lim: 171.3
+    score: 1
+    band: poor
+    nrf: -95.6
+    nr: 227.3
+    lim: 323
     penalties:
-      satFat: 0.1
+      satFat: 0.4
       freeSugar: 0
-      sodium: 171.1
+      sodium: 322.6
     coverage: 1
     energySources:
       - name: "lemon peel"
@@ -126,7 +126,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 23
+    vitC: 21
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -137,27 +137,26 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.2
+    load: 0.096
     estimatedShare: 0
     ratios:
-      oligos: 0.09
-      fructose: 0.2
+      oligos: 0.063
+      fructose: 0.096
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.018
+      fructan_g: 0.013
       gos_g: 0
-      excessFructose_g: 0.03
+      excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.048
+      total_g: 0.027
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

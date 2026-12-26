@@ -111,9 +111,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2759
-    protein_g: 36.1
+    energyKcal: 642
+    energyKj: 2687
+    protein_g: 34.9
     fat_g: 35.5
     satFat_g: 18.8
     carbs_g: 50.7
@@ -142,28 +142,28 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
-    nr: 66.5
-    lim: 20.9
+    nrf: 46
+    nr: 67.5
+    lim: 21.5
     penalties:
-      satFat: 14.3
+      satFat: 14.6
       freeSugar: 0.9
-      sodium: 5.7
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "gomolya cheese"
         pct: 49
       - name: "slices whole-wheat sourdough bread"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 134
-    manganese: 88
-    vitK: 85
-    niacin: 66
+    manganese: 89
+    vitK: 86
+    niacin: 65
     riboflavin: 54
     selenium: 52
     vitA: 51
@@ -171,17 +171,17 @@ nutrition:
     calcium: 48
     zinc: 48
     phosphorus: 45
-    vitE: 35
     thiamin: 35
     copper: 34
+    vitE: 32
     vitB6: 29
     magnesium: 27
+    pantothenicAcid: 20
     folate: 20
-    pantothenicAcid: 19
     potassium: 19
     iron: 18
   processing:
-    minimallyProcessedPct: 20.7
+    minimallyProcessedPct: 20.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -216,6 +216,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

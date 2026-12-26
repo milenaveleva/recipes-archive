@@ -110,24 +110,24 @@ ingredients:
     item: organic lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 610
-    energyKj: 2553
-    protein_g: 19.3
+    energyKcal: 602
+    energyKj: 2519
+    protein_g: 19.2
     fat_g: 28.5
     satFat_g: 5
-    carbs_g: 76.2
+    carbs_g: 73.7
     fiber_g: 12.8
-    sugar_g: 8.2
+    sugar_g: 8.1
     sodium_mg: 167
-    availableCarb_g: 62.6
+    availableCarb_g: 60.8
   glycemic:
     gi: 50
-    gl: 31
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -139,18 +139,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 5
     band: moderate
-    nrf: 28.2
-    nr: 33.5
-    lim: 5.3
+    nrf: 27.8
+    nr: 33.2
+    lim: 5.4
     penalties:
-      satFat: 4.1
+      satFat: 4.2
       freeSugar: 0
       sodium: 1.2
     coverage: 1
@@ -160,7 +160,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 21
       - name: "walnuts"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -173,16 +173,16 @@ nutrition:
     zinc: 31
     vitK: 29
     thiamin: 27
-    vitE: 26
     folate: 25
     pantothenicAcid: 22
     vitB6: 22
+    vitE: 21
     riboflavin: 20
     calcium: 18
     iron: 17
     potassium: 14
   processing:
-    minimallyProcessedPct: 92
+    minimallyProcessedPct: 92.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -191,11 +191,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.467
+    load: 3.468
     estimatedShare: 0.599
     ratios:
-      oligos: 3.467
-      fructose: 0.34
+      oligos: 3.468
+      fructose: 0.343
       polyols: 0
       lactose: 0.014
     perServing:
@@ -205,7 +205,7 @@ nutrition:
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.835
+      total_g: 0.836
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

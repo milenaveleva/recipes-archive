@@ -89,26 +89,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 640
-    energyKj: 2677
-    protein_g: 42
-    fat_g: 24.6
-    satFat_g: 5.1
-    carbs_g: 63.2
-    fiber_g: 4.2
-    sugar_g: 2.6
+    energyKcal: 581
+    energyKj: 2430
+    protein_g: 39.9
+    fat_g: 20.4
+    satFat_g: 4.2
+    carbs_g: 61.4
+    fiber_g: 4.4
+    sugar_g: 2.5
     sodium_mg: 102
-    availableCarb_g: 59
+    availableCarb_g: 57.1
   glycemic:
     gi: 64
-    gl: 37
+    gl: 35
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -120,26 +120,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.5
-    nr: 35.4
-    lim: 4.8
+    nrf: 33.8
+    nr: 38.3
+    lim: 4.5
     penalties:
-      satFat: 4
+      satFat: 3.6
       freeSugar: 0.1
-      sodium: 0.7
+      sodium: 0.8
     coverage: 1
     energySources:
-      - name: "salmon fillet"
-        pct: 49
       - name: "couscous"
-        pct: 44
+        pct: 47
+      - name: "salmon fillet"
+        pct: 45
       - name: "plant-based cooking cream"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 172
-    niacin: 143
+    niacin: 141
     selenium: 73
     vitD: 66
     vitB6: 57
@@ -160,8 +160,8 @@ nutrition:
     zinc: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 94.5
-    ultraProcessedPct: 5.5
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 6.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -197,6 +197,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

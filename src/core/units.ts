@@ -6,7 +6,9 @@
  * millilitres. Volume resolves to millilitres only; a volume's weight comes
  * from the matched USDA food's portion (addLib's `initialGrams`), not here.
  *
- * The conversion factors are exact (US customary) constants — a self-contained
+ * The conversion factors are exact (US customary) constants, plus the Australian
+ * tablespoon (20 ml = 4 teaspoons, the metric cooking measure Australian
+ * recipes such as Monash University's use) as its own named unit — a self-contained
  * table is the right size for ~15 units and avoids a general-purpose
  * conversion dependency plus the id-aliasing shim its abbreviations would
  * still require. Keys are the canonical unit ids emitted by `parse-ingredient`
@@ -14,14 +16,22 @@
  */
 import type { Dimension, MetricAmount } from './types';
 
-/** Volume unit → millilitres (US customary, plus metric volumes). */
+/** The US customary tablespoon, ml. */
+export const TABLESPOON_ML = 14.7868;
+/** The Australian tablespoon, ml: 20 ml, four 5 ml teaspoons. */
+export const AU_TABLESPOON_ML = 20;
+/** Canonical id of the Australian tablespoon. */
+export const AU_TABLESPOON = 'australian tablespoon';
+
+/** Volume unit → millilitres (US customary, plus metric volumes and the Australian tablespoon). */
 const ML_PER: Record<string, number> = {
   milliliter: 1,
   centiliter: 10,
   deciliter: 100,
   liter: 1000,
   teaspoon: 4.92892,
-  tablespoon: 14.7868,
+  tablespoon: TABLESPOON_ML,
+  [AU_TABLESPOON]: AU_TABLESPOON_ML,
   'fluid ounce': 29.5735,
   cup: 236.588,
   pint: 473.176,
@@ -65,6 +75,10 @@ const UNIT_ALIASES: Record<string, string> = {
   tbs: 'tablespoon',
   tbl: 'tablespoon',
   tablespoons: 'tablespoon',
+  'au tbsp': AU_TABLESPOON,
+  'au tablespoon': AU_TABLESPOON,
+  'au tablespoons': AU_TABLESPOON,
+  'australian tablespoons': AU_TABLESPOON,
   c: 'cup',
   cups: 'cup',
   'fl oz': 'fluid ounce',
@@ -116,6 +130,12 @@ export function canonicalUnit(unit?: string | null): string | null {
   const u = trimmed.toLowerCase();
   if (!u) return null;
   return UNIT_ALIASES[u] ?? u;
+}
+
+/** Whether a unit is a measuring spoon (a teaspoon, a US or an Australian tablespoon). */
+export function isSpoonUnit(unit?: string | null): boolean {
+  const u = canonicalUnit(unit);
+  return u === 'teaspoon' || u === 'tablespoon' || u === AU_TABLESPOON;
 }
 
 /** The physical dimension of a unit, or null when unrecognised. */

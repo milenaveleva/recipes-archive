@@ -103,7 +103,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 30 g flaked almonds
@@ -127,12 +127,12 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 402
-    energyKj: 1681
+    energyKj: 1682
     protein_g: 11.7
     fat_g: 16.8
     satFat_g: 2.6
-    carbs_g: 52.6
-    fiber_g: 5.3
+    carbs_g: 52.9
+    fiber_g: 5.4
     sugar_g: 22.3
     sodium_mg: 182
     availableCarb_g: 47.3
@@ -157,11 +157,11 @@ nutrition:
     score: 5
     band: moderate
     nrf: 22.7
-    nr: 35
+    nr: 35.1
     lim: 12.4
     penalties:
       satFat: 3.2
-      freeSugar: 7.2
+      freeSugar: 7.1
       sodium: 2
     coverage: 1
     energySources:
@@ -170,7 +170,7 @@ nutrition:
       - name: "whole-wheat semolina"
         pct: 19
       - name: "whole-wheat flour"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -188,8 +188,8 @@ nutrition:
     zinc: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 96.3
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 96.5
+    ultraProcessedPct: 3.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,17 +199,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.305
+    load: 7.307
     estimatedShare: 0
     ratios:
       oligos: 3.734
-      fructose: 6.055
+      fructose: 6.057
       polyols: 1.25
       lactose: 0.06
     perServing:
       fructan_g: 0.749
       gos_g: 0.218
-      excessFructose_g: 0.908
+      excessFructose_g: 0.909
       lactose_g: 0.06
       sorbitol_g: 0.25
       mannitol_g: 0.103
@@ -221,7 +221,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

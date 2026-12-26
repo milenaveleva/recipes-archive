@@ -51,18 +51,18 @@ ingredients:
     note: finely grated
     grams: 3
     milliliters: 7.39338
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 431
+    energyKcal: 109
+    energyKj: 455
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 27
+    carbs_g: 26.9
     fiber_g: 0.1
     sugar_g: 25.5
     sodium_mg: 2
@@ -87,19 +87,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -32.7
-    nr: 16.9
-    lim: 49.6
+    nrf: -31.1
+    nr: 16
+    lim: 47.1
     penalties:
       satFat: 0.1
-      freeSugar: 49.5
+      freeSugar: 46.9
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 93
+        pct: 91
       - name: "fresh lemon juice"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -114,17 +114,17 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.232
+    load: 0.229
     estimatedShare: 0
     ratios:
-      oligos: 0.057
-      fructose: 0.232
+      oligos: 0.056
+      fructose: 0.229
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.011
       gos_g: 0
-      excessFructose_g: 0.035
+      excessFructose_g: 0.034
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -134,7 +134,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

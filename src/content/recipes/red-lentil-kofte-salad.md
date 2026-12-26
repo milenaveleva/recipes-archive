@@ -127,7 +127,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -162,18 +162,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 435
-    energyKj: 1819
-    protein_g: 18.2
-    fat_g: 13.5
+    energyKcal: 430
+    energyKj: 1799
+    protein_g: 18
+    fat_g: 13.6
     satFat_g: 2
-    carbs_g: 65
-    fiber_g: 11.7
-    sugar_g: 7.8
-    sodium_mg: 30
-    availableCarb_g: 53.3
+    carbs_g: 64.7
+    fiber_g: 11.6
+    sugar_g: 8.3
+    sodium_mg: 29
+    availableCarb_g: 53.1
   glycemic:
-    gi: 28
+    gi: 29
     gl: 14
     giBand: low
     glBand: medium
@@ -186,16 +186,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
     score: 7
     band: moderate
-    nrf: 59.7
-    nr: 62.6
-    lim: 2.8
+    nrf: 61.2
+    nr: 64
+    lim: 2.9
     penalties:
       satFat: 2.3
       freeSugar: 0.3
@@ -203,7 +203,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 41
+        pct: 39
       - name: "extra virgin olive oil"
         pct: 24
       - name: "bulgur"
@@ -215,19 +215,19 @@ nutrition:
     copper: 75
     manganese: 70
     folate: 49
-    vitA: 43
-    vitC: 43
+    vitC: 47
+    vitA: 46
     niacin: 37
     iron: 34
     thiamin: 28
     zinc: 27
-    vitE: 23
+    vitE: 22
     phosphorus: 22
     potassium: 21
     vitB6: 20
     magnesium: 20
+    pantothenicAcid: 14
     riboflavin: 13
-    pantothenicAcid: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -238,26 +238,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.537
+    load: 11.54
     estimatedShare: 0.259
     ratios:
-      oligos: 11.537
+      oligos: 11.54
       fructose: 3.86
-      polyols: 0.375
+      polyols: 0.027
       lactose: 0
     perServing:
-      fructan_g: 2.001
+      fructan_g: 2.002
       gos_g: 0.653
       excessFructose_g: 0.579
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.075
-      total_g: 3.308
+      mannitol_g: 0.005
+      total_g: 3.239
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

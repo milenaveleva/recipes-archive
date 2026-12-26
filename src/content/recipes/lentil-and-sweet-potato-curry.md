@@ -239,18 +239,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1268
-    protein_g: 14.8
+    energyKcal: 299
+    energyKj: 1250
+    protein_g: 14.6
     fat_g: 6.2
     satFat_g: 0.7
-    carbs_g: 51.5
+    carbs_g: 50.6
     fiber_g: 8.9
-    sugar_g: 8.2
-    sodium_mg: 337
-    availableCarb_g: 42.6
+    sugar_g: 8.1
+    sodium_mg: 339
+    availableCarb_g: 41.7
   glycemic:
-    gi: 31
+    gi: 32
     gl: 13
     giBand: low
     glBand: medium
@@ -270,45 +270,45 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70.1
-    nr: 76.3
-    lim: 6.3
+    nrf: 73
+    nr: 79.4
+    lim: 6.4
     penalties:
       satFat: 1.1
       freeSugar: 0.3
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 37
+        pct: 35
       - name: "sweet potato"
         pct: 24
       - name: "hemp seeds"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 92
+    manganese: 93
     vitK: 70
-    copper: 66
-    vitA: 40
-    thiamin: 35
+    copper: 67
+    vitA: 44
+    thiamin: 36
     niacin: 32
     magnesium: 32
     vitB6: 29
-    folate: 28
-    iron: 28
-    vitC: 27
+    folate: 29
+    iron: 29
+    vitC: 28
     phosphorus: 27
-    zinc: 23
-    potassium: 22
-    pantothenicAcid: 21
+    pantothenicAcid: 24
+    zinc: 24
+    potassium: 23
     riboflavin: 15
     vitE: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 92.6
-    ultraProcessedPct: 1
+    minimallyProcessedPct: 92.7
+    ultraProcessedPct: 1.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -322,17 +322,17 @@ nutrition:
     estimatedShare: 0.231
     ratios:
       oligos: 12.519
-      fructose: 0.848
+      fructose: 0.838
       polyols: 0.006
       lactose: 0.007
     perServing:
       fructan_g: 2.244
       gos_g: 0.46
-      excessFructose_g: 0.127
+      excessFructose_g: 0.126
       lactose_g: 0.007
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 2.84
+      total_g: 2.838
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

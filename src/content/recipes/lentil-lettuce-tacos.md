@@ -135,19 +135,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1459
-    protein_g: 23.2
+    energyKcal: 328
+    energyKj: 1372
+    protein_g: 22.7
     fat_g: 1.7
     satFat_g: 0.3
-    carbs_g: 64.2
+    carbs_g: 62
     fiber_g: 13.2
-    sugar_g: 6.6
+    sugar_g: 6.9
     sodium_mg: 150
-    availableCarb_g: 50.9
+    availableCarb_g: 48.4
   glycemic:
     gi: 17
-    gl: 8
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -164,22 +164,22 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 7
-    band: moderate
-    nrf: 71.7
-    nr: 74.3
-    lim: 2.6
+    score: 8
+    band: high
+    nrf: 76
+    nr: 78.8
+    lim: 2.8
     penalties:
       satFat: 0.4
-      freeSugar: 0.3
-      sodium: 1.9
+      freeSugar: 0.4
+      sodium: 2
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 81
-      - name: "onion"
-        pct: 6
+        pct: 80
       - name: "romaine lettuce"
+        pct: 7
+      - name: "onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -190,7 +190,7 @@ nutrition:
     manganese: 68
     copper: 65
     thiamin: 48
-    niacin: 42
+    niacin: 41
     iron: 36
     vitB6: 32
     pantothenicAcid: 31
@@ -218,16 +218,16 @@ nutrition:
     ratios:
       oligos: 17.045
       fructose: 5.53
-      polyols: 1.821
+      polyols: 1.539
       lactose: 0
     perServing:
       fructan_g: 2.871
       gos_g: 0.902
       excessFructose_g: 0.829
       lactose_g: 0
-      sorbitol_g: 0.024
-      mannitol_g: 0.364
-      total_g: 4.99
+      sorbitol_g: 0.023
+      mannitol_g: 0.308
+      total_g: 4.933
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

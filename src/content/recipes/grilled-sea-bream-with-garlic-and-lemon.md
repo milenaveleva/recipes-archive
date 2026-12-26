@@ -62,11 +62,11 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1459
-    protein_g: 41
-    fat_g: 20.1
-    satFat_g: 3.5
+    energyKcal: 318
+    energyKj: 1330
+    protein_g: 38.9
+    fat_g: 17.4
+    satFat_g: 3
     carbs_g: 1.5
     fiber_g: 0.1
     sugar_g: 0.4
@@ -86,31 +86,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 37.6
-    nr: 44.2
-    lim: 6.6
+    nrf: 40.8
+    nr: 47.2
+    lim: 6.4
     penalties:
-      satFat: 5
+      satFat: 4.7
       freeSugar: 0.2
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
-        pct: 81
+        pct: 79
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 198
-    niacin: 135
+    niacin: 133
     vitB6: 47
     phosphorus: 40
     vitD: 25

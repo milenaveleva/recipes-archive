@@ -91,9 +91,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1692
-    protein_g: 22
+    energyKcal: 402
+    energyKj: 1681
+    protein_g: 20.9
     fat_g: 34
     satFat_g: 4.8
     carbs_g: 3.3
@@ -110,21 +110,21 @@ nutrition:
     measuredGiPct: 59
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 5
     band: moderate
-    nrf: 27.6
-    nr: 35.5
-    lim: 7.9
+    nrf: 24.1
+    nr: 32.1
+    lim: 8
     penalties:
       satFat: 6
       freeSugar: 0.6
@@ -132,15 +132,15 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 74
+        pct: 75
       - name: "head-on prawns"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 58
     copper: 49
-    niacin: 24
+    vitE: 45
+    niacin: 22
     vitK: 19
     phosphorus: 19
     vitC: 14
@@ -160,17 +160,17 @@ nutrition:
     estimatedShare: 0
     ratios:
       oligos: 2.074
-      fructose: 0.42
+      fructose: 0.41
       polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.407
       gos_g: 0.008
-      excessFructose_g: 0.063
+      excessFructose_g: 0.061
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.478
+      total_g: 0.477
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

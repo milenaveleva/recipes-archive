@@ -92,8 +92,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1227
+    energyKcal: 297
+    energyKj: 1244
     protein_g: 6
     fat_g: 7.6
     satFat_g: 1.8
@@ -122,17 +122,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -16.6
-    nr: 17
-    lim: 33.6
+    nrf: -16.4
+    nr: 16.8
+    lim: 33.2
     penalties:
       satFat: 3.1
-      freeSugar: 29.3
+      freeSugar: 28.9
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "granulated sugar"
-        pct: 54
+        pct: 55
       - name: "eggs"
         pct: 16
       - name: "oat milk"
@@ -146,11 +146,10 @@ nutrition:
     riboflavin: 13
     vitE: 11
     manganese: 11
-    pantothenicAcid: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 77.2
-    ultraProcessedPct: 10.4
+    minimallyProcessedPct: 77.5
+    ultraProcessedPct: 10.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

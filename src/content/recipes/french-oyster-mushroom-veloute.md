@@ -129,17 +129,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 345
-    energyKj: 1445
-    protein_g: 11.5
+    energyKj: 1443
+    protein_g: 11.3
     fat_g: 15.2
     satFat_g: 1.9
     carbs_g: 44
     fiber_g: 6.2
     sugar_g: 4.2
     sodium_mg: 752
-    availableCarb_g: 37.3
+    availableCarb_g: 37.6
   glycemic:
-    gi: 64
+    gi: 65
     gl: 23
     giBand: medium
     glBand: high
@@ -152,15 +152,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 5
     band: moderate
-    nrf: 26.2
-    nr: 38.7
+    nrf: 25.2
+    nr: 37.8
     lim: 12.5
     penalties:
       satFat: 2.8
@@ -169,7 +169,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 22
       - name: "plant-based cooking cream"
@@ -177,14 +177,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 64
+    niacin: 63
     copper: 56
     riboflavin: 47
     thiamin: 43
     selenium: 42
     pantothenicAcid: 33
     folate: 31
-    vitE: 27
+    vitE: 24
     phosphorus: 23
     vitB6: 19
     zinc: 18
@@ -194,8 +194,8 @@ nutrition:
     manganese: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 37.9
-    ultraProcessedPct: 18.9
+    minimallyProcessedPct: 39
+    ultraProcessedPct: 19.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -211,7 +211,7 @@ nutrition:
     ratios:
       oligos: 11.384
       fructose: 0.348
-      polyols: 1
+      polyols: 1.25
       lactose: 0
     perServing:
       fructan_g: 2.075
@@ -219,8 +219,8 @@ nutrition:
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.052
-      mannitol_g: 0.2
-      total_g: 2.743
+      mannitol_g: 0.25
+      total_g: 2.793
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

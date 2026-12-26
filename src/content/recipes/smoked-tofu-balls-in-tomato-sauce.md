@@ -111,16 +111,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1480
-    protein_g: 22.1
-    fat_g: 20.1
+    energyKcal: 352
+    energyKj: 1471
+    protein_g: 22
+    fat_g: 20
     satFat_g: 3.5
-    carbs_g: 23.8
+    carbs_g: 23.4
     fiber_g: 5.1
     sugar_g: 9.6
     sodium_mg: 579
-    availableCarb_g: 18.7
+    availableCarb_g: 18.4
   glycemic:
     gi: 36
     gl: 6
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.3
-    nr: 74.5
+    nrf: 61.9
+    nr: 74.1
     lim: 12.2
     penalties:
       satFat: 4.9
       freeSugar: 0.1
-      sodium: 7.1
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "smoked tofu"
         pct: 42
       - name: "extra virgin olive oil"
         pct: 17
-      - name: "quick-cooking oats"
-        pct: 11
+      - name: "eggs"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -164,8 +164,8 @@ nutrition:
     vitA: 52
     magnesium: 45
     niacin: 38
-    vitE: 31
     vitK: 31
+    vitE: 29
     iron: 27
     phosphorus: 27
     vitB6: 23
@@ -180,7 +180,7 @@ nutrition:
     choline: 15
     calcium: 11
   processing:
-    minimallyProcessedPct: 48.8
+    minimallyProcessedPct: 47.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -189,21 +189,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.235
+    load: 5.241
     estimatedShare: 0.139
     ratios:
-      oligos: 5.235
+      oligos: 5.241
       fructose: 2.55
-      polyols: 0.55
+      polyols: 2.852
       lactose: 0
     perServing:
-      fructan_g: 0.935
+      fructan_g: 0.936
       gos_g: 0.198
       excessFructose_g: 0.383
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.11
-      total_g: 1.628
+      sorbitol_g: 0.062
+      mannitol_g: 0.57
+      total_g: 2.149
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -211,7 +211,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -88,8 +88,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 22
-    energyKj: 91
+    energyKcal: 23
+    energyKj: 96
     protein_g: 0.4
     fat_g: 0.4
     satFat_g: 0.1
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.9
-    nr: 103.4
-    lim: 34.5
+    nrf: 65.2
+    nr: 97.8
+    lim: 32.6
     penalties:
       satFat: 1.4
-      freeSugar: 30.1
-      sodium: 3
+      freeSugar: 28.4
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "dark brown sugar"
-        pct: 59
+        pct: 58
       - name: "smoked paprika"
-        pct: 22
+        pct: 24
       - name: "chili powder"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -166,7 +166,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

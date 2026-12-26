@@ -49,7 +49,7 @@ ingredients:
     milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.041
     cooking: fried
   - raw: 1 tbsp extra virgin olive oil, to drizzle
     quantity: 1
@@ -115,14 +115,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 696
-    energyKj: 2914
-    protein_g: 39.8
-    fat_g: 37.9
-    satFat_g: 5.8
+    energyKcal: 574
+    energyKj: 2404
+    protein_g: 39.7
+    fat_g: 25.7
+    satFat_g: 4
     carbs_g: 50.3
     fiber_g: 7.9
-    sugar_g: 9.8
+    sugar_g: 9.6
     sodium_mg: 2346
     availableCarb_g: 42
   glycemic:
@@ -134,7 +134,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -144,48 +144,48 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.7
-    nr: 49.9
-    lim: 20.2
+    nrf: 34.2
+    nr: 57.2
+    lim: 23
     penalties:
-      satFat: 4.1
-      freeSugar: 1.4
-      sodium: 14.6
+      satFat: 3.5
+      freeSugar: 1.7
+      sodium: 17.8
     coverage: 1
     energySources:
       - name: "whole-wheat focaccia"
-        pct: 36
-      - name: "extra virgin olive oil"
-        pct: 34
+        pct: 42
       - name: "smoked salmon"
-        pct: 21
+        pct: 26
+      - name: "extra virgin olive oil"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 107
-    vitE: 80
     niacin: 74
     vitC: 64
+    vitE: 61
     selenium: 47
     thiamin: 37
     copper: 35
     magnesium: 28
-    vitK: 25
     vitB6: 25
     riboflavin: 21
     iron: 21
     phosphorus: 21
     potassium: 21
+    vitK: 19
     pantothenicAcid: 19
     folate: 19
     zinc: 19
     calcium: 16
     vitA: 11
   processing:
-    minimallyProcessedPct: 38.3
-    ultraProcessedPct: 40.6
+    minimallyProcessedPct: 27.3
+    ultraProcessedPct: 47.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,27 +196,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.274
-    estimatedShare: 0.01
+    load: 9.109
+    estimatedShare: 0.011
     ratios:
-      oligos: 2.137
+      oligos: 2.135
       fructose: 9.035
-      polyols: 0.238
+      polyols: 0.073
       lactose: 0.01
     perServing:
       fructan_g: 0.319
       gos_g: 0.295
       excessFructose_g: 1.355
       lactose_g: 0.01
-      sorbitol_g: 0.048
+      sorbitol_g: 0.015
       mannitol_g: 0
-      total_g: 2.027
+      total_g: 1.994
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -149,23 +149,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 928
-    energyKj: 3884
-    protein_g: 38
+    energyKcal: 923
+    energyKj: 3860
+    protein_g: 37.7
     fat_g: 58.1
     satFat_g: 16.7
-    carbs_g: 71.7
+    carbs_g: 70
     fiber_g: 15.5
     sugar_g: 13
     sodium_mg: 1455
-    availableCarb_g: 56.2
+    availableCarb_g: 54.5
   glycemic:
-    gi: 24
+    gi: 25
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 2
@@ -181,18 +181,18 @@ nutrition:
     score: 5
     band: moderate
     nrf: 29.6
-    nr: 45.5
-    lim: 16
+    nr: 45.7
+    lim: 16.1
     penalties:
-      satFat: 9
+      satFat: 9.1
       freeSugar: 0.1
-      sodium: 6.8
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "brown lentils"
-        pct: 25
+        pct: 24
       - name: "feta cheese"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -204,7 +204,7 @@ nutrition:
     folate: 84
     riboflavin: 81
     thiamin: 77
-    niacin: 67
+    niacin: 66
     phosphorus: 57
     zinc: 57
     vitE: 56
@@ -215,12 +215,12 @@ nutrition:
     vitA: 43
     calcium: 42
     vitC: 41
+    selenium: 33
     magnesium: 32
     potassium: 27
-    selenium: 24
     choline: 18
   processing:
-    minimallyProcessedPct: 78.2
+    minimallyProcessedPct: 78
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -234,7 +234,7 @@ nutrition:
     ratios:
       oligos: 18.38
       fructose: 5.433
-      polyols: 0.5
+      polyols: 0.036
       lactose: 0.023
     perServing:
       fructan_g: 3.065
@@ -242,8 +242,8 @@ nutrition:
       excessFructose_g: 0.815
       lactose_g: 0.023
       sorbitol_g: 0.005
-      mannitol_g: 0.1
-      total_g: 5.168
+      mannitol_g: 0.007
+      total_g: 5.075
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

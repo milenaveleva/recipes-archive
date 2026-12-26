@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 99 g sugar
@@ -84,11 +84,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 747
+    energyKcal: 183
+    energyKj: 765
     protein_g: 3.1
     fat_g: 9.1
-    satFat_g: 1.6
+    satFat_g: 1.7
     carbs_g: 22.6
     fiber_g: 0.9
     sugar_g: 13.4
@@ -114,17 +114,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -0.5
-    nr: 18
-    lim: 18.5
+    nrf: -0.4
+    nr: 17.8
+    lim: 18.3
     penalties:
       satFat: 4.6
-      freeSugar: 13.8
+      freeSugar: 13.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
-        pct: 35
+        pct: 36
       - name: "olive oil"
         pct: 17
       - name: "brown rice flour"
@@ -134,10 +134,10 @@ nutrition:
   micronutrients:
     manganese: 21
     niacin: 14
-    vitE: 10
+    vitE: 11
   processing:
-    minimallyProcessedPct: 86.9
-    ultraProcessedPct: 13.1
+    minimallyProcessedPct: 87.3
+    ultraProcessedPct: 12.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,8 +166,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

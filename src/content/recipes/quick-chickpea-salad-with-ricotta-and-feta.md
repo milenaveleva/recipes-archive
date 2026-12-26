@@ -78,16 +78,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 824
-    protein_g: 10.9
+    energyKcal: 193
+    energyKj: 807
+    protein_g: 10.8
     fat_g: 10
     satFat_g: 5.8
-    carbs_g: 16.7
+    carbs_g: 16.3
     fiber_g: 2.7
-    sugar_g: 2.7
+    sugar_g: 2.6
     sodium_mg: 370
-    availableCarb_g: 14
+    availableCarb_g: 13.6
   glycemic:
     gi: 36
     gl: 5
@@ -108,19 +108,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.9
-    nr: 41.7
-    lim: 22.8
+    nrf: 19.2
+    nr: 42.5
+    lim: 23.3
     penalties:
-      satFat: 14.6
+      satFat: 14.9
       freeSugar: 0
-      sodium: 8.2
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "ricotta"
-        pct: 38
+        pct: 39
       - name: "chickpeas"
-        pct: 35
+        pct: 33
       - name: "feta"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,8 +142,8 @@ nutrition:
     vitA: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 39
-    ultraProcessedPct: 38.1
+    minimallyProcessedPct: 37.5
+    ultraProcessedPct: 39.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -158,7 +158,7 @@ nutrition:
     ratios:
       oligos: 4.118
       fructose: 0.133
-      polyols: 0.002
+      polyols: 0
       lactose: 2.15
     perServing:
       fructan_g: 0.772
@@ -167,16 +167,16 @@ nutrition:
       lactose_g: 2.15
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.09
+      total_g: 3.089
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

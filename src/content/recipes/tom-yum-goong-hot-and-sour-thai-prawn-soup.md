@@ -102,7 +102,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -117,23 +117,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 321
+    energyKcal: 81
+    energyKj: 339
     protein_g: 9.3
     fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 10
-    fiber_g: 2.7
-    sugar_g: 3.8
-    sodium_mg: 1891
-    availableCarb_g: 7.3
+    carbs_g: 10.5
+    fiber_g: 2.6
+    sugar_g: 4.1
+    sodium_mg: 1914
+    availableCarb_g: 7.8
   glycemic:
-    gi: 23
-    gl: 1
+    gi: 24
+    gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 31
+    measuredGiPct: 36
   nutriScore:
     grade: C
     points: 5
@@ -141,23 +141,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -9.6
-    nr: 101.2
-    lim: 110.8
+    nrf: -3.7
+    nr: 102.4
+    lim: 106.1
     penalties:
       satFat: 1.3
-      freeSugar: 2.3
-      sodium: 107.2
+      freeSugar: 2.2
+      sodium: 102.7
     coverage: 1
     energySources:
       - name: "tiger prawns"
-        pct: 33
+        pct: 32
       - name: "enoki mushrooms"
         pct: 22
       - name: "vegetable stock"
@@ -165,19 +165,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 36
-    selenium: 22
-    copper: 21
+    niacin: 38
+    selenium: 24
+    copper: 22
+    vitB12: 21
+    pantothenicAcid: 19
     thiamin: 16
-    pantothenicAcid: 16
     riboflavin: 15
-    vitB12: 15
-    vitC: 12
+    vitC: 13
+    phosphorus: 12
+    magnesium: 11
     vitB6: 10
-    magnesium: 10
-    phosphorus: 10
   processing:
-    minimallyProcessedPct: 66.1
+    minimallyProcessedPct: 66.8
     ultraProcessedPct: 19.6
     band: moderately-processed
     containsUltraProcessed: true
@@ -188,15 +188,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.776
+    load: 2.777
     estimatedShare: 0.85
     ratios:
-      oligos: 2.776
+      oligos: 2.777
       fructose: 0.505
       polyols: 0.25
       lactose: 0
     perServing:
-      fructan_g: 0.484
+      fructan_g: 0.485
       gos_g: 0.107
       excessFructose_g: 0.076
       lactose_g: 0
@@ -207,9 +207,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

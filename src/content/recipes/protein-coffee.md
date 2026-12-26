@@ -68,8 +68,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 87
-    energyKj: 364
+    energyKcal: 88
+    energyKj: 369
     protein_g: 12.5
     fat_g: 1.6
     satFat_g: 0.1
@@ -98,17 +98,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.1
-    nr: 71.6
-    lim: 9.4
+    nrf: 61.2
+    nr: 70.5
+    lim: 9.3
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 8.8
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "pea protein powder"
-        pct: 64
+        pct: 65
       - name: "oat milk"
         pct: 31
     version: NRF9.3 (vitamin E, free sugars)
@@ -120,8 +120,8 @@ nutrition:
     pantothenicAcid: 13
     manganese: 11
   processing:
-    minimallyProcessedPct: 4.8
-    ultraProcessedPct: 63.9
+    minimallyProcessedPct: 3.9
+    ultraProcessedPct: 65.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

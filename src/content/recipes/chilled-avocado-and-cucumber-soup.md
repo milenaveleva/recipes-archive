@@ -100,16 +100,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1040
+    energyKcal: 254
+    energyKj: 1063
     protein_g: 6.8
     fat_g: 20.8
     satFat_g: 4.3
-    carbs_g: 11.3
-    fiber_g: 4
-    sugar_g: 4.4
+    carbs_g: 12.6
+    fiber_g: 5.4
+    sugar_g: 4.3
     sodium_mg: 245
-    availableCarb_g: 7.2
+    availableCarb_g: 7.3
   glycemic:
     gi: 24
     gl: 2
@@ -131,13 +131,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.2
-    nr: 41.5
-    lim: 13.2
+    nrf: 29.4
+    nr: 42.4
+    lim: 13
     penalties:
-      satFat: 8.7
+      satFat: 8.5
       freeSugar: 0.2
-      sodium: 4.3
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "ripe avocados"
@@ -145,7 +145,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "Greek yogurt"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -165,39 +165,38 @@ nutrition:
     magnesium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 98.5
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.304
-    estimatedShare: 0
+    load: 2
+    estimatedShare: 1
     ratios:
       oligos: 1.28
       fructose: 0.565
-      polyols: 0.375
-      lactose: 1.304
+      polyols: 0.027
+      lactose: 2
     perServing:
       fructan_g: 0.248
       gos_g: 0.008
       excessFructose_g: 0.085
-      lactose_g: 1.304
+      lactose_g: 2
       sorbitol_g: 0
-      mannitol_g: 0.075
-      total_g: 1.72
+      mannitol_g: 0.005
+      total_g: 2.346
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

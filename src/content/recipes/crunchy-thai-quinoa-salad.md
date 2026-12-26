@@ -157,16 +157,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2036
+    energyKcal: 494
+    energyKj: 2066
     protein_g: 18.8
     fat_g: 17.1
     satFat_g: 2.8
-    carbs_g: 71.9
-    fiber_g: 10.2
+    carbs_g: 71.3
+    fiber_g: 10.3
     sugar_g: 11.8
     sodium_mg: 92
-    availableCarb_g: 61.3
+    availableCarb_g: 60.7
   glycemic:
     gi: 48
     gl: 29
@@ -181,15 +181,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.024
   balance:
     score: 7
     band: moderate
-    nrf: 71.6
-    nr: 75.5
+    nrf: 70.6
+    nr: 74.5
     lim: 3.9
     penalties:
       satFat: 2.8
@@ -198,7 +198,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 59
+        pct: 57
       - name: "peanut butter"
         pct: 20
       - name: "peanuts, chopped"
@@ -220,13 +220,13 @@ nutrition:
     vitE: 34
     zinc: 33
     riboflavin: 32
-    pantothenicAcid: 26
+    pantothenicAcid: 29
     iron: 26
     potassium: 24
     choline: 16
     selenium: 16
   processing:
-    minimallyProcessedPct: 99.4
+    minimallyProcessedPct: 99.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -235,34 +235,34 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.193
+    load: 5.197
     estimatedShare: 0.23
     ratios:
-      oligos: 5.193
-      fructose: 1.243
-      polyols: 1.075
+      oligos: 5.197
+      fructose: 1.227
+      polyols: 2.087
       lactose: 0
     perServing:
-      fructan_g: 0.929
+      fructan_g: 0.93
       gos_g: 0.277
-      excessFructose_g: 0.187
+      excessFructose_g: 0.184
       lactose_g: 0
-      sorbitol_g: 0.077
-      mannitol_g: 0.215
-      total_g: 1.685
+      sorbitol_g: 0.112
+      mannitol_g: 0.417
+      total_g: 1.92
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

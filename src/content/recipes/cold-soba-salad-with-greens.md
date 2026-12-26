@@ -116,23 +116,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 679
+    energyKcal: 168
+    energyKj: 701
     protein_g: 6.5
     fat_g: 5.2
     satFat_g: 0.8
-    carbs_g: 25.8
+    carbs_g: 24.8
     fiber_g: 2.4
     sugar_g: 1.3
     sodium_mg: 386
-    availableCarb_g: 23.4
+    availableCarb_g: 22.4
   glycemic:
     gi: 58
     gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 1
@@ -146,19 +146,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 56.8
-    lim: 12.8
+    nrf: 42.6
+    nr: 55
+    lim: 12.4
     penalties:
-      satFat: 2.4
+      satFat: 2.3
       freeSugar: 0.1
-      sodium: 10.4
+      sodium: 10
     coverage: 1
     energySources:
       - name: "soba noodles"
-        pct: 60
+        pct: 58
       - name: "toasted sesame oil"
-        pct: 19
+        pct: 18
       - name: "toasted sesame seeds"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,7 +175,7 @@ nutrition:
     vitA: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 37.8
+    minimallyProcessedPct: 39
     ultraProcessedPct: 0.2
     band: moderately-processed
     containsUltraProcessed: true
@@ -191,7 +191,7 @@ nutrition:
     ratios:
       oligos: 0.684
       fructose: 0.463
-      polyols: 0.27
+      polyols: 0.154
       lactose: 0
     perServing:
       fructan_g: 0.121
@@ -199,15 +199,14 @@ nutrition:
       excessFructose_g: 0.069
       lactose_g: 0
       sorbitol_g: 0.011
-      mannitol_g: 0.054
-      total_g: 0.309
+      mannitol_g: 0.031
+      total_g: 0.286
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

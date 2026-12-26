@@ -93,7 +93,7 @@ ingredients:
     milliliters: 59.147
     fdcId: 170556
     matchConfidence: high
-    cooking: raw
+    cooking: baked
   - raw: 5 g fresh ginger
     quantity: 5
     unit: g
@@ -159,14 +159,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 798
-    energyKj: 3337
+    energyKcal: 815
+    energyKj: 3411
     protein_g: 27.6
     fat_g: 32
     satFat_g: 5.1
     carbs_g: 120.9
     fiber_g: 30.2
-    sugar_g: 39.1
+    sugar_g: 39.2
     sodium_mg: 191
     availableCarb_g: 86.4
   glycemic:
@@ -183,24 +183,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.03
   balance:
     score: 8
     band: high
-    nrf: 96
-    nr: 100.5
+    nrf: 93.8
+    nr: 98.2
     lim: 4.5
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 0.3
       sodium: 1
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "white sweet potato"
-        pct: 28
+        pct: 27
       - name: "pumpkin seeds"
         pct: 21
       - name: "extra virgin olive oil"
@@ -212,20 +212,20 @@ nutrition:
     vitC: 255
     manganese: 193
     copper: 146
-    folate: 103
+    folate: 102
     magnesium: 90
     pantothenicAcid: 83
     potassium: 80
     vitB6: 77
     iron: 72
-    niacin: 70
-    phosphorus: 68
+    niacin: 69
+    phosphorus: 62
     vitE: 56
     vitA: 54
     zinc: 49
     riboflavin: 45
-    thiamin: 40
     choline: 40
+    thiamin: 39
     calcium: 31
     selenium: 16
   processing:
@@ -238,21 +238,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 42.948
+    load: 42.848
     estimatedShare: 0.017
     ratios:
-      oligos: 26.138
-      fructose: 7.818
-      polyols: 42.948
+      oligos: 26.159
+      fructose: 7.784
+      polyols: 42.848
       lactose: 0.03
     perServing:
-      fructan_g: 4.644
+      fructan_g: 4.648
       gos_g: 0.746
-      excessFructose_g: 1.173
+      excessFructose_g: 1.168
       lactose_g: 0.03
-      sorbitol_g: 0.06
-      mannitol_g: 8.59
-      total_g: 15.242
+      sorbitol_g: 0.045
+      mannitol_g: 8.57
+      total_g: 15.207
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

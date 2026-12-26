@@ -114,19 +114,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 658
-    energyKj: 2753
-    protein_g: 26.4
+    energyKcal: 652
+    energyKj: 2728
+    protein_g: 26
     fat_g: 35.9
     satFat_g: 10.6
-    carbs_g: 63.3
+    carbs_g: 60.7
     fiber_g: 9.1
-    sugar_g: 3.4
+    sugar_g: 3.3
     sodium_mg: 477
-    availableCarb_g: 54.2
+    availableCarb_g: 51.6
   glycemic:
     gi: 48
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28
-    nr: 39.2
-    lim: 11.2
+    nrf: 27.7
+    nr: 39
+    lim: 11.3
     penalties:
-      satFat: 8
+      satFat: 8.1
       freeSugar: 0
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 43
+        pct: 42
       - name: "gorgonzola or other blue cheese"
         pct: 18
       - name: "walnuts"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -172,8 +172,8 @@ nutrition:
     zinc: 38
     magnesium: 37
     vitA: 35
-    vitE: 32
     folate: 32
+    vitE: 30
     riboflavin: 29
     calcium: 27
     thiamin: 26
@@ -184,8 +184,8 @@ nutrition:
     vitC: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 66.9
-    ultraProcessedPct: 8.7
+    minimallyProcessedPct: 66.7
+    ultraProcessedPct: 8.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,15 +201,15 @@ nutrition:
       oligos: 2.962
       fructose: 0.44
       polyols: 0
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 0.49
       gos_g: 0.25
       excessFructose_g: 0.066
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.821
+      total_g: 0.896
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

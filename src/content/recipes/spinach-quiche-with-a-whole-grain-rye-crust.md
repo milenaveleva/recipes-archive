@@ -101,8 +101,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 150
-    energyKj: 628
-    protein_g: 5.7
+    energyKj: 629
+    protein_g: 5.6
     fat_g: 9.1
     satFat_g: 2.7
     carbs_g: 13.4
@@ -131,8 +131,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.2
-    nr: 96.8
+    nrf: 83.3
+    nr: 95.9
     lim: 12.5
     penalties:
       satFat: 9
@@ -153,7 +153,7 @@ nutrition:
     vitA: 35
     manganese: 29
     folate: 26
-    vitE: 19
+    vitE: 18
     vitC: 17
     magnesium: 17
     iron: 13
@@ -162,8 +162,8 @@ nutrition:
     calcium: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 73.7
-    ultraProcessedPct: 26.3
+    minimallyProcessedPct: 74.2
+    ultraProcessedPct: 25.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

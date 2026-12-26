@@ -104,16 +104,16 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 474
+    energyKcal: 114
+    energyKj: 479
     protein_g: 1.6
     fat_g: 3.4
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 19.9
     fiber_g: 1.3
     sugar_g: 4.4
@@ -133,7 +133,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
@@ -141,15 +141,15 @@ nutrition:
     band: low
     nrf: 9.8
     nr: 23.1
-    lim: 13.3
+    lim: 13.4
     penalties:
-      satFat: 2.2
-      freeSugar: 7.2
-      sodium: 3.9
+      satFat: 2.4
+      freeSugar: 7.1
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "fine yellow cornmeal"
-        pct: 33
+        pct: 32
       - name: "brown rice flour"
         pct: 29
       - name: "olive oil"
@@ -159,7 +159,7 @@ nutrition:
   micronutrients:
     manganese: 19
   processing:
-    minimallyProcessedPct: 97.2
+    minimallyProcessedPct: 97.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -192,6 +192,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -175,23 +175,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 430
-    energyKj: 1798
-    protein_g: 53.5
+    energyKcal: 412
+    energyKj: 1724
+    protein_g: 51.1
     fat_g: 16
     satFat_g: 2.5
     carbs_g: 17.8
-    fiber_g: 3.5
+    fiber_g: 3.4
     sugar_g: 12.2
     sodium_mg: 358
     availableCarb_g: 14.3
   glycemic:
-    gi: 58
+    gi: 57
     gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -4
@@ -199,33 +199,33 @@ nutrition:
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
     score: 6
     band: moderate
-    nrf: 47
-    nr: 57.4
-    lim: 10.5
+    nrf: 47.7
+    nr: 58.6
+    lim: 10.9
     penalties:
-      satFat: 2.9
-      freeSugar: 3.9
-      sodium: 3.6
+      satFat: 3.1
+      freeSugar: 4.1
+      sodium: 3.8
     coverage: 0.99
     energySources:
       - name: "fresh tuna steaks"
-        pct: 51
+        pct: 47
       - name: "black sesame seeds"
-        pct: 18
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 338
-    niacin: 294
+    niacin: 292
     vitB12: 156
     vitB6: 106
     phosphorus: 53
@@ -246,7 +246,7 @@ nutrition:
     vitA: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 99.1
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -255,11 +255,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.319
+    load: 5.315
     estimatedShare: 0
     ratios:
       oligos: 1.928
-      fructose: 5.268
+      fructose: 5.264
       polyols: 0.052
       lactose: 0
     perServing:
@@ -269,7 +269,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.01
       mannitol_g: 0
-      total_g: 1.266
+      total_g: 1.265
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

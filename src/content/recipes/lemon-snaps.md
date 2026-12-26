@@ -76,7 +76,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 1 cup almond flour
@@ -118,8 +118,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 122
-    energyKj: 509
+    energyKcal: 124
+    energyKj: 520
     protein_g: 2.2
     fat_g: 8
     satFat_g: 0.9
@@ -148,12 +148,12 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16.6
-    nr: 33.4
-    lim: 16.8
+    nrf: 16.3
+    nr: 32.7
+    lim: 16.4
     penalties:
-      satFat: 3.7
-      freeSugar: 12.4
+      satFat: 3.6
+      freeSugar: 12.1
       sodium: 0.7
     coverage: 1
     energySources:
@@ -162,7 +162,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 28
       - name: "raw honey"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -179,17 +179,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.171
+    load: 3.17
     estimatedShare: 0
     ratios:
       oligos: 0.268
-      fructose: 3.171
+      fructose: 3.17
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.058
       gos_g: 0.022
-      excessFructose_g: 0.476
+      excessFructose_g: 0.475
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

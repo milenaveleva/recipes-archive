@@ -108,19 +108,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2140
-    protein_g: 17
-    fat_g: 12.9
-    satFat_g: 3
-    carbs_g: 84.7
-    fiber_g: 6.4
+    energyKcal: 494
+    energyKj: 2069
+    protein_g: 16.8
+    fat_g: 12.6
+    satFat_g: 2.9
+    carbs_g: 81.6
+    fiber_g: 6.3
     sugar_g: 11.5
     sodium_mg: 238
-    availableCarb_g: 78.2
+    availableCarb_g: 75.2
   glycemic:
     gi: 67
-    gl: 52
+    gl: 50
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -138,17 +138,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 51.4
-    lim: 7.2
+    nrf: 45
+    nr: 52.4
+    lim: 7.4
     penalties:
       satFat: 2.9
-      freeSugar: 2.3
-      sodium: 2
+      freeSugar: 2.4
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 57
+        pct: 56
       - name: "egg"
         pct: 14
       - name: "sunflower oil"
@@ -167,8 +167,8 @@ nutrition:
     niacin: 26
     choline: 26
     manganese: 26
-    vitE: 24
     copper: 22
+    vitE: 21
     pantothenicAcid: 21
     folate: 18
     vitC: 17
@@ -187,28 +187,27 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.528
-    estimatedShare: 0.105
+    load: 3.716
+    estimatedShare: 0.163
     ratios:
-      oligos: 0.709
+      oligos: 0.713
       fructose: 3.243
-      polyols: 0.85
-      lactose: 0.391
+      polyols: 1.85
+      lactose: 0.6
     perServing:
-      fructan_g: 0.097
+      fructan_g: 0.098
       gos_g: 0.063
       excessFructose_g: 0.486
-      lactose_g: 0.391
-      sorbitol_g: 0.057
-      mannitol_g: 0.17
-      total_g: 1.264
+      lactose_g: 0.6
+      sorbitol_g: 0.095
+      mannitol_g: 0.37
+      total_g: 1.712
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

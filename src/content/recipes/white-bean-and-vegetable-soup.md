@@ -143,19 +143,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1197
-    protein_g: 17.8
+    energyKcal: 279
+    energyKj: 1167
+    protein_g: 17.4
     fat_g: 2.5
     satFat_g: 0.4
-    carbs_g: 55.3
+    carbs_g: 53.6
     fiber_g: 13.5
-    sugar_g: 7.2
-    sodium_mg: 202
-    availableCarb_g: 41.5
+    sugar_g: 6.4
+    sodium_mg: 203
+    availableCarb_g: 39.9
   glycemic:
     gi: 34
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -174,43 +174,43 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82
-    nr: 86.3
-    lim: 4.3
+    nrf: 85.2
+    nr: 89.6
+    lim: 4.4
     penalties:
-      satFat: 0.7
+      satFat: 0.8
       freeSugar: 0.5
-      sodium: 3.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 77
+        pct: 76
       - name: "tahini"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 66
+    manganese: 67
     copper: 64
-    vitC: 51
-    folate: 39
+    vitC: 54
+    folate: 40
     thiamin: 32
     vitA: 27
-    niacin: 27
+    niacin: 26
     magnesium: 25
     zinc: 25
     vitB6: 23
     iron: 22
-    potassium: 21
+    potassium: 22
     phosphorus: 20
-    selenium: 18
+    selenium: 19
     riboflavin: 14
-    pantothenicAcid: 11
+    pantothenicAcid: 12
     choline: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 96.2
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 1.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,21 +221,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.35
+    load: 11.352
     estimatedShare: 0.023
     ratios:
-      oligos: 11.35
+      oligos: 11.352
       fructose: 1.08
-      polyols: 0.244
+      polyols: 1.265
       lactose: 0
     perServing:
-      fructan_g: 2.042
+      fructan_g: 2.043
       gos_g: 0.616
       excessFructose_g: 0.162
       lactose_g: 0
-      sorbitol_g: 0.012
-      mannitol_g: 0.049
-      total_g: 2.881
+      sorbitol_g: 0.038
+      mannitol_g: 0.253
+      total_g: 3.112
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

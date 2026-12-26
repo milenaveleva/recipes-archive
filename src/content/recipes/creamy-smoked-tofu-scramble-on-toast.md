@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: whole-grain toast bread
     grams: 80
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: medium
     cooking: baked
   - raw: 1 carrot, cut into sticks
@@ -126,71 +126,73 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1052
-    protein_g: 13.3
-    fat_g: 11.2
-    satFat_g: 3.1
-    carbs_g: 26.4
-    fiber_g: 3.6
-    sugar_g: 3.8
-    sodium_mg: 342
-    availableCarb_g: 22.9
+    energyKcal: 241
+    energyKj: 1007
+    protein_g: 13.7
+    fat_g: 11.9
+    satFat_g: 3.2
+    carbs_g: 21.4
+    fiber_g: 3.5
+    sugar_g: 4
+    sodium_mg: 384
+    availableCarb_g: 18
   glycemic:
-    gi: 53
+    gi: 68
     gl: 12
-    giBand: low
+    giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 57.6
-    lim: 13
+    nrf: 48.4
+    nr: 63.2
+    lim: 14.9
     penalties:
-      satFat: 6.1
-      freeSugar: 1
-      sodium: 5.9
+      satFat: 6.7
+      freeSugar: 1.2
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-grain toast bread"
-        pct: 42
+        pct: 40
       - name: "smoked tofu"
-        pct: 30
+        pct: 31
       - name: "cream cheese"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 79
-    manganese: 58
-    selenium: 35
+    vitK: 81
+    manganese: 65
     vitA: 33
-    copper: 30
-    magnesium: 25
-    niacin: 24
-    thiamin: 15
-    iron: 15
-    phosphorus: 15
+    niacin: 28
+    copper: 27
+    magnesium: 26
+    selenium: 21
+    thiamin: 16
+    phosphorus: 16
+    vitE: 14
+    iron: 14
     zinc: 14
-    pantothenicAcid: 12
-    vitB6: 11
+    pantothenicAcid: 10
+    vitB6: 10
+    folate: 10
   processing:
-    minimallyProcessedPct: 14.4
-    ultraProcessedPct: 56
+    minimallyProcessedPct: 14.8
+    ultraProcessedPct: 54.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -198,34 +200,32 @@ nutrition:
       - "whole-grain toast bread"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.583
-    estimatedShare: 0.172
+    load: 3.203
+    estimatedShare: 0.066
     ratios:
-      oligos: 1.583
-      fructose: 1.162
-      polyols: 0.3
-      lactose: 0.362
+      oligos: 1.497
+      fructose: 3.042
+      polyols: 1.555
+      lactose: 0.36
     perServing:
-      fructan_g: 0.254
-      gos_g: 0.161
-      excessFructose_g: 0.174
-      lactose_g: 0.362
-      sorbitol_g: 0
-      mannitol_g: 0.06
-      total_g: 1.011
+      fructan_g: 0.239
+      gos_g: 0.15
+      excessFructose_g: 0.456
+      lactose_g: 0.36
+      sorbitol_g: 0.032
+      mannitol_g: 0.311
+      total_g: 1.549
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

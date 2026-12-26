@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: ½ red onion, quartered
@@ -131,23 +131,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 920
-    protein_g: 9.5
-    fat_g: 2.3
+    energyKcal: 234
+    energyKj: 979
+    protein_g: 9.6
+    fat_g: 2.4
     satFat_g: 0.4
-    carbs_g: 49.3
-    fiber_g: 12
-    sugar_g: 27
-    sodium_mg: 64
-    availableCarb_g: 33.7
+    carbs_g: 50.8
+    fiber_g: 11.8
+    sugar_g: 27.8
+    sodium_mg: 62
+    availableCarb_g: 35.4
   glycemic:
-    gi: 39
+    gi: 38
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: -4
@@ -162,42 +162,42 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 180.3
-    nr: 182.4
-    lim: 2.1
+    nrf: 174.8
+    nr: 176.7
+    lim: 2
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "tangerine segments"
         pct: 49
       - name: "cauliflower"
-        pct: 27
+        pct: 25
       - name: "cherry tomatoes"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 215
+    vitC: 220
     folate: 42
     manganese: 42
     pantothenicAcid: 39
     vitB6: 37
     vitK: 36
     copper: 34
-    potassium: 32
-    niacin: 23
+    potassium: 33
+    vitA: 24
+    niacin: 24
     choline: 21
-    iron: 21
     magnesium: 21
-    vitA: 19
+    iron: 20
+    vitE: 19
     thiamin: 17
     riboflavin: 17
     phosphorus: 17
     calcium: 16
-    vitE: 15
     zinc: 12
   processing:
     minimallyProcessedPct: 100
@@ -212,14 +212,14 @@ nutrition:
     load: 35.213
     estimatedShare: 0.002
     ratios:
-      oligos: 10.372
-      fructose: 9.033
+      oligos: 10.394
+      fructose: 8.999
       polyols: 35.213
       lactose: 0
     perServing:
-      fructan_g: 1.962
+      fructan_g: 1.966
       gos_g: 0.113
-      excessFructose_g: 1.355
+      excessFructose_g: 1.35
       lactose_g: 0
       sorbitol_g: 0.012
       mannitol_g: 7.043

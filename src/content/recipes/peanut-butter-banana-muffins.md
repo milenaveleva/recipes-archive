@@ -96,9 +96,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1175
-    protein_g: 7.6
+    energyKcal: 287
+    energyKj: 1201
+    protein_g: 7.5
     fat_g: 9.3
     satFat_g: 2
     carbs_g: 44.1
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.7
-    nr: 25.1
-    lim: 16.4
+    nrf: 8.5
+    nr: 24.5
+    lim: 16
     penalties:
-      satFat: 3.6
-      freeSugar: 9.4
-      sodium: 3.4
+      satFat: 3.5
+      freeSugar: 9.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 36
+        pct: 35
       - name: "natural peanut butter"
-        pct: 24
+        pct: 25
       - name: "light brown sugar"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -156,8 +156,8 @@ nutrition:
     zinc: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 95.6
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 4.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -172,25 +172,24 @@ nutrition:
     ratios:
       oligos: 0.732
       fructose: 0
-      polyols: 0
+      polyols: 0.014
       lactose: 0
     perServing:
       fructan_g: 0.155
       gos_g: 0.031
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.186
+      total_g: 0.189
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

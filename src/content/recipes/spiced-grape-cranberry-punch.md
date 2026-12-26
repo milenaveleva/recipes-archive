@@ -96,26 +96,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1404
+    energyKcal: 326
+    energyKj: 1362
     protein_g: 1
     fat_g: 1.6
     satFat_g: 0.1
-    carbs_g: 82.6
-    fiber_g: 0.8
-    sugar_g: 66.6
+    carbs_g: 77.1
+    fiber_g: 0.7
+    sugar_g: 64.1
     sodium_mg: 39
-    availableCarb_g: 81.8
+    availableCarb_g: 76.4
   glycemic:
     gi: 55
-    gl: 45
+    gl: 42
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 72
   nutriScore:
     grade: E
-    points: 12
+    points: 11
     category: beverage
     version: "2023"
     coverage: 1
@@ -126,26 +126,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -22.9
-    nr: 17.5
-    lim: 40.3
+    nrf: -21.9
+    nr: 18.1
+    lim: 40
     penalties:
       satFat: 0.1
-      freeSugar: 39.7
+      freeSugar: 39.4
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "red grape juice"
-        pct: 46
+        pct: 48
       - name: "cranberry juice"
-        pct: 35
+        pct: 30
       - name: "raw honey"
-        pct: 19
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 62
-    vitE: 20
+    vitE: 21
     potassium: 11
     copper: 11
     magnesium: 10

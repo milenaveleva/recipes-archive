@@ -88,8 +88,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 212
-    energyKj: 888
+    energyKcal: 214
+    energyKj: 897
     protein_g: 3.4
     fat_g: 8.9
     satFat_g: 1.7
@@ -107,7 +107,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -118,17 +118,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.8
-    nr: 19.2
-    lim: 27
+    nrf: -7.7
+    nr: 19
+    lim: 26.7
     penalties:
-      satFat: 4.1
-      freeSugar: 22.2
+      satFat: 4
+      freeSugar: 21.9
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 34
+        pct: 35
       - name: "plant-based cream"
         pct: 27
       - name: "egg yolks"
@@ -140,8 +140,8 @@ nutrition:
     choline: 13
     selenium: 11
   processing:
-    minimallyProcessedPct: 61.6
-    ultraProcessedPct: 26.9
+    minimallyProcessedPct: 61.8
+    ultraProcessedPct: 26.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

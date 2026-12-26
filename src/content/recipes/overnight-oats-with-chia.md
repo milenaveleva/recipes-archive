@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp chia seeds
@@ -53,16 +53,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 105
-    energyKj: 439
+    energyKcal: 103
+    energyKj: 431
     protein_g: 3.5
-    fat_g: 3.6
+    fat_g: 3.5
     satFat_g: 0.4
-    carbs_g: 16.5
+    carbs_g: 16.3
     fiber_g: 3.7
     sugar_g: 2.7
-    sodium_mg: 42
-    availableCarb_g: 12.8
+    sodium_mg: 43
+    availableCarb_g: 12.6
   glycemic:
     gi: 54
     gl: 7
@@ -83,56 +83,57 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.5
-    nr: 45.1
-    lim: 7.6
+    nrf: 36.3
+    nr: 44.1
+    lim: 7.7
     penalties:
       satFat: 2
-      freeSugar: 3.8
+      freeSugar: 3.9
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 60
+        pct: 59
       - name: "chia seeds"
-        pct: 23
+        pct: 24
       - name: "almond milk"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 15
-    magnesium: 11
-    copper: 11
+    manganese: 34
+    copper: 18
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 91.7
+    minimallyProcessedPct: 91.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.725
-    estimatedShare: 0.24
+    load: 0.749
+    estimatedShare: 0.233
     ratios:
-      oligos: 0.725
+      oligos: 0.749
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.11
-      gos_g: 0.108
+      fructan_g: 0.118
+      gos_g: 0.106
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.217
+      total_g: 0.225
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
@@ -141,8 +142,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

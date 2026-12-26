@@ -135,23 +135,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 270
-    energyKj: 1128
-    protein_g: 11.8
-    fat_g: 4.1
+    energyKcal: 258
+    energyKj: 1078
+    protein_g: 11.5
+    fat_g: 3.8
     satFat_g: 0.5
-    carbs_g: 50.9
-    fiber_g: 8.9
-    sugar_g: 7.6
+    carbs_g: 48.8
+    fiber_g: 8.8
+    sugar_g: 7.5
     sodium_mg: 565
-    availableCarb_g: 42
+    availableCarb_g: 40
   glycemic:
     gi: 44
     gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: -1
@@ -159,28 +159,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: moderate
-    nrf: 53.1
-    nr: 63.6
-    lim: 10.5
+    nrf: 55.2
+    nr: 66.1
+    lim: 10.9
     penalties:
       satFat: 1
       freeSugar: 0.4
-      sodium: 9.1
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 56
+        pct: 55
       - name: "black beans"
-        pct: 21
+        pct: 19
       - name: "canned sweet corn"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -200,8 +200,8 @@ nutrition:
     vitE: 14
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 80.8
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

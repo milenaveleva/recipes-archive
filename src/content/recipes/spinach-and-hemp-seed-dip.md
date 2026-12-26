@@ -82,8 +82,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 111
-    energyKj: 464
+    energyKcal: 118
+    energyKj: 493
     protein_g: 6.9
     fat_g: 7.9
     satFat_g: 1.7
@@ -113,19 +113,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 109.9
-    nr: 123
-    lim: 13.1
+    nrf: 103.4
+    nr: 115.8
+    lim: 12.3
     penalties:
-      satFat: 7.8
-      freeSugar: 0.4
-      sodium: 5
+      satFat: 7.3
+      freeSugar: 0.3
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 66
+        pct: 67
       - name: "plain coconut yogurt"
-        pct: 13
+        pct: 12
       - name: "frozen spinach"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,8 +147,8 @@ nutrition:
     vitB6: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 86
-    ultraProcessedPct: 12.8
+    minimallyProcessedPct: 86.8
+    ultraProcessedPct: 12.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -163,22 +163,21 @@ nutrition:
     ratios:
       oligos: 0.999
       fructose: 0.359
-      polyols: 0.007
+      polyols: 0
       lactose: 0.127
     perServing:
       fructan_g: 0.153
       gos_g: 0.123
       excessFructose_g: 0.054
       lactose_g: 0.127
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.458
+      total_g: 0.457
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

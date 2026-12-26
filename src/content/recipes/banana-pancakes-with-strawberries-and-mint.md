@@ -77,7 +77,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 200
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 10 g mint, fresh
@@ -102,16 +102,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 464
-    energyKj: 1943
-    protein_g: 13.9
+    energyKcal: 470
+    energyKj: 1965
+    protein_g: 13.8
     fat_g: 6.6
     satFat_g: 1.5
     carbs_g: 93.2
-    fiber_g: 8.7
-    sugar_g: 34.9
-    sodium_mg: 185
-    availableCarb_g: 84.5
+    fiber_g: 8.8
+    sugar_g: 35.3
+    sodium_mg: 184
+    availableCarb_g: 84.4
   glycemic:
     gi: 59
     gl: 50
@@ -130,27 +130,27 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 28.5
-    nr: 41.9
-    lim: 13.3
+    nrf: 31
+    nr: 44.2
+    lim: 13.2
     penalties:
       satFat: 1.6
-      freeSugar: 10
+      freeSugar: 9.9
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 51
+        pct: 50
       - name: "honey"
-        pct: 19
+        pct: 20
       - name: "eggs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 47
+    vitC: 60
     magnesium: 25
     manganese: 24
     iron: 23
@@ -166,7 +166,7 @@ nutrition:
     calcium: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 92.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -175,21 +175,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.781
+    load: 10.254
     estimatedShare: 0
     ratios:
       oligos: 3.882
-      fructose: 11.781
-      polyols: 0
+      fructose: 10.226
+      polyols: 0.029
       lactose: 0
     perServing:
       fructan_g: 0.796
       gos_g: 0.301
-      excessFructose_g: 1.767
+      excessFructose_g: 1.534
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 2.864
+      total_g: 2.636
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -197,7 +197,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

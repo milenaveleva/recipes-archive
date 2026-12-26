@@ -96,19 +96,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 619
-    energyKj: 2591
-    protein_g: 16.1
+    energyKcal: 584
+    energyKj: 2442
+    protein_g: 15.8
     fat_g: 22.7
     satFat_g: 3.2
-    carbs_g: 89.5
-    fiber_g: 12.8
-    sugar_g: 6.2
+    carbs_g: 85.3
+    fiber_g: 12.4
+    sugar_g: 6
     sodium_mg: 41
-    availableCarb_g: 76.7
+    availableCarb_g: 72.8
   glycemic:
     gi: 74
-    gl: 54
+    gl: 51
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -127,20 +127,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.9
-    nr: 41.9
-    lim: 2.9
+    nrf: 39.7
+    nr: 42.8
+    lim: 3.1
     penalties:
-      satFat: 2.6
+      satFat: 2.8
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
-      - name: "potatoes"
-        pct: 31
       - name: "whole-wheat flour"
         pct: 30
       - name: "extra virgin olive oil"
+        pct: 30
+      - name: "potatoes"
         pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -150,11 +150,11 @@ nutrition:
     vitB6: 55
     vitC: 52
     niacin: 49
-    vitE: 34
     magnesium: 34
     thiamin: 33
     phosphorus: 29
     potassium: 29
+    vitE: 27
     iron: 25
     selenium: 25
     zinc: 24
@@ -196,7 +196,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

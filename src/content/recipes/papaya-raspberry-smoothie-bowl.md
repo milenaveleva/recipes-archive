@@ -86,8 +86,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 502
-    energyKj: 2100
+    energyKcal: 514
+    energyKj: 2152
     protein_g: 6
     fat_g: 4.1
     satFat_g: 1.9
@@ -116,9 +116,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 119.3
-    nr: 121.6
-    lim: 2.3
+    nrf: 116.4
+    nr: 118.7
+    lim: 2.2
     penalties:
       satFat: 1.9
       freeSugar: 0
@@ -128,9 +128,9 @@ nutrition:
       - name: "papaya"
         pct: 36
       - name: "Medjool dates"
-        pct: 26
+        pct: 28
       - name: "raspberries"
-        pct: 13
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -163,26 +163,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.752
+    load: 19.794
     estimatedShare: 0.06
     ratios:
       oligos: 1.919
       fructose: 18.851
-      polyols: 0.901
+      polyols: 0.943
       lactose: 0
     perServing:
       fructan_g: 0.362
       gos_g: 0.028
       excessFructose_g: 2.828
       lactose_g: 0
-      sorbitol_g: 0.18
+      sorbitol_g: 0.189
       mannitol_g: 0.125
-      total_g: 3.523
+      total_g: 3.531
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

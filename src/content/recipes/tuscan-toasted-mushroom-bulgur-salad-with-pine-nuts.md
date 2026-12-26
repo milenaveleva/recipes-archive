@@ -113,23 +113,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 705
-    energyKj: 2949
-    protein_g: 24.8
-    fat_g: 38.5
-    satFat_g: 7.6
-    carbs_g: 71.5
-    fiber_g: 8.5
+    energyKcal: 699
+    energyKj: 2926
+    protein_g: 24.2
+    fat_g: 38.3
+    satFat_g: 7.5
+    carbs_g: 68.5
+    fiber_g: 8.2
     sugar_g: 5.9
     sodium_mg: 322
-    availableCarb_g: 62.9
+    availableCarb_g: 60.3
   glycemic:
     gi: 45
-    gl: 28
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -144,9 +144,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.2
+    nrf: 29.1
     nr: 36.5
-    lim: 7.3
+    lim: 7.4
     penalties:
       satFat: 5.4
       freeSugar: 0
@@ -154,17 +154,17 @@ nutrition:
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 39
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 26
-      - name: "parmesan"
-        pct: 14
+      - name: "pine nuts"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 128
     copper: 126
-    niacin: 85
+    niacin: 84
     selenium: 77
     vitK: 62
     riboflavin: 57
@@ -183,7 +183,7 @@ nutrition:
     choline: 12
     vitA: 11
   processing:
-    minimallyProcessedPct: 86.1
+    minimallyProcessedPct: 86.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -192,12 +192,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.496
-    estimatedShare: 0.052
+    load: 11.207
+    estimatedShare: 0.049
     ratios:
       oligos: 7.027
       fructose: 0.552
-      polyols: 10.496
+      polyols: 11.207
       lactose: 0.028
     perServing:
       fructan_g: 1.472
@@ -205,8 +205,8 @@ nutrition:
       excessFructose_g: 0.083
       lactose_g: 0.028
       sorbitol_g: 0.115
-      mannitol_g: 2.099
-      total_g: 4.145
+      mannitol_g: 2.242
+      total_g: 4.287
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

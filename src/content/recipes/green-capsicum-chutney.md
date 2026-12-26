@@ -75,8 +75,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 66
-    energyKj: 278
+    energyKcal: 69
+    energyKj: 289
     protein_g: 1.9
     fat_g: 2.9
     satFat_g: 0.3
@@ -105,19 +105,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 128.9
-    nr: 136.7
-    lim: 7.8
+    nrf: 123.9
+    nr: 131.4
+    lim: 7.5
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 0.3
-      sodium: 5.4
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "sunflower seeds"
-        pct: 50
+        pct: 48
       - name: "Medjool dates"
-        pct: 33
+        pct: 34
       - name: "green bell peppers"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)

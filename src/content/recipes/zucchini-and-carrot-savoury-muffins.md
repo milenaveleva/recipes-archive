@@ -75,9 +75,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 605
-    protein_g: 5.7
+    energyKcal: 140
+    energyKj: 587
+    protein_g: 5.6
     fat_g: 6.7
     satFat_g: 1.5
     carbs_g: 15.5
@@ -105,19 +105,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.2
-    nr: 46.2
-    lim: 6.9
+    nrf: 40.4
+    nr: 47.5
+    lim: 7.2
     penalties:
-      satFat: 5.2
+      satFat: 5.4
       freeSugar: 0
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 51
+        pct: 50
       - name: "sunflower oil"
-        pct: 25
+        pct: 26
       - name: "eggs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -146,23 +146,22 @@ nutrition:
     ratios:
       oligos: 1.154
       fructose: 0.413
-      polyols: 0.06
+      polyols: 0.311
       lactose: 0
     perServing:
       fructan_g: 0.255
       gos_g: 0.071
       excessFructose_g: 0.062
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.012
-      total_g: 0.399
+      sorbitol_g: 0.006
+      mannitol_g: 0.062
+      total_g: 0.456
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

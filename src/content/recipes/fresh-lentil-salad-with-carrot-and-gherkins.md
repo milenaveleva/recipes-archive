@@ -99,8 +99,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 908
+    energyKcal: 212
+    energyKj: 886
     protein_g: 13.8
     fat_g: 0.7
     satFat_g: 0.2
@@ -130,17 +130,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.8
-    nr: 76.4
-    lim: 8.6
+    nrf: 70.5
+    nr: 79.2
+    lim: 8.8
     penalties:
       satFat: 0.4
       freeSugar: 0.4
-      sodium: 7.8
+      sodium: 8
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 81
+        pct: 80
       - name: "carrot"
         pct: 6
       - name: "onion"
@@ -149,24 +149,24 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 127
+    folate: 38
+    copper: 37
     manganese: 36
-    folate: 35
-    copper: 35
     vitA: 34
-    thiamin: 31
+    thiamin: 33
     vitC: 26
-    niacin: 23
-    iron: 19
-    pantothenicAcid: 16
-    vitB6: 16
-    zinc: 15
+    niacin: 24
+    pantothenicAcid: 21
+    iron: 20
+    vitB6: 17
+    zinc: 16
     phosphorus: 13
     potassium: 11
     choline: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 96.1
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 96
+    ultraProcessedPct: 4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -176,29 +176,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.359
+    load: 9.363
     estimatedShare: 0.418
     ratios:
-      oligos: 9.359
+      oligos: 9.363
       fructose: 1.13
-      polyols: 0.33
+      polyols: 1.606
       lactose: 0
     perServing:
-      fructan_g: 1.523
+      fructan_g: 1.524
       gos_g: 0.652
       excessFructose_g: 0.17
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.066
-      total_g: 2.41
+      sorbitol_g: 0.033
+      mannitol_g: 0.321
+      total_g: 2.699
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -73,23 +73,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 32
-    energyKj: 134
+    energyKcal: 34
+    energyKj: 143
     protein_g: 1.4
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 5.1
+    carbs_g: 5.4
     fiber_g: 0.9
     sugar_g: 3.4
     sodium_mg: 176
-    availableCarb_g: 4.2
+    availableCarb_g: 4.5
   glycemic:
-    gi: 52
+    gi: 48
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 73
   nutriScore:
     grade: C
     points: 10
@@ -97,34 +97,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 5
     band: moderate
-    nrf: 20.7
-    nr: 66.1
-    lim: 45.4
+    nrf: 19.3
+    nr: 61.7
+    lim: 42.4
     penalties:
-      satFat: 1.6
-      freeSugar: 19.9
-      sodium: 23.9
+      satFat: 1.5
+      freeSugar: 18.6
+      sodium: 22.3
     coverage: 1
     energySources:
       - name: "Dijon mustard"
-        pct: 35
+        pct: 34
       - name: "honey"
-        pct: 33
+        pct: 34
       - name: "nutritional yeast"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     thiamin: 20
   processing:
-    minimallyProcessedPct: 64.6
+    minimallyProcessedPct: 66.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -133,21 +133,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.311
-    estimatedShare: 0.006
+    load: 1.305
+    estimatedShare: 0.001
     ratios:
       oligos: 0.02
       fructose: 1.305
-      polyols: 0.006
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.004
       gos_g: 0
       excessFructose_g: 0.196
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.201
+      total_g: 0.2
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

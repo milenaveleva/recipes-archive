@@ -17,7 +17,7 @@ ingredients:
     quantity: 8
     item: green asparagus spears
     grams: 160
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: medium
     cooking: blanched
   - raw: 3 tomatoes
@@ -34,7 +34,7 @@ ingredients:
     item: cherry tomatoes
     note: 8 red, 8 yellow
     grams: 270
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 30 g hazelnuts
@@ -153,23 +153,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1700
+    energyKcal: 417
+    energyKj: 1743
     protein_g: 6.6
-    fat_g: 30.3
+    fat_g: 30.4
     satFat_g: 3.5
-    carbs_g: 31.5
-    fiber_g: 6.1
-    sugar_g: 21.6
-    sodium_mg: 12
-    availableCarb_g: 25.4
+    carbs_g: 32.7
+    fiber_g: 7.1
+    sugar_g: 20.8
+    sodium_mg: 11
+    availableCarb_g: 25.6
   glycemic:
-    gi: 47
-    gl: 12
+    gi: 46
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: -2
@@ -183,17 +183,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.8
-    nr: 46.6
-    lim: 7.8
+    nrf: 41.7
+    nr: 49.3
+    lim: 7.6
     penalties:
-      satFat: 4.3
-      freeSugar: 3.4
+      satFat: 4.2
+      freeSugar: 3.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 36
       - name: "walnuts"
         pct: 13
       - name: "hazelnuts"
@@ -201,22 +201,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 57
-    copper: 55
-    vitE: 54
-    vitC: 44
+    copper: 61
+    vitE: 59
+    manganese: 56
+    vitC: 45
     vitK: 33
-    thiamin: 18
     niacin: 18
+    thiamin: 17
     magnesium: 17
     riboflavin: 16
     vitB6: 16
     folate: 16
     potassium: 15
+    iron: 13
+    vitA: 12
     pantothenicAcid: 12
-    iron: 12
     phosphorus: 11
-    zinc: 10
+    zinc: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -227,21 +228,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.804
+    load: 7.937
     estimatedShare: 0
     ratios:
-      oligos: 4.632
-      fructose: 7.804
-      polyols: 0.197
+      oligos: 4.378
+      fructose: 7.937
+      polyols: 0.186
       lactose: 0
     perServing:
-      fructan_g: 0.946
+      fructan_g: 0.895
       gos_g: 0.032
-      excessFructose_g: 1.171
+      excessFructose_g: 1.191
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.039
-      total_g: 2.188
+      mannitol_g: 0.037
+      total_g: 2.155
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

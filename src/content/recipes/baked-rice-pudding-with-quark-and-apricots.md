@@ -110,7 +110,7 @@ ingredients:
     item: grated lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp whole-wheat breadcrumbs
@@ -133,26 +133,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 925
-    energyKj: 3870
-    protein_g: 29.2
+    energyKcal: 933
+    energyKj: 3903
+    protein_g: 28.4
     fat_g: 38.9
     satFat_g: 13
-    carbs_g: 118.9
+    carbs_g: 118.8
     fiber_g: 4.5
-    sugar_g: 59.4
+    sugar_g: 59.3
     sodium_mg: 187
-    availableCarb_g: 114.4
+    availableCarb_g: 114.3
   glycemic:
     gi: 63
-    gl: 72
+    gl: 71
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -163,26 +163,26 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.1
-    nr: 24.8
-    lim: 14.7
+    nrf: 9.8
+    nr: 24.4
+    lim: 14.5
     penalties:
       satFat: 7
-      freeSugar: 6.8
+      freeSugar: 6.7
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 24
       - name: "quark"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 41
-    niacin: 36
+    niacin: 35
     magnesium: 32
     selenium: 30
     phosphorus: 29
@@ -198,10 +198,9 @@ nutrition:
     vitB12: 15
     vitK: 12
     vitB6: 11
-    thiamin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 93.1
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
@@ -212,28 +211,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.804
+    load: 15.794
     estimatedShare: 0
     ratios:
-      oligos: 2.114
-      fructose: 15.804
+      oligos: 2.112
+      fructose: 15.794
       polyols: 0
       lactose: 3.75
     perServing:
-      fructan_g: 0.33
+      fructan_g: 0.329
       gos_g: 0.139
-      excessFructose_g: 2.371
+      excessFructose_g: 2.369
       lactose_g: 3.75
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.59
+      total_g: 6.588
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

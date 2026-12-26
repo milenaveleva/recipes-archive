@@ -153,19 +153,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 878
-    energyKj: 3672
-    protein_g: 26.9
+    energyKcal: 842
+    energyKj: 3523
+    protein_g: 26.2
     fat_g: 46.6
     satFat_g: 13.2
-    carbs_g: 89.2
-    fiber_g: 13
-    sugar_g: 5.6
+    carbs_g: 85.9
+    fiber_g: 12.7
+    sugar_g: 5.5
     sodium_mg: 344
-    availableCarb_g: 76.2
+    availableCarb_g: 73.2
   glycemic:
     gi: 74
-    gl: 53
+    gl: 51
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -182,33 +182,33 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.3
-    nr: 38.6
-    lim: 9.2
+    nrf: 30
+    nr: 39.6
+    lim: 9.6
     penalties:
-      satFat: 7.5
+      satFat: 7.9
       freeSugar: 0
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "whole-wheat flour"
         pct: 26
-      - name: "floury potatoes"
-        pct: 18
+      - name: "trappista cheese"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 120
     vitK: 92
     copper: 67
-    niacin: 62
-    vitE: 52
+    niacin: 61
     vitB6: 52
     vitC: 50
+    vitE: 49
     phosphorus: 49
     selenium: 47
     zinc: 42
@@ -224,8 +224,8 @@ nutrition:
     choline: 15
     vitA: 13
   processing:
-    minimallyProcessedPct: 80.7
-    ultraProcessedPct: 19.3
+    minimallyProcessedPct: 80.2
+    ultraProcessedPct: 19.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -255,7 +255,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -263,6 +262,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

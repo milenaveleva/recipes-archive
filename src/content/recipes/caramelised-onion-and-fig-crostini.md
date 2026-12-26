@@ -76,7 +76,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 15 ml fresh lemon juice
@@ -142,8 +142,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 50.2
+    nrf: 45.6
+    nr: 50.1
     lim: 4.5
     penalties:
       satFat: 2
@@ -152,11 +152,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-grain baguette"
-        pct: 33
+        pct: 32
       - name: "cashews"
-        pct: 27
+        pct: 29
       - name: "yellow onions"
-        pct: 26
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -170,7 +170,7 @@ nutrition:
     folate: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 67.2
+    minimallyProcessedPct: 68.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -179,11 +179,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.512
+    load: 19.513
     estimatedShare: 0.064
     ratios:
-      oligos: 19.512
-      fructose: 0.134
+      oligos: 19.513
+      fructose: 0.132
       polyols: 2.465
       lactose: 0
     perServing:
@@ -201,6 +201,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

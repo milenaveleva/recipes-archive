@@ -169,16 +169,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1835
-    protein_g: 17.7
-    fat_g: 16.1
+    energyKcal: 437
+    energyKj: 1829
+    protein_g: 17.3
+    fat_g: 16
     satFat_g: 4.7
-    carbs_g: 65.3
-    fiber_g: 16.5
-    sugar_g: 13.4
+    carbs_g: 64.5
+    fiber_g: 16.3
+    sugar_g: 13.1
     sodium_mg: 357
-    availableCarb_g: 47.6
+    availableCarb_g: 46.9
   glycemic:
     gi: 58
     gl: 27
@@ -200,18 +200,18 @@ nutrition:
     score: 8
     band: high
     nrf: 78.2
-    nr: 87.3
-    lim: 9
+    nr: 87.2
+    lim: 9.1
     penalties:
       satFat: 5.3
       freeSugar: 0.2
-      sodium: 3.5
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "sweet potatoes"
         pct: 26
       - name: "beluga lentils"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -238,8 +238,8 @@ nutrition:
     calcium: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 89.5
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 89.2
+    ultraProcessedPct: 8.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -250,20 +250,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 11.523
-    estimatedShare: 0.05
+    estimatedShare: 0.115
     ratios:
-      oligos: 4.999
+      oligos: 5.004
       fructose: 1.522
       polyols: 11.523
       lactose: 0.095
     perServing:
-      fructan_g: 0.472
+      fructan_g: 0.473
       gos_g: 0.793
       excessFructose_g: 0.228
       lactose_g: 0.095
-      sorbitol_g: 0.257
+      sorbitol_g: 0.244
       mannitol_g: 2.305
-      total_g: 4.15
+      total_g: 4.137
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

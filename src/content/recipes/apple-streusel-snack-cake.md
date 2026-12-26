@@ -42,7 +42,7 @@ ingredients:
     item: olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp brown rice flour
@@ -101,7 +101,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 198 g sugar
@@ -155,11 +155,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 758
+    energyKcal: 184
+    energyKj: 770
     protein_g: 2
     fat_g: 8
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 26.6
     fiber_g: 1.2
     sugar_g: 16.3
@@ -174,7 +174,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -185,13 +185,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6
-    nr: 15.2
-    lim: 21.2
+    nrf: -5.8
+    nr: 15.3
+    lim: 21.1
     penalties:
-      satFat: 3
-      freeSugar: 16.4
-      sodium: 1.9
+      satFat: 3.2
+      freeSugar: 16.1
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -205,8 +205,8 @@ nutrition:
   micronutrients:
     manganese: 28
   processing:
-    minimallyProcessedPct: 97.5
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -216,21 +216,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.875
+    load: 2.954
     estimatedShare: 0
     ratios:
       oligos: 0.182
       fructose: 2.7
-      polyols: 0.175
+      polyols: 0.254
       lactose: 0.018
     perServing:
       fructan_g: 0.02
       gos_g: 0.034
       excessFructose_g: 0.405
       lactose_g: 0.018
-      sorbitol_g: 0.035
+      sorbitol_g: 0.051
       mannitol_g: 0
-      total_g: 0.513
+      total_g: 0.528
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -241,6 +241,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

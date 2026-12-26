@@ -32,7 +32,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 16 g spring onion greens, finely chopped
@@ -95,7 +95,7 @@ ingredients:
     note: finely grated
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: fried
     proxyOk: true
@@ -117,19 +117,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1726
+    energyKcal: 407
+    energyKj: 1703
     protein_g: 22.9
     fat_g: 11.3
-    satFat_g: 1.7
-    carbs_g: 60.3
+    satFat_g: 1.8
+    carbs_g: 57.6
     fiber_g: 8.1
-    sugar_g: 2.7
+    sugar_g: 2.5
     sodium_mg: 377
-    availableCarb_g: 52.2
+    availableCarb_g: 49.5
   glycemic:
     gi: 50
-    gl: 26
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -149,10 +149,10 @@ nutrition:
     score: 6
     band: moderate
     nrf: 30.7
-    nr: 36.8
-    lim: 6
+    nr: 37
+    lim: 6.3
     penalties:
-      satFat: 2
+      satFat: 2.2
       freeSugar: 0
       sodium: 4
     coverage: 1
@@ -160,7 +160,7 @@ nutrition:
       - name: "whole-wheat fusilli"
         pct: 68
       - name: "garlic-infused olive oil"
-        pct: 14
+        pct: 15
       - name: "canned light tuna in water"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -180,10 +180,10 @@ nutrition:
     iron: 19
     riboflavin: 15
     pantothenicAcid: 15
-    vitE: 13
+    vitE: 12
     folate: 12
   processing:
-    minimallyProcessedPct: 83.8
+    minimallyProcessedPct: 83.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -192,30 +192,30 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.667
-    estimatedShare: 0.823
+    load: 0.664
+    estimatedShare: 0.826
     ratios:
-      oligos: 0.667
-      fructose: 0.496
+      oligos: 0.664
+      fructose: 0.486
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.159
+      fructan_g: 0.158
       gos_g: 0.03
-      excessFructose_g: 0.074
+      excessFructose_g: 0.073
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.264
+      total_g: 0.261
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -79,6 +79,7 @@ ingredients:
     milliliters: 29.5736
     fdcId: 171017
     matchConfidence: high
+    eatenFraction: 0.905
     cooking: fried
   - raw: black pepper, to taste
     group: Fritters
@@ -120,11 +121,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 443
-    energyKj: 1853
+    energyKcal: 424
+    energyKj: 1774
     protein_g: 20.9
-    fat_g: 26.7
-    satFat_g: 8
+    fat_g: 25.4
+    satFat_g: 7.9
     carbs_g: 30.7
     fiber_g: 5.7
     sugar_g: 7.1
@@ -144,25 +145,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 48.6
-    nr: 59.3
-    lim: 10.7
+    nrf: 48
+    nr: 59.1
+    lim: 11
     penalties:
-      satFat: 9.1
+      satFat: 9.3
       freeSugar: 0
-      sodium: 1.6
+      sodium: 1.7
     coverage: 1
     energySources:
-      - name: "sunflower oil"
-        pct: 27
       - name: "semi-fat curd cheese"
+        pct: 27
+      - name: "sunflower oil"
         pct: 26
       - name: "whole-wheat flour"
         pct: 21
@@ -172,9 +173,9 @@ nutrition:
     vitK: 92
     vitA: 84
     manganese: 48
-    vitE: 46
     selenium: 40
     niacin: 36
+    vitE: 34
     choline: 26
     riboflavin: 24
     copper: 24
@@ -200,21 +201,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.148
+    load: 6.158
     estimatedShare: 0
     ratios:
-      oligos: 6.148
+      oligos: 6.158
       fructose: 0.099
-      polyols: 0.9
+      polyols: 4.666
       lactose: 2.25
     perServing:
-      fructan_g: 1.228
+      fructan_g: 1.23
       gos_g: 0.12
       excessFructose_g: 0.015
       lactose_g: 2.25
-      sorbitol_g: 0
-      mannitol_g: 0.18
-      total_g: 3.793
+      sorbitol_g: 0.097
+      mannitol_g: 0.933
+      total_g: 4.645
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -222,11 +223,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

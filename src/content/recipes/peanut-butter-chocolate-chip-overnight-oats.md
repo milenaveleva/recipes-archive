@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 27
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 20 g chia seeds
@@ -96,18 +96,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2466
-    protein_g: 17.5
-    fat_g: 36.7
+    energyKcal: 596
+    energyKj: 2495
+    protein_g: 17.4
+    fat_g: 36.6
     satFat_g: 7.4
-    carbs_g: 56.2
+    carbs_g: 55.8
     fiber_g: 13.8
     sugar_g: 20.7
     sodium_mg: 202
-    availableCarb_g: 42.4
+    availableCarb_g: 42
   glycemic:
-    gi: 44
+    gi: 43
     gl: 18
     giBand: low
     glBand: medium
@@ -126,9 +126,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.4
-    nr: 38
-    lim: 12.6
+    nrf: 24.6
+    nr: 37.1
+    lim: 12.5
     penalties:
       satFat: 6.2
       freeSugar: 4.9
@@ -136,33 +136,34 @@ nutrition:
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 32
+        pct: 34
       - name: "rolled oats"
-        pct: 18
+        pct: 17
       - name: "chia seeds"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 112
-    copper: 91
-    niacin: 56
-    magnesium: 50
+    manganese: 143
+    copper: 102
+    niacin: 58
+    magnesium: 49
+    phosphorus: 35
+    zinc: 32
     vitE: 31
-    iron: 31
+    iron: 29
     riboflavin: 28
-    phosphorus: 28
-    zinc: 26
+    thiamin: 20
+    pantothenicAcid: 18
+    vitB6: 15
     calcium: 15
-    folate: 13
+    folate: 14
     potassium: 13
-    vitB6: 12
-    thiamin: 11
-    pantothenicAcid: 11
+    selenium: 13
   processing:
-    minimallyProcessedPct: 83.1
-    ultraProcessedPct: 10.1
-    band: moderately-processed
+    minimallyProcessedPct: 83.6
+    ultraProcessedPct: 9.7
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "dark chocolate chips"
@@ -171,21 +172,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.89
-    estimatedShare: 0.542
+    load: 2.929
+    estimatedShare: 0.535
     ratios:
-      oligos: 2.89
+      oligos: 2.929
       fructose: 0.001
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.524
-      gos_g: 0.342
+      fructan_g: 0.538
+      gos_g: 0.341
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.867
+      total_g: 0.879
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -200,8 +201,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

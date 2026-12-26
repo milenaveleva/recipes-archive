@@ -74,23 +74,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1086
+    energyKcal: 264
+    energyKj: 1105
     protein_g: 5.8
     fat_g: 2.9
     satFat_g: 0.4
-    carbs_g: 58.9
+    carbs_g: 58.6
     fiber_g: 10
-    sugar_g: 31.5
+    sugar_g: 31.4
     sodium_mg: 75
-    availableCarb_g: 49
+    availableCarb_g: 48.6
   glycemic:
-    gi: 57
+    gi: 58
     gl: 28
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 100
   nutriScore:
     grade: A
     points: -1
@@ -104,19 +104,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 138.9
-    nr: 141
+    nrf: 136.6
+    nr: 138.7
     lim: 2.1
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "kiwi fruit"
         pct: 36
       - name: "banana"
-        pct: 34
+        pct: 35
       - name: "oat milk"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -139,7 +139,7 @@ nutrition:
     calcium: 14
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 78.1
+    minimallyProcessedPct: 78.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -148,21 +148,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.727
+    load: 2.799
     estimatedShare: 0
     ratios:
       oligos: 2.032
       fructose: 2.48
-      polyols: 0.248
+      polyols: 0.319
       lactose: 0
     perServing:
       fructan_g: 0.385
       gos_g: 0.05
       excessFructose_g: 0.372
       lactose_g: 0
-      sorbitol_g: 0.05
+      sorbitol_g: 0.064
       mannitol_g: 0
-      total_g: 0.857
+      total_g: 0.871
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

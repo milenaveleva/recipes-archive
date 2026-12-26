@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch garlic powder
@@ -55,16 +55,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 165
-    energyKj: 689
-    protein_g: 13.6
+    energyKcal: 163
+    energyKj: 680
+    protein_g: 13.3
     fat_g: 2.1
     satFat_g: 0.3
-    carbs_g: 27.2
+    carbs_g: 26.2
     fiber_g: 7.2
     sugar_g: 0.5
     sodium_mg: 1
-    availableCarb_g: 20
+    availableCarb_g: 19
   glycemic:
     gi: 16
     gl: 3
@@ -86,11 +86,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.4
-    nr: 52.3
-    lim: 0.8
+    nrf: 51.8
+    nr: 52.8
+    lim: 0.9
     penalties:
-      satFat: 0.8
+      satFat: 0.9
       freeSugar: 0
       sodium: 0
     coverage: 1

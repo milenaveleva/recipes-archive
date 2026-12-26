@@ -51,7 +51,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch garlic powder
@@ -86,16 +86,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 136
-    energyKj: 570
-    protein_g: 6.4
+    energyKcal: 130
+    energyKj: 545
+    protein_g: 6.3
     fat_g: 6.3
     satFat_g: 0.6
-    carbs_g: 15
+    carbs_g: 14.5
     fiber_g: 5
     sugar_g: 0.4
     sodium_mg: 6
-    availableCarb_g: 10
+    availableCarb_g: 9.6
   glycemic:
     gi: 17
     gl: 2
@@ -110,25 +110,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 46.5
-    lim: 2.5
+    nrf: 45.8
+    nr: 48.5
+    lim: 2.6
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "flaxseed"
-        pct: 53
+        pct: 54
       - name: "red lentils"
-        pct: 42
+        pct: 41
       - name: "olive oil"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,7 +170,7 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

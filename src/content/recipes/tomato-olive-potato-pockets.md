@@ -187,26 +187,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 856
-    protein_g: 5.3
+    energyKcal: 198
+    energyKj: 829
+    protein_g: 5.1
     fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 46.6
-    fiber_g: 5.6
-    sugar_g: 7.7
+    carbs_g: 45.1
+    fiber_g: 5.4
+    sugar_g: 7.6
     sodium_mg: 69
-    availableCarb_g: 41
+    availableCarb_g: 39.6
   glycemic:
     gi: 71
-    gl: 29
+    gl: 28
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -218,21 +218,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.4
-    nr: 70.7
-    lim: 4.3
+    nrf: 68.1
+    nr: 72.5
+    lim: 4.4
     penalties:
       satFat: 0.4
-      freeSugar: 2.4
+      freeSugar: 2.5
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 64
+        pct: 61
       - name: "tomato paste"
-        pct: 13
+        pct: 15
       - name: "tapioca starch"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -250,7 +250,7 @@ nutrition:
     pantothenicAcid: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 97.3
+    minimallyProcessedPct: 97.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -262,7 +262,7 @@ nutrition:
     load: 1.243
     estimatedShare: 0
     ratios:
-      oligos: 0.109
+      oligos: 0.108
       fructose: 1.243
       polyols: 0
       lactose: 0
@@ -280,10 +280,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

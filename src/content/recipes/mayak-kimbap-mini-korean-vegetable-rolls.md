@@ -143,19 +143,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 871
-    protein_g: 5
-    fat_g: 6
+    energyKcal: 203
+    energyKj: 847
+    protein_g: 4.9
+    fat_g: 5.9
     satFat_g: 0.9
-    carbs_g: 35.2
-    fiber_g: 2.8
-    sugar_g: 2.5
+    carbs_g: 33.9
+    fiber_g: 2.7
+    sugar_g: 2.4
     sodium_mg: 406
-    availableCarb_g: 32.4
+    availableCarb_g: 31.1
   glycemic:
-    gi: 67
-    gl: 22
+    gi: 66
+    gl: 21
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -173,17 +173,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.5
-    nr: 47.8
-    lim: 11.2
+    nrf: 37.1
+    nr: 48.6
+    lim: 11.5
     penalties:
       satFat: 2.2
       freeSugar: 0.6
-      sodium: 8.5
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 65
+        pct: 64
       - name: "sesame oil"
         pct: 10
       - name: "extra virgin olive oil"
@@ -199,30 +199,30 @@ nutrition:
     phosphorus: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 95.2
+    minimallyProcessedPct: 94.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
-    band: low
-    lowFodmap: true
-    load: 0.581
-    estimatedShare: 0.002
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.05
+    estimatedShare: 1
     ratios:
-      oligos: 0.538
+      oligos: 0.54
       fructose: 0.581
-      polyols: 0.388
+      polyols: 1.05
       lactose: 0
     perServing:
-      fructan_g: 0.09
+      fructan_g: 0.091
       gos_g: 0.042
       excessFructose_g: 0.087
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.078
-      total_g: 0.297
+      sorbitol_g: 0.022
+      mannitol_g: 0.21
+      total_g: 0.451
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

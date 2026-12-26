@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 56
-    energyKj: 236
+    energyKcal: 60
+    energyKj: 250
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -13.3
-    nr: 26.4
-    lim: 39.7
+    nrf: -12.5
+    nr: 24.9
+    lim: 37.5
     penalties:
       satFat: 0.1
-      freeSugar: 39.3
-      sodium: 0.4
+      freeSugar: 37.1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 74
+        pct: 72
       - name: "blueberries"
-        pct: 19
+        pct: 18
       - name: "lime juice"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -147,7 +147,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

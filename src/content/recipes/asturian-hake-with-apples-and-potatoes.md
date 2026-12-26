@@ -130,19 +130,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1900
-    protein_g: 29.5
+    energyKcal: 433
+    energyKj: 1811
+    protein_g: 28.1
     fat_g: 14.6
     satFat_g: 2.2
-    carbs_g: 52.8
-    fiber_g: 6.6
-    sugar_g: 19.5
+    carbs_g: 50.7
+    fiber_g: 6.4
+    sugar_g: 19.4
     sodium_mg: 264
-    availableCarb_g: 45.5
+    availableCarb_g: 43.6
   glycemic:
-    gi: 60
-    gl: 26
+    gi: 59
+    gl: 25
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -161,40 +161,40 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.4
-    nr: 47.7
-    lim: 8.3
+    nrf: 39.3
+    nr: 48
+    lim: 8.7
     penalties:
-      satFat: 2.4
-      freeSugar: 3.4
-      sodium: 2.5
+      satFat: 2.5
+      freeSugar: 3.5
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 28
       - name: "hake fillets"
         pct: 23
       - name: "potatoes"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 63
-    niacin: 43
+    niacin: 41
     vitC: 32
     manganese: 31
     vitB6: 29
     potassium: 28
-    vitE: 26
     copper: 26
+    vitE: 21
     magnesium: 21
     iron: 15
     thiamin: 14
     pantothenicAcid: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 99.5
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 99.4
+    ultraProcessedPct: 0.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -204,29 +204,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.575
-    estimatedShare: 0.034
+    load: 40.316
+    estimatedShare: 0
     ratios:
       oligos: 7.4
       fructose: 37.199
-      polyols: 2.375
+      polyols: 3.117
       lactose: 0
     perServing:
       fructan_g: 1.424
       gos_g: 0.091
       excessFructose_g: 5.58
       lactose_g: 0
-      sorbitol_g: 0.475
+      sorbitol_g: 0.623
       mannitol_g: 0
-      total_g: 7.571
+      total_g: 7.719
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

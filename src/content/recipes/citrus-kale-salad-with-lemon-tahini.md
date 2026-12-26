@@ -48,7 +48,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: sliced almonds
-    grams: 17.9
+    grams: 11.5
     milliliters: 29.5736
     fdcId: 170567
     matchConfidence: medium
@@ -134,23 +134,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 654
-    energyKj: 2737
-    protein_g: 18.5
-    fat_g: 49.5
-    satFat_g: 7
-    carbs_g: 45.5
-    fiber_g: 14.3
-    sugar_g: 15.4
+    energyKcal: 657
+    energyKj: 2748
+    protein_g: 17.9
+    fat_g: 48
+    satFat_g: 6.9
+    carbs_g: 46.1
+    fiber_g: 15.2
+    sugar_g: 15.3
     sodium_mg: 62
-    availableCarb_g: 31.3
+    availableCarb_g: 30.8
   glycemic:
-    gi: 40
+    gi: 41
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: -1
@@ -165,41 +165,42 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 48.6
-    lim: 5.9
+    nrf: 41.5
+    nr: 47.3
+    lim: 5.8
     penalties:
-      satFat: 5.3
+      satFat: 5.2
       freeSugar: 0.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 52
+        pct: 54
       - name: "avocado"
-        pct: 18
+        pct: 19
       - name: "sunflower seeds"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 162
+    copper: 159
     vitK: 108
     thiamin: 83
-    manganese: 76
-    niacin: 56
+    manganese: 73
     vitC: 55
-    vitE: 54
-    phosphorus: 52
-    riboflavin: 49
-    folate: 42
-    magnesium: 38
+    niacin: 55
+    phosphorus: 50
+    vitE: 48
+    riboflavin: 47
+    folate: 41
     zinc: 38
+    magnesium: 35
     pantothenicAcid: 34
-    calcium: 30
+    calcium: 29
     vitB6: 28
-    potassium: 24
-    iron: 18
+    selenium: 27
+    potassium: 23
+    iron: 17
     vitA: 12
   processing:
     minimallyProcessedPct: 100
@@ -211,21 +212,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.124
-    estimatedShare: 0.248
+    load: 10.047
+    estimatedShare: 0.241
     ratios:
-      oligos: 10.124
+      oligos: 10.047
       fructose: 4.485
       polyols: 0.103
       lactose: 0
     perServing:
-      fructan_g: 1.751
-      gos_g: 0.672
+      fructan_g: 1.732
+      gos_g: 0.669
       excessFructose_g: 0.673
       lactose_g: 0
       sorbitol_g: 0.021
       mannitol_g: 0
-      total_g: 3.117
+      total_g: 3.094
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

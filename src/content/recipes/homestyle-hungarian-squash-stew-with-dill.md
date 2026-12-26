@@ -135,14 +135,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 768
-    protein_g: 7
+    energyKcal: 190
+    energyKj: 797
+    protein_g: 6.9
     fat_g: 9
     satFat_g: 1
     carbs_g: 23.9
     fiber_g: 7.1
-    sugar_g: 12.1
+    sugar_g: 11.9
     sodium_mg: 29
     availableCarb_g: 16.8
   glycemic:
@@ -166,44 +166,44 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 137.7
-    nr: 141.2
-    lim: 3.5
+    nrf: 132.6
+    nr: 136
+    lim: 3.4
     penalties:
-      satFat: 2.8
+      satFat: 2.7
       freeSugar: 0
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 33
+        pct: 32
       - name: "shredded summer squash"
-        pct: 22
+        pct: 23
       - name: "onions"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 102
+    vitC: 105
     vitB6: 56
-    manganese: 42
-    copper: 36
+    manganese: 44
+    copper: 37
     riboflavin: 35
-    vitE: 33
-    folate: 25
+    vitE: 28
+    folate: 28
+    potassium: 25
     niacin: 23
-    potassium: 23
-    vitA: 19
-    vitK: 19
+    vitA: 20
+    vitK: 20
     magnesium: 19
-    thiamin: 17
+    thiamin: 18
     iron: 16
+    pantothenicAcid: 14
     phosphorus: 14
-    pantothenicAcid: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 90.9
-    ultraProcessedPct: 9.1
+    minimallyProcessedPct: 91.7
+    ultraProcessedPct: 8.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -213,21 +213,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.399
+    load: 13.388
     estimatedShare: 0.001
     ratios:
-      oligos: 13.399
+      oligos: 13.388
       fructose: 5.628
       polyols: 0.167
       lactose: 0.068
     perServing:
-      fructan_g: 2.506
+      fructan_g: 2.503
       gos_g: 0.205
       excessFructose_g: 0.844
       lactose_g: 0.068
       sorbitol_g: 0.033
       mannitol_g: 0
-      total_g: 3.656
+      total_g: 3.653
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

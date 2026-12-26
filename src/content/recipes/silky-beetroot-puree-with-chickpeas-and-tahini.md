@@ -88,19 +88,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1084
-    protein_g: 7.8
+    energyKcal: 253
+    energyKj: 1059
+    protein_g: 7.7
     fat_g: 15.3
     satFat_g: 2.1
-    carbs_g: 24.7
+    carbs_g: 24.1
     fiber_g: 6.1
-    sugar_g: 7.9
+    sugar_g: 7.8
     sodium_mg: 149
-    availableCarb_g: 18.5
+    availableCarb_g: 18
   glycemic:
-    gi: 44
-    gl: 8
+    gi: 45
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.1
-    nr: 37.8
-    lim: 6.7
+    nrf: 31.8
+    nr: 38.6
+    lim: 6.8
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "chickpeas"
-        pct: 33
+        pct: 31
       - name: "tahini"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -149,7 +149,7 @@ nutrition:
     magnesium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 97.9
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -185,6 +185,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

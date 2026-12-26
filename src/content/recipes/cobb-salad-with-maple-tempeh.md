@@ -208,23 +208,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2038
+    energyKcal: 508
+    energyKj: 2124
     protein_g: 16.8
     fat_g: 35
     satFat_g: 11
-    carbs_g: 32.6
-    fiber_g: 10.4
-    sugar_g: 11.8
+    carbs_g: 36.8
+    fiber_g: 10.7
+    sugar_g: 11.4
     sodium_mg: 700
-    availableCarb_g: 22.2
+    availableCarb_g: 26
   glycemic:
-    gi: 47
-    gl: 10
+    gi: 43
+    gl: 11
     giBand: low
-    glBand: low
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 82
   nutriScore:
     grade: B
     points: 1
@@ -239,19 +239,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.5
-    nr: 56.4
-    lim: 18.9
+    nrf: 35.7
+    nr: 53.8
+    lim: 18.1
     penalties:
-      satFat: 11.3
+      satFat: 10.8
       freeSugar: 1.3
-      sodium: 6.2
+      sodium: 6
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 25
       - name: "tempeh"
-        pct: 22
+        pct: 24
+      - name: "extra virgin olive oil"
+        pct: 24
       - name: "plant-based feta"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -262,7 +262,7 @@ nutrition:
     vitA: 58
     copper: 58
     folate: 49
-    vitE: 44
+    vitE: 41
     riboflavin: 40
     niacin: 40
     magnesium: 27
@@ -276,8 +276,8 @@ nutrition:
     zinc: 16
     calcium: 12
   processing:
-    minimallyProcessedPct: 79
-    ultraProcessedPct: 17.9
+    minimallyProcessedPct: 79.3
+    ultraProcessedPct: 17.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -300,8 +300,8 @@ nutrition:
       excessFructose_g: 0.607
       lactose_g: 0
       sorbitol_g: 0.229
-      mannitol_g: 0.068
-      total_g: 1.558
+      mannitol_g: 0.005
+      total_g: 1.496
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -318,6 +318,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

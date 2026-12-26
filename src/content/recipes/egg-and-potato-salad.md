@@ -72,23 +72,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1665
-    protein_g: 30.5
+    energyKcal: 382
+    energyKj: 1600
+    protein_g: 30.4
     fat_g: 19.8
     satFat_g: 7.1
-    carbs_g: 23.8
-    fiber_g: 2.8
-    sugar_g: 5.7
+    carbs_g: 22.1
+    fiber_g: 2.6
+    sugar_g: 5.6
     sodium_mg: 384
-    availableCarb_g: 21
+    availableCarb_g: 19.5
   glycemic:
-    gi: 60
-    gl: 12
+    gi: 59
+    gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: 0
@@ -96,28 +96,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 35.6
-    nr: 48.8
-    lim: 13.2
+    nrf: 36.9
+    nr: 50.6
+    lim: 13.7
     penalties:
-      satFat: 9
+      satFat: 9.3
       freeSugar: 0
-      sodium: 4.2
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 54
       - name: "Greek yogurt"
-        pct: 24
+        pct: 25
       - name: "waxy potatoes"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,31 +150,30 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.608
-    estimatedShare: 0
+    load: 4
+    estimatedShare: 1
     ratios:
       oligos: 1.187
       fructose: 0.059
       polyols: 0
-      lactose: 2.608
+      lactose: 4
     perServing:
       fructan_g: 0.224
       gos_g: 0.014
       excessFructose_g: 0.009
-      lactose_g: 2.608
+      lactose_g: 4
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.854
+      total_g: 4.246
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

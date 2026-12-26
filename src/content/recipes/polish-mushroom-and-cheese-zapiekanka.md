@@ -105,9 +105,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 845
-    energyKj: 3534
-    protein_g: 33
+    energyKcal: 835
+    energyKj: 3493
+    protein_g: 31.9
     fat_g: 47.2
     satFat_g: 19.5
     carbs_g: 74.2
@@ -136,37 +136,37 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.8
-    nr: 31.9
-    lim: 17.1
+    nrf: 13.8
+    nr: 31.1
+    lim: 17.3
     penalties:
-      satFat: 11.6
+      satFat: 11.7
       freeSugar: 0
-      sodium: 5.5
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "whole-wheat baguettes (about 150 g each)"
-        pct: 36
+        pct: 35
       - name: "gouda"
         pct: 35
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 144
     vitK: 115
     copper: 91
-    niacin: 88
+    niacin: 87
     riboflavin: 85
     thiamin: 67
     phosphorus: 62
     folate: 54
     zinc: 53
     calcium: 51
-    vitE: 34
     pantothenicAcid: 34
     vitB12: 34
+    vitE: 27
     vitB6: 27
     magnesium: 26
     potassium: 18
@@ -175,7 +175,7 @@ nutrition:
     iron: 15
     manganese: 13
   processing:
-    minimallyProcessedPct: 29
+    minimallyProcessedPct: 29.8
     ultraProcessedPct: 34.9
     band: highly-processed
     containsUltraProcessed: true
@@ -191,21 +191,20 @@ nutrition:
     ratios:
       oligos: 13.885
       fructose: 0.04
-      polyols: 8.397
-      lactose: 0.391
+      polyols: 8.966
+      lactose: 0.6
     perServing:
       fructan_g: 2.61
       gos_g: 0.354
       excessFructose_g: 0.006
-      lactose_g: 0.391
+      lactose_g: 0.6
       sorbitol_g: 0.092
-      mannitol_g: 1.679
-      total_g: 5.133
+      mannitol_g: 1.793
+      total_g: 5.456
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -213,6 +212,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

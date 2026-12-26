@@ -34,8 +34,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 98
-    energyKj: 409
+    energyKcal: 87
+    energyKj: 363
     protein_g: 4.8
     fat_g: 1.1
     satFat_g: 0.9
@@ -62,21 +62,21 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 7
-    band: moderate
-    nrf: 67.8
-    nr: 121.5
-    lim: 53.7
+    score: 8
+    band: high
+    nrf: 76.5
+    nr: 137.2
+    lim: 60.6
     penalties:
-      satFat: 4.6
-      freeSugar: 25.6
-      sodium: 23.5
+      satFat: 5.2
+      freeSugar: 28.9
+      sodium: 26.5
     coverage: 1
     energySources:
       - name: "coconut water"
-        pct: 93
+        pct: 90
       - name: "spirulina powder"
-        pct: 7
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -119,6 +119,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

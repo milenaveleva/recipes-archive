@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch onion powder
@@ -85,7 +85,7 @@ ingredients:
     item: strawberries
     note: hulled and quartered
     grams: 454
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 32 g farro, dry
@@ -187,26 +187,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 366
-    energyKj: 1529
-    protein_g: 10.6
-    fat_g: 25
+    energyKcal: 364
+    energyKj: 1521
+    protein_g: 10.5
+    fat_g: 24.9
     satFat_g: 2.9
-    carbs_g: 29.2
-    fiber_g: 8.5
-    sugar_g: 15
+    carbs_g: 28.7
+    fiber_g: 8.6
+    sugar_g: 15.5
     sodium_mg: 204
-    availableCarb_g: 20.7
+    availableCarb_g: 20.1
   glycemic:
     gi: 49
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -218,8 +218,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.7
-    nr: 72
+    nrf: 68.1
+    nr: 77.4
     lim: 9.3
     penalties:
       satFat: 4
@@ -237,48 +237,48 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 201
-    vitC: 108
+    vitC: 125
     manganese: 89
     copper: 61
     folate: 40
     vitB6: 31
     riboflavin: 26
     niacin: 24
-    vitE: 23
+    vitE: 22
     magnesium: 22
     thiamin: 18
     phosphorus: 17
     vitA: 16
     iron: 16
     zinc: 16
-    potassium: 14
+    potassium: 15
     pantothenicAcid: 13
     calcium: 13
   processing:
-    minimallyProcessedPct: 99.3
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 6.51
+    load: 4.391
     estimatedShare: 0
     ratios:
       oligos: 3.334
-      fructose: 6.275
+      fructose: 4.156
       polyols: 0.235
       lactose: 0
     perServing:
       fructan_g: 0.55
       gos_g: 0.237
-      excessFructose_g: 0.941
+      excessFructose_g: 0.623
       lactose_g: 0
       sorbitol_g: 0.047
       mannitol_g: 0
-      total_g: 1.776
+      total_g: 1.458
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

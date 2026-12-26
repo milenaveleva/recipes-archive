@@ -78,15 +78,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1296
+    energyKcal: 308
+    energyKj: 1287
     protein_g: 17.4
     fat_g: 1
     satFat_g: 0.3
     carbs_g: 64.1
     fiber_g: 13.9
-    sugar_g: 5.7
-    sodium_mg: 688
+    sugar_g: 5.1
+    sodium_mg: 689
     availableCarb_g: 50.2
   glycemic:
     gi: 44
@@ -97,55 +97,55 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 70.4
-    nr: 80.8
-    lim: 10.4
+    nrf: 73.7
+    nr: 84.2
+    lim: 10.5
     penalties:
       satFat: 0.4
       freeSugar: 0.3
-      sodium: 9.6
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "white beans (cannellini)"
-        pct: 65
+        pct: 66
       - name: "potatoes"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 70
-    manganese: 64
-    vitK: 51
+    copper: 75
+    manganese: 66
+    vitK: 52
+    folate: 44
     vitA: 42
-    folate: 39
-    vitB6: 32
+    vitB6: 33
     niacin: 30
-    vitC: 27
-    magnesium: 27
-    potassium: 27
-    thiamin: 26
-    iron: 24
-    zinc: 23
-    phosphorus: 20
+    vitC: 29
+    magnesium: 29
+    potassium: 29
+    thiamin: 28
+    iron: 26
+    zinc: 24
+    phosphorus: 21
+    pantothenicAcid: 18
     selenium: 17
-    riboflavin: 14
-    pantothenicAcid: 14
-    calcium: 12
+    riboflavin: 15
+    calcium: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 96.4
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 96.2
+    ultraProcessedPct: 3.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -155,33 +155,31 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.643
+    load: 5.646
     estimatedShare: 0.237
     ratios:
-      oligos: 5.643
+      oligos: 5.646
       fructose: 0.092
-      polyols: 0.3
+      polyols: 1.555
       lactose: 0
     perServing:
-      fructan_g: 0.965
+      fructan_g: 0.966
       gos_g: 0.505
       excessFructose_g: 0.014
       lactose_g: 0
-      sorbitol_g: 0.031
-      mannitol_g: 0.06
-      total_g: 1.575
+      sorbitol_g: 0.063
+      mannitol_g: 0.311
+      total_g: 1.859
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

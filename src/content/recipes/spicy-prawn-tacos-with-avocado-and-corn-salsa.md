@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lime juice (from 1 lime)
@@ -139,16 +139,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 673
-    energyKj: 2815
-    protein_g: 29.9
+    energyKcal: 668
+    energyKj: 2796
+    protein_g: 29.1
     fat_g: 34.8
     satFat_g: 8.6
-    carbs_g: 65.6
-    fiber_g: 15.6
-    sugar_g: 13.4
-    sodium_mg: 844
-    availableCarb_g: 50
+    carbs_g: 67.9
+    fiber_g: 16.7
+    sugar_g: 14
+    sodium_mg: 843
+    availableCarb_g: 51.2
   glycemic:
     gi: 51
     gl: 25
@@ -163,16 +163,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.6
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 6
     band: moderate
-    nrf: 38.8
-    nr: 52.2
-    lim: 13.4
+    nrf: 40.7
+    nr: 54.1
+    lim: 13.5
     penalties:
       satFat: 6.4
       freeSugar: 1.6
@@ -180,7 +180,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 37
+        pct: 35
       - name: "avocado"
         pct: 18
       - name: "extra virgin olive oil"
@@ -188,27 +188,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 72
+    niacin: 71
     thiamin: 67
     folate: 57
     selenium: 57
     copper: 55
-    vitE: 52
+    vitE: 54
     vitK: 49
+    vitC: 41
     magnesium: 40
-    vitC: 37
-    iron: 37
     vitB6: 36
+    iron: 36
     riboflavin: 34
     phosphorus: 33
     pantothenicAcid: 30
     calcium: 30
-    potassium: 29
+    potassium: 30
     zinc: 24
     manganese: 19
+    vitA: 12
   processing:
-    minimallyProcessedPct: 55.7
-    ultraProcessedPct: 36.9
+    minimallyProcessedPct: 56.9
+    ultraProcessedPct: 34.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -218,26 +219,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.39
+    load: 14.393
     estimatedShare: 0.007
     ratios:
-      oligos: 14.39
+      oligos: 14.393
       fructose: 1.234
       polyols: 1.363
       lactose: 0
     perServing:
-      fructan_g: 2.693
+      fructan_g: 2.694
       gos_g: 0.321
       excessFructose_g: 0.185
       lactose_g: 0
       sorbitol_g: 0.273
       mannitol_g: 0
-      total_g: 3.472
+      total_g: 3.473
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

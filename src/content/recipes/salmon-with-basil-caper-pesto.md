@@ -41,7 +41,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 225
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -71,19 +71,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1874
-    protein_g: 24.8
-    fat_g: 35.5
-    satFat_g: 6.3
-    carbs_g: 6.5
-    fiber_g: 2.3
-    sugar_g: 4
-    sodium_mg: 277
-    availableCarb_g: 4.2
+    energyKcal: 447
+    energyKj: 1871
+    protein_g: 23.8
+    fat_g: 35.7
+    satFat_g: 6.4
+    carbs_g: 8.8
+    fiber_g: 2
+    sugar_g: 5.2
+    sodium_mg: 274
+    availableCarb_g: 6.8
   glycemic:
     gi: 31
-    gl: 1
+    gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -95,15 +95,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 6
     band: moderate
-    nrf: 33.9
-    nr: 43.7
+    nrf: 35.5
+    nr: 45.3
     lim: 9.8
     penalties:
       satFat: 7.1
@@ -112,21 +112,21 @@ nutrition:
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 53
+        pct: 51
       - name: "extra-virgin olive oil"
         pct: 40
       - name: "cherry tomatoes"
-        pct: 6
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 116
-    niacin: 91
-    vitE: 54
+    niacin: 90
+    vitE: 52
     vitD: 51
     selenium: 50
+    vitC: 43
     vitB6: 43
-    vitC: 36
     pantothenicAcid: 33
     phosphorus: 25
     vitK: 23
@@ -134,13 +134,13 @@ nutrition:
     copper: 18
     riboflavin: 17
     choline: 17
-    potassium: 15
+    vitA: 16
+    potassium: 16
     folate: 12
     magnesium: 12
-    vitA: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 99.6
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -152,28 +152,28 @@ nutrition:
     load: 2.25
     estimatedShare: 0
     ratios:
-      oligos: 0.044
+      oligos: 0.051
       fructose: 2.25
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.009
+      fructan_g: 0.01
       gos_g: 0
       excessFructose_g: 0.337
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.346
+      total_g: 0.348
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -93,7 +93,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 3 bananas
@@ -168,14 +168,14 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1026
-    energyKj: 4291
+    energyKcal: 1017
+    energyKj: 4256
     protein_g: 26.7
     fat_g: 51
     satFat_g: 14.6
-    carbs_g: 118.5
+    carbs_g: 119.1
     fiber_g: 14.4
-    sugar_g: 41.6
+    sugar_g: 41.7
     sodium_mg: 138
     availableCarb_g: 104.7
   glycemic:
@@ -198,17 +198,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.9
-    nr: 30.5
+    nrf: 19.1
+    nr: 30.8
     lim: 11.6
     penalties:
-      satFat: 7.1
-      freeSugar: 3.8
+      satFat: 7.2
+      freeSugar: 3.9
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 21
       - name: "scoops vanilla ice cream"
@@ -247,21 +247,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.326
-    estimatedShare: 0.001
+    load: 8.41
+    estimatedShare: 0
     ratios:
-      oligos: 6.359
-      fructose: 8.32
-      polyols: 0.006
+      oligos: 6.36
+      fructose: 8.324
+      polyols: 0.086
       lactose: 3.95
     perServing:
       fructan_g: 1.379
       gos_g: 0.325
-      excessFructose_g: 1.248
+      excessFructose_g: 1.249
       lactose_g: 3.95
-      sorbitol_g: 0.001
+      sorbitol_g: 0.017
       mannitol_g: 0
-      total_g: 6.903
+      total_g: 6.92
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

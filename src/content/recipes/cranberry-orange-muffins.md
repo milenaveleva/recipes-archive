@@ -105,26 +105,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 881
+    energyKcal: 212
+    energyKj: 886
     protein_g: 2.2
     fat_g: 7.8
     satFat_g: 1.1
-    carbs_g: 34.9
-    fiber_g: 1.8
-    sugar_g: 16.3
+    carbs_g: 34.7
+    fiber_g: 3
+    sugar_g: 14.8
     sodium_mg: 73
-    availableCarb_g: 33
+    availableCarb_g: 31.8
   glycemic:
     gi: 62
     gl: 20
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 88
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -133,23 +133,23 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 7
-    nr: 22.8
-    lim: 15.8
+    nrf: 8.9
+    nr: 24.6
+    lim: 15.7
     penalties:
       satFat: 2.7
-      freeSugar: 11.6
+      freeSugar: 11.5
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 28
       - name: "brown rice flour"
         pct: 23
       - name: "raw honey"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -167,17 +167,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.645
+    load: 6.643
     estimatedShare: 0
     ratios:
       oligos: 0.235
-      fructose: 6.645
+      fructose: 6.643
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.034
       gos_g: 0.034
-      excessFructose_g: 0.997
+      excessFructose_g: 0.996
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -189,7 +189,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

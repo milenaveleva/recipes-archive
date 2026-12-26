@@ -109,11 +109,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2304
-    protein_g: 36
-    fat_g: 26.4
-    satFat_g: 4.5
+    energyKcal: 537
+    energyKj: 2246
+    protein_g: 34.6
+    fat_g: 26.2
+    satFat_g: 4.4
     carbs_g: 43.4
     fiber_g: 5.5
     sugar_g: 2.8
@@ -140,27 +140,27 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 52.2
-    lim: 6.5
+    nrf: 46.4
+    nr: 53
+    lim: 6.6
     penalties:
       satFat: 4.1
-      freeSugar: 0.3
+      freeSugar: 0.4
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 33
-      - name: "redfish (ocean perch) fillets"
-        pct: 28
+        pct: 34
       - name: "potatoes"
         pct: 28
+      - name: "redfish (ocean perch) fillets"
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 151
-    niacin: 55
     vitC: 54
+    niacin: 54
     vitE: 46
     vitB6: 37
     copper: 31
@@ -176,8 +176,8 @@ nutrition:
     selenium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 89.4
-    ultraProcessedPct: 7
+    minimallyProcessedPct: 89.7
+    ultraProcessedPct: 6.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,13 +206,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

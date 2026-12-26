@@ -129,9 +129,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 236
-    energyKj: 989
-    protein_g: 5.3
+    energyKcal: 240
+    energyKj: 1005
+    protein_g: 5.1
     fat_g: 19.6
     satFat_g: 2.6
     carbs_g: 12.7
@@ -153,28 +153,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 5
     band: moderate
-    nrf: 28.6
-    nr: 46.5
-    lim: 17.9
+    nrf: 25.9
+    nr: 43.5
+    lim: 17.6
     penalties:
-      satFat: 5.6
+      satFat: 5.5
       freeSugar: 0.5
-      sodium: 11.8
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 50
       - name: "plant-based whipping cream"
         pct: 24
       - name: "wild mushrooms"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,8 +182,8 @@ nutrition:
     riboflavin: 38
     niacin: 38
     pantothenicAcid: 36
-    vitE: 34
     selenium: 33
+    vitE: 29
     manganese: 21
     vitD: 20
     potassium: 17
@@ -212,7 +212,7 @@ nutrition:
     ratios:
       oligos: 10.846
       fructose: 0.348
-      polyols: 6.09
+      polyols: 6.262
       lactose: 0
     perServing:
       fructan_g: 1.988
@@ -220,8 +220,8 @@ nutrition:
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.083
-      mannitol_g: 1.218
-      total_g: 3.593
+      mannitol_g: 1.252
+      total_g: 3.627
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

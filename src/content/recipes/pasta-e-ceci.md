@@ -67,7 +67,7 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45.6
+    grams: 47.3
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -99,26 +99,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 668
-    energyKj: 2794
+    energyKcal: 657
+    energyKj: 2749
     protein_g: 28.6
-    fat_g: 20.8
-    satFat_g: 4.5
-    carbs_g: 98.1
+    fat_g: 21.2
+    satFat_g: 4.6
+    carbs_g: 95.5
     fiber_g: 15.1
-    sugar_g: 10.2
-    sodium_mg: 201
-    availableCarb_g: 83
+    sugar_g: 10.1
+    sodium_mg: 202
+    availableCarb_g: 80.4
   glycemic:
     gi: 45
-    gl: 36
+    gl: 35
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -130,11 +130,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
-    nr: 36
-    lim: 4.9
+    nrf: 31.4
+    nr: 36.4
+    lim: 5
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 0.2
       sodium: 1.3
     coverage: 1
@@ -142,32 +142,32 @@ nutrition:
       - name: "whole-wheat pasta"
         pct: 42
       - name: "chickpeas"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 210
     selenium: 122
-    copper: 76
-    niacin: 65
-    folate: 45
-    phosphorus: 38
-    zinc: 38
-    thiamin: 33
-    magnesium: 32
-    vitB6: 28
-    vitE: 27
-    iron: 27
-    pantothenicAcid: 25
+    copper: 78
+    niacin: 66
+    folate: 48
+    phosphorus: 39
+    zinc: 39
+    thiamin: 34
+    magnesium: 33
+    vitB6: 29
+    pantothenicAcid: 28
+    iron: 28
+    vitE: 24
     riboflavin: 23
     calcium: 18
     vitK: 13
     potassium: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 91.2
+    minimallyProcessedPct: 91.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -203,6 +203,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

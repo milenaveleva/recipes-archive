@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 64 g spring onion greens, roughly chopped
@@ -114,15 +114,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 105
-    energyKj: 441
+    energyKcal: 112
+    energyKj: 467
     protein_g: 9.8
     fat_g: 6.3
-    satFat_g: 0.9
+    satFat_g: 1
     carbs_g: 4.9
     fiber_g: 2.1
     sugar_g: 2.3
-    sodium_mg: 574
+    sodium_mg: 577
     availableCarb_g: 2.8
   glycemic:
     gi: 25
@@ -138,24 +138,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 7
     band: moderate
-    nrf: 58.8
-    nr: 87.5
-    lim: 28.6
+    nrf: 55.6
+    nr: 82.8
+    lim: 27.2
     penalties:
-      satFat: 4.5
-      freeSugar: 0.5
-      sodium: 23.7
+      satFat: 4.3
+      freeSugar: 0.4
+      sodium: 22.5
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 68
+        pct: 69
       - name: "garlic-infused olive oil"
         pct: 14
       - name: "low-FODMAP vegetable stock"
@@ -170,8 +170,9 @@ nutrition:
     selenium: 16
     niacin: 13
     iron: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 22.4
+    minimallyProcessedPct: 21.8
     ultraProcessedPct: 5.3
     band: moderately-processed
     containsUltraProcessed: true
@@ -182,29 +183,31 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.67
+    load: 0.662
     estimatedShare: 0.057
     ratios:
       oligos: 0.6
-      fructose: 0.544
+      fructose: 0.536
       polyols: 0.126
       lactose: 0
     perServing:
       fructan_g: 0.066
       gos_g: 0.095
-      excessFructose_g: 0.082
+      excessFructose_g: 0.08
       lactose_g: 0
       sorbitol_g: 0.025
       mannitol_g: 0
-      total_g: 0.268
+      total_g: 0.266
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

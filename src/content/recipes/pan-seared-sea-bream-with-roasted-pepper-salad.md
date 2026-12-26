@@ -136,9 +136,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 636
-    energyKj: 2662
-    protein_g: 53.8
+    energyKcal: 628
+    energyKj: 2626
+    protein_g: 51.2
     fat_g: 39.8
     satFat_g: 6.5
     carbs_g: 18.7
@@ -167,19 +167,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 91.3
-    nr: 105.3
-    lim: 14
+    nrf: 91.7
+    nr: 105.9
+    lim: 14.2
     penalties:
-      satFat: 5.1
+      satFat: 5.2
       freeSugar: 0.1
-      sodium: 8.8
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "sea bream fillets"
-        pct: 56
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
       - name: "red kápia peppers"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -187,7 +187,7 @@ nutrition:
   micronutrients:
     vitC: 347
     vitB12: 247
-    niacin: 188
+    niacin: 185
     vitB6: 102
     vitK: 86
     vitE: 74
@@ -237,7 +237,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

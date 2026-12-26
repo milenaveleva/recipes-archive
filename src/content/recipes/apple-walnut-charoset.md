@@ -106,8 +106,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 370
+    energyKcal: 90
+    energyKj: 378
     protein_g: 1.4
     fat_g: 4.3
     satFat_g: 0.4
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.3
-    nr: 24.9
-    lim: 6.6
+    nrf: 17.9
+    nr: 24.4
+    lim: 6.5
     penalties:
       satFat: 2.2
-      freeSugar: 4.2
+      freeSugar: 4.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 50
+        pct: 49
       - name: "raisins"
-        pct: 23
+        pct: 25
       - name: "jicama"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,21 +166,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.993
+    load: 5.061
     estimatedShare: 0
     ratios:
       oligos: 0.175
       fructose: 4.843
-      polyols: 0.15
+      polyols: 0.218
       lactose: 0
     perServing:
       fructan_g: 0.032
       gos_g: 0.013
       excessFructose_g: 0.726
       lactose_g: 0
-      sorbitol_g: 0.03
+      sorbitol_g: 0.044
       mannitol_g: 0
-      total_g: 0.802
+      total_g: 0.816
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

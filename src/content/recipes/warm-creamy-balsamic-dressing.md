@@ -84,23 +84,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 67
-    energyKj: 280
+    energyKcal: 66
+    energyKj: 275
     protein_g: 1.5
     fat_g: 2.7
     satFat_g: 0.3
-    carbs_g: 9.4
-    fiber_g: 1.1
-    sugar_g: 7.2
+    carbs_g: 9.5
+    fiber_g: 1
+    sugar_g: 7.1
     sodium_mg: 180
-    availableCarb_g: 8.3
+    availableCarb_g: 8.5
   glycemic:
-    gi: 54
+    gi: 52
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 8
@@ -115,26 +115,26 @@ nutrition:
     score: 4
     band: low
     nrf: 11
-    nr: 33.9
-    lim: 22.9
+    nr: 34.3
+    lim: 23.3
     penalties:
-      satFat: 2.5
-      freeSugar: 8.6
-      sodium: 11.7
+      satFat: 2.6
+      freeSugar: 8.8
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 32
+        pct: 34
       - name: "balsamic vinegar"
-        pct: 23
+        pct: 20
       - name: "Dijon mustard"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 20
   processing:
-    minimallyProcessedPct: 83.1
+    minimallyProcessedPct: 82.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -166,7 +166,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

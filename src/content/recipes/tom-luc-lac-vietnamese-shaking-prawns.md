@@ -128,7 +128,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: "60 ml lime juice (2 limes: one juiced for the dip, one in wedges)"
@@ -145,19 +145,19 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 727
-    energyKj: 3041
-    protein_g: 38.3
-    fat_g: 24.2
-    satFat_g: 3.5
-    carbs_g: 92.6
-    fiber_g: 7.4
-    sugar_g: 20.7
-    sodium_mg: 1106
-    availableCarb_g: 85.2
+    energyKcal: 713
+    energyKj: 2985
+    protein_g: 36.8
+    fat_g: 24
+    satFat_g: 3.4
+    carbs_g: 91.1
+    fiber_g: 7.1
+    sugar_g: 21.5
+    sodium_mg: 1104
+    availableCarb_g: 84
   glycemic:
     gi: 68
-    gl: 55
+    gl: 54
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -169,39 +169,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 53.8
-    lim: 13.1
+    nrf: 42
+    nr: 55.3
+    lim: 13.3
     penalties:
       satFat: 2.4
-      freeSugar: 4.1
-      sodium: 6.6
+      freeSugar: 4.2
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 40
+        pct: 38
       - name: "prawns"
-        pct: 20
+        pct: 19
       - name: "sunflower oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 138
-    niacin: 77
-    vitE: 74
-    magnesium: 62
+    niacin: 75
+    vitE: 73
+    magnesium: 61
     copper: 46
-    vitC: 40
+    vitC: 45
     vitB6: 39
-    iron: 39
+    iron: 38
     thiamin: 37
     potassium: 31
     phosphorus: 28
@@ -209,11 +209,11 @@ nutrition:
     calcium: 26
     zinc: 24
     pantothenicAcid: 22
+    vitA: 21
     folate: 20
     riboflavin: 17
-    vitA: 16
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0.6
     band: minimally-processed
     containsUltraProcessed: true
@@ -224,21 +224,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.022
+    load: 20.027
     estimatedShare: 0.001
     ratios:
-      oligos: 20.022
+      oligos: 20.027
       fructose: 5.869
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.9
+      fructan_g: 3.901
       gos_g: 0.134
       excessFructose_g: 0.88
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.915
+      total_g: 4.916
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -247,10 +247,10 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

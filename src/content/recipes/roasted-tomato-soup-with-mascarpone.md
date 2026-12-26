@@ -133,7 +133,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 70
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch ground black pepper
@@ -148,19 +148,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 916
-    energyKj: 3833
-    protein_g: 19
+    energyKcal: 922
+    energyKj: 3857
+    protein_g: 19.1
     fat_g: 75.3
     satFat_g: 23.3
-    carbs_g: 44.4
-    fiber_g: 8.1
-    sugar_g: 22.9
-    sodium_mg: 505
-    availableCarb_g: 36.3
+    carbs_g: 45.8
+    fiber_g: 7.9
+    sugar_g: 23.7
+    sodium_mg: 504
+    availableCarb_g: 37.9
   glycemic:
-    gi: 53
-    gl: 18
+    gi: 52
+    gl: 19
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -179,11 +179,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.5
-    nr: 40.6
-    lim: 17.1
+    nrf: 24.4
+    nr: 41.4
+    lim: 17
     penalties:
-      satFat: 12.7
+      satFat: 12.6
       freeSugar: 2
       sodium: 2.4
     coverage: 1
@@ -193,16 +193,16 @@ nutrition:
       - name: "mascarpone"
         pct: 20
       - name: "parmesan"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 112
-    vitE: 98
+    vitE: 100
+    vitC: 65
     manganese: 63
-    vitC: 60
     copper: 50
-    vitA: 43
+    vitA: 47
     niacin: 43
     calcium: 35
     phosphorus: 31
@@ -215,11 +215,11 @@ nutrition:
     zinc: 21
     pantothenicAcid: 20
     vitB12: 20
-    iron: 20
+    iron: 19
     folate: 18
   processing:
-    minimallyProcessedPct: 61.3
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 62
+    ultraProcessedPct: 7.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -229,21 +229,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.105
+    load: 16.109
     estimatedShare: 0
     ratios:
-      oligos: 16.105
+      oligos: 16.109
       fructose: 10.019
       polyols: 0.021
       lactose: 1.52
     perServing:
-      fructan_g: 3.072
+      fructan_g: 3.073
       gos_g: 0.194
       excessFructose_g: 1.503
       lactose_g: 1.52
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 6.293
+      total_g: 6.294
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -251,7 +251,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

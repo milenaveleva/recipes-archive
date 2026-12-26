@@ -47,7 +47,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp sriracha
@@ -106,8 +106,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 31
-    energyKj: 130
+    energyKcal: 30
+    energyKj: 126
     protein_g: 0.2
     fat_g: 1.2
     satFat_g: 0.2
@@ -137,26 +137,26 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -0.9
-    nr: 37.8
-    lim: 38.7
+    nrf: 0.8
+    nr: 42.7
+    lim: 41.9
     penalties:
-      satFat: 2.7
-      freeSugar: 13.8
-      sodium: 22.3
+      satFat: 3.1
+      freeSugar: 15.7
+      sodium: 23
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 32
+        pct: 34
       - name: "Worcestershire sauce"
-        pct: 20
+        pct: 21
       - name: "balsamic vinegar"
-        pct: 17
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 60.2
-    ultraProcessedPct: 25
+    minimallyProcessedPct: 61.3
+    ultraProcessedPct: 25.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -170,7 +170,7 @@ nutrition:
     load: 1.132
     estimatedShare: 0
     ratios:
-      oligos: 0.21
+      oligos: 0.217
       fructose: 1.131
       polyols: 0
       lactose: 0
@@ -181,7 +181,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.212
+      total_g: 0.213
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -192,7 +192,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

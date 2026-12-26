@@ -94,12 +94,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1091
+    energyKcal: 268
+    energyKj: 1121
     protein_g: 8.4
     fat_g: 12.2
     satFat_g: 1.9
-    carbs_g: 32.8
+    carbs_g: 33.3
     fiber_g: 4
     sugar_g: 29.4
     sodium_mg: 26
@@ -124,21 +124,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.8
-    nr: 53
-    lim: 14.2
+    nrf: 37.8
+    nr: 51.5
+    lim: 13.8
     penalties:
-      satFat: 3.6
-      freeSugar: 10.1
+      satFat: 3.5
+      freeSugar: 9.8
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "apricots"
         pct: 28
       - name: "plant-based whipping cream"
-        pct: 22
+        pct: 21
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -155,8 +155,8 @@ nutrition:
     magnesium: 11
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 78.1
-    ultraProcessedPct: 21.9
+    minimallyProcessedPct: 78.5
+    ultraProcessedPct: 21.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -172,15 +172,15 @@ nutrition:
       oligos: 2.837
       fructose: 5.529
       polyols: 0
-      lactose: 0.978
+      lactose: 1.5
     perServing:
       fructan_g: 0.388
       gos_g: 0.269
       excessFructose_g: 0.829
-      lactose_g: 0.978
+      lactose_g: 1.5
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.464
+      total_g: 2.986
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -188,7 +188,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

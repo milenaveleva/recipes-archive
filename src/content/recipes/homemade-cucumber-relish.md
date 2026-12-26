@@ -115,23 +115,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 35
-    energyKj: 147
+    energyKcal: 36
+    energyKj: 150
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 8.8
+    carbs_g: 8.6
     fiber_g: 0.4
-    sugar_g: 7.3
+    sugar_g: 7.2
     sodium_mg: 78
-    availableCarb_g: 8.3
+    availableCarb_g: 8.1
   glycemic:
     gi: 56
     gl: 4
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 2
@@ -139,28 +139,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 3
     band: low
-    nrf: 2.1
-    nr: 47.1
-    lim: 45
+    nrf: 1.6
+    nr: 45.9
+    lim: 44.2
     penalties:
       satFat: 0.4
-      freeSugar: 34.9
-      sodium: 9.6
+      freeSugar: 34.4
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 65
+        pct: 69
       - name: "cucumber"
-        pct: 14
+        pct: 15
       - name: "onion"
-        pct: 9
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -178,7 +178,7 @@ nutrition:
     ratios:
       oligos: 1.273
       fructose: 2.997
-      polyols: 0.169
+      polyols: 0.012
       lactose: 0
     perServing:
       fructan_g: 0.24
@@ -186,15 +186,14 @@ nutrition:
       excessFructose_g: 0.45
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 0.034
-      total_g: 0.74
+      mannitol_g: 0.002
+      total_g: 0.708
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

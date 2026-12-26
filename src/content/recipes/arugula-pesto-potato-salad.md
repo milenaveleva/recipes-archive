@@ -141,7 +141,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 22 ml lemon juice, plus more to taste
@@ -170,14 +170,14 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 918
+    energyKcal: 218
+    energyKj: 914
     protein_g: 5.5
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 51.1
+    carbs_g: 51
     fiber_g: 5.6
-    sugar_g: 11.7
+    sugar_g: 11.6
     sodium_mg: 24
     availableCarb_g: 45.4
   glycemic:
@@ -201,8 +201,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57
-    nr: 65.8
+    nrf: 57.3
+    nr: 66.1
     lim: 8.8
     penalties:
       satFat: 0.2
@@ -211,9 +211,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "small potatoes"
-        pct: 79
+        pct: 77
       - name: "raw honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -240,21 +240,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.986
+    load: 3.931
     estimatedShare: 0
     ratios:
-      oligos: 1.726
-      fructose: 3.885
-      polyols: 0.154
+      oligos: 1.725
+      fructose: 3.883
+      polyols: 0.048
       lactose: 0
     perServing:
       fructan_g: 0.322
       gos_g: 0.023
-      excessFructose_g: 0.583
+      excessFructose_g: 0.582
       lactose_g: 0
-      sorbitol_g: 0.02
-      mannitol_g: 0.031
-      total_g: 0.979
+      sorbitol_g: 0.01
+      mannitol_g: 0.001
+      total_g: 0.938
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -262,10 +262,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

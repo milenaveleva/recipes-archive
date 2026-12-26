@@ -61,7 +61,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp ground cumin
@@ -135,18 +135,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 531
-    energyKj: 2222
-    protein_g: 17.8
+    energyKcal: 519
+    energyKj: 2173
+    protein_g: 17.7
     fat_g: 16.8
-    satFat_g: 5.2
-    carbs_g: 80.4
+    satFat_g: 5.3
+    carbs_g: 79.7
     fiber_g: 10.9
     sugar_g: 3.5
     sodium_mg: 483
-    availableCarb_g: 69.4
+    availableCarb_g: 68.8
   glycemic:
-    gi: 44
+    gi: 45
     gl: 30
     giBand: low
     glBand: high
@@ -166,11 +166,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.1
-    nr: 34.9
-    lim: 8.9
+    nrf: 26.3
+    nr: 35.5
+    lim: 9.2
     penalties:
-      satFat: 4.9
+      satFat: 5.1
       freeSugar: 0
       sodium: 4
     coverage: 1
@@ -178,7 +178,7 @@ nutrition:
       - name: "masa harina"
         pct: 52
       - name: "black beans"
-        pct: 17
+        pct: 16
       - name: "feta"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -187,7 +187,7 @@ nutrition:
     copper: 40
     manganese: 34
     phosphorus: 32
-    niacin: 31
+    niacin: 30
     thiamin: 28
     magnesium: 28
     zinc: 25
@@ -199,12 +199,12 @@ nutrition:
     calcium: 19
     vitB12: 18
     potassium: 14
-    vitE: 11
+    vitE: 10
     pantothenicAcid: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 84.1
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 83.9
+    ultraProcessedPct: 3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -233,7 +233,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

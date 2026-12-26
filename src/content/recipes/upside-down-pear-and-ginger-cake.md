@@ -84,8 +84,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 257
-    energyKj: 1077
+    energyKcal: 255
+    energyKj: 1067
     protein_g: 4.4
     fat_g: 12.3
     satFat_g: 2
@@ -93,9 +93,9 @@ nutrition:
     fiber_g: 3.7
     sugar_g: 18.5
     sodium_mg: 100
-    availableCarb_g: 29.3
+    availableCarb_g: 28.7
   glycemic:
-    gi: 58
+    gi: 59
     gl: 17
     giBand: medium
     glBand: medium
@@ -115,21 +115,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.6
-    nr: 26.7
-    lim: 15.1
+    nrf: 11.7
+    nr: 26.9
+    lim: 15.2
     penalties:
-      satFat: 3.8
-      freeSugar: 9.6
+      satFat: 3.9
+      freeSugar: 9.7
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 37
       - name: "whole-wheat flour"
-        pct: 24
+        pct: 23
       - name: "honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -149,28 +149,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.375
+    load: 27.188
     estimatedShare: 0
     ratios:
       oligos: 0.801
       fructose: 20.475
-      polyols: 6.9
+      polyols: 6.713
       lactose: 0
     perServing:
       fructan_g: 0.18
       gos_g: 0.06
       excessFructose_g: 3.071
       lactose_g: 0
-      sorbitol_g: 1.38
+      sorbitol_g: 1.343
       mannitol_g: 0
-      total_g: 4.692
+      total_g: 4.654
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

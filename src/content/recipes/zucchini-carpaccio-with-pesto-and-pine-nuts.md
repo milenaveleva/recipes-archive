@@ -94,8 +94,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1344
+    energyKcal: 327
+    energyKj: 1368
     protein_g: 6.5
     fat_g: 31.2
     satFat_g: 5.1
@@ -125,13 +125,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.8
-    nr: 42.6
-    lim: 11.8
+    nrf: 30.2
+    nr: 41.9
+    lim: 11.6
     penalties:
-      satFat: 7.9
+      satFat: 7.7
       freeSugar: 0.1
-      sodium: 3.9
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -139,7 +139,7 @@ nutrition:
       - name: "basil pesto"
         pct: 25
       - name: "pine nuts"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -152,7 +152,7 @@ nutrition:
     niacin: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 61.9
+    minimallyProcessedPct: 62.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -164,12 +164,12 @@ nutrition:
     load: 1.172
     estimatedShare: 0
     ratios:
-      oligos: 1.047
+      oligos: 1.045
       fructose: 1.172
       polyols: 0
       lactose: 0.24
     perServing:
-      fructan_g: 0.216
+      fructan_g: 0.215
       gos_g: 0.018
       excessFructose_g: 0.176
       lactose_g: 0.24

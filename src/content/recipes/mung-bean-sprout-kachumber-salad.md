@@ -84,7 +84,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 4 g cilantro leaves, fresh
@@ -145,23 +145,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1079
-    protein_g: 11.2
+    energyKcal: 270
+    energyKj: 1131
+    protein_g: 10.9
     fat_g: 9.5
     satFat_g: 1.6
-    carbs_g: 40.1
-    fiber_g: 8.8
-    sugar_g: 25.4
+    carbs_g: 39.6
+    fiber_g: 8.7
+    sugar_g: 25
     sodium_mg: 65
-    availableCarb_g: 31.3
+    availableCarb_g: 31
   glycemic:
     gi: 46
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: -4
@@ -169,26 +169,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 8
     band: high
-    nrf: 85
-    nr: 94.2
-    lim: 9.2
+    nrf: 80.8
+    nr: 89.6
+    lim: 8.8
     penalties:
-      satFat: 3.2
-      freeSugar: 4.9
-      sodium: 1.1
+      satFat: 3
+      freeSugar: 4.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
         pct: 35
       - name: "pomegranate arils"
-        pct: 19
+        pct: 18
       - name: "mung bean sprouts"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -197,7 +197,7 @@ nutrition:
     copper: 67
     vitK: 63
     manganese: 57
-    vitC: 51
+    vitC: 50
     magnesium: 38
     vitA: 36
     niacin: 29
@@ -221,21 +221,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.925
-    estimatedShare: 0.003
+    load: 10.082
+    estimatedShare: 0.024
     ratios:
-      oligos: 8.68
-      fructose: 9.906
-      polyols: 1.005
+      oligos: 8.682
+      fructose: 9.899
+      polyols: 1.631
       lactose: 0
     perServing:
-      fructan_g: 1.591
+      fructan_g: 1.592
       gos_g: 0.233
-      excessFructose_g: 1.486
+      excessFructose_g: 1.485
       lactose_g: 0
-      sorbitol_g: 0.004
-      mannitol_g: 0.201
-      total_g: 3.515
+      sorbitol_g: 0.037
+      mannitol_g: 0.326
+      total_g: 3.672
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -245,8 +245,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

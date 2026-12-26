@@ -82,16 +82,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 685
-    protein_g: 7.6
+    energyKcal: 162
+    energyKj: 679
+    protein_g: 7.5
     fat_g: 7.4
     satFat_g: 0.6
-    carbs_g: 19.4
+    carbs_g: 18.8
     fiber_g: 4.6
-    sugar_g: 3.1
+    sugar_g: 3
     sodium_mg: 142
-    availableCarb_g: 14.8
+    availableCarb_g: 14.2
   glycemic:
     gi: 35
     gl: 4
@@ -113,21 +113,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.2
-    nr: 57.1
-    lim: 5.8
+    nrf: 51.6
+    nr: 57.5
+    lim: 5.9
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 0.1
       sodium: 3.8
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 50
+        pct: 47
       - name: "marinated artichoke hearts"
-        pct: 31
+        pct: 32
       - name: "hemp seeds"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -136,12 +136,12 @@ nutrition:
     magnesium: 18
     vitC: 17
     folate: 16
-    niacin: 13
+    niacin: 12
     thiamin: 11
     phosphorus: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 68.5
+    minimallyProcessedPct: 67.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -150,21 +150,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 40.583
-    estimatedShare: 0.735
+    load: 40.423
+    estimatedShare: 0.734
     ratios:
-      oligos: 40.583
+      oligos: 40.423
       fructose: 0.158
       polyols: 0.01
       lactose: 0.004
     perServing:
-      fructan_g: 6.385
+      fructan_g: 6.353
       gos_g: 1.873
       excessFructose_g: 0.024
       lactose_g: 0.004
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 8.287
+      total_g: 8.255
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -175,6 +175,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

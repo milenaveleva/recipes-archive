@@ -189,19 +189,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1494
-    protein_g: 15.8
+    energyKcal: 339
+    energyKj: 1416
+    protein_g: 15.4
     fat_g: 5.9
     satFat_g: 0.7
-    carbs_g: 64.6
-    fiber_g: 10.9
-    sugar_g: 11.6
+    carbs_g: 61.4
+    fiber_g: 10.8
+    sugar_g: 11.3
     sodium_mg: 158
-    availableCarb_g: 53.7
+    availableCarb_g: 50.6
   glycemic:
-    gi: 45
-    gl: 23
+    gi: 44
+    gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -220,21 +220,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.5
-    nr: 64.1
-    lim: 4.6
+    nrf: 61.4
+    nr: 66.3
+    lim: 4.9
     penalties:
-      satFat: 0.9
-      freeSugar: 1.7
-      sodium: 1.9
+      satFat: 1
+      freeSugar: 1.8
+      sodium: 2
     coverage: 1
     energySources:
       - name: "red kidney beans"
-        pct: 23
-      - name: "lentils"
         pct: 22
+      - name: "lentils"
+        pct: 21
       - name: "potatoes"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -249,16 +249,16 @@ nutrition:
     pantothenicAcid: 27
     iron: 27
     potassium: 26
-    vitE: 24
     riboflavin: 23
     phosphorus: 22
+    vitE: 20
     zinc: 20
     magnesium: 19
     vitA: 18
     selenium: 16
     choline: 13
   processing:
-    minimallyProcessedPct: 91.9
+    minimallyProcessedPct: 91
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -272,7 +272,7 @@ nutrition:
     ratios:
       oligos: 6.807
       fructose: 3.278
-      polyols: 2.099
+      polyols: 2.242
       lactose: 0
     perServing:
       fructan_g: 1.206
@@ -280,8 +280,8 @@ nutrition:
       excessFructose_g: 0.492
       lactose_g: 0
       sorbitol_g: 0.026
-      mannitol_g: 0.42
-      total_g: 2.495
+      mannitol_g: 0.448
+      total_g: 2.523
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

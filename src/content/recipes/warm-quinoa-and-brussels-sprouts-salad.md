@@ -154,16 +154,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1330
+    energyKcal: 329
+    energyKj: 1376
     protein_g: 11.5
     fat_g: 3.4
     satFat_g: 0.5
-    carbs_g: 68.1
+    carbs_g: 67.8
     fiber_g: 8.9
     sugar_g: 29.4
     sodium_mg: 12
-    availableCarb_g: 58.9
+    availableCarb_g: 58.5
   glycemic:
     gi: 54
     gl: 31
@@ -173,7 +173,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -184,20 +184,20 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 101
-    nr: 113.1
-    lim: 12.1
+    nrf: 97.6
+    nr: 109.3
+    lim: 11.7
     penalties:
       satFat: 0.7
-      freeSugar: 11.2
+      freeSugar: 10.8
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 48
+        pct: 46
       - name: "raw honey"
-        pct: 20
-      - name: "Brussels sprouts"
+        pct: 21
+      - name: "pumpkin"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -217,8 +217,8 @@ nutrition:
     phosphorus: 26
     vitE: 23
     iron: 22
+    pantothenicAcid: 21
     zinc: 21
-    pantothenicAcid: 19
     choline: 11
     selenium: 11
   processing:
@@ -231,21 +231,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.919
+    load: 17.997
     estimatedShare: 0.006
     ratios:
       oligos: 2.425
-      fructose: 14.678
+      fructose: 16.545
       polyols: 5.77
       lactose: 0
     perServing:
       fructan_g: 0.398
       gos_g: 0.146
-      excessFructose_g: 2.202
+      excessFructose_g: 2.482
       lactose_g: 0
-      sorbitol_g: 0.248
+      sorbitol_g: 0.291
       mannitol_g: 1.154
-      total_g: 4.148
+      total_g: 4.47
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

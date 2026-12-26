@@ -73,23 +73,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 664
-    protein_g: 11.8
+    energyKcal: 158
+    energyKj: 662
+    protein_g: 11.4
     fat_g: 7
     satFat_g: 1.5
-    carbs_g: 16.2
-    fiber_g: 6.6
-    sugar_g: 2.9
+    carbs_g: 15.7
+    fiber_g: 6.3
+    sugar_g: 2.8
     sodium_mg: 269
-    availableCarb_g: 9.6
+    availableCarb_g: 9.4
   glycemic:
-    gi: 34
+    gi: 35
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 37
   nutriScore:
     grade: A
     points: -5
@@ -104,8 +104,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 259.6
-    nr: 272.1
+    nrf: 258.1
+    nr: 270.6
     lim: 12.4
     penalties:
       satFat: 4.7
@@ -114,9 +114,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "fresh spinach"
-        pct: 36
+        pct: 38
       - name: "eggs"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -129,12 +129,12 @@ nutrition:
     vitC: 69
     magnesium: 50
     riboflavin: 45
-    vitE: 42
     iron: 42
     copper: 42
+    vitE: 41
     vitB6: 34
     potassium: 32
-    niacin: 26
+    niacin: 25
     selenium: 23
     calcium: 22
     thiamin: 20
@@ -143,8 +143,8 @@ nutrition:
     phosphorus: 16
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 87.8
-    ultraProcessedPct: 12.2
+    minimallyProcessedPct: 88.4
+    ultraProcessedPct: 11.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

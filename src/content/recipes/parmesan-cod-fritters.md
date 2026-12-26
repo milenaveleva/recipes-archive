@@ -83,9 +83,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 658
-    protein_g: 23
+    energyKcal: 151
+    energyKj: 631
+    protein_g: 22
     fat_g: 5.6
     satFat_g: 1.7
     carbs_g: 3.4
@@ -107,32 +107,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 51.1
-    nr: 60.5
-    lim: 9.4
+    nrf: 51.6
+    nr: 61.5
+    lim: 9.8
     penalties:
-      satFat: 5.4
+      satFat: 5.6
       freeSugar: 0
-      sodium: 4
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "cod fillet"
         pct: 48
       - name: "eggs"
         pct: 23
-      - name: "whole-wheat flour"
-        pct: 9
+      - name: "extra virgin olive oil"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 28
-    niacin: 25
+    niacin: 24
     selenium: 17
     choline: 12
     riboflavin: 10
@@ -165,11 +165,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -82,8 +82,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 120
-    energyKj: 504
+    energyKcal: 121
+    energyKj: 505
     protein_g: 3.1
     fat_g: 1.8
     satFat_g: 0.4
@@ -113,8 +113,8 @@ nutrition:
     score: 3
     band: low
     nrf: 3.7
-    nr: 25.6
-    lim: 21.9
+    nr: 25.5
+    lim: 21.8
     penalties:
       satFat: 1.5
       freeSugar: 19.5
@@ -122,9 +122,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 51
+        pct: 48
       - name: "honey"
-        pct: 36
+        pct: 39
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

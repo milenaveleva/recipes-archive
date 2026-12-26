@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 3 cloves fresh garlic
@@ -104,19 +104,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 496
-    energyKj: 2075
+    energyKcal: 497
+    energyKj: 2081
     protein_g: 18.6
-    fat_g: 19.2
+    fat_g: 19.3
     satFat_g: 4.4
-    carbs_g: 68.4
-    fiber_g: 9.4
-    sugar_g: 7.2
-    sodium_mg: 222
-    availableCarb_g: 58.6
+    carbs_g: 67.1
+    fiber_g: 9.2
+    sugar_g: 7.8
+    sodium_mg: 221
+    availableCarb_g: 57.5
   glycemic:
     gi: 48
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -135,8 +135,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
-    nr: 50.8
+    nrf: 45.1
+    nr: 51.5
     lim: 6.4
     penalties:
       satFat: 4.5
@@ -145,7 +145,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 57
+        pct: 55
       - name: "extra virgin olive oil"
         pct: 24
       - name: "Parmesan cheese"
@@ -156,25 +156,25 @@ nutrition:
     selenium: 149
     manganese: 117
     copper: 83
-    vitC: 68
+    vitC: 72
     niacin: 65
     riboflavin: 41
     pantothenicAcid: 35
     phosphorus: 35
     zinc: 34
-    vitE: 28
     thiamin: 27
     magnesium: 27
+    vitE: 26
     vitB6: 25
     folate: 19
     vitK: 18
-    iron: 18
+    iron: 17
     calcium: 16
+    vitA: 14
     potassium: 14
-    vitA: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 89.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -183,26 +183,25 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.248
-    estimatedShare: 0.063
+    load: 5.604
+    estimatedShare: 0.059
     ratios:
-      oligos: 3.269
+      oligos: 3.272
       fructose: 2.155
-      polyols: 5.248
-      lactose: 0.019
+      polyols: 5.604
+      lactose: 0.113
     perServing:
-      fructan_g: 0.672
+      fructan_g: 0.673
       gos_g: 0.038
       excessFructose_g: 0.323
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0.071
-      mannitol_g: 1.05
-      total_g: 2.172
+      mannitol_g: 1.121
+      total_g: 2.337
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -210,6 +209,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

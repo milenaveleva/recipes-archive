@@ -99,8 +99,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1528
+    energyKcal: 364
+    energyKj: 1523
     protein_g: 5.7
     fat_g: 22.7
     satFat_g: 7.3
@@ -131,19 +131,19 @@ nutrition:
     band: low
     nrf: 2.2
     nr: 25.1
-    lim: 22.9
+    lim: 23
     penalties:
       satFat: 10
-      freeSugar: 12.6
+      freeSugar: 12.7
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 24
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -157,8 +157,8 @@ nutrition:
     phosphorus: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 67.2
-    ultraProcessedPct: 32.8
+    minimallyProcessedPct: 68.3
+    ultraProcessedPct: 31.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

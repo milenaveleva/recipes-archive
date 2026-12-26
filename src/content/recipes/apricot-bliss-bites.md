@@ -85,8 +85,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 185
-    energyKj: 772
+    energyKcal: 186
+    energyKj: 778
     protein_g: 4.6
     fat_g: 11.7
     satFat_g: 3.5
@@ -116,19 +116,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.3
-    nr: 56.2
-    lim: 9.8
+    nrf: 46
+    nr: 55.7
+    lim: 9.7
     penalties:
-      satFat: 9.5
+      satFat: 9.4
       freeSugar: 0.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "almonds"
-        pct: 52
+        pct: 53
       - name: "dried apricots"
-        pct: 28
+        pct: 27
       - name: "coconut flakes"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,17 +154,17 @@ nutrition:
     estimatedShare: 0.98
     ratios:
       oligos: 1.956
-      fructose: 0.251
+      fructose: 0.246
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.374
       gos_g: 0.07
-      excessFructose_g: 0.038
+      excessFructose_g: 0.037
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.481
+      total_g: 0.48
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -176,6 +176,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

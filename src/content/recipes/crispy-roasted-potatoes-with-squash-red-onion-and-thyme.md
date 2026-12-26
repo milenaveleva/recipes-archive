@@ -84,8 +84,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1445
+    energyKcal: 343
+    energyKj: 1436
     protein_g: 6.3
     fat_g: 13.7
     satFat_g: 2
@@ -115,8 +115,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.3
-    nr: 75.4
+    nrf: 72.7
+    nr: 75.8
     lim: 3.1
     penalties:
       satFat: 2.9
@@ -125,11 +125,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 35
       - name: "winter squash"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

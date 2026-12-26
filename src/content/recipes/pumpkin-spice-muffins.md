@@ -169,8 +169,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1199
+    energyKcal: 292
+    energyKj: 1223
     protein_g: 4.1
     fat_g: 7.7
     satFat_g: 1.2
@@ -199,21 +199,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.5
-    nr: 27.9
-    lim: 18.4
+    nrf: 9.3
+    nr: 27.3
+    lim: 18
     penalties:
       satFat: 2.1
-      freeSugar: 15.2
-      sodium: 1.1
+      freeSugar: 14.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 31
+        pct: 30
       - name: "raw honey"
-        pct: 28
+        pct: 30
       - name: "gluten-free oat flour"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -72,23 +72,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 175
+    energyKcal: 41
+    energyKj: 170
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
-    carbs_g: 10.6
-    fiber_g: 0.6
-    sugar_g: 9.4
+    carbs_g: 10.2
+    fiber_g: 0.4
+    sugar_g: 9.3
     sodium_mg: 16
-    availableCarb_g: 10
+    availableCarb_g: 9.8
   glycemic:
-    gi: 63
+    gi: 64
     gl: 6
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 90
   nutriScore:
     grade: C
     points: 8
@@ -102,24 +102,24 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -27.8
-    nr: 16
-    lim: 43.9
+    nrf: -29.5
+    nr: 15.5
+    lim: 45
     penalties:
       satFat: 0
-      freeSugar: 42.2
-      sodium: 1.6
+      freeSugar: 43.2
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 83
+        pct: 86
       - name: "cranberries"
-        pct: 16
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 99.4
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 99.3
+    ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -149,8 +149,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

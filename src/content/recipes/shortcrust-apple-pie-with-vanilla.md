@@ -102,23 +102,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1093
+    energyKcal: 255
+    energyKj: 1069
     protein_g: 4.6
     fat_g: 10.6
     satFat_g: 1.6
-    carbs_g: 38.2
+    carbs_g: 37.9
     fiber_g: 4.4
     sugar_g: 12.4
     sodium_mg: 57
-    availableCarb_g: 33.2
+    availableCarb_g: 32.9
   glycemic:
-    gi: 69
+    gi: 68
     gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 3
@@ -132,19 +132,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.9
-    nr: 26.7
-    lim: 7.8
+    nrf: 19.3
+    nr: 27.3
+    lim: 8
     penalties:
-      satFat: 3
-      freeSugar: 3.8
-      sodium: 0.9
+      satFat: 3.1
+      freeSugar: 3.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
       - name: "apples"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,21 +166,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.354
+    load: 19.829
     estimatedShare: 0
     ratios:
       oligos: 1.184
       fructose: 18.304
-      polyols: 1.05
+      polyols: 1.525
       lactose: 0
     perServing:
       fructan_g: 0.267
       gos_g: 0.088
       excessFructose_g: 2.746
       lactose_g: 0
-      sorbitol_g: 0.21
+      sorbitol_g: 0.305
       mannitol_g: 0
-      total_g: 3.311
+      total_g: 3.406
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

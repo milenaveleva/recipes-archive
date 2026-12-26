@@ -59,7 +59,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan
@@ -103,26 +103,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 607
-    energyKj: 2538
-    protein_g: 20.5
-    fat_g: 27.2
-    satFat_g: 5.6
-    carbs_g: 77.3
-    fiber_g: 11
-    sugar_g: 10.8
+    energyKcal: 571
+    energyKj: 2389
+    protein_g: 20.4
+    fat_g: 23.5
+    satFat_g: 5
+    carbs_g: 75.1
+    fiber_g: 11.1
+    sugar_g: 10.9
     sodium_mg: 402
-    availableCarb_g: 66.3
+    availableCarb_g: 64
   glycemic:
     gi: 50
-    gl: 33
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -134,21 +134,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.6
-    nr: 41.3
+    nrf: 36.1
+    nr: 43.8
     lim: 7.7
     penalties:
-      satFat: 4.6
-      freeSugar: 0.2
-      sodium: 2.9
+      satFat: 4.4
+      freeSugar: 0.3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette"
-        pct: 46
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "sun-dried tomatoes in oil"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -156,14 +156,14 @@ nutrition:
     selenium: 130
     copper: 69
     niacin: 64
-    vitC: 41
+    vitC: 46
     magnesium: 34
     phosphorus: 34
     zinc: 32
-    vitE: 31
     thiamin: 31
     riboflavin: 27
-    vitB6: 23
+    vitE: 25
+    vitB6: 24
     vitK: 22
     iron: 22
     pantothenicAcid: 20
@@ -171,7 +171,7 @@ nutrition:
     potassium: 17
     folate: 14
   processing:
-    minimallyProcessedPct: 64.8
+    minimallyProcessedPct: 68
     ultraProcessedPct: 8
     band: minimally-processed
     containsUltraProcessed: true
@@ -182,21 +182,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.577
-    estimatedShare: 0.024
+    load: 4.586
+    estimatedShare: 0.003
     ratios:
       oligos: 3.617
-      fructose: 4.495
-      polyols: 0.083
-      lactose: 0.019
+      fructose: 4.576
+      polyols: 0.01
+      lactose: 0.113
     perServing:
       fructan_g: 0.734
       gos_g: 0.074
-      excessFructose_g: 0.674
-      lactose_g: 0.019
-      sorbitol_g: 0.017
+      excessFructose_g: 0.686
+      lactose_g: 0.113
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 1.517
+      total_g: 1.608
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -208,6 +208,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

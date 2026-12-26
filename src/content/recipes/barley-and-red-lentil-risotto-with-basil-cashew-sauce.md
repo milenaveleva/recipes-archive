@@ -33,7 +33,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -191,23 +191,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 759
-    energyKj: 3177
-    protein_g: 32.9
-    fat_g: 22.1
+    energyKcal: 750
+    energyKj: 3139
+    protein_g: 32.1
+    fat_g: 22
     satFat_g: 3.9
-    carbs_g: 118.9
-    fiber_g: 17.3
-    sugar_g: 9
-    sodium_mg: 874
-    availableCarb_g: 101
+    carbs_g: 116.7
+    fiber_g: 21.2
+    sugar_g: 8.9
+    sodium_mg: 875
+    availableCarb_g: 95.3
   glycemic:
     gi: 27
-    gl: 26
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -222,47 +222,47 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.3
-    nr: 46
-    lim: 7.8
+    nrf: 40.5
+    nr: 48.4
+    lim: 7.9
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0.2
-      sodium: 5
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 35
+        pct: 33
       - name: "cashews"
-        pct: 25
+        pct: 27
       - name: "red lentils"
-        pct: 23
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 213
+    copper: 214
     vitK: 177
-    manganese: 130
+    manganese: 131
     niacin: 109
-    iron: 57
-    magnesium: 57
-    phosphorus: 53
+    iron: 58
+    magnesium: 58
+    phosphorus: 54
     zinc: 53
     thiamin: 52
     vitB6: 47
     riboflavin: 45
     selenium: 45
     pantothenicAcid: 42
-    folate: 35
+    folate: 36
     potassium: 34
-    vitC: 29
+    vitC: 30
     vitA: 22
     vitE: 13
     choline: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 96.8
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -277,7 +277,7 @@ nutrition:
     ratios:
       oligos: 27.92
       fructose: 0.814
-      polyols: 0.908
+      polyols: 1.135
       lactose: 0
     perServing:
       fructan_g: 5.299
@@ -285,8 +285,8 @@ nutrition:
       excessFructose_g: 0.122
       lactose_g: 0
       sorbitol_g: 0.051
-      mannitol_g: 0.182
-      total_g: 7.188
+      mannitol_g: 0.227
+      total_g: 7.233
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -294,6 +294,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

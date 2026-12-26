@@ -151,16 +151,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1723
-    protein_g: 23.8
+    energyKcal: 395
+    energyKj: 1651
+    protein_g: 23.3
     fat_g: 8.9
     satFat_g: 1.3
-    carbs_g: 63
+    carbs_g: 61
     fiber_g: 11.3
-    sugar_g: 6.5
+    sugar_g: 6.4
     sodium_mg: 511
-    availableCarb_g: 51.6
+    availableCarb_g: 49.7
   glycemic:
     gi: 21
     gl: 10
@@ -180,19 +180,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.8
-    nr: 54.9
-    lim: 7.1
+    nrf: 49
+    nr: 56.4
+    lim: 7.4
     penalties:
       satFat: 1.6
       freeSugar: 0.2
-      sodium: 5.4
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 64
+        pct: 62
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -201,7 +201,7 @@ nutrition:
     copper: 90
     manganese: 70
     vitK: 64
-    niacin: 52
+    niacin: 51
     folate: 49
     thiamin: 44
     pantothenicAcid: 40
@@ -213,13 +213,13 @@ nutrition:
     vitB6: 27
     phosphorus: 26
     potassium: 20
-    vitE: 18
     choline: 17
+    vitE: 15
     magnesium: 14
     vitA: 11
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 6.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -235,27 +235,27 @@ nutrition:
     ratios:
       oligos: 11.256
       fructose: 2.073
-      polyols: 5.248
+      polyols: 5.604
       lactose: 0.068
     perServing:
       fructan_g: 1.818
       gos_g: 0.829
       excessFructose_g: 0.311
       lactose_g: 0.068
-      sorbitol_g: 0.07
-      mannitol_g: 1.05
-      total_g: 4.144
+      sorbitol_g: 0.069
+      mannitol_g: 1.121
+      total_g: 4.215
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

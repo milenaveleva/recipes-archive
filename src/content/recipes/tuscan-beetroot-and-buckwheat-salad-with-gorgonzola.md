@@ -105,8 +105,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2756
+    energyKcal: 662
+    energyKj: 2768
     protein_g: 21
     fat_g: 32.8
     satFat_g: 9
@@ -136,9 +136,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.3
-    nr: 36.4
-    lim: 10.2
+    nrf: 26.1
+    nr: 36.3
+    lim: 10.1
     penalties:
       satFat: 6.8
       freeSugar: 0.9
@@ -213,7 +213,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -96,8 +96,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1449
+    energyKcal: 334
+    energyKj: 1397
     protein_g: 12.6
     fat_g: 10.3
     satFat_g: 1.8
@@ -126,19 +126,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.3
-    nr: 32.9
-    lim: 5.6
+    nrf: 28.3
+    nr: 34.1
+    lim: 5.8
     penalties:
-      satFat: 2.6
-      freeSugar: 2.5
+      satFat: 2.7
+      freeSugar: 2.6
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 67
+        pct: 65
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
       - name: "eggs"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -160,7 +160,7 @@ nutrition:
     folate: 12
     choline: 12
   processing:
-    minimallyProcessedPct: 97.3
+    minimallyProcessedPct: 97.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -174,7 +174,7 @@ nutrition:
     ratios:
       oligos: 3.077
       fructose: 1.834
-      polyols: 0.002
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.684
@@ -183,7 +183,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.199
+      total_g: 1.198
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -64,7 +64,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp sugar
@@ -96,16 +96,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1116
-    protein_g: 6.4
-    fat_g: 11
+    energyKcal: 259
+    energyKj: 1082
+    protein_g: 6.1
+    fat_g: 10.8
     satFat_g: 1.4
-    carbs_g: 36.9
-    fiber_g: 3
-    sugar_g: 6.1
+    carbs_g: 35.7
+    fiber_g: 2.9
+    sugar_g: 6
     sodium_mg: 243
-    availableCarb_g: 33.9
+    availableCarb_g: 32.8
   glycemic:
     gi: 67
     gl: 22
@@ -124,19 +124,19 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 17.5
-    nr: 26.7
-    lim: 9.2
+    score: 4
+    band: low
+    nrf: 15.9
+    nr: 25.4
+    lim: 9.5
     penalties:
       satFat: 2.6
       freeSugar: 2.7
-      sodium: 4
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 35
+        pct: 33
       - name: "canola oil"
         pct: 24
       - name: "brown rice flour"
@@ -144,36 +144,42 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 27
-    vitE: 13
-    magnesium: 13
-    niacin: 12
-    phosphorus: 11
+    manganese: 56
+    phosphorus: 17
+    copper: 16
+    niacin: 13
+    thiamin: 12
+    magnesium: 12
+    vitE: 11
+    pantothenicAcid: 11
+    vitB6: 10
+    zinc: 10
+    selenium: 10
   processing:
-    minimallyProcessedPct: 89.8
+    minimallyProcessedPct: 89.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.718
+    load: 0.755
     estimatedShare: 0
     ratios:
-      oligos: 0.718
+      oligos: 0.755
       fructose: 0.028
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.11
-      gos_g: 0.105
+      fructan_g: 0.123
+      gos_g: 0.103
       excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.219
+      total_g: 0.23
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -187,8 +193,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

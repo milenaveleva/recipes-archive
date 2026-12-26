@@ -54,7 +54,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 small leek, white and light green parts, chopped
@@ -149,16 +149,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1139
-    protein_g: 12
+    energyKcal: 262
+    energyKj: 1095
+    protein_g: 11.8
     fat_g: 6.5
-    satFat_g: 0.8
-    carbs_g: 44.3
+    satFat_g: 0.9
+    carbs_g: 43.2
     fiber_g: 8.4
-    sugar_g: 8.3
+    sugar_g: 8.1
     sodium_mg: 219
-    availableCarb_g: 35.9
+    availableCarb_g: 34.8
   glycemic:
     gi: 45
     gl: 14
@@ -173,37 +173,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 7
     band: moderate
-    nrf: 52.8
-    nr: 59.1
-    lim: 6.2
+    nrf: 55.7
+    nr: 62.4
+    lim: 6.6
     penalties:
-      satFat: 1.5
+      satFat: 1.7
       freeSugar: 1.3
-      sodium: 3.5
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 60
+        pct: 58
+      - name: "olive oil"
+        pct: 12
       - name: "potato"
         pct: 12
-      - name: "olive oil"
-        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 89
-    vitC: 42
+    vitC: 44
+    folate: 32
     copper: 32
-    folate: 31
     vitB6: 23
-    niacin: 20
+    niacin: 19
     iron: 16
     vitK: 15
     thiamin: 15
@@ -214,8 +214,8 @@ nutrition:
     pantothenicAcid: 11
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 94.1
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 94.3
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -225,10 +225,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.282
-    estimatedShare: 0.147
+    load: 14.278
+    estimatedShare: 0.146
     ratios:
-      oligos: 14.282
+      oligos: 14.278
       fructose: 1.644
       polyols: 0.551
       lactose: 0
@@ -251,6 +251,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -143,19 +143,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 601
-    energyKj: 2516
-    protein_g: 28.4
+    energyKcal: 550
+    energyKj: 2299
+    protein_g: 28
     fat_g: 12.5
     satFat_g: 2.3
-    carbs_g: 96.6
+    carbs_g: 93.4
     fiber_g: 24.5
-    sugar_g: 7.6
+    sugar_g: 7.5
     sodium_mg: 48
-    availableCarb_g: 72.1
+    availableCarb_g: 69
   glycemic:
     gi: 64
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -167,28 +167,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
     score: 7
     band: moderate
-    nrf: 57.4
-    nr: 59.7
-    lim: 2.3
+    nrf: 62.2
+    nr: 64.7
+    lim: 2.5
     penalties:
-      satFat: 1.9
+      satFat: 2.1
       freeSugar: 0
-      sodium: 0.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 46
       - name: "borlotti beans"
-        pct: 28
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -205,8 +205,8 @@ nutrition:
     iron: 37
     vitB6: 32
     riboflavin: 27
-    vitE: 25
     potassium: 25
+    vitE: 23
     pantothenicAcid: 23
     vitA: 17
     choline: 16

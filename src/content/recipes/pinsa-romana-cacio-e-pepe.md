@@ -93,9 +93,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1202
-    energyKj: 5028
-    protein_g: 55.8
+    energyKcal: 1159
+    energyKj: 4848
+    protein_g: 54.3
     fat_g: 51.4
     satFat_g: 25.5
     carbs_g: 128.6
@@ -124,26 +124,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.2
-    nr: 35.3
-    lim: 16
+    nrf: 19.7
+    nr: 36.3
+    lim: 16.6
     penalties:
-      satFat: 10.6
+      satFat: 11
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 46
+        pct: 45
       - name: "mozzarella"
-        pct: 21
+        pct: 22
       - name: "Pecorino Romano"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 283
-    niacin: 121
+    niacin: 119
     copper: 84
     thiamin: 82
     zinc: 76
@@ -161,7 +161,7 @@ nutrition:
     vitE: 27
     potassium: 16
   processing:
-    minimallyProcessedPct: 62.3
+    minimallyProcessedPct: 61.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -175,16 +175,16 @@ nutrition:
     ratios:
       oligos: 7.157
       fructose: 0
-      polyols: 0.007
+      polyols: 0
       lactose: 0.354
     perServing:
       fructan_g: 1.603
       gos_g: 0.544
       excessFructose_g: 0
       lactose_g: 0.354
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.502
+      total_g: 2.501
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

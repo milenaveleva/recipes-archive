@@ -89,11 +89,11 @@ nutrition:
     protein_g: 2.1
     fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 9.7
+    carbs_g: 9.6
     fiber_g: 0.5
     sugar_g: 6.6
     sodium_mg: 30
-    availableCarb_g: 9.1
+    availableCarb_g: 9
   glycemic:
     gi: 52
     gl: 5
@@ -108,32 +108,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
+    score: -0.7
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 10
     band: excellent
-    nrf: 182.8
-    nr: 211.8
+    nrf: 167.5
+    nr: 196.4
     lim: 29
     penalties:
       satFat: 0.7
-      freeSugar: 25.8
+      freeSugar: 25.7
       sodium: 2.5
-    coverage: 1
+    coverage: 0
     energySources:
       - name: "kiwi"
-        pct: 64
+        pct: 65
       - name: "parsley"
         pct: 12
-      - name: "wild blueberries"
+      - name: "portobello mushroom"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 330
     vitC: 100
     copper: 18
     manganese: 17
@@ -150,31 +149,29 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.67
-    estimatedShare: 0.031
+    load: 1.738
+    estimatedShare: 0.03
     ratios:
       oligos: 0.019
-      fructose: 1.123
-      polyols: 1.67
+      fructose: 1.101
+      polyols: 1.738
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.004
-      excessFructose_g: 0.168
+      excessFructose_g: 0.165
       lactose_g: 0
       sorbitol_g: 0.02
-      mannitol_g: 0.334
-      total_g: 0.527
+      mannitol_g: 0.348
+      total_g: 0.537
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

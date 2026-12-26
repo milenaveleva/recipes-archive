@@ -101,9 +101,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 527
-    energyKj: 2204
-    protein_g: 21.6
+    energyKcal: 525
+    energyKj: 2195
+    protein_g: 21
     fat_g: 32.3
     satFat_g: 11.4
     carbs_g: 39.5
@@ -132,19 +132,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
+    nrf: 42.2
     nr: 63.6
-    lim: 21.3
+    lim: 21.4
     penalties:
-      satFat: 10.8
+      satFat: 10.9
       freeSugar: 0.1
-      sodium: 10.4
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "whole-wheat filo pastry"
         pct: 29
       - name: "feta"
-        pct: 26
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,7 +172,7 @@ nutrition:
     magnesium: 11
   processing:
     minimallyProcessedPct: 45.6
-    ultraProcessedPct: 28.8
+    ultraProcessedPct: 28.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -188,15 +188,15 @@ nutrition:
       oligos: 1.087
       fructose: 1.745
       polyols: 0.213
-      lactose: 0.993
+      lactose: 1.515
     perServing:
       fructan_g: 0.183
       gos_g: 0.143
       excessFructose_g: 0.262
-      lactose_g: 0.993
+      lactose_g: 1.515
       sorbitol_g: 0.043
       mannitol_g: 0
-      total_g: 1.623
+      total_g: 2.145
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

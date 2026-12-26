@@ -76,19 +76,19 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 610
-    energyKj: 2552
+    energyKcal: 605
+    energyKj: 2532
     protein_g: 14.5
     fat_g: 34.8
     satFat_g: 8.8
-    carbs_g: 63.2
+    carbs_g: 62.2
     fiber_g: 7.6
-    sugar_g: 32
+    sugar_g: 31.8
     sodium_mg: 172
-    availableCarb_g: 55.6
+    availableCarb_g: 54.6
   glycemic:
     gi: 61
-    gl: 34
+    gl: 33
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -106,21 +106,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.2
-    nr: 29
-    lim: 18.8
+    nrf: 10.3
+    nr: 29.2
+    lim: 19
     penalties:
-      satFat: 7.2
-      freeSugar: 10.4
+      satFat: 7.3
+      freeSugar: 10.5
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 19
       - name: "honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -139,8 +139,8 @@ nutrition:
     riboflavin: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 88.1
-    ultraProcessedPct: 11.9
+    minimallyProcessedPct: 88.5
+    ultraProcessedPct: 11.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

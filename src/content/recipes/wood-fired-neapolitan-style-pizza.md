@@ -90,9 +90,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 420
-    energyKj: 1757
-    protein_g: 20.6
+    energyKcal: 406
+    energyKj: 1697
+    protein_g: 20.1
     fat_g: 16.5
     satFat_g: 8.4
     carbs_g: 47.9
@@ -118,28 +118,28 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.4
-    nr: 42.1
-    lim: 12.6
+    nrf: 30.2
+    nr: 43.3
+    lim: 13.1
     penalties:
-      satFat: 10
+      satFat: 10.4
       freeSugar: 0.3
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 55
+        pct: 54
       - name: "fresh mozzarella"
-        pct: 34
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 101
-    niacin: 46
+    niacin: 45
     copper: 40
     selenium: 34
     zinc: 33
@@ -156,8 +156,8 @@ nutrition:
     pantothenicAcid: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 62.4
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 61.3
+    ultraProcessedPct: 3.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -102,21 +102,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1731
-    protein_g: 15.2
-    fat_g: 15.6
+    energyKcal: 401
+    energyKj: 1679
+    protein_g: 14.6
+    fat_g: 15.4
     satFat_g: 2.2
-    carbs_g: 59.7
-    fiber_g: 12
-    sugar_g: 17.7
+    carbs_g: 56.7
+    fiber_g: 11.7
+    sugar_g: 16.5
     sodium_mg: 23
-    availableCarb_g: 47.7
+    availableCarb_g: 45
   glycemic:
     gi: 26
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 60
   nutriScore:
@@ -133,9 +133,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 101.3
-    nr: 104.2
-    lim: 2.9
+    nrf: 102.6
+    nr: 105.6
+    lim: 3
     penalties:
       satFat: 2.7
       freeSugar: 0
@@ -143,9 +143,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "lentils"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "Hungarian wax peppers"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,8 +158,8 @@ nutrition:
     manganese: 63
     folate: 51
     niacin: 42
-    vitE: 41
     thiamin: 40
+    vitE: 36
     vitA: 28
     iron: 27
     potassium: 27
@@ -198,13 +198,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

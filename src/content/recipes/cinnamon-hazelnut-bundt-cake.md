@@ -118,8 +118,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1119
+    energyKcal: 270
+    energyKj: 1129
     protein_g: 4.5
     fat_g: 19.8
     satFat_g: 2.2
@@ -148,21 +148,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.4
-    nr: 34.5
-    lim: 12.1
+    nrf: 22.2
+    nr: 34.2
+    lim: 12
     penalties:
-      satFat: 4.2
-      freeSugar: 6.2
+      satFat: 4.1
+      freeSugar: 6.1
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 44
+        pct: 45
       - name: "ground hazelnuts"
-        pct: 17
+        pct: 16
       - name: "whole-wheat flour"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

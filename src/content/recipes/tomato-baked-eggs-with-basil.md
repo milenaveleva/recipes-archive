@@ -20,7 +20,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs
@@ -87,23 +87,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1408
-    protein_g: 14.4
-    fat_g: 26.2
+    energyKcal: 347
+    energyKj: 1451
+    protein_g: 14.7
+    fat_g: 26.4
     satFat_g: 5.5
-    carbs_g: 10.5
-    fiber_g: 3.1
-    sugar_g: 6.4
-    sodium_mg: 153
-    availableCarb_g: 7.4
+    carbs_g: 13.9
+    fiber_g: 2.6
+    sugar_g: 8.2
+    sodium_mg: 149
+    availableCarb_g: 11.3
   glycemic:
-    gi: 28
-    gl: 2
+    gi: 29
+    gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: 0
@@ -111,49 +111,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 46.3
-    nr: 56.4
-    lim: 10.1
+    nrf: 50.5
+    nr: 60.3
+    lim: 9.8
     penalties:
-      satFat: 8.1
+      satFat: 8
       freeSugar: 0
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
-      - name: "eggs"
         pct: 43
+      - name: "eggs"
+        pct: 40
       - name: "cherry tomatoes"
-        pct: 11
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitC: 58
     selenium: 57
-    vitC: 48
     choline: 46
     riboflavin: 37
-    vitE: 34
+    vitE: 36
+    vitA: 33
     vitB12: 32
     pantothenicAcid: 31
-    vitA: 22
     vitK: 22
     phosphorus: 21
     niacin: 20
     copper: 20
     vitB6: 18
     folate: 17
-    iron: 17
     zinc: 15
     manganese: 15
-    potassium: 13
+    iron: 14
+    potassium: 14
     thiamin: 10
   processing:
     minimallyProcessedPct: 100
@@ -168,23 +168,22 @@ nutrition:
     load: 3.44
     estimatedShare: 0
     ratios:
-      oligos: 2.754
+      oligos: 2.764
       fructose: 3.44
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.54
+      fructan_g: 0.542
       gos_g: 0.01
       excessFructose_g: 0.516
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.067
+      total_g: 1.069
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

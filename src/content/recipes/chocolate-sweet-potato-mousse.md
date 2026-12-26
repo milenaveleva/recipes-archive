@@ -100,26 +100,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 382
-    energyKj: 1597
-    protein_g: 16.9
-    fat_g: 8.5
+    energyKcal: 373
+    energyKj: 1559
+    protein_g: 16.8
+    fat_g: 8.4
     satFat_g: 1.4
-    carbs_g: 64.5
-    fiber_g: 8.6
-    sugar_g: 25.6
+    carbs_g: 60.7
+    fiber_g: 8.3
+    sugar_g: 24.6
     sodium_mg: 192
-    availableCarb_g: 55.9
+    availableCarb_g: 52.3
   glycemic:
     gi: 47
-    gl: 26
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -130,9 +130,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.9
-    nr: 68.9
-    lim: 6.1
+    nrf: 64.1
+    nr: 70.3
+    lim: 6.2
     penalties:
       satFat: 1.8
       freeSugar: 2.1
@@ -140,9 +140,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 43
+        pct: 39
       - name: "Medjool dates"
-        pct: 17
+        pct: 19
       - name: "pea protein powder"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -151,8 +151,8 @@ nutrition:
     copper: 85
     vitA: 67
     manganese: 55
-    niacin: 31
     vitC: 30
+    niacin: 30
     vitB6: 30
     magnesium: 30
     pantothenicAcid: 28
@@ -167,9 +167,9 @@ nutrition:
     folate: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 82
-    ultraProcessedPct: 9.7
-    band: minimally-processed
+    minimallyProcessedPct: 81.2
+    ultraProcessedPct: 10.3
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "pea protein powder"

@@ -78,6 +78,11 @@
     "fried": 0.26
    }
   },
+  "169291": {
+   "flavonols_mg": {
+    "boiled": 0.65
+   }
+  },
   "169961": {
    "flavonols_mg": {
     "boiled": 0.79
@@ -186,19 +191,9 @@
     "fried": 0.57
    }
   },
-  "2685568": {
-   "flavonols_mg": {
-    "boiled": 0.65
-   }
-  },
   "82020906": {
    "isoflavones_mg": {
     "fried": 0.91,
-    "boiled": 1
-   }
-  },
-  "84000155": {
-   "flavonols_mg": {
     "boiled": 1
    }
   },

@@ -171,26 +171,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 595
-    energyKj: 2489
-    protein_g: 27.2
+    energyKcal: 573
+    energyKj: 2399
+    protein_g: 27
     fat_g: 9.2
     satFat_g: 1.3
-    carbs_g: 110
-    fiber_g: 20.1
-    sugar_g: 16.2
+    carbs_g: 106.3
+    fiber_g: 21.2
+    sugar_g: 14.5
     sodium_mg: 212
-    availableCarb_g: 89.9
+    availableCarb_g: 85.1
   glycemic:
     gi: 42
-    gl: 37
+    gl: 35
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -202,26 +202,26 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.9
-    nr: 62.6
-    lim: 2.7
+    nrf: 62.8
+    nr: 65.6
+    lim: 2.8
     penalties:
       satFat: 1.1
       freeSugar: 0.1
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 47
+        pct: 48
       - name: "red lentils"
-        pct: 13
+        pct: 12
       - name: "frozen green peas"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 186
-    selenium: 117
+    selenium: 121
     copper: 114
     vitC: 97
     niacin: 77
@@ -249,21 +249,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.072
+    load: 7.075
     estimatedShare: 0.324
     ratios:
-      oligos: 7.072
+      oligos: 7.075
       fructose: 1.849
-      polyols: 0.259
+      polyols: 1.244
       lactose: 0
     perServing:
-      fructan_g: 1.224
+      fructan_g: 1.225
       gos_g: 0.478
       excessFructose_g: 0.277
       lactose_g: 0
-      sorbitol_g: 0.052
-      mannitol_g: 0.048
-      total_g: 2.08
+      sorbitol_g: 0.078
+      mannitol_g: 0.249
+      total_g: 2.307
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -274,6 +274,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

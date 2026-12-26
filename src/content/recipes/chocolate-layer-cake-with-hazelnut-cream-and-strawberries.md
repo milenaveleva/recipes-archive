@@ -154,7 +154,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 400
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 5 g basil, fresh
@@ -180,15 +180,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2597
+    energyKcal: 624
+    energyKj: 2612
     protein_g: 11.6
     fat_g: 44
     satFat_g: 11.4
     carbs_g: 48.8
-    fiber_g: 6.8
-    sugar_g: 25.4
-    sodium_mg: 159
+    fiber_g: 6.9
+    sugar_g: 25.5
+    sodium_mg: 158
     availableCarb_g: 42
   glycemic:
     gi: 59
@@ -210,11 +210,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.7
-    nr: 33.1
-    lim: 17.3
+    nrf: 16.7
+    nr: 33.9
+    lim: 17.2
     penalties:
-      satFat: 9.2
+      satFat: 9.1
       freeSugar: 7
       sodium: 1.1
     coverage: 1
@@ -222,17 +222,17 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 25
       - name: "hazelnut butter"
-        pct: 16
+        pct: 17
       - name: "whole-wheat flour"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 146
     copper: 80
     vitE: 58
+    vitC: 30
     magnesium: 26
-    vitC: 24
     phosphorus: 24
     niacin: 23
     selenium: 21
@@ -240,15 +240,15 @@ nutrition:
     iron: 18
     thiamin: 16
     vitK: 14
-    vitA: 13
     riboflavin: 13
     vitB6: 13
+    vitA: 12
     pantothenicAcid: 12
     folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 75.5
-    ultraProcessedPct: 12.1
+    minimallyProcessedPct: 75.8
+    ultraProcessedPct: 11.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -260,21 +260,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.708
+    load: 8.93
     estimatedShare: 0
     ratios:
       oligos: 2.162
-      fructose: 9.708
+      fructose: 8.93
       polyols: 0
       lactose: 0.653
     perServing:
       fructan_g: 0.375
       gos_g: 0.274
-      excessFructose_g: 1.456
+      excessFructose_g: 1.339
       lactose_g: 0.653
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.758
+      total_g: 2.641
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

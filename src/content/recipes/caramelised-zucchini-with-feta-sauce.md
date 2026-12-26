@@ -104,9 +104,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1320
-    protein_g: 14.4
+    energyKcal: 318
+    energyKj: 1329
+    protein_g: 14.3
     fat_g: 25
     satFat_g: 8.6
     carbs_g: 10.3
@@ -128,21 +128,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.015
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
-    nr: 57.9
-    lim: 24.2
+    nrf: 33.3
+    nr: 57.3
+    lim: 24
     penalties:
-      satFat: 13.7
+      satFat: 13.6
       freeSugar: 0
       sodium: 10.5
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
         pct: 38
@@ -174,7 +174,7 @@ nutrition:
     vitA: 13
     iron: 12
   processing:
-    minimallyProcessedPct: 70
+    minimallyProcessedPct: 70.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -186,23 +186,22 @@ nutrition:
     load: 4.16
     estimatedShare: 0
     ratios:
-      oligos: 3.134
+      oligos: 3.126
       fructose: 4.16
       polyols: 0
-      lactose: 1.575
+      lactose: 2.411
     perServing:
-      fructan_g: 0.62
+      fructan_g: 0.618
       gos_g: 0.007
       excessFructose_g: 0.624
-      lactose_g: 1.575
+      lactose_g: 2.411
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.826
+      total_g: 3.66
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -210,6 +209,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

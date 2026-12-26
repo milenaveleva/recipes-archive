@@ -103,19 +103,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 752
-    energyKj: 3145
+    energyKcal: 753
+    energyKj: 3151
     protein_g: 28.5
     fat_g: 39.6
     satFat_g: 11.4
-    carbs_g: 79
+    carbs_g: 76.4
     fiber_g: 10.4
-    sugar_g: 9.6
+    sugar_g: 9.4
     sodium_mg: 425
-    availableCarb_g: 67.1
+    availableCarb_g: 64.6
   glycemic:
     gi: 46
-    gl: 31
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -134,8 +134,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.8
-    nr: 67.8
+    nrf: 57.7
+    nr: 67.7
     lim: 10
     penalties:
       satFat: 7.6
@@ -173,7 +173,7 @@ nutrition:
     iron: 24
     potassium: 16
   processing:
-    minimallyProcessedPct: 74
+    minimallyProcessedPct: 74.1
     ultraProcessedPct: 15
     band: moderately-processed
     containsUltraProcessed: true
@@ -190,15 +190,15 @@ nutrition:
       oligos: 4.511
       fructose: 2.637
       polyols: 0.277
-      lactose: 3.248
+      lactose: 3.398
     perServing:
       fructan_g: 0.935
       gos_g: 0.06
       excessFructose_g: 0.396
-      lactose_g: 3.248
+      lactose_g: 3.398
       sorbitol_g: 0.055
       mannitol_g: 0
-      total_g: 4.693
+      total_g: 4.843
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -211,6 +211,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

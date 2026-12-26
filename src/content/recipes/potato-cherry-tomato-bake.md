@@ -87,24 +87,24 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 252
-    energyKj: 1053
-    protein_g: 6.9
-    fat_g: 0.3
+    energyKcal: 253
+    energyKj: 1058
+    protein_g: 7.1
+    fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 57.5
-    fiber_g: 7.7
-    sugar_g: 6.6
-    sodium_mg: 24
-    availableCarb_g: 49.8
+    carbs_g: 59
+    fiber_g: 7.5
+    sugar_g: 7.4
+    sodium_mg: 22
+    availableCarb_g: 51.6
   glycemic:
-    gi: 75
-    gl: 36
+    gi: 74
+    gl: 37
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -121,10 +121,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 7
-    band: moderate
-    nrf: 72.3
-    nr: 74.1
+    score: 8
+    band: high
+    nrf: 76.6
+    nr: 78.4
     lim: 1.7
     penalties:
       satFat: 0.2
@@ -133,13 +133,13 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 86
+        pct: 84
       - name: "cherry tomatoes"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 72
+    vitC: 77
     vitB6: 52
     copper: 41
     potassium: 31
@@ -148,7 +148,7 @@ nutrition:
     thiamin: 20
     magnesium: 19
     pantothenicAcid: 18
-    iron: 17
+    iron: 16
     phosphorus: 16
     folate: 13
     zinc: 10
@@ -162,21 +162,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.414
+    load: 6.418
     estimatedShare: 0
     ratios:
-      oligos: 6.414
+      oligos: 6.418
       fructose: 2.253
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.238
+      fructan_g: 1.239
       gos_g: 0.044
       excessFructose_g: 0.338
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.621
+      total_g: 1.622
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -185,6 +185,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

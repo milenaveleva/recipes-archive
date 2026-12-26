@@ -54,7 +54,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     fdcId: 92008112
     matchConfidence: high
     cooking: grilled
@@ -95,8 +95,8 @@ ingredients:
     quantity: 0.5
     unit: tbsp
     item: olive oil
-    grams: 9.1
-    fdcId: 171413
+    grams: 6.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp Dijon mustard
@@ -119,16 +119,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 1091
-    energyKj: 4565
-    protein_g: 59.2
-    fat_g: 59.5
-    satFat_g: 10.6
-    carbs_g: 77.5
-    fiber_g: 8.1
-    sugar_g: 7.7
+    energyKcal: 981
+    energyKj: 4106
+    protein_g: 56.5
+    fat_g: 51.6
+    satFat_g: 9.1
+    carbs_g: 76.5
+    fiber_g: 7.7
+    sugar_g: 7.3
     sodium_mg: 487
-    availableCarb_g: 69.4
+    availableCarb_g: 68.8
   glycemic:
     gi: 64
     gl: 43
@@ -138,45 +138,45 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
-    nrf: 31
-    nr: 37.9
+    nrf: 34.5
+    nr: 41.3
     lim: 6.9
     penalties:
-      satFat: 4.9
+      satFat: 4.6
       freeSugar: 0.1
-      sodium: 1.9
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 42
+        pct: 39
       - name: "brown basmati rice"
-        pct: 27
+        pct: 29
       - name: "plant-based cooking cream"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 224
     vitB12: 222
+    niacin: 221
     manganese: 126
     selenium: 124
     vitB6: 108
     vitD: 97
-    vitE: 97
+    vitE: 95
     thiamin: 85
-    pantothenicAcid: 73
+    pantothenicAcid: 76
     phosphorus: 73
     copper: 68
     magnesium: 48
@@ -186,12 +186,12 @@ nutrition:
     zinc: 35
     folate: 30
     potassium: 29
-    vitK: 28
+    vitK: 27
     vitA: 23
     iron: 21
   processing:
-    minimallyProcessedPct: 85.3
-    ultraProcessedPct: 14.3
+    minimallyProcessedPct: 83.5
+    ultraProcessedPct: 16.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

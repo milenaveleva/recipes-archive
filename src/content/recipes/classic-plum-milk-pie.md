@@ -102,8 +102,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1386
+    energyKcal: 326
+    energyKj: 1365
     protein_g: 10.5
     fat_g: 9.7
     satFat_g: 2
@@ -132,21 +132,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
-    nr: 31.3
-    lim: 10.7
+    nrf: 20.9
+    nr: 31.7
+    lim: 10.9
     penalties:
       satFat: 3
-      freeSugar: 6.7
+      freeSugar: 6.8
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 37
+        pct: 36
       - name: "eggs"
         pct: 14
-      - name: "plums"
-        pct: 12
+      - name: "honey"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -155,18 +155,18 @@ nutrition:
     copper: 28
     niacin: 24
     phosphorus: 18
-    thiamin: 17
     riboflavin: 17
+    thiamin: 16
     choline: 16
     zinc: 16
-    pantothenicAcid: 15
     vitE: 14
+    pantothenicAcid: 14
     magnesium: 14
     iron: 12
     vitB6: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 88.6
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

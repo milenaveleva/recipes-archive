@@ -99,7 +99,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: juice of 1 lime
@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 666
-    energyKj: 2788
-    protein_g: 34.7
-    fat_g: 25.1
-    satFat_g: 3.2
+    energyKcal: 591
+    energyKj: 2474
+    protein_g: 33.3
+    fat_g: 17.7
+    satFat_g: 2
     carbs_g: 77.8
-    fiber_g: 6.2
-    sugar_g: 8.6
+    fiber_g: 6.1
+    sugar_g: 8.7
     sodium_mg: 1362
-    availableCarb_g: 71.6
+    availableCarb_g: 71.7
   glycemic:
     gi: 66
     gl: 46
@@ -130,57 +130,57 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 26.4
-    nr: 39
-    lim: 12.6
+    nrf: 30.3
+    nr: 43.4
+    lim: 13.1
     penalties:
-      satFat: 2.4
-      freeSugar: 1.3
-      sodium: 8.9
+      satFat: 1.7
+      freeSugar: 1.4
+      sodium: 10
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 44
+        pct: 48
       - name: "sunflower oil"
-        pct: 18
+        pct: 21
       - name: "raw prawns, shell on"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 114
-    copper: 91
+    copper: 92
     niacin: 74
-    vitE: 57
-    phosphorus: 44
-    magnesium: 43
+    phosphorus: 45
+    vitE: 44
+    magnesium: 44
+    vitB6: 37
     thiamin: 36
-    vitB6: 35
+    vitK: 34
     zinc: 34
-    vitK: 33
+    vitC: 29
     selenium: 29
-    iron: 18
-    vitC: 17
-    pantothenicAcid: 17
+    pantothenicAcid: 21
+    iron: 19
     potassium: 17
-    riboflavin: 14
+    riboflavin: 15
     folate: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 86.4
+    minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -193,17 +193,17 @@ nutrition:
     estimatedShare: 0.315
     ratios:
       oligos: 6.38
-      fructose: 1.697
-      polyols: 0.929
+      fructose: 1.858
+      polyols: 0.784
       lactose: 0
     perServing:
       fructan_g: 1.211
       gos_g: 0.082
-      excessFructose_g: 0.254
+      excessFructose_g: 0.279
       lactose_g: 0
-      sorbitol_g: 0.186
+      sorbitol_g: 0.157
       mannitol_g: 0.102
-      total_g: 1.835
+      total_g: 1.83
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

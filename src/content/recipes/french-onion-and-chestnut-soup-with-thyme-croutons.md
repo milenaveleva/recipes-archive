@@ -64,7 +64,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
@@ -75,7 +75,7 @@ ingredients:
     unit: tbsp
     item: olive oil
     grams: 13.7
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -111,15 +111,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 367
-    energyKj: 1537
+    energyKcal: 358
+    energyKj: 1497
     protein_g: 7.3
-    fat_g: 17.8
-    satFat_g: 2.5
+    fat_g: 17.1
+    satFat_g: 2.4
     carbs_g: 47
     fiber_g: 6.3
     sugar_g: 8.5
-    sodium_mg: 677
+    sodium_mg: 678
     availableCarb_g: 40.7
   glycemic:
     gi: 52
@@ -142,25 +142,25 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.8
-    nr: 39.4
-    lim: 11.6
+    nrf: 28.8
+    nr: 40.7
+    lim: 11.8
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 0.2
-      sodium: 8
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "chestnuts"
         pct: 25
       - name: "whole-wheat baguette"
-        pct: 20
+        pct: 19
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 30
+    vitE: 29
     vitC: 28
     niacin: 23
     folate: 23
@@ -168,16 +168,16 @@ nutrition:
     thiamin: 19
     selenium: 18
     vitB6: 16
-    iron: 13
+    iron: 14
     magnesium: 13
+    phosphorus: 13
     potassium: 13
     riboflavin: 12
-    phosphorus: 12
-    pantothenicAcid: 11
-    manganese: 10
+    pantothenicAcid: 12
+    manganese: 11
   processing:
-    minimallyProcessedPct: 37.9
-    ultraProcessedPct: 17.9
+    minimallyProcessedPct: 36.9
+    ultraProcessedPct: 18.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -188,21 +188,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.861
-    estimatedShare: 0.091
+    load: 28.93
+    estimatedShare: 0.094
     ratios:
-      oligos: 28.861
+      oligos: 28.93
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 5.293
-      gos_g: 0.683
+      gos_g: 0.704
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.976
+      total_g: 5.997
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

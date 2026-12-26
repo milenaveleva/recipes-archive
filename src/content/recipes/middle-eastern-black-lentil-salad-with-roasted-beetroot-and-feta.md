@@ -161,18 +161,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 576
-    energyKj: 2411
-    protein_g: 25.4
+    energyKcal: 572
+    energyKj: 2393
+    protein_g: 25.1
     fat_g: 33.5
     satFat_g: 8.6
-    carbs_g: 52.9
+    carbs_g: 52
     fiber_g: 19.2
     sugar_g: 14.5
     sodium_mg: 797
-    availableCarb_g: 33.7
+    availableCarb_g: 32.8
   glycemic:
-    gi: 33
+    gi: 34
     gl: 11
     giBand: low
     glBand: medium
@@ -192,17 +192,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    nr: 53.4
-    lim: 13.5
+    nrf: 40.1
+    nr: 53.7
+    lim: 13.6
     penalties:
-      satFat: 7.4
+      satFat: 7.5
       freeSugar: 0.1
-      sodium: 6
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "beluga lentils"
-        pct: 27
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 21
       - name: "feta cheese"
@@ -231,7 +231,7 @@ nutrition:
     vitA: 21
     calcium: 20
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 82.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

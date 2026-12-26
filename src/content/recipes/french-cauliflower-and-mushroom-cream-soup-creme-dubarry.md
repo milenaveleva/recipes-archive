@@ -127,15 +127,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 842
-    protein_g: 6.2
+    energyKcal: 206
+    energyKj: 861
+    protein_g: 6.1
     fat_g: 14.9
     satFat_g: 2
     carbs_g: 14.1
     fiber_g: 3.4
     sugar_g: 6.2
-    sodium_mg: 575
+    sodium_mg: 576
     availableCarb_g: 9.3
   glycemic:
     gi: 17
@@ -151,50 +151,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.02
   balance:
     score: 7
     band: moderate
-    nrf: 51.6
-    nr: 69.4
-    lim: 17.8
+    nrf: 50.6
+    nr: 68
+    lim: 17.4
     penalties:
-      satFat: 5
+      satFat: 4.9
       freeSugar: 0.4
-      sodium: 12.4
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 39
       - name: "plant-based cooking cream"
         pct: 28
       - name: "cauliflower"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 56
-    vitC: 46
+    vitC: 48
+    pantothenicAcid: 37
     selenium: 37
     riboflavin: 35
-    pantothenicAcid: 34
-    vitE: 28
     niacin: 27
-    vitK: 24
+    vitK: 25
+    vitE: 24
     manganese: 22
     vitB6: 20
-    folate: 16
-    potassium: 16
+    folate: 18
+    potassium: 17
     thiamin: 14
     phosphorus: 14
     zinc: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 67
-    ultraProcessedPct: 33
+    minimallyProcessedPct: 67.2
+    ultraProcessedPct: 32.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -205,21 +205,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.382
-    estimatedShare: 0.017
+    load: 20.81
+    estimatedShare: 0.016
     ratios:
-      oligos: 11.117
+      oligos: 11.124
       fructose: 0.913
-      polyols: 20.382
+      polyols: 20.81
       lactose: 0
     perServing:
-      fructan_g: 2.031
+      fructan_g: 2.033
       gos_g: 0.263
       excessFructose_g: 0.137
       lactose_g: 0
       sorbitol_g: 0.069
-      mannitol_g: 4.076
-      total_g: 6.577
+      mannitol_g: 4.162
+      total_g: 6.663
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -227,6 +227,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

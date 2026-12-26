@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 297
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
     starchForm: biscuit
@@ -107,23 +107,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 154
-    energyKj: 645
-    protein_g: 2.7
-    fat_g: 8.4
+    energyKcal: 151
+    energyKj: 631
+    protein_g: 2.5
+    fat_g: 8.3
     satFat_g: 0.6
-    carbs_g: 18.2
-    fiber_g: 1.9
-    sugar_g: 5.9
+    carbs_g: 17.4
+    fiber_g: 1.8
+    sugar_g: 5.8
     sodium_mg: 1
-    availableCarb_g: 16.3
+    availableCarb_g: 15.6
   glycemic:
     gi: 54
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 5
@@ -138,26 +138,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.3
-    nr: 30.6
-    lim: 9.2
+    nrf: 20.6
+    nr: 30
+    lim: 9.4
     penalties:
       satFat: 2.1
-      freeSugar: 7.1
+      freeSugar: 7.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "safflower oil"
-        pct: 36
+        pct: 38
       - name: "rolled oats"
-        pct: 31
+        pct: 29
       - name: "quinoa flakes"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    manganese: 32
     vitE: 19
-    manganese: 17
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -168,26 +168,25 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.354
-    estimatedShare: 0.123
+    load: 0.372
+    estimatedShare: 0.117
     ratios:
-      oligos: 0.354
-      fructose: 0.013
+      oligos: 0.372
+      fructose: 0.008
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.063
-      gos_g: 0.043
-      excessFructose_g: 0.002
+      fructan_g: 0.069
+      gos_g: 0.042
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.108
+      total_g: 0.113
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -197,7 +196,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

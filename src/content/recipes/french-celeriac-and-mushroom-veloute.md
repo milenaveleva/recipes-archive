@@ -94,7 +94,7 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: extra virgin olive oil
-    grams: 57.4
+    grams: 54
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
@@ -139,18 +139,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 435
-    energyKj: 1820
+    energyKcal: 426
+    energyKj: 1783
     protein_g: 12.4
-    fat_g: 21
-    satFat_g: 2.8
+    fat_g: 20.1
+    satFat_g: 2.7
     carbs_g: 52.7
     fiber_g: 6.2
     sugar_g: 7.3
-    sodium_mg: 974
+    sodium_mg: 979
     availableCarb_g: 44.3
   glycemic:
-    gi: 58
+    gi: 57
     gl: 25
     giBand: medium
     glBand: high
@@ -170,44 +170,44 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27
-    nr: 40.1
-    lim: 13.1
+    nrf: 28.2
+    nr: 41.5
+    lim: 13.3
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 0.2
-      sodium: 9.7
+      sodium: 10
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
         pct: 34
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 28
       - name: "plant-based cooking cream"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 113
-    copper: 97
-    selenium: 91
+    copper: 101
+    selenium: 97
     riboflavin: 65
-    niacin: 61
-    thiamin: 45
-    vitE: 39
-    pantothenicAcid: 35
-    folate: 32
+    niacin: 63
+    thiamin: 46
+    pantothenicAcid: 45
+    vitE: 37
+    folate: 34
+    phosphorus: 33
     vitB6: 31
-    phosphorus: 31
-    zinc: 25
-    potassium: 23
-    manganese: 22
+    zinc: 26
+    potassium: 25
+    manganese: 24
     magnesium: 19
-    vitC: 16
-    iron: 14
+    vitC: 17
+    iron: 15
   processing:
-    minimallyProcessedPct: 50.1
-    ultraProcessedPct: 15.5
+    minimallyProcessedPct: 50
+    ultraProcessedPct: 16.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -218,21 +218,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.496
-    estimatedShare: 0.025
+    load: 22.207
+    estimatedShare: 0.05
     ratios:
       oligos: 16.074
-      fructose: 1.147
-      polyols: 21.496
+      fructose: 1.813
+      polyols: 22.207
       lactose: 0
     perServing:
       fructan_g: 2.972
       gos_g: 0.405
-      excessFructose_g: 0.172
+      excessFructose_g: 0.272
       lactose_g: 0
-      sorbitol_g: 0.335
-      mannitol_g: 4.299
-      total_g: 8.184
+      sorbitol_g: 0.236
+      mannitol_g: 4.442
+      total_g: 8.327
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -244,6 +244,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

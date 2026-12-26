@@ -132,15 +132,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1326
+    energyKcal: 312
+    energyKj: 1305
     protein_g: 10.8
     fat_g: 9.4
     satFat_g: 1.3
     carbs_g: 49.9
     fiber_g: 7.7
     sugar_g: 8.8
-    sodium_mg: 693
+    sodium_mg: 695
     availableCarb_g: 42.2
   glycemic:
     gi: 47
@@ -163,17 +163,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.8
-    nr: 49.7
-    lim: 11.9
+    nrf: 39.2
+    nr: 51.3
+    lim: 12.1
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.4
-      sodium: 9.5
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 19
       - name: "potatoes"
@@ -181,27 +181,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 90
+    manganese: 92
     vitK: 56
-    copper: 40
-    folate: 34
+    copper: 42
+    folate: 38
     vitB6: 33
-    vitC: 25
+    vitC: 26
+    iron: 23
     niacin: 22
-    iron: 22
-    thiamin: 20
-    vitE: 17
-    magnesium: 15
-    pantothenicAcid: 14
-    potassium: 14
-    phosphorus: 12
+    thiamin: 21
+    pantothenicAcid: 18
+    magnesium: 16
+    potassium: 15
+    vitE: 14
+    phosphorus: 13
+    riboflavin: 12
     zinc: 12
-    riboflavin: 11
     vitA: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 96.5
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 96.2
+    ultraProcessedPct: 3.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -238,6 +238,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

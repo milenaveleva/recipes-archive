@@ -84,8 +84,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 185
-    energyKj: 774
+    energyKcal: 184
+    energyKj: 769
     protein_g: 5.3
     fat_g: 6.2
     satFat_g: 2.9
@@ -114,21 +114,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17
-    nr: 35.3
-    lim: 18.2
+    nrf: 17.1
+    nr: 35.4
+    lim: 18.4
     penalties:
-      satFat: 7.7
-      freeSugar: 8.2
+      satFat: 7.8
+      freeSugar: 8.3
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
         pct: 42
       - name: "dark chocolate (min. 70% cocoa)"
-        pct: 29
+        pct: 28
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -138,8 +138,8 @@ nutrition:
     phosphorus: 12
     manganese: 12
   processing:
-    minimallyProcessedPct: 65.8
-    ultraProcessedPct: 28.7
+    minimallyProcessedPct: 66.7
+    ultraProcessedPct: 27.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

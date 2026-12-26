@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 340 g semisweet chocolate, finely chopped
@@ -194,11 +194,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 366
-    energyKj: 1533
+    energyKcal: 384
+    energyKj: 1605
     protein_g: 4.5
     fat_g: 20.1
-    satFat_g: 5.6
+    satFat_g: 5.7
     carbs_g: 47
     fiber_g: 2.2
     sugar_g: 34.4
@@ -224,33 +224,32 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -1.6
-    nr: 22.6
-    lim: 24.2
+    nrf: -1.5
+    nr: 21.8
+    lim: 23.2
     penalties:
-      satFat: 7.6
-      freeSugar: 16
+      satFat: 7.4
+      freeSugar: 15.3
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "semisweet chocolate"
-        pct: 37
+        pct: 39
       - name: "olive oil"
-        pct: 17
+        pct: 16
       - name: "light brown sugar"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 21
+    vitE: 18
     vitA: 17
-    vitE: 16
     magnesium: 12
     copper: 11
-    iron: 10
   processing:
-    minimallyProcessedPct: 49.2
-    ultraProcessedPct: 45
+    minimallyProcessedPct: 47.5
+    ultraProcessedPct: 47
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -283,6 +282,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

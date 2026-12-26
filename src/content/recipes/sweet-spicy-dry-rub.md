@@ -74,7 +74,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 17
-    energyKj: 69
+    energyKj: 72
     protein_g: 0.3
     fat_g: 0.3
     satFat_g: 0
@@ -104,21 +104,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.3
-    nr: 100
-    lim: 30.7
+    nrf: 66.5
+    nr: 96
+    lim: 29.5
     penalties:
-      satFat: 1.4
-      freeSugar: 27.3
-      sodium: 2
+      satFat: 1.3
+      freeSugar: 26.2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 54
+        pct: 52
       - name: "ground cumin"
-        pct: 14
+        pct: 13
       - name: "smoked paprika"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -153,7 +153,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

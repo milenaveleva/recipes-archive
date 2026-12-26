@@ -63,8 +63,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 371
+    energyKcal: 92
+    energyKj: 386
     protein_g: 2.8
     fat_g: 7.2
     satFat_g: 1
@@ -94,13 +94,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.7
-    nr: 30.4
-    lim: 6.7
+    nrf: 22.8
+    nr: 29.2
+    lim: 6.4
     penalties:
-      satFat: 5.7
+      satFat: 5.5
       freeSugar: 0.4
-      sodium: 0.6
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "tahini"

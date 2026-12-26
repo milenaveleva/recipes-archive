@@ -74,16 +74,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 180
-    energyKj: 754
-    protein_g: 8.2
+    energyKcal: 173
+    energyKj: 723
+    protein_g: 8
     fat_g: 7.7
     satFat_g: 2.8
-    carbs_g: 20.3
-    fiber_g: 3.1
+    carbs_g: 19.3
+    fiber_g: 3
     sugar_g: 1.6
     sodium_mg: 178
-    availableCarb_g: 17.3
+    availableCarb_g: 16.3
   glycemic:
     gi: 73
     gl: 12
@@ -98,27 +98,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 34.9
-    nr: 47.8
-    lim: 13
+    nrf: 36
+    nr: 49.5
+    lim: 13.5
     penalties:
-      satFat: 7.9
-      freeSugar: 0.8
-      sodium: 4.3
+      satFat: 8.2
+      freeSugar: 0.9
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "cheddar cheese"
-        pct: 27
-      - name: "floury potatoes"
-        pct: 26
+        pct: 28
       - name: "whole-wheat breadcrumbs"
         pct: 26
+      - name: "floury potatoes"
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -134,8 +134,8 @@ nutrition:
     thiamin: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 40
-    ultraProcessedPct: 60
+    minimallyProcessedPct: 39.4
+    ultraProcessedPct: 60.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -169,7 +169,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

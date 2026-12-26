@@ -22,7 +22,7 @@ ingredients:
     note: divided
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 45 g walnut halves, chopped
@@ -96,26 +96,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 221
-    energyKj: 925
+    energyKcal: 220
+    energyKj: 922
     protein_g: 7.4
     fat_g: 17.2
-    satFat_g: 2.9
-    carbs_g: 10
+    satFat_g: 3
+    carbs_g: 9.8
     fiber_g: 1.6
     sugar_g: 2.7
     sodium_mg: 52
-    availableCarb_g: 8.4
+    availableCarb_g: 8.1
   glycemic:
     gi: 24
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -127,17 +127,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.3
-    nr: 24.9
-    lim: 7.6
+    nrf: 17.4
+    nr: 25.3
+    lim: 7.9
     penalties:
-      satFat: 6.5
+      satFat: 6.8
       freeSugar: 0.1
       sodium: 1
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 27
+        pct: 28
       - name: "walnut halves"
         pct: 24
       - name: "lactose-free plain Greek yogurt"
@@ -149,7 +149,7 @@ nutrition:
     manganese: 18
     vitB12: 13
     riboflavin: 12
-    vitE: 10
+    vitE: 11
     niacin: 10
   processing:
     minimallyProcessedPct: 85.7

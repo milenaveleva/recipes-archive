@@ -131,8 +131,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2906
+    energyKcal: 676
+    energyKj: 2828
     protein_g: 29.7
     fat_g: 35
     satFat_g: 9.1
@@ -162,21 +162,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 53.9
-    lim: 11.1
+    nrf: 42.6
+    nr: 54
+    lim: 11.4
     penalties:
-      satFat: 6.6
+      satFat: 6.8
       freeSugar: 0
-      sodium: 4.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
       - name: "baking potatoes"
         pct: 28
       - name: "vegan pulled soy pieces"
-        pct: 27
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -188,9 +188,9 @@ nutrition:
     magnesium: 50
     vitK: 48
     potassium: 48
-    vitE: 45
     iron: 42
     phosphorus: 40
+    vitE: 35
     pantothenicAcid: 34
     zinc: 33
     folate: 31
@@ -198,8 +198,8 @@ nutrition:
     calcium: 17
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 61.6
-    ultraProcessedPct: 37.7
+    minimallyProcessedPct: 62.5
+    ultraProcessedPct: 36.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -233,11 +233,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -40,7 +40,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for the baking paper
-    grams: 11
+    grams: 10.1
     milliliters: 11.0901
     fdcId: 92008112
     matchConfidence: high
@@ -103,10 +103,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1620
-    protein_g: 27.6
-    fat_g: 27.8
+    energyKcal: 382
+    energyKj: 1596
+    protein_g: 27.2
+    fat_g: 27.7
     satFat_g: 14.9
     carbs_g: 6.6
     fiber_g: 1
@@ -122,7 +122,7 @@ nutrition:
     measuredGiPct: 36
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -133,19 +133,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.8
-    nr: 57.9
-    lim: 24.1
+    nrf: 34.1
+    nr: 58.5
+    lim: 24.4
     penalties:
-      satFat: 19.3
+      satFat: 19.5
       freeSugar: 0
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "trappista cheese"
         pct: 38
       - name: "eggs"
-        pct: 28
+        pct: 27
       - name: "quark"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,15 +162,15 @@ nutrition:
     phosphorus: 30
     zinc: 24
     pantothenicAcid: 23
-    vitK: 18
+    vitK: 17
     vitB6: 16
     folate: 15
     vitE: 13
     copper: 13
     iron: 12
   processing:
-    minimallyProcessedPct: 59.1
-    ultraProcessedPct: 40.9
+    minimallyProcessedPct: 59
+    ultraProcessedPct: 41
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

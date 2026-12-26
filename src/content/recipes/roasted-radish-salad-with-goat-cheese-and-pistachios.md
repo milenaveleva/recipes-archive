@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 80 g goat cheese
@@ -72,7 +72,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -112,10 +112,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 440
-    energyKj: 1843
-    protein_g: 13.1
-    fat_g: 37.5
+    energyKcal: 433
+    energyKj: 1810
+    protein_g: 13
+    fat_g: 36.7
     satFat_g: 10
     carbs_g: 15.2
     fiber_g: 5.1
@@ -143,30 +143,30 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.5
-    nr: 37.6
-    lim: 15.1
+    nrf: 21.9
+    nr: 37.2
+    lim: 15.3
     penalties:
-      satFat: 11.3
+      satFat: 11.5
       freeSugar: 1.4
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
+      - name: "goat cheese"
+        pct: 27
       - name: "pistachios"
         pct: 27
-      - name: "goat cheese"
-        pct: 26
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 44
-    vitK: 34
+    vitK: 33
     vitB6: 30
     vitC: 27
-    vitE: 26
     manganese: 25
+    vitE: 22
     thiamin: 18
     niacin: 18
     folate: 18
@@ -181,7 +181,7 @@ nutrition:
     pantothenicAcid: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 73.8
+    minimallyProcessedPct: 73.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -195,16 +195,16 @@ nutrition:
     ratios:
       oligos: 7.036
       fructose: 1.606
-      polyols: 1.072
+      polyols: 0.516
       lactose: 0.616
     perServing:
       fructan_g: 0.826
       gos_g: 0.912
       excessFructose_g: 0.241
       lactose_g: 0.616
-      sorbitol_g: 0.214
-      mannitol_g: 0.15
-      total_g: 2.96
+      sorbitol_g: 0.103
+      mannitol_g: 0
+      total_g: 2.698
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

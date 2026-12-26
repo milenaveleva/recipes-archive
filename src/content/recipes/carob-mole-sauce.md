@@ -137,8 +137,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 830
+    energyKcal: 209
+    energyKj: 876
     protein_g: 6.9
     fat_g: 10.2
     satFat_g: 1.9
@@ -161,28 +161,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
     score: 7
     band: moderate
-    nrf: 51.4
-    nr: 66.7
-    lim: 15.4
+    nrf: 48.6
+    nr: 63.2
+    lim: 14.5
     penalties:
-      satFat: 4.8
+      satFat: 4.6
       freeSugar: 0.7
-      sodium: 9.8
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "peanut butter"
         pct: 48
       - name: "onion"
-        pct: 16
-      - name: "almond milk"
-        pct: 10
+        pct: 15
+      - name: "carob powder"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -198,7 +198,7 @@ nutrition:
     potassium: 12
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 87.3
+    minimallyProcessedPct: 87.7
     ultraProcessedPct: 2.8
     band: minimally-processed
     containsUltraProcessed: true

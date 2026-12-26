@@ -101,23 +101,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1150
-    protein_g: 11.4
+    energyKcal: 263
+    energyKj: 1102
+    protein_g: 11.2
     fat_g: 10.2
     satFat_g: 2.5
-    carbs_g: 36.2
-    fiber_g: 3.4
-    sugar_g: 6.2
+    carbs_g: 33.4
+    fiber_g: 3.2
+    sugar_g: 5.9
     sodium_mg: 605
-    availableCarb_g: 32.8
+    availableCarb_g: 30.2
   glycemic:
-    gi: 65
-    gl: 21
+    gi: 64
+    gl: 19
     giBand: medium
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: 0
@@ -125,28 +125,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 51.1
-    lim: 14.1
+    nrf: 38.2
+    nr: 52.9
+    lim: 14.8
     penalties:
-      satFat: 4.5
+      satFat: 4.7
       freeSugar: 0.1
-      sodium: 9.6
+      sodium: 10
     coverage: 1
     energySources:
       - name: "new potatoes"
-        pct: 47
+        pct: 44
       - name: "Greek yogurt"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,23 +182,22 @@ nutrition:
     ratios:
       oligos: 6.437
       fructose: 0.599
-      polyols: 0.375
-      lactose: 1.63
+      polyols: 0.027
+      lactose: 2.5
     perServing:
       fructan_g: 1.224
       gos_g: 0.063
       excessFructose_g: 0.09
-      lactose_g: 1.63
+      lactose_g: 2.5
       sorbitol_g: 0
-      mannitol_g: 0.075
-      total_g: 3.082
+      mannitol_g: 0.005
+      total_g: 3.883
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

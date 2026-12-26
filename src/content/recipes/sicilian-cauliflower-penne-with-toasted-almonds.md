@@ -117,23 +117,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 578
-    energyKj: 2420
-    protein_g: 22.6
+    energyKcal: 570
+    energyKj: 2384
+    protein_g: 22.4
     fat_g: 26.8
     satFat_g: 5.1
-    carbs_g: 68.7
+    carbs_g: 66.9
     fiber_g: 12.5
-    sugar_g: 5.9
+    sugar_g: 5.8
     sodium_mg: 193
-    availableCarb_g: 54.8
+    availableCarb_g: 52.2
   glycemic:
     gi: 46
-    gl: 26
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -1
@@ -148,17 +148,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.6
-    nr: 53.5
+    nrf: 47.4
+    nr: 53.3
     lim: 5.9
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 0
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 21
       - name: "flaked almonds"
@@ -172,7 +172,7 @@ nutrition:
     vitC: 77
     copper: 63
     niacin: 59
-    vitE: 44
+    vitE: 39
     phosphorus: 37
     magnesium: 36
     pantothenicAcid: 34
@@ -186,7 +186,7 @@ nutrition:
     potassium: 15
     choline: 12
   processing:
-    minimallyProcessedPct: 89.8
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -198,18 +198,18 @@ nutrition:
     load: 21.128
     estimatedShare: 0
     ratios:
-      oligos: 3.587
+      oligos: 3.598
       fructose: 1.244
       polyols: 21.128
       lactose: 0.017
     perServing:
-      fructan_g: 0.734
+      fructan_g: 0.736
       gos_g: 0.069
       excessFructose_g: 0.187
       lactose_g: 0.017
       sorbitol_g: 0
       mannitol_g: 4.226
-      total_g: 5.232
+      total_g: 5.234
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -222,6 +222,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

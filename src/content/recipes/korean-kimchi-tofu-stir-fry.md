@@ -111,8 +111,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 541
-    energyKj: 2265
+    energyKcal: 568
+    energyKj: 2377
     protein_g: 39
     fat_g: 39.4
     satFat_g: 5.1
@@ -135,24 +135,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: moderate
-    nrf: 53.8
-    nr: 69.3
-    lim: 15.5
+    nrf: 49.6
+    nr: 64.4
+    lim: 14.8
     penalties:
-      satFat: 4.7
-      freeSugar: 1.6
-      sodium: 9.2
+      satFat: 4.5
+      freeSugar: 1.5
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 53
+        pct: 54
       - name: "sunflower oil"
         pct: 22
       - name: "toasted sesame oil"
@@ -167,7 +167,6 @@ nutrition:
     selenium: 69
     niacin: 58
     iron: 52
-    vitE: 41
     magnesium: 40
     riboflavin: 39
     phosphorus: 39
@@ -175,9 +174,10 @@ nutrition:
     folate: 34
     thiamin: 33
     vitB6: 32
+    vitE: 31
     potassium: 18
   processing:
-    minimallyProcessedPct: 41.9
+    minimallyProcessedPct: 41
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -190,17 +190,17 @@ nutrition:
     estimatedShare: 0.182
     ratios:
       oligos: 9.492
-      fructose: 2.121
+      fructose: 2.071
       polyols: 0.249
       lactose: 0
     perServing:
       fructan_g: 1.627
       gos_g: 0.457
-      excessFructose_g: 0.318
+      excessFructose_g: 0.311
       lactose_g: 0
       sorbitol_g: 0.05
       mannitol_g: 0
-      total_g: 2.452
+      total_g: 2.444
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

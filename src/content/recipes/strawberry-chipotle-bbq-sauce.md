@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 150 g leek, white part, chopped
@@ -49,7 +49,7 @@ ingredients:
     item: strawberries
     note: hulled and chopped
     grams: 455
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 480 ml ketchup
@@ -116,18 +116,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 65
-    energyKj: 273
+    energyKcal: 63
+    energyKj: 263
     protein_g: 0.3
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 14
+    carbs_g: 13.8
     fiber_g: 0.4
-    sugar_g: 11.8
-    sodium_mg: 142
-    availableCarb_g: 13.5
+    sugar_g: 11.7
+    sodium_mg: 145
+    availableCarb_g: 13.4
   glycemic:
-    gi: 63
+    gi: 64
     gl: 8
     giBand: medium
     glBand: low
@@ -144,28 +144,30 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -6.3
-    nr: 34.1
-    lim: 40.4
+    nrf: -1.8
+    nr: 42.4
+    lim: 44.3
     penalties:
-      satFat: 0.8
-      freeSugar: 30.1
-      sodium: 9.5
+      satFat: 0.9
+      freeSugar: 33.4
+      sodium: 10
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 53
+        pct: 56
       - name: "ketchup"
-        pct: 16
+        pct: 13
       - name: "garlic-infused olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
+  micronutrients:
+    vitC: 13
   processing:
-    minimallyProcessedPct: 76.2
-    ultraProcessedPct: 8.1
+    minimallyProcessedPct: 78.6
+    ultraProcessedPct: 8.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -176,21 +178,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.582
-    estimatedShare: 0.151
+    load: 1.601
+    estimatedShare: 0.161
     ratios:
-      oligos: 1.582
-      fructose: 0.723
+      oligos: 1.601
+      fructose: 0.392
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.304
-      gos_g: 0.013
-      excessFructose_g: 0.108
+      fructan_g: 0.307
+      gos_g: 0.014
+      excessFructose_g: 0.059
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.425
+      total_g: 0.379
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -201,6 +203,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -120,44 +120,44 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 636
-    energyKj: 2662
-    protein_g: 18.3
-    fat_g: 35.6
+    energyKcal: 626
+    energyKj: 2620
+    protein_g: 17.8
+    fat_g: 35.4
     satFat_g: 7.1
-    carbs_g: 66.7
-    fiber_g: 9.4
-    sugar_g: 9.1
+    carbs_g: 63.7
+    fiber_g: 9.2
+    sugar_g: 8.8
     sodium_mg: 489
-    availableCarb_g: 57.2
+    availableCarb_g: 54.6
   glycemic:
     gi: 61
-    gl: 34
+    gl: 32
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
     score: 5
     band: moderate
-    nrf: 28.5
-    nr: 38
-    lim: 9.5
+    nrf: 28.7
+    nr: 38.3
+    lim: 9.6
     penalties:
       satFat: 5.6
-      freeSugar: 0.5
-      sodium: 3.3
+      freeSugar: 0.6
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "farro"
@@ -172,7 +172,7 @@ nutrition:
     vitK: 133
     manganese: 132
     copper: 71
-    niacin: 53
+    niacin: 52
     vitC: 36
     vitE: 35
     zinc: 35
@@ -189,7 +189,7 @@ nutrition:
     potassium: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 88.3
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

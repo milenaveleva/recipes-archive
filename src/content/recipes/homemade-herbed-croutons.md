@@ -78,8 +78,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 207
-    energyKj: 865
+    energyKcal: 202
+    energyKj: 844
     protein_g: 6.6
     fat_g: 12.6
     satFat_g: 2.4
@@ -109,19 +109,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.1
-    nr: 34.2
-    lim: 12
+    nrf: 22.7
+    nr: 35
+    lim: 12.3
     penalties:
-      satFat: 5.9
+      satFat: 6
       freeSugar: 1.4
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "slices stale whole-wheat bread"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "grated parmesan, for sprinkling"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -135,8 +135,8 @@ nutrition:
     calcium: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 44.8
-    ultraProcessedPct: 45.7
+    minimallyProcessedPct: 45.9
+    ultraProcessedPct: 44.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -167,7 +167,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

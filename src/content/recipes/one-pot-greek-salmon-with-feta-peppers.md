@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 634
-    energyKj: 2654
-    protein_g: 33.6
-    fat_g: 25.6
-    satFat_g: 7.4
-    carbs_g: 66.5
-    fiber_g: 4.6
-    sugar_g: 3
+    energyKcal: 555
+    energyKj: 2322
+    protein_g: 27.7
+    fat_g: 21
+    satFat_g: 6.4
+    carbs_g: 66
+    fiber_g: 4.3
+    sugar_g: 2.6
     sodium_mg: 795
-    availableCarb_g: 61.5
+    availableCarb_g: 61.3
   glycemic:
     gi: 68
     gl: 42
@@ -129,43 +129,43 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 33.3
-    nr: 44.6
-    lim: 11.3
+    nrf: 36.7
+    nr: 48.7
+    lim: 12
     penalties:
-      satFat: 5.9
+      satFat: 5.8
       freeSugar: 0
-      sodium: 5.4
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 46
+        pct: 51
       - name: "skinless salmon fillet"
-        pct: 37
+        pct: 30
       - name: "feta"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 138
     manganese: 137
-    niacin: 114
+    niacin: 107
     vitC: 75
     vitB6: 70
+    pantothenicAcid: 54
     selenium: 51
-    pantothenicAcid: 50
     vitD: 44
     thiamin: 43
     phosphorus: 43
@@ -181,7 +181,7 @@ nutrition:
     iron: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 85.5
+    minimallyProcessedPct: 83.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -162,26 +162,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 109
-    energyKj: 457
+    energyKcal: 105
+    energyKj: 440
     protein_g: 1.3
     fat_g: 2.9
     satFat_g: 0.4
-    carbs_g: 20.7
-    fiber_g: 1.8
-    sugar_g: 13.5
+    carbs_g: 19.1
+    fiber_g: 1.5
+    sugar_g: 12.3
     sodium_mg: 20
-    availableCarb_g: 18.9
+    availableCarb_g: 17.6
   glycemic:
     gi: 57
-    gl: 11
+    gl: 10
     giBand: medium
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -192,19 +192,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 7.4
+    nrf: 6.8
     nr: 23
-    lim: 15.6
+    lim: 16.2
     penalties:
-      satFat: 1.9
-      freeSugar: 13
+      satFat: 2
+      freeSugar: 13.5
       sodium: 0.8
     coverage: 1
     energySources:
-      - name: "dried figs"
-        pct: 29
       - name: "raw honey"
-        pct: 24
+        pct: 27
+      - name: "dried figs"
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -230,7 +230,7 @@ nutrition:
       lactose: 0
     perServing:
       fructan_g: 0.033
-      gos_g: 0.022
+      gos_g: 0.023
       excessFructose_g: 0.615
       lactose_g: 0
       sorbitol_g: 0.006

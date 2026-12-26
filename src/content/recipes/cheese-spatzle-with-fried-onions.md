@@ -86,23 +86,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1162
-    energyKj: 4863
+    energyKcal: 1114
+    energyKj: 4659
     protein_g: 64
     fat_g: 58.4
     satFat_g: 25
-    carbs_g: 93.8
+    carbs_g: 90
     fiber_g: 14
     sugar_g: 2.7
     sodium_mg: 573
-    availableCarb_g: 79.8
+    availableCarb_g: 76
   glycemic:
     gi: 73
-    gl: 56
+    gl: 53
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 3
@@ -117,21 +117,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.1
-    nr: 41
-    lim: 12.9
+    nrf: 28.9
+    nr: 42.3
+    lim: 13.4
     penalties:
-      satFat: 10.7
+      satFat: 11.2
       freeSugar: 0
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 38
       - name: "Bergkäse"
-        pct: 33
+        pct: 34
       - name: "eggs"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,14 +150,14 @@ nutrition:
     pantothenicAcid: 45
     iron: 42
     vitB12: 39
-    vitE: 38
+    vitE: 33
     vitB6: 33
     folate: 23
     potassium: 17
     vitK: 13
     vitD: 12
   processing:
-    minimallyProcessedPct: 67
+    minimallyProcessedPct: 65.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -188,6 +188,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

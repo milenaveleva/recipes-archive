@@ -123,8 +123,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 410
-    energyKj: 1715
+    energyKcal: 407
+    energyKj: 1705
     protein_g: 15.3
     fat_g: 15.3
     satFat_g: 2.3
@@ -147,35 +147,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 31
-    nr: 49
-    lim: 17.9
+    nrf: 29.7
+    nr: 47.7
+    lim: 18
     penalties:
       satFat: 2.9
       freeSugar: 0.9
-      sodium: 14.1
+      sodium: 14.2
     coverage: 1
     energySources:
       - name: "whole spelt flour"
         pct: 57
       - name: "sunflower oil"
-        pct: 19
+        pct: 20
       - name: "eggs"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 82
     iron: 43
     riboflavin: 42
-    vitE: 33
     niacin: 29
+    vitE: 27
     magnesium: 27
     vitB6: 26
     folate: 25
@@ -186,7 +186,7 @@ nutrition:
     phosphorus: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 91.9
+    minimallyProcessedPct: 91.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -215,7 +215,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

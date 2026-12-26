@@ -151,19 +151,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 538
-    energyKj: 2250
-    protein_g: 21.5
+    energyKcal: 506
+    energyKj: 2116
+    protein_g: 21.1
     fat_g: 16.4
     satFat_g: 2.4
-    carbs_g: 79.4
-    fiber_g: 15.5
-    sugar_g: 10.3
+    carbs_g: 76.1
+    fiber_g: 15.2
+    sugar_g: 9.8
     sodium_mg: 71
-    availableCarb_g: 63.9
+    availableCarb_g: 60.9
   glycemic:
     gi: 66
-    gl: 40
+    gl: 38
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -182,19 +182,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.3
-    nr: 59.1
-    lim: 2.8
+    nrf: 58.1
+    nr: 61.1
+    lim: 3
     penalties:
-      satFat: 2.2
+      satFat: 2.4
       freeSugar: 0
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 55
+        pct: 53
       - name: "sunflower oil"
-        pct: 17
+        pct: 18
       - name: "green beans"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -206,9 +206,9 @@ nutrition:
     vitC: 57
     niacin: 56
     selenium: 52
-    vitE: 42
     magnesium: 41
     thiamin: 40
+    vitE: 35
     phosphorus: 35
     vitB6: 34
     zinc: 34
@@ -221,8 +221,8 @@ nutrition:
     vitA: 16
     calcium: 10
   processing:
-    minimallyProcessedPct: 95.8
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 95.9
+    ultraProcessedPct: 4.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -251,12 +251,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -119,26 +119,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 300
+    energyKcal: 64
+    energyKj: 268
     protein_g: 1.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 18.3
-    fiber_g: 2.1
-    sugar_g: 14.9
+    carbs_g: 15.4
+    fiber_g: 1.9
+    sugar_g: 12.3
     sodium_mg: 27
-    availableCarb_g: 16.2
+    availableCarb_g: 13.5
   glycemic:
-    gi: 51
-    gl: 8
+    gi: 50
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 6
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -150,19 +150,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.1
-    nr: 52.3
-    lim: 3.2
+    nrf: 53.4
+    nr: 57
+    lim: 3.6
     penalties:
-      satFat: 0.1
-      freeSugar: 1.4
-      sodium: 1.6
+      satFat: 0.2
+      freeSugar: 1.6
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 74
+        pct: 71
       - name: "tomato paste"
-        pct: 19
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,7 +182,7 @@ nutrition:
     ratios:
       oligos: 1.618
       fructose: 0.147
-      polyols: 0.36
+      polyols: 0.361
       lactose: 0
     perServing:
       fructan_g: 0.303

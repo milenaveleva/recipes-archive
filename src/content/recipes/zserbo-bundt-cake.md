@@ -72,7 +72,7 @@ ingredients:
     group: Main ingredients
     item: zest of 1½ lemons
     grams: 4
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 250 g whole-wheat flour
@@ -103,16 +103,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1648
-    energyKj: 6894
-    protein_g: 27.3
+    energyKcal: 1647
+    energyKj: 6890
+    protein_g: 27.4
     fat_g: 108
     satFat_g: 23.7
-    carbs_g: 149.2
-    fiber_g: 15.7
+    carbs_g: 149.3
+    fiber_g: 15.8
     sugar_g: 76.7
     sodium_mg: 342
-    availableCarb_g: 133.4
+    availableCarb_g: 133.5
   glycemic:
     gi: 61
     gl: 80
@@ -133,8 +133,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.5
-    nr: 23.6
+    nrf: 6.6
+    nr: 23.8
     lim: 17.2
     penalties:
       satFat: 7.2
@@ -161,7 +161,7 @@ nutrition:
     niacin: 55
     zinc: 55
     thiamin: 36
-    riboflavin: 33
+    riboflavin: 34
     vitB6: 31
     pantothenicAcid: 29
     choline: 29
@@ -172,8 +172,8 @@ nutrition:
     potassium: 20
     vitA: 10
   processing:
-    minimallyProcessedPct: 74.5
-    ultraProcessedPct: 25.5
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 25.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,21 +184,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.344
+    load: 17.35
     estimatedShare: 0
     ratios:
-      oligos: 5.335
-      fructose: 17.344
+      oligos: 5.333
+      fructose: 17.35
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.065
       gos_g: 0.381
-      excessFructose_g: 2.602
+      excessFructose_g: 2.603
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.048
+      total_g: 4.049
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

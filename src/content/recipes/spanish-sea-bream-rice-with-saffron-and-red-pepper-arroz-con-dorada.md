@@ -39,7 +39,7 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
+    grams: 33.8
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
@@ -138,18 +138,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2305
-    protein_g: 28.2
-    fat_g: 16.9
-    satFat_g: 3.6
-    carbs_g: 73.2
-    fiber_g: 5.4
-    sugar_g: 6.8
+    energyKcal: 505
+    energyKj: 2111
+    protein_g: 23.2
+    fat_g: 14.7
+    satFat_g: 3
+    carbs_g: 72.7
+    fiber_g: 5.3
+    sugar_g: 6.4
     sodium_mg: 867
-    availableCarb_g: 67.5
+    availableCarb_g: 67.1
   glycemic:
-    gi: 64
+    gi: 65
     gl: 43
     giBand: medium
     glBand: high
@@ -157,31 +157,31 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
     score: 6
     band: moderate
-    nrf: 37.7
-    nr: 48
-    lim: 10.4
+    nrf: 39.5
+    nr: 50.2
+    lim: 10.7
     penalties:
-      satFat: 3.3
+      satFat: 3
       freeSugar: 0.3
-      sodium: 6.8
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 53
+        pct: 56
       - name: "sea bream fillet"
-        pct: 23
+        pct: 18
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,7 +189,7 @@ nutrition:
   micronutrients:
     manganese: 144
     selenium: 78
-    niacin: 77
+    niacin: 72
     vitB12: 71
     vitK: 63
     vitB6: 59
@@ -198,16 +198,16 @@ nutrition:
     copper: 43
     thiamin: 42
     magnesium: 40
-    vitE: 34
-    pantothenicAcid: 33
+    pantothenicAcid: 37
+    vitE: 33
     zinc: 24
     riboflavin: 22
     iron: 19
     potassium: 19
     vitA: 14
   processing:
-    minimallyProcessedPct: 95
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 2.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -236,7 +236,6 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -244,6 +243,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

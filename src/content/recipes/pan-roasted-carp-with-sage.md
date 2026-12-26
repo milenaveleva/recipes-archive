@@ -92,14 +92,14 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 451
-    energyKj: 1887
-    protein_g: 36.9
-    fat_g: 30
-    satFat_g: 4.8
-    carbs_g: 6
+    energyKcal: 412
+    energyKj: 1724
+    protein_g: 35.1
+    fat_g: 27.7
+    satFat_g: 4.4
+    carbs_g: 5.9
     fiber_g: 0.9
-    sugar_g: 0.3
+    sugar_g: 0.2
     sodium_mg: 168
     availableCarb_g: 5
   glycemic:
@@ -122,19 +122,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.4
-    nr: 38.4
-    lim: 7
+    nrf: 32.4
+    nr: 39.5
+    lim: 7.2
     penalties:
-      satFat: 5.4
+      satFat: 5.3
       freeSugar: 0.1
-      sodium: 1.6
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "skin-on carp fillets"
-        pct: 56
+        pct: 52
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 40
       - name: "whole-wheat flour"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -143,10 +143,10 @@ nutrition:
     vitD: 198
     vitB12: 108
     phosphorus: 69
-    niacin: 61
+    niacin: 60
     selenium: 49
-    vitE: 35
     zinc: 29
+    vitE: 28
     pantothenicAcid: 25
     choline: 24
     thiamin: 22

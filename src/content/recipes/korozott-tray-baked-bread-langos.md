@@ -154,12 +154,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1050
-    energyKj: 4395
-    protein_g: 47.2
+    energyKcal: 1020
+    energyKj: 4269
+    protein_g: 46
     fat_g: 51.5
     satFat_g: 22.4
-    carbs_g: 101.4
+    carbs_g: 101.3
     fiber_g: 16.4
     sugar_g: 6.2
     sodium_mg: 1258
@@ -173,7 +173,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 10
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -184,17 +184,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.9
-    nr: 36.9
-    lim: 16
+    nrf: 21.2
+    nr: 37.7
+    lim: 16.5
     penalties:
-      satFat: 10.7
-      freeSugar: 0.1
-      sodium: 5.2
+      satFat: 11
+      freeSugar: 0.2
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 44
+        pct: 43
       - name: "trappista cheese"
         pct: 14
       - name: "sheep's curd cheese"
@@ -203,7 +203,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 205
-    niacin: 99
+    niacin: 97
     selenium: 80
     copper: 77
     zinc: 73
@@ -223,8 +223,8 @@ nutrition:
     potassium: 18
     choline: 10
   processing:
-    minimallyProcessedPct: 71.5
-    ultraProcessedPct: 15.6
+    minimallyProcessedPct: 71.1
+    ultraProcessedPct: 15.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -240,16 +240,16 @@ nutrition:
     ratios:
       oligos: 17.004
       fructose: 1.071
-      polyols: 0.056
+      polyols: 0.05
       lactose: 1.958
     perServing:
       fructan_g: 3.385
       gos_g: 0.639
       excessFructose_g: 0.161
       lactose_g: 1.958
-      sorbitol_g: 0.011
+      sorbitol_g: 0.01
       mannitol_g: 0
-      total_g: 6.153
+      total_g: 6.151
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

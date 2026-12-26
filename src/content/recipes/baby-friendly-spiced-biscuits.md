@@ -71,7 +71,7 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: extra virgin olive oil
-    grams: 56
+    grams: 54
     milliliters: 59.1472
     fdcId: 92008112
     matchConfidence: high
@@ -92,7 +92,7 @@ ingredients:
     group: Main ingredients
     item: zest of ½ organic lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp organic lemon juice
@@ -107,10 +107,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 332
-    energyKj: 1390
+    energyKcal: 322
+    energyKj: 1346
     protein_g: 7
-    fat_g: 15.3
+    fat_g: 14.8
     satFat_g: 2.2
     carbs_g: 42.5
     fiber_g: 5
@@ -137,21 +137,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.1
-    nr: 27.2
-    lim: 9.1
+    nrf: 18.7
+    nr: 28
+    lim: 9.3
     penalties:
       satFat: 3.3
-      freeSugar: 5.3
+      freeSugar: 5.4
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 37
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -175,11 +175,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.677
+    load: 3.679
     estimatedShare: 0
     ratios:
       oligos: 2.156
-      fructose: 3.677
+      fructose: 3.679
       polyols: 0
       lactose: 0
     perServing:

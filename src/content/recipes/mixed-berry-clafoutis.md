@@ -32,7 +32,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -68,9 +68,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: finely grated lemon zest
-    grams: 4.4
+    grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 120 g frozen mixed berries (or fresh)
@@ -85,12 +85,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 668
+    energyKcal: 157
+    energyKj: 658
     protein_g: 5.2
-    fat_g: 5.8
-    satFat_g: 1.3
-    carbs_g: 22.6
+    fat_g: 5.6
+    satFat_g: 1.2
+    carbs_g: 22.5
     fiber_g: 2
     sugar_g: 10.2
     sodium_mg: 51
@@ -115,21 +115,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.5
-    nr: 31.4
-    lim: 13.9
+    nrf: 17.6
+    nr: 31.6
+    lim: 14
     penalties:
       satFat: 3.9
-      freeSugar: 8.6
+      freeSugar: 8.7
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 29
+        pct: 30
       - name: "eggs"
         pct: 22
       - name: "runny honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -137,7 +137,7 @@ nutrition:
     choline: 11
     manganese: 10
   processing:
-    minimallyProcessedPct: 88.1
+    minimallyProcessedPct: 88
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -146,11 +146,11 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.284
+    load: 3.286
     estimatedShare: 0
     ratios:
       oligos: 0.723
-      fructose: 3.284
+      fructose: 3.286
       polyols: 0
       lactose: 0
     perServing:
@@ -167,7 +167,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

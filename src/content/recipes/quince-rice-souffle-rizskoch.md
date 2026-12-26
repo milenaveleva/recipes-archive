@@ -134,14 +134,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1843
+    energyKcal: 445
+    energyKj: 1861
     protein_g: 8.8
     fat_g: 15.8
     satFat_g: 2.9
     carbs_g: 69.3
     fiber_g: 6
-    sugar_g: 31.1
+    sugar_g: 31
     sodium_mg: 121
     availableCarb_g: 63.4
   glycemic:
@@ -152,8 +152,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -164,21 +164,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.6
-    nr: 28.1
-    lim: 12.6
+    nrf: 15.4
+    nr: 27.9
+    lim: 12.4
     penalties:
       satFat: 3.3
-      freeSugar: 8.1
+      freeSugar: 8
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 27
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 20
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -187,9 +187,9 @@ nutrition:
     vitE: 29
     niacin: 23
     selenium: 22
-    pantothenicAcid: 19
-    thiamin: 17
+    pantothenicAcid: 21
     phosphorus: 17
+    thiamin: 16
     vitB6: 16
     magnesium: 16
     zinc: 16
@@ -198,8 +198,8 @@ nutrition:
     vitC: 13
     vitB12: 10
   processing:
-    minimallyProcessedPct: 83.3
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 83.6
+    ultraProcessedPct: 2.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

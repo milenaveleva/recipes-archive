@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 56
-    energyKj: 232
+    energyKcal: 55
+    energyKj: 231
     protein_g: 1.5
     fat_g: 2.3
     satFat_g: 1.1
@@ -100,21 +100,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.9
-    nr: 46.7
-    lim: 11.8
+    nrf: 35.1
+    nr: 47
+    lim: 11.9
     penalties:
-      satFat: 9.9
+      satFat: 10
       freeSugar: 1.6
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 45
+        pct: 44
       - name: "desiccated coconut"
         pct: 20
       - name: "almonds"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -129,21 +129,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.307
+    load: 0.308
     estimatedShare: 0.28
     ratios:
-      oligos: 0.307
+      oligos: 0.308
       fructose: 0.056
-      polyols: 0.05
+      polyols: 0.259
       lactose: 0
     perServing:
       fructan_g: 0.058
       gos_g: 0.026
       excessFructose_g: 0.008
       lactose_g: 0
-      sorbitol_g: 0.01
-      mannitol_g: 0.01
-      total_g: 0.112
+      sorbitol_g: 0.015
+      mannitol_g: 0.052
+      total_g: 0.159
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -152,7 +152,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

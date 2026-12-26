@@ -94,8 +94,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 385
-    energyKj: 1611
+    energyKcal: 386
+    energyKj: 1615
     protein_g: 12.6
     fat_g: 25.6
     satFat_g: 6.6
@@ -124,9 +124,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.3
-    nr: 48.4
-    lim: 13.1
+    nrf: 35.2
+    nr: 48.3
+    lim: 13
     penalties:
       satFat: 8.5
       freeSugar: 1.9
@@ -134,11 +134,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "hazelnut butter"
-        pct: 24
+        pct: 25
       - name: "dark chocolate"
-        pct: 23
+        pct: 22
       - name: "eggs"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -162,8 +162,8 @@ nutrition:
     potassium: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 75
-    ultraProcessedPct: 25
+    minimallyProcessedPct: 76
+    ultraProcessedPct: 24
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -179,16 +179,16 @@ nutrition:
     ratios:
       oligos: 1.99
       fructose: 0.6
-      polyols: 0
+      polyols: 0.042
       lactose: 0.027
     perServing:
       fructan_g: 0.373
       gos_g: 0.121
       excessFructose_g: 0.09
       lactose_g: 0.027
-      sorbitol_g: 0
+      sorbitol_g: 0.008
       mannitol_g: 0
-      total_g: 0.611
+      total_g: 0.619
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

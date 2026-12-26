@@ -147,23 +147,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 361
-    energyKj: 1509
-    protein_g: 23.1
+    energyKcal: 371
+    energyKj: 1554
+    protein_g: 22.9
     fat_g: 16.4
     satFat_g: 2
-    carbs_g: 37.6
+    carbs_g: 37.3
     fiber_g: 7.6
     sugar_g: 17.6
     sodium_mg: 829
-    availableCarb_g: 29.2
+    availableCarb_g: 28.8
   glycemic:
-    gi: 59
+    gi: 58
     gl: 16
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 40
   nutriScore:
     grade: B
     points: 1
@@ -178,17 +178,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 95.3
-    nr: 112.9
-    lim: 17.6
+    nrf: 91.9
+    nr: 108.9
+    lim: 17.1
     penalties:
-      satFat: 2.7
-      freeSugar: 4.9
-      sodium: 10
+      satFat: 2.6
+      freeSugar: 4.7
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "plain firm tofu"
-        pct: 40
+        pct: 41
       - name: "rapeseed oil"
         pct: 17
       - name: "honey"
@@ -202,7 +202,7 @@ nutrition:
     calcium: 59
     copper: 59
     vitA: 40
-    niacin: 38
+    niacin: 37
     selenium: 37
     vitB6: 32
     riboflavin: 29
@@ -212,11 +212,11 @@ nutrition:
     thiamin: 25
     iron: 24
     zinc: 22
-    vitE: 21
+    vitE: 19
     pantothenicAcid: 19
     potassium: 19
   processing:
-    minimallyProcessedPct: 56.7
+    minimallyProcessedPct: 55.1
     ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
@@ -227,21 +227,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.322
+    load: 10.326
     estimatedShare: 0.157
     ratios:
-      oligos: 10.322
-      fructose: 5.533
-      polyols: 1.789
+      oligos: 10.326
+      fructose: 5.517
+      polyols: 1.942
       lactose: 0.158
     perServing:
-      fructan_g: 1.792
+      fructan_g: 1.793
       gos_g: 0.362
-      excessFructose_g: 0.83
+      excessFructose_g: 0.827
       lactose_g: 0.158
-      sorbitol_g: 0.358
-      mannitol_g: 0.095
-      total_g: 3.594
+      sorbitol_g: 0.372
+      mannitol_g: 0.388
+      total_g: 3.9
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -104,23 +104,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1431
-    protein_g: 24.4
+    energyKcal: 335
+    energyKj: 1400
+    protein_g: 24.3
     fat_g: 13.2
     satFat_g: 2.8
-    carbs_g: 33.6
-    fiber_g: 4.7
-    sugar_g: 12.6
+    carbs_g: 31.9
+    fiber_g: 4.5
+    sugar_g: 12.4
     sodium_mg: 450
-    availableCarb_g: 28.9
+    availableCarb_g: 27.5
   glycemic:
-    gi: 63
-    gl: 18
+    gi: 62
+    gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: 0
@@ -135,19 +135,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.3
-    nr: 58.1
-    lim: 14.9
+    nrf: 43.9
+    nr: 59.1
+    lim: 15.2
     penalties:
-      satFat: 4.1
-      freeSugar: 5
-      sodium: 5.7
+      satFat: 4.2
+      freeSugar: 5.2
+      sodium: 5.8
     coverage: 1
     energySources:
-      - name: "waxy potatoes"
-        pct: 23
       - name: "eggs"
         pct: 21
+      - name: "waxy potatoes"
+        pct: 20
       - name: "canned tuna in water"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,7 +174,7 @@ nutrition:
     folate: 15
     thiamin: 14
   processing:
-    minimallyProcessedPct: 79.1
+    minimallyProcessedPct: 78.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -188,7 +188,7 @@ nutrition:
     ratios:
       oligos: 0.058
       fructose: 4.183
-      polyols: 0.63
+      polyols: 0.383
       lactose: 0
     perServing:
       fructan_g: 0.009
@@ -196,8 +196,8 @@ nutrition:
       excessFructose_g: 0.627
       lactose_g: 0
       sorbitol_g: 0.077
-      mannitol_g: 0.126
-      total_g: 0.842
+      mannitol_g: 0.056
+      total_g: 0.772
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -205,10 +205,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

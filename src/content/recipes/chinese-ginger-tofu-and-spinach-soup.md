@@ -128,15 +128,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 742
+    energyKcal: 188
+    energyKj: 786
     protein_g: 14.4
     fat_g: 10.8
     satFat_g: 1.8
     carbs_g: 10.3
     fiber_g: 4.3
     sugar_g: 3.7
-    sodium_mg: 1030
+    sodium_mg: 1032
     availableCarb_g: 6
   glycemic:
     gi: 19
@@ -159,17 +159,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.4
-    nr: 104.2
-    lim: 30.8
+    nrf: 71.3
+    nr: 100.4
+    lim: 29.1
     penalties:
-      satFat: 5
-      freeSugar: 0.6
-      sodium: 25.3
+      satFat: 4.7
+      freeSugar: 0.5
+      sodium: 23.9
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 47
+        pct: 48
       - name: "sesame oil"
         pct: 17
       - name: "sesame seeds"
@@ -178,25 +178,25 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 225
-    manganese: 59
-    copper: 45
+    manganese: 62
+    copper: 46
+    pantothenicAcid: 32
     niacin: 31
-    selenium: 30
+    selenium: 31
     vitA: 29
-    pantothenicAcid: 29
     calcium: 27
+    folate: 25
     magnesium: 24
     riboflavin: 23
     iron: 23
     vitB6: 22
-    folate: 22
+    vitC: 19
     zinc: 19
-    vitC: 17
-    phosphorus: 17
-    thiamin: 14
-    potassium: 13
+    phosphorus: 18
+    thiamin: 15
+    potassium: 14
   processing:
-    minimallyProcessedPct: 44
+    minimallyProcessedPct: 42.9
     ultraProcessedPct: 6.6
     band: moderately-processed
     containsUltraProcessed: true
@@ -211,22 +211,21 @@ nutrition:
     estimatedShare: 0.387
     ratios:
       oligos: 6.48
-      fructose: 0.356
-      polyols: 0.301
+      fructose: 0.306
+      polyols: 0.235
       lactose: 0
     perServing:
       fructan_g: 1.189
       gos_g: 0.171
-      excessFructose_g: 0.053
+      excessFructose_g: 0.046
       lactose_g: 0
       sorbitol_g: 0.01
-      mannitol_g: 0.06
-      total_g: 1.485
+      mannitol_g: 0.047
+      total_g: 1.464
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

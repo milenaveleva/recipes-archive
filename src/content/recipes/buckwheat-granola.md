@@ -86,8 +86,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1463
+    energyKcal: 355
+    energyKj: 1486
     protein_g: 10.1
     fat_g: 19.1
     satFat_g: 1.9
@@ -116,9 +116,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.6
-    nr: 53.2
-    lim: 5.6
+    nrf: 46.8
+    nr: 52.4
+    lim: 5.5
     penalties:
       satFat: 2.7
       freeSugar: 2.8
@@ -169,9 +169,9 @@ nutrition:
       gos_g: 0.029
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.013
+      sorbitol_g: 0.015
       mannitol_g: 0.034
-      total_g: 0.352
+      total_g: 0.354
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -182,6 +182,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

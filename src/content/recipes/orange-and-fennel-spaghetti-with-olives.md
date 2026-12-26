@@ -103,26 +103,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 505
-    energyKj: 2113
-    protein_g: 16.8
+    energyKcal: 495
+    energyKj: 2072
+    protein_g: 16.7
     fat_g: 20.4
     satFat_g: 4.1
-    carbs_g: 69.7
+    carbs_g: 66.6
     fiber_g: 10.8
-    sugar_g: 6.9
+    sugar_g: 6.4
     sodium_mg: 303
-    availableCarb_g: 58.9
+    availableCarb_g: 55.8
   glycemic:
     gi: 49
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 92
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.5
-    nr: 39.9
+    nrf: 32.2
+    nr: 39.6
     lim: 7.4
     penalties:
-      satFat: 4
-      freeSugar: 0.7
-      sodium: 2.6
+      satFat: 4.1
+      freeSugar: 0.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -158,9 +158,9 @@ nutrition:
     copper: 57
     niacin: 51
     phosphorus: 30
-    vitE: 29
     zinc: 27
     magnesium: 26
+    vitE: 24
     vitC: 21
     thiamin: 21
     iron: 21
@@ -171,7 +171,7 @@ nutrition:
     calcium: 16
     potassium: 12
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 87.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

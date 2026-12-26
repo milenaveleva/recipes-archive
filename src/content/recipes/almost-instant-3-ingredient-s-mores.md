@@ -43,8 +43,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 674
+    energyKcal: 164
+    energyKj: 685
     protein_g: 2.2
     fat_g: 5.6
     satFat_g: 2.8
@@ -73,20 +73,20 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -18.8
-    nr: 15.9
-    lim: 34.6
+    nrf: -18.4
+    nr: 15.6
+    lim: 34
     penalties:
-      satFat: 8.8
-      freeSugar: 23.4
-      sodium: 2.5
+      satFat: 8.6
+      freeSugar: 23
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "milk chocolate"
-        pct: 47
-      - name: "graham crackers"
-        pct: 27
+        pct: 46
       - name: "honey"
+        pct: 28
+      - name: "graham crackers"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -94,8 +94,8 @@ nutrition:
     copper: 13
     manganese: 13
   processing:
-    minimallyProcessedPct: 26.4
-    ultraProcessedPct: 47.1
+    minimallyProcessedPct: 28.2
+    ultraProcessedPct: 45.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

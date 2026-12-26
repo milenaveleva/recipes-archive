@@ -214,16 +214,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2253
+    energyKcal: 544
+    energyKj: 2274
     protein_g: 8.5
     fat_g: 35.9
     satFat_g: 9
-    carbs_g: 48.2
+    carbs_g: 48
     fiber_g: 3
     sugar_g: 28.1
     sodium_mg: 233
-    availableCarb_g: 45.1
+    availableCarb_g: 45
   glycemic:
     gi: 64
     gl: 29
@@ -244,21 +244,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 3.7
-    nr: 23.6
-    lim: 19.9
+    nrf: 3.6
+    nr: 23.4
+    lim: 19.7
     penalties:
       satFat: 8.3
-      freeSugar: 9.7
+      freeSugar: 9.6
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 36
+      - name: "honey"
+        pct: 16
       - name: "cream cheese"
         pct: 16
-      - name: "whole-wheat flour"
-        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -278,8 +278,8 @@ nutrition:
     choline: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 76.1
-    ultraProcessedPct: 23.9
+    minimallyProcessedPct: 76
+    ultraProcessedPct: 24
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -291,21 +291,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.3
+    load: 9.591
     estimatedShare: 0
     ratios:
       oligos: 1.806
-      fructose: 9.3
+      fructose: 9.591
       polyols: 0.87
       lactose: 0.891
     perServing:
       fructan_g: 0.328
       gos_g: 0.171
-      excessFructose_g: 1.395
+      excessFructose_g: 1.439
       lactose_g: 0.891
       sorbitol_g: 0
       mannitol_g: 0.174
-      total_g: 2.959
+      total_g: 3.003
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

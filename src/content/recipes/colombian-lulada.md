@@ -66,8 +66,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 609
+    energyKcal: 156
+    energyKj: 651
     protein_g: 1
     fat_g: 0.4
     satFat_g: 0.1
@@ -96,19 +96,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 1.6
-    nr: 40.8
-    lim: 39.2
+    nrf: 1.5
+    nr: 38.2
+    lim: 36.7
     penalties:
       satFat: 0.2
-      freeSugar: 38.6
-      sodium: 0.5
+      freeSugar: 36.1
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 66
+        pct: 68
       - name: "lulo fruits"
-        pct: 31
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

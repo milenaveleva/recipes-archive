@@ -58,7 +58,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 4
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 142.5 g gluten-free all-purpose flour blend
@@ -152,16 +152,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 831
-    energyKj: 3477
+    energyKcal: 848
+    energyKj: 3547
     protein_g: 13.4
     fat_g: 33.4
     satFat_g: 6.6
-    carbs_g: 128.8
-    fiber_g: 11
-    sugar_g: 34
+    carbs_g: 128.9
+    fiber_g: 11.2
+    sugar_g: 33.9
     sodium_mg: 106
-    availableCarb_g: 117.8
+    availableCarb_g: 117.7
   glycemic:
     gi: 56
     gl: 65
@@ -183,20 +183,20 @@ nutrition:
     score: 4
     band: low
     nrf: 14.1
-    nr: 26.1
-    lim: 12
+    nr: 25.9
+    lim: 11.8
     penalties:
       satFat: 3.9
-      freeSugar: 7.5
-      sodium: 0.6
+      freeSugar: 7.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "gluten-free all-purpose flour blend"
-        pct: 30
+        pct: 29
       - name: "hazelnut butter"
         pct: 19
       - name: "honey"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -216,8 +216,8 @@ nutrition:
     potassium: 15
     selenium: 13
   processing:
-    minimallyProcessedPct: 50
-    ultraProcessedPct: 48.1
+    minimallyProcessedPct: 51.2
+    ultraProcessedPct: 46.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -229,21 +229,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.171
-    estimatedShare: 0.001
+    load: 12.178
+    estimatedShare: 0
     ratios:
-      oligos: 4.942
-      fructose: 12.165
-      polyols: 0.006
+      oligos: 4.945
+      fructose: 12.178
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.189
-      gos_g: 0.292
-      excessFructose_g: 1.825
+      fructan_g: 1.19
+      gos_g: 0.291
+      excessFructose_g: 1.827
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.307
+      total_g: 3.308
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

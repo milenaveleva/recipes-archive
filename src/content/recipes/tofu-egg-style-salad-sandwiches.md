@@ -114,23 +114,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1166
+    energyKcal: 280
+    energyKj: 1170
     protein_g: 22.3
     fat_g: 9.9
     satFat_g: 1.8
-    carbs_g: 28.1
+    carbs_g: 28.3
     fiber_g: 5.8
-    sugar_g: 4.4
+    sugar_g: 4.3
     sodium_mg: 388
-    availableCarb_g: 22.3
+    availableCarb_g: 22.5
   glycemic:
-    gi: 71
+    gi: 70
     gl: 16
     giBand: high
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: -1
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54
-    nr: 64.7
+    nrf: 53.8
+    nr: 64.5
     lim: 10.7
     penalties:
       satFat: 3.1
       freeSugar: 1.5
-      sodium: 6.1
+      sodium: 6
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
-        pct: 51
+        pct: 48
       - name: "firm tofu"
-        pct: 39
+        pct: 42
       - name: "Greek yogurt"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -180,8 +180,8 @@ nutrition:
     vitE: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 7.5
-    ultraProcessedPct: 50.6
+    minimallyProcessedPct: 7.4
+    ultraProcessedPct: 48.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -191,27 +191,26 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.488
-    estimatedShare: 0.001
+    load: 4.485
+    estimatedShare: 0
     ratios:
       oligos: 1.454
       fructose: 4.484
-      polyols: 0.042
-      lactose: 0.353
+      polyols: 0.003
+      lactose: 0.539
     perServing:
       fructan_g: 0.191
       gos_g: 0.238
       excessFructose_g: 0.673
-      lactose_g: 0.353
-      sorbitol_g: 0.001
-      mannitol_g: 0.008
-      total_g: 1.464
+      lactose_g: 0.539
+      sorbitol_g: 0
+      mannitol_g: 0.001
+      total_g: 1.641
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

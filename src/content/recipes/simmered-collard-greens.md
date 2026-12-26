@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, finely chopped
@@ -61,16 +61,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 39
-    energyKj: 161
-    protein_g: 2
+    energyKcal: 37
+    energyKj: 155
+    protein_g: 1.8
     fat_g: 2.1
     satFat_g: 0.3
-    carbs_g: 4.1
-    fiber_g: 2.4
+    carbs_g: 3.9
+    fiber_g: 2.2
     sugar_g: 0.9
     sodium_mg: 259
-    availableCarb_g: 1.8
+    availableCarb_g: 1.7
   glycemic:
     gi: 4
     gl: 0
@@ -85,28 +85,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 9
     band: high
-    nrf: 153.7
-    nr: 187.6
-    lim: 33.9
+    nrf: 156.4
+    nr: 192
+    lim: 35.7
     penalties:
-      satFat: 3.8
-      freeSugar: 0.9
-      sodium: 29.2
+      satFat: 4.3
+      freeSugar: 1
+      sodium: 30.4
     coverage: 1
     energySources:
       - name: "collard greens"
-        pct: 47
+        pct: 44
       - name: "garlic-infused olive oil"
-        pct: 39
+        pct: 41
       - name: "low-FODMAP vegetable stock"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -118,8 +118,8 @@ nutrition:
     vitE: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 89.1
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 88
+    ultraProcessedPct: 12
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -148,7 +148,7 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

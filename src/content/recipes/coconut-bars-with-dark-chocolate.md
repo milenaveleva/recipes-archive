@@ -67,8 +67,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1093
+    energyKcal: 262
+    energyKj: 1095
     protein_g: 1.8
     fat_g: 24.9
     satFat_g: 13.1
@@ -99,7 +99,7 @@ nutrition:
     band: poor
     nrf: -7
     nr: 20.8
-    lim: 27.8
+    lim: 27.7
     penalties:
       satFat: 25
       freeSugar: 2.6
@@ -107,11 +107,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "desiccated coconut"
-        pct: 42
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 36
       - name: "dark chocolate"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -119,8 +119,8 @@ nutrition:
     manganese: 27
     vitE: 17
   processing:
-    minimallyProcessedPct: 80.9
-    ultraProcessedPct: 19.1
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 18.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

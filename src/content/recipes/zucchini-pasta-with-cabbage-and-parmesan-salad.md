@@ -125,9 +125,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 169
-    energyKj: 706
-    protein_g: 7.3
+    energyKcal: 168
+    energyKj: 701
+    protein_g: 7.2
     fat_g: 13.3
     satFat_g: 3.9
     carbs_g: 5.7
@@ -156,33 +156,33 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.3
-    nr: 64
-    lim: 19.6
+    nrf: 43.6
+    nr: 63.4
+    lim: 19.8
     penalties:
-      satFat: 11.7
+      satFat: 11.8
       freeSugar: 0
       sodium: 8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 48
       - name: "parmesan"
         pct: 37
       - name: "cabbage"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 36
     vitC: 27
     calcium: 17
-    vitE: 15
+    vitE: 13
     vitA: 12
-    niacin: 12
     phosphorus: 12
+    niacin: 11
   processing:
-    minimallyProcessedPct: 61.9
+    minimallyProcessedPct: 62
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -191,27 +191,26 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.19
-    estimatedShare: 0
+    load: 1.235
+    estimatedShare: 0.047
     ratios:
-      oligos: 0.46
+      oligos: 0.459
       fructose: 1.067
-      polyols: 0.123
-      lactose: 0.023
+      polyols: 0.441
+      lactose: 0.135
     perServing:
       fructan_g: 0.087
       gos_g: 0.005
       excessFructose_g: 0.16
-      lactose_g: 0.023
-      sorbitol_g: 0.025
-      mannitol_g: 0.017
-      total_g: 0.316
+      lactose_g: 0.135
+      sorbitol_g: 0.034
+      mannitol_g: 0.088
+      total_g: 0.509
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

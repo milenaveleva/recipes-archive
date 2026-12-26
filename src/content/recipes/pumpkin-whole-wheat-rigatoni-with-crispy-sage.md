@@ -48,7 +48,7 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: extra virgin olive oil
-    grams: 57
+    grams: 54
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -80,26 +80,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2269
-    protein_g: 18.6
-    fat_g: 20.8
-    satFat_g: 5
-    carbs_g: 77.6
+    energyKcal: 533
+    energyKj: 2230
+    protein_g: 18.5
+    fat_g: 20
+    satFat_g: 4.9
+    carbs_g: 75.1
     fiber_g: 10.7
-    sugar_g: 5.7
+    sugar_g: 5.6
     sodium_mg: 263
-    availableCarb_g: 66.9
+    availableCarb_g: 64.3
   glycemic:
     gi: 52
-    gl: 34
+    gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -111,8 +111,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.5
-    nr: 58.2
+    nrf: 51.3
+    nr: 58
     lim: 6.7
     penalties:
       satFat: 4.6
@@ -125,7 +125,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "butternut squash"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -134,8 +134,8 @@ nutrition:
     vitA: 79
     niacin: 58
     copper: 54
-    vitE: 39
     magnesium: 35
+    vitE: 33
     phosphorus: 32
     vitC: 30
     thiamin: 30
@@ -149,7 +149,7 @@ nutrition:
     potassium: 14
     vitK: 11
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -164,15 +164,15 @@ nutrition:
       oligos: 3.377
       fructose: 0.35
       polyols: 9.656
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 0.671
       gos_g: 0.06
       excessFructose_g: 0.053
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0
       mannitol_g: 1.931
-      total_g: 2.737
+      total_g: 2.85
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -184,6 +184,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

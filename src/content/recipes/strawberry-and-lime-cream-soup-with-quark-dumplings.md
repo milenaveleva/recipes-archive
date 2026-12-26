@@ -18,7 +18,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 500
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 1 lime, zest and juice
@@ -115,16 +115,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1197
+    energyKcal: 290
+    energyKj: 1212
     protein_g: 15.2
-    fat_g: 10
+    fat_g: 9.8
     satFat_g: 5.5
     carbs_g: 37
-    fiber_g: 3.7
-    sugar_g: 27.1
-    sodium_mg: 58
-    availableCarb_g: 33.3
+    fiber_g: 3.8
+    sugar_g: 27.9
+    sodium_mg: 57
+    availableCarb_g: 33.2
   glycemic:
     gi: 55
     gl: 18
@@ -145,25 +145,25 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
-    nr: 63
-    lim: 22.7
+    nrf: 48.3
+    nr: 70.7
+    lim: 22.4
     penalties:
-      satFat: 9.6
-      freeSugar: 12.3
+      satFat: 9.4
+      freeSugar: 12.1
       sodium: 0.9
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "quark"
         pct: 33
       - name: "honey"
-        pct: 23
+        pct: 24
       - name: "strawberries"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 86
+    vitC: 110
     manganese: 38
     niacin: 22
     selenium: 18
@@ -177,6 +177,7 @@ nutrition:
     phosphorus: 11
     pantothenicAcid: 10
     iron: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -187,21 +188,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.091
+    load: 8.175
     estimatedShare: 0
     ratios:
       oligos: 0.374
-      fructose: 11.091
+      fructose: 8.174
       polyols: 0
-      lactose: 2.853
+      lactose: 3.375
     perServing:
       fructan_g: 0.084
       gos_g: 0.026
-      excessFructose_g: 1.664
-      lactose_g: 2.853
+      excessFructose_g: 1.226
+      lactose_g: 3.375
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.627
+      total_g: 4.711
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -209,7 +210,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

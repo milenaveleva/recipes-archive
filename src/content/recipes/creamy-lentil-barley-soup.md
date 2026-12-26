@@ -128,15 +128,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1734
+    energyKcal: 407
+    energyKj: 1705
     protein_g: 22.1
     fat_g: 2.8
     satFat_g: 0.6
     carbs_g: 79.9
     fiber_g: 13
     sugar_g: 8.8
-    sodium_mg: 1382
+    sodium_mg: 1385
     availableCarb_g: 66.9
   glycemic:
     gi: 20
@@ -159,44 +159,44 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 48.7
-    nr: 64.7
-    lim: 15.9
+    nrf: 50.4
+    nr: 66.7
+    lim: 16.2
     penalties:
       satFat: 0.7
-      freeSugar: 0.7
-      sodium: 14.5
+      freeSugar: 0.8
+      sodium: 14.8
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 62
+        pct: 61
       - name: "hulled barley"
         pct: 18
-      - name: "carrots"
+      - name: "vegetable broth"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 118
-    copper: 95
+    copper: 100
     manganese: 93
     vitA: 61
+    thiamin: 43
     niacin: 42
-    thiamin: 41
-    iron: 38
-    zinc: 31
+    iron: 39
+    zinc: 32
     vitC: 30
-    vitB6: 27
-    phosphorus: 24
-    folate: 23
+    vitB6: 28
+    folate: 26
+    phosphorus: 25
     riboflavin: 20
+    potassium: 19
     magnesium: 18
-    potassium: 18
     selenium: 17
-    pantothenicAcid: 13
+    pantothenicAcid: 15
   processing:
-    minimallyProcessedPct: 94.6
-    ultraProcessedPct: 5.4
+    minimallyProcessedPct: 94.2
+    ultraProcessedPct: 5.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,26 +206,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.095
+    load: 20.102
     estimatedShare: 0.446
     ratios:
-      oligos: 20.095
+      oligos: 20.102
       fructose: 0.233
-      polyols: 0.61
+      polyols: 3.163
       lactose: 0
     perServing:
-      fructan_g: 3.599
+      fructan_g: 3.601
       gos_g: 0.985
       excessFructose_g: 0.035
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.122
-      total_g: 4.742
+      sorbitol_g: 0.066
+      mannitol_g: 0.633
+      total_g: 5.319
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

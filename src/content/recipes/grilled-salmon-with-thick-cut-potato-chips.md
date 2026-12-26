@@ -62,11 +62,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2360
-    protein_g: 37.9
-    fat_g: 33.1
-    satFat_g: 6.6
+    energyKcal: 505
+    energyKj: 2113
+    protein_g: 36.2
+    fat_g: 28.5
+    satFat_g: 5.6
     carbs_g: 27.6
     fiber_g: 3.4
     sugar_g: 1.7
@@ -81,37 +81,37 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 36.8
-    nr: 43.7
-    lim: 6.9
+    nrf: 41.5
+    nr: 48.2
+    lim: 6.7
     penalties:
-      satFat: 5.9
-      freeSugar: 0.1
-      sodium: 0.8
+      satFat: 5.6
+      freeSugar: 0.2
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "skin-on salmon fillets"
-        pct: 63
+        pct: 59
       - name: "waxy potatoes"
-        pct: 20
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 172
-    niacin: 142
+    niacin: 140
     vitB6: 84
     vitD: 75
     selenium: 75
@@ -163,7 +163,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

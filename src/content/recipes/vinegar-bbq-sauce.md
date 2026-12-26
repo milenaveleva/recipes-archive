@@ -74,8 +74,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 23
-    energyKj: 98
+    energyKcal: 15
+    energyKj: 63
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
@@ -98,30 +98,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 2
     band: poor
-    nrf: -2.5
-    nr: 23.6
-    lim: 26.1
+    nrf: -2.9
+    nr: 38.3
+    lim: 41.2
     penalties:
-      satFat: 0.3
-      freeSugar: 23.4
-      sodium: 2.5
+      satFat: 0.4
+      freeSugar: 37
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 46
+        pct: 72
       - name: "apple cider vinegar"
-        pct: 44
+        pct: 12
+      - name: "ketchup"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 95.7
+    minimallyProcessedPct: 94.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -130,12 +132,12 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.699
-    estimatedShare: 0.01
+    load: 0.7
+    estimatedShare: 0.012
     ratios:
-      oligos: 0.016
+      oligos: 0.017
       fructose: 0.694
-      polyols: 0.005
+      polyols: 0.006
       lactose: 0
     perServing:
       fructan_g: 0.003
@@ -144,7 +146,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.108
+      total_g: 0.109
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

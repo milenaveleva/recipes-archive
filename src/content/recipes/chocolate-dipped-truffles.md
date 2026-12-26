@@ -46,8 +46,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 136
-    energyKj: 567
+    energyKcal: 131
+    energyKj: 550
     protein_g: 1.9
     fat_g: 10
     satFat_g: 5.1
@@ -76,19 +76,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8
-    nr: 34.2
-    lim: 26.2
+    nrf: 8.2
+    nr: 35.3
+    lim: 27.1
     penalties:
-      satFat: 18.9
-      freeSugar: 7.2
+      satFat: 19.5
+      freeSugar: 7.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "dark chocolate (60–65 % cacao)"
         pct: 89
       - name: "plant-based cooking cream"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -97,8 +97,8 @@ nutrition:
     iron: 14
     magnesium: 12
   processing:
-    minimallyProcessedPct: 0.3
-    ultraProcessedPct: 99.7
+    minimallyProcessedPct: 0.4
+    ultraProcessedPct: 99.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

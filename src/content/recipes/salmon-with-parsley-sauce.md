@@ -60,7 +60,7 @@ ingredients:
     quantity: 1
     item: grated zest of lemon
     grams: 6
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice (1 lemon)
@@ -98,7 +98,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
@@ -137,13 +137,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 552
-    energyKj: 2308
-    protein_g: 31.9
-    fat_g: 42.8
-    satFat_g: 7.3
-    carbs_g: 9.6
-    fiber_g: 1.8
+    energyKcal: 492
+    energyKj: 2060
+    protein_g: 30.4
+    fat_g: 37.3
+    satFat_g: 6.2
+    carbs_g: 9.8
+    fiber_g: 2
     sugar_g: 5.1
     sodium_mg: 104
     availableCarb_g: 7.8
@@ -156,49 +156,49 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
     score: 6
     band: moderate
-    nrf: 37.9
-    nr: 47.1
+    nrf: 43.4
+    nr: 52.4
     lim: 9.1
     penalties:
-      satFat: 6.6
-      freeSugar: 1.7
-      sodium: 0.8
+      satFat: 6.3
+      freeSugar: 1.9
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 57
+        pct: 53
       - name: "extra virgin olive oil"
         pct: 24
       - name: "rapeseed oil"
-        pct: 12
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 362
+    vitK: 361
     vitB12: 172
-    niacin: 117
+    niacin: 116
     selenium: 67
     vitD: 66
-    vitE: 63
+    vitE: 61
+    vitC: 57
     vitB6: 57
-    vitC: 55
     pantothenicAcid: 41
     phosphorus: 31
     thiamin: 28
+    choline: 23
     riboflavin: 22
-    choline: 22
     folate: 21
     vitA: 20
     potassium: 16
@@ -215,21 +215,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.189
+    load: 3.195
     estimatedShare: 0.002
     ratios:
-      oligos: 3.189
-      fructose: 1.947
+      oligos: 3.195
+      fructose: 1.966
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.625
+      fructan_g: 0.626
       gos_g: 0.013
-      excessFructose_g: 0.292
+      excessFructose_g: 0.295
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.93
+      total_g: 0.934
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

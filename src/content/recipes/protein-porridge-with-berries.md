@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -54,7 +54,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 50
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 50 g raspberries
@@ -108,19 +108,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1498
-    protein_g: 21.1
-    fat_g: 8.5
+    energyKcal: 352
+    energyKj: 1473
+    protein_g: 20.9
+    fat_g: 8.3
     satFat_g: 1.1
-    carbs_g: 53.3
+    carbs_g: 52.6
     fiber_g: 8.3
     sugar_g: 9.5
     sodium_mg: 183
-    availableCarb_g: 45
+    availableCarb_g: 44.2
   glycemic:
     gi: 58
-    gl: 26
+    gl: 25
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -138,17 +138,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.5
-    nr: 51.3
+    nrf: 48.1
+    nr: 51.9
     lim: 3.8
     penalties:
-      satFat: 1.5
+      satFat: 1.6
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 53
+        pct: 52
       - name: "whey protein powder"
         pct: 16
       - name: "oat milk"
@@ -156,15 +156,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    iron: 37
-    vitC: 27
-    niacin: 25
-    manganese: 25
-    magnesium: 24
-    copper: 17
+    manganese: 83
+    iron: 35
+    copper: 35
+    vitC: 32
+    niacin: 29
+    thiamin: 22
+    magnesium: 22
+    phosphorus: 17
+    pantothenicAcid: 16
+    zinc: 14
+    vitB6: 13
   processing:
-    minimallyProcessedPct: 71.8
-    ultraProcessedPct: 15.5
+    minimallyProcessedPct: 70.7
+    ultraProcessedPct: 16.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,21 +179,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.159
-    estimatedShare: 0.383
+    load: 2.232
+    estimatedShare: 0.371
     ratios:
-      oligos: 2.159
-      fructose: 1.784
+      oligos: 2.232
+      fructose: 1.2
       polyols: 0.125
       lactose: 0
     perServing:
-      fructan_g: 0.241
-      gos_g: 0.406
-      excessFructose_g: 0.268
+      fructan_g: 0.267
+      gos_g: 0.403
+      excessFructose_g: 0.18
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0.025
-      total_g: 0.941
+      total_g: 0.876
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -203,7 +208,9 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

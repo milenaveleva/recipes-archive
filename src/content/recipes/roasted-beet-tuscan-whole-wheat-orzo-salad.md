@@ -48,7 +48,7 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
+    grams: 33.8
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -100,26 +100,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 570
-    energyKj: 2383
+    energyKcal: 558
+    energyKj: 2334
     protein_g: 20.6
-    fat_g: 25.2
-    satFat_g: 7.5
-    carbs_g: 71.6
+    fat_g: 24.6
+    satFat_g: 7.4
+    carbs_g: 69
     fiber_g: 10.8
-    sugar_g: 10.8
+    sugar_g: 10.7
     sodium_mg: 778
-    availableCarb_g: 60.8
+    availableCarb_g: 58.2
   glycemic:
     gi: 51
-    gl: 31
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -131,13 +131,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.1
-    nr: 35.6
-    lim: 12.5
+    nrf: 23.5
+    nr: 36.2
+    lim: 12.7
     penalties:
       satFat: 6.6
       freeSugar: 0
-      sodium: 5.9
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "whole-wheat orzo pasta"
@@ -145,7 +145,7 @@ nutrition:
       - name: "feta cheese"
         pct: 18
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -159,16 +159,16 @@ nutrition:
     phosphorus: 36
     magnesium: 34
     vitB6: 31
-    vitK: 28
     thiamin: 28
+    vitK: 27
     vitB12: 26
     pantothenicAcid: 25
-    vitE: 22
     iron: 22
+    vitE: 21
     calcium: 17
     potassium: 12
   processing:
-    minimallyProcessedPct: 82.2
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -204,6 +204,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

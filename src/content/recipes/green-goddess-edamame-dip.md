@@ -127,23 +127,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 123
-    energyKj: 516
-    protein_g: 10.4
-    fat_g: 4
+    energyKcal: 114
+    energyKj: 479
+    protein_g: 9.7
+    fat_g: 3.8
     satFat_g: 1.1
-    carbs_g: 13.3
-    fiber_g: 4.9
-    sugar_g: 4.8
+    carbs_g: 12.6
+    fiber_g: 4.6
+    sugar_g: 4.5
     sodium_mg: 176
-    availableCarb_g: 8.4
+    availableCarb_g: 7.9
   glycemic:
     gi: 42
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: -3
@@ -151,28 +151,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
     score: 8
     band: high
-    nrf: 89.7
-    nr: 100.6
-    lim: 10.9
+    nrf: 94.9
+    nr: 106.5
+    lim: 11.6
     penalties:
-      satFat: 4.4
+      satFat: 4.6
       freeSugar: 0.3
-      sodium: 6.2
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "edamame"
-        pct: 39
+        pct: 38
       - name: "Greek yogurt"
-        pct: 24
+        pct: 25
       - name: "green peas"
-        pct: 22
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,7 +182,7 @@ nutrition:
     copper: 25
     manganese: 23
     riboflavin: 19
-    niacin: 19
+    niacin: 18
     thiamin: 13
     iron: 13
     magnesium: 12
@@ -190,7 +190,7 @@ nutrition:
     zinc: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 92.5
+    minimallyProcessedPct: 91.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -205,20 +205,19 @@ nutrition:
       oligos: 3.284
       fructose: 1.395
       polyols: 0.006
-      lactose: 0.782
+      lactose: 1.2
     perServing:
       fructan_g: 0.542
       gos_g: 0.162
       excessFructose_g: 0.209
-      lactose_g: 0.782
+      lactose_g: 1.2
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.696
+      total_g: 2.114
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

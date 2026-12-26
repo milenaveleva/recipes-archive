@@ -62,8 +62,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 223
-    energyKj: 934
+    energyKcal: 231
+    energyKj: 967
     protein_g: 2.3
     fat_g: 18
     satFat_g: 1.5
@@ -94,16 +94,16 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.6
-    nr: 15.4
-    lim: 14.8
+    nr: 14.9
+    lim: 14.3
     penalties:
-      satFat: 3.5
-      freeSugar: 11.2
-      sodium: 0.2
+      satFat: 3.4
+      freeSugar: 10.8
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "pecan halves"
-        pct: 77
+        pct: 78
       - name: "light corn syrup"
         pct: 14
       - name: "sugar"

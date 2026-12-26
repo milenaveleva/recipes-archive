@@ -37,7 +37,7 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 11.3
+    grams: 10.1
     milliliters: 11.0901
     fdcId: 92008112
     matchConfidence: high
@@ -96,11 +96,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1108
-    protein_g: 13.5
-    fat_g: 20.8
-    satFat_g: 5.3
+    energyKcal: 262
+    energyKj: 1096
+    protein_g: 13.2
+    fat_g: 20.5
+    satFat_g: 5.2
     carbs_g: 6.6
     fiber_g: 1
     sugar_g: 2.5
@@ -115,33 +115,33 @@ nutrition:
     measuredGiPct: 8
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.7
-    nr: 44.3
-    lim: 13.6
+    nrf: 28.8
+    nr: 42.5
+    lim: 13.7
     penalties:
       satFat: 9.9
       freeSugar: 0
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 43
       - name: "eggs"
-        pct: 27
+        pct: 26
       - name: "parmesan"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -153,9 +153,9 @@ nutrition:
     niacin: 36
     choline: 25
     phosphorus: 25
-    vitE: 23
     vitB12: 22
     zinc: 20
+    vitE: 18
     calcium: 16
     vitA: 13
     vitB6: 12
@@ -164,7 +164,7 @@ nutrition:
     iron: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 81.5
+    minimallyProcessedPct: 82.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -173,12 +173,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.397
-    estimatedShare: 0.052
+    load: 8.966
+    estimatedShare: 0.049
     ratios:
       oligos: 2.119
       fructose: 0
-      polyols: 8.397
+      polyols: 8.966
       lactose: 0.014
     perServing:
       fructan_g: 0.399
@@ -186,18 +186,16 @@ nutrition:
       excessFructose_g: 0
       lactose_g: 0.014
       sorbitol_g: 0.092
-      mannitol_g: 1.679
-      total_g: 2.209
+      mannitol_g: 1.793
+      total_g: 2.323
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

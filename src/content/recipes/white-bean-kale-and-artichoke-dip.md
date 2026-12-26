@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 340 g kale, stems and leaves chopped
@@ -92,9 +92,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: lemon zest
-    grams: 4.4
+    grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 90 ml lemon juice
@@ -115,23 +115,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1617
-    protein_g: 18
+    energyKcal: 393
+    energyKj: 1644
+    protein_g: 17.9
     fat_g: 20.1
     satFat_g: 2.9
-    carbs_g: 42.7
+    carbs_g: 41.4
     fiber_g: 12.4
-    sugar_g: 4.9
+    sugar_g: 4.4
     sodium_mg: 95
-    availableCarb_g: 30.2
+    availableCarb_g: 29
   glycemic:
     gi: 27
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -7
@@ -146,19 +146,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.5
-    nr: 74.6
-    lim: 5.1
+    nrf: 68
+    nr: 73
+    lim: 5
     penalties:
-      satFat: 3.8
+      satFat: 3.7
       freeSugar: 0.2
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 40
+        pct: 41
       - name: "white beans"
-        pct: 26
+        pct: 24
       - name: "marinated artichoke hearts"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -167,8 +167,8 @@ nutrition:
     vitK: 231
     copper: 98
     manganese: 77
-    vitC: 62
-    thiamin: 52
+    vitC: 61
+    thiamin: 51
     magnesium: 44
     folate: 31
     niacin: 30
@@ -184,7 +184,7 @@ nutrition:
     vitE: 16
     pantothenicAcid: 16
   processing:
-    minimallyProcessedPct: 79.1
+    minimallyProcessedPct: 78.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -193,21 +193,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 69.221
-    estimatedShare: 0.74
+    load: 68.961
+    estimatedShare: 0.739
     ratios:
-      oligos: 69.221
-      fructose: 0.188
-      polyols: 0.289
+      oligos: 68.961
+      fructose: 0.179
+      polyols: 0.281
       lactose: 0
     perServing:
-      fructan_g: 10.617
+      fructan_g: 10.565
       gos_g: 3.714
-      excessFructose_g: 0.028
+      excessFructose_g: 0.027
       lactose_g: 0
-      sorbitol_g: 0.058
+      sorbitol_g: 0.056
       mannitol_g: 0
-      total_g: 14.416
+      total_g: 14.362
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -216,7 +216,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

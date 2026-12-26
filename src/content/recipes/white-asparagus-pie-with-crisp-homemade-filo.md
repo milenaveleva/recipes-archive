@@ -112,7 +112,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -126,18 +126,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1112
-    energyKj: 4654
-    protein_g: 39.5
-    fat_g: 62.1
+    energyKcal: 1087
+    energyKj: 4547
+    protein_g: 39.2
+    fat_g: 62.2
     satFat_g: 13.3
-    carbs_g: 100
-    fiber_g: 16.5
-    sugar_g: 6.6
-    sodium_mg: 302
-    availableCarb_g: 83.4
+    carbs_g: 100.8
+    fiber_g: 16.4
+    sugar_g: 7
+    sodium_mg: 301
+    availableCarb_g: 84.3
   glycemic:
-    gi: 71
+    gi: 70
     gl: 58
     giBand: high
     glBand: high
@@ -156,19 +156,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.9
-    nr: 39
-    lim: 7.1
+    nrf: 33.1
+    nr: 40.4
+    lim: 7.3
     penalties:
-      satFat: 6
+      satFat: 6.1
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "Gruyère cheese"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,7 +177,7 @@ nutrition:
     manganese: 212
     copper: 105
     selenium: 100
-    vitE: 96
+    vitE: 98
     niacin: 89
     vitK: 67
     phosphorus: 67
@@ -190,14 +190,14 @@ nutrition:
     choline: 38
     vitB6: 34
     folate: 34
-    vitA: 29
+    vitA: 31
     calcium: 29
     vitB12: 28
     potassium: 22
-    vitC: 17
+    vitC: 19
   processing:
-    minimallyProcessedPct: 81
-    ultraProcessedPct: 8.5
+    minimallyProcessedPct: 80.6
+    ultraProcessedPct: 8.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -207,34 +207,34 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.873
-    estimatedShare: 0.521
+    load: 18.795
+    estimatedShare: 0.519
     ratios:
-      oligos: 18.873
+      oligos: 18.795
       fructose: 3.667
-      polyols: 0.562
+      polyols: 0.581
       lactose: 0
     perServing:
-      fructan_g: 3.707
+      fructan_g: 3.692
       gos_g: 0.784
       excessFructose_g: 0.55
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.112
-      total_g: 5.154
+      mannitol_g: 0.116
+      total_g: 5.142
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -23,7 +23,7 @@ ingredients:
     note: divided
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 455 g cod loin, cut into 2 pieces
@@ -72,15 +72,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 842
-    protein_g: 27.2
+    energyKcal: 195
+    energyKj: 816
+    protein_g: 25.9
     fat_g: 9.9
-    satFat_g: 1.4
+    satFat_g: 1.6
     carbs_g: 0.8
     fiber_g: 0.3
     sugar_g: 0.3
-    sodium_mg: 101
+    sodium_mg: 100
     availableCarb_g: 0.6
   glycemic:
     gi: 48
@@ -91,38 +91,38 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 7
     band: moderate
-    nrf: 50.6
-    nr: 56.3
-    lim: 5.7
+    nrf: 51
+    nr: 57.2
+    lim: 6.3
     penalties:
-      satFat: 3.5
+      satFat: 4
       freeSugar: 0
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "cod loin"
-        pct: 57
+        pct: 56
       - name: "garlic-infused olive oil"
-        pct: 40
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 48
-    niacin: 29
-    vitE: 15
-    potassium: 13
+    niacin: 27
+    vitE: 17
+    potassium: 12
     magnesium: 10
   processing:
     minimallyProcessedPct: 100
@@ -153,8 +153,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

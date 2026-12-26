@@ -66,7 +66,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 90
-    energyKj: 377
+    energyKj: 375
     protein_g: 6
     fat_g: 6.7
     satFat_g: 4.1
@@ -96,13 +96,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 3.3
-    nr: 38.3
-    lim: 34.9
+    nrf: 3.4
+    nr: 38.5
+    lim: 35.1
     penalties:
-      satFat: 22.9
+      satFat: 23.1
       freeSugar: 0.2
-      sodium: 11.8
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "blue cheese"
@@ -110,7 +110,7 @@ nutrition:
       - name: "Greek yogurt"
         pct: 20
       - name: "plant-based sour cream"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -118,38 +118,37 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 21.4
-    ultraProcessedPct: 5.8
+    ultraProcessedPct: 5.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.499
-    estimatedShare: 0
+    load: 0.754
+    estimatedShare: 0.972
     ratios:
       oligos: 0.102
       fructose: 0.027
       polyols: 0
-      lactose: 0.499
+      lactose: 0.754
     perServing:
       fructan_g: 0.003
       gos_g: 0.027
       excessFructose_g: 0.004
-      lactose_g: 0.499
+      lactose_g: 0.754
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.533
+      total_g: 0.788
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -57,7 +57,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 79
-    energyKj: 330
+    energyKj: 332
     protein_g: 1.5
     fat_g: 1.9
     satFat_g: 0.5
@@ -86,11 +86,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 7.1
-    nr: 21.7
-    lim: 14.6
+    nrf: 7
+    nr: 21.5
+    lim: 14.5
     penalties:
-      satFat: 3.5
+      satFat: 3.4
       freeSugar: 8.7
       sodium: 2.4
     coverage: 1
@@ -100,14 +100,14 @@ nutrition:
       - name: "sugar"
         pct: 17
       - name: "cocoa powder"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 16
     manganese: 12
   processing:
-    minimallyProcessedPct: 30.9
+    minimallyProcessedPct: 31.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -143,6 +143,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -106,25 +106,25 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 468
-    energyKj: 1958
-    protein_g: 24.6
+    energyKj: 1957
+    protein_g: 24.5
     fat_g: 18.4
     satFat_g: 3.9
-    carbs_g: 55.8
+    carbs_g: 53.7
     fiber_g: 5.4
     sugar_g: 3.4
     sodium_mg: 1254
-    availableCarb_g: 50.4
+    availableCarb_g: 48.3
   glycemic:
     gi: 54
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -136,8 +136,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.1
-    nr: 45.1
+    nrf: 28.5
+    nr: 44.6
     lim: 16
     penalties:
       satFat: 4.2
@@ -146,37 +146,37 @@ nutrition:
     coverage: 1
     energySources:
       - name: "soba noodles"
-        pct: 43
+        pct: 44
       - name: "eggs"
-        pct: 31
+        pct: 30
       - name: "rapeseed oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 59
-    niacin: 57
-    riboflavin: 51
+    niacin: 56
+    riboflavin: 55
     pantothenicAcid: 51
     manganese: 49
     choline: 48
+    vitB6: 37
     copper: 36
+    thiamin: 35
     vitA: 34
     phosphorus: 34
     vitB12: 32
-    thiamin: 31
     folate: 28
     zinc: 27
     vitC: 26
-    vitB6: 26
     iron: 23
     magnesium: 21
-    vitE: 18
+    vitE: 15
     potassium: 13
     vitD: 10
   processing:
-    minimallyProcessedPct: 53.8
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 53.1
+    ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,22 +190,21 @@ nutrition:
     estimatedShare: 0.401
     ratios:
       oligos: 5.248
-      fructose: 0.242
+      fructose: 0.209
       polyols: 0.552
       lactose: 0
     perServing:
       fructan_g: 1.057
       gos_g: 0.036
-      excessFructose_g: 0.036
+      excessFructose_g: 0.031
       lactose_g: 0
       sorbitol_g: 0.068
       mannitol_g: 0.11
-      total_g: 1.308
+      total_g: 1.303
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

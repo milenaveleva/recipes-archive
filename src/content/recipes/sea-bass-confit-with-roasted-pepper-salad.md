@@ -61,7 +61,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey (about a quarter stays on the fish)
@@ -152,16 +152,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2573
-    protein_g: 32.5
-    fat_g: 41.6
-    satFat_g: 6.1
-    carbs_g: 34.6
-    fiber_g: 10.6
-    sugar_g: 16.5
-    sodium_mg: 813
-    availableCarb_g: 22.5
+    energyKcal: 548
+    energyKj: 2294
+    protein_g: 31.3
+    fat_g: 34
+    satFat_g: 4.9
+    carbs_g: 35.3
+    fiber_g: 10.7
+    sugar_g: 16.9
+    sodium_mg: 814
+    availableCarb_g: 23
   glycemic:
     gi: 37
     gl: 8
@@ -171,60 +171,60 @@ nutrition:
     measuredGiPct: 10
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
     score: 9
     band: high
-    nrf: 122.7
-    nr: 134.3
-    lim: 11.6
+    nrf: 139.7
+    nr: 151.6
+    lim: 11.9
     penalties:
-      satFat: 5
-      freeSugar: 0.9
-      sodium: 5.7
+      satFat: 4.4
+      freeSugar: 1
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "black olives"
-        pct: 28
+        pct: 33
       - name: "sea bass fillets"
         pct: 24
-      - name: "red chilli"
+      - name: "extra virgin olive oil, for the confit"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 447
-    vitK: 119
-    vitE: 110
+    vitC: 457
+    vitK: 120
+    vitE: 106
     selenium: 101
-    vitB6: 91
-    niacin: 68
-    iron: 60
-    copper: 44
-    riboflavin: 43
+    vitB6: 93
+    niacin: 67
+    iron: 61
+    copper: 45
+    riboflavin: 44
     vitA: 42
     vitD: 38
     pantothenicAcid: 35
     phosphorus: 32
     folate: 31
+    manganese: 30
     thiamin: 29
-    manganese: 29
-    magnesium: 28
+    magnesium: 29
     potassium: 25
     choline: 19
     vitB12: 17
     zinc: 14
-    calcium: 10
+    calcium: 11
   processing:
-    minimallyProcessedPct: 60.9
+    minimallyProcessedPct: 67.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -233,21 +233,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.486
-    estimatedShare: 0.144
+    load: 6.503
+    estimatedShare: 0.116
     ratios:
       oligos: 4.272
-      fructose: 5.757
-      polyols: 0.728
+      fructose: 5.919
+      polyols: 0.583
       lactose: 0
     perServing:
       fructan_g: 0.838
       gos_g: 0.016
-      excessFructose_g: 0.864
+      excessFructose_g: 0.888
       lactose_g: 0
-      sorbitol_g: 0.146
+      sorbitol_g: 0.117
       mannitol_g: 0
-      total_g: 1.864
+      total_g: 1.859
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -260,6 +260,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

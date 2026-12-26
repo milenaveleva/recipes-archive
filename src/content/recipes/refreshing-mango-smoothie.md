@@ -64,8 +64,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 472
+    energyKcal: 112
+    energyKj: 468
     protein_g: 4.2
     fat_g: 1.1
     satFat_g: 0.5
@@ -94,21 +94,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 162.4
-    nr: 192.6
-    lim: 30.2
+    nrf: 163.7
+    nr: 194.1
+    lim: 30.4
     penalties:
       satFat: 2.4
-      freeSugar: 16.2
-      sodium: 11.6
+      freeSugar: 16.3
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "mango"
-        pct: 43
+        pct: 45
       - name: "coconut water"
-        pct: 40
+        pct: 35
       - name: "spinach"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -156,7 +156,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

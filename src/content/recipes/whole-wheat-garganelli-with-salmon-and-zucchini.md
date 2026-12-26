@@ -145,26 +145,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 722
-    energyKj: 3019
-    protein_g: 37
+    energyKcal: 706
+    energyKj: 2953
+    protein_g: 35.9
     fat_g: 37.9
     satFat_g: 8.2
-    carbs_g: 61.9
-    fiber_g: 8
-    sugar_g: 4
+    carbs_g: 59.2
+    fiber_g: 7.9
+    sugar_g: 3.7
     sodium_mg: 633
-    availableCarb_g: 54
+    availableCarb_g: 51.3
   glycemic:
     gi: 49
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -176,26 +176,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.5
-    nr: 35.1
-    lim: 9.6
+    nrf: 25.8
+    nr: 35.6
+    lim: 9.8
     penalties:
-      satFat: 5.7
+      satFat: 5.8
       freeSugar: 0.1
-      sodium: 3.8
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "whole-wheat garganelli or penne pasta"
         pct: 39
       - name: "salmon fillets"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 162
-    niacin: 123
+    niacin: 122
     manganese: 109
     vitB12: 108
     vitE: 50
@@ -216,7 +216,7 @@ nutrition:
     potassium: 13
     vitK: 12
   processing:
-    minimallyProcessedPct: 92.6
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -227,21 +227,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.768
+    load: 1.766
     estimatedShare: 0.432
     ratios:
-      oligos: 1.768
+      oligos: 1.766
       fructose: 1.446
       polyols: 0
-      lactose: 0.019
+      lactose: 0.113
     perServing:
-      fructan_g: 0.378
+      fructan_g: 0.377
       gos_g: 0.031
       excessFructose_g: 0.217
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.645
+      total_g: 0.738
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -253,6 +253,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

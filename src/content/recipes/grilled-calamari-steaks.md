@@ -62,9 +62,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 922
-    protein_g: 26.6
+    energyKcal: 206
+    energyKj: 861
+    protein_g: 25.3
     fat_g: 9.1
     satFat_g: 1.6
     carbs_g: 5.8
@@ -86,33 +86,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 7
     band: moderate
-    nrf: 54.1
-    nr: 59.1
-    lim: 5.1
+    nrf: 56.6
+    nr: 62
+    lim: 5.4
     penalties:
-      satFat: 3.6
+      satFat: 3.8
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "calamari steaks"
-        pct: 71
+        pct: 69
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 358
     selenium: 139
     vitB12: 87
-    niacin: 50
+    niacin: 49
     riboflavin: 43
     phosphorus: 30
     vitK: 29
@@ -151,8 +151,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

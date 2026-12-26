@@ -200,19 +200,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2235
-    protein_g: 16.6
-    fat_g: 22.9
+    energyKcal: 535
+    energyKj: 2238
+    protein_g: 16.3
+    fat_g: 22.8
     satFat_g: 3.8
-    carbs_g: 73.8
-    fiber_g: 13.2
-    sugar_g: 15
+    carbs_g: 73.3
+    fiber_g: 14.3
+    sugar_g: 14.9
     sodium_mg: 251
-    availableCarb_g: 60.6
+    availableCarb_g: 59
   glycemic:
     gi: 48
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -231,8 +231,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.5
-    nr: 43.4
+    nrf: 36.1
+    nr: 44
     lim: 7.9
     penalties:
       satFat: 3.6
@@ -241,11 +241,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 21
+        pct: 22
       - name: "avocado"
-        pct: 20
+        pct: 21
       - name: "frozen sweet corn"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -264,11 +264,11 @@ nutrition:
     potassium: 26
     iron: 25
     vitK: 24
+    selenium: 18
     vitE: 16
     calcium: 13
-    selenium: 11
   processing:
-    minimallyProcessedPct: 97.6
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

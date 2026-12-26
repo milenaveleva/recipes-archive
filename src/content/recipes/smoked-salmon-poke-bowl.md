@@ -134,19 +134,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1054
-    energyKj: 4409
-    protein_g: 63.2
-    fat_g: 55.7
-    satFat_g: 16.7
-    carbs_g: 81.2
-    fiber_g: 13
-    sugar_g: 8
+    energyKcal: 1033
+    energyKj: 4323
+    protein_g: 62.2
+    fat_g: 55.2
+    satFat_g: 16.6
+    carbs_g: 78.7
+    fiber_g: 13.5
+    sugar_g: 7.9
     sodium_mg: 2345
-    availableCarb_g: 68.2
+    availableCarb_g: 65.2
   glycemic:
-    gi: 74
-    gl: 50
+    gi: 75
+    gl: 47
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -158,25 +158,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 26.3
-    nr: 43.9
-    lim: 17.6
+    nrf: 26.8
+    nr: 44.7
+    lim: 17.9
     penalties:
-      satFat: 7.9
+      satFat: 8
       freeSugar: 0
-      sodium: 9.7
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "red rice"
-        pct: 27
+        pct: 25
       - name: "blue cheese"
-        pct: 16
+        pct: 17
       - name: "smoked salmon"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,8 +184,8 @@ nutrition:
   micronutrients:
     manganese: 202
     vitB12: 179
-    niacin: 158
     copper: 158
+    niacin: 157
     selenium: 121
     phosphorus: 93
     vitD: 92
@@ -205,7 +205,7 @@ nutrition:
     vitA: 28
     vitK: 24
   processing:
-    minimallyProcessedPct: 67.3
+    minimallyProcessedPct: 66.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

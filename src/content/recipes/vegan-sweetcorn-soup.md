@@ -138,15 +138,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 236
-    energyKj: 990
+    energyKcal: 250
+    energyKj: 1047
     protein_g: 5.7
     fat_g: 12.1
     satFat_g: 1.9
     carbs_g: 31.7
     fiber_g: 4.1
     sugar_g: 11.1
-    sodium_mg: 715
+    sodium_mg: 716
     availableCarb_g: 27.6
   glycemic:
     gi: 48
@@ -162,42 +162,42 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
     score: 5
     band: moderate
-    nrf: 26.4
-    nr: 44.1
-    lim: 17.7
+    nrf: 24.2
+    nr: 40.9
+    lim: 16.8
     penalties:
-      satFat: 4.1
+      satFat: 3.9
       freeSugar: 0.5
-      sodium: 13.1
+      sodium: 12.4
     coverage: 1
     energySources:
       - name: "sweet corn"
-        pct: 45
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 36
       - name: "onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 35
+    thiamin: 22
     niacin: 22
-    thiamin: 21
-    vitE: 19
-    pantothenicAcid: 18
-    manganese: 17
+    pantothenicAcid: 21
+    manganese: 18
     vitC: 16
+    vitE: 15
+    folate: 15
     copper: 15
     vitB6: 14
-    folate: 13
-    magnesium: 13
+    magnesium: 14
     riboflavin: 12
     phosphorus: 11
     potassium: 11

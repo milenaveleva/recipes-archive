@@ -38,7 +38,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 2 tbsp oyster sauce
@@ -80,19 +80,19 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 344
-    energyKj: 1440
-    protein_g: 20.6
-    fat_g: 17.8
-    satFat_g: 2.6
-    carbs_g: 29.9
+    energyKcal: 347
+    energyKj: 1453
+    protein_g: 20.5
+    fat_g: 17.7
+    satFat_g: 2.7
+    carbs_g: 28.8
     fiber_g: 4.5
     sugar_g: 2.6
     sodium_mg: 275
-    availableCarb_g: 25.4
+    availableCarb_g: 24.3
   glycemic:
     gi: 63
-    gl: 16
+    gl: 15
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -104,25 +104,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 58.6
-    nr: 65.8
-    lim: 7.2
+    nrf: 57.5
+    nr: 64.8
+    lim: 7.3
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 42
+        pct: 44
       - name: "brown rice"
-        pct: 32
+        pct: 29
       - name: "garlic-infused olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -133,19 +133,19 @@ nutrition:
     copper: 56
     selenium: 42
     niacin: 37
+    vitB6: 33
+    thiamin: 32
     vitC: 25
     magnesium: 25
     phosphorus: 25
-    thiamin: 24
     vitA: 23
     zinc: 22
     folate: 21
     iron: 19
-    vitB6: 14
-    riboflavin: 11
+    riboflavin: 18
     potassium: 11
   processing:
-    minimallyProcessedPct: 56.8
+    minimallyProcessedPct: 54.3
     ultraProcessedPct: 1.3
     band: minimally-processed
     containsUltraProcessed: true
@@ -175,6 +175,8 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

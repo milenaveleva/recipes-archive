@@ -74,7 +74,7 @@ nutrition:
   perServing:
     energyKcal: 144
     energyKj: 603
-    protein_g: 6.6
+    protein_g: 6.2
     fat_g: 11.8
     satFat_g: 5.9
     carbs_g: 3.4
@@ -91,7 +91,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: E
-    points: 27
+    points: 28
     category: general
     version: "2023"
     isCheese: true
@@ -104,8 +104,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -18.4
-    nr: 26.9
+    nrf: -18.9
+    nr: 26.5
     lim: 45.3
     penalties:
       satFat: 20.4
@@ -117,7 +117,7 @@ nutrition:
         pct: 70
       - name: "extra virgin olive oil"
         pct: 14
-      - name: "walnuts"
+      - name: "honey"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -129,7 +129,7 @@ nutrition:
     zinc: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 29.7
+    minimallyProcessedPct: 30.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

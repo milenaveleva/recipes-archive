@@ -90,14 +90,14 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 50
-    energyKj: 210
+    energyKcal: 54
+    energyKj: 227
     protein_g: 1
     fat_g: 0.3
     satFat_g: 0
     carbs_g: 12.4
     fiber_g: 1.1
-    sugar_g: 9.2
+    sugar_g: 9.3
     sodium_mg: 14
     availableCarb_g: 11.3
   glycemic:
@@ -121,21 +121,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.9
-    nr: 91.8
-    lim: 36.9
+    nrf: 50.9
+    nr: 85.2
+    lim: 34.2
     penalties:
       satFat: 0.3
-      freeSugar: 35.4
-      sodium: 1.2
+      freeSugar: 32.9
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 64
+        pct: 65
       - name: "cilantro leaves"
-        pct: 11
-      - name: "piece fresh ginger"
-        pct: 8
+        pct: 10
+      - name: "fresh lime juice"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -153,21 +153,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.757
+    load: 3.724
     estimatedShare: 0.001
     ratios:
       oligos: 2.057
-      fructose: 3.755
+      fructose: 3.722
       polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 0.4
       gos_g: 0.011
-      excessFructose_g: 0.563
+      excessFructose_g: 0.558
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.975
+      total_g: 0.97
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

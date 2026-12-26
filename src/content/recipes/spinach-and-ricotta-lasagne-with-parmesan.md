@@ -110,7 +110,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: plus a little for the dish
-    grams: 38
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
@@ -147,19 +147,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 814
-    energyKj: 3405
-    protein_g: 33.6
-    fat_g: 36
-    satFat_g: 11.7
-    carbs_g: 95.3
+    energyKcal: 808
+    energyKj: 3379
+    protein_g: 32.9
+    fat_g: 36.6
+    satFat_g: 11.8
+    carbs_g: 92.4
     fiber_g: 11.6
-    sugar_g: 11.2
+    sugar_g: 11.1
     sodium_mg: 656
-    availableCarb_g: 83.8
+    availableCarb_g: 80.8
   glycemic:
     gi: 54
-    gl: 44
+    gl: 42
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -171,27 +171,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 39.1
-    nr: 49.8
-    lim: 10.7
+    nrf: 38.7
+    nr: 49.5
+    lim: 10.8
     penalties:
-      satFat: 7.2
+      satFat: 7.3
       freeSugar: 0
       sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat lasagne sheets"
-        pct: 35
-      - name: "grated Parmesan"
-        pct: 13
+        pct: 34
       - name: "ricotta"
+        pct: 12
+      - name: "grated Parmesan"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -200,12 +200,12 @@ nutrition:
     manganese: 178
     selenium: 146
     copper: 74
-    niacin: 72
+    niacin: 71
     vitA: 62
-    vitE: 55
     phosphorus: 55
     riboflavin: 52
     magnesium: 52
+    vitE: 51
     folate: 50
     calcium: 45
     zinc: 44
@@ -218,8 +218,8 @@ nutrition:
     potassium: 21
     choline: 12
   processing:
-    minimallyProcessedPct: 65.3
-    ultraProcessedPct: 11.5
+    minimallyProcessedPct: 65.4
+    ultraProcessedPct: 11.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -235,15 +235,15 @@ nutrition:
       oligos: 9.852
       fructose: 0.61
       polyols: 0
-      lactose: 2.719
+      lactose: 2.906
     perServing:
       fructan_g: 1.961
       gos_g: 0.224
       excessFructose_g: 0.092
-      lactose_g: 2.719
+      lactose_g: 2.906
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.995
+      total_g: 5.183
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

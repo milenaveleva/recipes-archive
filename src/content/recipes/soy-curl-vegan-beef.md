@@ -147,16 +147,16 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1258
-    protein_g: 24.5
+    energyKcal: 303
+    energyKj: 1266
+    protein_g: 24.3
     fat_g: 5.9
     satFat_g: 0.7
-    carbs_g: 42.7
-    fiber_g: 7.4
-    sugar_g: 15.9
+    carbs_g: 41.6
+    fiber_g: 7.2
+    sugar_g: 15.8
     sodium_mg: 1038
-    availableCarb_g: 35.3
+    availableCarb_g: 34.4
   glycemic:
     gi: 52
     gl: 18
@@ -178,33 +178,33 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.4
-    nr: 80.3
-    lim: 24.9
+    nrf: 53.9
+    nr: 78.6
+    lim: 24.7
     penalties:
       satFat: 1.2
       freeSugar: 8.6
-      sodium: 15
+      sodium: 14.9
     coverage: 1
     energySources:
       - name: "soy curls"
-        pct: 34
+        pct: 35
       - name: "whole-wheat noodles"
-        pct: 27
+        pct: 25
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 81
     niacin: 27
-    vitE: 26
+    vitE: 23
     iron: 23
     magnesium: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 33
-    ultraProcessedPct: 35.6
+    minimallyProcessedPct: 34.1
+    ultraProcessedPct: 35.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -217,21 +217,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.246
+    load: 7.236
     estimatedShare: 0.237
     ratios:
       oligos: 6.71
-      fructose: 5.878
+      fructose: 5.868
       polyols: 1.368
       lactose: 0
     perServing:
       fructan_g: 1.116
       gos_g: 0.558
-      excessFructose_g: 0.882
+      excessFructose_g: 0.88
       lactose_g: 0
       sorbitol_g: 0.274
       mannitol_g: 0
-      total_g: 2.83
+      total_g: 2.828
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -89,7 +89,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch ground black pepper
@@ -103,19 +103,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1891
-    protein_g: 14.8
+    energyKcal: 448
+    energyKj: 1873
+    protein_g: 14.6
     fat_g: 13.1
     satFat_g: 4.6
-    carbs_g: 73.8
+    carbs_g: 71.6
     fiber_g: 7.4
-    sugar_g: 9.1
+    sugar_g: 8.9
     sodium_mg: 596
-    availableCarb_g: 66.4
+    availableCarb_g: 64.2
   glycemic:
     gi: 64
-    gl: 41
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -134,28 +134,28 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.6
-    nr: 72.5
-    lim: 10.8
+    nrf: 62.1
+    nr: 73.1
+    lim: 11
     penalties:
-      satFat: 5
+      satFat: 5.2
       freeSugar: 0
-      sodium: 5.7
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "gnocchi"
-        pct: 49
+        pct: 47
       - name: "butternut squash"
-        pct: 20
+        pct: 21
       - name: "mozzarella cheese"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 121
     vitC: 45
-    niacin: 31
     vitE: 30
+    niacin: 30
     manganese: 27
     vitB6: 26
     magnesium: 24
@@ -170,8 +170,8 @@ nutrition:
     riboflavin: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 29.6
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 31.2
+    ultraProcessedPct: 6.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -188,15 +188,15 @@ nutrition:
       oligos: 14.388
       fructose: 0.134
       polyols: 12.875
-      lactose: 0.064
+      lactose: 0.121
     perServing:
       fructan_g: 2.747
       gos_g: 0.164
       excessFructose_g: 0.02
-      lactose_g: 0.064
+      lactose_g: 0.121
       sorbitol_g: 0
       mannitol_g: 2.575
-      total_g: 5.57
+      total_g: 5.626
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -204,7 +204,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

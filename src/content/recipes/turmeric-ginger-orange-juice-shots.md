@@ -53,8 +53,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 353
+    energyKcal: 85
+    energyKj: 357
     protein_g: 2.2
     fat_g: 0.5
     satFat_g: 0.1
@@ -84,14 +84,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.9
-    nr: 93
-    lim: 20.1
+    nrf: 71.1
+    nr: 90.9
+    lim: 19.8
     penalties:
       satFat: 0.7
-      freeSugar: 19
+      freeSugar: 18.8
       sodium: 0.4
-    coverage: 1
+    coverage: 0.46
     energySources:
       - name: "oranges"
         pct: 46
@@ -121,17 +121,17 @@ nutrition:
     estimatedShare: 0.001
     ratios:
       oligos: 12.069
-      fructose: 2.721
+      fructose: 2.457
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.365
       gos_g: 0.049
-      excessFructose_g: 0.408
+      excessFructose_g: 0.369
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.822
+      total_g: 2.782
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

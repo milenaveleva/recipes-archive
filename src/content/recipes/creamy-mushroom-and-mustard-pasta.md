@@ -23,7 +23,7 @@ ingredients:
     unit: package
     item: white button mushrooms
     grams: 250
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: fried
   - raw: 1 carton plant-based cooking cream
@@ -59,7 +59,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: parsley leaves, for serving
@@ -79,26 +79,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1894
-    protein_g: 10
+    energyKcal: 446
+    energyKj: 1868
+    protein_g: 9.7
     fat_g: 17.9
-    satFat_g: 2.2
-    carbs_g: 66.4
-    fiber_g: 10.3
-    sugar_g: 2.3
-    sodium_mg: 64
-    availableCarb_g: 56
+    satFat_g: 2.3
+    carbs_g: 67
+    fiber_g: 9.6
+    sugar_g: 3.5
+    sodium_mg: 65
+    availableCarb_g: 56.4
   glycemic:
     gi: 70
     gl: 40
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -110,40 +110,41 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.5
-    nr: 29.6
-    lim: 3.1
+    nrf: 27.8
+    nr: 31
+    lim: 3.3
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "gluten-free pasta"
-        pct: 63
+        pct: 62
       - name: "plant-based cooking cream"
         pct: 21
       - name: "olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 51
-    selenium: 37
-    niacin: 32
-    vitE: 29
+    copper: 48
+    niacin: 34
+    vitE: 28
+    magnesium: 28
     pantothenicAcid: 26
-    riboflavin: 25
     vitK: 24
-    magnesium: 24
+    riboflavin: 24
+    phosphorus: 24
+    selenium: 24
     manganese: 24
-    phosphorus: 22
+    thiamin: 18
     zinc: 18
-    thiamin: 15
-    vitB6: 13
+    vitB6: 14
+    potassium: 12
   processing:
-    minimallyProcessedPct: 78.5
-    ultraProcessedPct: 21
+    minimallyProcessedPct: 78
+    ultraProcessedPct: 21.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -153,28 +154,31 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.063
-    estimatedShare: 0.052
+    load: 4.122
+    estimatedShare: 0
     ratios:
       oligos: 1.187
       fructose: 0
-      polyols: 4.063
+      polyols: 4.122
       lactose: 0
     perServing:
       fructan_g: 0.019
       gos_g: 0.337
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.045
-      mannitol_g: 0.813
-      total_g: 1.213
+      sorbitol_g: 0.053
+      mannitol_g: 0.824
+      total_g: 1.233
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -116,23 +116,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1950
-    protein_g: 29.8
+    energyKcal: 465
+    energyKj: 1947
+    protein_g: 29.7
     fat_g: 23.2
     satFat_g: 5
-    carbs_g: 42.2
+    carbs_g: 41.5
     fiber_g: 14.2
-    sugar_g: 11.7
+    sugar_g: 11.5
     sodium_mg: 120
-    availableCarb_g: 28
+    availableCarb_g: 27.3
   glycemic:
     gi: 34
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -1
@@ -147,7 +147,7 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.1
+    nrf: 67.2
     nr: 74
     lim: 6.8
     penalties:
@@ -161,7 +161,7 @@ nutrition:
       - name: "chia seeds"
         pct: 24
       - name: "chickpeas"
-        pct: 24
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -200,24 +200,22 @@ nutrition:
     ratios:
       oligos: 8.834
       fructose: 1.282
-      polyols: 0.275
-      lactose: 3.13
+      polyols: 0.054
+      lactose: 4.8
     perServing:
       fructan_g: 1.203
       gos_g: 1.173
       excessFructose_g: 0.192
-      lactose_g: 3.13
+      lactose_g: 4.8
       sorbitol_g: 0.011
-      mannitol_g: 0.055
-      total_g: 5.764
+      mannitol_g: 0.004
+      total_g: 7.383
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

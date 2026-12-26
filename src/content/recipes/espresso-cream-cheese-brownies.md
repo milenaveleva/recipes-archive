@@ -142,7 +142,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 161
-    energyKj: 674
+    energyKj: 673
     protein_g: 2.2
     fat_g: 9.3
     satFat_g: 3.9
@@ -171,9 +171,9 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.4
+    nrf: -8.5
     nr: 19.6
-    lim: 28
+    lim: 28.1
     penalties:
       satFat: 12.1
       freeSugar: 14.8
@@ -181,7 +181,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 29
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 19
       - name: "lactose-free cream cheese"

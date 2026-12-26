@@ -123,8 +123,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 362
-    energyKj: 1514
+    energyKcal: 378
+    energyKj: 1580
     protein_g: 21.1
     fat_g: 25.4
     satFat_g: 2.7
@@ -139,7 +139,7 @@ nutrition:
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 72
   nutriScore:
     grade: C
     points: 5
@@ -147,26 +147,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 32.1
-    nr: 51.9
-    lim: 19.8
+    nrf: 29.7
+    nr: 48.6
+    lim: 18.9
     penalties:
-      satFat: 3.8
-      freeSugar: 5
-      sodium: 11
+      satFat: 3.6
+      freeSugar: 4.7
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 40
+        pct: 41
       - name: "rapeseed oil"
-        pct: 34
+        pct: 32
       - name: "honey"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,13 +182,13 @@ nutrition:
     vitK: 21
     iron: 20
     zinc: 20
-    vitE: 18
     thiamin: 18
+    vitE: 14
     riboflavin: 14
     vitB6: 13
     folate: 13
   processing:
-    minimallyProcessedPct: 56.3
+    minimallyProcessedPct: 55.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

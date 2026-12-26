@@ -81,7 +81,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp lemon juice
@@ -113,23 +113,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 467
-    energyKj: 1953
-    protein_g: 10.6
-    fat_g: 28.4
-    satFat_g: 4.4
-    carbs_g: 48
-    fiber_g: 9.5
-    sugar_g: 7.8
+    energyKcal: 462
+    energyKj: 1932
+    protein_g: 10.2
+    fat_g: 28.1
+    satFat_g: 4.6
+    carbs_g: 47.4
+    fiber_g: 10.7
+    sugar_g: 7.7
     sodium_mg: 14
-    availableCarb_g: 38.5
+    availableCarb_g: 36.7
   glycemic:
     gi: 48
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -1
@@ -144,34 +144,34 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 47.7
-    lim: 5
+    nrf: 44.1
+    nr: 49.3
+    lim: 5.2
     penalties:
-      satFat: 4.8
+      satFat: 5
       freeSugar: 0.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 38
+        pct: 36
       - name: "avocados"
-        pct: 26
+        pct: 27
       - name: "olive oil"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 90
+    vitK: 89
     copper: 62
     manganese: 61
     vitC: 40
     folate: 40
-    vitE: 36
+    vitE: 38
     vitB6: 35
     pantothenicAcid: 34
     magnesium: 34
-    niacin: 30
+    niacin: 29
     phosphorus: 26
     potassium: 25
     thiamin: 24
@@ -194,7 +194,7 @@ nutrition:
     ratios:
       oligos: 8.131
       fructose: 1.633
-      polyols: 0.61
+      polyols: 0.261
       lactose: 0
     perServing:
       fructan_g: 1.485
@@ -202,8 +202,8 @@ nutrition:
       excessFructose_g: 0.245
       lactose_g: 0
       sorbitol_g: 0.018
-      mannitol_g: 0.122
-      total_g: 2.081
+      mannitol_g: 0.052
+      total_g: 2.011
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -211,7 +211,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

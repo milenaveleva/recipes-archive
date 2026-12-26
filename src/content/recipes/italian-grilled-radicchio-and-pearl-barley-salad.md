@@ -94,59 +94,59 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 571
-    energyKj: 2391
-    protein_g: 15.2
-    fat_g: 28.2
+    energyKcal: 558
+    energyKj: 2337
+    protein_g: 14.8
+    fat_g: 28
     satFat_g: 6.8
-    carbs_g: 68.3
-    fiber_g: 7.4
+    carbs_g: 67.4
+    fiber_g: 11.2
     sugar_g: 7.3
     sodium_mg: 190
-    availableCarb_g: 61
+    availableCarb_g: 56.1
   glycemic:
     gi: 33
-    gl: 19
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 5
     band: moderate
-    nrf: 16.8
-    nr: 25.7
-    lim: 8.9
+    nrf: 19.5
+    nr: 28.6
+    lim: 9.1
     penalties:
-      satFat: 6
-      freeSugar: 1.5
-      sodium: 1.4
+      satFat: 6.1
+      freeSugar: 1.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "walnuts"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 86
     copper: 72
     manganese: 62
-    niacin: 55
+    niacin: 54
     selenium: 27
     vitE: 26
     vitB6: 24
@@ -160,7 +160,7 @@ nutrition:
     calcium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 86.1
+    minimallyProcessedPct: 85.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -197,7 +197,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

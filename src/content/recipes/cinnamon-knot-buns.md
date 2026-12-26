@@ -87,7 +87,7 @@ ingredients:
     group: Dough
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 140 ml oat milk, unsweetened
@@ -197,7 +197,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: glaze
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -215,13 +215,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1469
+    energyKcal: 344
+    energyKj: 1438
     protein_g: 8.9
-    fat_g: 19.7
+    fat_g: 19.5
     satFat_g: 2.8
-    carbs_g: 35.3
-    fiber_g: 4.9
+    carbs_g: 35.6
+    fiber_g: 5
     sugar_g: 7.3
     sodium_mg: 22
     availableCarb_g: 30.6
@@ -246,9 +246,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21
-    nr: 28.9
-    lim: 7.9
+    nrf: 21.6
+    nr: 29.7
+    lim: 8.1
     penalties:
       satFat: 4
       freeSugar: 3.7
@@ -256,7 +256,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 31
       - name: "ground walnuts"
@@ -285,17 +285,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.718
-    estimatedShare: 0.001
+    load: 2.719
+    estimatedShare: 0
     ratios:
-      oligos: 1.954
-      fructose: 2.716
-      polyols: 0.002
+      oligos: 1.953
+      fructose: 2.719
+      polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.441
+      fructan_g: 0.44
       gos_g: 0.145
-      excessFructose_g: 0.407
+      excessFructose_g: 0.408
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0

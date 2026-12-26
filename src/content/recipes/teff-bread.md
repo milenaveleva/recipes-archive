@@ -99,21 +99,21 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 156
-    energyKj: 652
-    protein_g: 6.5
+    energyKcal: 151
+    energyKj: 631
+    protein_g: 6.4
     fat_g: 4.4
     satFat_g: 0.8
-    carbs_g: 24.3
-    fiber_g: 4.3
+    carbs_g: 23.6
+    fiber_g: 4.2
     sugar_g: 0.6
     sodium_mg: 144
-    availableCarb_g: 20.1
+    availableCarb_g: 19.4
   glycemic:
     gi: 54
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
@@ -129,21 +129,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.3
-    nr: 52.8
-    lim: 6.5
+    nrf: 47.5
+    nr: 54.2
+    lim: 6.7
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0
-      sodium: 4
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "whole teff"
-        pct: 45
+        pct: 42
       - name: "oat flour"
-        pct: 26
+        pct: 27
       - name: "pumpkin seeds"
-        pct: 23
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,24 +171,22 @@ nutrition:
     ratios:
       oligos: 1.066
       fructose: 0.049
-      polyols: 0.004
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.203
       gos_g: 0.117
       excessFructose_g: 0.007
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.328
+      total_g: 0.327
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

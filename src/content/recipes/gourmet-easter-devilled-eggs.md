@@ -85,8 +85,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 46
-    energyKj: 191
+    energyKcal: 44
+    energyKj: 186
     protein_g: 4.1
     fat_g: 2.8
     satFat_g: 0.9
@@ -109,19 +109,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 45.6
-    nr: 73.4
-    lim: 27.8
+    nrf: 46.8
+    nr: 75.3
+    lim: 28.5
     penalties:
-      satFat: 9.9
+      satFat: 10.1
       freeSugar: 0
-      sodium: 17.9
+      sodium: 18.4
     coverage: 1
     energySources:
       - name: "eggs"
@@ -136,8 +136,8 @@ nutrition:
     selenium: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 84.1
-    ultraProcessedPct: 11.5
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 11.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -148,28 +148,27 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.084
-    estimatedShare: 0.87
+    load: 0.1
+    estimatedShare: 1
     ratios:
       oligos: 0
       fructose: 0.078
       polyols: 0.006
-      lactose: 0.065
+      lactose: 0.1
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 0.012
-      lactose_g: 0.065
+      lactose_g: 0.1
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.079
+      total_g: 0.113
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

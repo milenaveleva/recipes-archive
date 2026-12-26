@@ -68,49 +68,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 180
-    energyKj: 752
+    energyKcal: 169
+    energyKj: 708
     protein_g: 2.7
     fat_g: 0.4
     satFat_g: 0
-    carbs_g: 43.1
-    fiber_g: 2.4
-    sugar_g: 38.5
+    carbs_g: 39.8
+    fiber_g: 2.3
+    sugar_g: 35.6
     sodium_mg: 17
-    availableCarb_g: 40.7
+    availableCarb_g: 37.4
   glycemic:
-    gi: 57
-    gl: 23
+    gi: 58
+    gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -3.8
-    nr: 37.1
-    lim: 40.9
+    nrf: -0.7
+    nr: 39.3
+    lim: 40
     penalties:
       satFat: 0.1
-      freeSugar: 40.3
+      freeSugar: 39.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 47
+        pct: 52
       - name: "sparkling white grape juice"
-        pct: 37
+        pct: 32
       - name: "fresh raspberries"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -128,21 +128,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.396
-    estimatedShare: 0.09
+    load: 27.638
+    estimatedShare: 0
     ratios:
       oligos: 0.014
       fructose: 25.499
-      polyols: 1.897
+      polyols: 2.138
       lactose: 0
     perServing:
       fructan_g: 0.003
       gos_g: 0
       excessFructose_g: 3.825
       lactose_g: 0
-      sorbitol_g: 0.379
+      sorbitol_g: 0.428
       mannitol_g: 0.028
-      total_g: 4.235
+      total_g: 4.284
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

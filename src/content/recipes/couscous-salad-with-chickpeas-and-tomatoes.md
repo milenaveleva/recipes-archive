@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 36 g chickpeas, dry
@@ -117,26 +117,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 799
-    energyKj: 3342
-    protein_g: 16.9
+    energyKcal: 806
+    energyKj: 3372
+    protein_g: 17
     fat_g: 48.2
     satFat_g: 6.8
-    carbs_g: 77.9
-    fiber_g: 8.4
-    sugar_g: 6.7
-    sodium_mg: 19
-    availableCarb_g: 69.5
+    carbs_g: 80.2
+    fiber_g: 8.6
+    sugar_g: 7.4
+    sodium_mg: 18
+    availableCarb_g: 71.6
   glycemic:
     gi: 60
-    gl: 40
+    gl: 41
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -148,8 +148,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.9
-    nr: 27.3
+    nrf: 24.4
+    nr: 28.7
     lim: 4.4
     penalties:
       satFat: 4.2
@@ -162,22 +162,22 @@ nutrition:
       - name: "couscous"
         pct: 36
       - name: "chickpeas"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 72
-    vitE: 64
+    vitE: 68
     copper: 51
     niacin: 42
     vitK: 34
-    vitC: 27
+    vitC: 32
+    pantothenicAcid: 26
     magnesium: 24
     folate: 23
-    pantothenicAcid: 22
     thiamin: 21
     phosphorus: 20
-    iron: 19
+    iron: 18
     zinc: 18
     vitB6: 14
     selenium: 14
@@ -192,21 +192,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.391
+    load: 5.395
     estimatedShare: 0.047
     ratios:
-      oligos: 5.391
+      oligos: 5.395
       fructose: 1.557
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.092
+      fructan_g: 1.093
       gos_g: 0.519
       excessFructose_g: 0.234
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.844
+      total_g: 1.845
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -214,12 +214,13 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -99,19 +99,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2014
-    protein_g: 17.2
+    energyKcal: 473
+    energyKj: 1980
+    protein_g: 17
     fat_g: 15.6
     satFat_g: 2
-    carbs_g: 74.5
-    fiber_g: 10.6
-    sugar_g: 7.2
+    carbs_g: 71.5
+    fiber_g: 10.5
+    sugar_g: 6.9
     sodium_mg: 41
-    availableCarb_g: 63.9
+    availableCarb_g: 61.1
   glycemic:
     gi: 49
-    gl: 31
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -134,15 +134,15 @@ nutrition:
     nr: 37.2
     lim: 2.4
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 59
+        pct: 58
       - name: "cashews"
-        pct: 14
+        pct: 15
       - name: "rapeseed oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,10 +162,10 @@ nutrition:
     iron: 22
     pantothenicAcid: 19
     riboflavin: 18
-    vitE: 15
     vitC: 14
+    vitE: 13
   processing:
-    minimallyProcessedPct: 94.1
+    minimallyProcessedPct: 94
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -179,16 +179,16 @@ nutrition:
     ratios:
       oligos: 6.088
       fructose: 0.979
-      polyols: 0.007
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.002
       gos_g: 0.428
       excessFructose_g: 0.147
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.578
+      total_g: 1.577
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

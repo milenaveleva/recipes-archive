@@ -63,8 +63,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 67
-    energyKj: 280
+    energyKcal: 68
+    energyKj: 283
     protein_g: 1.8
     fat_g: 6
     satFat_g: 0.5
@@ -94,19 +94,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 46.9
+    nrf: 42
+    nr: 46.4
     lim: 4.4
     penalties:
-      satFat: 4.1
+      satFat: 4
       freeSugar: 0.3
-      sodium: 0.1
+      sodium: 0
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 92
+        pct: 91
       - name: "basil leaves"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

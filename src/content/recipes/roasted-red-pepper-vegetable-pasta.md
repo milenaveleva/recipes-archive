@@ -182,26 +182,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1560
+    energyKcal: 365
+    energyKj: 1525
     protein_g: 10.1
     fat_g: 3.4
     satFat_g: 0.2
-    carbs_g: 79.7
+    carbs_g: 76.6
     fiber_g: 5.9
-    sugar_g: 8.6
+    sugar_g: 8.9
     sodium_mg: 21
-    availableCarb_g: 73.1
+    availableCarb_g: 69.7
   glycemic:
     gi: 48
-    gl: 34
+    gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -213,17 +213,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71
-    nr: 71.5
-    lim: 0.5
+    nrf: 72.7
+    nr: 73.2
+    lim: 0.6
     penalties:
       satFat: 0.2
       freeSugar: 0.1
-      sodium: 0.2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "brown rice penne"
-        pct: 79
+        pct: 78
+      - name: "red bell peppers"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -238,8 +240,8 @@ nutrition:
     folate: 20
     vitE: 17
     pantothenicAcid: 17
-    potassium: 17
     vitA: 16
+    potassium: 16
     thiamin: 15
     iron: 15
     phosphorus: 10
@@ -253,21 +255,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.217
-    estimatedShare: 0.25
+    load: 13.192
+    estimatedShare: 0.249
     ratios:
-      oligos: 13.217
+      oligos: 13.192
       fructose: 4.052
-      polyols: 1.518
+      polyols: 1.311
       lactose: 0.047
     perServing:
-      fructan_g: 2.505
+      fructan_g: 2.5
       gos_g: 0.155
       excessFructose_g: 0.608
       lactose_g: 0.047
-      sorbitol_g: 0.126
-      mannitol_g: 0.304
-      total_g: 3.745
+      sorbitol_g: 0.119
+      mannitol_g: 0.262
+      total_g: 3.692
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -275,7 +277,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

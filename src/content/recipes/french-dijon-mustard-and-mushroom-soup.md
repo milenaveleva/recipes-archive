@@ -137,18 +137,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 995
-    protein_g: 6.5
+    energyKcal: 245
+    energyKj: 1025
+    protein_g: 6.3
     fat_g: 18.7
     satFat_g: 2.5
-    carbs_g: 13.7
+    carbs_g: 14.1
     fiber_g: 2.3
     sugar_g: 6
     sodium_mg: 875
-    availableCarb_g: 11.4
+    availableCarb_g: 11.8
   glycemic:
-    gi: 28
+    gi: 27
     gl: 2
     giBand: low
     glBand: low
@@ -161,28 +161,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
     score: 5
     band: moderate
-    nrf: 27.2
-    nr: 48.8
-    lim: 21.6
+    nrf: 24.4
+    nr: 45.4
+    lim: 21
     penalties:
-      satFat: 5.2
-      freeSugar: 0.5
-      sodium: 16
+      satFat: 5
+      freeSugar: 0.4
+      sodium: 15.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 43
       - name: "plant-based cooking cream"
-        pct: 24
+        pct: 23
       - name: "chestnut mushrooms"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -192,7 +192,7 @@ nutrition:
     riboflavin: 50
     pantothenicAcid: 40
     niacin: 36
-    vitE: 32
+    vitE: 28
     manganese: 19
     phosphorus: 17
     potassium: 17
@@ -203,8 +203,8 @@ nutrition:
     folate: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 65.3
-    ultraProcessedPct: 28.4
+    minimallyProcessedPct: 65.7
+    ultraProcessedPct: 28
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -220,7 +220,7 @@ nutrition:
     ratios:
       oligos: 15.064
       fructose: 0.508
-      polyols: 10.496
+      polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 2.814
@@ -228,8 +228,8 @@ nutrition:
       excessFructose_g: 0.076
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
-      total_g: 5.374
+      mannitol_g: 2.242
+      total_g: 5.516
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -241,6 +241,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

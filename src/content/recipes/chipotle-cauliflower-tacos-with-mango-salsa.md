@@ -176,19 +176,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1180
+    energyKcal: 293
+    energyKj: 1225
     protein_g: 5.6
     fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 68.8
+    carbs_g: 70.2
     fiber_g: 7.8
     sugar_g: 21.7
     sodium_mg: 22
-    availableCarb_g: 59.4
+    availableCarb_g: 60.8
   glycemic:
     gi: 62
-    gl: 37
+    gl: 38
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -207,21 +207,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70
-    nr: 77
-    lim: 7
+    nrf: 67.5
+    nr: 74.2
+    lim: 6.8
     penalties:
-      satFat: 0.4
-      freeSugar: 6.3
+      satFat: 0.3
+      freeSugar: 6.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "cassava flour"
         pct: 38
       - name: "potatoes"
-        pct: 20
+        pct: 19
       - name: "mango"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -253,18 +253,18 @@ nutrition:
     load: 16.028
     estimatedShare: 0.002
     ratios:
-      oligos: 8.657
+      oligos: 8.665
       fructose: 15.943
       polyols: 15.141
       lactose: 0
     perServing:
-      fructan_g: 1.654
+      fructan_g: 1.655
       gos_g: 0.078
       excessFructose_g: 2.391
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 3.028
-      total_g: 7.168
+      total_g: 7.17
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

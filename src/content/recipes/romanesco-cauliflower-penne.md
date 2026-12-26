@@ -80,7 +80,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     fdcId: 92008112
     matchConfidence: medium
     cooking: fried
@@ -103,19 +103,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2393
-    protein_g: 19.7
-    fat_g: 28.2
+    energyKcal: 562
+    energyKj: 2353
+    protein_g: 19.4
+    fat_g: 27.8
     satFat_g: 5.3
-    carbs_g: 67.5
-    fiber_g: 10.5
-    sugar_g: 5.3
+    carbs_g: 64.4
+    fiber_g: 10.3
+    sugar_g: 5
     sodium_mg: 223
-    availableCarb_g: 55.3
+    availableCarb_g: 52.6
   glycemic:
-    gi: 46
-    gl: 26
+    gi: 47
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -127,16 +127,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 36.8
-    nr: 43.2
-    lim: 6.4
+    nrf: 36
+    nr: 42.5
+    lim: 6.5
     penalties:
       satFat: 4.7
       freeSugar: 0.1
@@ -147,8 +147,8 @@ nutrition:
         pct: 49
       - name: "extra virgin olive oil"
         pct: 27
-      - name: "Parmesan cheese"
-        pct: 9
+      - name: "pine nuts"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -156,11 +156,11 @@ nutrition:
     selenium: 120
     vitC: 58
     copper: 58
-    niacin: 55
-    vitE: 34
+    niacin: 54
     phosphorus: 33
     zinc: 33
     magnesium: 31
+    vitE: 27
     vitK: 27
     pantothenicAcid: 26
     vitB6: 26
@@ -184,18 +184,18 @@ nutrition:
     load: 17.606
     estimatedShare: 0
     ratios:
-      oligos: 4.035
+      oligos: 4.044
       fructose: 1.152
       polyols: 17.606
-      lactose: 0.019
+      lactose: 0.113
     perServing:
-      fructan_g: 0.818
+      fructan_g: 0.82
       gos_g: 0.063
       excessFructose_g: 0.173
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 3.521
-      total_g: 4.594
+      total_g: 4.69
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
@@ -208,6 +208,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

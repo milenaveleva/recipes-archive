@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: quick-cooking rolled oats
     grams: 160
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: baked
   - raw: 100 g plain yogurt
@@ -112,19 +112,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1581
-    protein_g: 11.4
-    fat_g: 14.3
+    energyKcal: 366
+    energyKj: 1531
+    protein_g: 11
+    fat_g: 13.9
     satFat_g: 3.2
-    carbs_g: 55
-    fiber_g: 7.1
-    sugar_g: 22.4
+    carbs_g: 53
+    fiber_g: 6.8
+    sugar_g: 22.3
     sodium_mg: 167
-    availableCarb_g: 47.1
+    availableCarb_g: 45.4
   glycemic:
     gi: 53
-    gl: 25
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -142,17 +142,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.2
-    nr: 34.8
-    lim: 11.6
+    nrf: 22.4
+    nr: 34.3
+    lim: 11.9
     penalties:
       satFat: 4.3
-      freeSugar: 5.4
-      sodium: 1.9
+      freeSugar: 5.6
+      sodium: 2
     coverage: 1
     energySources:
       - name: "quick-cooking rolled oats"
-        pct: 40
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 16
       - name: "eggs"
@@ -160,18 +160,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    selenium: 22
-    phosphorus: 19
+    manganese: 59
+    phosphorus: 28
+    selenium: 27
+    copper: 22
+    pantothenicAcid: 19
     riboflavin: 18
     choline: 17
-    magnesium: 17
     vitE: 16
-    iron: 16
+    niacin: 15
+    magnesium: 15
+    zinc: 15
     vitB12: 14
     calcium: 14
-    niacin: 13
-    pantothenicAcid: 12
-    manganese: 12
+    iron: 14
+    thiamin: 13
+    vitB6: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -182,21 +186,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.964
+    load: 29.643
     estimatedShare: 0
     ratios:
-      oligos: 0.878
+      oligos: 0.937
       fructose: 27.464
-      polyols: 1.5
+      polyols: 2.179
       lactose: 0.739
     perServing:
-      fructan_g: 0.139
-      gos_g: 0.124
+      fructan_g: 0.16
+      gos_g: 0.121
       excessFructose_g: 4.12
       lactose_g: 0.739
-      sorbitol_g: 0.3
+      sorbitol_g: 0.436
       mannitol_g: 0
-      total_g: 5.422
+      total_g: 5.575
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -204,7 +208,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
@@ -212,6 +215,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

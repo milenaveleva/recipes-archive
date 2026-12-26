@@ -105,8 +105,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 707
-    energyKj: 2957
+    energyKcal: 686
+    energyKj: 2869
     protein_g: 35.2
     fat_g: 29.5
     satFat_g: 14.6
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.7
-    nr: 38.1
-    lim: 13.4
+    nrf: 25.4
+    nr: 39.2
+    lim: 13.8
     penalties:
-      satFat: 10.3
+      satFat: 10.6
       freeSugar: 0
-      sodium: 3.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 51
       - name: "mozzarella"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -174,8 +174,8 @@ nutrition:
     vitE: 17
     potassium: 11
   processing:
-    minimallyProcessedPct: 62
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 60.8
+    ultraProcessedPct: 8.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,16 +190,16 @@ nutrition:
     ratios:
       oligos: 4.736
       fructose: 0
-      polyols: 0.005
-      lactose: 1.849
+      polyols: 0
+      lactose: 1.943
     perServing:
       fructan_g: 1.069
       gos_g: 0.352
       excessFructose_g: 0
-      lactose_g: 1.849
-      sorbitol_g: 0.001
+      lactose_g: 1.943
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.271
+      total_g: 3.363
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

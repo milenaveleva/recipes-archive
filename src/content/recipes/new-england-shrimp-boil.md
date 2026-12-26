@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp fennel seeds
@@ -104,9 +104,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 649
-    protein_g: 13.7
+    energyKcal: 142
+    energyKj: 595
+    protein_g: 10.3
     fat_g: 9.8
     satFat_g: 1.6
     carbs_g: 3.3
@@ -123,37 +123,37 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
-    nr: 55.1
-    lim: 13.2
+    nrf: 43.1
+    nr: 57.5
+    lim: 14.5
     penalties:
-      satFat: 5.1
-      freeSugar: 3.7
-      sodium: 4.4
+      satFat: 5.7
+      freeSugar: 4
+      sodium: 4.7
     coverage: 1
     energySources:
-      - name: "shell-on prawns"
-        pct: 45
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 42
+      - name: "shell-on prawns"
+        pct: 40
       - name: "garlic-infused olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 22
-    niacin: 15
+    vitE: 26
+    niacin: 11
     iron: 10
   processing:
     minimallyProcessedPct: 99.9
@@ -187,10 +187,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -113,16 +113,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1361
-    energyKj: 5694
-    protein_g: 54.7
+    energyKcal: 1327
+    energyKj: 5554
+    protein_g: 53.3
     fat_g: 74.1
     satFat_g: 33.9
-    carbs_g: 121.1
+    carbs_g: 121
     fiber_g: 18.3
     sugar_g: 11.2
     sodium_mg: 742
-    availableCarb_g: 102.8
+    availableCarb_g: 102.7
   glycemic:
     gi: 72
     gl: 73
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.5
-    nr: 31.6
-    lim: 16.1
+    nrf: 15.7
+    nr: 32.2
+    lim: 16.5
     penalties:
-      satFat: 12.4
+      satFat: 12.8
       freeSugar: 1.3
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 39
       - name: "mozzarella"
         pct: 14
       - name: "gorgonzola"
@@ -163,7 +163,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 264
-    niacin: 123
+    niacin: 122
     copper: 114
     zinc: 84
     thiamin: 83
@@ -182,7 +182,7 @@ nutrition:
     potassium: 18
     choline: 10
   processing:
-    minimallyProcessedPct: 61
+    minimallyProcessedPct: 60.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -196,16 +196,16 @@ nutrition:
     ratios:
       oligos: 7.439
       fructose: 3.668
-      polyols: 0.007
+      polyols: 0
       lactose: 1.462
     perServing:
       fructan_g: 1.677
       gos_g: 0.555
       excessFructose_g: 0.55
       lactose_g: 1.462
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.245
+      total_g: 4.243
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

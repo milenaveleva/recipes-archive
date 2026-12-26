@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 697
-    energyKj: 2917
+    energyKcal: 722
+    energyKj: 3019
     protein_g: 11.8
     fat_g: 37.7
     satFat_g: 7.1
-    carbs_g: 92.6
-    fiber_g: 22.1
+    carbs_g: 96.8
+    fiber_g: 26.1
     sugar_g: 62.8
     sodium_mg: 37
-    availableCarb_g: 70.5
+    availableCarb_g: 70.6
   glycemic:
     gi: 42
     gl: 28
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.7
-    nr: 85.9
-    lim: 6.2
+    nrf: 79
+    nr: 85
+    lim: 6
     penalties:
-      satFat: 5.1
+      satFat: 4.9
       freeSugar: 0.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "diced avocado"
-        pct: 53
+        pct: 52
       - name: "diced mango"
-        pct: 28
+        pct: 29
       - name: "diced tomatoes"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)

@@ -118,16 +118,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2468
-    protein_g: 23.9
+    energyKcal: 573
+    energyKj: 2397
+    protein_g: 23.4
     fat_g: 20.9
     satFat_g: 9.2
-    carbs_g: 77.9
+    carbs_g: 77.5
     fiber_g: 9.4
     sugar_g: 3.3
     sodium_mg: 766
-    availableCarb_g: 68.5
+    availableCarb_g: 68.1
   glycemic:
     gi: 67
     gl: 44
@@ -149,17 +149,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23
-    nr: 36.5
-    lim: 13.5
+    nrf: 23.1
+    nr: 37
+    lim: 13.9
     penalties:
-      satFat: 7.8
+      satFat: 8
       freeSugar: 0
-      sodium: 5.6
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "whole-wheat baguettes"
-        pct: 51
+        pct: 50
       - name: "grated gouda"
         pct: 25
       - name: "extra virgin olive oil"
@@ -180,15 +180,15 @@ nutrition:
     vitB6: 21
     vitC: 19
     iron: 18
-    vitE: 17
     vitK: 16
+    vitE: 15
     potassium: 14
     manganese: 14
     vitB12: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 24.4
-    ultraProcessedPct: 25
+    minimallyProcessedPct: 24.2
+    ultraProcessedPct: 25.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

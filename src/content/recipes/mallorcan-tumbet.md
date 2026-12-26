@@ -63,7 +63,7 @@ ingredients:
     quantity: 5.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 72
+    grams: 74.3
     milliliters: 81.3274
     fdcId: 92008112
     matchConfidence: high
@@ -108,11 +108,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 371
-    energyKj: 1554
+    energyKcal: 373
+    energyKj: 1561
     protein_g: 7.1
-    fat_g: 18.6
-    satFat_g: 2.7
+    fat_g: 19.2
+    satFat_g: 2.8
     carbs_g: 48.7
     fiber_g: 10.8
     sugar_g: 14.2
@@ -139,28 +139,28 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.2
-    nr: 88.8
-    lim: 12.6
+    nrf: 76
+    nr: 88.7
+    lim: 12.7
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 0
       sodium: 9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 44
       - name: "potatoes"
-        pct: 31
+        pct: 30
       - name: "aubergines"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 140
     copper: 57
     vitB6: 56
-    vitE: 46
+    vitE: 47
     manganese: 43
     niacin: 35
     potassium: 31
@@ -175,35 +175,34 @@ nutrition:
     phosphorus: 14
     zinc: 11
   processing:
-    minimallyProcessedPct: 91.4
+    minimallyProcessedPct: 90.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.156
-    estimatedShare: 0.04
+    load: 3.331
+    estimatedShare: 0.053
     ratios:
       oligos: 2.741
       fructose: 3.197
-      polyols: 0.958
+      polyols: 0.133
       lactose: 0
     perServing:
       fructan_g: 0.538
       gos_g: 0.01
       excessFructose_g: 0.48
       lactose_g: 0
-      sorbitol_g: 0.192
+      sorbitol_g: 0.027
       mannitol_g: 0
-      total_g: 1.219
+      total_g: 1.054
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

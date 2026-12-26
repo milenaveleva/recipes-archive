@@ -153,7 +153,7 @@ ingredients:
     quantity: 1
     item: grated zest of lemon
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp whole-wheat breadcrumbs
@@ -229,7 +229,7 @@ ingredients:
     quantity: 1
     item: grated zest of lemon
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 1 egg, separated, for glazing
@@ -243,8 +243,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1384
+    energyKcal: 330
+    energyKj: 1380
     protein_g: 7.3
     fat_g: 18.8
     satFat_g: 2.3
@@ -275,15 +275,15 @@ nutrition:
     band: moderate
     nrf: 18.4
     nr: 29.8
-    lim: 11.4
+    lim: 11.5
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 7.8
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 23
+        pct: 22
       - name: "ground walnuts"
         pct: 22
       - name: "extra virgin olive oil"
@@ -303,7 +303,7 @@ nutrition:
     calcium: 13
     iron: 13
   processing:
-    minimallyProcessedPct: 96.7
+    minimallyProcessedPct: 96.8
     ultraProcessedPct: 0.3
     band: minimally-processed
     containsUltraProcessed: true
@@ -314,11 +314,11 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.915
+    load: 5.913
     estimatedShare: 0.048
     ratios:
       oligos: 1.678
-      fructose: 5.699
+      fructose: 5.697
       polyols: 0.216
       lactose: 0.001
     perServing:
@@ -328,7 +328,7 @@ nutrition:
       lactose_g: 0.001
       sorbitol_g: 0.043
       mannitol_g: 0
-      total_g: 1.398
+      total_g: 1.397
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

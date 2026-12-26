@@ -105,7 +105,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -150,9 +150,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2014
-    protein_g: 20.3
+    energyKcal: 469
+    energyKj: 1961
+    protein_g: 19.7
     fat_g: 26.1
     satFat_g: 12.7
     carbs_g: 43.6
@@ -181,29 +181,29 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.1
-    nr: 66.2
-    lim: 20.2
+    nrf: 47.3
+    nr: 68
+    lim: 20.7
     penalties:
-      satFat: 13.2
-      freeSugar: 0.7
-      sodium: 6.3
+      satFat: 13.5
+      freeSugar: 0.8
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 45
+        pct: 43
       - name: "mozzarella"
         pct: 32
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 176
-    vitC: 87
+    vitC: 88
     thiamin: 57
     selenium: 55
-    niacin: 50
+    niacin: 49
     folate: 44
     riboflavin: 43
     vitA: 39
@@ -219,8 +219,8 @@ nutrition:
     manganese: 17
     potassium: 15
   processing:
-    minimallyProcessedPct: 22.9
-    ultraProcessedPct: 45.1
+    minimallyProcessedPct: 24.1
+    ultraProcessedPct: 43.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -230,21 +230,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.914
+    load: 6.915
     estimatedShare: 0.01
     ratios:
-      oligos: 6.914
-      fructose: 1.468
+      oligos: 6.915
+      fructose: 1.475
       polyols: 0.064
       lactose: 0.212
     perServing:
-      fructan_g: 1.297
+      fructan_g: 1.298
       gos_g: 0.205
-      excessFructose_g: 0.22
+      excessFructose_g: 0.221
       lactose_g: 0.212
       sorbitol_g: 0.013
       mannitol_g: 0
-      total_g: 1.948
+      total_g: 1.949
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -252,11 +252,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

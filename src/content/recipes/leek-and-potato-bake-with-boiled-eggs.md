@@ -61,7 +61,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for the dish
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -86,23 +86,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1946
-    protein_g: 18.7
-    fat_g: 24.5
+    energyKcal: 442
+    energyKj: 1847
+    protein_g: 18.2
+    fat_g: 24.1
     satFat_g: 8.4
-    carbs_g: 43.8
-    fiber_g: 5.3
-    sugar_g: 4.6
+    carbs_g: 40.5
+    fiber_g: 5
+    sugar_g: 4.5
     sodium_mg: 298
-    availableCarb_g: 38.5
+    availableCarb_g: 35.5
   glycemic:
-    gi: 67
-    gl: 24
+    gi: 66
+    gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 2
@@ -110,28 +110,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
     score: 6
     band: moderate
-    nrf: 37.9
-    nr: 49.8
-    lim: 11.9
+    nrf: 39.4
+    nr: 51.8
+    lim: 12.4
     penalties:
-      satFat: 9.1
+      satFat: 9.5
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 33
+        pct: 31
       - name: "grated cheese"
-        pct: 21
+        pct: 22
       - name: "plant-based cooking cream"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -139,12 +139,12 @@ nutrition:
     copper: 42
     vitC: 38
     selenium: 37
-    niacin: 34
-    vitE: 31
+    niacin: 33
     phosphorus: 31
-    vitK: 29
+    vitE: 30
     riboflavin: 29
     manganese: 29
+    vitK: 28
     choline: 27
     pantothenicAcid: 25
     vitB12: 25
@@ -157,8 +157,8 @@ nutrition:
     magnesium: 19
     thiamin: 16
   processing:
-    minimallyProcessedPct: 62.5
-    ultraProcessedPct: 37.5
+    minimallyProcessedPct: 60.6
+    ultraProcessedPct: 39.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -194,7 +194,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

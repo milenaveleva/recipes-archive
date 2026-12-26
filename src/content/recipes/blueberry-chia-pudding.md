@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 720
+    energyKcal: 175
+    energyKj: 730
     protein_g: 5.4
     fat_g: 9.1
     satFat_g: 0.8
@@ -92,17 +92,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.9
-    nr: 63.1
-    lim: 8.2
+    nrf: 54.1
+    nr: 62.2
+    lim: 8
     penalties:
-      satFat: 2.4
-      freeSugar: 3.4
+      satFat: 2.3
+      freeSugar: 3.3
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 60
+        pct: 59
       - name: "blueberries"
         pct: 21
       - name: "almond milk"
@@ -149,7 +149,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

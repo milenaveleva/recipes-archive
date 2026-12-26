@@ -45,7 +45,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 160
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
     starchForm: biscuit
@@ -181,26 +181,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2444
-    protein_g: 30.8
-    fat_g: 25.2
-    satFat_g: 3.4
-    carbs_g: 68
-    fiber_g: 10.2
-    sugar_g: 32.6
+    energyKcal: 589
+    energyKj: 2466
+    protein_g: 30.5
+    fat_g: 24.9
+    satFat_g: 3.3
+    carbs_g: 66.4
+    fiber_g: 12.6
+    sugar_g: 29.1
     sodium_mg: 424
-    availableCarb_g: 57.9
+    availableCarb_g: 53.8
   glycemic:
     gi: 49
-    gl: 28
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 77
   nutriScore:
-    grade: C
-    points: 8
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -211,42 +211,43 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.3
-    nr: 41.4
-    lim: 8.1
+    nrf: 33.9
+    nr: 41.9
+    lim: 8
     penalties:
-      satFat: 2.9
-      freeSugar: 2.1
-      sodium: 3.2
+      satFat: 2.8
+      freeSugar: 2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "tahini"
         pct: 20
-      - name: "rolled oats"
-        pct: 17
       - name: "Medjool dates"
-        pct: 17
+        pct: 18
+      - name: "rolled oats"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 95
-    manganese: 91
-    magnesium: 56
-    niacin: 53
-    iron: 49
-    thiamin: 33
-    phosphorus: 32
-    zinc: 29
-    pantothenicAcid: 17
+    manganese: 122
+    copper: 105
+    magnesium: 55
+    niacin: 54
+    iron: 48
+    thiamin: 40
+    phosphorus: 39
+    zinc: 35
+    pantothenicAcid: 22
+    selenium: 20
+    vitB6: 16
     potassium: 15
     riboflavin: 14
-    vitB6: 13
     calcium: 13
     vitE: 10
-    selenium: 10
+    folate: 10
   processing:
-    minimallyProcessedPct: 86.9
-    ultraProcessedPct: 12.7
+    minimallyProcessedPct: 86.6
+    ultraProcessedPct: 13
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -256,21 +257,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.435
-    estimatedShare: 0.369
+    load: 3.474
+    estimatedShare: 0.364
     ratios:
-      oligos: 3.435
+      oligos: 3.474
       fructose: 0.096
       polyols: 0.676
       lactose: 0.006
     perServing:
-      fructan_g: 0.479
-      gos_g: 0.52
+      fructan_g: 0.492
+      gos_g: 0.518
       excessFructose_g: 0.014
       lactose_g: 0.006
       sorbitol_g: 0.135
       mannitol_g: 0
-      total_g: 1.154
+      total_g: 1.166
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -285,8 +286,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

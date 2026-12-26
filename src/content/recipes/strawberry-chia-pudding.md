@@ -31,7 +31,7 @@ ingredients:
     item: strawberries
     note: hulled
     grams: 200
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 96 g chia seeds
@@ -44,75 +44,75 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp maple syrup
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: maple syrup
-    grams: 40
-    milliliters: 29.5736
+    grams: 54.1
+    milliliters: 40
     fdcId: 169661
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 724
-    protein_g: 5.5
+    energyKcal: 183
+    energyKj: 766
+    protein_g: 5.6
     fat_g: 9.6
     satFat_g: 0.9
-    carbs_g: 21.3
+    carbs_g: 23.7
     fiber_g: 10
-    sugar_g: 9.8
+    sugar_g: 12.2
     sodium_mg: 101
-    availableCarb_g: 11.3
+    availableCarb_g: 13.6
   glycemic:
-    gi: 42
-    gl: 5
+    gi: 44
+    gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 69
-    nr: 81
-    lim: 12
+    nrf: 68.6
+    nr: 82.3
+    lim: 13.7
     penalties:
-      satFat: 2.5
-      freeSugar: 7
-      sodium: 2.5
+      satFat: 2.3
+      freeSugar: 8.9
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 64
+        pct: 60
       - name: "maple syrup"
-        pct: 15
+        pct: 20
       - name: "almond milk"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 68
+    manganese: 73
     copper: 51
-    vitC: 33
+    vitC: 42
     magnesium: 22
     niacin: 19
     phosphorus: 18
+    riboflavin: 16
     zinc: 15
+    iron: 14
     calcium: 13
-    iron: 13
-    riboflavin: 12
   processing:
-    minimallyProcessedPct: 88
+    minimallyProcessedPct: 88.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -121,21 +121,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.5
-    estimatedShare: 0
+    load: 1.479
+    estimatedShare: 0.469
     ratios:
       oligos: 1.479
-      fructose: 1.5
+      fructose: 0.333
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.208
       gos_g: 0.236
-      excessFructose_g: 0.225
+      excessFructose_g: 0.05
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.669
+      total_g: 0.494
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

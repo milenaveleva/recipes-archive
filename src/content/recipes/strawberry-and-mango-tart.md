@@ -85,7 +85,7 @@ ingredients:
     item: strawberries
     note: 150 g for the mousse, the rest to decorate
     grams: 200
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 3 g mint leaves, fresh
@@ -99,18 +99,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1192
-    protein_g: 5.2
+    energyKcal: 282
+    energyKj: 1178
+    protein_g: 5.1
     fat_g: 14.4
     satFat_g: 2
-    carbs_g: 35.7
-    fiber_g: 3.3
-    sugar_g: 19.5
+    carbs_g: 34.4
+    fiber_g: 3.2
+    sugar_g: 18.5
     sodium_mg: 13
-    availableCarb_g: 32.4
+    availableCarb_g: 31.3
   glycemic:
-    gi: 61
+    gi: 62
     gl: 19
     giBand: medium
     glBand: medium
@@ -118,7 +118,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -129,34 +129,34 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.5
-    nr: 37.8
-    lim: 13.3
+    nrf: 26.2
+    nr: 39.5
+    lim: 13.2
     penalties:
       satFat: 3.5
-      freeSugar: 9.6
+      freeSugar: 9.5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 26
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 23
       - name: "plant-based whipping cream"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 41
     vitE: 29
-    vitC: 25
+    vitC: 28
     copper: 22
     niacin: 14
     magnesium: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 78.7
-    ultraProcessedPct: 21.3
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 21.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,21 +166,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.91
+    load: 12.443
     estimatedShare: 0
     ratios:
       oligos: 1.702
-      fructose: 12.91
+      fructose: 12.443
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.226
       gos_g: 0.284
-      excessFructose_g: 1.937
+      excessFructose_g: 1.866
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.448
+      total_g: 2.378
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -188,7 +188,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

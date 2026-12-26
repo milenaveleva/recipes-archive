@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 150 g mozzarella
@@ -129,23 +129,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1621
-    protein_g: 16.8
-    fat_g: 24.1
+    energyKcal: 383
+    energyKj: 1602
+    protein_g: 16.4
+    fat_g: 24.2
     satFat_g: 8.9
-    carbs_g: 29.7
-    fiber_g: 12.4
-    sugar_g: 13.6
-    sodium_mg: 680
-    availableCarb_g: 17.2
+    carbs_g: 31.2
+    fiber_g: 12.2
+    sugar_g: 14.3
+    sodium_mg: 678
+    availableCarb_g: 18.6
   glycemic:
-    gi: 49
-    gl: 8
+    gi: 48
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 52
   nutriScore:
     grade: A
     points: -2
@@ -160,71 +160,71 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 60.1
-    lim: 19.3
+    nrf: 42.5
+    nr: 62
+    lim: 19.6
     penalties:
-      satFat: 11.4
+      satFat: 11.6
       freeSugar: 0.3
-      sodium: 7.6
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "mozzarella"
         pct: 25
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "aubergines"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 53
     copper: 40
-    niacin: 36
+    niacin: 35
     vitK: 31
-    vitE: 29
+    vitC: 29
+    vitE: 28
     riboflavin: 27
     calcium: 27
-    vitC: 25
     phosphorus: 24
     pantothenicAcid: 22
     vitB6: 22
+    vitA: 21
     folate: 21
+    potassium: 21
     zinc: 21
-    potassium: 20
     magnesium: 19
     thiamin: 18
     vitB12: 18
-    iron: 18
     selenium: 18
-    vitA: 17
+    iron: 17
   processing:
-    minimallyProcessedPct: 47.4
-    ultraProcessedPct: 10
+    minimallyProcessedPct: 47.7
+    ultraProcessedPct: 9.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.931
-    estimatedShare: 0
+    load: 2.302
+    estimatedShare: 0.012
     ratios:
-      oligos: 2.298
+      oligos: 2.302
       fructose: 1.28
-      polyols: 1.65
-      lactose: 0.148
+      polyols: 0
+      lactose: 0.223
     perServing:
-      fructan_g: 0.446
+      fructan_g: 0.447
       gos_g: 0.037
       excessFructose_g: 0.192
-      lactose_g: 0.148
-      sorbitol_g: 0.33
+      lactose_g: 0.223
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.152
+      total_g: 0.898
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -232,7 +232,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

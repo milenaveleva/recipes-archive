@@ -112,15 +112,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1252
+    energyKcal: 294
+    energyKj: 1232
     protein_g: 10.7
     fat_g: 11
     satFat_g: 1.2
     carbs_g: 41.8
     fiber_g: 7.5
     sugar_g: 4.6
-    sodium_mg: 41
+    sodium_mg: 43
     availableCarb_g: 34.3
   glycemic:
     gi: 37
@@ -131,7 +131,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -143,9 +143,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.1
-    nr: 61.7
-    lim: 2.6
+    nrf: 61.5
+    nr: 64.2
+    lim: 2.7
     penalties:
       satFat: 2
       freeSugar: 0
@@ -153,28 +153,28 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 40
+        pct: 39
       - name: "sunflower oil"
-        pct: 30
+        pct: 31
       - name: "potatoes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 46
+    copper: 49
     vitA: 43
-    manganese: 41
-    vitK: 32
-    vitE: 30
-    vitB6: 26
+    manganese: 42
+    vitK: 33
+    vitE: 31
+    vitB6: 27
     niacin: 21
-    vitC: 18
-    iron: 18
-    thiamin: 16
-    potassium: 14
-    folate: 13
-    zinc: 13
-    phosphorus: 12
+    vitC: 19
+    iron: 19
+    thiamin: 17
+    potassium: 15
+    folate: 14
+    zinc: 14
+    phosphorus: 13
     magnesium: 10
   processing:
     minimallyProcessedPct: 100
@@ -186,33 +186,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.654
+    load: 13.66
     estimatedShare: 0.208
     ratios:
-      oligos: 13.654
+      oligos: 13.66
       fructose: 0.094
-      polyols: 0.5
+      polyols: 2.593
       lactose: 0
     perServing:
-      fructan_g: 2.462
+      fructan_g: 2.463
       gos_g: 0.472
       excessFructose_g: 0.014
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.1
-      total_g: 3.048
+      sorbitol_g: 0.054
+      mannitol_g: 0.519
+      total_g: 3.521
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

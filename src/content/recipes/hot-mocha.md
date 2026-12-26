@@ -57,14 +57,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 430
+    energyKcal: 105
+    energyKj: 439
     protein_g: 2.9
     fat_g: 5.2
     satFat_g: 1.6
     carbs_g: 12.8
     fiber_g: 2.4
-    sugar_g: 8.6
+    sugar_g: 8.5
     sodium_mg: 14
     availableCarb_g: 10.4
   glycemic:
@@ -87,21 +87,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27
-    nr: 51.5
-    lim: 24.5
+    nrf: 26.4
+    nr: 50.4
+    lim: 24
     penalties:
-      satFat: 7.9
-      freeSugar: 16
+      satFat: 7.7
+      freeSugar: 15.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "organic cocoa powder"
         pct: 38
       - name: "honey"
-        pct: 30
+        pct: 31
       - name: "plant-based whipping cream"
-        pct: 30
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -111,8 +111,8 @@ nutrition:
     magnesium: 15
     pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 70.4
-    ultraProcessedPct: 29.6
+    minimallyProcessedPct: 70.8
+    ultraProcessedPct: 29.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

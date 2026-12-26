@@ -175,9 +175,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2052
-    protein_g: 5.8
+    energyKcal: 499
+    energyKj: 2087
+    protein_g: 5.7
     fat_g: 14.4
     satFat_g: 2.1
     carbs_g: 88.2
@@ -206,18 +206,18 @@ nutrition:
     score: 2
     band: poor
     nrf: -1.2
-    nr: 19
-    lim: 20.2
+    nr: 18.6
+    lim: 19.9
     penalties:
-      satFat: 2.2
-      freeSugar: 15.8
+      satFat: 2.1
+      freeSugar: 15.6
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 29
+        pct: 31
       - name: "brown rice flour"
-        pct: 25
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -266,10 +266,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

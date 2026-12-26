@@ -51,7 +51,7 @@ ingredients:
     quantity: 2
     item: zest of lemons
     grams: 4
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: boiled
   - raw: 90 ml fresh lemon juice (from 2 lemons)
@@ -99,18 +99,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 71
-    energyKj: 296
+    energyKcal: 78
+    energyKj: 325
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 19.4
+    carbs_g: 19.2
     fiber_g: 0.2
-    sugar_g: 18.2
+    sugar_g: 18.1
     sodium_mg: 5
-    availableCarb_g: 19.1
+    availableCarb_g: 19
   glycemic:
-    gi: 59
+    gi: 60
     gl: 11
     giBand: medium
     glBand: medium
@@ -129,23 +129,23 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -26.8
-    nr: 24.6
-    lim: 51.4
+    nrf: -24.6
+    nr: 22.1
+    lim: 46.7
     penalties:
       satFat: 0.1
-      freeSugar: 51
+      freeSugar: 46.4
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 91
+        pct: 90
       - name: "fresh lemon juice"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 12
+    vitC: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -156,28 +156,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.536
+    load: 7.529
     estimatedShare: 0
     ratios:
-      oligos: 0.047
-      fructose: 7.536
+      oligos: 0.045
+      fructose: 7.529
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.009
       gos_g: 0
-      excessFructose_g: 1.13
+      excessFructose_g: 1.129
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.14
+      total_g: 1.138
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

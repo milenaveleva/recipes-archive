@@ -63,7 +63,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 228
-    energyKj: 956
+    energyKj: 952
     protein_g: 0.6
     fat_g: 20
     satFat_g: 2.8
@@ -93,8 +93,8 @@ nutrition:
     score: 3
     band: low
     nrf: 4.7
-    nr: 18.1
-    lim: 13.4
+    nr: 18.2
+    lim: 13.5
     penalties:
       satFat: 6.2
       freeSugar: 7.2
@@ -104,7 +104,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 79
       - name: "honey"
-        pct: 13
+        pct: 15
       - name: "shallots"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -143,7 +143,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

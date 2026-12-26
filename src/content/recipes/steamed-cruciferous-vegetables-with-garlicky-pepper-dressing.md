@@ -110,22 +110,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 51
-    energyKj: 213
-    protein_g: 2.4
+    energyKj: 215
+    protein_g: 2.3
     fat_g: 1.4
     satFat_g: 0.1
-    carbs_g: 8.4
+    carbs_g: 8.3
     fiber_g: 1.6
     sugar_g: 5.4
     sodium_mg: 5
     availableCarb_g: 6.4
   glycemic:
-    gi: 57
+    gi: 58
     gl: 4
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 68
   nutriScore:
     grade: B
     points: 1
@@ -140,20 +140,20 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 114.4
-    nr: 133.3
-    lim: 18.9
+    nrf: 112.7
+    nr: 131.5
+    lim: 18.8
     penalties:
       satFat: 1.4
-      freeSugar: 17.1
+      freeSugar: 17
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 32
+        pct: 34
       - name: "hemp seeds"
-        pct: 27
-      - name: "rice vinegar"
+        pct: 29
+      - name: "broccoli florets"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -173,18 +173,18 @@ nutrition:
     load: 3.768
     estimatedShare: 0.101
     ratios:
-      oligos: 1.122
+      oligos: 1.124
       fructose: 2.629
       polyols: 3.768
       lactose: 0.002
     perServing:
-      fructan_g: 0.174
+      fructan_g: 0.175
       gos_g: 0.064
       excessFructose_g: 0.394
       lactose_g: 0.002
       sorbitol_g: 0.085
       mannitol_g: 0.754
-      total_g: 1.473
+      total_g: 1.474
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

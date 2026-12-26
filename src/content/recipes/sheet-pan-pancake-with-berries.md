@@ -82,7 +82,7 @@ ingredients:
     item: fresh strawberries
     note: sliced
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 100 g fresh blueberries
@@ -106,13 +106,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 383
-    energyKj: 1602
-    protein_g: 11.5
-    fat_g: 13.8
+    energyKj: 1604
+    protein_g: 11.4
+    fat_g: 13.7
     satFat_g: 3
     carbs_g: 56.7
     fiber_g: 6.4
-    sugar_g: 14.3
+    sugar_g: 14.4
     sodium_mg: 236
     availableCarb_g: 50.3
   glycemic:
@@ -135,8 +135,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.3
-    nr: 38.1
+    nrf: 29.3
+    nr: 39.1
     lim: 9.8
     penalties:
       satFat: 3.9
@@ -155,10 +155,10 @@ nutrition:
   micronutrients:
     phosphorus: 25
     manganese: 22
+    vitC: 19
     vitE: 19
     calcium: 19
     magnesium: 17
-    vitC: 16
     iron: 16
     selenium: 16
     riboflavin: 14
@@ -173,24 +173,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.502
+    load: 2.919
     estimatedShare: 0
     ratios:
       oligos: 2.408
-      fructose: 3.502
+      fructose: 2.918
       polyols: 0
       lactose: 1.108
     perServing:
       fructan_g: 0.496
       gos_g: 0.227
-      excessFructose_g: 0.525
+      excessFructose_g: 0.438
       lactose_g: 1.108
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.356
+      total_g: 2.268
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

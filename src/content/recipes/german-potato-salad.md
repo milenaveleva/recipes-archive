@@ -107,19 +107,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1181
-    protein_g: 5.7
-    fat_g: 11.4
+    energyKcal: 262
+    energyKj: 1094
+    protein_g: 5.4
+    fat_g: 11.3
     satFat_g: 1.6
-    carbs_g: 40.9
-    fiber_g: 5.7
-    sugar_g: 5.2
+    carbs_g: 37.2
+    fiber_g: 5.3
+    sugar_g: 4.7
     sodium_mg: 90
-    availableCarb_g: 35.2
+    availableCarb_g: 31.9
   glycemic:
     gi: 70
-    gl: 25
+    gl: 22
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -138,19 +138,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 47.3
-    lim: 4.3
+    nrf: 45.8
+    nr: 50.4
+    lim: 4.6
     penalties:
-      satFat: 2.9
+      satFat: 3.1
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "red baby potatoes"
-        pct: 56
+        pct: 54
       - name: "extra-virgin olive oil"
-        pct: 34
+        pct: 37
       - name: "green beans"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -160,7 +160,7 @@ nutrition:
     copper: 37
     vitB6: 26
     vitC: 25
-    niacin: 24
+    niacin: 23
     potassium: 23
     manganese: 19
     vitE: 18
@@ -171,7 +171,7 @@ nutrition:
     folate: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -199,9 +199,7 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

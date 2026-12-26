@@ -34,7 +34,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 medium yellow onion, finely diced
@@ -172,19 +172,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 608
-    energyKj: 2543
-    protein_g: 24.7
-    fat_g: 6
+    energyKcal: 559
+    energyKj: 2339
+    protein_g: 24
+    fat_g: 5.8
     satFat_g: 1
-    carbs_g: 115.9
-    fiber_g: 16.5
-    sugar_g: 5.9
+    carbs_g: 111.1
+    fiber_g: 16.4
+    sugar_g: 5.8
     sodium_mg: 685
-    availableCarb_g: 98.9
+    availableCarb_g: 94.3
   glycemic:
     gi: 57
-    gl: 55
+    gl: 52
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -196,26 +196,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
     score: 6
     band: moderate
-    nrf: 37.2
-    nr: 43.1
-    lim: 5.9
+    nrf: 40.1
+    nr: 46.4
+    lim: 6.4
     penalties:
-      satFat: 0.8
-      freeSugar: 0.1
-      sodium: 4.9
+      satFat: 0.9
+      freeSugar: 0.2
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "brown rice"
         pct: 48
       - name: "red kidney beans"
-        pct: 42
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -236,10 +236,9 @@ nutrition:
     riboflavin: 22
     vitK: 21
     choline: 13
-    vitE: 10
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 97.4
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -268,7 +267,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

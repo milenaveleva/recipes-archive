@@ -40,7 +40,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -170,19 +170,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1892
-    protein_g: 10.6
-    fat_g: 10.3
+    energyKcal: 416
+    energyKj: 1739
+    protein_g: 10.2
+    fat_g: 10.1
     satFat_g: 1.5
-    carbs_g: 82.5
-    fiber_g: 11.3
-    sugar_g: 11.4
+    carbs_g: 76.8
+    fiber_g: 10.9
+    sugar_g: 11.1
     sodium_mg: 381
-    availableCarb_g: 70.4
+    availableCarb_g: 65.2
   glycemic:
-    gi: 72
-    gl: 49
+    gi: 71
+    gl: 45
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -201,21 +201,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.1
-    nr: 68.5
-    lim: 5.5
+    nrf: 67.7
+    nr: 73.6
+    lim: 5.9
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.1
-      sodium: 3.7
+      sodium: 4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 55
+        pct: 53
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "oat milk"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -230,15 +230,15 @@ nutrition:
     thiamin: 28
     magnesium: 27
     iron: 25
-    vitE: 23
     pantothenicAcid: 22
+    vitE: 21
     phosphorus: 21
     folate: 16
     riboflavin: 15
     zinc: 14
   processing:
-    minimallyProcessedPct: 92.9
-    ultraProcessedPct: 1
+    minimallyProcessedPct: 92.2
+    ultraProcessedPct: 1.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -248,28 +248,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.491
+    load: 9.498
     estimatedShare: 0.072
     ratios:
-      oligos: 9.491
-      fructose: 0.287
-      polyols: 4.138
+      oligos: 9.498
+      fructose: 0.3
+      polyols: 5.111
       lactose: 0
     perServing:
-      fructan_g: 1.818
+      fructan_g: 1.819
       gos_g: 0.123
-      excessFructose_g: 0.043
+      excessFructose_g: 0.045
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.828
-      total_g: 2.811
+      sorbitol_g: 0.064
+      mannitol_g: 1.022
+      total_g: 3.074
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

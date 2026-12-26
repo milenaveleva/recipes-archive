@@ -189,19 +189,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1931
-    protein_g: 11.9
+    energyKcal: 438
+    energyKj: 1832
+    protein_g: 11.5
     fat_g: 3.6
     satFat_g: 0.1
-    carbs_g: 99.3
-    fiber_g: 9.7
-    sugar_g: 12.2
+    carbs_g: 94.7
+    fiber_g: 9.4
+    sugar_g: 11.8
     sodium_mg: 41
-    availableCarb_g: 89.5
+    availableCarb_g: 85.2
   glycemic:
     gi: 52
-    gl: 45
+    gl: 43
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -220,28 +220,28 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39
-    nr: 41.4
-    lim: 2.5
+    nrf: 40.6
+    nr: 43.3
+    lim: 2.6
     penalties:
       satFat: 0.1
-      freeSugar: 2
+      freeSugar: 2.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "brown rice elbow pasta"
-        pct: 64
+        pct: 65
       - name: "potatoes"
         pct: 14
       - name: "green peas"
-        pct: 10
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 40
     magnesium: 32
     copper: 31
-    niacin: 29
+    niacin: 28
     vitB6: 27
     manganese: 25
     thiamin: 19
@@ -255,7 +255,7 @@ nutrition:
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 99.4
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -264,21 +264,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.012
+    load: 7.014
     estimatedShare: 0.024
     ratios:
-      oligos: 7.012
+      oligos: 7.014
       fructose: 3.154
-      polyols: 0.423
+      polyols: 0.791
       lactose: 0
     perServing:
       fructan_g: 1.297
       gos_g: 0.125
       excessFructose_g: 0.473
       lactose_g: 0
-      sorbitol_g: 0.085
-      mannitol_g: 0.031
-      total_g: 2.01
+      sorbitol_g: 0.019
+      mannitol_g: 0.158
+      total_g: 2.072
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -286,7 +286,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

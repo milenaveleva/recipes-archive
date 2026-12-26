@@ -48,7 +48,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 3½ tbsp extra virgin olive oil
@@ -93,23 +93,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 502
-    energyKj: 2099
-    protein_g: 15.7
-    fat_g: 22.8
-    satFat_g: 5.5
-    carbs_g: 63.4
+    energyKcal: 462
+    energyKj: 1933
+    protein_g: 15.8
+    fat_g: 19.1
+    satFat_g: 4.9
+    carbs_g: 61.2
     fiber_g: 8.8
-    sugar_g: 4.9
+    sugar_g: 5
     sodium_mg: 378
-    availableCarb_g: 54.6
+    availableCarb_g: 52.3
   glycemic:
     gi: 49
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
     grade: B
     points: 2
@@ -122,45 +122,45 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 27.3
-    nr: 36.1
-    lim: 8.7
+    nrf: 31.4
+    nr: 40.2
+    lim: 8.8
     penalties:
-      satFat: 5.5
+      satFat: 5.3
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 56
+        pct: 60
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
       - name: "aged pecorino"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 113
-    manganese: 110
+    manganese: 111
     vitK: 65
     niacin: 49
-    copper: 48
-    vitE: 26
-    magnesium: 25
+    copper: 49
+    vitC: 27
+    magnesium: 26
+    vitE: 24
     zinc: 24
     thiamin: 22
-    vitC: 21
     phosphorus: 21
-    vitB6: 17
+    vitB6: 18
     pantothenicAcid: 15
     folate: 15
     iron: 15
     calcium: 14
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 81.5
+    minimallyProcessedPct: 87.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -173,22 +173,21 @@ nutrition:
     estimatedShare: 0.243
     ratios:
       oligos: 2.601
-      fructose: 1.15
-      polyols: 0.082
+      fructose: 1.231
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 0.541
       gos_g: 0.035
-      excessFructose_g: 0.173
+      excessFructose_g: 0.185
       lactose_g: 0
-      sorbitol_g: 0.016
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.765
+      total_g: 0.762
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -196,6 +195,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

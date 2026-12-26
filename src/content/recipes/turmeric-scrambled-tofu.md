@@ -77,16 +77,16 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 821
-    protein_g: 14.1
+    energyKcal: 195
+    energyKj: 814
+    protein_g: 14
     fat_g: 13
-    satFat_g: 1.8
+    satFat_g: 1.9
     carbs_g: 6.6
     fiber_g: 2.6
     sugar_g: 2.8
@@ -113,19 +113,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.2
-    nr: 78.6
-    lim: 9.4
+    nrf: 69.1
+    nr: 78.8
+    lim: 9.7
     penalties:
-      satFat: 4.7
+      satFat: 4.9
       freeSugar: 0
-      sodium: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "firm tofu"
         pct: 66
       - name: "olive oil"
-        pct: 20
+        pct: 21
       - name: "carrot"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -143,36 +143,35 @@ nutrition:
     thiamin: 12
     vitB6: 10
   processing:
-    minimallyProcessedPct: 32.7
+    minimallyProcessedPct: 32.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.355
-    estimatedShare: 0.43
+    load: 1.97
+    estimatedShare: 1
     ratios:
-      oligos: 1.355
+      oligos: 1.358
       fructose: 0.768
-      polyols: 0.38
+      polyols: 1.97
       lactose: 0
     perServing:
-      fructan_g: 0.188
+      fructan_g: 0.189
       gos_g: 0.147
       excessFructose_g: 0.115
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.076
-      total_g: 0.527
+      sorbitol_g: 0.041
+      mannitol_g: 0.394
+      total_g: 0.887
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

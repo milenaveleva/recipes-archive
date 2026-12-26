@@ -127,9 +127,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1966
-    protein_g: 15.5
+    energyKcal: 461
+    energyKj: 1928
+    protein_g: 15
     fat_g: 21.6
     satFat_g: 8.4
     carbs_g: 54.7
@@ -158,27 +158,27 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16
-    nr: 36.6
-    lim: 20.6
+    nrf: 15.3
+    nr: 36.3
+    lim: 21
     penalties:
-      satFat: 9
+      satFat: 9.1
       freeSugar: 0.4
-      sodium: 11.3
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 32
+        pct: 31
       - name: "Camembert"
         pct: 26
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 49
     thiamin: 40
-    niacin: 37
+    niacin: 36
     riboflavin: 35
     folate: 33
     copper: 28
@@ -187,17 +187,17 @@ nutrition:
     phosphorus: 25
     calcium: 21
     zinc: 20
-    vitE: 19
     manganese: 19
     vitC: 18
     pantothenicAcid: 16
     magnesium: 16
+    vitE: 15
     vitK: 12
     vitB12: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 39.1
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 39.6
+    ultraProcessedPct: 3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

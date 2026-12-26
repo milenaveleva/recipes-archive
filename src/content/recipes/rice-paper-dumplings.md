@@ -63,19 +63,19 @@ ingredients:
     cooking: fried
   - raw: ½ tbsp toasted sesame oil
     quantity: 0.5
-    unit: tbsp
+    unit: AU tbsp
     item: toasted sesame oil
-    grams: 6.8
-    milliliters: 7.3934
+    grams: 9.2
+    milliliters: 10
     fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: ½ tbsp low-sodium soy sauce
     quantity: 0.5
-    unit: tbsp
+    unit: AU tbsp
     item: low-sodium soy sauce
-    grams: 6.8
-    milliliters: 7.3934
+    grams: 9.1
+    milliliters: 10
     fdcId: 172473
     matchConfidence: medium
     cooking: fried
@@ -126,23 +126,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2472
-    protein_g: 20.2
-    fat_g: 28.2
-    satFat_g: 3.5
-    carbs_g: 70.4
+    energyKcal: 614
+    energyKj: 2568
+    protein_g: 20.3
+    fat_g: 30.6
+    satFat_g: 3.8
+    carbs_g: 68
     fiber_g: 7.4
     sugar_g: 7.3
-    sodium_mg: 1209
-    availableCarb_g: 62.7
+    sodium_mg: 1292
+    availableCarb_g: 60.5
   glycemic:
-    gi: 57
-    gl: 35
+    gi: 56
+    gl: 33
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 6
+    measuredGiPct: 7
   nutriScore:
     grade: C
     points: 3
@@ -150,42 +150,42 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 6
     band: moderate
-    nrf: 40.8
-    nr: 52.7
-    lim: 11.9
+    nrf: 37.1
+    nr: 49.3
+    lim: 12.3
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0
-      sodium: 8.9
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "rice paper sheets"
-        pct: 34
+        pct: 32
+      - name: "firm tofu"
+        pct: 20
       - name: "sunflower oil"
         pct: 20
-      - name: "firm tofu"
-        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    manganese: 63
     copper: 62
-    manganese: 62
     niacin: 50
     vitA: 49
     calcium: 47
-    vitE: 43
+    vitE: 34
+    riboflavin: 33
     vitC: 32
-    riboflavin: 32
     selenium: 29
+    magnesium: 27
     iron: 26
-    magnesium: 26
     pantothenicAcid: 25
     phosphorus: 25
     thiamin: 22
@@ -195,39 +195,37 @@ nutrition:
     vitB6: 17
     folate: 16
   processing:
-    minimallyProcessedPct: 44.1
+    minimallyProcessedPct: 46.1
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
+    rating: 8
+    band: high
     lowFodmap: false
-    load: 1.721
-    estimatedShare: 0.396
+    load: 3.861
+    estimatedShare: 0.797
     ratios:
-      oligos: 1.721
-      fructose: 0.367
-      polyols: 1.2
+      oligos: 1.75
+      fructose: 0.32
+      polyols: 3.861
       lactose: 0
     perServing:
-      fructan_g: 0.264
+      fructan_g: 0.273
       gos_g: 0.157
-      excessFructose_g: 0.055
+      excessFructose_g: 0.048
       lactose_g: 0
-      sorbitol_g: 0.064
-      mannitol_g: 0.24
-      total_g: 0.78
+      sorbitol_g: 0.128
+      mannitol_g: 0.772
+      total_g: 1.378
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

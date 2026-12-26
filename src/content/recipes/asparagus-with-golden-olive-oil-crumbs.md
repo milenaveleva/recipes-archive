@@ -44,23 +44,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 667
-    energyKj: 2791
-    protein_g: 18.1
+    energyKcal: 656
+    energyKj: 2744
+    protein_g: 17
     fat_g: 49.5
     satFat_g: 7.2
-    carbs_g: 43.9
-    fiber_g: 13.9
-    sugar_g: 11.9
+    carbs_g: 42.3
+    fiber_g: 13.2
+    sugar_g: 11
     sodium_mg: 271
-    availableCarb_g: 29.5
+    availableCarb_g: 28.7
   glycemic:
-    gi: 53
+    gi: 54
     gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: -4
@@ -72,33 +72,33 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 48.7
-    nr: 56.5
-    lim: 7.8
+    nrf: 46.2
+    nr: 54.1
+    lim: 7.9
     penalties:
-      satFat: 5.4
-      freeSugar: 0.6
+      satFat: 5.5
+      freeSugar: 0.7
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 63
+        pct: 64
       - name: "whole-wheat breadcrumbs"
-        pct: 22
+        pct: 21
       - name: "white asparagus"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 183
-    vitE: 118
     copper: 115
+    vitE: 101
     manganese: 86
     thiamin: 68
     iron: 64
-    niacin: 62
+    niacin: 61
     riboflavin: 59
     folate: 52
     selenium: 46
@@ -113,8 +113,8 @@ nutrition:
     choline: 17
     calcium: 16
   processing:
-    minimallyProcessedPct: 78.3
-    ultraProcessedPct: 21.7
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 21
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -124,21 +124,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.615
+    load: 47.295
     estimatedShare: 0.973
     ratios:
-      oligos: 47.615
+      oligos: 47.295
       fructose: 11.667
-      polyols: 2.25
+      polyols: 2.323
       lactose: 0
     perServing:
-      fructan_g: 9.5
+      fructan_g: 9.436
       gos_g: 0.108
       excessFructose_g: 1.75
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.45
-      total_g: 11.809
+      mannitol_g: 0.464
+      total_g: 11.759
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

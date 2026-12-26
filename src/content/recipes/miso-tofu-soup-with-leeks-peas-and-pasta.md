@@ -238,19 +238,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 467
-    energyKj: 1953
+    energyKcal: 461
+    energyKj: 1928
     protein_g: 33.1
     fat_g: 12.6
     satFat_g: 1.8
-    carbs_g: 62.3
+    carbs_g: 61
     fiber_g: 14.3
-    sugar_g: 10.2
-    sodium_mg: 592
-    availableCarb_g: 48
+    sugar_g: 10.1
+    sodium_mg: 593
+    availableCarb_g: 46.7
   glycemic:
     gi: 49
-    gl: 21
+    gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -269,44 +269,44 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.1
-    nr: 72.6
-    lim: 7.5
+    nrf: 67.1
+    nr: 74.7
+    lim: 7.6
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 0.1
-      sodium: 5.5
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "super firm tofu"
-        pct: 35
+        pct: 38
       - name: "whole-grain pasta"
-        pct: 33
+        pct: 31
       - name: "frozen green peas"
-        pct: 12
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 136
+    manganese: 139
+    copper: 96
     selenium: 95
-    copper: 95
-    vitK: 75
-    calcium: 68
+    vitK: 77
+    calcium: 69
     niacin: 66
-    thiamin: 62
-    iron: 41
+    thiamin: 63
+    iron: 42
+    vitC: 39
     magnesium: 39
+    phosphorus: 38
     zinc: 38
-    phosphorus: 37
-    vitC: 36
-    folate: 33
+    folate: 36
     vitB6: 31
     riboflavin: 29
-    pantothenicAcid: 16
-    potassium: 16
+    pantothenicAcid: 17
+    potassium: 17
     vitA: 14
   processing:
-    minimallyProcessedPct: 59.4
+    minimallyProcessedPct: 56.3
     ultraProcessedPct: 0.6
     band: minimally-processed
     containsUltraProcessed: true
@@ -322,16 +322,16 @@ nutrition:
     ratios:
       oligos: 25.934
       fructose: 3.416
-      polyols: 0.066
+      polyols: 0.06
       lactose: 0
     perServing:
       fructan_g: 4.917
       gos_g: 0.383
       excessFructose_g: 0.512
       lactose_g: 0
-      sorbitol_g: 0.013
+      sorbitol_g: 0.012
       mannitol_g: 0
-      total_g: 5.826
+      total_g: 5.825
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -341,7 +341,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

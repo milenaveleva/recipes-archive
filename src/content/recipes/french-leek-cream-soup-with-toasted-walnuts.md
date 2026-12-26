@@ -132,16 +132,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1354
+    energyKcal: 327
+    energyKj: 1367
     protein_g: 6.3
     fat_g: 19.7
     satFat_g: 2.3
     carbs_g: 33.2
     fiber_g: 4.4
     sugar_g: 10
-    sodium_mg: 677
-    availableCarb_g: 28.7
+    sodium_mg: 679
+    availableCarb_g: 28.9
   glycemic:
     gi: 33
     gl: 5
@@ -163,13 +163,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
+    nrf: 40.8
     nr: 53.7
-    lim: 13.1
+    lim: 13
     penalties:
       satFat: 3.6
       freeSugar: 0.4
-      sodium: 9.1
+      sodium: 9
     coverage: 1
     energySources:
       - name: "leeks"
@@ -177,28 +177,29 @@ nutrition:
       - name: "walnuts"
         pct: 22
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 86
-    manganese: 58
-    copper: 51
-    vitE: 36
+    manganese: 62
+    copper: 52
+    vitE: 34
     vitB6: 32
-    folate: 26
-    iron: 25
+    folate: 30
+    iron: 27
+    vitC: 24
     vitA: 22
-    vitC: 22
     magnesium: 19
-    thiamin: 15
+    thiamin: 16
     niacin: 14
-    calcium: 10
+    calcium: 11
+    potassium: 11
+    pantothenicAcid: 10
     phosphorus: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 79.1
-    ultraProcessedPct: 20.9
+    minimallyProcessedPct: 78.9
+    ultraProcessedPct: 21.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -231,6 +232,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

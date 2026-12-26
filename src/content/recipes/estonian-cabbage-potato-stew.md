@@ -95,16 +95,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1580
+    energyKcal: 367
+    energyKj: 1535
     protein_g: 11.9
     fat_g: 1
     satFat_g: 0.3
-    carbs_g: 84.9
+    carbs_g: 84.8
     fiber_g: 14.1
-    sugar_g: 15.5
-    sodium_mg: 981
-    availableCarb_g: 70.7
+    sugar_g: 15.9
+    sodium_mg: 986
+    availableCarb_g: 70.1
   glycemic:
     gi: 63
     gl: 42
@@ -119,51 +119,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 80.8
-    nr: 92.8
-    lim: 12
+    nrf: 87.8
+    nr: 100.3
+    lim: 12.4
     penalties:
       satFat: 0.4
-      freeSugar: 0.3
-      sodium: 11.3
+      freeSugar: 0.4
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "potatoes"
         pct: 69
+      - name: "onion"
+        pct: 9
       - name: "cabbage"
         pct: 9
-      - name: "onion"
-        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 155
-    vitC: 105
+    vitC: 115
     vitB6: 80
-    copper: 65
+    copper: 68
     vitA: 62
-    niacin: 49
-    potassium: 43
-    manganese: 39
-    thiamin: 37
-    pantothenicAcid: 33
+    niacin: 50
+    potassium: 47
+    manganese: 43
+    pantothenicAcid: 42
+    thiamin: 38
     riboflavin: 32
-    folate: 27
-    magnesium: 27
-    phosphorus: 24
-    iron: 23
-    zinc: 16
+    folate: 31
+    magnesium: 28
+    iron: 25
+    phosphorus: 25
+    zinc: 17
     choline: 13
-    calcium: 11
+    calcium: 12
+    selenium: 10
   processing:
-    minimallyProcessedPct: 96
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 95.7
+    ultraProcessedPct: 4.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -173,29 +174,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.778
+    load: 16.785
     estimatedShare: 0.141
     ratios:
-      oligos: 16.778
+      oligos: 16.785
       fructose: 0
-      polyols: 3.382
+      polyols: 5.679
       lactose: 0
     perServing:
-      fructan_g: 3.159
+      fructan_g: 3.16
       gos_g: 0.197
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.104
-      mannitol_g: 0.676
-      total_g: 4.136
+      sorbitol_g: 0.173
+      mannitol_g: 1.136
+      total_g: 4.666
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

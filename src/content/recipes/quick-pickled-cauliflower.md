@@ -107,8 +107,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 26
-    energyKj: 110
+    energyKcal: 19
+    energyKj: 80
     protein_g: 0.8
     fat_g: 0.1
     satFat_g: 0
@@ -131,28 +131,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
     score: 9
     band: high
-    nrf: 142.1
-    nr: 154.5
-    lim: 12.4
+    nrf: 158.1
+    nr: 175.2
+    lim: 17.1
     penalties:
-      satFat: 0.5
-      freeSugar: 11
-      sodium: 0.9
+      satFat: 0.7
+      freeSugar: 15.2
+      sodium: 1.2
     coverage: 1
     energySources:
-      - name: "apple cider vinegar"
-        pct: 36
       - name: "head cauliflower"
-        pct: 30
+        pct: 41
       - name: "honey"
-        pct: 20
+        pct: 31
+      - name: "red chilli pepper"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,12 +171,12 @@ nutrition:
     load: 4.666
     estimatedShare: 0.003
     ratios:
-      oligos: 0.161
+      oligos: 0.163
       fructose: 1.544
       polyols: 4.666
       lactose: 0
     perServing:
-      fructan_g: 0.027
+      fructan_g: 0.028
       gos_g: 0.005
       excessFructose_g: 0.232
       lactose_g: 0

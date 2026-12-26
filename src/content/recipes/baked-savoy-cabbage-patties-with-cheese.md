@@ -56,7 +56,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -95,23 +95,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1049
-    protein_g: 15.4
-    fat_g: 14.9
-    satFat_g: 5.3
-    carbs_g: 15.1
-    fiber_g: 5.1
-    sugar_g: 3.9
+    energyKcal: 237
+    energyKj: 992
+    protein_g: 14.9
+    fat_g: 14.4
+    satFat_g: 5.2
+    carbs_g: 14.4
+    fiber_g: 4.8
+    sugar_g: 3.6
     sodium_mg: 326
-    availableCarb_g: 9.8
+    availableCarb_g: 9.5
   glycemic:
-    gi: 57
+    gi: 59
     gl: 6
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: -1
@@ -119,27 +119,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 48
-    nr: 64.6
-    lim: 16.6
+    nrf: 49.8
+    nr: 67.2
+    lim: 17.4
     penalties:
-      satFat: 10.5
+      satFat: 11
       freeSugar: 0.5
-      sodium: 5.7
+      sodium: 6
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 29
       - name: "edam"
-        pct: 24
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,7 +150,7 @@ nutrition:
     choline: 25
     manganese: 25
     folate: 24
-    niacin: 23
+    niacin: 22
     phosphorus: 22
     vitB6: 21
     vitB12: 21
@@ -164,8 +164,8 @@ nutrition:
     thiamin: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 60.7
-    ultraProcessedPct: 39.3
+    minimallyProcessedPct: 60
+    ultraProcessedPct: 40
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -173,30 +173,32 @@ nutrition:
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.867
-    estimatedShare: 0
+    load: 0.593
+    estimatedShare: 1
     ratios:
       oligos: 0.229
       fructose: 0
-      polyols: 0.867
+      polyols: 0.593
       lactose: 0
     perServing:
       fructan_g: 0.04
       gos_g: 0.029
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.173
+      sorbitol_g: 0.119
       mannitol_g: 0
-      total_g: 0.242
+      total_g: 0.187
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

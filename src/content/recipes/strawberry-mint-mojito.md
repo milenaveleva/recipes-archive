@@ -19,7 +19,7 @@ ingredients:
     item: strawberries
     note: hulled and sliced
     grams: 72
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 10 mint leaves, fresh
@@ -70,16 +70,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 665
+    energyKcal: 173
+    energyKj: 722
     protein_g: 0.8
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 42.8
-    fiber_g: 1.7
-    sugar_g: 38.5
+    carbs_g: 42.9
+    fiber_g: 1.8
+    sugar_g: 39
     sodium_mg: 10
-    availableCarb_g: 41.1
+    availableCarb_g: 41
   glycemic:
     gi: 58
     gl: 23
@@ -88,8 +88,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: D
-    points: 9
+    grade: E
+    points: 10
     category: beverage
     version: "2023"
     coverage: 1
@@ -100,25 +100,25 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.8
-    nr: 53.2
-    lim: 44.4
+    nrf: 16.4
+    nr: 57.2
+    lim: 40.8
     penalties:
-      satFat: 0.1
-      freeSugar: 44
-      sodium: 0.3
+      satFat: 0
+      freeSugar: 40.6
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "raw honey"
         pct: 80
       - name: "strawberries"
-        pct: 14
+        pct: 13
       - name: "fresh lime juice"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 58
+    vitC: 71
     manganese: 15
     copper: 11
   processing:
@@ -131,28 +131,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.713
+    load: 15.033
     estimatedShare: 0
     ratios:
       oligos: 0.064
-      fructose: 16.712
+      fructose: 15.032
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.013
       gos_g: 0
-      excessFructose_g: 2.507
+      excessFructose_g: 2.255
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.52
+      total_g: 2.268
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

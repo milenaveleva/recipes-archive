@@ -37,8 +37,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 947
+    energyKcal: 220
+    energyKj: 922
     protein_g: 3.2
     fat_g: 13.6
     satFat_g: 7.2
@@ -67,19 +67,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.8
-    nr: 28.8
-    lim: 23
+    nrf: 5.9
+    nr: 29.6
+    lim: 23.6
     penalties:
-      satFat: 16
-      freeSugar: 6.1
-      sodium: 0.9
+      satFat: 16.4
+      freeSugar: 6.3
+      sodium: 1
     coverage: 1
     energySources:
       - name: "dark chocolate (60-69 % cocoa)"
-        pct: 76
+        pct: 75
       - name: "oat milk"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -91,7 +91,7 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 0
-    ultraProcessedPct: 75.9
+    ultraProcessedPct: 75.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -127,6 +127,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -43,7 +43,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: ¾ tsp ground cumin
@@ -221,16 +221,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1958
+    energyKcal: 469
+    energyKj: 1962
     protein_g: 10.1
     fat_g: 22.7
-    satFat_g: 4.1
-    carbs_g: 59.9
+    satFat_g: 4.4
+    carbs_g: 61.1
     fiber_g: 10
     sugar_g: 7.8
     sodium_mg: 72
-    availableCarb_g: 51.3
+    availableCarb_g: 51.1
   glycemic:
     gi: 60
     gl: 30
@@ -253,16 +253,16 @@ nutrition:
     score: 6
     band: moderate
     nrf: 46.2
-    nr: 51.3
-    lim: 5.2
+    nr: 51.6
+    lim: 5.4
     penalties:
-      satFat: 4.4
+      satFat: 4.7
       freeSugar: 0.1
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 25
+        pct: 26
       - name: "corn tortillas"
         pct: 25
       - name: "avocado flesh"
@@ -278,19 +278,19 @@ nutrition:
     manganese: 31
     vitA: 27
     phosphorus: 26
+    vitE: 25
     niacin: 24
-    vitE: 23
     magnesium: 22
     thiamin: 20
     pantothenicAcid: 20
     potassium: 20
-    iron: 18
     calcium: 17
+    iron: 17
     riboflavin: 15
     zinc: 13
   processing:
-    minimallyProcessedPct: 75.3
-    ultraProcessedPct: 24.7
+    minimallyProcessedPct: 75.5
+    ultraProcessedPct: 24.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -321,10 +321,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

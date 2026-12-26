@@ -110,9 +110,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1171
-    protein_g: 18.2
+    energyKcal: 277
+    energyKj: 1159
+    protein_g: 17.9
     fat_g: 17.1
     satFat_g: 5.7
     carbs_g: 16.2
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 58.6
-    lim: 15.6
+    nrf: 43.3
+    nr: 59
+    lim: 15.7
     penalties:
-      satFat: 10.2
+      satFat: 10.4
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "mozzarella"
-        pct: 28
+        pct: 27
       - name: "canned tuna"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -180,7 +180,7 @@ nutrition:
     magnesium: 13
     thiamin: 11
   processing:
-    minimallyProcessedPct: 51.4
+    minimallyProcessedPct: 50.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -194,16 +194,16 @@ nutrition:
     ratios:
       oligos: 6.031
       fructose: 1.053
-      polyols: 0.825
+      polyols: 0
       lactose: 0.106
     perServing:
       fructan_g: 1.147
       gos_g: 0.059
       excessFructose_g: 0.158
       lactose_g: 0.106
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.635
+      total_g: 1.47
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -215,6 +215,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

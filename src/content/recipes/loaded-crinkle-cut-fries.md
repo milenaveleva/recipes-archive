@@ -189,19 +189,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2399
-    protein_g: 18.2
+    energyKcal: 551
+    energyKj: 2305
+    protein_g: 18.1
     fat_g: 1.4
     satFat_g: 0.3
-    carbs_g: 127.9
-    fiber_g: 20.4
-    sugar_g: 12.9
+    carbs_g: 126.5
+    fiber_g: 20.1
+    sugar_g: 12.7
     sodium_mg: 91
-    availableCarb_g: 107.4
+    availableCarb_g: 106.3
   glycemic:
-    gi: 70
-    gl: 73
+    gi: 71
+    gl: 72
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -220,9 +220,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.4
-    nr: 83.4
-    lim: 1
+    nrf: 85.8
+    nr: 86.8
+    lim: 1.1
     penalties:
       satFat: 0.3
       freeSugar: 0.1
@@ -230,7 +230,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 60
+        pct: 61
       - name: "potato"
         pct: 15
       - name: "black beans, dry, soaked and cooked, to serve"
@@ -240,18 +240,18 @@ nutrition:
   micronutrients:
     vitC: 128
     vitB6: 115
-    copper: 100
+    copper: 101
     potassium: 68
-    niacin: 67
+    niacin: 66
     manganese: 65
     vitA: 64
+    thiamin: 51
     vitK: 50
-    thiamin: 50
     magnesium: 44
+    pantothenicAcid: 41
     iron: 41
-    pantothenicAcid: 40
-    folate: 39
-    phosphorus: 37
+    folate: 40
+    phosphorus: 38
     zinc: 24
     riboflavin: 23
     choline: 16
@@ -267,21 +267,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.799
+    load: 12.806
     estimatedShare: 0
     ratios:
-      oligos: 12.799
+      oligos: 12.806
       fructose: 1.754
-      polyols: 0.65
+      polyols: 3.37
       lactose: 0
     perServing:
-      fructan_g: 2.404
+      fructan_g: 2.405
       gos_g: 0.338
       excessFructose_g: 0.263
       lactose_g: 0
-      sorbitol_g: 0.052
-      mannitol_g: 0.13
-      total_g: 3.187
+      sorbitol_g: 0.078
+      mannitol_g: 0.674
+      total_g: 3.758
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -289,7 +289,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

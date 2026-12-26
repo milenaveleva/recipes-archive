@@ -21,7 +21,7 @@ ingredients:
     item: fresh strawberries
     note: finely chopped
     grams: 340
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 12 g coriander, fresh, finely chopped
@@ -92,12 +92,12 @@ nutrition:
     energyKcal: 17
     energyKj: 70
     protein_g: 0.4
-    fat_g: 0.2
+    fat_g: 0.1
     satFat_g: 0
-    carbs_g: 4
+    carbs_g: 4.1
     fiber_g: 1
-    sugar_g: 2.6
-    sodium_mg: 2
+    sugar_g: 2.8
+    sodium_mg: 1
     availableCarb_g: 3
   glycemic:
     gi: 43
@@ -113,24 +113,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 10
     band: excellent
-    nrf: 168.5
-    nr: 173.1
-    lim: 4.6
+    nrf: 171.1
+    nr: 175.5
+    lim: 4.4
     penalties:
-      satFat: 0.4
+      satFat: 0.2
       freeSugar: 3.8
-      sodium: 0.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "fresh strawberries"
-        pct: 81
+        pct: 80
       - name: "sugar"
         pct: 7
       - name: "spring onion greens"
@@ -138,7 +138,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 30
+    vitC: 38
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -146,24 +146,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.411
-    estimatedShare: 0.001
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.419
+    estimatedShare: 0.003
     ratios:
       oligos: 0.061
-      fructose: 1.41
+      fructose: 0.418
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.01
       gos_g: 0.002
-      excessFructose_g: 0.212
+      excessFructose_g: 0.063
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.224
+      total_g: 0.075
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

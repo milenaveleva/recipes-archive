@@ -186,16 +186,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1327
+    energyKcal: 321
+    energyKj: 1344
     protein_g: 22.7
     fat_g: 13.1
     satFat_g: 1.9
-    carbs_g: 30.7
-    fiber_g: 4.4
+    carbs_g: 30.3
+    fiber_g: 4.3
     sugar_g: 9.3
     sodium_mg: 1046
-    availableCarb_g: 26.3
+    availableCarb_g: 25.9
   glycemic:
     gi: 78
     gl: 20
@@ -217,20 +217,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34
-    nr: 56
-    lim: 22.1
+    nrf: 33.5
+    nr: 55.3
+    lim: 21.8
     penalties:
       satFat: 3
       freeSugar: 4.7
-      sodium: 14.3
+      sodium: 14.2
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 45
+        pct: 48
       - name: "whole-wheat panko breadcrumbs"
-        pct: 18
-      - name: "cornstarch"
+        pct: 17
+      - name: "sesame oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -249,8 +249,8 @@ nutrition:
     vitB6: 12
     folate: 12
   processing:
-    minimallyProcessedPct: 31.1
-    ultraProcessedPct: 18.5
+    minimallyProcessedPct: 29.6
+    ultraProcessedPct: 17.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -261,21 +261,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.864
+    load: 2.853
     estimatedShare: 0
     ratios:
       oligos: 2.721
-      fructose: 2.864
+      fructose: 2.853
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.444
       gos_g: 0.235
-      excessFructose_g: 0.43
+      excessFructose_g: 0.428
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.108
+      total_g: 1.107
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

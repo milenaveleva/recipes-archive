@@ -90,8 +90,8 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1111
+    energyKcal: 267
+    energyKj: 1117
     protein_g: 2.8
     fat_g: 14.4
     satFat_g: 5.9
@@ -120,12 +120,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.4
-    nr: 21.8
-    lim: 27.1
+    nrf: -5.3
+    nr: 21.6
+    lim: 27
     penalties:
       satFat: 11.1
-      freeSugar: 15.8
+      freeSugar: 15.7
       sodium: 0.1
     coverage: 1
     energySources:
@@ -134,7 +134,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 20
       - name: "sugar"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -144,8 +144,8 @@ nutrition:
     vitE: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 54.6
-    ultraProcessedPct: 45.4
+    minimallyProcessedPct: 54.8
+    ultraProcessedPct: 45.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

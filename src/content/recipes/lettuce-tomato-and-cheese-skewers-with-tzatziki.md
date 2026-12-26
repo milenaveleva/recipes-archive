@@ -31,7 +31,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 180
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 60 g blue cheese, cut into 12 cubes
@@ -102,23 +102,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 29
-    energyKj: 120
+    energyKcal: 30
+    energyKj: 126
     protein_g: 1.7
     fat_g: 1.8
     satFat_g: 1.2
-    carbs_g: 1.7
+    carbs_g: 2
     fiber_g: 0.4
-    sugar_g: 1.2
+    sugar_g: 1.3
     sodium_mg: 76
-    availableCarb_g: 1.2
+    availableCarb_g: 1.6
   glycemic:
-    gi: 25
+    gi: 26
     gl: 0
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 1
@@ -126,32 +126,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 72.1
-    lim: 32.1
+    nrf: 46
+    nr: 76.5
+    lim: 30.5
     penalties:
-      satFat: 20.3
-      freeSugar: 0.2
-      sodium: 11.6
+      satFat: 19.3
+      freeSugar: 0.1
+      sodium: 11
     coverage: 1
     energySources:
       - name: "blue cheese"
-        pct: 60
+        pct: 57
       - name: "cherry tomatoes"
-        pct: 12
-      - name: "blue cheese, crumbled"
-        pct: 10
+        pct: 16
+      - name: "low-fat plain yoghurt"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 30.2
+    minimallyProcessedPct: 33.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -163,29 +163,28 @@ nutrition:
     load: 0.408
     estimatedShare: 0
     ratios:
-      oligos: 0.038
+      oligos: 0.039
       fructose: 0.408
-      polyols: 0.018
-      lactose: 0.183
+      polyols: 0.001
+      lactose: 0.293
     perServing:
-      fructan_g: 0.001
+      fructan_g: 0.002
       gos_g: 0.006
       excessFructose_g: 0.061
-      lactose_g: 0.183
+      lactose_g: 0.293
       sorbitol_g: 0
-      mannitol_g: 0.004
-      total_g: 0.255
+      mannitol_g: 0
+      total_g: 0.363
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

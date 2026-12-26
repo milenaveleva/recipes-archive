@@ -117,9 +117,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 971
-    protein_g: 10
+    energyKcal: 240
+    energyKj: 1003
+    protein_g: 9.9
     fat_g: 11.3
     satFat_g: 1.9
     carbs_g: 26.6
@@ -147,21 +147,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 51.6
-    lim: 6.9
+    nrf: 43.3
+    nr: 50
+    lim: 6.7
     penalties:
-      satFat: 4.2
+      satFat: 4
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 47
+        pct: 48
       - name: "buckwheat flour"
-        pct: 25
+        pct: 24
       - name: "bananas"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -176,7 +176,7 @@ nutrition:
     potassium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 95.9
+    minimallyProcessedPct: 96.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -197,9 +197,9 @@ nutrition:
       gos_g: 0.317
       excessFructose_g: 0.007
       lactose_g: 0
-      sorbitol_g: 0.006
+      sorbitol_g: 0.013
       mannitol_g: 0.016
-      total_g: 0.722
+      total_g: 0.729
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -210,6 +210,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -150,24 +150,24 @@ ingredients:
     liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
+    grams: 36.5
+    milliliters: 40
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 423
-    energyKj: 1769
+    energyKcal: 466
+    energyKj: 1948
     protein_g: 5.9
-    fat_g: 33.1
-    satFat_g: 18.7
+    fat_g: 37.8
+    satFat_g: 19.4
     carbs_g: 30.7
     fiber_g: 10.5
     sugar_g: 7.8
-    sodium_mg: 44
+    sodium_mg: 45
     availableCarb_g: 20.2
   glycemic:
     gi: 51
@@ -190,40 +190,40 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.4
-    nr: 50
-    lim: 22.6
+    nrf: 25.7
+    nr: 47
+    lim: 21.3
     penalties:
-      satFat: 22.2
+      satFat: 20.8
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.4
     coverage: 0.97
     energySources:
       - name: "fresh coconut"
-        pct: 46
+        pct: 42
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 35
       - name: "yam"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 76
-    manganese: 52
-    copper: 42
-    vitE: 23
-    potassium: 18
+    vitC: 80
+    manganese: 54
+    copper: 43
+    vitE: 24
+    potassium: 20
+    vitK: 19
     iron: 17
-    vitK: 16
-    magnesium: 16
+    magnesium: 17
     vitB6: 15
+    pantothenicAcid: 14
     niacin: 13
     selenium: 13
-    pantothenicAcid: 12
-    phosphorus: 11
+    phosphorus: 12
+    folate: 11
+    zinc: 11
     thiamin: 10
-    folate: 10
-    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -256,8 +256,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

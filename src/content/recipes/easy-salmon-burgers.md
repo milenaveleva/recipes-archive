@@ -74,7 +74,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 33.8
     milliliters: 36.967
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 15 ml lemon juice
@@ -94,7 +94,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: fried
     proxyOk: true
@@ -108,23 +108,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1687
-    protein_g: 32.8
+    energyKcal: 388
+    energyKj: 1624
+    protein_g: 31.3
     fat_g: 26.7
-    satFat_g: 5.5
+    satFat_g: 5.6
     carbs_g: 6.1
     fiber_g: 1
     sugar_g: 0.8
     sodium_mg: 239
-    availableCarb_g: 5
+    availableCarb_g: 5.1
   glycemic:
-    gi: 75
+    gi: 73
     gl: 3
     giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 98
   nutriScore:
     grade: B
     points: 1
@@ -140,30 +140,30 @@ nutrition:
     score: 5
     band: moderate
     nrf: 29
-    nr: 38.7
-    lim: 9.7
+    nr: 39.2
+    lim: 10.2
     penalties:
-      satFat: 6.9
+      satFat: 7.2
       freeSugar: 0.3
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "salmon fillet"
         pct: 78
       - name: "garlic-infused olive oil"
-        pct: 12
+        pct: 13
       - name: "fresh whole-wheat breadcrumbs"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 153
-    niacin: 120
+    niacin: 118
     selenium: 72
     vitD: 67
     vitB6: 53
     pantothenicAcid: 40
-    vitE: 37
+    vitE: 36
     phosphorus: 32
     thiamin: 27
     choline: 22
@@ -175,7 +175,7 @@ nutrition:
     folate: 11
   processing:
     minimallyProcessedPct: 91
-    ultraProcessedPct: 8
+    ultraProcessedPct: 7.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -185,11 +185,11 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.235
+    load: 0.234
     estimatedShare: 0.091
     ratios:
-      oligos: 0.235
-      fructose: 0.087
+      oligos: 0.234
+      fructose: 0.085
       polyols: 0
       lactose: 0
     perServing:
@@ -205,9 +205,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

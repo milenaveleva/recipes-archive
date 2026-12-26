@@ -42,8 +42,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 105
-    energyKj: 439
+    energyKcal: 110
+    energyKj: 462
     protein_g: 1.3
     fat_g: 0.4
     satFat_g: 0.1
@@ -66,18 +66,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 37.1
-    nr: 44.8
-    lim: 7.7
+    nrf: 35.4
+    nr: 42.7
+    lim: 7.3
     penalties:
       satFat: 0.6
-      freeSugar: 6.9
+      freeSugar: 6.5
       sodium: 0.2
     coverage: 1
     energySources:
@@ -107,21 +107,22 @@ nutrition:
     ratios:
       oligos: 2
       fructose: 0
-      polyols: 0
+      polyols: 0.084
       lactose: 0
     perServing:
       fructan_g: 0.4
       gos_g: 0
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
-      total_g: 0.4
+      total_g: 0.417
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

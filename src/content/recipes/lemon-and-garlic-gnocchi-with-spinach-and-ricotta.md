@@ -51,7 +51,7 @@ ingredients:
     item: grated organic lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -101,19 +101,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 848
-    energyKj: 3548
-    protein_g: 26.3
+    energyKcal: 831
+    energyKj: 3475
+    protein_g: 26.1
     fat_g: 37.7
     satFat_g: 12.3
-    carbs_g: 104.5
+    carbs_g: 100.1
     fiber_g: 6.8
-    sugar_g: 8.9
+    sugar_g: 8.5
     sodium_mg: 909
-    availableCarb_g: 97.7
+    availableCarb_g: 93.3
   glycemic:
     gi: 65
-    gl: 63
+    gl: 60
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -132,19 +132,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.5
-    nr: 31.5
-    lim: 12
+    nrf: 19.1
+    nr: 31.3
+    lim: 12.2
     penalties:
-      satFat: 7.2
+      satFat: 7.4
       freeSugar: 0.1
-      sodium: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "ricotta"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,17 +152,17 @@ nutrition:
   micronutrients:
     vitK: 212
     vitA: 42
-    vitE: 39
     riboflavin: 34
     calcium: 34
+    vitE: 31
     niacin: 31
     vitB12: 27
     magnesium: 24
     vitC: 23
     phosphorus: 23
     manganese: 21
+    selenium: 19
     folate: 18
-    selenium: 18
     potassium: 17
     vitB6: 13
     iron: 12
@@ -170,8 +170,8 @@ nutrition:
     zinc: 11
     copper: 11
   processing:
-    minimallyProcessedPct: 23.5
-    ultraProcessedPct: 17.7
+    minimallyProcessedPct: 24.1
+    ultraProcessedPct: 18.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -181,28 +181,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.41
+    load: 10.412
     estimatedShare: 0.739
     ratios:
-      oligos: 10.41
-      fructose: 0.287
+      oligos: 10.412
+      fructose: 0.293
       polyols: 0
       lactose: 4.307
     perServing:
       fructan_g: 2.072
       gos_g: 0.01
-      excessFructose_g: 0.043
+      excessFructose_g: 0.044
       lactose_g: 4.307
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.432
+      total_g: 6.433
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

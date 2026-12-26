@@ -54,7 +54,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 37 ml orange juice
@@ -93,14 +93,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 720
+    energyKcal: 177
+    energyKj: 742
     protein_g: 5.7
     fat_g: 6.6
     satFat_g: 0.5
     carbs_g: 27.4
     fiber_g: 5.4
-    sugar_g: 19.4
+    sugar_g: 19.3
     sodium_mg: 48
     availableCarb_g: 19.8
   glycemic:
@@ -124,17 +124,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 122.1
-    nr: 127.3
-    lim: 5.2
+    nrf: 118.6
+    nr: 123.7
+    lim: 5
     penalties:
       satFat: 1.5
-      freeSugar: 2.5
+      freeSugar: 2.4
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "ripe plums"
-        pct: 44
+        pct: 43
       - name: "flaked almonds"
         pct: 39
       - name: "baby spinach"
@@ -167,21 +167,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.556
+    load: 11.551
     estimatedShare: 0
     ratios:
-      oligos: 0.599
-      fructose: 0.831
+      oligos: 0.598
+      fructose: 0.825
       polyols: 10.725
       lactose: 0
     perServing:
       fructan_g: 0.133
       gos_g: 0.014
-      excessFructose_g: 0.125
+      excessFructose_g: 0.124
       lactose_g: 0
       sorbitol_g: 2.145
       mannitol_g: 0
-      total_g: 2.417
+      total_g: 2.416
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -191,7 +191,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

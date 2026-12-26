@@ -133,16 +133,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1390
-    energyKj: 5814
-    protein_g: 65.8
+    energyKcal: 1342
+    energyKj: 5615
+    protein_g: 64.2
     fat_g: 53.6
     satFat_g: 24.9
-    carbs_g: 162.9
+    carbs_g: 162.8
     fiber_g: 24.2
     sugar_g: 6.9
     sodium_mg: 922
-    availableCarb_g: 138.7
+    availableCarb_g: 138.6
   glycemic:
     gi: 70
     gl: 95
@@ -164,26 +164,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.1
-    nr: 40.1
-    lim: 12
+    nrf: 28.8
+    nr: 41.3
+    lim: 12.4
     penalties:
-      satFat: 8.9
+      satFat: 9.3
       freeSugar: 0.2
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 53
+        pct: 52
+      - name: "ricotta"
+        pct: 14
       - name: "mozzarella"
         pct: 14
-      - name: "ricotta"
-        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 323
-    niacin: 150
+    niacin: 148
     copper: 128
     selenium: 120
     thiamin: 109
@@ -204,8 +204,8 @@ nutrition:
     choline: 17
     vitC: 11
   processing:
-    minimallyProcessedPct: 63.3
-    ultraProcessedPct: 13.5
+    minimallyProcessedPct: 62.4
+    ultraProcessedPct: 13.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -220,16 +220,16 @@ nutrition:
     ratios:
       oligos: 10.869
       fructose: 2.623
-      polyols: 0.009
+      polyols: 0
       lactose: 5.656
     perServing:
       fructan_g: 2.411
       gos_g: 0.71
       excessFructose_g: 0.393
       lactose_g: 5.656
-      sorbitol_g: 0.002
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 9.172
+      total_g: 9.17
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

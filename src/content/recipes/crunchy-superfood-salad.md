@@ -161,22 +161,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 291
-    energyKj: 1219
+    energyKj: 1216
     protein_g: 8.8
     fat_g: 20.9
     satFat_g: 6.6
-    carbs_g: 22.9
-    fiber_g: 9.7
-    sugar_g: 11.2
+    carbs_g: 22.4
+    fiber_g: 9.8
+    sugar_g: 11.1
     sodium_mg: 77
-    availableCarb_g: 12.2
+    availableCarb_g: 11.2
   glycemic:
-    gi: 38
+    gi: 41
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -191,11 +191,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79
-    nr: 92.5
+    nrf: 79.3
+    nr: 92.8
     lim: 13.5
     penalties:
-      satFat: 11.3
+      satFat: 11.4
       freeSugar: 1
       sodium: 1.1
     coverage: 1
@@ -203,7 +203,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 21
       - name: "pumpkin seeds"
-        pct: 17
+        pct: 18
       - name: "desiccated coconut"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -228,7 +228,7 @@ nutrition:
     potassium: 14
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 99.4
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -237,21 +237,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.361
+    load: 19.221
     estimatedShare: 0
     ratios:
       oligos: 2.627
       fructose: 13.773
-      polyols: 5.588
+      polyols: 5.447
       lactose: 0
     perServing:
       fructan_g: 0.482
       gos_g: 0.139
       excessFructose_g: 2.066
       lactose_g: 0
-      sorbitol_g: 1.118
+      sorbitol_g: 1.089
       mannitol_g: 0
-      total_g: 3.804
+      total_g: 3.776
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -259,9 +259,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

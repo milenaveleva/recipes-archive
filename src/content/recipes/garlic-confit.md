@@ -38,8 +38,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 99
-    energyKj: 414
-    protein_g: 1.7
+    energyKj: 413
+    protein_g: 1.6
     fat_g: 7.6
     satFat_g: 1.1
     carbs_g: 6.6
@@ -61,16 +61,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 21
-    nr: 26.5
-    lim: 5.5
+    nrf: 18
+    nr: 23.6
+    lim: 5.6
     penalties:
       satFat: 5.5
       freeSugar: 0
@@ -86,7 +86,6 @@ nutrition:
   micronutrients:
     manganese: 18
     vitB6: 17
-    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

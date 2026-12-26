@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 80
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp baking powder
@@ -81,7 +81,7 @@ ingredients:
     item: strawberries
     note: finely chopped
     grams: 55
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: fried
   - raw: 165 g strawberries, chopped
@@ -91,7 +91,7 @@ ingredients:
     item: strawberries
     note: chopped
     grams: 165
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 2 tsp arrowroot starch
@@ -128,66 +128,70 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 666
-    energyKj: 2786
-    protein_g: 13.6
-    fat_g: 7.5
-    satFat_g: 1.2
-    carbs_g: 146.3
-    fiber_g: 14.4
-    sugar_g: 71.9
-    sodium_mg: 797
-    availableCarb_g: 131.8
+    energyKcal: 650
+    energyKj: 2721
+    protein_g: 12.8
+    fat_g: 6.5
+    satFat_g: 1
+    carbs_g: 139.6
+    fiber_g: 13.5
+    sugar_g: 71.2
+    sodium_mg: 795
+    availableCarb_g: 126.1
   glycemic:
     gi: 55
-    gl: 73
+    gl: 69
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 30.6
-    nr: 52.2
-    lim: 21.6
+    nrf: 34
+    nr: 56
+    lim: 22
     penalties:
-      satFat: 0.9
-      freeSugar: 15.5
-      sodium: 5.2
+      satFat: 0.8
+      freeSugar: 15.9
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 46
+        pct: 43
       - name: "raw honey"
-        pct: 29
+        pct: 32
       - name: "strawberries"
-        pct: 11
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 105
-    phosphorus: 79
+    manganese: 143
+    vitC: 134
+    phosphorus: 98
     calcium: 59
-    manganese: 49
-    magnesium: 40
-    iron: 34
-    niacin: 22
-    copper: 21
-    vitB6: 18
-    potassium: 18
-    vitE: 12
-    pantothenicAcid: 10
+    copper: 51
+    magnesium: 36
+    iron: 31
+    niacin: 27
+    vitB6: 27
+    thiamin: 25
+    pantothenicAcid: 24
+    zinc: 23
+    potassium: 19
+    selenium: 13
+    folate: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 98
     ultraProcessedPct: 0
@@ -198,29 +202,36 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.398
+    load: 23.307
     estimatedShare: 0
     ratios:
-      oligos: 2.932
-      fructose: 28.398
-      polyols: 0
+      oligos: 3.05
+      fructose: 23.265
+      polyols: 0.042
       lactose: 0
     perServing:
-      fructan_g: 0.515
-      gos_g: 0.265
-      excessFructose_g: 4.26
+      fructan_g: 0.556
+      gos_g: 0.259
+      excessFructose_g: 3.49
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.008
       mannitol_g: 0
-      total_g: 5.039
+      total_g: 4.313
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

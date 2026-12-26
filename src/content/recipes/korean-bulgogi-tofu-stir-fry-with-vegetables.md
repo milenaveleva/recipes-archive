@@ -157,26 +157,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 922
-    energyKj: 3859
-    protein_g: 47
+    energyKcal: 940
+    energyKj: 3934
+    protein_g: 46.8
     fat_g: 44.1
     satFat_g: 5.9
-    carbs_g: 96.2
+    carbs_g: 95.9
     fiber_g: 13.4
     sugar_g: 18.5
     sodium_mg: 925
-    availableCarb_g: 82
+    availableCarb_g: 81.8
   glycemic:
     gi: 66
-    gl: 54
+    gl: 53
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -188,19 +188,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54
-    nr: 63.4
-    lim: 9.3
+    nrf: 52
+    nr: 61.2
+    lim: 9.2
     penalties:
-      satFat: 3.2
-      freeSugar: 1.8
-      sodium: 4.4
+      satFat: 3.1
+      freeSugar: 1.7
+      sodium: 4.3
     coverage: 1
     energySources:
-      - name: "brown jasmine rice"
-        pct: 32
       - name: "firm tofu"
-        pct: 31
+        pct: 33
+      - name: "brown jasmine rice"
+        pct: 30
       - name: "sunflower oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -217,16 +217,16 @@ nutrition:
     phosphorus: 66
     magnesium: 65
     zinc: 60
-    vitE: 52
+    pantothenicAcid: 51
     riboflavin: 49
     vitK: 47
-    pantothenicAcid: 47
     iron: 45
+    vitE: 43
     vitA: 36
     folate: 33
     potassium: 28
   processing:
-    minimallyProcessedPct: 67.3
+    minimallyProcessedPct: 65.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -235,21 +235,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.081
+    load: 10.085
     estimatedShare: 0.17
     ratios:
-      oligos: 10.081
-      fructose: 4.838
-      polyols: 0.903
+      oligos: 10.085
+      fructose: 4.788
+      polyols: 2.026
       lactose: 0
     perServing:
       fructan_g: 1.728
       gos_g: 0.501
-      excessFructose_g: 0.726
+      excessFructose_g: 0.718
       lactose_g: 0
-      sorbitol_g: 0.045
-      mannitol_g: 0.181
-      total_g: 3.18
+      sorbitol_g: 0.077
+      mannitol_g: 0.405
+      total_g: 3.43
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

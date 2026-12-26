@@ -90,8 +90,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 79
-    energyKj: 331
+    energyKcal: 86
+    energyKj: 360
     protein_g: 3
     fat_g: 0.5
     satFat_g: 0.1
@@ -99,9 +99,9 @@ nutrition:
     fiber_g: 3.9
     sugar_g: 0.7
     sodium_mg: 34
-    availableCarb_g: 14.2
+    availableCarb_g: 15.5
   glycemic:
-    gi: 35
+    gi: 39
     gl: 5
     giBand: low
     glBand: low
@@ -109,33 +109,31 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -10
+    points: -9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.033
   balance:
     score: 7
     band: moderate
-    nrf: 74.3
-    nr: 76.9
-    lim: 2.6
+    nrf: 68.3
+    nr: 70.6
+    lim: 2.4
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "dried mushrooms"
-        pct: 75
+        pct: 76
       - name: "garlic powder"
-        pct: 7
-      - name: "sheet nori, torn"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -165,7 +163,7 @@ nutrition:
     ratios:
       oligos: 5.405
       fructose: 0.244
-      polyols: 2.273
+      polyols: 1.775
       lactose: 0
     perServing:
       fructan_g: 1.047
@@ -173,17 +171,15 @@ nutrition:
       excessFructose_g: 0.037
       lactose_g: 0
       sorbitol_g: 0.073
-      mannitol_g: 0.455
-      total_g: 1.645
+      mannitol_g: 0.355
+      total_g: 1.545
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

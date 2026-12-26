@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 large cloves garlic, sliced
@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
   - raw: ¼ tsp crushed red pepper flakes
@@ -58,7 +58,7 @@ ingredients:
     item: butter beans
     note: dry
     grams: 81
-    fdcId: 175202
+    fdcId: 174252
     matchConfidence: medium
     cooking: boiled
     canned: true
@@ -92,9 +92,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: lemon zest
-    grams: 1
+    grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp honey
@@ -114,18 +114,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 147
-    energyKj: 617
-    protein_g: 7.8
+    energyKcal: 150
+    energyKj: 628
+    protein_g: 7.7
     fat_g: 3.6
     satFat_g: 0.5
-    carbs_g: 24.4
-    fiber_g: 6.2
-    sugar_g: 4.9
-    sodium_mg: 62
-    availableCarb_g: 18.2
+    carbs_g: 25.3
+    fiber_g: 7
+    sugar_g: 6.5
+    sodium_mg: 66
+    availableCarb_g: 18.3
   glycemic:
-    gi: 33
+    gi: 34
     gl: 5
     giBand: low
     glBand: low
@@ -138,45 +138,45 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 8
     band: high
-    nrf: 76.4
-    nr: 82.8
+    nrf: 86
+    nr: 92.5
     lim: 6.4
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 2.8
-      sodium: 1.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "butter beans"
-        pct: 56
+        pct: 53
       - name: "hummus"
-        pct: 16
+        pct: 15
       - name: "olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 84
-    manganese: 38
-    copper: 30
+    manganese: 37
+    copper: 25
+    vitC: 24
     folate: 22
-    vitC: 21
-    magnesium: 15
-    iron: 13
-    potassium: 12
-    vitA: 11
-    thiamin: 11
-    niacin: 11
-    zinc: 11
-    vitB6: 10
-    selenium: 10
+    magnesium: 18
+    iron: 15
+    vitA: 14
+    niacin: 13
+    potassium: 13
+    thiamin: 12
+    vitB6: 12
+    phosphorus: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 84.5
     ultraProcessedPct: 0
@@ -184,24 +184,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 10
     band: high
     lowFodmap: false
-    load: 4.612
-    estimatedShare: 0.13
+    load: 6.724
+    estimatedShare: 0.687
     ratios:
-      oligos: 4.612
+      oligos: 6.724
       fructose: 2.077
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 0.846
-      gos_g: 0.258
+      fructan_g: 0.814
+      gos_g: 0.924
       excessFructose_g: 0.312
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.416
+      total_g: 2.049
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -212,10 +212,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

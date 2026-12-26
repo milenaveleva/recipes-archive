@@ -100,10 +100,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp orange zest
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: orange zest
-    grams: 6
-    milliliters: 14.7868
+    grams: 8.1
+    milliliters: 20
     fdcId: 169103
     matchConfidence: high
     cooking: baked
@@ -118,8 +118,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1193
+    energyKcal: 286
+    energyKj: 1196
     protein_g: 9.2
     fat_g: 15.4
     satFat_g: 1.8
@@ -151,7 +151,7 @@ nutrition:
     band: moderate
     nrf: 33.5
     nr: 48.2
-    lim: 14.7
+    lim: 14.6
     penalties:
       satFat: 3.1
       freeSugar: 8.8
@@ -161,7 +161,7 @@ nutrition:
       - name: "almond flour"
         pct: 40
       - name: "quinoa flour"
-        pct: 23
+        pct: 22
       - name: "rice malt syrup"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,28 +186,27 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.636
-    estimatedShare: 0.934
+    load: 0.637
+    estimatedShare: 0.933
     ratios:
-      oligos: 0.636
-      fructose: 0.047
+      oligos: 0.637
+      fructose: 0.174
       polyols: 0.469
       lactose: 0
     perServing:
       fructan_g: 0.151
       gos_g: 0.033
-      excessFructose_g: 0.007
+      excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0.094
-      total_g: 0.292
+      total_g: 0.311
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

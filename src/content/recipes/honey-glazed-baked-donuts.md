@@ -130,8 +130,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1018
+    energyKcal: 250
+    energyKj: 1047
     protein_g: 2.7
     fat_g: 8.6
     satFat_g: 1.2
@@ -160,21 +160,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.8
-    nr: 17.1
-    lim: 24.9
+    nrf: -7.6
+    nr: 16.6
+    lim: 24.2
     penalties:
       satFat: 2.5
-      freeSugar: 21.4
+      freeSugar: 20.8
       sodium: 1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 40
+        pct: 42
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
       - name: "gluten-free oat flour"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

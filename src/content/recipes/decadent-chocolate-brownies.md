@@ -112,8 +112,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 668
+    energyKcal: 159
+    energyKj: 665
     protein_g: 2
     fat_g: 11.5
     satFat_g: 4
@@ -143,18 +143,18 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.6
-    nr: 24.9
-    lim: 24.3
+    nr: 25.1
+    lim: 24.5
     penalties:
-      satFat: 12.4
-      freeSugar: 11.3
+      satFat: 12.5
+      freeSugar: 11.4
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 25
       - name: "dark chocolate"
-        pct: 21
+        pct: 20
       - name: "sugar"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,8 +164,8 @@ nutrition:
     manganese: 16
     iron: 10
   processing:
-    minimallyProcessedPct: 65.5
-    ultraProcessedPct: 34.5
+    minimallyProcessedPct: 66.1
+    ultraProcessedPct: 33.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

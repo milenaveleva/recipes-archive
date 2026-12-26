@@ -147,26 +147,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 974
-    protein_g: 4.3
+    energyKcal: 232
+    energyKj: 969
+    protein_g: 4.2
     fat_g: 12.8
     satFat_g: 2
-    carbs_g: 27.1
-    fiber_g: 2.9
-    sugar_g: 15.9
+    carbs_g: 26.7
+    fiber_g: 3.7
+    sugar_g: 14.8
     sodium_mg: 4
-    availableCarb_g: 24.2
+    availableCarb_g: 23
   glycemic:
-    gi: 57
-    gl: 14
+    gi: 58
+    gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 78
   nutriScore:
     grade: D
-    points: 16
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -177,8 +177,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.1
-    nr: 26.1
+    nrf: 15.4
+    nr: 27.5
     lim: 12.1
     penalties:
       satFat: 4.2
@@ -186,12 +186,12 @@ nutrition:
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "old-fashioned rolled oats"
-        pct: 17
       - name: "canola oil"
         pct: 17
+      - name: "old-fashioned rolled oats"
+        pct: 15
       - name: "smooth peanut butter"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -120,8 +120,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1122
+    energyKcal: 274
+    energyKj: 1146
     protein_g: 5.1
     fat_g: 3.3
     satFat_g: 0.5
@@ -150,21 +150,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.7
-    nr: 28.8
-    lim: 9
+    nrf: 19.3
+    nr: 28.1
+    lim: 8.8
     penalties:
       satFat: 0.9
-      freeSugar: 5.4
+      freeSugar: 5.3
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "oat flour"
-        pct: 40
+        pct: 39
       - name: "tapioca starch"
-        pct: 22
+        pct: 23
       - name: "millet flour"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

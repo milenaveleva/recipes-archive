@@ -38,7 +38,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp Tabasco sauce (8–10 drops)
@@ -63,11 +63,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 614
-    energyKj: 2569
+    energyKcal: 617
+    energyKj: 2580
     protein_g: 11.9
     fat_g: 57.7
-    satFat_g: 28.7
+    satFat_g: 28.9
     carbs_g: 13.4
     fiber_g: 1.1
     sugar_g: 8.8
@@ -88,7 +88,7 @@ nutrition:
     isCheese: true
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.001
@@ -96,10 +96,10 @@ nutrition:
     score: 5
     band: moderate
     nrf: 17.9
-    nr: 44.5
-    lim: 26.6
+    nr: 44.6
+    lim: 26.7
     penalties:
-      satFat: 23.3
+      satFat: 23.4
       freeSugar: 0
       sodium: 3.3
     coverage: 1
@@ -107,14 +107,14 @@ nutrition:
       - name: "cream cheese"
         pct: 76
       - name: "olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 127
     vitA: 60
+    vitE: 34
     riboflavin: 34
-    vitE: 32
     vitB6: 21
     selenium: 21
     niacin: 19
@@ -125,8 +125,8 @@ nutrition:
     vitB12: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 23.6
-    ultraProcessedPct: 76.4
+    minimallyProcessedPct: 23.9
+    ultraProcessedPct: 76.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

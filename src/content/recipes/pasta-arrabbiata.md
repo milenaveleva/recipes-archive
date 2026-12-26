@@ -228,26 +228,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1926
-    protein_g: 13.3
-    fat_g: 4.4
+    energyKcal: 452
+    energyKj: 1893
+    protein_g: 13.1
+    fat_g: 4.3
     satFat_g: 0.3
-    carbs_g: 100.1
-    fiber_g: 11.1
-    sugar_g: 19.4
+    carbs_g: 95.9
+    fiber_g: 10.9
+    sugar_g: 19
     sodium_mg: 471
-    availableCarb_g: 88.5
+    availableCarb_g: 84.5
   glycemic:
     gi: 46
-    gl: 40
+    gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -259,9 +259,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.3
-    nr: 75.2
-    lim: 5.9
+    nrf: 70.4
+    nr: 76.3
+    lim: 6
     penalties:
       satFat: 0.3
       freeSugar: 1.1
@@ -269,10 +269,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice rotini"
-        pct: 64
+        pct: 63
       - name: "jarred crushed tomatoes"
-        pct: 13
-      - name: "red onion"
+        pct: 14
+      - name: "tomato paste"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -281,9 +281,9 @@ nutrition:
     vitC: 90
     copper: 67
     niacin: 42
+    magnesium: 39
     vitE: 38
     iron: 38
-    magnesium: 38
     vitB6: 37
     manganese: 34
     vitA: 33
@@ -296,7 +296,7 @@ nutrition:
     phosphorus: 13
     zinc: 12
   processing:
-    minimallyProcessedPct: 87.2
+    minimallyProcessedPct: 86
     ultraProcessedPct: 0.3
     band: minimally-processed
     containsUltraProcessed: true
@@ -307,21 +307,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.887
+    load: 23.889
     estimatedShare: 0.01
     ratios:
-      oligos: 23.887
+      oligos: 23.889
       fructose: 5.518
-      polyols: 1.47
+      polyols: 2.045
       lactose: 0
     perServing:
       fructan_g: 4.509
       gos_g: 0.286
       excessFructose_g: 0.828
       lactose_g: 0
-      sorbitol_g: 0.028
-      mannitol_g: 0.294
-      total_g: 5.944
+      sorbitol_g: 0.045
+      mannitol_g: 0.409
+      total_g: 6.077
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

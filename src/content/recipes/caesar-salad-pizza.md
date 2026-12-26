@@ -143,24 +143,24 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 75
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1866
-    protein_g: 8.7
+    energyKcal: 465
+    energyKj: 1947
+    protein_g: 8.8
     fat_g: 10.7
     satFat_g: 1.9
-    carbs_g: 85
-    fiber_g: 9.1
-    sugar_g: 10.4
-    sodium_mg: 63
-    availableCarb_g: 75.9
+    carbs_g: 87.8
+    fiber_g: 8.9
+    sugar_g: 10.8
+    sodium_mg: 62
+    availableCarb_g: 78.9
   glycemic:
-    gi: 71
-    gl: 51
+    gi: 70
+    gl: 53
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -179,11 +179,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61
-    nr: 63.9
-    lim: 2.9
+    nrf: 59.8
+    nr: 62.6
+    lim: 2.8
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 0.2
       sodium: 0.6
     coverage: 1
@@ -193,22 +193,22 @@ nutrition:
       - name: "cashews"
         pct: 28
       - name: "sweet potato"
-        pct: 26
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 97
+    vitA: 99
     vitK: 92
     copper: 92
     manganese: 53
-    vitC: 45
+    vitC: 47
     folate: 41
     vitB6: 32
     magnesium: 31
     pantothenicAcid: 28
     thiamin: 26
-    iron: 23
     potassium: 23
+    iron: 22
     phosphorus: 22
     zinc: 21
     niacin: 20
@@ -225,10 +225,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.914
+    load: 13.916
     estimatedShare: 0.265
     ratios:
-      oligos: 13.914
+      oligos: 13.916
       fructose: 3.578
       polyols: 0
       lactose: 0
@@ -239,7 +239,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.575
+      total_g: 3.576
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -148,19 +148,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 597
-    energyKj: 2497
-    protein_g: 20.8
+    energyKcal: 576
+    energyKj: 2409
+    protein_g: 20.5
     fat_g: 25.2
     satFat_g: 6
-    carbs_g: 77.7
-    fiber_g: 21
+    carbs_g: 78
+    fiber_g: 22.3
     sugar_g: 11.5
     sodium_mg: 453
-    availableCarb_g: 56.7
+    availableCarb_g: 55.7
   glycemic:
     gi: 42
-    gl: 22
+    gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -179,21 +179,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52
-    nr: 61
-    lim: 8.9
+    nrf: 53.9
+    nr: 63.1
+    lim: 9.3
     penalties:
-      satFat: 5
+      satFat: 5.2
       freeSugar: 0.7
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 31
+        pct: 30
       - name: "red kidney beans"
-        pct: 25
+        pct: 24
       - name: "avocado"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -201,10 +201,10 @@ nutrition:
     thiamin: 67
     folate: 65
     niacin: 62
-    vitE: 48
     selenium: 48
     vitB6: 47
     manganese: 46
+    vitE: 43
     magnesium: 39
     phosphorus: 39
     vitA: 37
@@ -218,8 +218,8 @@ nutrition:
     calcium: 20
     choline: 13
   processing:
-    minimallyProcessedPct: 68.8
-    ultraProcessedPct: 31.2
+    minimallyProcessedPct: 69.7
+    ultraProcessedPct: 30.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -229,29 +229,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.838
+    load: 15.842
     estimatedShare: 0.005
     ratios:
-      oligos: 15.838
+      oligos: 15.842
       fructose: 1.142
-      polyols: 0.3
+      polyols: 1.555
       lactose: 0
     perServing:
-      fructan_g: 2.922
+      fructan_g: 2.923
       gos_g: 0.58
       excessFructose_g: 0.171
       lactose_g: 0
-      sorbitol_g: 0.007
-      mannitol_g: 0.06
-      total_g: 3.741
+      sorbitol_g: 0.039
+      mannitol_g: 0.311
+      total_g: 4.025
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

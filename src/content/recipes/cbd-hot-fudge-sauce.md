@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 102
-    energyKj: 428
+    energyKcal: 103
+    energyKj: 433
     protein_g: 1.1
     fat_g: 5.4
     satFat_g: 1.1
@@ -98,14 +98,14 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -3.8
-    nr: 23.7
-    lim: 27.4
+    nrf: -3.7
+    nr: 23.4
+    lim: 27.1
     penalties:
-      satFat: 5.2
-      freeSugar: 22
+      satFat: 5.1
+      freeSugar: 21.8
       sodium: 0.2
     coverage: 1
     energySources:
@@ -120,8 +120,8 @@ nutrition:
   micronutrients:
     copper: 17
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 18.6
+    minimallyProcessedPct: 81.5
+    ultraProcessedPct: 18.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

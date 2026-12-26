@@ -87,22 +87,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 127
-    energyKj: 529
+    energyKj: 530
     protein_g: 1.1
     fat_g: 5.4
     satFat_g: 1.5
-    carbs_g: 18.8
-    fiber_g: 0.4
-    sugar_g: 12.3
+    carbs_g: 18.7
+    fiber_g: 0.8
+    sugar_g: 11.8
     sodium_mg: 15
-    availableCarb_g: 18.3
+    availableCarb_g: 17.9
   glycemic:
-    gi: 64
+    gi: 65
     gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 93
   nutriScore:
     grade: E
     points: 23
@@ -116,8 +116,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.9
-    nr: 13.1
+    nrf: -9.9
+    nr: 14.1
     lim: 24
     penalties:
       satFat: 5.9
@@ -126,7 +126,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 26
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 25
       - name: "brown rice flour"
@@ -136,8 +136,8 @@ nutrition:
   micronutrients:
     manganese: 14
   processing:
-    minimallyProcessedPct: 80.4
-    ultraProcessedPct: 19.6
+    minimallyProcessedPct: 80.1
+    ultraProcessedPct: 19.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

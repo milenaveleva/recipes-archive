@@ -208,8 +208,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 917
+    energyKcal: 224
+    energyKj: 938
     protein_g: 2.7
     fat_g: 9.6
     satFat_g: 2.1
@@ -224,7 +224,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: D
     points: 12
@@ -238,19 +238,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.2
-    nr: 16.6
-    lim: 22.8
+    nrf: -6.1
+    nr: 16.2
+    lim: 22.3
     penalties:
-      satFat: 4.7
-      freeSugar: 16.4
-      sodium: 1.7
+      satFat: 4.6
+      freeSugar: 16.1
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "sugar"
         pct: 26
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "brown rice flour"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -259,9 +259,9 @@ nutrition:
     manganese: 21
     vitE: 13
   processing:
-    minimallyProcessedPct: 75.3
-    ultraProcessedPct: 19.7
-    band: moderately-processed
+    minimallyProcessedPct: 74.2
+    ultraProcessedPct: 21
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"

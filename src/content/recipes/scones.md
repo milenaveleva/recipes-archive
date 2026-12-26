@@ -77,20 +77,20 @@ ingredients:
     item: olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1023
+    energyKcal: 247
+    energyKj: 1034
     protein_g: 3
     fat_g: 9.7
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 37.9
     fiber_g: 2
     sugar_g: 8.7
-    sodium_mg: 145
+    sodium_mg: 144
     availableCarb_g: 36
   glycemic:
     gi: 74
@@ -100,8 +100,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -113,18 +113,18 @@ nutrition:
     score: 4
     band: low
     nrf: 9.9
-    nr: 21.9
-    lim: 12
+    nr: 22
+    lim: 12.1
     penalties:
-      satFat: 2.8
+      satFat: 3
       freeSugar: 6.6
-      sodium: 2.6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 51
       - name: "olive oil"
-        pct: 27
+        pct: 28
       - name: "sugar"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -136,11 +136,11 @@ nutrition:
     vitB6: 14
     copper: 13
     magnesium: 12
+    vitE: 11
     thiamin: 11
     calcium: 11
-    vitE: 10
   processing:
-    minimallyProcessedPct: 97.2
+    minimallyProcessedPct: 97.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -169,6 +169,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

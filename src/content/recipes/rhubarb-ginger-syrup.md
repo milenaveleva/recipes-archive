@@ -56,23 +56,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 647
-    protein_g: 0.5
+    energyKcal: 157
+    energyKj: 658
+    protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 39.5
-    fiber_g: 0.9
-    sugar_g: 37.6
+    carbs_g: 39
+    fiber_g: 0.8
+    sugar_g: 37.5
     sodium_mg: 3
-    availableCarb_g: 38.5
+    availableCarb_g: 38.3
   glycemic:
     gi: 65
     gl: 25
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 9
@@ -86,19 +86,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -36.7
-    nr: 11.5
-    lim: 48.1
+    nrf: -36.5
+    nr: 10.8
+    lim: 47.3
     penalties:
       satFat: 0.1
-      freeSugar: 47.9
+      freeSugar: 47.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 93
+        pct: 94
       - name: "fresh rhubarb stalks"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -113,26 +113,25 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.026
-    estimatedShare: 1
+    load: 0.347
+    estimatedShare: 0
     ratios:
       oligos: 0.026
-      fructose: 0
+      fructose: 0.347
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0
-      excessFructose_g: 0
+      excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.005
+      total_g: 0.057
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

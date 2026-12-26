@@ -48,19 +48,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1059
-    protein_g: 5.2
+    energyKcal: 230
+    energyKj: 963
+    protein_g: 4.9
     fat_g: 6.9
     satFat_g: 1
-    carbs_g: 43.8
-    fiber_g: 5.3
-    sugar_g: 2.1
+    carbs_g: 39.6
+    fiber_g: 4.9
+    sugar_g: 1.9
     sodium_mg: 15
-    availableCarb_g: 38.5
+    availableCarb_g: 34.7
   glycemic:
     gi: 73
-    gl: 28
+    gl: 25
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -72,25 +72,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 49.4
-    nr: 51.7
-    lim: 2.2
+    nrf: 53.6
+    nr: 56
+    lim: 2.4
     penalties:
-      satFat: 2
+      satFat: 2.2
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 76
+        pct: 74
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -136,10 +136,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

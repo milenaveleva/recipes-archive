@@ -31,7 +31,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -161,11 +161,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1412
+    energyKcal: 334
+    energyKj: 1397
     protein_g: 8.8
-    fat_g: 27.8
-    satFat_g: 4.4
+    fat_g: 27
+    satFat_g: 4.2
     carbs_g: 18.1
     fiber_g: 6.4
     sugar_g: 7.1
@@ -192,9 +192,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.9
-    nr: 64
-    lim: 7.1
+    nrf: 57.3
+    nr: 64.4
+    lim: 7
     penalties:
       satFat: 6.4
       freeSugar: 0.1
@@ -202,18 +202,18 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 45
       - name: "tahini"
-        pct: 17
+        pct: 18
       - name: "pistachios"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 89
-    vitK: 70
+    vitK: 69
     copper: 42
-    vitE: 31
+    vitE: 30
     vitB6: 30
     folate: 28
     pantothenicAcid: 27
@@ -241,18 +241,18 @@ nutrition:
     load: 24.649
     estimatedShare: 0.001
     ratios:
-      oligos: 4.576
+      oligos: 4.588
       fructose: 1.986
       polyols: 24.649
       lactose: 0.887
     perServing:
-      fructan_g: 0.64
+      fructan_g: 0.642
       gos_g: 0.458
       excessFructose_g: 0.298
       lactose_g: 0.887
       sorbitol_g: 0.006
       mannitol_g: 4.93
-      total_g: 7.219
+      total_g: 7.221
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

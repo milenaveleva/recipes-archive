@@ -147,8 +147,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 978
+    energyKcal: 237
+    energyKj: 993
     protein_g: 2.9
     fat_g: 7.6
     satFat_g: 1
@@ -166,7 +166,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -178,17 +178,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.1
-    nr: 28
-    lim: 13.9
+    nrf: 13.9
+    nr: 27.6
+    lim: 13.7
     penalties:
       satFat: 2.2
-      freeSugar: 9.3
+      freeSugar: 9.2
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 32
+        pct: 31
       - name: "sunflower oil"
         pct: 23
       - name: "canned pumpkin purée"
@@ -202,7 +202,7 @@ nutrition:
     riboflavin: 11
     niacin: 11
   processing:
-    minimallyProcessedPct: 88.3
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

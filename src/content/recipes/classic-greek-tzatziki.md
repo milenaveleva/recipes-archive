@@ -82,14 +82,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 50
-    energyKj: 208
+    energyKcal: 51
+    energyKj: 215
     protein_g: 4
     fat_g: 2
     satFat_g: 0.9
     carbs_g: 4.6
     fiber_g: 0.6
-    sugar_g: 2.8
+    sugar_g: 2.7
     sodium_mg: 55
     availableCarb_g: 4
   glycemic:
@@ -98,7 +98,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 43
   nutriScore:
     grade: A
     points: -3
@@ -113,19 +113,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.5
-    nr: 70
-    lim: 14.5
+    nrf: 53.5
+    nr: 67.6
+    lim: 14.1
     penalties:
-      satFat: 9.4
+      satFat: 9.1
       freeSugar: 0.4
-      sodium: 4.8
-    coverage: 1
+      sodium: 4.7
+    coverage: 0.98
     energySources:
       - name: "full-fat Greek yogurt"
-        pct: 73
+        pct: 71
       - name: "cucumber"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -138,31 +138,30 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.978
-    estimatedShare: 0
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.5
+    estimatedShare: 1
     ratios:
       oligos: 0.678
       fructose: 0.496
-      polyols: 0.313
-      lactose: 0.978
+      polyols: 0.022
+      lactose: 1.5
     perServing:
       fructan_g: 0.133
       gos_g: 0.003
       excessFructose_g: 0.074
-      lactose_g: 0.978
+      lactose_g: 1.5
       sorbitol_g: 0
-      mannitol_g: 0.063
-      total_g: 1.251
+      mannitol_g: 0.004
+      total_g: 1.715
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -125,9 +125,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 409
-    energyKj: 1712
-    protein_g: 15.7
+    energyKcal: 406
+    energyKj: 1699
+    protein_g: 15.5
     fat_g: 14
     satFat_g: 5.8
     carbs_g: 57
@@ -155,21 +155,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18
-    nr: 36.5
-    lim: 18.5
+    nrf: 17.8
+    nr: 36.4
+    lim: 18.7
     penalties:
       satFat: 7.1
-      freeSugar: 7.9
+      freeSugar: 8
       sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 34
+        pct: 32
       - name: "ricotta"
         pct: 23
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -183,16 +183,16 @@ nutrition:
     vitB12: 24
     choline: 21
     zinc: 20
-    pantothenicAcid: 19
+    pantothenicAcid: 18
     magnesium: 18
-    thiamin: 16
     vitA: 15
+    thiamin: 15
     iron: 15
     vitB6: 13
-    vitE: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 72.9
-    ultraProcessedPct: 22.9
+    minimallyProcessedPct: 72.8
+    ultraProcessedPct: 23
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

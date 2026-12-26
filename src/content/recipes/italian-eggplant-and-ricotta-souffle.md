@@ -94,7 +94,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -129,11 +129,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1809
-    protein_g: 21
-    fat_g: 30.3
-    satFat_g: 10.7
+    energyKcal: 421
+    energyKj: 1760
+    protein_g: 20.3
+    fat_g: 29.9
+    satFat_g: 10.6
     carbs_g: 20.3
     fiber_g: 5.4
     sugar_g: 6.7
@@ -160,13 +160,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.3
-    nr: 45.2
-    lim: 17.8
+    nrf: 27.7
+    nr: 46
+    lim: 18.3
     penalties:
-      satFat: 12.4
+      satFat: 12.6
       freeSugar: 0.2
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "ricotta cheese"
@@ -199,8 +199,8 @@ nutrition:
     thiamin: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 43.6
-    ultraProcessedPct: 37.2
+    minimallyProcessedPct: 42.9
+    ultraProcessedPct: 37.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -212,21 +212,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.711
-    estimatedShare: 0.989
+    load: 2.861
+    estimatedShare: 1
     ratios:
       oligos: 1.987
       fructose: 0.02
-      polyols: 0.825
-      lactose: 2.711
+      polyols: 0
+      lactose: 2.861
     perServing:
       fructan_g: 0.301
       gos_g: 0.161
       excessFructose_g: 0.003
-      lactose_g: 2.711
-      sorbitol_g: 0.165
+      lactose_g: 2.861
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.341
+      total_g: 3.326
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

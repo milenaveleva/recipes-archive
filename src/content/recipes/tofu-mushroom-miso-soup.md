@@ -106,8 +106,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 688
+    energyKcal: 170
+    energyKj: 710
     protein_g: 14.9
     fat_g: 6
     satFat_g: 1
@@ -138,43 +138,43 @@ nutrition:
     score: 7
     band: moderate
     nrf: 62.6
-    nr: 90.1
-    lim: 27.5
+    nr: 89.3
+    lim: 26.6
     penalties:
-      satFat: 3
-      freeSugar: 4.8
-      sodium: 19.7
+      satFat: 2.9
+      freeSugar: 4.6
+      sodium: 19
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 51
+        pct: 53
       - name: "shiitake mushrooms"
         pct: 12
       - name: "low-sodium vegetable broth"
-        pct: 12
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 54
+    manganese: 56
+    pantothenicAcid: 50
+    copper: 49
     vitK: 48
-    copper: 48
-    niacin: 45
-    pantothenicAcid: 43
-    selenium: 37
+    niacin: 46
+    selenium: 38
     vitB6: 36
     riboflavin: 28
     calcium: 26
-    zinc: 23
-    phosphorus: 22
+    phosphorus: 24
+    zinc: 24
+    vitC: 18
+    iron: 18
     magnesium: 18
-    iron: 17
-    vitC: 16
-    folate: 16
-    potassium: 14
+    folate: 17
+    potassium: 15
     thiamin: 10
   processing:
-    minimallyProcessedPct: 28.8
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 28.7
+    ultraProcessedPct: 9.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,26 +184,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.947
-    estimatedShare: 0.383
+    load: 14.938
+    estimatedShare: 0.382
     ratios:
-      oligos: 14.947
-      fructose: 0.252
-      polyols: 0.904
+      oligos: 14.938
+      fructose: 0.219
+      polyols: 0.706
       lactose: 0
     perServing:
-      fructan_g: 2.766
-      gos_g: 0.276
-      excessFructose_g: 0.038
+      fructan_g: 2.764
+      gos_g: 0.275
+      excessFructose_g: 0.033
       lactose_g: 0
       sorbitol_g: 0.049
-      mannitol_g: 0.181
-      total_g: 3.309
+      mannitol_g: 0.141
+      total_g: 3.262
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

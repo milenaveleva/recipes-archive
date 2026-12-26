@@ -22,7 +22,7 @@ ingredients:
     item: fresh strawberries
     note: hulled and sliced
     grams: 455
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 170 g fresh blueberries
@@ -89,23 +89,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 94
-    energyKj: 392
+    energyKcal: 93
+    energyKj: 391
     protein_g: 1.8
-    fat_g: 0.4
+    fat_g: 0.3
     satFat_g: 0
-    carbs_g: 22.3
+    carbs_g: 21.9
     fiber_g: 2.1
-    sugar_g: 18.4
-    sodium_mg: 7
-    availableCarb_g: 20.2
+    sugar_g: 18.5
+    sodium_mg: 6
+    availableCarb_g: 19.8
   glycemic:
     gi: 59
     gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 2
@@ -119,25 +119,25 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.5
-    nr: 62.7
-    lim: 30.1
+    nrf: 42.7
+    nr: 72.5
+    lim: 29.8
     penalties:
       satFat: 0.1
-      freeSugar: 29.8
+      freeSugar: 29.5
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 54
+        pct: 56
       - name: "fresh strawberries"
-        pct: 16
+        pct: 15
       - name: "fresh blueberries"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 36
+    vitC: 44
     manganese: 16
   processing:
     minimallyProcessedPct: 100
@@ -146,24 +146,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 1.854
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.792
     estimatedShare: 0
     ratios:
       oligos: 0.003
-      fructose: 1.854
+      fructose: 0.792
       polyols: 0.057
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0
-      excessFructose_g: 0.278
+      excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.012
-      total_g: 0.29
+      total_g: 0.131
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -171,7 +171,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

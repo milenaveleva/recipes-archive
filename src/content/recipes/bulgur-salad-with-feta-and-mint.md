@@ -67,7 +67,7 @@ ingredients:
     quantity: 1
     item: grated zest of lemon
     grams: 6
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice (1 lemon)
@@ -125,23 +125,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 969
-    protein_g: 7.4
-    fat_g: 11.8
+    energyKcal: 230
+    energyKj: 961
+    protein_g: 7.3
+    fat_g: 11.7
     satFat_g: 4
-    carbs_g: 26.3
+    carbs_g: 25.4
     fiber_g: 3.4
     sugar_g: 4
     sodium_mg: 375
-    availableCarb_g: 22.8
+    availableCarb_g: 22
   glycemic:
     gi: 45
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 2
@@ -155,25 +155,25 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 57.6
-    lim: 15.8
+    nrf: 42.6
+    nr: 58.6
+    lim: 16
     penalties:
       satFat: 8.6
       freeSugar: 0.3
-      sodium: 7
-    coverage: 1
+      sodium: 7.1
+    coverage: 0.99
     energySources:
       - name: "bulgur"
-        pct: 37
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 26
       - name: "feta cheese"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 55
+    vitC: 57
     manganese: 24
     niacin: 20
     riboflavin: 17
@@ -184,7 +184,7 @@ nutrition:
     zinc: 14
     phosphorus: 13
   processing:
-    minimallyProcessedPct: 76.7
+    minimallyProcessedPct: 76.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -193,21 +193,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.694
+    load: 10.696
     estimatedShare: 0
     ratios:
-      oligos: 10.694
-      fructose: 1.133
-      polyols: 0.15
+      oligos: 10.696
+      fructose: 1.143
+      polyols: 0.052
       lactose: 0.006
     perServing:
       fructan_g: 2.129
       gos_g: 0.128
-      excessFructose_g: 0.17
+      excessFructose_g: 0.171
       lactose_g: 0.006
       sorbitol_g: 0.01
-      mannitol_g: 0.03
-      total_g: 2.473
+      mannitol_g: 0.002
+      total_g: 2.447
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

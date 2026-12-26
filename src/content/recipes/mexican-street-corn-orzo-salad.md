@@ -33,7 +33,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 420 g frozen sweet corn kernels
@@ -188,21 +188,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 347
-    energyKj: 1451
-    protein_g: 15.5
+    energyKcal: 352
+    energyKj: 1475
+    protein_g: 15.1
     fat_g: 10.4
-    satFat_g: 4.3
-    carbs_g: 56.2
+    satFat_g: 4.4
+    carbs_g: 55.1
     fiber_g: 10.9
-    sugar_g: 15.2
+    sugar_g: 14.9
     sodium_mg: 340
-    availableCarb_g: 45.1
+    availableCarb_g: 43.9
   glycemic:
-    gi: 45
-    gl: 20
+    gi: 46
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 93
   nutriScore:
@@ -212,28 +212,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
     score: 7
     band: moderate
-    nrf: 55.5
-    nr: 66.1
-    lim: 10.6
+    nrf: 54.2
+    nr: 64.7
+    lim: 10.5
     penalties:
       satFat: 6.2
       freeSugar: 0.1
-      sodium: 4.3
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "frozen sweet corn kernels"
-        pct: 29
+        pct: 31
       - name: "cannellini beans"
-        pct: 24
+        pct: 22
       - name: "whole-wheat orzo"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -241,7 +241,7 @@ nutrition:
     manganese: 63
     vitK: 56
     copper: 42
-    niacin: 39
+    niacin: 38
     riboflavin: 32
     selenium: 32
     vitB6: 26
@@ -274,15 +274,15 @@ nutrition:
       oligos: 7.067
       fructose: 0.843
       polyols: 2.778
-      lactose: 0.695
+      lactose: 1.067
     perServing:
       fructan_g: 1.176
       gos_g: 0.387
       excessFructose_g: 0.126
-      lactose_g: 0.695
+      lactose_g: 1.067
       sorbitol_g: 0.556
       mannitol_g: 0
-      total_g: 2.94
+      total_g: 3.311
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -291,7 +291,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

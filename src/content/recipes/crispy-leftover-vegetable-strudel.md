@@ -119,16 +119,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 505
-    energyKj: 2113
-    protein_g: 22.1
+    energyKcal: 499
+    energyKj: 2086
+    protein_g: 21.4
     fat_g: 27.5
     satFat_g: 10.8
-    carbs_g: 44.7
-    fiber_g: 5.8
-    sugar_g: 7.4
+    carbs_g: 44.6
+    fiber_g: 5.9
+    sugar_g: 8.4
     sodium_mg: 683
-    availableCarb_g: 38.9
+    availableCarb_g: 37.8
   glycemic:
     gi: 43
     gl: 16
@@ -150,13 +150,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.5
-    nr: 50.2
-    lim: 16.6
+    nrf: 33.8
+    nr: 50.6
+    lim: 16.8
     penalties:
-      satFat: 10.7
+      satFat: 10.8
       freeSugar: 0.1
-      sodium: 5.9
+      sodium: 6
     coverage: 1
     energySources:
       - name: "whole-wheat filo pastry"
@@ -171,7 +171,7 @@ nutrition:
     vitA: 66
     copper: 51
     riboflavin: 47
-    niacin: 46
+    niacin: 45
     manganese: 43
     selenium: 41
     phosphorus: 36
@@ -190,8 +190,8 @@ nutrition:
     iron: 15
     folate: 14
   processing:
-    minimallyProcessedPct: 37.5
-    ultraProcessedPct: 62.5
+    minimallyProcessedPct: 37.2
+    ultraProcessedPct: 62.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -203,21 +203,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.174
-    estimatedShare: 0
+    load: 7.362
+    estimatedShare: 0.452
     ratios:
-      oligos: 7.174
+      oligos: 7.178
       fructose: 2.026
-      polyols: 5.503
+      polyols: 7.362
       lactose: 0.068
     perServing:
-      fructan_g: 1.295
+      fructan_g: 1.296
       gos_g: 0.265
       excessFructose_g: 0.304
       lactose_g: 0.068
-      sorbitol_g: 0.06
-      mannitol_g: 1.101
-      total_g: 3.093
+      sorbitol_g: 0.126
+      mannitol_g: 1.473
+      total_g: 3.532
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -228,7 +228,9 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -48,26 +48,26 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 693
-    protein_g: 3.6
-    fat_g: 1.4
-    satFat_g: 0.3
-    carbs_g: 37.3
-    fiber_g: 5.5
+    energyKcal: 156
+    energyKj: 653
+    protein_g: 3.5
+    fat_g: 1.3
+    satFat_g: 0.2
+    carbs_g: 36.6
+    fiber_g: 5.4
     sugar_g: 19.2
     sodium_mg: 3
-    availableCarb_g: 28.7
+    availableCarb_g: 28.1
   glycemic:
-    gi: 50
+    gi: 49
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: -3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -78,8 +78,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
-    nr: 41
+    nrf: 42.2
+    nr: 43
     lim: 0.9
     penalties:
       satFat: 0.8
@@ -88,11 +88,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 46
+        pct: 44
       - name: "dried apricots"
-        pct: 29
+        pct: 30
       - name: "seasonal fruit"
-        pct: 25
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -109,27 +109,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.707
+    load: 20.25
     estimatedShare: 0
     ratios:
       oligos: 1.739
       fructose: 18.507
-      polyols: 1.2
+      polyols: 1.743
       lactose: 0
     perServing:
       fructan_g: 0.29
       gos_g: 0.1
       excessFructose_g: 2.776
       lactose_g: 0
-      sorbitol_g: 0.24
+      sorbitol_g: 0.349
       mannitol_g: 0
-      total_g: 3.406
+      total_g: 3.515
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

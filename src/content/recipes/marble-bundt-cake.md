@@ -24,7 +24,7 @@ ingredients:
     note: plus extra for the tin
     grams: 256.5
     milliliters: 280.9492
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 297 g sugar
@@ -130,11 +130,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1328
+    energyKcal: 322
+    energyKj: 1348
     protein_g: 3.5
     fat_g: 18.5
-    satFat_g: 3.1
+    satFat_g: 3.4
     carbs_g: 35.5
     fiber_g: 1.1
     sugar_g: 24.3
@@ -160,12 +160,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.5
-    nr: 15.2
-    lim: 20.7
+    nrf: -5.2
+    nr: 15.6
+    lim: 20.8
     penalties:
-      satFat: 4.9
-      freeSugar: 15.1
+      satFat: 5.2
+      freeSugar: 14.9
       sodium: 0.7
     coverage: 1
     energySources:
@@ -179,12 +179,12 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 26
-    vitE: 17
-    copper: 15
+    vitE: 20
+    copper: 16
     phosphorus: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 99.1
     ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
@@ -215,6 +215,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

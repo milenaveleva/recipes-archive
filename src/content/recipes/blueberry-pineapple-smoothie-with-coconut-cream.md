@@ -82,8 +82,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1745
+    energyKcal: 435
+    energyKj: 1822
     protein_g: 7.5
     fat_g: 27.5
     satFat_g: 14.8
@@ -112,20 +112,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.8
-    nr: 47
-    lim: 22.2
+    nrf: 23.4
+    nr: 44.6
+    lim: 21.3
     penalties:
-      satFat: 17.7
-      freeSugar: 2.4
+      satFat: 17
+      freeSugar: 2.3
       sodium: 2
     coverage: 1
     energySources:
       - name: "coconut cream"
         pct: 36
       - name: "almond butter"
-        pct: 24
-      - name: "almond milk"
+        pct: 23
+      - name: "blueberries"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -133,7 +133,7 @@ nutrition:
     manganese: 93
     copper: 60
     vitC: 56
-    vitE: 40
+    vitE: 38
     magnesium: 23
     niacin: 21
     riboflavin: 20
@@ -147,7 +147,7 @@ nutrition:
     folate: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 90.4
+    minimallyProcessedPct: 90.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -156,28 +156,28 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.53
+    load: 2.559
     estimatedShare: 0
     ratios:
       oligos: 1.925
       fructose: 2.53
-      polyols: 0
+      polyols: 0.029
       lactose: 0
     perServing:
       fructan_g: 0.423
       gos_g: 0.087
       excessFructose_g: 0.38
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 0.889
+      total_g: 0.895
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

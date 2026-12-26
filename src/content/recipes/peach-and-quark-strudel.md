@@ -96,7 +96,7 @@ ingredients:
     item: grated lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 30 g whole-wheat semolina
@@ -130,16 +130,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 631
-    energyKj: 2638
-    protein_g: 23.7
+    energyKcal: 635
+    energyKj: 2659
+    protein_g: 23.1
     fat_g: 25.6
     satFat_g: 9
-    carbs_g: 80.1
+    carbs_g: 80
     fiber_g: 4.3
-    sugar_g: 37.5
+    sugar_g: 37.3
     sodium_mg: 429
-    availableCarb_g: 75.5
+    availableCarb_g: 75.3
   glycemic:
     gi: 57
     gl: 42
@@ -160,13 +160,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.4
-    nr: 23.7
-    lim: 17.3
+    nrf: 6.1
+    nr: 23.3
+    lim: 17.2
     penalties:
       satFat: 7.1
-      freeSugar: 7.3
-      sodium: 3
+      freeSugar: 7.2
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "filo pastry"
@@ -178,7 +178,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 35
+    niacin: 34
     manganese: 34
     copper: 26
     vitE: 25
@@ -190,8 +190,8 @@ nutrition:
     potassium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 68.2
-    ultraProcessedPct: 31.8
+    minimallyProcessedPct: 68.5
+    ultraProcessedPct: 31.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -202,21 +202,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.41
+    load: 11.4
     estimatedShare: 0
     ratios:
-      oligos: 4.005
-      fructose: 9.535
+      oligos: 4.002
+      fructose: 9.525
       polyols: 1.875
       lactose: 3.045
     perServing:
       fructan_g: 0.74
       gos_g: 0.23
-      excessFructose_g: 1.43
+      excessFructose_g: 1.429
       lactose_g: 3.045
       sorbitol_g: 0.375
       mannitol_g: 0.155
-      total_g: 5.976
+      total_g: 5.973
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

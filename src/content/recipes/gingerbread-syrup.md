@@ -83,16 +83,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 49
-    energyKj: 204
+    energyKcal: 50
+    energyKj: 208
     protein_g: 0
     fat_g: 0
     satFat_g: 0
-    carbs_g: 12.5
+    carbs_g: 12.4
     fiber_g: 0.1
     sugar_g: 12.2
     sodium_mg: 3
-    availableCarb_g: 12.4
+    availableCarb_g: 12.3
   glycemic:
     gi: 66
     gl: 8
@@ -114,19 +114,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -32.1
-    nr: 18.2
-    lim: 50.3
+    nrf: -31.5
+    nr: 17.8
+    lim: 49.3
     penalties:
       satFat: 0
-      freeSugar: 50
+      freeSugar: 49
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 63
+        pct: 62
       - name: "molasses"
-        pct: 35
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -139,11 +139,11 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.349
+    load: 0.345
     estimatedShare: 0
     ratios:
       oligos: 0
-      fructose: 0.349
+      fructose: 0.345
       polyols: 0
       lactose: 0
     perServing:
@@ -158,12 +158,13 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

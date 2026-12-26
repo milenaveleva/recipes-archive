@@ -145,12 +145,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1744
+    energyKcal: 421
+    energyKj: 1762
     protein_g: 11.1
     fat_g: 27.8
     satFat_g: 9.5
-    carbs_g: 33.1
+    carbs_g: 33
     fiber_g: 3.7
     sugar_g: 22.5
     sodium_mg: 107
@@ -175,17 +175,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.4
-    nr: 34.4
-    lim: 20
+    nrf: 14.2
+    nr: 34
+    lim: 19.8
     penalties:
-      satFat: 11.4
-      freeSugar: 7.4
+      satFat: 11.3
+      freeSugar: 7.3
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "cocoa oat biscuits"
-        pct: 26
+        pct: 25
       - name: "plain cream cheese"
         pct: 17
       - name: "quark"
@@ -200,8 +200,8 @@ nutrition:
     magnesium: 13
     copper: 12
   processing:
-    minimallyProcessedPct: 45.2
-    ultraProcessedPct: 28.8
+    minimallyProcessedPct: 46
+    ultraProcessedPct: 28.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,7 +215,7 @@ nutrition:
     load: 5.539
     estimatedShare: 0
     ratios:
-      oligos: 0.825
+      oligos: 0.826
       fructose: 5.539
       polyols: 0
       lactose: 1.963

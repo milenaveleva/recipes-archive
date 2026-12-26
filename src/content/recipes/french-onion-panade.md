@@ -135,9 +135,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2159
-    protein_g: 22.4
+    energyKcal: 503
+    energyKj: 2106
+    protein_g: 21.8
     fat_g: 23.7
     satFat_g: 8.4
     carbs_g: 54.4
@@ -153,8 +153,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -166,17 +166,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.8
-    nr: 40.6
-    lim: 17.8
+    nrf: 22.6
+    nr: 40.9
+    lim: 18.3
     penalties:
-      satFat: 8.1
+      satFat: 8.3
       freeSugar: 1.2
-      sodium: 8.5
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "whole-wheat sourdough bread"
-        pct: 37
+        pct: 36
       - name: "Gruyère"
         pct: 24
       - name: "extra virgin olive oil"
@@ -186,13 +186,13 @@ nutrition:
   micronutrients:
     manganese: 87
     selenium: 53
-    niacin: 47
+    niacin: 46
     thiamin: 37
     calcium: 37
     phosphorus: 35
     copper: 33
-    vitE: 29
     zinc: 28
+    vitE: 27
     riboflavin: 26
     vitB6: 25
     pantothenicAcid: 22
@@ -206,8 +206,8 @@ nutrition:
     potassium: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 31.4
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 31.8
+    ultraProcessedPct: 1.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

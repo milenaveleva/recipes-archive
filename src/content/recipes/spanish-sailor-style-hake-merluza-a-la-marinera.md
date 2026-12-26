@@ -122,9 +122,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1004
-    protein_g: 26.5
+    energyKcal: 233
+    energyKj: 974
+    protein_g: 25.3
     fat_g: 11
     satFat_g: 1.7
     carbs_g: 9
@@ -153,33 +153,33 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48
-    nr: 58.5
-    lim: 10.5
+    nrf: 46.8
+    nr: 57.6
+    lim: 10.8
     penalties:
-      satFat: 3.4
+      satFat: 3.6
       freeSugar: 0.2
-      sodium: 6.8
+      sodium: 7
     coverage: 1
     energySources:
       - name: "hake fillets"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 39
       - name: "whole-wheat flour"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 58
-    niacin: 31
-    vitE: 22
+    niacin: 30
+    vitE: 18
     manganese: 16
     potassium: 15
     magnesium: 12
   processing:
-    minimallyProcessedPct: 98.2
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 98
+    ultraProcessedPct: 2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -209,7 +209,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

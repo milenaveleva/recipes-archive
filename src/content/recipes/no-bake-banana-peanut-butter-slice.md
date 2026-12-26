@@ -98,13 +98,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1324
+    energyKcal: 326
+    energyKj: 1365
     protein_g: 8.5
     fat_g: 17.4
     satFat_g: 6.3
-    carbs_g: 36.9
-    fiber_g: 6.5
+    carbs_g: 37.1
+    fiber_g: 6.7
     sugar_g: 19.2
     sodium_mg: 12
     availableCarb_g: 30.4
@@ -116,8 +116,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -128,21 +128,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.1
-    nr: 32.3
-    lim: 18.2
+    nrf: 13.9
+    nr: 31.5
+    lim: 17.6
     penalties:
-      satFat: 9.9
-      freeSugar: 8.1
+      satFat: 9.6
+      freeSugar: 7.8
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "peanut butter"
         pct: 43
-      - name: "buckwheat flakes"
-        pct: 14
       - name: "honey"
-        pct: 14
+        pct: 15
+      - name: "buckwheat flakes"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -158,8 +158,8 @@ nutrition:
     folate: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 96.9
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 96.8
+    ultraProcessedPct: 3.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -169,7 +169,7 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.209
+    load: 5.225
     estimatedShare: 0.006
     ratios:
       oligos: 1.248
@@ -181,9 +181,9 @@ nutrition:
       gos_g: 0.036
       excessFructose_g: 0.778
       lactose_g: 0
-      sorbitol_g: 0.005
+      sorbitol_g: 0.008
       mannitol_g: 0.012
-      total_g: 1.132
+      total_g: 1.135
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

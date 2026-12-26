@@ -94,8 +94,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 962
+    energyKcal: 238
+    energyKj: 997
     protein_g: 6.2
     fat_g: 13.2
     satFat_g: 5
@@ -124,21 +124,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.5
-    nr: 39.5
-    lim: 25
+    nrf: 14
+    nr: 38.2
+    lim: 24.1
     penalties:
-      satFat: 10.9
-      freeSugar: 4.5
-      sodium: 9.7
+      satFat: 10.5
+      freeSugar: 4.4
+      sodium: 9.3
     coverage: 1
     energySources:
-      - name: "feta"
-        pct: 32
       - name: "watermelon"
+        pct: 33
+      - name: "feta"
         pct: 31
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -157,7 +157,7 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 67.7
+    minimallyProcessedPct: 68.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -171,7 +171,7 @@ nutrition:
     ratios:
       oligos: 3.618
       fructose: 30.608
-      polyols: 2.85
+      polyols: 0
       lactose: 0.008
     perServing:
       fructan_g: 0.724
@@ -179,8 +179,8 @@ nutrition:
       excessFructose_g: 4.591
       lactose_g: 0.008
       sorbitol_g: 0
-      mannitol_g: 0.57
-      total_g: 5.893
+      mannitol_g: 0
+      total_g: 5.323
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -190,7 +190,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

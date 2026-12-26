@@ -29,7 +29,7 @@ ingredients:
     quantity: 0.75
     unit: tsp
     item: extra virgin olive oil
-    grams: 3.8
+    grams: 3.4
     milliliters: 3.69669
     fdcId: 92008112
     matchConfidence: high
@@ -105,14 +105,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 143
-    energyKj: 600
+    energyKj: 598
     protein_g: 5.1
-    fat_g: 5.1
+    fat_g: 5
     satFat_g: 0.7
     carbs_g: 21.1
     fiber_g: 3.5
     sugar_g: 3.7
-    sodium_mg: 752
+    sodium_mg: 753
     availableCarb_g: 17.6
   glycemic:
     gi: 56
@@ -135,41 +135,41 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 92
-    nr: 117.9
-    lim: 25.9
+    nrf: 93.3
+    nr: 119.3
+    lim: 26
     penalties:
       satFat: 2.4
       freeSugar: 0.7
-      sodium: 22.8
+      sodium: 22.9
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 40
+        pct: 39
       - name: "plant-based cooking cream"
         pct: 27
       - name: "baby spinach"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 256
     vitA: 37
-    vitC: 35
+    vitC: 36
+    folate: 35
     manganese: 35
-    folate: 34
+    copper: 26
     vitB6: 25
-    copper: 25
-    vitE: 19
+    vitE: 18
     magnesium: 18
-    potassium: 16
+    potassium: 17
     riboflavin: 15
     niacin: 15
+    iron: 15
     thiamin: 14
-    iron: 14
   processing:
-    minimallyProcessedPct: 65.3
-    ultraProcessedPct: 34.7
+    minimallyProcessedPct: 64.5
+    ultraProcessedPct: 35.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,6 +201,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

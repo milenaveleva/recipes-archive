@@ -70,7 +70,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 1 tbsp balsamic glaze
@@ -93,11 +93,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2170
+    energyKcal: 531
+    energyKj: 2221
     protein_g: 17
     fat_g: 30.3
-    satFat_g: 11.7
+    satFat_g: 12
     carbs_g: 52.2
     fiber_g: 8.7
     sugar_g: 40
@@ -117,16 +117,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 36.8
-    nr: 51
-    lim: 14.2
+    nrf: 36.3
+    nr: 50.3
+    lim: 14
     penalties:
       satFat: 11.3
       freeSugar: 1.2
@@ -143,14 +143,14 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 69
-    vitK: 54
+    vitK: 53
     niacin: 49
     vitC: 44
     manganese: 36
+    vitE: 34
     potassium: 34
-    vitE: 32
     vitA: 27
-    magnesium: 23
+    magnesium: 24
     pantothenicAcid: 22
     iron: 22
     thiamin: 18
@@ -161,8 +161,8 @@ nutrition:
     folate: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 61.3
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 62.5
+    ultraProcessedPct: 3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,7 +196,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

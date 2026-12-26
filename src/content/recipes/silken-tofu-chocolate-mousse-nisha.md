@@ -91,15 +91,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1669
+    energyKcal: 407
+    energyKj: 1702
     protein_g: 25.1
     fat_g: 18.6
     satFat_g: 1.8
     carbs_g: 38.1
     fiber_g: 9.3
     sugar_g: 25
-    sodium_mg: 157
+    sodium_mg: 164
     availableCarb_g: 28.8
   glycemic:
     gi: 49
@@ -115,27 +115,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 51.5
-    nr: 58.1
+    nrf: 50.4
+    nr: 57
     lim: 6.6
     penalties:
       satFat: 2.2
-      freeSugar: 2.7
-      sodium: 1.7
+      freeSugar: 2.6
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "almond butter"
         pct: 25
       - name: "Medjool dates"
-        pct: 22
+        pct: 23
       - name: "silken tofu"
-        pct: 21
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -155,8 +155,8 @@ nutrition:
     vitB6: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 62.4
-    ultraProcessedPct: 13.9
+    minimallyProcessedPct: 63.6
+    ultraProcessedPct: 14.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

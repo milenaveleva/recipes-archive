@@ -118,26 +118,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 729
-    energyKj: 3049
-    protein_g: 44.9
-    fat_g: 30.8
+    energyKcal: 694
+    energyKj: 2904
+    protein_g: 41.5
+    fat_g: 30.5
     satFat_g: 12.1
-    carbs_g: 70.9
-    fiber_g: 9.9
+    carbs_g: 68.1
+    fiber_g: 9.7
     sugar_g: 2.2
     sodium_mg: 1181
-    availableCarb_g: 60.9
+    availableCarb_g: 58.4
   glycemic:
-    gi: 58
-    gl: 34
+    gi: 57
+    gl: 33
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -149,19 +149,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.3
-    nr: 67.8
-    lim: 15.5
+    nrf: 53.8
+    nr: 70.1
+    lim: 16.3
     penalties:
-      satFat: 8.3
+      satFat: 8.7
       freeSugar: 0.2
-      sodium: 7
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "ricotta"
-        pct: 26
+        pct: 27
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 19
       - name: "whole-wheat durum semolina"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,7 +173,7 @@ nutrition:
     riboflavin: 74
     folate: 73
     selenium: 70
-    niacin: 67
+    niacin: 64
     magnesium: 63
     copper: 50
     vitB12: 46
@@ -189,8 +189,8 @@ nutrition:
     zinc: 33
     thiamin: 26
   processing:
-    minimallyProcessedPct: 64.2
-    ultraProcessedPct: 25.7
+    minimallyProcessedPct: 64.4
+    ultraProcessedPct: 27.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

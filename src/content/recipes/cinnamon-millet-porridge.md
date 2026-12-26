@@ -68,8 +68,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 306
-    energyKj: 1281
+    energyKcal: 307
+    energyKj: 1283
     protein_g: 10
     fat_g: 3.8
     satFat_g: 0.6
@@ -123,8 +123,8 @@ nutrition:
     thiamin: 17
     phosphorus: 15
     iron: 14
+    pantothenicAcid: 13
     folate: 12
-    pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 93.5
     ultraProcessedPct: 0
@@ -155,6 +155,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

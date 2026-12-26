@@ -58,16 +58,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 127
-    energyKj: 529
+    energyKcal: 125
+    energyKj: 522
     protein_g: 1.5
-    fat_g: 8.5
+    fat_g: 8.4
     satFat_g: 1
-    carbs_g: 11.7
+    carbs_g: 11.3
     fiber_g: 1.1
     sugar_g: 3.6
     sodium_mg: 1
-    availableCarb_g: 10.6
+    availableCarb_g: 10.2
   glycemic:
     gi: 59
     gl: 6
@@ -82,15 +82,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 13.3
-    nr: 22.9
-    lim: 9.6
+    nrf: 11.1
+    nr: 20.8
+    lim: 9.7
     penalties:
       satFat: 4.1
       freeSugar: 5.5
@@ -98,15 +98,15 @@ nutrition:
     coverage: 1
     energySources:
       - name: "popcorn kernels"
-        pct: 34
-      - name: "extra virgin olive oil"
-        pct: 27
+        pct: 32
       - name: "sunflower oil"
+        pct: 28
+      - name: "extra virgin olive oil"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 17
+    vitE: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

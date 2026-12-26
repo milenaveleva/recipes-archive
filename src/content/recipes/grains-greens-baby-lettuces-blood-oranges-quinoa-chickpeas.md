@@ -83,16 +83,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 631
-    protein_g: 3.2
-    fat_g: 9.3
+    energyKcal: 147
+    energyKj: 614
+    protein_g: 3.1
+    fat_g: 9.2
     satFat_g: 1.3
-    carbs_g: 14.5
-    fiber_g: 2.1
+    carbs_g: 13.9
+    fiber_g: 2
     sugar_g: 3.6
     sodium_mg: 13
-    availableCarb_g: 12.5
+    availableCarb_g: 11.9
   glycemic:
     gi: 48
     gl: 6
@@ -113,21 +113,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 45.9
-    lim: 4.7
+    nrf: 42.1
+    nr: 46.9
+    lim: 4.8
     penalties:
-      satFat: 4.3
+      satFat: 4.4
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 48
+        pct: 49
       - name: "quinoa"
-        pct: 29
+        pct: 27
       - name: "chickpeas"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,17 +150,17 @@ nutrition:
     estimatedShare: 0.104
     ratios:
       oligos: 0.567
-      fructose: 0.296
+      fructose: 0.249
       polyols: 0.057
       lactose: 0
     perServing:
       fructan_g: 0.079
       gos_g: 0.081
-      excessFructose_g: 0.044
+      excessFructose_g: 0.037
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.011
-      total_g: 0.22
+      total_g: 0.213
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -168,10 +168,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

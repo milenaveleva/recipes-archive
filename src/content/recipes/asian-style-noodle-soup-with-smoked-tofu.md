@@ -104,19 +104,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2139
+    energyKcal: 507
+    energyKj: 2121
     protein_g: 20.1
     fat_g: 23.3
     satFat_g: 3.4
-    carbs_g: 58
+    carbs_g: 56.1
     fiber_g: 4
     sugar_g: 3.9
     sodium_mg: 982
-    availableCarb_g: 53.7
+    availableCarb_g: 52.1
   glycemic:
     gi: 50
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -128,15 +128,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 27.8
-    nr: 39.7
-    lim: 11.8
+    nrf: 27.1
+    nr: 39.1
+    lim: 11.9
     penalties:
       satFat: 3.3
       freeSugar: 0.2
@@ -144,29 +144,29 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 35
+        pct: 34
       - name: "smoked tofu"
         pct: 26
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 58
+    copper: 60
     manganese: 49
     magnesium: 48
     vitA: 32
-    niacin: 29
-    vitE: 28
+    niacin: 30
+    pantothenicAcid: 29
     vitK: 27
-    pantothenicAcid: 24
+    vitE: 22
     iron: 17
-    phosphorus: 16
+    phosphorus: 17
     zinc: 16
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 71.5
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 71.2
+    ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -176,28 +176,27 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.905
-    estimatedShare: 0.767
+    load: 2.909
+    estimatedShare: 0.766
     ratios:
-      oligos: 2.905
+      oligos: 2.909
       fructose: 0
-      polyols: 0.868
+      polyols: 1.999
       lactose: 0
     perServing:
       fructan_g: 0.462
       gos_g: 0.185
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.017
-      mannitol_g: 0.174
-      total_g: 0.838
+      sorbitol_g: 0.049
+      mannitol_g: 0.4
+      total_g: 1.097
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Taiwan FDA Food Nutrition Database

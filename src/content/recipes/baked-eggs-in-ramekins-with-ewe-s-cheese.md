@@ -102,9 +102,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2318
-    protein_g: 33.4
+    energyKcal: 538
+    energyKj: 2251
+    protein_g: 33
     fat_g: 29.4
     satFat_g: 11.8
     carbs_g: 38.6
@@ -133,13 +133,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.7
-    nr: 46.8
-    lim: 23.1
+    nrf: 24.2
+    nr: 48
+    lim: 23.8
     penalties:
-      satFat: 10.7
+      satFat: 11
       freeSugar: 1.1
-      sodium: 11.4
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "slices whole-grain sourdough bread"
@@ -147,7 +147,7 @@ nutrition:
       - name: "eggs"
         pct: 26
       - name: "bryndza"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -174,8 +174,8 @@ nutrition:
     vitD: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 35.2
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 35.6
+    ultraProcessedPct: 3.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -204,11 +204,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

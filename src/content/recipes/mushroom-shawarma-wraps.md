@@ -220,8 +220,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 411
-    energyKj: 1718
+    energyKcal: 425
+    energyKj: 1777
     protein_g: 13.7
     fat_g: 14.6
     satFat_g: 2.9
@@ -251,21 +251,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.5
-    nr: 63.8
-    lim: 10.4
+    nrf: 51.7
+    nr: 61.7
+    lim: 10
     penalties:
-      satFat: 3.6
-      freeSugar: 4.6
+      satFat: 3.4
+      freeSugar: 4.4
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 30
+        pct: 31
       - name: "red lentil tortillas"
-        pct: 28
+        pct: 26
       - name: "portobello mushrooms"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -286,10 +286,10 @@ nutrition:
     zinc: 31
     folate: 28
     vitA: 22
-    vitE: 20
+    vitE: 19
     choline: 13
   processing:
-    minimallyProcessedPct: 72
+    minimallyProcessedPct: 74.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -298,12 +298,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.454
+    load: 24.451
     estimatedShare: 0.151
     ratios:
-      oligos: 24.454
+      oligos: 24.451
       fructose: 6.598
-      polyols: 17.345
+      polyols: 18.391
       lactose: 0
     perServing:
       fructan_g: 4.29
@@ -311,18 +311,16 @@ nutrition:
       excessFructose_g: 0.99
       lactose_g: 0
       sorbitol_g: 0.2
-      mannitol_g: 3.469
-      total_g: 9.902
+      mannitol_g: 3.678
+      total_g: 10.11
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

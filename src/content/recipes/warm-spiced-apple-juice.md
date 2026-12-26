@@ -77,8 +77,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 490
+    energyKcal: 118
+    energyKj: 494
     protein_g: 0.3
     fat_g: 0.4
     satFat_g: 0.1
@@ -108,12 +108,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -24.3
-    nr: 17.2
-    lim: 41.5
+    nrf: -24.1
+    nr: 17.1
+    lim: 41.2
     penalties:
       satFat: 0.3
-      freeSugar: 40.8
+      freeSugar: 40.5
       sodium: 0.4
     coverage: 1
     energySources:
@@ -133,26 +133,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 54.505
-    estimatedShare: 0.078
+    load: 54.916
+    estimatedShare: 0
     ratios:
       oligos: 0.001
-      fructose: 51.271
-      polyols: 3.234
+      fructose: 51.27
+      polyols: 3.646
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 7.691
+      excessFructose_g: 7.69
       lactose_g: 0
-      sorbitol_g: 0.647
+      sorbitol_g: 0.729
       mannitol_g: 0
-      total_g: 8.338
+      total_g: 8.42
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

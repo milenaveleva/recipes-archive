@@ -88,7 +88,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
@@ -134,19 +134,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 720
-    energyKj: 3014
-    protein_g: 25.7
-    fat_g: 25.7
-    satFat_g: 6.4
-    carbs_g: 104.7
+    energyKcal: 695
+    energyKj: 2908
+    protein_g: 25.5
+    fat_g: 24.2
+    satFat_g: 6.2
+    carbs_g: 101.1
     fiber_g: 14.5
-    sugar_g: 19.8
+    sugar_g: 19.3
     sodium_mg: 481
-    availableCarb_g: 90.2
+    availableCarb_g: 86.6
   glycemic:
     gi: 47
-    gl: 40
+    gl: 39
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -165,21 +165,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.6
-    nr: 34.5
-    lim: 9.9
+    nrf: 25.2
+    nr: 35.3
+    lim: 10.1
     penalties:
-      satFat: 4.4
-      freeSugar: 2.5
-      sodium: 2.9
+      satFat: 4.5
+      freeSugar: 2.6
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 39
+        pct: 40
       - name: "chickpeas"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -196,15 +196,15 @@ nutrition:
     magnesium: 33
     pantothenicAcid: 32
     iron: 29
-    vitE: 28
-    vitK: 22
+    vitE: 26
+    vitK: 21
     vitC: 20
     vitB12: 18
     calcium: 15
     potassium: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 90.6
+    minimallyProcessedPct: 90.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -218,7 +218,7 @@ nutrition:
     ratios:
       oligos: 13.528
       fructose: 4.671
-      polyols: 0.375
+      polyols: 0.027
       lactose: 0.008
     perServing:
       fructan_g: 2.531
@@ -226,8 +226,8 @@ nutrition:
       excessFructose_g: 0.701
       lactose_g: 0.008
       sorbitol_g: 0
-      mannitol_g: 0.075
-      total_g: 3.773
+      mannitol_g: 0.005
+      total_g: 3.703
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -148,8 +148,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1263
+    energyKcal: 301
+    energyKj: 1261
     protein_g: 13.7
     fat_g: 14.7
     satFat_g: 2
@@ -179,9 +179,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.9
-    nr: 90.5
-    lim: 7.5
+    nrf: 83.4
+    nr: 91
+    lim: 7.6
     penalties:
       satFat: 3.3
       freeSugar: 0.2
@@ -189,7 +189,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 20
       - name: "head cauliflower"
@@ -199,13 +199,13 @@ nutrition:
   micronutrients:
     vitC: 114
     manganese: 82
-    folate: 49
-    copper: 48
-    vitK: 47
+    folate: 50
+    copper: 49
+    vitK: 48
     vitB6: 40
-    pantothenicAcid: 36
+    pantothenicAcid: 38
+    thiamin: 29
     niacin: 29
-    thiamin: 28
     vitE: 25
     choline: 24
     potassium: 22
@@ -213,9 +213,9 @@ nutrition:
     phosphorus: 21
     magnesium: 18
     zinc: 18
-    iron: 15
+    iron: 16
   processing:
-    minimallyProcessedPct: 95.4
+    minimallyProcessedPct: 95.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -227,18 +227,18 @@ nutrition:
     load: 31.691
     estimatedShare: 0.001
     ratios:
-      oligos: 11.984
+      oligos: 12
       fructose: 1.873
       polyols: 31.691
       lactose: 0
     perServing:
-      fructan_g: 2.26
+      fructan_g: 2.263
       gos_g: 0.327
       excessFructose_g: 0.281
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 6.338
-      total_g: 9.21
+      total_g: 9.213
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -251,6 +251,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

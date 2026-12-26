@@ -148,23 +148,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 458
-    energyKj: 1917
-    protein_g: 34.7
-    fat_g: 11.9
-    satFat_g: 1.9
-    carbs_g: 58.7
-    fiber_g: 8.8
-    sugar_g: 10.3
+    energyKcal: 464
+    energyKj: 1943
+    protein_g: 33.5
+    fat_g: 11.6
+    satFat_g: 1.8
+    carbs_g: 60.9
+    fiber_g: 8.7
+    sugar_g: 12.4
     sodium_mg: 761
-    availableCarb_g: 49.9
+    availableCarb_g: 52.2
   glycemic:
     gi: 49
-    gl: 23
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -1
@@ -172,39 +172,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 50.8
-    lim: 10.1
+    nrf: 39.1
+    nr: 49.1
+    lim: 10
     penalties:
       satFat: 2
       freeSugar: 0.9
-      sodium: 7.2
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
         pct: 37
       - name: "seitan strips"
-        pct: 32
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 107
-    niacin: 95
+    niacin: 94
     manganese: 90
     copper: 57
     vitK: 38
     thiamin: 29
-    vitE: 28
     iron: 27
+    vitE: 26
     zinc: 24
     magnesium: 23
     vitB6: 22
@@ -216,8 +216,8 @@ nutrition:
     riboflavin: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 23.8
-    ultraProcessedPct: 76.2
+    minimallyProcessedPct: 23.9
+    ultraProcessedPct: 76.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -229,12 +229,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.003
+    load: 9.002
     estimatedShare: 0
     ratios:
-      oligos: 9.003
+      oligos: 9.002
       fructose: 3.443
-      polyols: 0.188
+      polyols: 0.023
       lactose: 0.008
     perServing:
       fructan_g: 1.728
@@ -242,8 +242,8 @@ nutrition:
       excessFructose_g: 0.516
       lactose_g: 0.008
       sorbitol_g: 0.005
-      mannitol_g: 0.038
-      total_g: 2.64
+      mannitol_g: 0.003
+      total_g: 2.606
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -257,7 +257,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

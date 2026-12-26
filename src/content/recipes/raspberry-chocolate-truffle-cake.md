@@ -42,7 +42,7 @@ ingredients:
     item: olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 ml plant-based cream
@@ -76,15 +76,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 840
+    energyKcal: 213
+    energyKj: 893
     protein_g: 2.9
     fat_g: 15.7
-    satFat_g: 4.5
+    satFat_g: 4.6
     carbs_g: 15.9
     fiber_g: 1.6
     sugar_g: 11.8
-    sodium_mg: 21
+    sodium_mg: 20
     availableCarb_g: 14.2
   glycemic:
     gi: 29
@@ -106,28 +106,28 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -0.7
-    nr: 22.3
-    lim: 23
+    nrf: -0.6
+    nr: 21.3
+    lim: 21.9
     penalties:
-      satFat: 11.2
-      freeSugar: 11.4
+      satFat: 10.8
+      freeSugar: 10.7
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "semisweet chocolate"
-        pct: 56
+        pct: 59
       - name: "olive oil"
-        pct: 30
+        pct: 28
       - name: "eggs"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 10
+    vitE: 11
   processing:
-    minimallyProcessedPct: 40
-    ultraProcessedPct: 60
+    minimallyProcessedPct: 37.7
+    ultraProcessedPct: 62.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -159,6 +159,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

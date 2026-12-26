@@ -46,7 +46,7 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: extra virgin olive oil
-    grams: 57.4
+    grams: 54
     milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: medium
@@ -88,26 +88,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2174
-    protein_g: 17.9
-    fat_g: 20.5
-    satFat_g: 4.6
-    carbs_g: 71
+    energyKcal: 504
+    energyKj: 2111
+    protein_g: 17.8
+    fat_g: 19.7
+    satFat_g: 4.5
+    carbs_g: 68.4
     fiber_g: 8.9
-    sugar_g: 5.3
+    sugar_g: 5.2
     sodium_mg: 264
-    availableCarb_g: 62
+    availableCarb_g: 59.5
   glycemic:
     gi: 49
-    gl: 28
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -119,19 +119,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.8
-    nr: 37.4
+    nrf: 30.5
+    nr: 37.3
     lim: 6.7
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 54
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
       - name: "Parmesan"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -139,15 +139,15 @@ nutrition:
   micronutrients:
     manganese: 122
     selenium: 121
-    vitK: 72
+    vitK: 71
     copper: 52
     niacin: 49
     phosphorus: 30
-    vitE: 29
     magnesium: 28
     zinc: 27
     vitB6: 23
     iron: 23
+    vitE: 22
     thiamin: 22
     folate: 19
     calcium: 19
@@ -156,7 +156,7 @@ nutrition:
     vitC: 12
     vitA: 11
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -194,6 +194,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

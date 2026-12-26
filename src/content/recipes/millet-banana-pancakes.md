@@ -106,8 +106,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 895
-    energyKj: 3743
+    energyKcal: 917
+    energyKj: 3836
     protein_g: 16.1
     fat_g: 6.8
     satFat_g: 1
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.4
-    nr: 28.7
-    lim: 15.3
+    nrf: 13.1
+    nr: 28
+    lim: 14.9
     penalties:
-      satFat: 0.6
-      freeSugar: 11.7
-      sodium: 3
+      satFat: 0.5
+      freeSugar: 11.4
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "millet flour"
-        pct: 51
+        pct: 49
       - name: "banana"
-        pct: 23
+        pct: 24
       - name: "raw honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -180,21 +180,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.031
+    load: 22.2
     estimatedShare: 0
     ratios:
       oligos: 6.554
       fructose: 22.031
-      polyols: 0
+      polyols: 0.169
       lactose: 0
     perServing:
       fructan_g: 1.534
       gos_g: 0.032
       excessFructose_g: 3.305
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.034
       mannitol_g: 0
-      total_g: 4.87
+      total_g: 4.904
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -205,6 +205,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

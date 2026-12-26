@@ -91,7 +91,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 159
-    energyKj: 664
+    energyKj: 665
     protein_g: 2.7
     fat_g: 7.2
     satFat_g: 1.2
@@ -124,7 +124,7 @@ nutrition:
     nr: 24.3
     lim: 7.8
     penalties:
-      satFat: 3.8
+      satFat: 3.7
       freeSugar: 0.8
       sodium: 3.2
     coverage: 1
@@ -140,8 +140,8 @@ nutrition:
   micronutrients:
     manganese: 43
     phosphorus: 14
-    niacin: 12
     vitE: 11
+    niacin: 11
     vitB6: 10
   processing:
     minimallyProcessedPct: 96.6

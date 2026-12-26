@@ -149,13 +149,13 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1346
+    energyKcal: 319
+    energyKj: 1335
     protein_g: 26.1
     fat_g: 18.6
     satFat_g: 4.7
     carbs_g: 13.5
-    fiber_g: 2.8
+    fiber_g: 2.7
     sugar_g: 7.3
     sodium_mg: 506
     availableCarb_g: 9.9
@@ -180,13 +180,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75
-    nr: 89.5
-    lim: 14.5
+    nrf: 75.7
+    nr: 90.2
+    lim: 14.6
     penalties:
-      satFat: 7.2
+      satFat: 7.3
       freeSugar: 0.4
-      sodium: 6.8
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "eggs"
@@ -220,7 +220,7 @@ nutrition:
     magnesium: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 76.3
+    minimallyProcessedPct: 76.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -235,15 +235,15 @@ nutrition:
       oligos: 7.334
       fructose: 1.537
       polyols: 0.151
-      lactose: 0.913
+      lactose: 1.4
     perServing:
       fructan_g: 1.402
       gos_g: 0.065
       excessFructose_g: 0.231
-      lactose_g: 0.913
+      lactose_g: 1.4
       sorbitol_g: 0.03
       mannitol_g: 0
-      total_g: 2.64
+      total_g: 3.128
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -251,7 +251,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

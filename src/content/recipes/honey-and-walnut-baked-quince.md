@@ -88,8 +88,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1345
+    energyKcal: 337
+    energyKj: 1411
     protein_g: 2.9
     fat_g: 15.4
     satFat_g: 1.7
@@ -112,27 +112,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 29.2
-    nr: 42.9
-    lim: 13.6
+    nrf: 27.9
+    nr: 40.9
+    lim: 13
     penalties:
-      satFat: 2.6
-      freeSugar: 11
+      satFat: 2.5
+      freeSugar: 10.5
       sodium: 0
     coverage: 1
     energySources:
-      - name: "walnuts"
-        pct: 33
       - name: "quinces (about 1 kg)"
-        pct: 32
+        pct: 33
+      - name: "walnuts"
+        pct: 31
       - name: "honey"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

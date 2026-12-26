@@ -89,16 +89,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 672
-    protein_g: 4.6
+    energyKcal: 158
+    energyKj: 660
+    protein_g: 4.5
     fat_g: 4.9
     satFat_g: 1.4
     carbs_g: 25.7
     fiber_g: 3.8
     sugar_g: 5
     sodium_mg: 120
-    availableCarb_g: 21.6
+    availableCarb_g: 21.8
   glycemic:
     gi: 79
     gl: 17
@@ -120,13 +120,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.5
-    nr: 62
-    lim: 7.5
+    nrf: 55.3
+    nr: 63
+    lim: 7.6
     penalties:
       satFat: 4.3
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "yellow potatoes"
@@ -149,7 +149,7 @@ nutrition:
     folate: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 87.1
+    minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -164,15 +164,15 @@ nutrition:
       oligos: 1.089
       fructose: 0.236
       polyols: 0
-      lactose: 0.008
+      lactose: 0.045
     perServing:
       fructan_g: 0.202
       gos_g: 0.016
       excessFructose_g: 0.035
-      lactose_g: 0.008
+      lactose_g: 0.045
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.261
+      total_g: 0.298
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -180,10 +180,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

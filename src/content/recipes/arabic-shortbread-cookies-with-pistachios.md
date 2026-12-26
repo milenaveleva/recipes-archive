@@ -55,8 +55,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 67
-    energyKj: 282
+    energyKcal: 68
+    energyKj: 286
     protein_g: 0.9
     fat_g: 3.9
     satFat_g: 0.5
@@ -86,11 +86,11 @@ nutrition:
     score: 3
     band: low
     nrf: 6.3
-    nr: 20
-    lim: 13.7
+    nr: 19.8
+    lim: 13.5
     penalties:
-      satFat: 4
-      freeSugar: 9.7
+      satFat: 3.9
+      freeSugar: 9.6
       sodium: 0
     coverage: 1
     energySources:
@@ -99,7 +99,7 @@ nutrition:
       - name: "whole spelt flour"
         pct: 31
       - name: "honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

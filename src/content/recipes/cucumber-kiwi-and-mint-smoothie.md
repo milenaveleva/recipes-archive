@@ -83,8 +83,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 480
+    energyKcal: 122
+    energyKj: 511
     protein_g: 2.5
     fat_g: 0.7
     satFat_g: 0.1
@@ -113,21 +113,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 156.1
-    nr: 164.9
-    lim: 8.9
+    nrf: 152.4
+    nr: 160.7
+    lim: 8.3
     penalties:
       satFat: 0.4
-      freeSugar: 7.9
+      freeSugar: 7.4
       sodium: 0.5
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "kiwi"
-        pct: 40
+        pct: 38
       - name: "pineapple"
         pct: 35
       - name: "cucumber"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -156,7 +156,7 @@ nutrition:
     ratios:
       oligos: 0.032
       fructose: 4.39
-      polyols: 0.75
+      polyols: 0.053
       lactose: 0
     perServing:
       fructan_g: 0.006
@@ -164,14 +164,12 @@ nutrition:
       excessFructose_g: 0.659
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.15
-      total_g: 0.815
+      mannitol_g: 0.011
+      total_g: 0.676
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

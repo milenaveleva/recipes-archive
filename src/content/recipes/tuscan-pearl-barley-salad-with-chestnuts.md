@@ -105,26 +105,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 528
-    energyKj: 2208
-    protein_g: 16.3
-    fat_g: 15.7
+    energyKcal: 512
+    energyKj: 2142
+    protein_g: 15.8
+    fat_g: 15.6
     satFat_g: 4
-    carbs_g: 84.4
-    fiber_g: 8.8
-    sugar_g: 7.7
+    carbs_g: 83.5
+    fiber_g: 12.7
+    sugar_g: 7.6
     sodium_mg: 226
-    availableCarb_g: 75.6
+    availableCarb_g: 70.8
   glycemic:
-    gi: 41
-    gl: 30
+    gi: 42
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 69
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -134,28 +134,28 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 27.9
-    nr: 33.6
-    lim: 5.7
+    nrf: 30.5
+    nr: 36.4
+    lim: 5.8
     penalties:
-      satFat: 3.8
+      satFat: 3.9
       freeSugar: 0
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 50
-      - name: "roasted chestnuts"
-        pct: 17
+        pct: 49
       - name: "extra virgin olive oil"
+        pct: 18
+      - name: "roasted chestnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 100
-    niacin: 70
+    niacin: 69
     selenium: 67
     manganese: 67
     riboflavin: 38
@@ -167,14 +167,14 @@ nutrition:
     zinc: 23
     magnesium: 22
     potassium: 20
-    vitE: 19
     calcium: 18
+    vitE: 15
     folate: 15
     iron: 15
     vitC: 14
     vitB12: 10
   processing:
-    minimallyProcessedPct: 90.2
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -183,21 +183,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.611
-    estimatedShare: 0.128
+    load: 8.678
+    estimatedShare: 0.135
     ratios:
-      oligos: 8.611
+      oligos: 8.678
       fructose: 0.366
-      polyols: 6.297
-      lactose: 0.019
+      polyols: 6.725
+      lactose: 0.113
     perServing:
       fructan_g: 2.244
-      gos_g: 0.196
+      gos_g: 0.216
       excessFructose_g: 0.055
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0.069
-      mannitol_g: 1.259
-      total_g: 3.842
+      mannitol_g: 1.345
+      total_g: 4.041
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

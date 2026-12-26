@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 60
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 155 g shelled edamame
@@ -115,19 +115,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 910
-    protein_g: 12.9
-    fat_g: 5.6
+    energyKcal: 204
+    energyKj: 854
+    protein_g: 12.1
+    fat_g: 5.3
     satFat_g: 0.8
-    carbs_g: 32.5
-    fiber_g: 8.2
-    sugar_g: 6.2
+    carbs_g: 31
+    fiber_g: 8
+    sugar_g: 6.1
     sodium_mg: 133
-    availableCarb_g: 24.3
+    availableCarb_g: 23.1
   glycemic:
     gi: 41
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -146,39 +146,41 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.5
-    nr: 68.4
-    lim: 5.9
+    nrf: 64.8
+    nr: 71
+    lim: 6.2
     penalties:
       satFat: 1.9
-      freeSugar: 1.3
-      sodium: 2.7
+      freeSugar: 1.4
+      sodium: 2.8
     coverage: 1
     energySources:
-      - name: "black beans"
-        pct: 28
       - name: "rolled oats"
         pct: 26
+      - name: "black beans"
+        pct: 26
       - name: "shelled edamame"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    manganese: 46
+    copper: 41
     vitK: 38
-    copper: 36
-    thiamin: 34
-    folate: 34
-    manganese: 28
+    thiamin: 38
+    folate: 35
     niacin: 23
     vitC: 21
-    magnesium: 21
     iron: 20
+    magnesium: 20
+    phosphorus: 17
     riboflavin: 16
-    potassium: 16
-    phosphorus: 14
-    zinc: 11
+    potassium: 15
+    zinc: 14
+    pantothenicAcid: 11
+    vitB6: 11
   processing:
-    minimallyProcessedPct: 83.4
+    minimallyProcessedPct: 81.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -187,31 +189,36 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.869
-    estimatedShare: 0.008
+    load: 2.864
+    estimatedShare: 0.005
     ratios:
-      oligos: 1.769
+      oligos: 1.791
       fructose: 2.852
-      polyols: 0.017
+      polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 0.216
-      gos_g: 0.311
+      fructan_g: 0.224
+      gos_g: 0.31
       excessFructose_g: 0.428
       lactose_g: 0
-      sorbitol_g: 0.003
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.959
+      total_g: 0.964
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -81,8 +81,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 58
-    energyKj: 243
+    energyKcal: 60
+    energyKj: 250
     protein_g: 1.9
     fat_g: 0.4
     satFat_g: 0.1
@@ -105,24 +105,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.037
   balance:
     score: 9
     band: high
-    nrf: 157.7
-    nr: 186.4
-    lim: 28.7
+    nrf: 151.9
+    nr: 179.8
+    lim: 27.9
     penalties:
-      satFat: 0.6
-      freeSugar: 27
+      satFat: 0.5
+      freeSugar: 26.3
       sodium: 1.1
-    coverage: 1
+    coverage: 0.71
     energySources:
       - name: "orange"
-        pct: 67
+        pct: 66
       - name: "piece fresh turmeric"
         pct: 10
       - name: "green leaf lettuce"
@@ -130,8 +130,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 86
     vitC: 56
+    vitK: 42
     vitA: 20
     folate: 14
     copper: 14
@@ -144,24 +144,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.56
+    load: 2.481
     estimatedShare: 0
     ratios:
       oligos: 1.55
-      fructose: 2.56
+      fructose: 2.48
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.278
       gos_g: 0.032
-      excessFructose_g: 0.384
+      excessFructose_g: 0.372
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.694
+      total_g: 0.682
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -61,8 +61,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 630
-    energyKj: 2637
+    energyKcal: 629
+    energyKj: 2634
     protein_g: 17.9
     fat_g: 35.7
     satFat_g: 16.8
@@ -92,20 +92,20 @@ nutrition:
     score: 3
     band: low
     nrf: 4.3
-    nr: 30.6
-    lim: 26.3
+    nr: 30.7
+    lim: 26.4
     penalties:
-      satFat: 13.3
+      satFat: 13.4
       freeSugar: 12.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 47
+        pct: 46
       - name: "Greek yogurt"
         pct: 23
       - name: "honey"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -126,8 +126,8 @@ nutrition:
     potassium: 14
     vitB6: 10
   processing:
-    minimallyProcessedPct: 52.6
-    ultraProcessedPct: 47.4
+    minimallyProcessedPct: 54.2
+    ultraProcessedPct: 45.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -143,15 +143,15 @@ nutrition:
       oligos: 0
       fructose: 19.799
       polyols: 0
-      lactose: 3.912
+      lactose: 6
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 2.97
-      lactose_g: 3.912
+      lactose_g: 6
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.882
+      total_g: 8.97
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

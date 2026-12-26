@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 30 g baby spinach
@@ -79,7 +79,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 10
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -118,79 +118,79 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 648
-    energyKj: 2712
-    protein_g: 44.9
-    fat_g: 46.2
-    satFat_g: 8.2
-    carbs_g: 12
-    fiber_g: 2.5
-    sugar_g: 5.9
-    sodium_mg: 566
-    availableCarb_g: 9.6
+    energyKcal: 650
+    energyKj: 2721
+    protein_g: 42.9
+    fat_g: 47.9
+    satFat_g: 8.4
+    carbs_g: 13
+    fiber_g: 2.3
+    sugar_g: 6.5
+    sodium_mg: 565
+    availableCarb_g: 10.7
   glycemic:
-    gi: 23
-    gl: 1
+    gi: 24
+    gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 53
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.024
   balance:
     score: 6
     band: moderate
-    nrf: 35.2
-    nr: 45.5
-    lim: 10.3
+    nrf: 35.1
+    nr: 45.6
+    lim: 10.4
     penalties:
-      satFat: 6.3
+      satFat: 6.5
       freeSugar: 0.2
       sodium: 3.8
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 64
+        pct: 61
       - name: "plant-based cooking cream"
         pct: 12
-      - name: "canola oil"
+      - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 202
-    niacin: 160
+    niacin: 158
     selenium: 90
     vitD: 88
-    vitK: 81
+    vitK: 82
     vitB6: 81
-    vitE: 76
+    vitE: 77
     pantothenicAcid: 56
     phosphorus: 45
     thiamin: 38
+    vitC: 32
     riboflavin: 32
     copper: 32
     choline: 30
-    vitC: 29
-    vitA: 26
-    potassium: 25
+    vitA: 29
+    potassium: 26
     manganese: 23
     folate: 22
     magnesium: 22
-    iron: 12
     zinc: 12
+    iron: 11
   processing:
-    minimallyProcessedPct: 87.2
-    ultraProcessedPct: 12.8
+    minimallyProcessedPct: 87.1
+    ultraProcessedPct: 12.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,15 +201,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.437
+    load: 13.44
     estimatedShare: 0.084
     ratios:
-      oligos: 13.437
+      oligos: 13.44
       fructose: 1.174
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.415
+      fructan_g: 2.416
       gos_g: 0.367
       excessFructose_g: 0.176
       lactose_g: 0
@@ -220,7 +220,6 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

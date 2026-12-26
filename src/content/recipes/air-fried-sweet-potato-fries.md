@@ -66,23 +66,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 471
-    energyKj: 1969
+    energyKcal: 468
+    energyKj: 1957
     protein_g: 5
     fat_g: 18.4
     satFat_g: 1.4
-    carbs_g: 74.3
+    carbs_g: 73.8
     fiber_g: 6.4
     sugar_g: 13.7
     sodium_mg: 107
-    availableCarb_g: 67.9
+    availableCarb_g: 67.5
   glycemic:
-    gi: 75
-    gl: 49
+    gi: 74
+    gl: 48
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 2
@@ -90,15 +90,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
     score: 7
     band: moderate
-    nrf: 52.3
-    nr: 54.8
+    nrf: 51.5
+    nr: 54
     lim: 2.5
     penalties:
       satFat: 1.5
@@ -109,9 +109,9 @@ nutrition:
       - name: "sweet potato"
         pct: 55
       - name: "rapeseed oil"
-        pct: 34
+        pct: 35
       - name: "cornstarch"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -121,7 +121,7 @@ nutrition:
     pantothenicAcid: 44
     manganese: 41
     vitB6: 38
-    vitE: 27
+    vitE: 21
     potassium: 21
     vitK: 17
     thiamin: 17

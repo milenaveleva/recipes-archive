@@ -196,19 +196,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1121
+    energyKcal: 278
+    energyKj: 1162
     protein_g: 1.6
     fat_g: 2.3
     satFat_g: 0.4
-    carbs_g: 62.9
+    carbs_g: 65
     fiber_g: 4.4
     sugar_g: 6
     sodium_mg: 22
-    availableCarb_g: 58.5
+    availableCarb_g: 60.6
   glycemic:
     gi: 68
-    gl: 38
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -227,17 +227,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.8
-    nr: 30.1
-    lim: 4.3
+    nrf: 24.7
+    nr: 28.8
+    lim: 4.1
     penalties:
       satFat: 0.7
-      freeSugar: 3.3
-      sodium: 0.4
+      freeSugar: 3.1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 60
+        pct: 61
       - name: "arrowroot starch"
         pct: 19
       - name: "raw honey"
@@ -260,21 +260,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.145
+    load: 8.147
     estimatedShare: 0.072
     ratios:
-      oligos: 8.145
-      fructose: 2.141
-      polyols: 0.259
+      oligos: 8.147
+      fructose: 2.134
+      polyols: 0.83
       lactose: 0.024
     perServing:
       fructan_g: 1.553
       gos_g: 0.1
-      excessFructose_g: 0.321
+      excessFructose_g: 0.32
       lactose_g: 0.024
-      sorbitol_g: 0.052
-      mannitol_g: 0.032
-      total_g: 2.081
+      sorbitol_g: 0.065
+      mannitol_g: 0.166
+      total_g: 2.228
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

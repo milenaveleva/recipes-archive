@@ -88,7 +88,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1/2 tsp Dijon mustard
@@ -109,12 +109,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 64
-    energyKj: 268
+    energyKcal: 65
+    energyKj: 270
     protein_g: 2.9
     fat_g: 4.1
     satFat_g: 1.1
-    carbs_g: 4
+    carbs_g: 4.1
     fiber_g: 0.2
     sugar_g: 2.4
     sodium_mg: 36
@@ -140,17 +140,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.9
-    nr: 32.7
-    lim: 10.9
+    nrf: 21.8
+    nr: 32.8
+    lim: 11.1
     penalties:
-      satFat: 8.2
+      satFat: 8.4
       freeSugar: 0.2
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 43
+        pct: 42
       - name: "garlic-infused olive oil"
         pct: 31
       - name: "oat milk"
@@ -160,30 +160,30 @@ nutrition:
   micronutrients:
     vitK: 19
   processing:
-    minimallyProcessedPct: 77.2
+    minimallyProcessedPct: 77.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.737
-    estimatedShare: 0
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.13
+    estimatedShare: 1
     ratios:
       oligos: 0.534
       fructose: 0.081
       polyols: 0
-      lactose: 0.737
+      lactose: 1.13
     perServing:
       fructan_g: 0.103
       gos_g: 0.011
       excessFructose_g: 0.012
-      lactose_g: 0.737
+      lactose_g: 1.13
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.863
+      total_g: 1.256
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -191,7 +191,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

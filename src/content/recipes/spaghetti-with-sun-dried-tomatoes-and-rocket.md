@@ -99,38 +99,38 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 675
-    energyKj: 2824
-    protein_g: 24.8
+    energyKj: 2826
+    protein_g: 24.6
     fat_g: 34.9
     satFat_g: 7.1
-    carbs_g: 73.7
+    carbs_g: 71
     fiber_g: 10.9
-    sugar_g: 11
+    sugar_g: 10.9
     sodium_mg: 387
-    availableCarb_g: 62.8
+    availableCarb_g: 60.2
   glycemic:
     gi: 47
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 34.9
-    nr: 42.7
+    nrf: 34
+    nr: 41.8
     lim: 7.8
     penalties:
       satFat: 5.3
@@ -139,11 +139,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 18
       - name: "Parmesan"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -156,7 +156,7 @@ nutrition:
     magnesium: 41
     zinc: 40
     vitC: 37
-    vitE: 36
+    vitE: 31
     riboflavin: 30
     calcium: 30
     thiamin: 29
@@ -168,7 +168,7 @@ nutrition:
     vitB12: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 76
+    minimallyProcessedPct: 75.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -204,6 +204,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -56,8 +56,8 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 787
+    energyKcal: 199
+    energyKj: 832
     protein_g: 3.8
     fat_g: 7.6
     satFat_g: 1.4
@@ -86,12 +86,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.5
-    nr: 29.2
-    lim: 9.7
+    nrf: 18.4
+    nr: 27.6
+    lim: 9.2
     penalties:
-      satFat: 3.8
-      freeSugar: 5.9
+      satFat: 3.6
+      freeSugar: 5.6
       sodium: 0.1
     coverage: 1
     energySources:
@@ -136,7 +136,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

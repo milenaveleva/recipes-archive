@@ -189,23 +189,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1180
-    protein_g: 18
+    energyKcal: 287
+    energyKj: 1199
+    protein_g: 17.9
     fat_g: 11.7
     satFat_g: 1.7
-    carbs_g: 32.1
+    carbs_g: 31.5
     fiber_g: 8.1
     sugar_g: 11.4
     sodium_mg: 497
-    availableCarb_g: 24
+    availableCarb_g: 23.4
   glycemic:
     gi: 56
     gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: 0
@@ -220,19 +220,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.1
-    nr: 74.9
-    lim: 13.8
+    nrf: 60
+    nr: 73.6
+    lim: 13.6
     penalties:
-      satFat: 3.1
-      freeSugar: 3.1
-      sodium: 7.7
+      satFat: 3
+      freeSugar: 3
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "super-firm tofu"
-        pct: 29
+        pct: 31
       - name: "quinoa"
-        pct: 19
+        pct: 18
       - name: "avocado oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -259,7 +259,7 @@ nutrition:
     vitE: 15
     choline: 10
   processing:
-    minimallyProcessedPct: 64.1
+    minimallyProcessedPct: 62.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -268,21 +268,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.435
+    load: 4.438
     estimatedShare: 0.142
     ratios:
-      oligos: 4.435
-      fructose: 1.892
-      polyols: 1.485
+      oligos: 4.438
+      fructose: 1.867
+      polyols: 2.386
       lactose: 0
     perServing:
-      fructan_g: 0.787
+      fructan_g: 0.788
       gos_g: 0.185
-      excessFructose_g: 0.284
+      excessFructose_g: 0.28
       lactose_g: 0
-      sorbitol_g: 0.06
-      mannitol_g: 0.297
-      total_g: 1.612
+      sorbitol_g: 0.089
+      mannitol_g: 0.477
+      total_g: 1.818
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -290,7 +290,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

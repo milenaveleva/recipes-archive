@@ -64,8 +64,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 79
-    energyKj: 332
+    energyKcal: 84
+    energyKj: 350
     protein_g: 1.5
     fat_g: 0.4
     satFat_g: 0
@@ -95,19 +95,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 61.2
-    lim: 19.7
+    nrf: 39.4
+    nr: 58.1
+    lim: 18.7
     penalties:
       satFat: 0.2
-      freeSugar: 19.4
+      freeSugar: 18.4
       sodium: 0
     coverage: 1
     energySources:
       - name: "frozen sliced peaches"
-        pct: 76
+        pct: 75
       - name: "raw honey"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -124,21 +124,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.204
+    load: 4.187
     estimatedShare: 0
     ratios:
       oligos: 2.859
-      fructose: 1.879
+      fructose: 1.862
       polyols: 2.325
       lactose: 0
     perServing:
       fructan_g: 0.572
       gos_g: 0
-      excessFructose_g: 0.282
+      excessFructose_g: 0.279
       lactose_g: 0
       sorbitol_g: 0.465
       mannitol_g: 0.192
-      total_g: 1.51
+      total_g: 1.508
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -146,6 +146,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

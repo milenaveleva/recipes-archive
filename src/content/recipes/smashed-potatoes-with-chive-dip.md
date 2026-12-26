@@ -92,8 +92,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 385
-    energyKj: 1610
+    energyKcal: 377
+    energyKj: 1577
     protein_g: 8.8
     fat_g: 14.8
     satFat_g: 2.1
@@ -121,21 +121,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.9
-    nr: 51
+    nrf: 48.9
+    nr: 52.1
     lim: 3.2
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "small potatoes"
         pct: 60
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "plant-based sour cream"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,8 +157,8 @@ nutrition:
     folate: 14
     zinc: 11
   processing:
-    minimallyProcessedPct: 93
-    ultraProcessedPct: 7
+    minimallyProcessedPct: 93.3
+    ultraProcessedPct: 6.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

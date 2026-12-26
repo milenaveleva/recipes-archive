@@ -131,16 +131,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2714
-    protein_g: 51.9
+    energyKcal: 617
+    energyKj: 2582
+    protein_g: 49.4
     fat_g: 38.4
     satFat_g: 5.7
-    carbs_g: 21.5
+    carbs_g: 21.4
     fiber_g: 5.6
     sugar_g: 8.7
     sodium_mg: 321
-    availableCarb_g: 15.9
+    availableCarb_g: 15.8
   glycemic:
     gi: 30
     gl: 3
@@ -162,31 +162,31 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.4
-    nr: 62
-    lim: 6.6
+    nrf: 55.2
+    nr: 62.1
+    lim: 6.9
     penalties:
-      satFat: 4.4
+      satFat: 4.6
       freeSugar: 0.1
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 54
       - name: "fresh tuna steaks"
-        pct: 34
+        pct: 31
       - name: "carrots"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 332
-    niacin: 294
+    niacin: 292
     vitK: 237
     vitB12: 156
     vitB6: 118
     vitA: 93
-    vitE: 66
+    vitE: 52
     phosphorus: 51
     vitC: 36
     potassium: 32
@@ -213,33 +213,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.704
+    load: 19.716
     estimatedShare: 0.02
     ratios:
-      oligos: 19.704
+      oligos: 19.716
       fructose: 0.449
-      polyols: 1
+      polyols: 5.185
       lactose: 0
     perServing:
-      fructan_g: 3.762
+      fructan_g: 3.764
       gos_g: 0.179
       excessFructose_g: 0.067
       lactose_g: 0
-      sorbitol_g: 0.005
-      mannitol_g: 0.2
-      total_g: 4.213
+      sorbitol_g: 0.112
+      mannitol_g: 1.037
+      total_g: 5.16
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

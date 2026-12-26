@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 400
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 30 g capers, drained
@@ -106,19 +106,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 480
-    energyKj: 2009
-    protein_g: 17
-    fat_g: 18.9
+    energyKcal: 482
+    energyKj: 2015
+    protein_g: 17.1
+    fat_g: 19
     satFat_g: 4.1
-    carbs_g: 65.6
-    fiber_g: 9.5
-    sugar_g: 5.8
-    sodium_mg: 332
-    availableCarb_g: 56.1
+    carbs_g: 65.1
+    fiber_g: 9.2
+    sugar_g: 6.8
+    sodium_mg: 330
+    availableCarb_g: 55.8
   glycemic:
-    gi: 49
-    gl: 27
+    gi: 48
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -137,8 +137,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.9
-    nr: 41.1
+    nrf: 35.8
+    nr: 43.1
     lim: 7.3
     penalties:
       satFat: 4.3
@@ -147,7 +147,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 59
+        pct: 57
       - name: "extra virgin olive oil"
         pct: 25
       - name: "Parmesan"
@@ -159,7 +159,7 @@ nutrition:
     manganese: 114
     copper: 52
     niacin: 49
-    vitC: 29
+    vitC: 35
     phosphorus: 29
     vitK: 27
     magnesium: 27
@@ -167,13 +167,14 @@ nutrition:
     vitE: 25
     thiamin: 23
     pantothenicAcid: 18
-    iron: 18
     vitB6: 17
+    iron: 17
     riboflavin: 16
     folate: 15
     calcium: 15
+    vitA: 13
   processing:
-    minimallyProcessedPct: 89.4
+    minimallyProcessedPct: 89.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -182,26 +183,25 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.283
+    load: 3.289
     estimatedShare: 0.196
     ratios:
-      oligos: 3.283
+      oligos: 3.289
       fructose: 2.373
       polyols: 0.002
       lactose: 0.014
     perServing:
-      fructan_g: 0.675
+      fructan_g: 0.676
       gos_g: 0.038
       excessFructose_g: 0.356
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.082
+      total_g: 1.084
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -209,6 +209,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

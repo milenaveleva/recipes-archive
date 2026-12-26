@@ -96,13 +96,13 @@ ingredients:
     item: olive oil
     grams: 6.7
     milliliters: 7.39338
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 537
+    energyKcal: 137
+    energyKj: 573
     protein_g: 12.4
     fat_g: 7.4
     satFat_g: 1.2
@@ -130,21 +130,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
-    score: 8
-    band: high
-    nrf: 75
-    nr: 85.8
-    lim: 10.8
+    score: 7
+    band: moderate
+    nrf: 70.3
+    nr: 80.4
+    lim: 10.2
     penalties:
-      satFat: 4.7
-      freeSugar: 0.5
-      sodium: 5.6
+      satFat: 4.5
+      freeSugar: 0.4
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 64
+        pct: 65
       - name: "olive oil"
-        pct: 12
+        pct: 11
       - name: "white miso"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,7 +164,7 @@ nutrition:
     phosphorus: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 25.4
+    minimallyProcessedPct: 25
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -178,16 +178,16 @@ nutrition:
     ratios:
       oligos: 1.108
       fructose: 0.095
-      polyols: 0.008
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.161
       gos_g: 0.102
       excessFructose_g: 0.014
       lactose_g: 0
-      sorbitol_g: 0.002
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.279
+      total_g: 0.278
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

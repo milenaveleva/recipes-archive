@@ -2,8 +2,10 @@
   "168153": { "ndb": "09148", "note": "green kiwifruit, peeled, raw → kiwifruit, green, raw (SR flesh)" },
   "168166": { "ndb": "09298", "note": "seeded raisins → seedless raisins" },
   "168191": { "ndb": "09087", "note": "Medjool → Deglet Noor dates (cultivar)" },
+  "168389": { "ndb": "11011", "note": "green asparagus, raw → asparagus, raw" },
   "168565": { "ndb": "11477", "note": "baby zucchini, raw → zucchini with skin, raw" },
   "169205": { "ndb": "99362", "note": "globe artichoke, boiled → artichokes, boiled" },
+  "169291": { "ndb": "11477", "note": "zucchini with skin, raw" },
   "169336": { "ndb": "11109", "note": "stored cabbage, raw → cabbage, raw" },
   "170027": { "ndb": "11354", "note": "russet potatoes, flesh and skin, raw → white potatoes, flesh and skin, raw (cultivar)" },
   "170501": { "ndb": "11531", "note": "crushed canned tomatoes → canned tomatoes packed in tomato juice" },
@@ -17,11 +19,9 @@
   "175193": { "ndb": "16032", "note": "kidney beans, mature seeds, raw → red kidney beans, mature seeds, raw" },
   "321360": { "ndb": "99011", "note": "grape tomatoes → cherry tomatoes, raw (small-fruited cultivars)" },
   "332791": { "ndb": "09195", "note": "green olives, stuffed → green olives, pickled" },
-  "2685568": { "ndb": "11477", "note": "zucchini with skin, raw" },
   "2685578": { "ndb": "11531", "note": "whole canned tomatoes → canned tomatoes packed in tomato juice" },
   "82011220": { "ndb": "99109", "note": "red wine vinegar" },
   "82020170": { "ndb": "11547", "note": "tomato purée, canned" },
-  "84000155": { "ndb": "11011", "note": "green asparagus, raw → asparagus, raw" },
   "84008749": { "ndb": "11457", "note": "baby spinach → spinach, raw" },
   "_doc": "Hand-reviewed join from a recipe-used USDA fdcId to a USDA Flavonoid Database R3.3 NDB number, for foods the automatic joins in scripts/build-polyphenols.mjs (own NDB number, a Foundation record's superseded SR number, identical description) miss. Each pair is the same food in the same state; a different cultivar of the same fruit or vegetable is accepted (grape vs cherry tomato, Medjool vs Deglet Noor dates), a different state is not (peeled vs with peel, paste vs fresh, cooked vs raw), and no value is scaled or estimated."
 }

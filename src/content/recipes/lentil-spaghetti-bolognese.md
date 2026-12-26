@@ -210,19 +210,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 545
-    energyKj: 2281
-    protein_g: 20
+    energyKcal: 534
+    energyKj: 2235
+    protein_g: 19.8
     fat_g: 4.4
     satFat_g: 0.3
-    carbs_g: 113.8
+    carbs_g: 110.6
     fiber_g: 12.9
     sugar_g: 14.4
     sodium_mg: 367
-    availableCarb_g: 100.4
+    availableCarb_g: 97.2
   glycemic:
     gi: 41
-    gl: 39
+    gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -241,45 +241,45 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.6
-    nr: 62.8
+    nrf: 61.1
+    nr: 64.3
     lim: 3.2
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "brown rice spaghetti"
-        pct: 54
+        pct: 53
       - name: "brown lentils"
-        pct: 23
+        pct: 22
       - name: "crushed tomatoes"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 213
     vitC: 95
-    copper: 69
+    copper: 71
     manganese: 51
     niacin: 45
-    iron: 43
-    vitB6: 41
-    magnesium: 38
-    folate: 37
-    thiamin: 35
+    iron: 44
+    vitB6: 42
+    folate: 39
+    magnesium: 39
+    thiamin: 36
+    pantothenicAcid: 30
     vitE: 27
-    pantothenicAcid: 27
     potassium: 24
     riboflavin: 21
-    zinc: 19
+    zinc: 20
     phosphorus: 17
     vitA: 16
     choline: 13
     calcium: 13
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 88.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -293,7 +293,7 @@ nutrition:
     ratios:
       oligos: 21.57
       fructose: 5.116
-      polyols: 0.695
+      polyols: 0.68
       lactose: 0
     perServing:
       fructan_g: 3.89
@@ -301,13 +301,12 @@ nutrition:
       excessFructose_g: 0.767
       lactose_g: 0
       sorbitol_g: 0.017
-      mannitol_g: 0.139
-      total_g: 5.467
+      mannitol_g: 0.136
+      total_g: 5.464
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -66,9 +66,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2718
-    protein_g: 22.9
+    energyKcal: 631
+    energyKj: 2642
+    protein_g: 22.3
     fat_g: 37.8
     satFat_g: 18.6
     carbs_g: 54.6
@@ -96,26 +96,26 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.1
-    nr: 30.8
-    lim: 15.7
+    nrf: 15.3
+    nr: 31.5
+    lim: 16.2
     penalties:
-      satFat: 14.3
+      satFat: 14.7
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 43
+        pct: 41
       - name: "mascarpone"
-        pct: 21
+        pct: 22
       - name: "mozzarella"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 117
-    niacin: 48
+    niacin: 47
     selenium: 38
     copper: 38
     zinc: 36
@@ -131,7 +131,7 @@ nutrition:
     vitB6: 13
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 58.9
+    minimallyProcessedPct: 58.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

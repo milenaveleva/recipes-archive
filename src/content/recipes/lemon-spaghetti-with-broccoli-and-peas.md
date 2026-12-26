@@ -30,7 +30,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -92,43 +92,43 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1964
-    protein_g: 22.2
+    energyKcal: 458
+    energyKj: 1918
+    protein_g: 22
     fat_g: 15.5
     satFat_g: 5.1
-    carbs_g: 65.5
-    fiber_g: 9.4
-    sugar_g: 4.1
+    carbs_g: 62.5
+    fiber_g: 9.3
+    sugar_g: 3.8
     sodium_mg: 313
-    availableCarb_g: 55.9
+    availableCarb_g: 53
   glycemic:
     gi: 49
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    nr: 48.3
-    lim: 8.4
+    nrf: 40.8
+    nr: 49.4
+    lim: 8.6
     penalties:
-      satFat: 5.4
+      satFat: 5.5
       freeSugar: 0.1
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -143,13 +143,13 @@ nutrition:
     selenium: 126
     manganese: 110
     niacin: 55
-    vitC: 49
+    vitC: 50
     copper: 46
     vitK: 45
     phosphorus: 36
     zinc: 31
+    calcium: 27
     magnesium: 27
-    calcium: 26
     thiamin: 24
     riboflavin: 22
     pantothenicAcid: 19
@@ -159,7 +159,7 @@ nutrition:
     iron: 16
     vitB12: 13
   processing:
-    minimallyProcessedPct: 79.1
+    minimallyProcessedPct: 79.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -168,21 +168,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.263
-    estimatedShare: 0
+    load: 2.189
+    estimatedShare: 0.493
     ratios:
-      oligos: 1.445
-      fructose: 1.263
-      polyols: 1
+      oligos: 1.446
+      fructose: 1.267
+      polyols: 0.923
       lactose: 0.133
     perServing:
       fructan_g: 0.236
       gos_g: 0.109
       excessFructose_g: 0.19
       lactose_g: 0.133
-      sorbitol_g: 0.2
+      sorbitol_g: 0.185
       mannitol_g: 0
-      total_g: 0.867
+      total_g: 0.852
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -193,6 +193,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

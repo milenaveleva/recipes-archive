@@ -98,16 +98,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 557
+    energyKcal: 131
+    energyKj: 550
     protein_g: 15.7
     fat_g: 5.1
     satFat_g: 0.8
-    carbs_g: 6
+    carbs_g: 6.1
     fiber_g: 0.8
     sugar_g: 3.4
     sodium_mg: 203
-    availableCarb_g: 5.2
+    availableCarb_g: 5.3
   glycemic:
     gi: 39
     gl: 1
@@ -129,17 +129,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.3
-    nr: 65.9
-    lim: 9.7
+    nrf: 57
+    nr: 66.8
+    lim: 9.8
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 0.2
-      sodium: 6.6
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "boneless sardines in their own juice"
-        pct: 62
+        pct: 61
       - name: "low-fat quark"
         pct: 23
       - name: "shallot"
@@ -156,7 +156,7 @@ nutrition:
     vitD: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 34.7
+    minimallyProcessedPct: 35.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

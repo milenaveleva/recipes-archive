@@ -88,9 +88,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 621
-    protein_g: 4.6
+    energyKcal: 145
+    energyKj: 608
+    protein_g: 4.5
     fat_g: 10.1
     satFat_g: 2.3
     carbs_g: 9.7
@@ -112,27 +112,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 24
-    nr: 38.1
-    lim: 14.1
+    nrf: 24.3
+    nr: 38.7
+    lim: 14.4
     penalties:
-      satFat: 7.8
+      satFat: 7.9
       freeSugar: 0
-      sodium: 6.3
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 45
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 29
       - name: "Parmesan"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -142,7 +142,7 @@ nutrition:
     vitE: 12
     selenium: 11
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 83.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

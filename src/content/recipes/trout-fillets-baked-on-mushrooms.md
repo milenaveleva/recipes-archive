@@ -100,18 +100,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 553
-    energyKj: 2313
-    protein_g: 34
-    fat_g: 42.7
-    satFat_g: 6.6
-    carbs_g: 7.1
-    fiber_g: 2.5
-    sugar_g: 1.8
+    energyKcal: 516
+    energyKj: 2160
+    protein_g: 32.4
+    fat_g: 40.8
+    satFat_g: 6.2
+    carbs_g: 6.9
+    fiber_g: 2.6
+    sugar_g: 3.7
     sodium_mg: 85
-    availableCarb_g: 4.6
+    availableCarb_g: 2.5
   glycemic:
-    gi: 8
+    gi: 9
     gl: 0
     giBand: low
     glBand: low
@@ -124,16 +124,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 6
     band: moderate
-    nrf: 34.8
-    nr: 41.4
-    lim: 6.6
+    nrf: 37.1
+    nr: 43.9
+    lim: 6.7
     penalties:
       satFat: 6
       freeSugar: 0
@@ -141,16 +141,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 49
       - name: "trout fillets"
-        pct: 38
+        pct: 35
       - name: "sunflower oil"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 231
-    niacin: 121
+    niacin: 119
     vitD: 97
     selenium: 89
     pantothenicAcid: 82
@@ -160,8 +160,8 @@ nutrition:
     vitB6: 41
     vitK: 40
     phosphorus: 39
-    potassium: 25
     thiamin: 24
+    potassium: 24
     choline: 22
     vitC: 16
     zinc: 15
@@ -178,21 +178,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.958
-    estimatedShare: 0.054
+    load: 8.401
+    estimatedShare: 0.003
     ratios:
       oligos: 3.836
       fructose: 0.119
-      polyols: 9.958
+      polyols: 8.401
       lactose: 0
     perServing:
       fructan_g: 0.739
       gos_g: 0.028
       excessFructose_g: 0.018
       lactose_g: 0
-      sorbitol_g: 0.113
-      mannitol_g: 1.992
-      total_g: 2.89
+      sorbitol_g: 0.111
+      mannitol_g: 1.68
+      total_g: 2.576
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -200,7 +200,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

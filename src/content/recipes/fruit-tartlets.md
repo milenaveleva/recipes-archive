@@ -151,8 +151,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1199
+    energyKcal: 285
+    energyKj: 1192
     protein_g: 4
     fat_g: 15.2
     satFat_g: 2.1
@@ -181,21 +181,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.7
-    nr: 28
+    nrf: 18.8
+    nr: 28.1
     lim: 9.3
     penalties:
-      satFat: 3.7
-      freeSugar: 5.3
+      satFat: 3.8
+      freeSugar: 5.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 44
       - name: "whole-wheat flour"
-        pct: 27
+        pct: 26
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -216,21 +216,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.862
+    load: 3.869
     estimatedShare: 0
     ratios:
       oligos: 1.571
       fructose: 3.612
-      polyols: 0.25
+      polyols: 0.258
       lactose: 0
     perServing:
       fructan_g: 0.337
       gos_g: 0.085
       excessFructose_g: 0.542
       lactose_g: 0
-      sorbitol_g: 0.05
+      sorbitol_g: 0.052
       mannitol_g: 0.027
-      total_g: 1.041
+      total_g: 1.042
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

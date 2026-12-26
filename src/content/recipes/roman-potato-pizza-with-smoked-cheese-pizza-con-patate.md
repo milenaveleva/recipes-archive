@@ -124,16 +124,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1247
-    energyKj: 5217
-    protein_g: 56.7
+    energyKcal: 1201
+    energyKj: 5026
+    protein_g: 55.4
     fat_g: 45.8
     satFat_g: 20.9
-    carbs_g: 153.5
+    carbs_g: 153.4
     fiber_g: 23.1
     sugar_g: 3.6
     sodium_mg: 625
-    availableCarb_g: 130.4
+    availableCarb_g: 130.3
   glycemic:
     gi: 75
     gl: 95
@@ -155,26 +155,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29
-    nr: 39.7
-    lim: 10.8
+    nrf: 29.8
+    nr: 41
+    lim: 11.2
     penalties:
-      satFat: 8.4
+      satFat: 8.7
       freeSugar: 0.2
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 51
       - name: "mozzarella"
-        pct: 15
+        pct: 16
       - name: "smoked parenica cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 291
-    niacin: 126
+    niacin: 125
     copper: 109
     selenium: 98
     phosphorus: 93
@@ -195,7 +195,7 @@ nutrition:
     vitK: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 71.3
+    minimallyProcessedPct: 70.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -209,16 +209,16 @@ nutrition:
     ratios:
       oligos: 10.976
       fructose: 0.577
-      polyols: 0.007
+      polyols: 0
       lactose: 0.265
     perServing:
       fructan_g: 2.397
       gos_g: 0.627
       excessFructose_g: 0.086
       lactose_g: 0.265
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.377
+      total_g: 3.376
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

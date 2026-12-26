@@ -77,8 +77,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 668
+    energyKcal: 168
+    energyKj: 701
     protein_g: 9
     fat_g: 8.6
     satFat_g: 0.9
@@ -108,13 +108,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 161.9
-    nr: 168.6
-    lim: 6.7
+    nrf: 154.2
+    nr: 160.6
+    lim: 6.4
     penalties:
-      satFat: 2.7
+      satFat: 2.5
       freeSugar: 0.7
-      sodium: 3.3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "pine nuts"
@@ -154,21 +154,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.204
+    load: 16.095
     estimatedShare: 0.992
     ratios:
-      oligos: 16.204
+      oligos: 16.095
       fructose: 5.337
-      polyols: 0.765
+      polyols: 0.79
       lactose: 0
     perServing:
-      fructan_g: 3.248
+      fructan_g: 3.226
       gos_g: 0.014
       excessFructose_g: 0.801
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.153
-      total_g: 4.215
+      mannitol_g: 0.158
+      total_g: 4.199
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

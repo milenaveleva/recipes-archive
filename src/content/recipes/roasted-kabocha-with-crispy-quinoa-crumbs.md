@@ -39,7 +39,7 @@ ingredients:
     note: divided
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 64 g red quinoa, dry
@@ -74,16 +74,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 608
+    energyKcal: 151
+    energyKj: 631
     protein_g: 2.4
-    fat_g: 7.5
-    satFat_g: 1
-    carbs_g: 20.5
+    fat_g: 7.4
+    satFat_g: 1.1
+    carbs_g: 20.3
     fiber_g: 3.4
     sugar_g: 5.9
     sodium_mg: 1
-    availableCarb_g: 17.1
+    availableCarb_g: 16.9
   glycemic:
     gi: 57
     gl: 10
@@ -93,38 +93,38 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 8
-    band: high
-    nrf: 76.3
-    nr: 79.9
-    lim: 3.5
+    score: 7
+    band: moderate
+    nrf: 73.6
+    nr: 77.4
+    lim: 3.8
     penalties:
-      satFat: 3.5
+      satFat: 3.7
       freeSugar: 0
       sodium: 0
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 42
+        pct: 44
       - name: "garlic-infused olive oil"
-        pct: 41
+        pct: 40
       - name: "red quinoa"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 32
-    vitE: 28
+    vitE: 29
     vitA: 18
   processing:
     minimallyProcessedPct: 100
@@ -157,6 +157,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

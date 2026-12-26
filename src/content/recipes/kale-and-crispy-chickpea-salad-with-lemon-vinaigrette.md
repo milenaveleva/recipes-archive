@@ -36,7 +36,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch paprika
@@ -113,9 +113,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: lemon zest
-    grams: 4.4
+    grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic, minced
@@ -208,23 +208,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1336
-    protein_g: 11.1
+    energyKcal: 314
+    energyKj: 1312
+    protein_g: 11
     fat_g: 20.4
     satFat_g: 2.8
-    carbs_g: 27.7
-    fiber_g: 9.7
-    sugar_g: 7.5
+    carbs_g: 26.3
+    fiber_g: 9.8
+    sugar_g: 7.3
     sodium_mg: 83
-    availableCarb_g: 18
+    availableCarb_g: 16.6
   glycemic:
-    gi: 37
+    gi: 39
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -5
@@ -239,19 +239,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 86.7
-    nr: 93.3
-    lim: 6.6
+    nrf: 87.9
+    nr: 94.7
+    lim: 6.8
     penalties:
-      satFat: 4.3
+      satFat: 4.5
       freeSugar: 1.2
-      sodium: 1.1
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
         pct: 38
       - name: "chickpeas"
-        pct: 25
+        pct: 24
       - name: "kale"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -259,7 +259,7 @@ nutrition:
   micronutrients:
     vitK: 380
     manganese: 104
-    vitC: 100
+    vitC: 99
     vitE: 36
     folate: 36
     riboflavin: 35
@@ -285,21 +285,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.415
+    load: 12.411
     estimatedShare: 0.022
     ratios:
-      oligos: 12.415
-      fructose: 0.781
+      oligos: 12.411
+      fructose: 0.77
       polyols: 0.469
       lactose: 0.002
     perServing:
-      fructan_g: 2.289
+      fructan_g: 2.288
       gos_g: 0.343
-      excessFructose_g: 0.117
+      excessFructose_g: 0.115
       lactose_g: 0.002
       sorbitol_g: 0.094
       mannitol_g: 0
-      total_g: 2.844
+      total_g: 2.842
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -308,7 +308,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -159,23 +159,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1975
-    protein_g: 25.2
+    energyKcal: 456
+    energyKj: 1908
+    protein_g: 25
     fat_g: 14.5
     satFat_g: 2.1
-    carbs_g: 69
+    carbs_g: 67.8
     fiber_g: 19.9
     sugar_g: 16.2
     sodium_mg: 162
-    availableCarb_g: 45.3
+    availableCarb_g: 44.1
   glycemic:
     gi: 24
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 46
   nutriScore:
     grade: A
     points: -3
@@ -183,28 +183,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 8
     band: high
-    nrf: 85.3
-    nr: 89.3
-    lim: 4
+    nrf: 88.2
+    nr: 92.3
+    lim: 4.2
     penalties:
-      satFat: 2.2
+      satFat: 2.3
       freeSugar: 0.4
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "black lentils"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 13
-      - name: "thick soy yogurt"
-        pct: 12
+      - name: "cauliflower"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -225,11 +225,11 @@ nutrition:
     riboflavin: 29
     zinc: 29
     vitE: 23
+    selenium: 15
     calcium: 13
-    selenium: 12
   processing:
-    minimallyProcessedPct: 87.2
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 87.5
+    ultraProcessedPct: 11.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -242,18 +242,18 @@ nutrition:
     load: 35.213
     estimatedShare: 0
     ratios:
-      oligos: 22.78
+      oligos: 22.797
       fructose: 2.645
       polyols: 35.213
       lactose: 0.221
     perServing:
-      fructan_g: 4.069
+      fructan_g: 4.073
       gos_g: 0.813
       excessFructose_g: 0.397
       lactose_g: 0.221
-      sorbitol_g: 0.248
+      sorbitol_g: 0
       mannitol_g: 7.043
-      total_g: 12.789
+      total_g: 12.545
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

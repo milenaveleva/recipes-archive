@@ -133,23 +133,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 970
-    protein_g: 17.1
+    energyKcal: 239
+    energyKj: 1000
+    protein_g: 17
     fat_g: 6.6
     satFat_g: 1
-    carbs_g: 31.1
+    carbs_g: 29.9
     fiber_g: 3.9
-    sugar_g: 4.9
+    sugar_g: 4.8
     sodium_mg: 1033
-    availableCarb_g: 27.2
+    availableCarb_g: 26
   glycemic:
     gi: 55
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 2
@@ -164,21 +164,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.3
-    nr: 73.3
-    lim: 23
+    nrf: 48.7
+    nr: 71
+    lim: 22.3
     penalties:
-      satFat: 2.2
+      satFat: 2.1
       freeSugar: 1.4
-      sodium: 19.4
+      sodium: 18.8
     coverage: 1
     energySources:
       - name: "soba noodles"
-        pct: 42
+        pct: 41
       - name: "extra-firm tofu"
-        pct: 35
-      - name: "frozen peas"
-        pct: 5
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -188,7 +186,7 @@ nutrition:
     calcium: 36
     vitC: 28
     thiamin: 28
-    niacin: 28
+    niacin: 27
     magnesium: 19
     selenium: 19
     phosphorus: 18
@@ -200,8 +198,8 @@ nutrition:
     vitA: 11
     folate: 11
   processing:
-    minimallyProcessedPct: 16.8
-    ultraProcessedPct: 4.1
+    minimallyProcessedPct: 16
+    ultraProcessedPct: 4.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -216,23 +214,24 @@ nutrition:
     estimatedShare: 0.743
     ratios:
       oligos: 1.24
-      fructose: 0.225
+      fructose: 0.22
       polyols: 0.145
       lactose: 0
     perServing:
       fructan_g: 0.182
       gos_g: 0.134
-      excessFructose_g: 0.034
+      excessFructose_g: 0.033
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0.029
-      total_g: 0.406
+      total_g: 0.405
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

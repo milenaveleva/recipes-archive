@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp nutritional yeast
@@ -91,7 +91,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 78
-    energyKj: 325
+    energyKj: 326
     protein_g: 4.2
     fat_g: 4
     satFat_g: 0.6
@@ -109,7 +109,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -11
+    points: -10
     category: general
     version: "2023"
     coverage: 1
@@ -120,19 +120,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 206.5
-    nr: 211.4
-    lim: 4.9
+    nrf: 205.9
+    nr: 211.1
+    lim: 5.2
     penalties:
-      satFat: 3.7
+      satFat: 4
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "curly kale"
-        pct: 43
+        pct: 42
       - name: "olive oil"
-        pct: 38
+        pct: 39
       - name: "nutritional yeast"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,7 +142,7 @@ nutrition:
     thiamin: 36
     vitA: 32
     calcium: 14
-    vitE: 12
+    vitE: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -153,26 +153,27 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.652
-    estimatedShare: 0.016
+    load: 1.642
+    estimatedShare: 0.009
     ratios:
       oligos: 0.065
       fructose: 1.039
-      polyols: 0.613
+      polyols: 0.603
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.013
       excessFructose_g: 0.156
       lactose_g: 0
-      sorbitol_g: 0.123
+      sorbitol_g: 0.121
       mannitol_g: 0
-      total_g: 0.291
+      total_g: 0.289
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

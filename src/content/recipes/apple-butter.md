@@ -81,49 +81,49 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 106
-    energyKj: 445
+    energyKcal: 88
+    energyKj: 368
     protein_g: 0.5
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 27.8
-    fiber_g: 4.6
-    sugar_g: 20.8
+    carbs_g: 22.8
+    fiber_g: 3.7
+    sugar_g: 17.1
     sodium_mg: 3
-    availableCarb_g: 21.9
+    availableCarb_g: 18
   glycemic:
     gi: 42
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 31
-    nr: 35.4
-    lim: 4.4
+    nrf: 33.9
+    nr: 39.2
+    lim: 5.3
     penalties:
-      satFat: 0.4
-      freeSugar: 3.9
-      sodium: 0.1
+      satFat: 0.5
+      freeSugar: 4.7
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "red apples"
-        pct: 88
+        pct: 85
       - name: "apple juice"
-        pct: 9
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -136,21 +136,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 48.967
-    estimatedShare: 0.007
+    load: 50.223
+    estimatedShare: 0
     ratios:
       oligos: 0.005
       fructose: 45.994
-      polyols: 2.974
+      polyols: 4.23
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0
       excessFructose_g: 6.899
       lactose_g: 0
-      sorbitol_g: 0.595
+      sorbitol_g: 0.846
       mannitol_g: 0
-      total_g: 7.495
+      total_g: 7.746
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -159,6 +159,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

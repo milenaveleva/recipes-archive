@@ -51,8 +51,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 920
+    energyKcal: 224
+    energyKj: 936
     protein_g: 6.3
     fat_g: 1.4
     satFat_g: 0.4
@@ -60,10 +60,10 @@ nutrition:
     fiber_g: 1.8
     sugar_g: 37.6
     sodium_mg: 179
-    availableCarb_g: 43.3
+    availableCarb_g: 43.5
   glycemic:
     gi: 41
-    gl: 18
+    gl: 19
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -75,31 +75,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
-    nr: 78.3
-    lim: 38.6
+    nrf: 34.1
+    nr: 72.1
+    lim: 37.9
     penalties:
       satFat: 0.8
-      freeSugar: 34.2
+      freeSugar: 33.6
       sodium: 3.5
-    coverage: 1
+    coverage: 0
     energySources:
       - name: "apples"
-        pct: 53
+        pct: 52
       - name: "cucumbers"
-        pct: 25
+        pct: 29
       - name: "fennel bulb"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 178
     vitC: 46
     copper: 45
     pantothenicAcid: 39
@@ -115,7 +114,6 @@ nutrition:
     calcium: 15
     zinc: 13
     iron: 12
-    vitE: 11
     choline: 11
   processing:
     minimallyProcessedPct: 100
@@ -127,28 +125,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 62.98
+    load: 64.635
     estimatedShare: 0
     ratios:
       oligos: 0.445
       fructose: 59.322
-      polyols: 10.292
+      polyols: 8.452
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.089
       excessFructose_g: 8.898
       lactose_g: 0
-      sorbitol_g: 0.732
-      mannitol_g: 2.058
-      total_g: 11.777
+      sorbitol_g: 1.063
+      mannitol_g: 1.69
+      total_g: 11.74
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

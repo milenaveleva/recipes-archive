@@ -160,8 +160,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 692
-    energyKj: 2894
+    energyKcal: 694
+    energyKj: 2904
     protein_g: 6.8
     fat_g: 21.6
     satFat_g: 3.1
@@ -191,8 +191,8 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.5
-    nr: 19.5
-    lim: 19
+    nr: 19.4
+    lim: 18.9
     penalties:
       satFat: 2.3
       freeSugar: 16.6
@@ -200,11 +200,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 31
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 22
       - name: "oat flour"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -243,7 +243,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.921
+      total_g: 4.922
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

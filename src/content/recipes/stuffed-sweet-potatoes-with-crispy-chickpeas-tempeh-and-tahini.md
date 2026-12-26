@@ -43,7 +43,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp garlic powder
@@ -133,23 +133,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 471
-    energyKj: 1969
+    energyKcal: 485
+    energyKj: 2028
     protein_g: 20.7
     fat_g: 26.7
     satFat_g: 3.7
-    carbs_g: 44.3
+    carbs_g: 46.4
     fiber_g: 11.8
-    sugar_g: 6.6
+    sugar_g: 6.2
     sodium_mg: 74
-    availableCarb_g: 32.6
+    availableCarb_g: 34.6
   glycemic:
-    gi: 58
+    gi: 56
     gl: 18
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -3
@@ -164,9 +164,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.3
-    nr: 55
-    lim: 4.7
+    nrf: 48.9
+    nr: 53.5
+    lim: 4.6
     penalties:
       satFat: 3.9
       freeSugar: 0.1
@@ -176,8 +176,8 @@ nutrition:
       - name: "tahini"
         pct: 44
       - name: "tempeh"
-        pct: 17
-      - name: "chickpeas"
+        pct: 19
+      - name: "sweet potatoes"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -199,7 +199,8 @@ nutrition:
     calcium: 22
     iron: 19
     potassium: 17
-    vitE: 13
+    selenium: 15
+    vitE: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -112,26 +112,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 483
-    energyKj: 2021
-    protein_g: 18.5
+    energyKcal: 475
+    energyKj: 1988
+    protein_g: 18.3
     fat_g: 17.9
     satFat_g: 3.9
-    carbs_g: 68
+    carbs_g: 65.5
     fiber_g: 10.2
-    sugar_g: 6.2
+    sugar_g: 6.1
     sodium_mg: 177
-    availableCarb_g: 57.6
+    availableCarb_g: 55
   glycemic:
     gi: 49
-    gl: 28
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -143,11 +143,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 50.5
-    lim: 5.7
+    nrf: 44.9
+    nr: 50.7
+    lim: 5.8
     penalties:
-      satFat: 4.1
+      satFat: 4.2
       freeSugar: 0
       sodium: 1.6
     coverage: 1
@@ -172,7 +172,7 @@ nutrition:
     zinc: 26
     vitB6: 24
     thiamin: 23
-    vitE: 22
+    vitE: 19
     pantothenicAcid: 18
     iron: 17
     riboflavin: 16
@@ -180,7 +180,7 @@ nutrition:
     folate: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 89.9
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -208,7 +208,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

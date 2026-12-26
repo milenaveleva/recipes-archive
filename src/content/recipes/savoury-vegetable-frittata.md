@@ -86,9 +86,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 363
-    energyKj: 1521
-    protein_g: 18.8
+    energyKcal: 359
+    energyKj: 1503
+    protein_g: 18.6
     fat_g: 29.4
     satFat_g: 8.9
     carbs_g: 5.7
@@ -116,13 +116,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 62.1
-    lim: 19.9
+    nrf: 41.6
+    nr: 61.8
+    lim: 20.1
     penalties:
-      satFat: 12.2
+      satFat: 12.3
       freeSugar: 0
-      sodium: 7.7
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "eggs"
@@ -140,7 +140,7 @@ nutrition:
     riboflavin: 57
     choline: 44
     vitB12: 40
-    vitE: 38
+    vitE: 34
     vitA: 33
     pantothenicAcid: 32
     phosphorus: 26
@@ -153,8 +153,8 @@ nutrition:
     iron: 14
     vitD: 10
   processing:
-    minimallyProcessedPct: 66.2
-    ultraProcessedPct: 13.9
+    minimallyProcessedPct: 65.9
+    ultraProcessedPct: 14.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -183,11 +183,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

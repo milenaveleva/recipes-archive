@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: fine rolled oats
     grams: 30
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 120 ml oat milk, unsweetened
@@ -85,18 +85,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 182
-    energyKj: 763
-    protein_g: 5.6
+    energyKj: 760
+    protein_g: 5.5
     fat_g: 5.5
     satFat_g: 0.6
-    carbs_g: 30.2
+    carbs_g: 30
     fiber_g: 4.8
     sugar_g: 9.7
     sodium_mg: 35
-    availableCarb_g: 25.4
+    availableCarb_g: 25.2
   glycemic:
     gi: 55
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -108,14 +108,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 43.9
-    nr: 46.4
+    nrf: 43.1
+    nr: 45.7
     lim: 2.6
     penalties:
       satFat: 1.7
@@ -124,23 +124,25 @@ nutrition:
     coverage: 1
     energySources:
       - name: "fine rolled oats"
-        pct: 31
+        pct: 30
       - name: "banana"
-        pct: 20
+        pct: 21
       - name: "oat milk"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 37
-    copper: 19
+    manganese: 55
+    copper: 25
     magnesium: 13
     vitC: 12
     vitE: 12
-    vitB6: 11
+    vitB6: 12
+    thiamin: 10
+    niacin: 10
   processing:
-    minimallyProcessedPct: 75.7
-    ultraProcessedPct: 9.8
+    minimallyProcessedPct: 76.2
+    ultraProcessedPct: 9.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -150,21 +152,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.626
-    estimatedShare: 0.099
+    load: 1.648
+    estimatedShare: 0.098
     ratios:
-      oligos: 1.626
+      oligos: 1.648
       fructose: 0.505
-      polyols: 0
+      polyols: 0.029
       lactose: 0.072
     perServing:
-      fructan_g: 0.253
-      gos_g: 0.164
+      fructan_g: 0.261
+      gos_g: 0.163
       excessFructose_g: 0.076
       lactose_g: 0.072
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 0.565
+      total_g: 0.578
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -178,8 +180,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

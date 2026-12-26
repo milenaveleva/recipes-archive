@@ -88,8 +88,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1107
+    energyKcal: 273
+    energyKj: 1142
     protein_g: 3.2
     fat_g: 12.1
     satFat_g: 2.9
@@ -118,21 +118,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -1.5
-    nr: 19.1
-    lim: 20.6
+    nrf: -1.4
+    nr: 18.5
+    lim: 19.9
     penalties:
-      satFat: 5.6
-      freeSugar: 13
-      sodium: 2
+      satFat: 5.4
+      freeSugar: 12.6
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
       - name: "brown rice flour"
-        pct: 25
+        pct: 24
       - name: "semisweet chocolate chips"
-        pct: 21
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -142,8 +142,8 @@ nutrition:
     niacin: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 79.1
-    ultraProcessedPct: 20.9
+    minimallyProcessedPct: 77.4
+    ultraProcessedPct: 22.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -158,16 +158,16 @@ nutrition:
     ratios:
       oligos: 0.462
       fructose: 0
-      polyols: 0
+      polyols: 0.018
       lactose: 0
     perServing:
       fructan_g: 0.085
       gos_g: 0.011
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.096
+      total_g: 0.1
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -176,6 +176,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

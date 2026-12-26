@@ -152,23 +152,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 426
-    energyKj: 1782
-    protein_g: 30.9
+    energyKcal: 435
+    energyKj: 1820
+    protein_g: 30.7
     fat_g: 17
     satFat_g: 2.5
-    carbs_g: 46.2
-    fiber_g: 10.4
-    sugar_g: 28.9
+    carbs_g: 45.2
+    fiber_g: 10.1
+    sugar_g: 29
     sodium_mg: 581
-    availableCarb_g: 35.8
+    availableCarb_g: 34.6
   glycemic:
-    gi: 53
+    gi: 55
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: 0
@@ -183,19 +183,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 74.7
-    nr: 92.4
-    lim: 17.8
+    nrf: 72.8
+    nr: 90.2
+    lim: 17.4
     penalties:
       satFat: 2.9
-      freeSugar: 8.9
-      sodium: 5.9
+      freeSugar: 8.7
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 48
+        pct: 50
       - name: "honey"
-        pct: 15
+        pct: 16
       - name: "sesame seeds"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -209,20 +209,20 @@ nutrition:
     vitK: 57
     niacin: 54
     vitC: 42
-    magnesium: 36
-    thiamin: 35
+    vitB6: 39
+    thiamin: 38
+    riboflavin: 37
+    magnesium: 35
     phosphorus: 35
-    riboflavin: 34
     iron: 34
-    vitB6: 32
     zinc: 32
     folate: 30
     potassium: 24
     pantothenicAcid: 22
     vitE: 10
   processing:
-    minimallyProcessedPct: 44.8
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 42.8
+    ultraProcessedPct: 2.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -232,21 +232,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.896
-    estimatedShare: 0.07
+    load: 10.184
+    estimatedShare: 0.092
     ratios:
-      oligos: 8.117
-      fructose: 9.16
-      polyols: 3.627
+      oligos: 8.124
+      fructose: 9.107
+      polyols: 5.881
       lactose: 0
     perServing:
-      fructan_g: 1.419
+      fructan_g: 1.42
       gos_g: 0.341
-      excessFructose_g: 1.374
+      excessFructose_g: 1.366
       lactose_g: 0
-      sorbitol_g: 0.147
-      mannitol_g: 0.725
-      total_g: 4.006
+      sorbitol_g: 0.215
+      mannitol_g: 1.176
+      total_g: 4.519
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -254,7 +254,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

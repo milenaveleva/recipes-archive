@@ -161,19 +161,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 711
-    energyKj: 2976
-    protein_g: 35
+    energyKcal: 688
+    energyKj: 2881
+    protein_g: 34.9
     fat_g: 20.8
     satFat_g: 2.8
-    carbs_g: 101.3
+    carbs_g: 97.8
     fiber_g: 14.9
     sugar_g: 13.2
     sodium_mg: 1093
-    availableCarb_g: 86.3
+    availableCarb_g: 82.8
   glycemic:
     gi: 74
-    gl: 61
+    gl: 58
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -192,21 +192,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.4
-    nr: 46.5
-    lim: 11.1
+    nrf: 35.9
+    nr: 47.3
+    lim: 11.4
     penalties:
-      satFat: 1.9
-      freeSugar: 2.4
-      sodium: 6.7
+      satFat: 2
+      freeSugar: 2.5
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 49
       - name: "plain firm tofu"
-        pct: 18
+        pct: 20
       - name: "sunflower oil"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -222,13 +222,13 @@ nutrition:
     zinc: 48
     iron: 41
     vitB6: 30
-    vitE: 27
     riboflavin: 25
     folate: 23
+    vitE: 22
     pantothenicAcid: 19
     potassium: 19
   processing:
-    minimallyProcessedPct: 79.4
+    minimallyProcessedPct: 77.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -241,17 +241,17 @@ nutrition:
     estimatedShare: 0.036
     ratios:
       oligos: 20.139
-      fructose: 3.876
+      fructose: 3.859
       polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 3.938
       gos_g: 0.666
-      excessFructose_g: 0.581
+      excessFructose_g: 0.579
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 5.186
+      total_g: 5.183
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

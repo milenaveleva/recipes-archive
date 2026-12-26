@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 809
+    energyKcal: 192
+    energyKj: 805
     protein_g: 0.5
     fat_g: 19.6
     satFat_g: 1.5
@@ -153,8 +153,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

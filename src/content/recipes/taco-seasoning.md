@@ -90,7 +90,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 6
-    energyKj: 24
+    energyKj: 25
     protein_g: 0.2
     fat_g: 0.2
     satFat_g: 0
@@ -120,21 +120,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 192
-    nr: 214.4
-    lim: 22.4
+    nrf: 186.8
+    nr: 208.6
+    lim: 21.8
     penalties:
-      satFat: 3.3
+      satFat: 3.2
       freeSugar: 0
-      sodium: 19.1
+      sodium: 18.6
     coverage: 1
     energySources:
       - name: "ancho chili powder"
-        pct: 57
+        pct: 55
       - name: "ground cumin"
         pct: 19
       - name: "paprika"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -169,7 +169,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

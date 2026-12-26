@@ -99,8 +99,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 61
-    energyKj: 256
+    energyKcal: 62
+    energyKj: 258
     protein_g: 0.6
     fat_g: 1.6
     satFat_g: 0.3
@@ -131,18 +131,18 @@ nutrition:
     score: 3
     band: low
     nrf: 1.4
-    nr: 22.8
-    lim: 21.3
+    nr: 22.6
+    lim: 21.2
     penalties:
       satFat: 2.1
-      freeSugar: 17.6
+      freeSugar: 17.5
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 19
       - name: "molasses"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,7 +178,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -59,23 +59,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 599
+    energyKcal: 145
+    energyKj: 607
     protein_g: 0.6
     fat_g: 14.2
     satFat_g: 2
-    carbs_g: 3.6
+    carbs_g: 3.9
     fiber_g: 0.4
     sugar_g: 2.6
     sodium_mg: 173
-    availableCarb_g: 3.2
+    availableCarb_g: 3.5
   glycemic:
-    gi: 63
+    gi: 56
     gl: 2
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 75
   nutriScore:
     grade: D
     points: 15
@@ -90,17 +90,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.3
-    nr: 24.8
-    lim: 15.6
+    nrf: 9.1
+    nr: 24.5
+    lim: 15.4
     penalties:
-      satFat: 6.9
-      freeSugar: 3.5
+      satFat: 6.8
+      freeSugar: 3.4
       sodium: 5.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 84
+        pct: 83
       - name: "Dijon mustard"
         pct: 8
       - name: "cane sugar"
@@ -110,7 +110,7 @@ nutrition:
   micronutrients:
     vitE: 21
   processing:
-    minimallyProcessedPct: 92.1
+    minimallyProcessedPct: 92
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

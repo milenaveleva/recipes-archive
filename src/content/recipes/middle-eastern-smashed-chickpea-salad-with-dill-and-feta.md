@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: raw
   - raw: 1 red onion
@@ -157,23 +157,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2493
-    protein_g: 22.7
-    fat_g: 31.7
+    energyKcal: 609
+    energyKj: 2546
+    protein_g: 22.9
+    fat_g: 31.8
     satFat_g: 8.5
-    carbs_g: 61.5
-    fiber_g: 10.2
-    sugar_g: 10
-    sodium_mg: 926
-    availableCarb_g: 51.3
+    carbs_g: 62.8
+    fiber_g: 10
+    sugar_g: 10.6
+    sodium_mg: 925
+    availableCarb_g: 52.7
   glycemic:
     gi: 47
-    gl: 23
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 2
@@ -188,20 +188,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.8
-    nr: 42.4
-    lim: 14.6
+    nrf: 28.9
+    nr: 43.2
+    lim: 14.3
     penalties:
-      satFat: 7.1
+      satFat: 7
       freeSugar: 0.7
-      sodium: 6.8
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "whole-wheat pita breads"
         pct: 27
       - name: "feta cheese"
         pct: 17
-      - name: "chickpeas"
+      - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -209,27 +209,27 @@ nutrition:
     manganese: 134
     copper: 80
     vitK: 73
-    selenium: 59
+    selenium: 64
     folate: 53
     thiamin: 51
     niacin: 48
     riboflavin: 41
+    vitC: 40
     phosphorus: 38
     zinc: 37
-    vitC: 36
     pantothenicAcid: 35
     vitB6: 34
-    iron: 30
+    vitE: 29
+    iron: 29
     magnesium: 28
-    vitE: 26
     vitB12: 26
     calcium: 24
     potassium: 17
-    vitA: 10
+    vitA: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 56.3
-    ultraProcessedPct: 26.7
+    minimallyProcessedPct: 56.8
+    ultraProcessedPct: 26.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -239,12 +239,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.89
+    load: 10.894
     estimatedShare: 0.052
     ratios:
-      oligos: 10.89
+      oligos: 10.894
       fructose: 3.636
-      polyols: 0.375
+      polyols: 0.027
       lactose: 0.019
     perServing:
       fructan_g: 1.946
@@ -252,8 +252,8 @@ nutrition:
       excessFructose_g: 0.545
       lactose_g: 0.019
       sorbitol_g: 0
-      mannitol_g: 0.075
-      total_g: 3.252
+      mannitol_g: 0.005
+      total_g: 3.183
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

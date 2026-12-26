@@ -136,7 +136,7 @@ ingredients:
     item: cherry tomatoes
     note: whole or halved
     grams: 120
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 30 g Niçoise olives, pitted
@@ -150,26 +150,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1387
-    protein_g: 18.9
-    fat_g: 24
-    satFat_g: 4.8
-    carbs_g: 10.1
-    fiber_g: 3.6
-    sugar_g: 1.8
-    sodium_mg: 360
-    availableCarb_g: 6.5
+    energyKcal: 308
+    energyKj: 1287
+    protein_g: 18.3
+    fat_g: 22.5
+    satFat_g: 4.4
+    carbs_g: 9.8
+    fiber_g: 3.5
+    sugar_g: 1.9
+    sodium_mg: 359
+    availableCarb_g: 6.3
   glycemic:
-    gi: 58
-    gl: 4
+    gi: 56
+    gl: 3
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -181,27 +181,27 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.7
-    nr: 50.7
-    lim: 12
+    nrf: 42.1
+    nr: 54.5
+    lim: 12.3
     penalties:
       satFat: 7.2
       freeSugar: 0.1
-      sodium: 4.7
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 36
+        pct: 32
       - name: "extra-virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "eggs"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 133
     vitB12: 78
-    niacin: 58
+    niacin: 57
     selenium: 49
     pantothenicAcid: 38
     vitE: 35
@@ -210,18 +210,18 @@ nutrition:
     vitD: 29
     choline: 28
     riboflavin: 27
-    vitC: 21
+    vitC: 22
     phosphorus: 21
     copper: 21
-    vitA: 18
+    vitA: 19
     thiamin: 18
     manganese: 17
     potassium: 14
     zinc: 13
-    iron: 12
+    iron: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 96.4
+    minimallyProcessedPct: 96.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -230,21 +230,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.917
-    estimatedShare: 0.58
+    load: 0.889
+    estimatedShare: 0.157
     ratios:
-      oligos: 0.603
+      oligos: 0.604
       fructose: 0.755
-      polyols: 0.163
+      polyols: 0.135
       lactose: 0
     perServing:
       fructan_g: 0.07
       gos_g: 0.051
       excessFructose_g: 0.113
       lactose_g: 0
-      sorbitol_g: 0.033
-      mannitol_g: 0.022
-      total_g: 0.288
+      sorbitol_g: 0.027
+      mannitol_g: 0.015
+      total_g: 0.276
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -254,6 +254,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

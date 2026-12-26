@@ -214,19 +214,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 973
+    energyKcal: 230
+    energyKj: 963
     protein_g: 6.1
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 54
-    fiber_g: 6.5
+    carbs_g: 53.7
+    fiber_g: 6.4
     sugar_g: 7.3
     sodium_mg: 33
-    availableCarb_g: 47.6
+    availableCarb_g: 47.3
   glycemic:
     gi: 63
-    gl: 30
+    gl: 29
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -245,29 +245,29 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.2
-    nr: 69.2
+    nrf: 66.7
+    nr: 69.7
     lim: 3
     penalties:
       satFat: 0.2
-      freeSugar: 2.1
+      freeSugar: 2.2
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 56
+        pct: 55
       - name: "potato"
-        pct: 14
+        pct: 13
       - name: "tomato paste"
-        pct: 11
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 45
     vitB6: 42
     copper: 42
-    niacin: 27
     potassium: 27
+    niacin: 26
     manganese: 23
     iron: 19
     magnesium: 16
@@ -307,11 +307,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

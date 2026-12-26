@@ -131,26 +131,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2109
-    protein_g: 17.4
+    energyKcal: 496
+    energyKj: 2077
+    protein_g: 17.3
     fat_g: 14.6
     satFat_g: 2.6
-    carbs_g: 84
-    fiber_g: 15.5
-    sugar_g: 7.4
+    carbs_g: 82.4
+    fiber_g: 16.8
+    sugar_g: 7.3
     sodium_mg: 214
-    availableCarb_g: 68.5
+    availableCarb_g: 65.6
   glycemic:
     gi: 46
-    gl: 31
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -161,21 +161,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.1
-    nr: 40.5
+    nrf: 36.6
+    nr: 42
     lim: 5.4
     penalties:
       satFat: 2.6
       freeSugar: 0.9
-      sodium: 1.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 56
+        pct: 55
       - name: "avocados"
-        pct: 24
+        pct: 25
       - name: "black beans"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -197,7 +197,7 @@ nutrition:
     potassium: 17
     vitE: 14
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

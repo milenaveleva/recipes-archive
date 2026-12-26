@@ -111,8 +111,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 329
-    energyKj: 1375
+    energyKcal: 324
+    energyKj: 1356
     protein_g: 16.9
     fat_g: 9.7
     satFat_g: 1.2
@@ -143,12 +143,12 @@ nutrition:
     score: 7
     band: moderate
     nrf: 50.4
-    nr: 54.8
-    lim: 4.4
+    nr: 54.9
+    lim: 4.5
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -173,13 +173,13 @@ nutrition:
     phosphorus: 15
     pantothenicAcid: 14
     manganese: 14
-    vitE: 13
     riboflavin: 13
     choline: 12
+    vitE: 11
     thiamin: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 87.9
+    minimallyProcessedPct: 87.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -188,28 +188,27 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.662
+    load: 5.664
     estimatedShare: 0.083
     ratios:
-      oligos: 5.662
+      oligos: 5.664
       fructose: 0.527
-      polyols: 0.25
+      polyols: 1.296
       lactose: 0
     perServing:
       fructan_g: 1.099
       gos_g: 0.146
       excessFructose_g: 0.079
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.05
-      total_g: 1.375
+      sorbitol_g: 0.027
+      mannitol_g: 0.259
+      total_g: 1.611
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

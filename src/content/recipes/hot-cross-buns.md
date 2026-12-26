@@ -36,10 +36,10 @@ ingredients:
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 40.5
-    milliliters: 44.3604
+    grams: 54.8
+    milliliters: 60
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -158,10 +158,10 @@ ingredients:
   - raw: 1 tbsp water
     group: Glaze
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: water
-    grams: 14.8
-    milliliters: 14.7868
+    grams: 20
+    milliliters: 20
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -180,10 +180,10 @@ ingredients:
   - raw: 2 tbsp extra virgin olive oil
     group: Cross
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
+    grams: 36.5
+    milliliters: 40
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
@@ -200,23 +200,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1645
+    energyKcal: 401
+    energyKj: 1677
     protein_g: 3.1
-    fat_g: 6.7
-    satFat_g: 1.1
-    carbs_g: 80.8
-    fiber_g: 3
-    sugar_g: 37.7
+    fat_g: 8.7
+    satFat_g: 1.3
+    carbs_g: 79.7
+    fiber_g: 4.1
+    sugar_g: 36.2
     sodium_mg: 31
-    availableCarb_g: 77.8
+    availableCarb_g: 75.6
   glycemic:
-    gi: 74
-    gl: 58
+    gi: 75
+    gl: 56
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 70
   nutriScore:
     grade: C
     points: 9
@@ -224,41 +224,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.02
   balance:
     score: 2
     band: poor
-    nrf: -1.3
-    nr: 14.9
+    nrf: 0.1
+    nr: 16.3
     lim: 16.2
     penalties:
-      satFat: 1.3
-      freeSugar: 14.5
+      satFat: 1.7
+      freeSugar: 14.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "cornflour"
-        pct: 21
+        pct: 19
       - name: "pure icing sugar"
-        pct: 20
+        pct: 19
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 34
+    vitE: 16
     thiamin: 16
     copper: 15
-    vitE: 13
     folate: 13
     niacin: 12
     vitB6: 12
   processing:
-    minimallyProcessedPct: 93
-    ultraProcessedPct: 4.5
+    minimallyProcessedPct: 93.1
+    ultraProcessedPct: 4.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -268,21 +268,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.241
-    estimatedShare: 0.003
+    load: 1.222
+    estimatedShare: 0
     ratios:
       oligos: 0.157
-      fructose: 1.238
-      polyols: 0.003
+      fructose: 1.222
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.021
       gos_g: 0.017
-      excessFructose_g: 0.186
+      excessFructose_g: 0.183
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.225
+      total_g: 0.222
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

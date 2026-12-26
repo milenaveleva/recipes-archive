@@ -48,7 +48,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -131,11 +131,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1075
-    energyKj: 4496
-    protein_g: 47.1
-    fat_g: 64.2
-    satFat_g: 16.2
+    energyKcal: 1068
+    energyKj: 4470
+    protein_g: 46.1
+    fat_g: 62.7
+    satFat_g: 16
     carbs_g: 85
     fiber_g: 10.4
     sugar_g: 24.2
@@ -162,28 +162,28 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.6
-    nr: 44.6
-    lim: 11
+    nrf: 33
+    nr: 44
+    lim: 10.9
     penalties:
-      satFat: 7.6
+      satFat: 7.5
       freeSugar: 0
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 21
+        pct: 22
       - name: "parmesan"
-        pct: 18
+        pct: 17
       - name: "sweet corn"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 97
-    vitE: 93
+    vitK: 96
     selenium: 89
-    niacin: 80
+    vitE: 85
+    niacin: 79
     phosphorus: 76
     riboflavin: 67
     pantothenicAcid: 62
@@ -193,8 +193,8 @@ nutrition:
     choline: 54
     vitA: 49
     zinc: 47
-    thiamin: 46
     magnesium: 46
+    thiamin: 45
     vitB6: 43
     folate: 43
     vitB12: 43
@@ -203,8 +203,8 @@ nutrition:
     potassium: 29
     vitD: 10
   processing:
-    minimallyProcessedPct: 56.3
-    ultraProcessedPct: 21.2
+    minimallyProcessedPct: 56.7
+    ultraProcessedPct: 21.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

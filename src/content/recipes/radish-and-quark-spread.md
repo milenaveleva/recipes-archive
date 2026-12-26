@@ -58,8 +58,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1570
+    energyKcal: 367
+    energyKj: 1534
     protein_g: 15.3
     fat_g: 21
     satFat_g: 12
@@ -88,19 +88,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.7
-    nr: 37.3
-    lim: 22.6
+    nrf: 15.1
+    nr: 38.2
+    lim: 23.1
     penalties:
-      satFat: 16
+      satFat: 16.4
       freeSugar: 1.2
-      sodium: 5.4
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 46
+        pct: 47
       - name: "slices whole-wheat bread"
-        pct: 40
+        pct: 39
       - name: "quark"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -124,8 +124,8 @@ nutrition:
     folate: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 13.4
-    ultraProcessedPct: 86.6
+    minimallyProcessedPct: 13.3
+    ultraProcessedPct: 86.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -136,21 +136,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.1
+    load: 4.821
     estimatedShare: 0
     ratios:
       oligos: 1.343
       fructose: 4.575
-      polyols: 0.525
+      polyols: 0.247
       lactose: 2.538
     perServing:
       fructan_g: 0.242
       gos_g: 0.116
       excessFructose_g: 0.686
       lactose_g: 2.538
-      sorbitol_g: 0.105
-      mannitol_g: 0.075
-      total_g: 3.762
+      sorbitol_g: 0.049
+      mannitol_g: 0
+      total_g: 3.632
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -120,7 +120,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 50
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: ¼ red bell pepper, diced
@@ -171,19 +171,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 550
-    energyKj: 2300
-    protein_g: 14.9
+    energyKcal: 547
+    energyKj: 2289
+    protein_g: 15
     fat_g: 7.1
     satFat_g: 3.4
-    carbs_g: 116
-    fiber_g: 22.7
-    sugar_g: 32.8
-    sodium_mg: 296
-    availableCarb_g: 93.1
+    carbs_g: 117
+    fiber_g: 22.5
+    sugar_g: 33.4
+    sodium_mg: 295
+    availableCarb_g: 94.2
   glycemic:
     gi: 69
-    gl: 63
+    gl: 64
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -202,9 +202,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 96.9
-    nr: 103.3
-    lim: 6.4
+    nrf: 98.8
+    nr: 105.2
+    lim: 6.5
     penalties:
       satFat: 3.1
       freeSugar: 1
@@ -213,25 +213,25 @@ nutrition:
     energySources:
       - name: "sweet potatoes"
         pct: 41
-      - name: "coconut flour"
-        pct: 16
       - name: "arrowroot flour"
+        pct: 14
+      - name: "coconut flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 149
-    vitC: 132
+    vitC: 135
+    vitA: 120
     manganese: 117
-    vitA: 116
     vitK: 74
     vitB6: 55
     iron: 53
     potassium: 53
     pantothenicAcid: 49
     niacin: 47
-    vitE: 44
-    magnesium: 42
+    vitE: 46
+    magnesium: 41
     riboflavin: 30
     phosphorus: 29
     thiamin: 26
@@ -241,7 +241,7 @@ nutrition:
     calcium: 17
     choline: 14
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 94.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -250,10 +250,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.905
+    load: 13.907
     estimatedShare: 0.08
     ratios:
-      oligos: 13.905
+      oligos: 13.907
       fructose: 2.636
       polyols: 0.054
       lactose: 0
@@ -274,6 +274,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

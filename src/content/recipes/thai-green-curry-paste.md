@@ -119,29 +119,29 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 70
-    energyKj: 294
+    energyKcal: 72
+    energyKj: 303
     protein_g: 2.7
     fat_g: 0.6
     satFat_g: 0.1
     carbs_g: 15.3
-    fiber_g: 2.9
-    sugar_g: 3.9
+    fiber_g: 2.6
+    sugar_g: 3.6
     sodium_mg: 140
-    availableCarb_g: 12.4
+    availableCarb_g: 12.7
   glycemic:
-    gi: 38
+    gi: 36
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 5
+    measuredGiPct: 4
   nutriScore:
     grade: A
     points: -3
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.84
   inflammation:
     score: -1.1
     band: anti-inflammatory
@@ -150,19 +150,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 137.9
-    nr: 147.2
-    lim: 9.3
+    nrf: 131.9
+    nr: 141
+    lim: 9
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 8.7
-    coverage: 1
+      sodium: 8.4
+    coverage: 0.81
     energySources:
       - name: "shallot"
         pct: 20
       - name: "lemongrass stalks"
-        pct: 18
+        pct: 19
       - name: "garlic cloves"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,7 +175,7 @@ nutrition:
     vitB6: 16
     iron: 14
   processing:
-    minimallyProcessedPct: 83.9
+    minimallyProcessedPct: 84.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -184,26 +184,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.599
+    load: 17.6
     estimatedShare: 0.002
     ratios:
-      oligos: 17.599
-      fructose: 0.932
+      oligos: 17.6
+      fructose: 0.881
       polyols: 0.041
       lactose: 0
     perServing:
       fructan_g: 3.442
       gos_g: 0.078
-      excessFructose_g: 0.14
+      excessFructose_g: 0.132
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0
-      total_g: 3.668
+      total_g: 3.66
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -56,7 +56,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 12
-    energyKj: 50
+    energyKj: 49
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
@@ -66,7 +66,7 @@ nutrition:
     sodium_mg: 137
     availableCarb_g: 2.1
   glycemic:
-    gi: 47
+    gi: 53
     gl: 1
     giBand: low
     glBand: low
@@ -85,19 +85,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.7
-    nr: 66.5
-    lim: 50.8
+    nrf: 15.9
+    nr: 67.2
+    lim: 51.3
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 50.2
+      sodium: 50.7
     coverage: 1
     energySources:
       - name: "pomegranate seeds"
-        pct: 76
+        pct: 78
       - name: "fresh pear"
-        pct: 24
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -112,28 +112,27 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.502
+    load: 2.487
     estimatedShare: 0
     ratios:
       oligos: 0.019
       fructose: 1.927
-      polyols: 0.575
+      polyols: 0.559
       lactose: 0
     perServing:
       fructan_g: 0.004
       gos_g: 0
       excessFructose_g: 0.289
       lactose_g: 0
-      sorbitol_g: 0.115
+      sorbitol_g: 0.112
       mannitol_g: 0
-      total_g: 0.408
+      total_g: 0.405
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

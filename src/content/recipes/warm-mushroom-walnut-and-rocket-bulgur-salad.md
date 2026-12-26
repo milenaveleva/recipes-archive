@@ -96,7 +96,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -123,19 +123,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 829
-    energyKj: 3469
-    protein_g: 24.9
-    fat_g: 51.2
-    satFat_g: 8.7
-    carbs_g: 73
-    fiber_g: 9.8
-    sugar_g: 6.3
+    energyKcal: 812
+    energyKj: 3396
+    protein_g: 24.2
+    fat_g: 50.4
+    satFat_g: 8.5
+    carbs_g: 70.1
+    fiber_g: 9.4
+    sugar_g: 6.2
     sodium_mg: 266
-    availableCarb_g: 63.3
+    availableCarb_g: 60.6
   glycemic:
     gi: 45
-    gl: 28
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -154,35 +154,35 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.4
-    nr: 32
-    lim: 6.6
+    nrf: 24.4
+    nr: 31.1
+    lim: 6.7
     penalties:
-      satFat: 5.2
+      satFat: 5.3
       freeSugar: 0
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 30
       - name: "walnuts"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 149
     manganese: 108
-    niacin: 83
+    niacin: 82
     selenium: 77
     vitK: 61
     riboflavin: 57
     zinc: 49
     phosphorus: 48
     pantothenicAcid: 47
-    vitE: 45
     magnesium: 35
+    vitE: 34
     calcium: 30
     vitB6: 29
     thiamin: 28
@@ -194,7 +194,7 @@ nutrition:
     vitA: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 90.5
+    minimallyProcessedPct: 90.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -203,12 +203,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.496
-    estimatedShare: 0.052
+    load: 11.207
+    estimatedShare: 0.049
     ratios:
       oligos: 7.121
       fructose: 0.552
-      polyols: 10.496
+      polyols: 11.207
       lactose: 0.022
     perServing:
       fructan_g: 1.473
@@ -216,8 +216,8 @@ nutrition:
       excessFructose_g: 0.083
       lactose_g: 0.022
       sorbitol_g: 0.115
-      mannitol_g: 2.099
-      total_g: 4.163
+      mannitol_g: 2.242
+      total_g: 4.305
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -34,7 +34,7 @@ ingredients:
     item: olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g fresh chanterelles
@@ -68,11 +68,11 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1342
+    energyKcal: 310
+    energyKj: 1299
     protein_g: 9.1
-    fat_g: 13.6
-    satFat_g: 1.9
+    fat_g: 13.5
+    satFat_g: 2.1
     carbs_g: 41.5
     fiber_g: 6.9
     sugar_g: 0.6
@@ -92,37 +92,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 28.7
-    nr: 31.7
-    lim: 3
+    nrf: 29.8
+    nr: 33.2
+    lim: 3.4
     penalties:
-      satFat: 2.9
+      satFat: 3.4
       freeSugar: 0
       sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 65
+        pct: 63
       - name: "olive oil"
-        pct: 33
+        pct: 34
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 87
+    copper: 29
     niacin: 28
-    copper: 28
     selenium: 24
     thiamin: 21
     magnesium: 19
     zinc: 18
+    vitE: 16
     phosphorus: 16
-    vitE: 14
     iron: 14
   processing:
     minimallyProcessedPct: 100
@@ -139,7 +139,7 @@ nutrition:
     ratios:
       oligos: 2.664
       fructose: 0
-      polyols: 0.316
+      polyols: 0.247
       lactose: 0
     perServing:
       fructan_g: 0.601
@@ -147,8 +147,8 @@ nutrition:
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.01
-      mannitol_g: 0.063
-      total_g: 0.872
+      mannitol_g: 0.049
+      total_g: 0.858
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -157,6 +157,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

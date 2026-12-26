@@ -35,8 +35,8 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 90
-    energyKj: 376
+    energyKcal: 84
+    energyKj: 350
     protein_g: 6.2
     fat_g: 0.3
     satFat_g: 0.1
@@ -65,8 +65,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.9
-    nr: 67.6
+    nrf: 71.7
+    nr: 72.4
     lim: 0.7
     penalties:
       satFat: 0.5
@@ -101,23 +101,23 @@ nutrition:
     estimatedShare: 0
     ratios:
       oligos: 4.681
-      fructose: 0.172
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.906
       gos_g: 0.499
-      excessFructose_g: 0.026
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.43
+      total_g: 1.404
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

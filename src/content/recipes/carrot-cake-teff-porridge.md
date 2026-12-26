@@ -113,8 +113,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1046
+    energyKcal: 251
+    energyKj: 1051
     protein_g: 10.7
     fat_g: 7.8
     satFat_g: 2
@@ -144,8 +144,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.4
-    nr: 44.4
+    nrf: 39.2
+    nr: 44.2
     lim: 5
     penalties:
       satFat: 4.1
@@ -154,9 +154,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "teff"
-        pct: 35
+        pct: 33
       - name: "pumpkin seeds"
-        pct: 20
+        pct: 21
       - name: "plain Greek yogurt"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,8 +173,8 @@ nutrition:
     vitB12: 14
     vitA: 13
     thiamin: 12
+    pantothenicAcid: 12
     vitB6: 12
-    pantothenicAcid: 11
     selenium: 11
   processing:
     minimallyProcessedPct: 89.1
@@ -186,21 +186,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.497
-    estimatedShare: 0.599
+    load: 1.8
+    estimatedShare: 1
     ratios:
-      oligos: 1.497
+      oligos: 1.499
       fructose: 0.017
-      polyols: 0.225
-      lactose: 1.174
+      polyols: 0.713
+      lactose: 1.8
     perServing:
       fructan_g: 0.282
       gos_g: 0.14
       excessFructose_g: 0.003
-      lactose_g: 1.174
-      sorbitol_g: 0.045
-      mannitol_g: 0.028
-      total_g: 1.671
+      lactose_g: 1.8
+      sorbitol_g: 0.06
+      mannitol_g: 0.143
+      total_g: 2.427
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

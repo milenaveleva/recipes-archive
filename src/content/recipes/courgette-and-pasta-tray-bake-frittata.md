@@ -116,19 +116,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1668
+    energyKcal: 390
+    energyKj: 1633
     protein_g: 23.8
     fat_g: 13.4
     satFat_g: 4
-    carbs_g: 48.9
+    carbs_g: 47.1
     fiber_g: 7
     sugar_g: 5.6
     sodium_mg: 185
-    availableCarb_g: 41.9
+    availableCarb_g: 40.1
   glycemic:
     gi: 46
-    gl: 19
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -146,13 +146,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 50.1
-    lim: 7
+    nrf: 44.1
+    nr: 51.2
+    lim: 7.1
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 0
-      sodium: 2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (elbow macaroni)"
@@ -193,15 +193,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.09
+    load: 5.087
     estimatedShare: 0.187
     ratios:
-      oligos: 5.09
+      oligos: 5.087
       fructose: 1.892
       polyols: 0.012
       lactose: 0.014
     perServing:
-      fructan_g: 1.014
+      fructan_g: 1.013
       gos_g: 0.084
       excessFructose_g: 0.284
       lactose_g: 0.014
@@ -212,7 +212,6 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -84,8 +84,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 153
-    energyKj: 641
+    energyKcal: 159
+    energyKj: 666
     protein_g: 3.2
     fat_g: 5.6
     satFat_g: 0.6
@@ -114,28 +114,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.7
-    nr: 20.4
-    lim: 30
+    nrf: -9.3
+    nr: 19.6
+    lim: 28.9
     penalties:
-      satFat: 2.1
-      freeSugar: 26.8
-      sodium: 1.1
+      satFat: 2
+      freeSugar: 25.8
+      sodium: 1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 50
+        pct: 52
       - name: "plant-based whipping cream"
-        pct: 37
+        pct: 36
       - name: "egg whites"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 13
   processing:
-    minimallyProcessedPct: 62.8
-    ultraProcessedPct: 37.2
+    minimallyProcessedPct: 63.9
+    ultraProcessedPct: 36.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,8 +166,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -49,7 +49,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp dried thyme
@@ -96,15 +96,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1301
-    protein_g: 13.2
+    energyKcal: 309
+    energyKj: 1294
+    protein_g: 12.9
     fat_g: 19.6
-    satFat_g: 6.5
+    satFat_g: 6.7
     carbs_g: 22
     fiber_g: 3.3
     sugar_g: 3.8
-    sodium_mg: 180
+    sodium_mg: 179
     availableCarb_g: 18.7
   glycemic:
     gi: 70
@@ -127,11 +127,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39
-    nr: 52
-    lim: 13
+    nrf: 39.1
+    nr: 52.4
+    lim: 13.3
     penalties:
-      satFat: 10.5
+      satFat: 10.8
       freeSugar: 0
       sodium: 2.5
     coverage: 1
@@ -139,9 +139,9 @@ nutrition:
       - name: "mozzarella cheese"
         pct: 26
       - name: "potatoes"
-        pct: 25
+        pct: 24
       - name: "olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,9 +150,9 @@ nutrition:
     riboflavin: 27
     copper: 24
     niacin: 23
+    vitE: 20
     vitB12: 20
     phosphorus: 20
-    vitE: 19
     selenium: 19
     manganese: 19
     vitA: 17
@@ -160,15 +160,15 @@ nutrition:
     potassium: 17
     zinc: 17
     choline: 15
-    vitK: 14
+    vitK: 13
     folate: 13
     calcium: 13
     magnesium: 13
-    iron: 12
     thiamin: 11
+    iron: 11
   processing:
     minimallyProcessedPct: 62
-    ultraProcessedPct: 12.2
+    ultraProcessedPct: 12.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -178,10 +178,10 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.934
+    load: 2.93
     estimatedShare: 0
     ratios:
-      oligos: 2.934
+      oligos: 2.93
       fructose: 2.093
       polyols: 0
       lactose: 0.111
@@ -192,7 +192,7 @@ nutrition:
       lactose_g: 0.111
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.059
+      total_g: 1.058
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

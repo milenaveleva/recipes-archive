@@ -91,8 +91,8 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 534
+    energyKcal: 135
+    energyKj: 564
     protein_g: 11.4
     fat_g: 6.4
     satFat_g: 1.1
@@ -122,17 +122,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.9
-    nr: 61
-    lim: 28.1
+    nrf: 31.2
+    nr: 57.8
+    lim: 26.6
     penalties:
-      satFat: 4.3
-      freeSugar: 6.8
-      sodium: 17
+      satFat: 4
+      freeSugar: 6.5
+      sodium: 16.1
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 65
+        pct: 67
       - name: "honey"
         pct: 13
       - name: "toasted sesame oil"
@@ -151,7 +151,7 @@ nutrition:
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 28.9
+    minimallyProcessedPct: 27.1
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -164,17 +164,17 @@ nutrition:
     estimatedShare: 0.23
     ratios:
       oligos: 1.901
-      fructose: 1.864
+      fructose: 1.854
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.329
       gos_g: 0.106
-      excessFructose_g: 0.28
+      excessFructose_g: 0.278
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.715
+      total_g: 0.714
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

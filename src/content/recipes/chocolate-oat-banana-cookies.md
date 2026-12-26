@@ -93,16 +93,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 83
-    energyKj: 347
-    protein_g: 1.9
-    fat_g: 2.9
+    energyKcal: 82
+    energyKj: 343
+    protein_g: 1.8
+    fat_g: 2.8
     satFat_g: 1.3
-    carbs_g: 13.2
+    carbs_g: 12.9
     fiber_g: 1.6
     sugar_g: 5.9
     sodium_mg: 30
-    availableCarb_g: 11.5
+    availableCarb_g: 11.3
   glycemic:
     gi: 52
     gl: 6
@@ -124,28 +124,28 @@ nutrition:
     score: 4
     band: low
     nrf: 11.6
-    nr: 30.8
-    lim: 19.2
+    nr: 31
+    lim: 19.3
     penalties:
-      satFat: 7.7
-      freeSugar: 9.8
+      satFat: 7.8
+      freeSugar: 10
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 30
+        pct: 29
       - name: "quick oats"
-        pct: 30
+        pct: 29
       - name: "banana"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 23
     copper: 14
   processing:
-    minimallyProcessedPct: 70
-    ultraProcessedPct: 30
+    minimallyProcessedPct: 70.7
+    ultraProcessedPct: 29.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -155,21 +155,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.3
+    load: 1.309
     estimatedShare: 0
     ratios:
       oligos: 0.406
       fructose: 1.3
-      polyols: 0
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 0.079
       gos_g: 0.021
       excessFructose_g: 0.195
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.294
+      total_g: 0.296
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

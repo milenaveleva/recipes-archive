@@ -77,33 +77,33 @@ ingredients:
     unit: tbsp
     item: slivered almonds
     note: toasted
-    grams: 8.9
+    grams: 6.8
     milliliters: 14.7868
     fdcId: 170567
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 122
-    energyKj: 510
-    protein_g: 5.4
-    fat_g: 8.5
+    energyKcal: 120
+    energyKj: 504
+    protein_g: 5.1
+    fat_g: 8.4
     satFat_g: 5.3
-    carbs_g: 6.4
+    carbs_g: 6.2
     fiber_g: 0.3
-    sugar_g: 3.9
+    sugar_g: 3.8
     sodium_mg: 155
-    availableCarb_g: 6
+    availableCarb_g: 5.9
   glycemic:
-    gi: 54
+    gi: 55
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 91
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     isCheese: true
@@ -115,13 +115,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.8
-    nr: 29.2
-    lim: 33
+    nrf: -4.9
+    nr: 28.6
+    lim: 33.4
     penalties:
-      satFat: 21.9
-      freeSugar: 5.6
-      sodium: 5.5
+      satFat: 22.1
+      freeSugar: 5.7
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "Brie"
@@ -135,7 +135,7 @@ nutrition:
     calcium: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 16.3
+    minimallyProcessedPct: 15.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -144,10 +144,10 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.013
+    load: 0.01
     estimatedShare: 1
     ratios:
-      oligos: 0.013
+      oligos: 0.01
       fructose: 0
       polyols: 0
       lactose: 0
@@ -158,7 +158,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.004
+      total_g: 0.003
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -168,7 +168,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

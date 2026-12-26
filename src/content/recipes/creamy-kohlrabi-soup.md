@@ -56,7 +56,7 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45
+    grams: 47.3
     milliliters: 51.7538
     fdcId: 92008112
     matchConfidence: high
@@ -97,15 +97,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1148
+    energyKcal: 279
+    energyKj: 1166
     protein_g: 6.7
-    fat_g: 19.1
-    satFat_g: 2.5
+    fat_g: 19.6
+    satFat_g: 2.6
     carbs_g: 21
     fiber_g: 4.2
     sugar_g: 7.2
-    sodium_mg: 730
+    sodium_mg: 731
     availableCarb_g: 16.6
   glycemic:
     gi: 45
@@ -128,17 +128,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 62.2
+    nrf: 45.6
+    nr: 62
     lim: 16.5
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0.4
-      sodium: 11.6
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 38
       - name: "plant-based cooking cream"
         pct: 28
       - name: "peeled kohlrabi"
@@ -146,20 +146,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 63
-    vitE: 36
+    vitC: 67
     copper: 33
-    manganese: 29
+    vitE: 32
+    manganese: 30
     vitK: 27
     vitB6: 17
     niacin: 15
-    thiamin: 13
-    potassium: 13
-    magnesium: 12
+    thiamin: 14
+    potassium: 14
+    magnesium: 13
     phosphorus: 11
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 68.1
-    ultraProcessedPct: 31.9
+    minimallyProcessedPct: 68
+    ultraProcessedPct: 32
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -189,9 +190,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

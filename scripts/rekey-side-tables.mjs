@@ -12,7 +12,8 @@
  *   - src/data/food-scoring.json — a clash keeps a published GI (high or medium confidence) over
  *     an estimate, the higher-confidence one of two published GIs, and between estimates the
  *     merged food's own entry (else the higher confidence: predicted > low > none);
- *   - src/data/flavonoid-crosswalk.json, food-nova-overrides.json, juice-yields.json (keys and
+ *   - src/data/flavonoid-crosswalk.json, food-nova-overrides.json, gi-food-identity.json,
+ *     flavonoid-borrow.json, olive-phenolics.json (`foods`), juice-yields.json (keys and
  *     `juice` targets), nutrient-gap-fills.json, fii-aromatics.json (`foods` of each aromatic),
  *     phenol-crosswalk.json (values and `_absent` lists; an fdcId stays under its first name),
  *     ingredient-images.json (and its picture files, renamed with `git mv`),
@@ -99,12 +100,22 @@ const save = (rel, text) => { if (WRITE) writeFileSync(ROOT + rel, text); };
 for (const [rel, spaced] of [
   ['src/data/flavonoid-crosswalk.json', true],
   ['src/data/food-nova-overrides.json', true],
+  ['src/data/gi-food-identity.json', false],
+  ['src/data/flavonoid-borrow.json', true],
   ['src/data/nutrient-gap-fills.json', false],
   ['scripts/nutrient-gap-crosswalk.json', false],
   ['scripts/nutrient-gap-estimates.json', false],
 ]) {
   const { out } = rekey(read(rel), rel);
   save(rel, lines(out, spaced));
+}
+
+// ---- olive-phenolics.json: reviewed olive tyrosols under `foods` ----
+{
+  const olive = read('src/data/olive-phenolics.json');
+  const { out } = rekey(olive.foods, 'olive-phenolics.json');
+  const body = Object.entries(out).map(([k, v]) => `    ${JSON.stringify(k)}: ${JSON.stringify(v, null, 1).replace(/\n\s*/g, ' ')}`).join(',\n');
+  save('src/data/olive-phenolics.json', `{\n  "_doc": ${JSON.stringify(olive._doc)},\n  "foods": {\n${body}\n  }\n}\n`);
 }
 
 // ---- juice-yields.json: whole fruit → its juice record ----

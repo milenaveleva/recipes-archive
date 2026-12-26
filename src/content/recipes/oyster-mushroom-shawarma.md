@@ -282,16 +282,16 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 702
-    energyKj: 2935
-    protein_g: 23.9
+    energyKcal: 712
+    energyKj: 2979
+    protein_g: 23.8
     fat_g: 34.7
     satFat_g: 5.6
-    carbs_g: 83.7
+    carbs_g: 83.1
     fiber_g: 13.6
-    sugar_g: 24.2
+    sugar_g: 24
     sodium_mg: 354
-    availableCarb_g: 69.5
+    availableCarb_g: 69.2
   glycemic:
     gi: 49
     gl: 33
@@ -311,13 +311,13 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30
-    nr: 40.6
-    lim: 10.6
+    nrf: 29.5
+    nr: 40
+    lim: 10.4
     penalties:
-      satFat: 4
+      satFat: 3.9
       freeSugar: 4.4
       sodium: 2.2
     coverage: 1
@@ -327,7 +327,7 @@ nutrition:
       - name: "whole-wheat pitas"
         pct: 23
       - name: "chickpeas, dry"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -335,7 +335,7 @@ nutrition:
     copper: 101
     niacin: 89
     vitK: 69
-    selenium: 63
+    selenium: 68
     riboflavin: 61
     pantothenicAcid: 57
     thiamin: 55
@@ -368,16 +368,16 @@ nutrition:
     ratios:
       oligos: 9.803
       fructose: 8.286
-      polyols: 1.294
-      lactose: 0.986
+      polyols: 1.507
+      lactose: 1.508
     perServing:
       fructan_g: 1.762
       gos_g: 0.566
       excessFructose_g: 1.243
-      lactose_g: 0.986
+      lactose_g: 1.508
       sorbitol_g: 0.065
-      mannitol_g: 0.259
-      total_g: 4.881
+      mannitol_g: 0.301
+      total_g: 5.446
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

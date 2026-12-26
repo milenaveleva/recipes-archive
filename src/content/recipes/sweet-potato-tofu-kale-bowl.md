@@ -84,7 +84,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: pinch of Aleppo pepper
@@ -114,7 +114,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -197,23 +197,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1591
-    protein_g: 18.6
-    fat_g: 22.9
-    satFat_g: 3.6
-    carbs_g: 32.3
+    energyKcal: 387
+    energyKj: 1620
+    protein_g: 18.5
+    fat_g: 22.8
+    satFat_g: 3.8
+    carbs_g: 31.2
     fiber_g: 8.7
     sugar_g: 8.3
     sodium_mg: 366
-    availableCarb_g: 23.6
+    availableCarb_g: 22.5
   glycemic:
-    gi: 59
+    gi: 61
     gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: 0
@@ -228,28 +228,28 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.2
-    nr: 87.9
-    lim: 9.6
+    nrf: 76.9
+    nr: 86.6
+    lim: 9.7
     penalties:
-      satFat: 4.7
-      freeSugar: 0.8
-      sodium: 4.2
+      satFat: 4.8
+      freeSugar: 0.7
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 25
       - name: "pumpkin seeds"
-        pct: 19
+        pct: 20
       - name: "extra firm tofu"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 304
     manganese: 108
     vitC: 84
-    copper: 60
+    copper: 61
     magnesium: 40
     vitA: 39
     riboflavin: 35
@@ -262,12 +262,12 @@ nutrition:
     zinc: 27
     folate: 26
     selenium: 26
-    vitE: 21
+    vitE: 22
     thiamin: 21
     potassium: 20
     choline: 10
   processing:
-    minimallyProcessedPct: 79.8
+    minimallyProcessedPct: 78.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

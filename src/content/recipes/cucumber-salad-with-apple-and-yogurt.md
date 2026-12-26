@@ -103,16 +103,16 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1667
+    energyKcal: 403
+    energyKj: 1686
     protein_g: 7.3
     fat_g: 3.1
     satFat_g: 1.3
-    carbs_g: 94
+    carbs_g: 93.8
     fiber_g: 13.7
-    sugar_g: 76.8
+    sugar_g: 76.7
     sodium_mg: 86
-    availableCarb_g: 79
+    availableCarb_g: 79.1
   glycemic:
     gi: 36
     gl: 28
@@ -133,21 +133,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.6
-    nr: 39.6
+    nrf: 36.1
+    nr: 39.1
     lim: 3.1
     penalties:
-      satFat: 1.7
+      satFat: 1.6
       freeSugar: 0.5
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "tart apples"
-        pct: 78
+        pct: 77
       - name: "Greek yogurt"
         pct: 12
       - name: "cucumber"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,23 +182,21 @@ nutrition:
       oligos: 1.522
       fructose: 133.965
       polyols: 3.306
-      lactose: 1.304
+      lactose: 2
     perServing:
       fructan_g: 0.301
       gos_g: 0.004
       excessFructose_g: 20.095
-      lactose_g: 1.304
+      lactose_g: 2
       sorbitol_g: 0.661
-      mannitol_g: 0.638
-      total_g: 23.002
+      mannitol_g: 0.51
+      total_g: 23.57
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

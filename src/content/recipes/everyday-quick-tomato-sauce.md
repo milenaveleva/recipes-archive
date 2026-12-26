@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: boiled
   - raw: 2 tsp dried basil
@@ -69,11 +69,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 284
+    energyKcal: 72
+    energyKj: 300
     protein_g: 2.2
     fat_g: 3.2
-    satFat_g: 0.4
+    satFat_g: 0.5
     carbs_g: 9.8
     fiber_g: 2.6
     sugar_g: 5.9
@@ -100,19 +100,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.4
-    nr: 104.7
-    lim: 19.3
+    nrf: 81.2
+    nr: 99.9
+    lim: 18.7
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 0.3
-      sodium: 15.7
+      sodium: 14.9
     coverage: 1
     energySources:
       - name: "canned crushed tomatoes"
-        pct: 62
+        pct: 64
       - name: "garlic-infused olive oil"
-        pct: 37
+        pct: 35
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -124,7 +124,7 @@ nutrition:
     manganese: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 37.7
+    minimallyProcessedPct: 36.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -153,8 +153,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

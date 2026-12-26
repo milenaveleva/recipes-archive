@@ -94,8 +94,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 574
+    energyKcal: 140
+    energyKj: 584
     protein_g: 1.4
     fat_g: 6.6
     satFat_g: 1.3
@@ -124,12 +124,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.6
-    nr: 15.7
-    lim: 25.3
+    nrf: -9.4
+    nr: 15.4
+    lim: 24.8
     penalties:
       satFat: 4.7
-      freeSugar: 19.9
+      freeSugar: 19.5
       sodium: 0.7
     coverage: 1
     energySources:
@@ -142,9 +142,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 9.7
-    band: minimally-processed
+    minimallyProcessedPct: 89.4
+    ultraProcessedPct: 10.6
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "semisweet chocolate"

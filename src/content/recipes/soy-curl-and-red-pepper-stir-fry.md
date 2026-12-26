@@ -152,19 +152,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1357
+    energyKcal: 327
+    energyKj: 1366
     protein_g: 36.2
     fat_g: 6.5
     satFat_g: 0.7
-    carbs_g: 32.8
+    carbs_g: 32.7
     fiber_g: 4.7
     sugar_g: 18.3
     sodium_mg: 1362
-    availableCarb_g: 27.5
+    availableCarb_g: 27.3
   glycemic:
     gi: 48
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -176,27 +176,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.024
   balance:
     score: 7
     band: moderate
-    nrf: 49.9
-    nr: 77
-    lim: 27.1
+    nrf: 49.2
+    nr: 76.1
+    lim: 26.9
     penalties:
       satFat: 1.1
       freeSugar: 7.7
-      sodium: 18.3
+      sodium: 18.1
     coverage: 1
     energySources:
       - name: "soy curls"
-        pct: 64
+        pct: 65
       - name: "canola oil"
         pct: 10
-      - name: "cornstarch"
+      - name: "red bell peppers"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -207,11 +207,11 @@ nutrition:
     vitB6: 17
     manganese: 15
     magnesium: 13
-    vitE: 12
+    vitE: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 30
-    ultraProcessedPct: 64
+    minimallyProcessedPct: 29.2
+    ultraProcessedPct: 64.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -226,7 +226,7 @@ nutrition:
     estimatedShare: 0.479
     ratios:
       oligos: 16.107
-      fructose: 2.775
+      fructose: 2.77
       polyols: 0.11
       lactose: 0
     perServing:
@@ -236,7 +236,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0
-      total_g: 4.29
+      total_g: 4.289
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

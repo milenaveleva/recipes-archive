@@ -93,19 +93,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 69
-    energyKj: 288
+    energyKcal: 64
+    energyKj: 267
     protein_g: 0.6
     fat_g: 3.7
     satFat_g: 0.5
-    carbs_g: 9.6
-    fiber_g: 1.6
-    sugar_g: 6.2
+    carbs_g: 7.7
+    fiber_g: 1.3
+    sugar_g: 5
     sodium_mg: 9
-    availableCarb_g: 7.9
+    availableCarb_g: 6.4
   glycemic:
     gi: 53
-    gl: 4
+    gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -117,26 +117,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 36.3
-    nr: 41.1
-    lim: 4.8
+    nrf: 35.6
+    nr: 40.6
+    lim: 5.1
     penalties:
-      satFat: 3.7
-      freeSugar: 0.6
+      satFat: 3.9
+      freeSugar: 0.5
       sodium: 0.6
     coverage: 1
     energySources:
-      - name: "blueberries"
-        pct: 50
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 47
+      - name: "blueberries"
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -151,11 +151,11 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.475
+    load: 0.472
     estimatedShare: 0.019
     ratios:
       oligos: 0.06
-      fructose: 0.468
+      fructose: 0.465
       polyols: 0.007
       lactose: 0
     perServing:
@@ -165,16 +165,17 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.084
+      total_g: 0.083
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -148,23 +148,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1385
-    protein_g: 12
+    energyKcal: 329
+    energyKj: 1376
+    protein_g: 11.8
     fat_g: 16.2
     satFat_g: 2.2
-    carbs_g: 39.5
-    fiber_g: 8.3
-    sugar_g: 8.6
+    carbs_g: 38.2
+    fiber_g: 8.2
+    sugar_g: 8.3
     sodium_mg: 39
-    availableCarb_g: 30.9
+    availableCarb_g: 29.8
   glycemic:
     gi: 45
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -1
@@ -179,7 +179,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 46.9
-    nr: 53.6
+    nr: 53.7
     lim: 6.8
     penalties:
       satFat: 3.3
@@ -188,10 +188,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 34
+        pct: 36
       - name: "whole-wheat elbow pasta"
-        pct: 28
-      - name: "frozen green peas"
+        pct: 27
+      - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -199,8 +199,8 @@ nutrition:
     manganese: 71
     copper: 68
     thiamin: 60
+    selenium: 48
     vitC: 47
-    selenium: 40
     vitK: 38
     niacin: 38
     riboflavin: 28
@@ -228,16 +228,16 @@ nutrition:
     ratios:
       oligos: 3.144
       fructose: 1.283
-      polyols: 0.568
+      polyols: 0.519
       lactose: 0.059
     perServing:
       fructan_g: 0.499
       gos_g: 0.278
       excessFructose_g: 0.192
       lactose_g: 0.059
-      sorbitol_g: 0.114
+      sorbitol_g: 0.104
       mannitol_g: 0.1
-      total_g: 1.242
+      total_g: 1.232
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

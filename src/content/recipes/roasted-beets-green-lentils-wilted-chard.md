@@ -135,8 +135,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 807
-    energyKj: 3376
+    energyKcal: 791
+    energyKj: 3309
     protein_g: 36.5
     fat_g: 26
     satFat_g: 3.2
@@ -166,19 +166,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.1
-    nr: 70.5
-    lim: 5.4
+    nrf: 66.9
+    nr: 72.4
+    lim: 5.5
     penalties:
       satFat: 2
       freeSugar: 0.1
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "green lentils"
-        pct: 42
+        pct: 41
       - name: "beets"
-        pct: 19
+        pct: 18
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,23 +186,23 @@ nutrition:
   micronutrients:
     vitK: 1046
     manganese: 178
-    copper: 152
-    folate: 143
-    iron: 79
+    copper: 156
+    folate: 149
+    iron: 81
     vitC: 76
-    magnesium: 68
-    niacin: 62
-    thiamin: 61
-    vitB6: 59
-    potassium: 54
+    magnesium: 69
+    thiamin: 64
+    niacin: 63
+    vitB6: 61
+    potassium: 55
+    pantothenicAcid: 52
     vitA: 51
     vitE: 49
-    zinc: 48
-    pantothenicAcid: 43
-    phosphorus: 42
-    riboflavin: 36
+    zinc: 49
+    phosphorus: 43
+    riboflavin: 37
     choline: 28
-    calcium: 20
+    calcium: 21
     selenium: 10
   processing:
     minimallyProcessedPct: 100

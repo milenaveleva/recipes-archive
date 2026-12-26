@@ -89,8 +89,8 @@ ingredients:
     excludeFromNutrition: true
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 701
+    energyKcal: 166
+    energyKj: 696
     protein_g: 6.9
     fat_g: 7.9
     satFat_g: 1.1
@@ -108,7 +108,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -6
+    points: -9
     category: general
     version: "2023"
     coverage: 1
@@ -118,32 +118,32 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.4
-    nr: 33.1
-    lim: 3.6
+    nrf: 30.2
+    nr: 33.9
+    lim: 3.7
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 56
+        pct: 55
       - name: "tahini"
-        pct: 34
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 52
-    copper: 30
-    folate: 18
+    copper: 31
+    folate: 20
     thiamin: 17
-    niacin: 12
-    phosphorus: 10
+    niacin: 13
+    phosphorus: 11
     zinc: 10
   processing:
     minimallyProcessedPct: 100
@@ -181,6 +181,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

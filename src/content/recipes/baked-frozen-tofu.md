@@ -59,7 +59,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: chipotle sauce, to serve
@@ -72,15 +72,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 185
-    energyKj: 775
+    energyKcal: 196
+    energyKj: 821
     protein_g: 18.6
     fat_g: 12.2
-    satFat_g: 1.7
+    satFat_g: 1.8
     carbs_g: 4.4
     fiber_g: 2.8
     sugar_g: 1.3
-    sodium_mg: 260
+    sodium_mg: 259
     availableCarb_g: 1.6
   glycemic:
     gi: 28
@@ -103,19 +103,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.7
-    nr: 76.4
-    lim: 10.8
+    nrf: 62.1
+    nr: 72.4
+    lim: 10.3
     penalties:
-      satFat: 4.7
+      satFat: 4.6
       freeSugar: 0
-      sodium: 6.1
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 78
+        pct: 79
       - name: "olive oil"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -132,7 +132,7 @@ nutrition:
     folate: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 20.2
+    minimallyProcessedPct: 19.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -146,21 +146,22 @@ nutrition:
     ratios:
       oligos: 2.672
       fructose: 0.013
-      polyols: 0.004
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.434
       gos_g: 0.178
       excessFructose_g: 0.002
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.615
+      total_g: 0.614
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

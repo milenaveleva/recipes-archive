@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 80
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: fried
   - raw: 480 ml water
@@ -212,23 +212,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1961
-    protein_g: 19.3
-    fat_g: 4
-    satFat_g: 0.8
-    carbs_g: 94.9
-    fiber_g: 16.2
-    sugar_g: 19
-    sodium_mg: 288
-    availableCarb_g: 78.5
+    energyKcal: 441
+    energyKj: 1844
+    protein_g: 18.6
+    fat_g: 3.6
+    satFat_g: 0.7
+    carbs_g: 91.5
+    fiber_g: 15.9
+    sugar_g: 18.8
+    sodium_mg: 289
+    availableCarb_g: 75.5
   glycemic:
     gi: 48
-    gl: 36
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -2
@@ -236,51 +236,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.02
   balance:
-    score: 7
-    band: moderate
-    nrf: 72.1
-    nr: 76.8
-    lim: 4.7
+    score: 8
+    band: high
+    nrf: 75.2
+    nr: 80.2
+    lim: 5
     penalties:
       satFat: 0.8
-      freeSugar: 1.2
-      sodium: 2.7
+      freeSugar: 1.3
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 36
+        pct: 34
       - name: "rolled oats"
-        pct: 33
+        pct: 32
       - name: "ripe mango"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 102
+    manganese: 83
     vitK: 75
-    copper: 56
-    folate: 47
-    magnesium: 37
+    copper: 71
+    folate: 48
+    thiamin: 42
     vitA: 36
-    iron: 36
-    manganese: 36
-    niacin: 33
-    thiamin: 31
+    niacin: 35
+    magnesium: 35
+    iron: 34
+    phosphorus: 31
+    vitB6: 28
     potassium: 27
-    vitB6: 24
-    phosphorus: 21
+    pantothenicAcid: 23
+    zinc: 22
     riboflavin: 16
-    pantothenicAcid: 16
     vitE: 13
     calcium: 13
-    zinc: 13
+    selenium: 11
   processing:
-    minimallyProcessedPct: 96.9
+    minimallyProcessedPct: 97
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -289,33 +290,33 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.47
-    estimatedShare: 0.001
+    load: 16.535
+    estimatedShare: 0.078
     ratios:
-      oligos: 8.903
-      fructose: 15.499
-      polyols: 0.971
+      oligos: 8.965
+      fructose: 15.486
+      polyols: 1.426
       lactose: 0.095
     perServing:
-      fructan_g: 1.482
-      gos_g: 0.782
-      excessFructose_g: 2.325
+      fructan_g: 1.503
+      gos_g: 0.779
+      excessFructose_g: 2.323
       lactose_g: 0.095
-      sorbitol_g: 0.194
-      mannitol_g: 0.055
-      total_g: 4.932
+      sorbitol_g: 0.21
+      mannitol_g: 0.285
+      total_g: 5.194
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

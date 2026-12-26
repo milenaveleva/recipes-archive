@@ -125,23 +125,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 688
-    energyKj: 2880
-    protein_g: 38.6
-    fat_g: 50.4
-    satFat_g: 9.1
-    carbs_g: 18.6
-    fiber_g: 2.6
-    sugar_g: 3.3
+    energyKcal: 623
+    energyKj: 2606
+    protein_g: 36.7
+    fat_g: 45.7
+    satFat_g: 8.1
+    carbs_g: 17.5
+    fiber_g: 2.5
+    sugar_g: 3.2
     sodium_mg: 231
-    availableCarb_g: 15.5
+    availableCarb_g: 14.5
   glycemic:
-    gi: 60
-    gl: 9
+    gi: 59
+    gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: 0
@@ -149,33 +149,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 31.5
-    nr: 39.6
+    nrf: 35
+    nr: 43.2
     lim: 8.1
     penalties:
-      satFat: 6.6
+      satFat: 6.5
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 53
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 39
       - name: "small new potatoes"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 200
-    niacin: 144
+    niacin: 142
     vitB6: 85
     vitD: 77
     selenium: 77
@@ -205,21 +205,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.534
+    load: 4.536
     estimatedShare: 0.048
     ratios:
-      oligos: 4.534
-      fructose: 0.224
-      polyols: 3
+      oligos: 4.536
+      fructose: 0.391
+      polyols: 4.046
       lactose: 0
     perServing:
-      fructan_g: 0.852
+      fructan_g: 0.853
       gos_g: 0.055
-      excessFructose_g: 0.034
+      excessFructose_g: 0.059
       lactose_g: 0
-      sorbitol_g: 0.055
-      mannitol_g: 0.6
-      total_g: 1.595
+      sorbitol_g: 0.057
+      mannitol_g: 0.809
+      total_g: 1.832
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -229,7 +229,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -104,19 +104,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 813
-    energyKj: 3403
-    protein_g: 48.7
-    fat_g: 38.4
-    satFat_g: 7.9
-    carbs_g: 66
-    fiber_g: 3.8
+    energyKcal: 725
+    energyKj: 3035
+    protein_g: 46.3
+    fat_g: 32.8
+    satFat_g: 6.6
+    carbs_g: 62.9
+    fiber_g: 3.6
     sugar_g: 1.3
     sodium_mg: 413
-    availableCarb_g: 62.2
+    availableCarb_g: 59.3
   glycemic:
     gi: 69
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -135,26 +135,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.8
-    nr: 31.9
+    nrf: 28
+    nr: 35
     lim: 7.1
     penalties:
-      satFat: 4.8
+      satFat: 4.6
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 51
+        pct: 48
       - name: "brown jasmine rice"
-        pct: 36
+        pct: 37
       - name: "sesame oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 229
-    niacin: 194
+    niacin: 191
     selenium: 115
     manganese: 111
     vitB6: 97
@@ -175,7 +175,7 @@ nutrition:
     vitA: 11
     vitK: 11
   processing:
-    minimallyProcessedPct: 99.4
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -188,22 +188,21 @@ nutrition:
     estimatedShare: 0.008
     ratios:
       oligos: 7.42
-      fructose: 0.281
+      fructose: 0.248
       polyols: 0.013
       lactose: 0
     perServing:
       fructan_g: 1.418
       gos_g: 0.099
-      excessFructose_g: 0.042
+      excessFructose_g: 0.037
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 1.562
+      total_g: 1.557
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

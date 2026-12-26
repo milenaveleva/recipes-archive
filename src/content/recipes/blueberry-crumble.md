@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: quick-cooking rolled oats
     grams: 50
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: baked
   - raw: 1⅔ tbsp extra virgin olive oil
@@ -86,16 +86,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 111
-    energyKj: 463
-    protein_g: 1.4
-    fat_g: 4.4
+    energyKcal: 110
+    energyKj: 461
+    protein_g: 1.3
+    fat_g: 4.3
     satFat_g: 0.6
-    carbs_g: 17.4
-    fiber_g: 1.9
+    carbs_g: 16.9
+    fiber_g: 1.8
     sugar_g: 9.3
     sodium_mg: 1
-    availableCarb_g: 15.5
+    availableCarb_g: 15.1
   glycemic:
     gi: 58
     gl: 9
@@ -116,11 +116,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.4
-    nr: 25.8
+    nrf: 11.4
+    nr: 24.8
     lim: 13.4
     penalties:
-      satFat: 2.9
+      satFat: 2.8
       freeSugar: 10.5
       sodium: 0
     coverage: 1
@@ -128,11 +128,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 30
       - name: "quick-cooking rolled oats"
-        pct: 29
+        pct: 26
       - name: "honey"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
+  micronutrients:
+    manganese: 18
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -146,18 +148,18 @@ nutrition:
     load: 2.647
     estimatedShare: 0
     ratios:
-      oligos: 0.183
+      oligos: 0.195
       fructose: 2.647
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.029
-      gos_g: 0.026
+      fructan_g: 0.033
+      gos_g: 0.025
       excessFructose_g: 0.397
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.452
+      total_g: 0.456
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -171,7 +173,9 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

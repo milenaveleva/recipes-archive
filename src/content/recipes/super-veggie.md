@@ -121,26 +121,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2371
-    protein_g: 27.6
-    fat_g: 25.8
+    energyKcal: 548
+    energyKj: 2293
+    protein_g: 26.2
+    fat_g: 25.7
     satFat_g: 5.3
-    carbs_g: 66.7
-    fiber_g: 18.6
-    sugar_g: 12.8
+    carbs_g: 63.3
+    fiber_g: 17.9
+    sugar_g: 11.9
     sodium_mg: 106
-    availableCarb_g: 45
+    availableCarb_g: 42.5
   glycemic:
     gi: 20
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 62
   nutriScore:
     grade: A
-    points: -5
+    points: -6
     category: general
     version: "2023"
     coverage: 1
@@ -152,19 +152,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 101.8
-    nr: 108.3
-    lim: 6.5
+    nrf: 104.4
+    nr: 111.1
+    lim: 6.7
     penalties:
-      satFat: 4.7
-      freeSugar: 1
+      satFat: 4.8
+      freeSugar: 1.1
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "black lentils"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "broccoli"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,7 +175,7 @@ nutrition:
     manganese: 116
     copper: 98
     folate: 72
-    niacin: 66
+    niacin: 65
     vitB6: 64
     iron: 61
     pantothenicAcid: 57
@@ -190,8 +190,8 @@ nutrition:
     selenium: 19
     calcium: 18
   processing:
-    minimallyProcessedPct: 89.4
-    ultraProcessedPct: 10.6
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 10.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,21 +201,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.529
-    estimatedShare: 0.002
+    load: 21.441
+    estimatedShare: 0.179
     ratios:
-      oligos: 8.177
-      fructose: 5.221
-      polyols: 21.529
+      oligos: 8.187
+      fructose: 5.201
+      polyols: 21.441
       lactose: 0.532
     perServing:
-      fructan_g: 0.981
+      fructan_g: 0.983
       gos_g: 0.914
-      excessFructose_g: 0.783
+      excessFructose_g: 0.78
       lactose_g: 0.532
-      sorbitol_g: 1.012
-      mannitol_g: 4.306
-      total_g: 8.529
+      sorbitol_g: 0.935
+      mannitol_g: 4.288
+      total_g: 8.433
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

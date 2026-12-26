@@ -40,7 +40,7 @@ ingredients:
     item: olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 198 g sugar
@@ -103,15 +103,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 960
+    energyKcal: 235
+    energyKj: 984
     protein_g: 4.5
     fat_g: 12.3
-    satFat_g: 2.2
+    satFat_g: 2.3
     carbs_g: 27.1
     fiber_g: 1.3
     sugar_g: 14.9
-    sodium_mg: 22
+    sodium_mg: 21
     availableCarb_g: 25.8
   glycemic:
     gi: 63
@@ -134,16 +134,16 @@ nutrition:
     score: 3
     band: low
     nrf: 3.3
-    nr: 20.2
-    lim: 16.9
+    nr: 19.9
+    lim: 16.6
     penalties:
       satFat: 4.8
-      freeSugar: 11.7
+      freeSugar: 11.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 33
+        pct: 34
       - name: "brown rice flour"
         pct: 16
       - name: "olive oil"
@@ -153,11 +153,11 @@ nutrition:
   micronutrients:
     manganese: 28
     niacin: 20
-    vitE: 14
+    vitE: 15
     copper: 13
   processing:
-    minimallyProcessedPct: 85.5
-    ultraProcessedPct: 14.5
+    minimallyProcessedPct: 85.9
+    ultraProcessedPct: 14.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -187,9 +187,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

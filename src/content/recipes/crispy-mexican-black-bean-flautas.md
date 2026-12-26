@@ -95,7 +95,7 @@ ingredients:
     milliliters: 100
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.3
+    eatenFraction: 0.124
     cooking: fried
   - raw: 150 g plant-based sour cream
     group: To serve
@@ -136,19 +136,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1484
-    protein_g: 14.1
-    fat_g: 13.9
-    satFat_g: 4
-    carbs_g: 46
+    energyKcal: 309
+    energyKj: 1294
+    protein_g: 14
+    fat_g: 9.8
+    satFat_g: 3.6
+    carbs_g: 45.3
     fiber_g: 8.1
     sugar_g: 2.7
     sodium_mg: 393
-    availableCarb_g: 37.9
+    availableCarb_g: 37.3
   glycemic:
     gi: 39
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -167,21 +167,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.9
-    nr: 45.5
-    lim: 10.6
+    nrf: 36.4
+    nr: 47.9
+    lim: 11.5
     penalties:
-      satFat: 5.6
+      satFat: 5.7
       freeSugar: 0.2
-      sodium: 4.8
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "corn tortillas"
-        pct: 31
+        pct: 36
       - name: "black beans"
-        pct: 26
-      - name: "sunflower oil"
-        pct: 17
+        pct: 27
+      - name: "feta cheese"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -190,7 +190,6 @@ nutrition:
     phosphorus: 29
     manganese: 29
     niacin: 24
-    vitE: 23
     thiamin: 21
     riboflavin: 20
     vitB6: 19
@@ -198,13 +197,14 @@ nutrition:
     magnesium: 19
     calcium: 17
     zinc: 16
-    vitK: 14
     vitB12: 14
+    vitK: 13
     potassium: 11
+    vitE: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 48.8
-    ultraProcessedPct: 36
+    minimallyProcessedPct: 41.6
+    ultraProcessedPct: 40.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

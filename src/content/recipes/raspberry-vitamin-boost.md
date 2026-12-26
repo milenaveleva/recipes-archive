@@ -96,8 +96,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1486
+    energyKcal: 357
+    energyKj: 1492
     protein_g: 5.5
     fat_g: 18.9
     satFat_g: 5.7
@@ -105,14 +105,14 @@ nutrition:
     fiber_g: 12.5
     sugar_g: 20.4
     sodium_mg: 147
-    availableCarb_g: 34.6
+    availableCarb_g: 34.8
   glycemic:
     gi: 39
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 35
   nutriScore:
     grade: C
     points: 3
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.7
-    nr: 69
-    lim: 12.3
+    nrf: 56.5
+    nr: 68.7
+    lim: 12.2
     penalties:
-      satFat: 8
+      satFat: 7.9
       freeSugar: 2.5
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 34
-      - name: "raspberries"
-        pct: 18
       - name: "coconut milk drink"
         pct: 17
+      - name: "raspberries"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -163,8 +163,8 @@ nutrition:
     zinc: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 82.6
-    ultraProcessedPct: 17.4
+    minimallyProcessedPct: 82.7
+    ultraProcessedPct: 17.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,30 +174,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.37
+    load: 6.413
     estimatedShare: 0
     ratios:
       oligos: 1.272
       fructose: 6.369
-      polyols: 2.125
+      polyols: 0.731
       lactose: 0
     perServing:
       fructan_g: 0.261
       gos_g: 0.007
       excessFructose_g: 0.955
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.425
-      total_g: 1.649
+      sorbitol_g: 0.009
+      mannitol_g: 0.146
+      total_g: 1.379
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

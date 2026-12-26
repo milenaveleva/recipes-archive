@@ -86,7 +86,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 40 g tahini
@@ -119,7 +119,7 @@ ingredients:
     milliliters: 100
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.15
+    eatenFraction: 0.091
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
     group: Oils and spices
@@ -156,23 +156,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 721
-    energyKj: 3017
-    protein_g: 26.4
-    fat_g: 40.7
-    satFat_g: 5.6
-    carbs_g: 74.1
-    fiber_g: 19.1
-    sugar_g: 9.4
-    sodium_mg: 42
-    availableCarb_g: 55
+    energyKcal: 709
+    energyKj: 2966
+    protein_g: 26.3
+    fat_g: 38.1
+    satFat_g: 5.3
+    carbs_g: 74.6
+    fiber_g: 18.8
+    sugar_g: 9.8
+    sodium_mg: 40
+    availableCarb_g: 55.8
   glycemic:
-    gi: 39
-    gl: 19
+    gi: 38
+    gl: 20
     giBand: low
-    glBand: medium
+    glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -6
@@ -187,42 +187,43 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.2
-    nr: 53.5
-    lim: 4.3
+    nrf: 50.9
+    nr: 55.1
+    lim: 4.2
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 0.2
-      sodium: 0.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 29
+        pct: 28
+      - name: "tahini"
+        pct: 17
       - name: "extra virgin olive oil"
         pct: 17
-      - name: "tahini"
-        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 193
     copper: 133
     manganese: 115
-    vitC: 59
+    vitC: 65
     thiamin: 59
     folate: 53
     magnesium: 53
     niacin: 51
     zinc: 48
-    vitE: 46
-    iron: 46
+    iron: 44
     phosphorus: 44
-    selenium: 34
+    selenium: 41
+    vitE: 40
     potassium: 33
     vitB6: 27
     pantothenicAcid: 24
     riboflavin: 23
     calcium: 21
+    vitA: 15
     choline: 12
   processing:
     minimallyProcessedPct: 100
@@ -234,26 +235,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.444
+    load: 11.45
     estimatedShare: 0.094
     ratios:
-      oligos: 11.444
+      oligos: 11.45
       fructose: 3.423
-      polyols: 0.75
+      polyols: 0.053
       lactose: 0
     perServing:
-      fructan_g: 1.97
+      fructan_g: 1.971
       gos_g: 0.945
       excessFructose_g: 0.514
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.15
-      total_g: 3.579
+      mannitol_g: 0.011
+      total_g: 3.441
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

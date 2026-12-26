@@ -159,19 +159,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2573
+    energyKcal: 599
+    energyKj: 2505
     protein_g: 10.6
     fat_g: 22.3
     satFat_g: 3.4
-    carbs_g: 96.4
-    fiber_g: 8.8
-    sugar_g: 43.6
+    carbs_g: 92.9
+    fiber_g: 8.1
+    sugar_g: 41
     sodium_mg: 168
-    availableCarb_g: 86.7
+    availableCarb_g: 84
   glycemic:
-    gi: 66
-    gl: 57
+    gi: 67
+    gl: 56
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -189,21 +189,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.9
-    nr: 24.9
-    lim: 13
+    nrf: 11.8
+    nr: 25.2
+    lim: 13.3
     penalties:
-      satFat: 2.7
-      freeSugar: 9.1
+      satFat: 2.8
+      freeSugar: 9.3
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "honey"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -223,7 +223,7 @@ nutrition:
     calcium: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 94.5
+    minimallyProcessedPct: 94.4
     ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true
@@ -234,21 +234,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 42.517
+    load: 43.365
     estimatedShare: 0
     ratios:
       oligos: 2.627
       fructose: 40.642
-      polyols: 1.875
+      polyols: 2.723
       lactose: 0.023
     perServing:
       fructan_g: 0.561
       gos_g: 0.226
       excessFructose_g: 6.096
       lactose_g: 0.023
-      sorbitol_g: 0.375
+      sorbitol_g: 0.545
       mannitol_g: 0
-      total_g: 7.281
+      total_g: 7.45
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

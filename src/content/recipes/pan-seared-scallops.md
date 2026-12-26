@@ -61,9 +61,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 409
-    energyKj: 1712
-    protein_g: 42.3
+    energyKcal: 398
+    energyKj: 1666
+    protein_g: 40.2
     fat_g: 25.9
     satFat_g: 3.8
     carbs_g: 1.3
@@ -85,32 +85,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 52.1
-    lim: 8.5
+    nrf: 40.6
+    nr: 49.4
+    lim: 8.8
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0
-      sodium: 3.9
+      sodium: 4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 53
       - name: "large sea scallops"
-        pct: 46
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 63
-    vitE: 49
-    niacin: 45
+    niacin: 42
+    vitE: 41
     iron: 20
     magnesium: 17
     potassium: 17
@@ -144,8 +144,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -36,7 +36,7 @@ ingredients:
     quantity: 6.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 91.3
+    grams: 87.8
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
@@ -60,11 +60,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 558
-    energyKj: 2334
+    energyKcal: 551
+    energyKj: 2307
     protein_g: 25
-    fat_g: 48.3
-    satFat_g: 20.4
+    fat_g: 47.5
+    satFat_g: 20.3
     carbs_g: 7.2
     fiber_g: 2.3
     sugar_g: 4.6
@@ -91,19 +91,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.1
-    nr: 42.3
-    lim: 22.2
+    nrf: 20.2
+    nr: 42.6
+    lim: 22.4
     penalties:
-      satFat: 18.3
+      satFat: 18.4
       freeSugar: 0
-      sodium: 3.9
+      sodium: 4
     coverage: 1
     energySources:
       - name: "buffalo mozzarella balls"
         pct: 58
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 35
       - name: "tomatoes"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -111,7 +111,7 @@ nutrition:
   micronutrients:
     vitB12: 89
     vitA: 47
-    vitE: 43
+    vitE: 42
     riboflavin: 41
     calcium: 37
     vitK: 36
@@ -128,7 +128,7 @@ nutrition:
     pantothenicAcid: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 42.4
+    minimallyProcessedPct: 41.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

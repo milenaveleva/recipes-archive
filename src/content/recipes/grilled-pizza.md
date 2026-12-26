@@ -142,7 +142,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: grilled
   - raw: 15 g basil leaves, fresh
@@ -158,10 +158,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 345
-    energyKj: 1443
-    protein_g: 11.2
+    energyKj: 1445
+    protein_g: 10.8
     fat_g: 17.6
-    satFat_g: 6.2
+    satFat_g: 6.3
     carbs_g: 37.7
     fiber_g: 3.4
     sugar_g: 3.8
@@ -187,11 +187,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.2
-    nr: 36.5
-    lim: 14.3
+    nrf: 22
+    nr: 36.4
+    lim: 14.4
     penalties:
-      satFat: 9.1
+      satFat: 9.2
       freeSugar: 0
       sodium: 5.2
     coverage: 1
@@ -199,19 +199,19 @@ nutrition:
       - name: "brown rice flour"
         pct: 39
       - name: "Fontina cheese"
-        pct: 24
+        pct: 23
       - name: "garlic-infused olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 71
-    niacin: 34
+    niacin: 33
     copper: 27
     vitB6: 25
     thiamin: 23
     calcium: 21
-    vitE: 19
+    vitE: 20
     phosphorus: 18
     zinc: 17
     pantothenicAcid: 16
@@ -230,12 +230,12 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.643
-    estimatedShare: 0.002
+    load: 1.641
+    estimatedShare: 0
     ratios:
       oligos: 0.119
       fructose: 1.641
-      polyols: 0.002
+      polyols: 0
       lactose: 0.172
     perServing:
       fructan_g: 0.008
@@ -250,9 +250,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

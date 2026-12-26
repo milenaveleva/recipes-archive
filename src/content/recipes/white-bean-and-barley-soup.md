@@ -164,16 +164,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1489
-    protein_g: 19.8
+    energyKcal: 350
+    energyKj: 1463
+    protein_g: 19.5
     fat_g: 2.9
     satFat_g: 0.6
-    carbs_g: 70.7
+    carbs_g: 69.1
     fiber_g: 15.1
-    sugar_g: 8.4
-    sodium_mg: 757
-    availableCarb_g: 55.3
+    sugar_g: 7.6
+    sodium_mg: 758
+    availableCarb_g: 53.7
   glycemic:
     gi: 32
     gl: 16
@@ -195,17 +195,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.4
-    nr: 76.1
-    lim: 10.7
+    nrf: 67.4
+    nr: 78.3
+    lim: 10.9
     penalties:
       satFat: 0.8
       freeSugar: 0.7
-      sodium: 9.3
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 62
+        pct: 60
       - name: "hulled barley"
         pct: 17
       - name: "tahini"
@@ -213,28 +213,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 82
+    manganese: 83
     copper: 76
-    vitC: 53
+    vitC: 56
     thiamin: 43
     folate: 40
     niacin: 35
-    selenium: 31
+    selenium: 32
     zinc: 30
     vitA: 29
     magnesium: 28
     vitB6: 27
     iron: 25
-    phosphorus: 24
-    potassium: 23
+    phosphorus: 25
+    potassium: 24
     riboflavin: 21
-    pantothenicAcid: 14
+    pantothenicAcid: 15
     calcium: 11
     vitK: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 94.3
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 3.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -245,21 +245,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.846
+    load: 13.849
     estimatedShare: 0.113
     ratios:
-      oligos: 13.846
+      oligos: 13.849
       fructose: 1.103
-      polyols: 0.244
+      polyols: 1.265
       lactose: 0
     perServing:
-      fructan_g: 2.616
+      fructan_g: 2.617
       gos_g: 0.643
       excessFructose_g: 0.165
       lactose_g: 0
-      sorbitol_g: 0.012
-      mannitol_g: 0.049
-      total_g: 3.486
+      sorbitol_g: 0.038
+      mannitol_g: 0.253
+      total_g: 3.716
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

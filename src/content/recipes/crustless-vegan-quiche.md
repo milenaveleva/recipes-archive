@@ -167,23 +167,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1084
-    protein_g: 21.5
+    energyKcal: 270
+    energyKj: 1129
+    protein_g: 21.4
     fat_g: 16.1
     satFat_g: 2.1
-    carbs_g: 12.7
+    carbs_g: 12.6
     fiber_g: 5.5
     sugar_g: 2.3
     sodium_mg: 192
-    availableCarb_g: 7.2
+    availableCarb_g: 7.1
   glycemic:
-    gi: 33
+    gi: 35
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 42
   nutriScore:
     grade: A
     points: -3
@@ -198,21 +198,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 74.7
-    nr: 82
-    lim: 7.3
+    nrf: 71.7
+    nr: 78.7
+    lim: 7
     penalties:
-      satFat: 4.1
+      satFat: 3.9
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 56
+        pct: 57
       - name: "marinated artichoke hearts from a jar"
         pct: 17
       - name: "extra-virgin olive oil"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -234,7 +234,7 @@ nutrition:
     potassium: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 23.2
+    minimallyProcessedPct: 22.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -243,31 +243,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.702
-    estimatedShare: 0.703
+    load: 38.56
+    estimatedShare: 0.702
     ratios:
-      oligos: 38.702
+      oligos: 38.56
       fructose: 0.165
-      polyols: 0.083
+      polyols: 0.075
       lactose: 0
     perServing:
-      fructan_g: 6.07
+      fructan_g: 6.042
       gos_g: 1.805
       excessFructose_g: 0.025
       lactose_g: 0
-      sorbitol_g: 0.017
+      sorbitol_g: 0.015
       mannitol_g: 0
-      total_g: 7.916
+      total_g: 7.886
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

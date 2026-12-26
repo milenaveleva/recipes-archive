@@ -105,8 +105,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 120
-    energyKj: 502
+    energyKcal: 112
+    energyKj: 469
     protein_g: 6.5
     fat_g: 3.5
     satFat_g: 1
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 95.6
-    nr: 100.8
-    lim: 5.2
+    nrf: 102.2
+    nr: 107.7
+    lim: 5.5
     penalties:
-      satFat: 4.2
+      satFat: 4.5
       freeSugar: 0.2
       sodium: 0.8
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "frozen green peas"
-        pct: 61
+        pct: 58
       - name: "plain yogurt"
-        pct: 18
+        pct: 19
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

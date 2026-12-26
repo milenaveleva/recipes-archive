@@ -131,8 +131,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 559
-    energyKj: 2339
+    energyKcal: 561
+    energyKj: 2347
     protein_g: 26.1
     fat_g: 17.4
     satFat_g: 3.6
@@ -140,7 +140,7 @@ nutrition:
     fiber_g: 5.4
     sugar_g: 7.5
     sodium_mg: 503
-    availableCarb_g: 72.2
+    availableCarb_g: 72.3
   glycemic:
     gi: 65
     gl: 47
@@ -149,8 +149,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -161,8 +161,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
-    nr: 47.6
+    nrf: 39.7
+    nr: 47.2
     lim: 7.5
     penalties:
       satFat: 3.2
@@ -173,7 +173,7 @@ nutrition:
       - name: "brown short-grain rice"
         pct: 52
       - name: "eggs"
-        pct: 13
+        pct: 12
       - name: "sesame oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,8 +192,8 @@ nutrition:
     choline: 29
     iron: 28
     pantothenicAcid: 26
-    vitE: 20
     copper: 20
+    vitE: 18
     potassium: 18
     manganese: 17
     zinc: 15
@@ -201,7 +201,7 @@ nutrition:
     folate: 11
   processing:
     minimallyProcessedPct: 89.8
-    ultraProcessedPct: 1.6
+    ultraProcessedPct: 1.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -211,27 +211,26 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.194
-    estimatedShare: 0
+    load: 2.358
+    estimatedShare: 0.089
     ratios:
-      oligos: 0.948
+      oligos: 0.952
       fructose: 2.069
-      polyols: 1.055
-      lactose: 0.196
+      polyols: 1.635
+      lactose: 0.3
     perServing:
-      fructan_g: 0.145
+      fructan_g: 0.146
       gos_g: 0.062
       excessFructose_g: 0.31
-      lactose_g: 0.196
-      sorbitol_g: 0.025
-      mannitol_g: 0.211
-      total_g: 0.949
+      lactose_g: 0.3
+      sorbitol_g: 0.058
+      mannitol_g: 0.327
+      total_g: 1.203
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

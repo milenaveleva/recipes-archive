@@ -99,8 +99,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 871
+    energyKcal: 213
+    energyKj: 892
     protein_g: 2.3
     fat_g: 11.5
     satFat_g: 4.4
@@ -129,21 +129,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.9
-    nr: 23.6
-    lim: 31.5
+    nrf: -7.7
+    nr: 23
+    lim: 30.7
     penalties:
-      satFat: 10.6
-      freeSugar: 20.6
+      satFat: 10.4
+      freeSugar: 20.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "semisweet chocolate"
-        pct: 24
+        pct: 26
       - name: "sugar"
         pct: 23
       - name: "baking chocolate"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -152,8 +152,8 @@ nutrition:
     iron: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 64.8
-    ultraProcessedPct: 35.2
+    minimallyProcessedPct: 62.9
+    ultraProcessedPct: 37.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

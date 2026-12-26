@@ -124,14 +124,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 848
-    energyKj: 3549
-    protein_g: 40.7
+    energyKcal: 817
+    energyKj: 3418
+    protein_g: 39.8
     fat_g: 32
     satFat_g: 14.5
     carbs_g: 100.1
     fiber_g: 15.4
-    sugar_g: 4.3
+    sugar_g: 4.2
     sodium_mg: 1191
     availableCarb_g: 84.8
   glycemic:
@@ -155,17 +155,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.2
-    nr: 40
-    lim: 14.8
+    nrf: 25.9
+    nr: 41.3
+    lim: 15.4
     penalties:
-      satFat: 8.6
+      satFat: 8.9
       freeSugar: 0.2
-      sodium: 6.1
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 55
+        pct: 53
       - name: "sheep curd cheese"
         pct: 16
       - name: "smoked parenyica cheese"
@@ -174,7 +174,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 209
-    niacin: 91
+    niacin: 90
     selenium: 81
     copper: 78
     phosphorus: 70
@@ -194,8 +194,8 @@ nutrition:
     vitC: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 65.5
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 64.9
+    ultraProcessedPct: 3.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -210,16 +210,16 @@ nutrition:
     ratios:
       oligos: 17.02
       fructose: 0.298
-      polyols: 0.006
+      polyols: 0
       lactose: 0.15
     perServing:
       fructan_g: 3.338
       gos_g: 0.719
       excessFructose_g: 0.045
       lactose_g: 0.15
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.253
+      total_g: 4.252
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

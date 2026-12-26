@@ -62,14 +62,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 308
+    energyKcal: 76
+    energyKj: 318
     protein_g: 1.7
     fat_g: 0.5
     satFat_g: 0.1
     carbs_g: 16.8
     fiber_g: 0.7
-    sugar_g: 15.3
+    sugar_g: 15.1
     sodium_mg: 6
     availableCarb_g: 15.3
   glycemic:
@@ -86,28 +86,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 56.3
-    nr: 98.5
-    lim: 42.1
+    nrf: 47.1
+    nr: 88
+    lim: 40.8
     penalties:
       satFat: 0.8
-      freeSugar: 41
+      freeSugar: 39.7
       sodium: 0.3
-    coverage: 1
+    coverage: 0
     energySources:
       - name: "mango"
-        pct: 44
+        pct: 45
       - name: "cherries"
-        pct: 40
+        pct: 39
       - name: "zucchini"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -125,29 +125,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.024
-    estimatedShare: 0
+    load: 14.647
+    estimatedShare: 0.322
     ratios:
-      oligos: 0.974
-      fructose: 10.826
-      polyols: 5.198
+      oligos: 0.972
+      fructose: 10.804
+      polyols: 3.843
       lactose: 0
     perServing:
       fructan_g: 0.194
       gos_g: 0
-      excessFructose_g: 1.624
+      excessFructose_g: 1.621
       lactose_g: 0
-      sorbitol_g: 1.04
+      sorbitol_g: 0.769
       mannitol_g: 0
-      total_g: 2.858
+      total_g: 2.584
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

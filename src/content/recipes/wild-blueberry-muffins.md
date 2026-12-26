@@ -97,8 +97,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 808
+    energyKcal: 197
+    energyKj: 823
     protein_g: 2.3
     fat_g: 5.8
     satFat_g: 0.9
@@ -128,27 +128,27 @@ nutrition:
     score: 2
     band: poor
     nrf: -0.4
-    nr: 19.7
-    lim: 20.2
+    nr: 19.4
+    lim: 19.8
     penalties:
       satFat: 2.2
-      freeSugar: 16.3
+      freeSugar: 16
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 30
+        pct: 32
       - name: "brown rice flour"
         pct: 25
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 49
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

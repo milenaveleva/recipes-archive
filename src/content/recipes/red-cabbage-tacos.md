@@ -136,18 +136,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1063
+    energyKcal: 266
+    energyKj: 1115
     protein_g: 5.1
     fat_g: 6.6
     satFat_g: 1.2
-    carbs_g: 51.3
-    fiber_g: 9.2
+    carbs_g: 52
+    fiber_g: 9.8
     sugar_g: 37.2
     sodium_mg: 40
     availableCarb_g: 41.5
   glycemic:
-    gi: 47
+    gi: 46
     gl: 19
     giBand: low
     glBand: medium
@@ -167,21 +167,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 144.3
-    nr: 147.6
-    lim: 3.3
+    nrf: 138.5
+    nr: 141.7
+    lim: 3.2
     penalties:
-      satFat: 2.4
+      satFat: 2.3
       freeSugar: 0.2
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 26
+        pct: 27
       - name: "avocado, thinly sliced"
-        pct: 24
+        pct: 23
       - name: "mango"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -211,26 +211,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.074
+    load: 17.057
     estimatedShare: 0.043
     ratios:
       oligos: 4.403
-      fructose: 16.109
+      fructose: 16.093
       polyols: 0.964
       lactose: 0
     perServing:
       fructan_g: 0.807
       gos_g: 0.074
-      excessFructose_g: 2.416
+      excessFructose_g: 2.414
       lactose_g: 0
       sorbitol_g: 0.193
       mannitol_g: 0
-      total_g: 3.49
+      total_g: 3.487
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -240,6 +239,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

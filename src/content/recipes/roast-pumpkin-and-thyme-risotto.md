@@ -47,20 +47,20 @@ ingredients:
     liquid: kept
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp thyme leaves, fresh, chopped
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: thyme leaves
     note: fresh, chopped
-    grams: 2.4
-    milliliters: 14.7868
+    grams: 3.2
+    milliliters: 20
     fdcId: 173470
     matchConfidence: high
     cooking: fried
@@ -92,16 +92,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2441
-    protein_g: 15.8
-    fat_g: 14.6
-    satFat_g: 3.8
-    carbs_g: 105.5
+    energyKcal: 607
+    energyKj: 2539
+    protein_g: 15.9
+    fat_g: 15.8
+    satFat_g: 4.1
+    carbs_g: 105.6
     fiber_g: 10.5
-    sugar_g: 16.6
+    sugar_g: 16.5
     sodium_mg: 866
-    availableCarb_g: 95
+    availableCarb_g: 95.1
   glycemic:
     gi: 65
     gl: 61
@@ -111,7 +111,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -119,47 +119,47 @@ nutrition:
     score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
-    aromaticAdjustment: -0.002
+    aromaticAdjustment: -0.003
   balance:
     score: 7
     band: moderate
-    nrf: 54.5
-    nr: 64.4
-    lim: 9.9
+    nrf: 52.4
+    nr: 62.2
+    lim: 9.7
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 0.2
-      sodium: 6.5
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 50
+        pct: 46
       - name: "kabocha squash"
-        pct: 27
+        pct: 28
       - name: "pumpkin seeds"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 154
-    vitC: 83
-    vitE: 63
+    vitC: 84
+    vitE: 64
     magnesium: 56
     vitA: 49
     niacin: 44
     copper: 44
     phosphorus: 31
     thiamin: 30
+    pantothenicAcid: 29
     vitB6: 28
     zinc: 27
     potassium: 26
-    pantothenicAcid: 25
     iron: 19
     riboflavin: 15
     calcium: 10
   processing:
-    minimallyProcessedPct: 92.4
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 1.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,6 +192,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

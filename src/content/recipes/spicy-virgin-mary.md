@@ -95,8 +95,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 175
+    energyKcal: 46
+    energyKj: 194
     protein_g: 1.8
     fat_g: 0.6
     satFat_g: 0
@@ -126,19 +126,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 139
-    nr: 206.9
-    lim: 67.9
+    nrf: 135
+    nr: 196
+    lim: 61
     penalties:
       satFat: 0.5
-      freeSugar: 29.8
-      sodium: 37.6
+      freeSugar: 26.8
+      sodium: 33.7
     coverage: 1
     energySources:
       - name: "spiced tomato juice"
-        pct: 83
+        pct: 84
       - name: "Worcestershire sauce"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -151,8 +151,8 @@ nutrition:
     folate: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 84.5
-    ultraProcessedPct: 15.5
+    minimallyProcessedPct: 86.1
+    ultraProcessedPct: 13.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

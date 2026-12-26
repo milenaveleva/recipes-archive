@@ -103,8 +103,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 791
+    energyKcal: 193
+    energyKj: 808
     protein_g: 8.5
     fat_g: 10.3
     satFat_g: 2.2
@@ -133,21 +133,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.3
-    nr: 42.7
-    lim: 8.3
+    nrf: 33.6
+    nr: 41.7
+    lim: 8.2
     penalties:
-      satFat: 5.7
-      freeSugar: 1.3
+      satFat: 5.6
+      freeSugar: 1.2
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 23
-      - name: "walnuts"
-        pct: 16
+        pct: 24
       - name: "pumpkin seeds"
         pct: 16
+      - name: "walnuts"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -159,8 +159,8 @@ nutrition:
     phosphorus: 15
     zinc: 12
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 25.6
+    minimallyProcessedPct: 75.1
+    ultraProcessedPct: 24.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

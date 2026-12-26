@@ -101,8 +101,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1396
+    energyKcal: 333
+    energyKj: 1392
     protein_g: 5.4
     fat_g: 24.5
     satFat_g: 3.3
@@ -131,9 +131,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.9
-    nr: 38.2
-    lim: 15.2
+    nrf: 21.8
+    nr: 37.1
+    lim: 15.3
     penalties:
       satFat: 5
       freeSugar: 0.3
@@ -142,28 +142,29 @@ nutrition:
     energySources:
       - name: "extra virgin olive oil"
         pct: 45
-      - name: "potatoes"
-        pct: 23
       - name: "plant-based cooking cream"
         pct: 23
+      - name: "potatoes"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 43
-    copper: 28
+    vitE: 37
+    copper: 29
     vitB6: 24
-    vitC: 21
-    pantothenicAcid: 21
+    pantothenicAcid: 23
+    vitC: 22
     niacin: 20
     vitK: 18
     thiamin: 15
     manganese: 15
+    potassium: 14
     riboflavin: 13
-    potassium: 13
     phosphorus: 11
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 73.5
-    ultraProcessedPct: 26.5
+    minimallyProcessedPct: 73
+    ultraProcessedPct: 27
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -179,7 +180,7 @@ nutrition:
     ratios:
       oligos: 7.871
       fructose: 0.024
-      polyols: 0.305
+      polyols: 0.238
       lactose: 0
     perServing:
       fructan_g: 1.334
@@ -187,8 +188,8 @@ nutrition:
       excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0.009
-      mannitol_g: 0.061
-      total_g: 1.742
+      mannitol_g: 0.048
+      total_g: 1.729
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -203,7 +204,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -140,23 +140,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 662
-    energyKj: 2769
-    protein_g: 44.1
+    energyKcal: 622
+    energyKj: 2602
+    protein_g: 42
     fat_g: 28.8
     satFat_g: 4.3
-    carbs_g: 57.3
-    fiber_g: 8.1
-    sugar_g: 8.2
+    carbs_g: 53.1
+    fiber_g: 7.8
+    sugar_g: 8
     sodium_mg: 1255
-    availableCarb_g: 48
+    availableCarb_g: 44.2
   glycemic:
     gi: 65
-    gl: 31
+    gl: 28
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: 0
@@ -171,27 +171,27 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.6
-    nr: 88.2
-    lim: 11.7
+    nrf: 80.6
+    nr: 93
+    lim: 12.4
     penalties:
-      satFat: 3.2
+      satFat: 3.4
       freeSugar: 0.2
-      sodium: 8.2
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 39
       - name: "new potatoes"
-        pct: 29
+        pct: 27
       - name: "fresh tuna steak"
-        pct: 25
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 263
     selenium: 250
-    niacin: 245
+    niacin: 243
     vitK: 162
     vitB6: 145
     vitB12: 117
@@ -239,7 +239,6 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

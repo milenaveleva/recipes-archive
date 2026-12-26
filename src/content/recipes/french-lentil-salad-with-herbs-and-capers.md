@@ -129,7 +129,7 @@ ingredients:
   - raw: zest of 1 medium lemon
     item: zest of 1 medium lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: black pepper to taste
@@ -220,15 +220,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 353
-    energyKj: 1477
-    protein_g: 23.1
+    energyKj: 1478
+    protein_g: 22.7
     fat_g: 9.5
-    satFat_g: 1.2
-    carbs_g: 56.1
+    satFat_g: 1.1
+    carbs_g: 55
     fiber_g: 21.2
-    sugar_g: 5.4
+    sugar_g: 5.2
     sodium_mg: 591
-    availableCarb_g: 34.5
+    availableCarb_g: 33.3
   glycemic:
     gi: 19
     gl: 6
@@ -250,8 +250,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 94.1
-    nr: 103.2
+    nrf: 93.3
+    nr: 102.3
     lim: 9.1
     penalties:
       satFat: 1.6
@@ -260,20 +260,20 @@ nutrition:
     coverage: 1
     energySources:
       - name: "French green lentils"
-        pct: 62
+        pct: 60
       - name: "hemp seeds"
-        pct: 12
+        pct: 13
       - name: "tahini"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 114
-    vitC: 102
+    vitC: 103
     copper: 99
     manganese: 80
-    iron: 46
-    niacin: 43
+    iron: 44
+    niacin: 42
     phosphorus: 40
     zinc: 39
     magnesium: 35
@@ -283,12 +283,12 @@ nutrition:
     potassium: 21
     riboflavin: 20
     pantothenicAcid: 18
+    selenium: 17
     vitA: 14
-    selenium: 14
     vitE: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 97.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -301,17 +301,17 @@ nutrition:
     estimatedShare: 0.307
     ratios:
       oligos: 15.295
-      fructose: 1.422
+      fructose: 1.426
       polyols: 0.106
       lactose: 0.005
     perServing:
       fructan_g: 2.665
       gos_g: 0.792
-      excessFructose_g: 0.213
+      excessFructose_g: 0.214
       lactose_g: 0.005
       sorbitol_g: 0.021
       mannitol_g: 0
-      total_g: 3.696
+      total_g: 3.697
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -324,7 +324,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

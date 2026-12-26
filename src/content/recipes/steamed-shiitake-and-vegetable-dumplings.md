@@ -170,40 +170,40 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1231
+    energyKcal: 296
+    energyKj: 1238
     protein_g: 1.9
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 72.5
-    fiber_g: 4.9
+    carbs_g: 71.8
+    fiber_g: 4.7
     sugar_g: 15.4
     sodium_mg: 18
-    availableCarb_g: 67.6
+    availableCarb_g: 67.1
   glycemic:
     gi: 67
-    gl: 44
+    gl: 43
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 17.5
-    nr: 27.1
-    lim: 9.7
+    nrf: 17.1
+    nr: 26.7
+    lim: 9.6
     penalties:
       satFat: 0.3
       freeSugar: 9
@@ -212,10 +212,10 @@ nutrition:
     energySources:
       - name: "cassava flour"
         pct: 54
-      - name: "arrowroot flour"
-        pct: 18
       - name: "raw honey"
-        pct: 16
+        pct: 18
+      - name: "arrowroot flour"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -235,21 +235,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.209
+    load: 8.211
     estimatedShare: 0.078
     ratios:
-      oligos: 8.209
-      fructose: 5.742
-      polyols: 0.303
+      oligos: 8.211
+      fructose: 5.736
+      polyols: 0.952
       lactose: 0
     perServing:
-      fructan_g: 1.579
+      fructan_g: 1.58
       gos_g: 0.086
-      excessFructose_g: 0.861
+      excessFructose_g: 0.86
       lactose_g: 0
-      sorbitol_g: 0.005
-      mannitol_g: 0.061
-      total_g: 2.593
+      sorbitol_g: 0.023
+      mannitol_g: 0.19
+      total_g: 2.739
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

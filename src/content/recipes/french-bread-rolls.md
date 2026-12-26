@@ -60,8 +60,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 772
+    energyKcal: 177
+    energyKj: 740
     protein_g: 6
     fat_g: 4.6
     satFat_g: 0.7
@@ -88,21 +88,21 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29
-    nr: 32.1
-    lim: 3.2
+    nrf: 30.2
+    nr: 33.5
+    lim: 3.3
     penalties:
-      satFat: 1.8
-      freeSugar: 1.1
+      satFat: 1.9
+      freeSugar: 1.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 75
+        pct: 74
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
       - name: "oat milk"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -117,7 +117,7 @@ nutrition:
     zinc: 12
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 94
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -131,7 +131,7 @@ nutrition:
     ratios:
       oligos: 1.83
       fructose: 0.432
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.409

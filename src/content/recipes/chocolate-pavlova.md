@@ -33,11 +33,11 @@ ingredients:
     cooking: baked
   - raw: 3 tbsp cocoa powder, sifted
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: cocoa powder
     note: sifted
-    grams: 16.2
-    milliliters: 44.3604
+    grams: 21.9
+    milliliters: 60
     fdcId: 169593
     matchConfidence: medium
     cooking: baked
@@ -72,15 +72,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 206
-    energyKj: 861
-    protein_g: 3.7
-    fat_g: 6.3
+    energyKj: 864
+    protein_g: 3.8
+    fat_g: 6.4
     satFat_g: 1.9
-    carbs_g: 33.7
-    fiber_g: 0.9
+    carbs_g: 34
+    fiber_g: 1.1
     sugar_g: 31.9
     sodium_mg: 41
-    availableCarb_g: 32.8
+    availableCarb_g: 32.9
   glycemic:
     gi: 62
     gl: 20
@@ -101,12 +101,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -18
-    nr: 17.7
-    lim: 35.7
+    nrf: -17.1
+    nr: 18.6
+    lim: 35.8
     penalties:
-      satFat: 4.5
-      freeSugar: 30.3
+      satFat: 4.7
+      freeSugar: 30.2
       sodium: 0.9
     coverage: 1
     energySources:
@@ -115,14 +115,15 @@ nutrition:
       - name: "plant-based whipping cream"
         pct: 19
       - name: "dark chocolate"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 20
+    copper: 23
+    manganese: 10
   processing:
-    minimallyProcessedPct: 66.7
-    ultraProcessedPct: 33.3
+    minimallyProcessedPct: 67.2
+    ultraProcessedPct: 32.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -157,7 +158,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -74,16 +74,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 660
+    energyKcal: 160
+    energyKj: 671
     protein_g: 4.4
     fat_g: 8.9
     satFat_g: 1.6
-    carbs_g: 18.8
-    fiber_g: 7.2
+    carbs_g: 19.7
+    fiber_g: 8.1
     sugar_g: 11.5
     sodium_mg: 74
-    availableCarb_g: 11.4
+    availableCarb_g: 11.5
   glycemic:
     gi: 33
     gl: 4
@@ -105,19 +105,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 159.4
-    nr: 171
-    lim: 11.7
+    nrf: 158.7
+    nr: 170.2
+    lim: 11.5
     penalties:
-      satFat: 5.2
-      freeSugar: 4.4
+      satFat: 5.1
+      freeSugar: 4.3
       sodium: 2
     coverage: 1
     energySources:
       - name: "avocado"
         pct: 51
       - name: "grape tomatoes"
-        pct: 26
+        pct: 25
       - name: "orange juice"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)

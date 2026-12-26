@@ -88,31 +88,31 @@ ingredients:
   - raw: 1 tbsp spring onion greens, chopped
     group: Bowl
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: spring onion greens
     note: chopped
     grams: 6
-    milliliters: 14.7868
+    milliliters: 20
     fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp peanut butter
     group: Sauce
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: peanut butter
-    grams: 16
-    milliliters: 14.7868
+    grams: 21.8
+    milliliters: 20
     fdcId: 172470
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp low-sodium soy sauce
     group: Sauce
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: low-sodium soy sauce
-    grams: 13.5
-    milliliters: 14.7868
+    grams: 18.3
+    milliliters: 20
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
@@ -160,19 +160,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 772
-    energyKj: 3229
-    protein_g: 36.3
-    fat_g: 34.1
-    satFat_g: 5.5
-    carbs_g: 89.2
-    fiber_g: 9.2
-    sugar_g: 13.6
-    sodium_mg: 690
-    availableCarb_g: 80
+    energyKcal: 812
+    energyKj: 3398
+    protein_g: 37.5
+    fat_g: 36.9
+    satFat_g: 6.1
+    carbs_g: 87.3
+    fiber_g: 9.4
+    sugar_g: 14.1
+    sodium_mg: 864
+    availableCarb_g: 77.9
   glycemic:
-    gi: 55
-    gl: 43
+    gi: 54
+    gl: 42
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -190,46 +190,47 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.3
-    nr: 47
-    lim: 8.7
+    nrf: 36.4
+    nr: 45.9
+    lim: 9.5
     penalties:
-      satFat: 3.6
-      freeSugar: 1.3
-      sodium: 3.9
+      satFat: 3.7
+      freeSugar: 1.2
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
-        pct: 37
+        pct: 34
       - name: "firm tofu"
         pct: 19
       - name: "peanut butter"
-        pct: 12
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 108
-    copper: 80
-    niacin: 68
+    manganese: 114
+    copper: 83
+    niacin: 74
     calcium: 60
     vitA: 51
-    folate: 45
-    magnesium: 38
-    zinc: 38
+    folate: 47
+    magnesium: 41
+    zinc: 40
+    phosphorus: 37
     vitK: 36
+    riboflavin: 35
     selenium: 35
-    phosphorus: 34
-    riboflavin: 33
-    thiamin: 30
-    iron: 30
+    vitE: 31
+    thiamin: 31
+    iron: 31
     vitC: 29
-    vitE: 29
-    vitB6: 25
-    pantothenicAcid: 21
-    potassium: 20
+    vitB6: 27
+    pantothenicAcid: 23
+    potassium: 21
+    choline: 10
   processing:
-    minimallyProcessedPct: 79.6
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -239,28 +240,27 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.92
-    estimatedShare: 0.534
+    load: 3.111
+    estimatedShare: 0.547
     ratios:
-      oligos: 2.92
+      oligos: 3.111
       fructose: 1.488
-      polyols: 0.5
+      polyols: 2.593
       lactose: 0
     perServing:
-      fructan_g: 0.431
-      gos_g: 0.346
+      fructan_g: 0.483
+      gos_g: 0.351
       excessFructose_g: 0.223
       lactose_g: 0
-      sorbitol_g: 0.02
-      mannitol_g: 0.1
-      total_g: 1.12
+      sorbitol_g: 0.074
+      mannitol_g: 0.519
+      total_g: 1.649
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

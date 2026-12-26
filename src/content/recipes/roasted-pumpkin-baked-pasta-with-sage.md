@@ -40,7 +40,7 @@ ingredients:
     note: divided
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: black pepper, to taste
@@ -112,23 +112,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 575
-    energyKj: 2404
-    protein_g: 26.6
+    energyKcal: 567
+    energyKj: 2373
+    protein_g: 26
     fat_g: 19.4
-    satFat_g: 7.8
-    carbs_g: 80.7
+    satFat_g: 7.9
+    carbs_g: 78.1
     fiber_g: 11.8
-    sugar_g: 13.1
+    sugar_g: 13
     sodium_mg: 336
-    availableCarb_g: 68.8
+    availableCarb_g: 66.2
   glycemic:
     gi: 49
-    gl: 33
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: A
     points: 0
@@ -143,13 +143,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 54.1
-    lim: 10.5
+    nrf: 44
+    nr: 54.6
+    lim: 10.7
     penalties:
-      satFat: 6.8
+      satFat: 7
       freeSugar: 1.1
-      sodium: 2.5
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -157,17 +157,17 @@ nutrition:
       - name: "fresh mozzarella"
         pct: 19
       - name: "kabocha squash"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 127
     manganese: 116
-    niacin: 79
+    niacin: 78
     vitK: 60
     vitC: 51
     copper: 51
-    vitE: 39
+    vitE: 40
     vitA: 37
     riboflavin: 37
     phosphorus: 36
@@ -182,8 +182,8 @@ nutrition:
     folate: 18
     potassium: 16
   processing:
-    minimallyProcessedPct: 66.2
-    ultraProcessedPct: 7.2
+    minimallyProcessedPct: 66.8
+    ultraProcessedPct: 7.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -217,7 +217,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

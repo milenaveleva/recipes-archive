@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 320
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 80 g hemp hearts
@@ -78,19 +78,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1224
-    protein_g: 13.8
-    fat_g: 14.1
+    energyKcal: 299
+    energyKj: 1252
+    protein_g: 13.7
+    fat_g: 14
     satFat_g: 2.5
-    carbs_g: 32.4
-    fiber_g: 5
+    carbs_g: 32
+    fiber_g: 4.9
     sugar_g: 6.9
     sodium_mg: 53
-    availableCarb_g: 27.5
+    availableCarb_g: 27.1
   glycemic:
     gi: 50
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -102,43 +102,44 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 37.2
-    nr: 42.2
-    lim: 5
+    nrf: 35.3
+    nr: 40.2
+    lim: 4.9
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 0
       sodium: 0.8
     coverage: 1
     energySources:
-      - name: "rolled oats"
-        pct: 35
       - name: "smooth peanut butter"
+        pct: 34
+      - name: "rolled oats"
         pct: 33
       - name: "hemp hearts"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 40
-    niacin: 33
-    magnesium: 31
-    copper: 27
-    iron: 19
-    vitB6: 15
-    phosphorus: 14
+    manganese: 71
+    copper: 37
+    niacin: 35
+    magnesium: 30
+    phosphorus: 21
+    thiamin: 19
+    vitB6: 18
+    iron: 18
+    zinc: 16
+    pantothenicAcid: 13
     vitE: 12
-    zinc: 11
-    thiamin: 10
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 93.6
+    ultraProcessedPct: 6.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -148,21 +149,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.005
-    estimatedShare: 0.309
+    load: 2.044
+    estimatedShare: 0.303
     ratios:
-      oligos: 2.005
+      oligos: 2.044
       fructose: 0.049
-      polyols: 0
+      polyols: 0.028
       lactose: 0.005
     perServing:
-      fructan_g: 0.376
-      gos_g: 0.159
+      fructan_g: 0.39
+      gos_g: 0.157
       excessFructose_g: 0.007
       lactose_g: 0.005
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 0.547
+      total_g: 0.564
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -170,9 +171,13 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

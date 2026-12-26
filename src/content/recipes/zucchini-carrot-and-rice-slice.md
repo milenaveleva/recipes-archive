@@ -74,15 +74,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1202
-    protein_g: 15.5
+    energyKcal: 285
+    energyKj: 1194
+    protein_g: 15
     fat_g: 16.9
     satFat_g: 8.3
     carbs_g: 19
     fiber_g: 1.6
     sugar_g: 3.1
-    sodium_mg: 321
+    sodium_mg: 322
     availableCarb_g: 17.4
   glycemic:
     gi: 44
@@ -104,11 +104,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.7
-    nr: 51
-    lim: 19.3
+    nrf: 32.1
+    nr: 51.6
+    lim: 19.5
     penalties:
-      satFat: 14.5
+      satFat: 14.6
       freeSugar: 0
       sodium: 4.9
     coverage: 1
@@ -116,9 +116,9 @@ nutrition:
       - name: "cheddar"
         pct: 53
       - name: "brown rice"
-        pct: 21
+        pct: 22
       - name: "eggs"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -128,13 +128,13 @@ nutrition:
     calcium: 24
     phosphorus: 22
     vitB12: 21
-    niacin: 20
+    niacin: 19
     zinc: 19
     choline: 18
     pantothenicAcid: 15
     vitC: 12
     vitB6: 12
-    magnesium: 11
+    magnesium: 12
   processing:
     minimallyProcessedPct: 47.4
     ultraProcessedPct: 52.6
@@ -144,31 +144,29 @@ nutrition:
       - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.292
-    estimatedShare: 0
+    load: 1.426
+    estimatedShare: 0.122
     ratios:
       oligos: 0.757
       fructose: 1.292
-      polyols: 0.25
+      polyols: 1.296
       lactose: 0.045
     perServing:
       fructan_g: 0.142
       gos_g: 0.013
       excessFructose_g: 0.194
       lactose_g: 0.045
-      sorbitol_g: 0
-      mannitol_g: 0.05
-      total_g: 0.444
+      sorbitol_g: 0.027
+      mannitol_g: 0.259
+      total_g: 0.68
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -64,7 +64,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 3½ tbsp extra virgin olive oil
@@ -112,18 +112,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2002
-    protein_g: 35.2
-    fat_g: 17.5
-    satFat_g: 2.5
-    carbs_g: 48.2
+    energyKcal: 416
+    energyKj: 1741
+    protein_g: 28.6
+    fat_g: 13.7
+    satFat_g: 1.9
+    carbs_g: 48.5
     fiber_g: 7
-    sugar_g: 9.2
+    sugar_g: 9.4
     sodium_mg: 514
-    availableCarb_g: 40.5
+    availableCarb_g: 40.8
   glycemic:
-    gi: 63
+    gi: 62
     gl: 25
     giBand: medium
     glBand: high
@@ -136,40 +136,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 7
-    band: moderate
-    nrf: 68.8
-    nr: 76.1
-    lim: 7.3
+    score: 8
+    band: high
+    nrf: 76.5
+    nr: 84.1
+    lim: 7.7
     penalties:
-      satFat: 2.7
+      satFat: 2.3
       freeSugar: 0
-      sodium: 4.7
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 31
-      - name: "cod fillet"
-        pct: 24
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 25
+      - name: "cod fillet"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 129
-    vitK: 84
-    niacin: 66
-    vitE: 45
+    vitC: 134
+    vitK: 85
+    niacin: 59
     copper: 43
     thiamin: 40
+    vitE: 39
     selenium: 38
-    vitB6: 35
-    folate: 32
+    vitB6: 36
+    folate: 33
     riboflavin: 26
     magnesium: 25
     potassium: 25
@@ -180,7 +180,7 @@ nutrition:
     pantothenicAcid: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 55.1
+    minimallyProcessedPct: 57.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -193,28 +193,28 @@ nutrition:
     estimatedShare: 0
     ratios:
       oligos: 8.993
-      fructose: 3.368
-      polyols: 0.26
+      fructose: 3.449
+      polyols: 0.188
       lactose: 0
     perServing:
       fructan_g: 1.708
       gos_g: 0.183
-      excessFructose_g: 0.505
+      excessFructose_g: 0.517
       lactose_g: 0
-      sorbitol_g: 0.052
+      sorbitol_g: 0.038
       mannitol_g: 0
-      total_g: 2.448
+      total_g: 2.445
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

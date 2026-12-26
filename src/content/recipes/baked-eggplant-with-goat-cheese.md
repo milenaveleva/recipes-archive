@@ -101,12 +101,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 690
-    energyKj: 2885
-    protein_g: 22.5
+    energyKcal: 697
+    energyKj: 2918
+    protein_g: 21.8
     fat_g: 49.6
     satFat_g: 15.5
-    carbs_g: 48
+    carbs_g: 47.9
     fiber_g: 13.8
     sugar_g: 32.5
     sodium_mg: 360
@@ -132,13 +132,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.2
-    nr: 43.2
-    lim: 16.1
+    nrf: 26.5
+    nr: 42.4
+    lim: 15.9
     penalties:
-      satFat: 11.3
+      satFat: 11.1
       freeSugar: 2.5
-      sodium: 2.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "goat cheese"
@@ -160,17 +160,17 @@ nutrition:
     riboflavin: 33
     phosphorus: 32
     pantothenicAcid: 29
-    thiamin: 27
     vitA: 26
+    thiamin: 26
     iron: 25
     vitB6: 22
-    folate: 21
+    folate: 22
     zinc: 21
-    vitC: 19
     selenium: 19
-    choline: 12
+    vitC: 18
+    choline: 13
   processing:
-    minimallyProcessedPct: 68.7
+    minimallyProcessedPct: 69.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -179,21 +179,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.358
+    load: 18.708
     estimatedShare: 0
     ratios:
       oligos: 3.187
       fructose: 18.708
-      polyols: 1.65
+      polyols: 0
       lactose: 1.155
     perServing:
       fructan_g: 0.645
       gos_g: 0.03
       excessFructose_g: 2.806
       lactose_g: 1.155
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.966
+      total_g: 4.636
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

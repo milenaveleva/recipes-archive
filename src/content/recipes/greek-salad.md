@@ -57,7 +57,7 @@ ingredients:
     item: orange cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 150 g red cherry tomatoes, halved
@@ -66,7 +66,7 @@ ingredients:
     item: red cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: raw
   - raw: 110 g avocado, diced (optional)
@@ -134,23 +134,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1109
-    protein_g: 4.8
-    fat_g: 14.3
+    energyKcal: 288
+    energyKj: 1205
+    protein_g: 5.1
+    fat_g: 14.5
     satFat_g: 2.4
-    carbs_g: 35
-    fiber_g: 9.6
-    sugar_g: 20.9
-    sodium_mg: 244
-    availableCarb_g: 25.5
+    carbs_g: 39.5
+    fiber_g: 10.1
+    sugar_g: 22.5
+    sodium_mg: 241
+    availableCarb_g: 29
   glycemic:
-    gi: 43
-    gl: 10
+    gi: 41
+    gl: 12
     giBand: low
-    glBand: low
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 62
   nutriScore:
     grade: A
     points: -4
@@ -165,43 +165,43 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 114.5
-    nr: 129.9
-    lim: 15.4
+    nrf: 115
+    nr: 129.3
+    lim: 14.2
     penalties:
-      satFat: 4.4
-      freeSugar: 7
-      sodium: 4
+      satFat: 4.1
+      freeSugar: 6.5
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "avocado, diced"
-        pct: 33
+        pct: 31
       - name: "black olives, pitted"
-        pct: 21
+        pct: 19
       - name: "raw honey"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 186
+    vitC: 196
     vitB6: 33
     copper: 33
     pantothenicAcid: 32
+    vitE: 31
     folate: 31
-    iron: 29
+    iron: 28
     vitK: 25
     manganese: 25
-    vitE: 24
-    potassium: 23
+    potassium: 24
+    vitA: 22
     niacin: 21
     riboflavin: 19
     thiamin: 17
-    magnesium: 17
-    vitA: 12
+    magnesium: 16
     phosphorus: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 79
+    minimallyProcessedPct: 80.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -213,18 +213,18 @@ nutrition:
     load: 8.804
     estimatedShare: 0.02
     ratios:
-      oligos: 7.612
+      oligos: 7.621
       fructose: 8.672
-      polyols: 0.5
+      polyols: 0.132
       lactose: 0
     perServing:
-      fructan_g: 1.447
+      fructan_g: 1.449
       gos_g: 0.075
       excessFructose_g: 1.301
       lactose_g: 0
       sorbitol_g: 0.026
-      mannitol_g: 0.1
-      total_g: 2.95
+      mannitol_g: 0.007
+      total_g: 2.858
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -232,7 +232,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

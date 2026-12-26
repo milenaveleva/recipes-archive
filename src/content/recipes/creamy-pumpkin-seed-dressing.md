@@ -49,9 +49,9 @@ ingredients:
     quantity: 2
     unit: tsp
     item: lemon zest
-    grams: 8.8
+    grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -100,48 +100,48 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 551
+    energyKcal: 138
+    energyKj: 576
     protein_g: 5.5
     fat_g: 11
     satFat_g: 1.9
-    carbs_g: 5.1
-    fiber_g: 1.5
-    sugar_g: 2.4
+    carbs_g: 4.8
+    fiber_g: 1.3
+    sugar_g: 2.2
     sodium_mg: 44
-    availableCarb_g: 3.6
+    availableCarb_g: 3.4
   glycemic:
     gi: 50
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 64
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 54.7
-    lim: 11.2
+    nrf: 39.6
+    nr: 50.3
+    lim: 10.7
     penalties:
-      satFat: 7
-      freeSugar: 2.7
-      sodium: 1.5
+      satFat: 6.7
+      freeSugar: 2.6
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 74
+        pct: 75
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,9 +152,9 @@ nutrition:
     magnesium: 25
     phosphorus: 18
     zinc: 13
-    niacin: 12
+    niacin: 11
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -163,21 +163,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.728
-    estimatedShare: 0.323
+    load: 1.719
+    estimatedShare: 0.324
     ratios:
-      oligos: 1.728
-      fructose: 0.762
+      oligos: 1.719
+      fructose: 0.739
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.281
+      fructan_g: 0.279
       gos_g: 0.161
-      excessFructose_g: 0.114
+      excessFructose_g: 0.111
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.556
+      total_g: 0.551
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

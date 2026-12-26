@@ -98,8 +98,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1398
+    energyKcal: 340
+    energyKj: 1421
     protein_g: 11.7
     fat_g: 20.3
     satFat_g: 6.2
@@ -128,21 +128,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 57
-    lim: 20.2
+    nrf: 36.3
+    nr: 56.1
+    lim: 19.8
     penalties:
-      satFat: 9.3
-      freeSugar: 7.9
+      satFat: 9.1
+      freeSugar: 7.7
       sodium: 3
     coverage: 1
     energySources:
       - name: "ground almonds"
         pct: 35
       - name: "cream cheese"
-        pct: 21
+        pct: 20
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -161,8 +161,8 @@ nutrition:
     zinc: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 79.2
-    ultraProcessedPct: 20.8
+    minimallyProcessedPct: 79.5
+    ultraProcessedPct: 20.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -172,32 +172,30 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.536
-    estimatedShare: 0
+    load: 5.805
+    estimatedShare: 0.061
     ratios:
-      oligos: 1.446
+      oligos: 1.452
       fructose: 5.536
-      polyols: 0.5
+      polyols: 2.593
       lactose: 1.013
     perServing:
-      fructan_g: 0.312
+      fructan_g: 0.313
       gos_g: 0.061
       excessFructose_g: 0.83
       lactose_g: 1.013
-      sorbitol_g: 0
-      mannitol_g: 0.1
-      total_g: 2.317
+      sorbitol_g: 0.054
+      mannitol_g: 0.519
+      total_g: 2.79
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

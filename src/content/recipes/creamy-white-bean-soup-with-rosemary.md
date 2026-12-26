@@ -82,16 +82,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 720
-    protein_g: 9
+    energyKcal: 169
+    energyKj: 706
+    protein_g: 8.8
     fat_g: 5.1
     satFat_g: 0.6
-    carbs_g: 26.1
+    carbs_g: 25.1
     fiber_g: 6.4
-    sugar_g: 1.8
+    sugar_g: 1.3
     sodium_mg: 208
-    availableCarb_g: 19.6
+    availableCarb_g: 18.7
   glycemic:
     gi: 30
     gl: 5
@@ -106,42 +106,42 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 6
     band: moderate
-    nrf: 47.4
-    nr: 54.5
-    lim: 7.1
+    nrf: 46.2
+    nr: 53.5
+    lim: 7.3
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.2
-      sodium: 5.2
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 72
+        pct: 70
       - name: "sunflower oil"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
     copper: 31
     folate: 18
-    vitE: 13
     magnesium: 12
     zinc: 12
     thiamin: 11
     niacin: 11
     iron: 11
+    vitE: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 98
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 2.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

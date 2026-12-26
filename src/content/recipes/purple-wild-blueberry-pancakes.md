@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 825
-    energyKj: 3452
-    protein_g: 17.2
-    fat_g: 9.7
-    satFat_g: 1.6
-    carbs_g: 175.4
-    fiber_g: 19.9
-    sugar_g: 87.1
+    energyKcal: 795
+    energyKj: 3326
+    protein_g: 16.4
+    fat_g: 9
+    satFat_g: 1.5
+    carbs_g: 171.6
+    fiber_g: 19.4
+    sugar_g: 87
     sodium_mg: 782
-    availableCarb_g: 155.5
+    availableCarb_g: 152.3
   glycemic:
     gi: 56
-    gl: 86
+    gl: 85
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -143,19 +143,19 @@ nutrition:
     score: 4
     band: low
     nrf: 12
-    nr: 34.2
-    lim: 22.2
+    nr: 35
+    lim: 22.9
     penalties:
-      satFat: 1
-      freeSugar: 17.1
-      sodium: 4.1
+      satFat: 0.9
+      freeSugar: 17.7
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "gluten-free rolled oats"
-        pct: 51
+        pct: 47
       - name: "raw honey"
-        pct: 31
-      - name: "wild blueberry powder"
+        pct: 35
+      - name: "almond milk"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -169,7 +169,7 @@ nutrition:
     magnesium: 41
     zinc: 33
     thiamin: 32
-    niacin: 28
+    niacin: 27
     pantothenicAcid: 25
     riboflavin: 17
     vitE: 16
@@ -178,7 +178,7 @@ nutrition:
     folate: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 94.2
+    minimallyProcessedPct: 94
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -187,21 +187,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.482
+    load: 46.404
     estimatedShare: 0
     ratios:
-      oligos: 2.801
-      fructose: 46.482
+      oligos: 2.802
+      fructose: 46.403
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.455
       gos_g: 0.38
-      excessFructose_g: 6.972
+      excessFructose_g: 6.961
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 7.807
+      total_g: 7.796
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

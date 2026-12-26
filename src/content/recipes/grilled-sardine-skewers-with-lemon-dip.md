@@ -51,7 +51,7 @@ ingredients:
     note: from ½ lemon
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 sprig thyme, fresh
@@ -80,7 +80,7 @@ ingredients:
     unit: g
     item: cherry tomatoes on the vine
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: grilled
   - raw: 2 slices whole-wheat sourdough bread
@@ -122,23 +122,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1455
-    protein_g: 28.7
-    fat_g: 19.8
-    satFat_g: 4.5
-    carbs_g: 15.2
-    fiber_g: 4.2
-    sugar_g: 4.1
-    sodium_mg: 274
-    availableCarb_g: 11
+    energyKcal: 328
+    energyKj: 1374
+    protein_g: 27.7
+    fat_g: 17.6
+    satFat_g: 3.9
+    carbs_g: 16.8
+    fiber_g: 4.1
+    sugar_g: 5
+    sodium_mg: 273
+    availableCarb_g: 12.7
   glycemic:
-    gi: 53
+    gi: 50
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -1
@@ -146,26 +146,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 7
     band: moderate
-    nrf: 51.5
-    nr: 61.8
-    lim: 10.3
+    nrf: 59
+    nr: 69
+    lim: 9.9
     penalties:
-      satFat: 6.4
+      satFat: 5.9
       freeSugar: 0.4
-      sodium: 3.4
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole sardines"
-        pct: 55
+        pct: 51
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "slices whole-wheat sourdough bread"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,25 +173,25 @@ nutrition:
   micronutrients:
     vitB12: 322
     selenium: 124
-    niacin: 93
+    niacin: 92
     vitD: 69
     copper: 69
     manganese: 43
+    vitC: 39
     vitB6: 35
     phosphorus: 34
-    vitC: 33
+    vitE: 27
     riboflavin: 25
-    vitE: 23
     potassium: 23
     zinc: 22
     pantothenicAcid: 21
-    iron: 21
+    iron: 20
     magnesium: 19
-    vitA: 12
+    vitA: 17
     thiamin: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 80.9
+    minimallyProcessedPct: 80.8
     ultraProcessedPct: 6.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -202,21 +202,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.909
+    load: 2.916
     estimatedShare: 0.068
     ratios:
-      oligos: 0.64
-      fructose: 2.758
+      oligos: 0.646
+      fructose: 2.764
       polyols: 0.151
       lactose: 0.092
     perServing:
-      fructan_g: 0.04
+      fructan_g: 0.041
       gos_g: 0.149
-      excessFructose_g: 0.414
+      excessFructose_g: 0.415
       lactose_g: 0.092
       sorbitol_g: 0.03
       mannitol_g: 0
-      total_g: 0.724
+      total_g: 0.726
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -226,9 +226,11 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

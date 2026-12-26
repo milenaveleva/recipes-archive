@@ -112,23 +112,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 878
-    energyKj: 3672
-    protein_g: 42.1
-    fat_g: 62.1
+    energyKcal: 841
+    energyKj: 3520
+    protein_g: 39.8
+    fat_g: 62
     satFat_g: 25.6
-    carbs_g: 40.7
-    fiber_g: 15.1
-    sugar_g: 16.5
+    carbs_g: 38.2
+    fiber_g: 14.3
+    sugar_g: 15.4
     sodium_mg: 1395
-    availableCarb_g: 25.6
+    availableCarb_g: 23.9
   glycemic:
     gi: 33
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 69
   nutriScore:
     grade: C
     points: 9
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.2
-    nr: 53.8
-    lim: 21.6
+    nrf: 32.6
+    nr: 55.2
+    lim: 22.6
     penalties:
-      satFat: 14.6
+      satFat: 15.2
       freeSugar: 0.1
-      sodium: 6.9
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 44
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 21
       - name: "frozen peas"
-        pct: 18
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,7 +166,7 @@ nutrition:
     copper: 80
     phosphorus: 79
     calcium: 77
-    niacin: 71
+    niacin: 69
     zinc: 58
     selenium: 57
     thiamin: 54
@@ -183,7 +183,7 @@ nutrition:
     choline: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 56.2
+    minimallyProcessedPct: 54.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -211,12 +211,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

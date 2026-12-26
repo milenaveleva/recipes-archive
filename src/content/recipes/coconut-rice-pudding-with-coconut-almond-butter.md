@@ -58,7 +58,7 @@ ingredients:
     item: fruit
     note: for decoration, to taste
     grams: 50
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     proxyOk: true
@@ -83,8 +83,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 713
-    energyKj: 2985
+    energyKcal: 726
+    energyKj: 3038
     protein_g: 15.1
     fat_g: 42.1
     satFat_g: 21.2
@@ -102,8 +102,8 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 4
-    category: general
+    points: 8
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
@@ -113,21 +113,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.2
-    nr: 36.2
-    lim: 15
+    nrf: 21.5
+    nr: 36.3
+    lim: 14.8
     penalties:
-      satFat: 14.9
+      satFat: 14.6
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 38
+        pct: 36
       - name: "coconut almond butter"
         pct: 28
       - name: "reduced-fat coconut milk"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -139,17 +139,17 @@ nutrition:
     phosphorus: 37
     iron: 31
     zinc: 30
+    pantothenicAcid: 28
     vitB6: 28
     riboflavin: 27
     thiamin: 26
-    pantothenicAcid: 24
-    vitC: 21
+    vitC: 25
     potassium: 15
     folate: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 76.1
-    ultraProcessedPct: 22.1
+    minimallyProcessedPct: 74.9
+    ultraProcessedPct: 23.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -163,17 +163,17 @@ nutrition:
     estimatedShare: 0.798
     ratios:
       oligos: 1.747
-      fructose: 1.178
+      fructose: 0.595
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.39
       gos_g: 0.134
-      excessFructose_g: 0.177
+      excessFructose_g: 0.089
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.701
+      total_g: 0.613
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

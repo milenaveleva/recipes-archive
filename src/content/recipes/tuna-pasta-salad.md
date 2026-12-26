@@ -76,42 +76,42 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 419
-    energyKj: 1752
+    energyKcal: 410
+    energyKj: 1717
     protein_g: 26.9
     fat_g: 8
     satFat_g: 1.4
-    carbs_g: 64.6
+    carbs_g: 62.1
     fiber_g: 8.9
-    sugar_g: 5.1
+    sugar_g: 5
     sodium_mg: 326
-    availableCarb_g: 55.7
+    availableCarb_g: 53.2
   glycemic:
     gi: 49
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
     score: 6
     band: moderate
-    nrf: 37.1
-    nr: 42.1
-    lim: 5
+    nrf: 37.8
+    nr: 42.9
+    lim: 5.1
     penalties:
-      satFat: 1.6
+      satFat: 1.7
       freeSugar: 0
       sodium: 3.4
     coverage: 1
@@ -119,7 +119,7 @@ nutrition:
       - name: "whole-wheat pasta"
         pct: 67
       - name: "canned tuna in oil"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -143,7 +143,7 @@ nutrition:
     vitE: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 73.1
+    minimallyProcessedPct: 73.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -157,7 +157,7 @@ nutrition:
     ratios:
       oligos: 1.936
       fructose: 1.37
-      polyols: 0.375
+      polyols: 0.027
       lactose: 0
     perServing:
       fructan_g: 0.411
@@ -165,19 +165,19 @@ nutrition:
       excessFructose_g: 0.206
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.075
-      total_g: 0.723
+      mannitol_g: 0.005
+      total_g: 0.654
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

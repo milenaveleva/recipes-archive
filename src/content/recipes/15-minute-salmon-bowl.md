@@ -64,7 +64,7 @@ ingredients:
     item: olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 320 g brown rice, dry
@@ -167,19 +167,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 589
-    energyKj: 2466
-    protein_g: 25.6
-    fat_g: 21
+    energyKcal: 564
+    energyKj: 2361
+    protein_g: 24.8
+    fat_g: 20.8
     satFat_g: 4.1
-    carbs_g: 76.3
-    fiber_g: 8.1
+    carbs_g: 73.9
+    fiber_g: 8.6
     sugar_g: 7.8
     sodium_mg: 640
-    availableCarb_g: 68.2
+    availableCarb_g: 65.3
   glycemic:
     gi: 66
-    gl: 45
+    gl: 42
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -198,26 +198,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.6
-    nr: 39.8
-    lim: 8.2
+    nrf: 33
+    nr: 41.5
+    lim: 8.6
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0
-      sodium: 4.7
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 50
+        pct: 48
       - name: "salmon"
         pct: 20
       - name: "avocado"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 128
-    niacin: 100
+    niacin: 99
     vitB12: 59
     copper: 59
     vitB6: 56
@@ -231,43 +231,43 @@ nutrition:
     riboflavin: 30
     zinc: 28
     vitC: 26
-    vitE: 26
     vitD: 25
+    vitE: 25
     potassium: 22
     vitA: 20
     choline: 18
     iron: 16
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.311
-    estimatedShare: 0
+    load: 6.387
+    estimatedShare: 0.017
     ratios:
-      oligos: 5.355
-      fructose: 6.311
-      polyols: 0.275
-      lactose: 0.163
+      oligos: 5.357
+      fructose: 6.306
+      polyols: 0.787
+      lactose: 0.25
     perServing:
       fructan_g: 0.919
       gos_g: 0.249
-      excessFructose_g: 0.947
-      lactose_g: 0.163
-      sorbitol_g: 0
-      mannitol_g: 0.055
-      total_g: 2.332
+      excessFructose_g: 0.946
+      lactose_g: 0.25
+      sorbitol_g: 0.016
+      mannitol_g: 0.157
+      total_g: 2.537
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
@@ -276,6 +276,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

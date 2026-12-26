@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 584
+    energyKcal: 142
+    energyKj: 596
     protein_g: 0.3
     fat_g: 0.4
     satFat_g: 0.1
@@ -102,19 +102,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -27.6
-    nr: 15.7
-    lim: 43.3
+    nrf: -27
+    nr: 15.4
+    lim: 42.4
     penalties:
       satFat: 0.2
-      freeSugar: 42.7
+      freeSugar: 41.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "apple juice"
-        pct: 82
+        pct: 81
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -129,21 +129,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 57.355
-    estimatedShare: 0.074
+    load: 57.77
+    estimatedShare: 0
     ratios:
       oligos: 0
       fructose: 54.095
-      polyols: 3.26
+      polyols: 3.675
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 8.114
       lactose_g: 0
-      sorbitol_g: 0.652
+      sorbitol_g: 0.735
       mannitol_g: 0
-      total_g: 8.766
+      total_g: 8.849
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

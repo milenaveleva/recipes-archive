@@ -114,18 +114,18 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 617
-    protein_g: 15.7
+    energyKcal: 136
+    energyKj: 569
+    protein_g: 12.6
     fat_g: 7.4
     satFat_g: 1.7
-    carbs_g: 5.5
-    fiber_g: 2
+    carbs_g: 6.2
+    fiber_g: 2.7
     sugar_g: 2
     sodium_mg: 224
     availableCarb_g: 3.5
   glycemic:
-    gi: 39
+    gi: 38
     gl: 1
     giBand: low
     glBand: low
@@ -133,46 +133,47 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 53.4
-    nr: 66.2
-    lim: 12.8
+    nrf: 55.3
+    nr: 69.7
+    lim: 14.4
     penalties:
-      satFat: 5.6
-      freeSugar: 0.6
-      sodium: 6.6
-    coverage: 1
+      satFat: 6.1
+      freeSugar: 1.2
+      sodium: 7.2
+    coverage: 0.99
     energySources:
       - name: "ripe avocado"
-        pct: 41
+        pct: 45
       - name: "peeled raw prawns"
-        pct: 36
+        pct: 30
       - name: "Greek yogurt"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 33
-    niacin: 22
+    niacin: 19
     vitK: 18
     pantothenicAcid: 13
+    vitC: 12
     phosphorus: 12
-    vitC: 11
-    vitE: 11
     folate: 11
     magnesium: 11
     zinc: 11
+    vitE: 10
     riboflavin: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
@@ -180,24 +181,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.456
-    estimatedShare: 0
+    load: 0.7
+    estimatedShare: 1
     ratios:
-      oligos: 0.113
+      oligos: 0.123
       fructose: 0.085
       polyols: 0.015
-      lactose: 0.456
+      lactose: 0.7
     perServing:
-      fructan_g: 0.02
-      gos_g: 0.002
+      fructan_g: 0.022
+      gos_g: 0.003
       excessFructose_g: 0.013
-      lactose_g: 0.456
+      lactose_g: 0.7
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.495
+      total_g: 0.74
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

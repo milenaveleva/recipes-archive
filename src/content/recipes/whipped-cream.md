@@ -45,8 +45,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 119
-    energyKj: 496
+    energyKcal: 120
+    energyKj: 503
     protein_g: 2
     fat_g: 8.8
     satFat_g: 1
@@ -75,13 +75,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.8
-    nr: 30.2
-    lim: 16.4
+    nrf: 13.6
+    nr: 29.7
+    lim: 16.1
     penalties:
-      satFat: 4.2
-      freeSugar: 11.6
-      sodium: 0.6
+      satFat: 4.1
+      freeSugar: 11.5
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
@@ -93,8 +93,8 @@ nutrition:
   micronutrients:
     vitE: 21
   processing:
-    minimallyProcessedPct: 23
-    ultraProcessedPct: 77
+    minimallyProcessedPct: 23.5
+    ultraProcessedPct: 76.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

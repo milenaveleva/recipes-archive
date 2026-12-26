@@ -127,11 +127,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 31
+        pct: 32
       - name: "brown rice flour"
         pct: 22
       - name: "chocolate"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

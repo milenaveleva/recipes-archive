@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1471
-    protein_g: 21.4
+    energyKcal: 343
+    energyKj: 1433
+    protein_g: 21
     fat_g: 1.5
     satFat_g: 0.3
-    carbs_g: 72.1
+    carbs_g: 70.2
     fiber_g: 18
-    sugar_g: 14.8
+    sugar_g: 13.9
     sodium_mg: 26
-    availableCarb_g: 54.1
+    availableCarb_g: 52.3
   glycemic:
     gi: 32
     gl: 15
@@ -136,8 +136,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 98.9
-    nr: 99.8
+    nrf: 101.3
+    nr: 102.2
     lim: 0.9
     penalties:
       satFat: 0.4
@@ -146,7 +146,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 70
+        pct: 69
       - name: "red onion"
         pct: 13
       - name: "tomatoes"
@@ -204,7 +204,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

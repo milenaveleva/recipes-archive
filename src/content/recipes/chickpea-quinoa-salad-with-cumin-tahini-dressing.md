@@ -150,26 +150,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 937
-    energyKj: 3920
-    protein_g: 35.6
+    energyKcal: 923
+    energyKj: 3861
+    protein_g: 35.3
     fat_g: 39.1
     satFat_g: 5.4
-    carbs_g: 120.8
-    fiber_g: 22.4
-    sugar_g: 17.6
+    carbs_g: 119.2
+    fiber_g: 23.4
+    sugar_g: 17.2
     sodium_mg: 44
-    availableCarb_g: 98.4
+    availableCarb_g: 95.8
   glycemic:
     gi: 44
-    gl: 41
+    gl: 40
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -180,8 +180,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 44.6
+    nrf: 42.3
+    nr: 45.6
     lim: 3.2
     penalties:
       satFat: 2.9
@@ -189,12 +189,12 @@ nutrition:
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "chickpeas"
-        pct: 31
       - name: "quinoa"
-        pct: 30
-      - name: "avocado"
-        pct: 9
+        pct: 31
+      - name: "chickpeas"
+        pct: 29
+      - name: "roasted pistachios"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -209,14 +209,14 @@ nutrition:
     phosphorus: 63
     zinc: 55
     vitC: 51
-    pantothenicAcid: 48
+    pantothenicAcid: 50
     iron: 46
     riboflavin: 43
     vitE: 39
     potassium: 39
     choline: 28
+    selenium: 21
     calcium: 16
-    selenium: 15
     vitA: 10
   processing:
     minimallyProcessedPct: 100
@@ -233,7 +233,7 @@ nutrition:
     ratios:
       oligos: 16.729
       fructose: 1.568
-      polyols: 0.7
+      polyols: 0.398
       lactose: 0
     perServing:
       fructan_g: 2.508
@@ -241,8 +241,8 @@ nutrition:
       excessFructose_g: 0.235
       lactose_g: 0
       sorbitol_g: 0.032
-      mannitol_g: 0.14
-      total_g: 4.604
+      mannitol_g: 0.08
+      total_g: 4.544
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

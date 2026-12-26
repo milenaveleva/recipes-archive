@@ -89,23 +89,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2176
-    protein_g: 11.1
+    energyKcal: 537
+    energyKj: 2247
+    protein_g: 10.8
     fat_g: 20.9
     satFat_g: 2.6
-    carbs_g: 84
-    fiber_g: 11
-    sugar_g: 27.4
+    carbs_g: 83.6
+    fiber_g: 14.4
+    sugar_g: 30.2
     sodium_mg: 28
-    availableCarb_g: 73
+    availableCarb_g: 69.2
   glycemic:
     gi: 54
-    gl: 39
+    gl: 37
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: -3
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.8
-    nr: 55.9
-    lim: 6.1
+    nrf: 50.2
+    nr: 56.2
+    lim: 5.9
     penalties:
-      satFat: 2.5
-      freeSugar: 3.3
+      satFat: 2.4
+      freeSugar: 3.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "acorn squash"
-        pct: 35
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "walnuts"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -149,8 +149,8 @@ nutrition:
     vitC: 47
     magnesium: 43
     phosphorus: 38
-    vitE: 32
     zinc: 32
+    vitE: 31
     folate: 28
     iron: 25
     calcium: 17
@@ -166,21 +166,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 44.94
-    estimatedShare: 0.589
+    load: 46.222
+    estimatedShare: 0.573
     ratios:
       oligos: 4.451
-      fructose: 12.677
-      polyols: 44.94
+      fructose: 12.692
+      polyols: 46.222
       lactose: 0
     perServing:
       fructan_g: 0.802
       gos_g: 0.105
-      excessFructose_g: 1.902
+      excessFructose_g: 1.904
       lactose_g: 0
       sorbitol_g: 0.207
-      mannitol_g: 8.988
-      total_g: 12.004
+      mannitol_g: 9.244
+      total_g: 12.262
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -188,7 +188,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -99,26 +99,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 999
+    energyKcal: 240
+    energyKj: 1002
     protein_g: 6.3
     fat_g: 8.4
     satFat_g: 1.2
-    carbs_g: 37.8
+    carbs_g: 36.8
     fiber_g: 4.4
     sugar_g: 7.2
     sodium_mg: 209
-    availableCarb_g: 33.4
+    availableCarb_g: 32.4
   glycemic:
-    gi: 42
+    gi: 43
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -129,8 +129,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.7
-    nr: 34.7
+    nrf: 24.6
+    nr: 34.6
     lim: 10
     penalties:
       satFat: 2.5
@@ -139,7 +139,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet potato glass noodles"
-        pct: 37
+        pct: 34
       - name: "frozen shelled edamame"
         pct: 19
       - name: "toasted sesame oil"
@@ -171,7 +171,7 @@ nutrition:
     ratios:
       oligos: 0.773
       fructose: 2.755
-      polyols: 0.198
+      polyols: 0.014
       lactose: 0
     perServing:
       fructan_g: 0.045
@@ -179,14 +179,14 @@ nutrition:
       excessFructose_g: 0.413
       lactose_g: 0
       sorbitol_g: 0.001
-      mannitol_g: 0.04
-      total_g: 0.677
+      mannitol_g: 0.003
+      total_g: 0.64
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -174,23 +174,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 722
-    energyKj: 3019
-    protein_g: 46.1
-    fat_g: 48.9
+    energyKcal: 698
+    energyKj: 2920
+    protein_g: 43.7
+    fat_g: 48.8
     satFat_g: 7.4
-    carbs_g: 25.2
-    fiber_g: 6
-    sugar_g: 6.7
+    carbs_g: 24
+    fiber_g: 5.8
+    sugar_g: 6.3
     sodium_mg: 311
-    availableCarb_g: 18.6
+    availableCarb_g: 17.6
   glycemic:
-    gi: 46
-    gl: 7
+    gi: 45
+    gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 44
   nutriScore:
     grade: A
     points: -1
@@ -205,27 +205,27 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 48.5
-    lim: 7.1
+    nrf: 39.8
+    nr: 47.1
+    lim: 7.3
     penalties:
-      satFat: 5.1
+      satFat: 5.3
       freeSugar: 0.1
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 55
+        pct: 56
       - name: "whole sea bass (about 400 g each)"
-        pct: 30
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 148
     vitK: 98
-    vitE: 83
-    niacin: 78
+    niacin: 76
     vitB6: 75
+    vitE: 66
     vitD: 55
     vitC: 50
     phosphorus: 41
@@ -243,8 +243,8 @@ nutrition:
     folate: 17
     zinc: 13
   processing:
-    minimallyProcessedPct: 99.7
-    ultraProcessedPct: 0.3
+    minimallyProcessedPct: 99.6
+    ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -254,21 +254,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.31
+    load: 18.307
     estimatedShare: 0.028
     ratios:
-      oligos: 18.31
+      oligos: 18.307
       fructose: 2.939
       polyols: 2.875
       lactose: 0
     perServing:
-      fructan_g: 3.536
+      fructan_g: 3.535
       gos_g: 0.126
       excessFructose_g: 0.441
       lactose_g: 0
       sorbitol_g: 0.02
       mannitol_g: 0.575
-      total_g: 4.698
+      total_g: 4.697
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -278,8 +278,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

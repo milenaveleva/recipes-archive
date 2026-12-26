@@ -127,15 +127,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2013
-    protein_g: 20.6
+    energyKcal: 480
+    energyKj: 2008
+    protein_g: 20.4
     fat_g: 23.7
     satFat_g: 3.8
-    carbs_g: 52.9
+    carbs_g: 52.8
     fiber_g: 13.2
     sugar_g: 12.4
-    sodium_mg: 651
+    sodium_mg: 652
     availableCarb_g: 39.6
   glycemic:
     gi: 31
@@ -146,19 +146,19 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 7
     band: moderate
-    nrf: 54.3
+    nrf: 54.2
     nr: 64.5
     lim: 10.3
     penalties:
@@ -168,7 +168,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "cannellini beans"
-        pct: 33
+        pct: 32
       - name: "rapeseed oil"
         pct: 26
       - name: "sun-dried tomatoes in oil"
@@ -177,18 +177,18 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 91
+    copper: 68
     manganese: 68
-    copper: 66
-    vitE: 44
+    vitE: 40
     vitC: 39
-    potassium: 37
+    potassium: 38
     niacin: 36
-    magnesium: 33
-    iron: 32
-    phosphorus: 29
+    magnesium: 34
+    iron: 33
+    phosphorus: 30
     vitB6: 26
-    zinc: 20
-    calcium: 19
+    zinc: 21
+    calcium: 20
     vitA: 18
     riboflavin: 18
     thiamin: 16
@@ -196,8 +196,8 @@ nutrition:
     pantothenicAcid: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 67.8
-    ultraProcessedPct: 7.3
+    minimallyProcessedPct: 67.5
+    ultraProcessedPct: 7.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -214,22 +214,21 @@ nutrition:
       oligos: 20.385
       fructose: 2.406
       polyols: 0
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 3.755
       gos_g: 0.622
       excessFructose_g: 0.361
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.753
+      total_g: 4.828
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

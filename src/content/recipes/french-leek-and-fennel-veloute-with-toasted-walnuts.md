@@ -83,7 +83,7 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36
+    grams: 33.8
     milliliters: 36.967
     fdcId: 92008112
     matchConfidence: high
@@ -110,16 +110,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1198
+    energyKcal: 283
+    energyKj: 1186
     protein_g: 5.3
-    fat_g: 21.7
-    satFat_g: 2.6
+    fat_g: 21.1
+    satFat_g: 2.5
     carbs_g: 19.9
     fiber_g: 3.8
     sugar_g: 6.9
-    sodium_mg: 630
-    availableCarb_g: 16.1
+    sodium_mg: 631
+    availableCarb_g: 16.2
   glycemic:
     gi: 30
     gl: 3
@@ -134,23 +134,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 30.9
-    nr: 45.4
+    nrf: 31
+    nr: 45.5
     lim: 14.5
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 0.4
-      sodium: 9.6
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 27
       - name: "walnuts"
         pct: 25
       - name: "plant-based cooking cream"
@@ -158,22 +158,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 75
-    copper: 40
-    manganese: 40
-    vitE: 35
+    vitK: 74
+    manganese: 42
+    copper: 41
+    vitE: 31
     vitB6: 18
-    folate: 16
-    vitC: 15
+    folate: 18
+    vitC: 16
     iron: 14
     magnesium: 13
     vitA: 12
     niacin: 12
     thiamin: 11
-    potassium: 10
+    potassium: 11
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 76.6
-    ultraProcessedPct: 23.4
+    minimallyProcessedPct: 76
+    ultraProcessedPct: 24
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

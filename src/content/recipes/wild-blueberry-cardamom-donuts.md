@@ -84,8 +84,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1164
+    energyKcal: 286
+    energyKj: 1195
     protein_g: 3.9
     fat_g: 2.1
     satFat_g: 0.4
@@ -115,18 +115,18 @@ nutrition:
     score: 3
     band: low
     nrf: 1.4
-    nr: 19.8
-    lim: 18.4
+    nr: 19.3
+    lim: 17.9
     penalties:
       satFat: 0.7
-      freeSugar: 16.7
+      freeSugar: 16.3
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 31
+        pct: 33
       - name: "gluten-free oat flour"
-        pct: 24
+        pct: 23
       - name: "brown rice flour"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -151,21 +151,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.133
+    load: 10.161
     estimatedShare: 0
     ratios:
-      oligos: 1.057
+      oligos: 1.058
       fructose: 10.133
-      polyols: 0
+      polyols: 0.028
       lactose: 0
     perServing:
       fructan_g: 0.191
       gos_g: 0.06
       excessFructose_g: 1.52
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 1.77
+      total_g: 1.776
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -173,6 +173,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

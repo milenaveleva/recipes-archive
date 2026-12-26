@@ -73,26 +73,26 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1672
-    protein_g: 17.2
+    energyKcal: 392
+    energyKj: 1641
+    protein_g: 17.1
     fat_g: 13
     satFat_g: 3.4
-    carbs_g: 54.3
+    carbs_g: 53
     fiber_g: 3.8
-    sugar_g: 18.1
+    sugar_g: 17
     sodium_mg: 426
-    availableCarb_g: 50.4
+    availableCarb_g: 49.2
   glycemic:
-    gi: 69
-    gl: 35
-    giBand: medium
+    gi: 70
+    gl: 34
+    giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -103,21 +103,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.5
-    nr: 36.7
-    lim: 13.2
+    nrf: 23.8
+    nr: 37.3
+    lim: 13.5
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 4.4
-      sodium: 4.6
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "whole-wheat braided loaf"
-        pct: 49
+        pct: 50
       - name: "eggs"
-        pct: 30
+        pct: 29
       - name: "oat milk"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -136,8 +136,8 @@ nutrition:
     copper: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 41.1
-    ultraProcessedPct: 49.4
+    minimallyProcessedPct: 40.6
+    ultraProcessedPct: 49.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

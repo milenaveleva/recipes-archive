@@ -76,31 +76,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 9
+    score: 8
     band: high
-    nrf: 113.2
-    nr: 152.5
-    lim: 39.3
+    nrf: 101.6
+    nr: 141
+    lim: 39.4
     penalties:
       satFat: 0.4
-      freeSugar: 36.4
+      freeSugar: 36.6
       sodium: 2.5
-    coverage: 1
+    coverage: 0
     energySources:
       - name: "apple"
         pct: 77
       - name: "green leaf lettuce"
-        pct: 11
+        pct: 12
       - name: "cilantro"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 87
     vitA: 21
     vitC: 13
   processing:
@@ -113,27 +112,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.049
+    load: 15.437
     estimatedShare: 0
     ratios:
       oligos: 0.097
       fructose: 14.103
-      polyols: 0.946
+      polyols: 1.333
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.019
       excessFructose_g: 2.116
       lactose_g: 0
-      sorbitol_g: 0.189
-      mannitol_g: 0.006
-      total_g: 2.33
+      sorbitol_g: 0.267
+      mannitol_g: 0
+      total_g: 2.402
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

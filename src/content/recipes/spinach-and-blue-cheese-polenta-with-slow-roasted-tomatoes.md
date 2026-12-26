@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 455 g baby plum tomatoes, halved lengthways
@@ -70,7 +70,7 @@ ingredients:
     item: olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 55 g Parmesan, finely grated
@@ -93,15 +93,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 685
+    energyKcal: 165
+    energyKj: 691
     protein_g: 6.4
     fat_g: 9.6
-    satFat_g: 3.4
+    satFat_g: 3.5
     carbs_g: 14.4
     fiber_g: 2.3
     sugar_g: 1.6
-    sodium_mg: 458
+    sodium_mg: 459
     availableCarb_g: 12.1
   glycemic:
     gi: 58
@@ -111,8 +111,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -123,13 +123,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 67.2
-    lim: 22.7
+    nrf: 45.8
+    nr: 68.6
+    lim: 22.9
     penalties:
-      satFat: 10.4
+      satFat: 10.5
       freeSugar: 0.2
-      sodium: 12.2
+      sodium: 12.1
     coverage: 1
     energySources:
       - name: "polenta"
@@ -143,17 +143,17 @@ nutrition:
   micronutrients:
     vitK: 169
     vitA: 27
-    manganese: 16
-    folate: 15
-    vitC: 13
+    manganese: 18
+    folate: 17
+    vitC: 14
     vitE: 13
     riboflavin: 12
+    magnesium: 12
+    niacin: 11
     calcium: 11
-    magnesium: 11
-    niacin: 10
   processing:
-    minimallyProcessedPct: 66.7
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 66.9
+    ultraProcessedPct: 2.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -169,21 +169,21 @@ nutrition:
       oligos: 0.178
       fructose: 0.369
       polyols: 0
-      lactose: 0.006
+      lactose: 0.035
     perServing:
       fructan_g: 0.035
       gos_g: 0.001
       excessFructose_g: 0.055
-      lactose_g: 0.006
+      lactose_g: 0.035
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.097
+      total_g: 0.126
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

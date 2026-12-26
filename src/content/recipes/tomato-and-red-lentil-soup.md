@@ -210,7 +210,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 120 ml water
@@ -256,15 +256,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2137
+    energyKcal: 523
+    energyKj: 2187
     protein_g: 38.4
     fat_g: 20.5
     satFat_g: 2.8
     carbs_g: 52
     fiber_g: 11.9
     sugar_g: 9.9
-    sodium_mg: 1187
+    sodium_mg: 1189
     availableCarb_g: 40.1
   glycemic:
     gi: 21
@@ -274,31 +274,31 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 79
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.038
   balance:
     score: 7
     band: moderate
-    nrf: 58.6
-    nr: 71.9
-    lim: 13.3
+    nrf: 57.6
+    nr: 70.6
+    lim: 13.1
     penalties:
       satFat: 2.7
-      freeSugar: 0.5
-      sodium: 10.1
+      freeSugar: 0.4
+      sodium: 9.9
     coverage: 1
     energySources:
-      - name: "red lentils"
-        pct: 34
       - name: "extra-firm tofu"
+        pct: 33
+      - name: "red lentils"
         pct: 32
       - name: "hemp seeds"
         pct: 11
@@ -306,27 +306,27 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 146
-    copper: 130
+    copper: 133
     calcium: 66
-    thiamin: 62
+    thiamin: 63
     niacin: 62
-    iron: 48
+    iron: 49
     phosphorus: 48
+    zinc: 46
     magnesium: 45
-    zinc: 45
     selenium: 39
     vitA: 38
-    vitB6: 30
-    folate: 27
+    vitB6: 31
+    folate: 29
     riboflavin: 26
-    potassium: 24
+    potassium: 25
+    pantothenicAcid: 15
     vitC: 14
     vitK: 14
     vitE: 13
-    pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 61.9
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 60.2
+    ultraProcessedPct: 3.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -337,21 +337,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.723
+    load: 19.727
     estimatedShare: 0.369
     ratios:
-      oligos: 19.723
+      oligos: 19.727
       fructose: 0.936
-      polyols: 0.36
+      polyols: 1.867
       lactose: 0.007
     perServing:
-      fructan_g: 3.411
+      fructan_g: 3.412
       gos_g: 0.967
       excessFructose_g: 0.14
       lactose_g: 0.007
-      sorbitol_g: 0.004
-      mannitol_g: 0.072
-      total_g: 4.602
+      sorbitol_g: 0.042
+      mannitol_g: 0.373
+      total_g: 4.942
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

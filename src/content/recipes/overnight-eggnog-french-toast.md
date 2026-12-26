@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1027
+    energyKcal: 241
+    energyKj: 1009
     protein_g: 9.8
     fat_g: 9.9
     satFat_g: 1.8
@@ -119,20 +119,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.7
-    nr: 36.8
-    lim: 17.1
+    nrf: 20.1
+    nr: 37.5
+    lim: 17.4
     penalties:
       satFat: 3.7
-      freeSugar: 9.2
-      sodium: 4.2
+      freeSugar: 9.3
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "whole-wheat sandwich bread"
-        pct: 44
+        pct: 42
       - name: "plant-based cooking cream"
-        pct: 25
-      - name: "eggs"
+        pct: 26
+      - name: "sugar"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -150,8 +150,8 @@ nutrition:
     zinc: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 31.2
-    ultraProcessedPct: 68.8
+    minimallyProcessedPct: 31.8
+    ultraProcessedPct: 68.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -183,6 +183,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

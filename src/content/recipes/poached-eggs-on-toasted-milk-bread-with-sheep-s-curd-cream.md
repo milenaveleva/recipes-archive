@@ -105,8 +105,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 663
-    energyKj: 2776
+    energyKcal: 650
+    energyKj: 2718
     protein_g: 37
     fat_g: 40.1
     satFat_g: 16.2
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.5
-    nr: 41
-    lim: 25.6
+    nrf: 15.2
+    nr: 41.3
+    lim: 26.1
     penalties:
-      satFat: 12.2
+      satFat: 12.4
       freeSugar: 0.9
-      sodium: 12.5
+      sodium: 12.8
     coverage: 1
     energySources:
       - name: "sheep's curd cheese"
@@ -150,7 +150,7 @@ nutrition:
       - name: "slices whole-wheat milk bread"
         pct: 30
       - name: "eggs"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -163,11 +163,11 @@ nutrition:
     pantothenicAcid: 51
     choline: 49
     zinc: 46
-    vitE: 41
     vitK: 40
     vitB6: 40
     thiamin: 39
     calcium: 39
+    vitE: 37
     copper: 37
     vitA: 32
     folate: 28
@@ -176,8 +176,8 @@ nutrition:
     vitD: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 36.4
-    ultraProcessedPct: 33.1
+    minimallyProcessedPct: 36.6
+    ultraProcessedPct: 32.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

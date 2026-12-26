@@ -24,7 +24,7 @@ ingredients:
     item: grated lemon zest
     grams: 5
     milliliters: 12.322299999999998
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 60 ml lemon juice
@@ -142,19 +142,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2239
-    protein_g: 22
+    energyKcal: 537
+    energyKj: 2245
+    protein_g: 21.7
     fat_g: 18.8
     satFat_g: 3.6
-    carbs_g: 80.2
-    fiber_g: 13.3
-    sugar_g: 10.7
+    carbs_g: 77
+    fiber_g: 13.1
+    sugar_g: 10.3
     sodium_mg: 349
-    availableCarb_g: 66.2
+    availableCarb_g: 63.2
   glycemic:
     gi: 45
-    gl: 29
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -173,9 +173,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.4
-    nr: 74.8
-    lim: 6.4
+    nrf: 68
+    nr: 74.3
+    lim: 6.3
     penalties:
       satFat: 3.4
       freeSugar: 0.1
@@ -183,9 +183,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 53
+        pct: 51
       - name: "peanut butter"
-        pct: 32
+        pct: 34
       - name: "broccoli"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -195,7 +195,7 @@ nutrition:
     manganese: 143
     selenium: 120
     vitK: 100
-    niacin: 84
+    niacin: 83
     copper: 65
     magnesium: 41
     vitB6: 40
@@ -219,33 +219,32 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.036
+    load: 5.038
     estimatedShare: 0.434
     ratios:
-      oligos: 5.036
-      fructose: 2.35
-      polyols: 2.067
+      oligos: 5.038
+      fructose: 2.333
+      polyols: 2.073
       lactose: 0.21
     perServing:
       fructan_g: 0.914
       gos_g: 0.225
-      excessFructose_g: 0.352
+      excessFructose_g: 0.35
       lactose_g: 0.21
-      sorbitol_g: 0.413
-      mannitol_g: 0.06
-      total_g: 2.175
+      sorbitol_g: 0.415
+      mannitol_g: 0.311
+      total_g: 2.425
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

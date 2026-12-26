@@ -125,23 +125,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 329
-    energyKj: 1375
-    protein_g: 16
+    energyKcal: 324
+    energyKj: 1357
+    protein_g: 15.9
     fat_g: 20.1
     satFat_g: 5.6
-    carbs_g: 23
+    carbs_g: 22.6
     fiber_g: 5.5
-    sugar_g: 6.6
+    sugar_g: 6.5
     sodium_mg: 633
-    availableCarb_g: 17.5
+    availableCarb_g: 17.1
   glycemic:
     gi: 35
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 2
@@ -149,35 +149,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 38.2
-    nr: 55.1
-    lim: 16.9
+    nrf: 36.5
+    nr: 53.7
+    lim: 17.1
     penalties:
-      satFat: 8.5
+      satFat: 8.6
       freeSugar: 0
-      sodium: 8.4
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 27
+        pct: 28
       - name: "eggs"
-        pct: 22
+        pct: 21
       - name: "red kidney beans"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 41
     riboflavin: 37
     copper: 37
     selenium: 36
+    vitE: 34
     vitB12: 30
     niacin: 28
     choline: 27
@@ -196,7 +196,7 @@ nutrition:
     magnesium: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 73.8
+    minimallyProcessedPct: 72.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -224,7 +224,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

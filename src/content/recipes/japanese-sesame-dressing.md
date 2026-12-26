@@ -80,8 +80,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 83
-    energyKj: 346
+    energyKcal: 84
+    energyKj: 351
     protein_g: 3.5
     fat_g: 6.1
     satFat_g: 1.1
@@ -110,17 +110,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.1
-    nr: 37.5
-    lim: 28.4
+    nrf: 9
+    nr: 36.9
+    lim: 27.9
     penalties:
-      satFat: 6.4
-      freeSugar: 5.3
-      sodium: 16.6
+      satFat: 6.3
+      freeSugar: 5.2
+      sodium: 16.4
     coverage: 1
     energySources:
       - name: "white sesame seeds"
-        pct: 69
+        pct: 70
       - name: "Greek yogurt"
         pct: 12
       - name: "honey"
@@ -132,7 +132,7 @@ nutrition:
     manganese: 10
   processing:
     minimallyProcessedPct: 91.7
-    ultraProcessedPct: 2.4
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -142,28 +142,27 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.167
+    load: 1.168
     estimatedShare: 0
     ratios:
       oligos: 0.676
       fructose: 1.167
       polyols: 0
-      lactose: 0.261
+      lactose: 0.4
     perServing:
       fructan_g: 0.105
       gos_g: 0.09
       excessFructose_g: 0.175
-      lactose_g: 0.261
+      lactose_g: 0.4
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.63
+      total_g: 0.77
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

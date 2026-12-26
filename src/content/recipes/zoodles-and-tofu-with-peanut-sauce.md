@@ -82,7 +82,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1/2 tsp cayenne pepper
@@ -152,7 +152,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 4 g coriander leaves, fresh
@@ -177,11 +177,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 489
-    energyKj: 2046
+    energyKcal: 508
+    energyKj: 2127
     protein_g: 21.5
     fat_g: 39
-    satFat_g: 6.6
+    satFat_g: 6.7
     carbs_g: 20.2
     fiber_g: 4.6
     sugar_g: 11.4
@@ -208,13 +208,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 51.5
-    lim: 14.6
+    nrf: 35.4
+    nr: 49.5
+    lim: 14.1
     penalties:
-      satFat: 6.7
-      freeSugar: 1.7
-      sodium: 6.1
+      satFat: 6.6
+      freeSugar: 1.6
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
@@ -246,7 +246,7 @@ nutrition:
     vitK: 14
     potassium: 13
   processing:
-    minimallyProcessedPct: 78.2
+    minimallyProcessedPct: 77.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -256,29 +256,31 @@ nutrition:
     band: moderate
     lowFodmap: false
     load: 1.969
-    estimatedShare: 0.669
+    estimatedShare: 0.668
     ratios:
       oligos: 1.969
-      fructose: 1.107
-      polyols: 0.2
+      fructose: 1.09
+      polyols: 1.037
       lactose: 0
     perServing:
-      fructan_g: 0.388
+      fructan_g: 0.389
       gos_g: 0.15
-      excessFructose_g: 0.166
+      excessFructose_g: 0.163
       lactose_g: 0
-      sorbitol_g: 0.008
-      mannitol_g: 0.04
-      total_g: 0.753
+      sorbitol_g: 0.029
+      mannitol_g: 0.207
+      total_g: 0.939
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

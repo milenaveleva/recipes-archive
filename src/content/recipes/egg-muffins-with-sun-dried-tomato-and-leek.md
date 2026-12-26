@@ -86,8 +86,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 967
+    energyKcal: 233
+    energyKj: 976
     protein_g: 12.7
     fat_g: 15.2
     satFat_g: 3.6
@@ -110,25 +110,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 60.1
-    nr: 72
-    lim: 11.9
+    nrf: 59.1
+    nr: 70.9
+    lim: 11.8
     penalties:
-      satFat: 7.8
+      satFat: 7.7
       freeSugar: 0
       sodium: 4.1
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 52
+        pct: 50
       - name: "sun-dried tomatoes in oil"
-        pct: 32
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,14 +147,14 @@ nutrition:
     vitB6: 18
     iron: 18
     phosphorus: 18
-    vitE: 16
     potassium: 16
+    vitE: 15
     manganese: 14
     folate: 13
     zinc: 13
     magnesium: 11
   processing:
-    minimallyProcessedPct: 67.7
+    minimallyProcessedPct: 65.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -188,6 +188,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

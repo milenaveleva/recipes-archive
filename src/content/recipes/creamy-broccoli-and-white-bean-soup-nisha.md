@@ -141,23 +141,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1272
-    protein_g: 20.7
+    energyKcal: 306
+    energyKj: 1281
+    protein_g: 20.5
     fat_g: 6.8
     satFat_g: 0.9
-    carbs_g: 49
+    carbs_g: 48.3
     fiber_g: 14.6
-    sugar_g: 10.8
-    sodium_mg: 958
-    availableCarb_g: 33.6
+    sugar_g: 10.4
+    sodium_mg: 961
+    availableCarb_g: 32.9
   glycemic:
     gi: 30
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 49
   nutriScore:
     grade: A
     points: -1
@@ -172,47 +172,47 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 120.6
-    nr: 136.5
+    nrf: 124.2
+    nr: 140
     lim: 15.8
     penalties:
       satFat: 1.5
       freeSugar: 0.6
-      sodium: 13.7
+      sodium: 13.6
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 30
+        pct: 29
       - name: "heads broccoli"
-        pct: 22
+        pct: 23
       - name: "hemp seeds"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 183
-    vitK: 173
-    manganese: 92
-    thiamin: 77
-    copper: 67
-    folate: 50
-    niacin: 46
-    magnesium: 42
+    vitC: 193
+    vitK: 190
+    manganese: 94
+    thiamin: 78
+    copper: 68
+    folate: 56
+    niacin: 47
+    magnesium: 43
+    phosphorus: 40
     vitB6: 38
-    phosphorus: 38
+    zinc: 35
     riboflavin: 34
-    zinc: 34
-    potassium: 29
-    pantothenicAcid: 28
-    iron: 26
-    selenium: 20
-    vitA: 14
-    calcium: 14
+    pantothenicAcid: 33
+    potassium: 30
+    iron: 27
+    selenium: 21
+    vitA: 15
+    calcium: 15
     vitE: 13
     choline: 13
   processing:
-    minimallyProcessedPct: 95.1
-    ultraProcessedPct: 4.9
+    minimallyProcessedPct: 94.8
+    ultraProcessedPct: 5.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -227,16 +227,16 @@ nutrition:
     ratios:
       oligos: 21.418
       fructose: 3.5
-      polyols: 4.023
+      polyols: 3.702
       lactose: 0.427
     perServing:
       fructan_g: 3.731
       gos_g: 0.763
       excessFructose_g: 0.525
       lactose_g: 0.427
-      sorbitol_g: 0.805
+      sorbitol_g: 0.74
       mannitol_g: 0
-      total_g: 6.25
+      total_g: 6.186
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

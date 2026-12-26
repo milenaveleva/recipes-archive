@@ -21,7 +21,7 @@ ingredients:
     item: strawberries
     note: hulled and halved
     grams: 910
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 65 g sugar
@@ -56,17 +56,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 68
-    energyKj: 284
+    energyKj: 285
     protein_g: 0.8
-    fat_g: 0.3
+    fat_g: 0.2
     satFat_g: 0
     carbs_g: 16.9
-    fiber_g: 2.3
-    sugar_g: 13.7
-    sodium_mg: 1
-    availableCarb_g: 14.6
+    fiber_g: 2.4
+    sugar_g: 14.4
+    sodium_mg: 0
+    availableCarb_g: 14.5
   glycemic:
-    gi: 54
+    gi: 55
     gl: 8
     giBand: low
     glBand: low
@@ -85,23 +85,23 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 110.1
-    nr: 134.2
-    lim: 24.1
+    nrf: 111.5
+    nr: 135.3
+    lim: 23.9
     penalties:
-      satFat: 0.1
-      freeSugar: 23.9
-      sodium: 0.1
+      satFat: 0
+      freeSugar: 23.8
+      sodium: 0
     coverage: 1
     energySources:
       - name: "strawberries"
-        pct: 54
+        pct: 52
       - name: "sugar"
-        pct: 46
+        pct: 48
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 74
+    vitC: 96
     manganese: 19
   processing:
     minimallyProcessedPct: 100
@@ -110,24 +110,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.415
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.761
     estimatedShare: 0
     ratios:
       oligos: 0.001
-      fructose: 3.415
+      fructose: 0.761
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.512
+      excessFructose_g: 0.114
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.512
+      total_g: 0.114
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

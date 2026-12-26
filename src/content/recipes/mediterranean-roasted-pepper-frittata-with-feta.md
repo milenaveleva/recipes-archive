@@ -112,9 +112,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1593
-    protein_g: 21.4
+    energyKcal: 375
+    energyKj: 1571
+    protein_g: 20.9
     fat_g: 28.6
     satFat_g: 10.7
     carbs_g: 10
@@ -143,13 +143,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.4
-    nr: 87.6
-    lim: 26.2
+    nrf: 61.6
+    nr: 88.2
+    lim: 26.6
     penalties:
-      satFat: 14.1
+      satFat: 14.3
       freeSugar: 0
-      sodium: 12.1
+      sodium: 12.3
     coverage: 1
     energySources:
       - name: "eggs"
@@ -166,12 +166,12 @@ nutrition:
     selenium: 57
     vitA: 40
     vitB12: 40
-    vitE: 36
+    vitE: 35
     vitB6: 34
     choline: 34
-    niacin: 32
     pantothenicAcid: 32
     phosphorus: 32
+    niacin: 31
     calcium: 26
     zinc: 24
     folate: 20
@@ -181,8 +181,8 @@ nutrition:
     manganese: 13
     thiamin: 11
   processing:
-    minimallyProcessedPct: 48.6
-    ultraProcessedPct: 10
+    minimallyProcessedPct: 48.5
+    ultraProcessedPct: 10.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

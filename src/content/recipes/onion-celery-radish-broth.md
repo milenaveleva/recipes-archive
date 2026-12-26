@@ -58,15 +58,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 807
+    energyKcal: 180
+    energyKj: 754
     protein_g: 6.5
     fat_g: 0.9
     satFat_g: 0.3
     carbs_g: 43.6
     fiber_g: 12.3
     sugar_g: 20.5
-    sodium_mg: 249
+    sodium_mg: 263
     availableCarb_g: 29
   glycemic:
     gi: 26
@@ -82,44 +82,44 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 90.5
-    nr: 96.9
-    lim: 6.4
+    nrf: 101.5
+    nr: 108.7
+    lim: 7.1
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 5.6
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "onions"
-        pct: 66
+        pct: 70
       - name: "radishes"
-        pct: 19
+        pct: 18
       - name: "celery"
-        pct: 15
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitC: 53
     vitK: 52
-    vitC: 50
     vitB6: 38
-    copper: 34
-    folate: 33
-    manganese: 30
-    potassium: 29
+    folate: 38
+    copper: 36
+    manganese: 34
+    potassium: 32
     riboflavin: 23
-    magnesium: 17
-    thiamin: 16
+    pantothenicAcid: 23
+    magnesium: 18
+    thiamin: 17
     niacin: 16
-    pantothenicAcid: 15
-    calcium: 15
-    phosphorus: 13
+    calcium: 16
+    phosphorus: 15
     zinc: 13
     iron: 10
   processing:
@@ -137,22 +137,21 @@ nutrition:
     ratios:
       oligos: 54.349
       fructose: 0
-      polyols: 11.15
+      polyols: 10
       lactose: 0
     perServing:
       fructan_g: 10.223
       gos_g: 0.647
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.322
-      mannitol_g: 2.23
-      total_g: 13.422
+      sorbitol_g: 0.151
+      mannitol_g: 2
+      total_g: 13.021
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

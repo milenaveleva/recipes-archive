@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1481
+    energyKcal: 362
+    energyKj: 1513
     protein_g: 5.7
     fat_g: 0.7
     satFat_g: 0
@@ -93,21 +93,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.4
-    nr: 76.9
-    lim: 8.5
+    nrf: 67
+    nr: 75.3
+    lim: 8.3
     penalties:
       satFat: 0
-      freeSugar: 8.2
-      sodium: 0.3
+      freeSugar: 8.1
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 63
+        pct: 65
       - name: "dried mulberries"
         pct: 25
       - name: "fresh blackberries"
-        pct: 10
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -115,7 +115,7 @@ nutrition:
     copper: 48
     manganese: 35
     iron: 27
-    magnesium: 23
+    magnesium: 24
     vitE: 19
     potassium: 19
     pantothenicAcid: 18
@@ -133,21 +133,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.898
-    estimatedShare: 0.092
+    load: 19.006
+    estimatedShare: 0.958
     ratios:
       oligos: 0.747
-      fructose: 1.928
-      polyols: 21.97
+      fructose: 1.929
+      polyols: 17.077
       lactose: 0
     perServing:
       fructan_g: 0.109
       gos_g: 0.041
       excessFructose_g: 0.289
       lactose_g: 0
-      sorbitol_g: 4.394
+      sorbitol_g: 3.415
       mannitol_g: 0
-      total_g: 4.833
+      total_g: 3.854
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

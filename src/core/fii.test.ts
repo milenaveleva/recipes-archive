@@ -154,9 +154,9 @@ describe('fixed-denominator sum (each term adds exactly its own push)', () => {
     const r = scoreComposition([teaItem, honey])!;
     const pp = r.contributions.find((c) => c.key === 'polyphenols')!;
     // Flavan-3-ols over the whole dish's energy, not diluted by the tea's ~0 kcal share.
-    const kcal = (f: FiiItem) => ((f.nutrients.energy_kcal ?? 0) * f.grams) / 100;
+    const kcal = (f: FiiItem) => ((f.nutrients?.energyKcal ?? 0) * f.grams) / 100;
     const energy = Math.max(kcal(teaItem) + kcal(honey), (PARAMS.minKcalPer100g / 100) * 270);
-    const fl = ((teaItem.nutrients.flavan3ols_mg ?? 0) * 250) / 100;
+    const fl = ((teaItem.nutrients?.flavan3ols_mg ?? 0) * 250) / 100;
     expect(fl).toBeGreaterThan(0);
     const unit = (250 * 100) / 2000; // flavonoid reference, mg per 100 kcal
     expect(pp.z).toBeGreaterThanOrEqual(Math.min(PARAMS.protectiveCap, (0.99 * 0.25 * ((fl * 100) / energy)) / unit));
@@ -223,8 +223,8 @@ describe('pooled dish composition', () => {
   });
 
   it('grades sugar by dose: a spoon of honey in a fruit bowl moves it less than a cup', () => {
-    const spoon = scoreComposition([item('Strawberries, raw', 300), item('Honey', 7)])!.tag;
-    const cup = scoreComposition([item('Strawberries, raw', 300), item('Honey', 340)])!.tag;
+    const spoon = scoreComposition([item('Strawberry, raw', 300), item('Honey', 7)])!.tag;
+    const cup = scoreComposition([item('Strawberry, raw', 300), item('Honey', 340)])!.tag;
     expect(spoon).toBeLessThan(cup);
   });
 
@@ -273,7 +273,7 @@ describe('evidence-based orderings (face validity, the report’s golden pairs)'
   // Each pair is ordered by human trial evidence; the score must agree (more anti first).
   const pairs: [string, string, string][] = [
     ['Fish, salmon, Atlantic, farmed, raw', 'Butter, plain, no added salt', 'oily fish < butter (EPA + DHA; saturated fat)'],
-    ['Oil, olive, salad or cooking', 'Butter, plain, no added salt', 'olive oil < butter'],
+    ['Oil, olive', 'Butter, plain, no added salt', 'olive oil < butter'],
     ['Blueberries, raw', 'Bananas, raw', 'berries < banana (anthocyanins)'],
     ['Bananas, raw', 'Honey', 'whole fruit < honey (free sugar)'],
     ['Dates, medjool', 'Sugars, granulated', 'dates (intact sugar) < table sugar'],
@@ -294,16 +294,16 @@ describe('evidence-based orderings (face validity, the report’s golden pairs)'
   });
 
   it('reads extra virgin olive oil more anti than the generic, mostly refined olive oil: its phenolics', () => {
-    const tyr = (id: number) => nutrientsFor(FOODS.find((f) => f.fdcId === id)!, POLY).tyrosols_mg ?? 0;
-    const score = (id: number) => scoreComposition([{ grams: 100, nutrients: nutrientsFor(FOODS.find((f) => f.fdcId === id)!, POLY), fdcId: id }])!.composition;
+    const tyr = (id: number) => nutrientsFor(FOODS.find((f) => f.fdcId === id)!, POLY)?.tyrosols_mg ?? 0;
+    const score = (id: number) => scoreComposition([{ grams: 100, nutrients: nutrientsFor(FOODS.find((f) => f.fdcId === id)!, POLY), fdcId: id }])!.composition!;
     expect(tyr(92008112)).toBeGreaterThan(20); // extra virgin: hydroxytyrosol + tyrosol, mg/100 g
-    expect(tyr(171413)).toBeLessThan(5); // refined oil blended with some virgin oil
-    expect(score(92008112)).toBeLessThan(score(171413) - 0.2);
+    expect(tyr(84006177)).toBeLessThan(5); // generic olive oil (folds USDA 171413): refined oil blended with some virgin oil
+    expect(score(92008112)).toBeLessThan(score(84006177) - 0.2);
   });
 
   it('credits whole soy foods through their isoflavones, not a matrix term', () => {
     const tofu = FOODS.find((f) => f.fdcId === 172475)!;
-    expect(nutrientsFor(tofu, POLY).isoflavones_mg).toBeGreaterThan(10);
+    expect(nutrientsFor(tofu, POLY)?.isoflavones_mg).toBeGreaterThan(10);
     expect(foodClassOf(172475)?.matrix).toBeUndefined();
   });
 

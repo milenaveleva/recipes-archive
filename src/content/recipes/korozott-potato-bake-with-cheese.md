@@ -136,19 +136,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 632
-    energyKj: 2644
-    protein_g: 30.4
-    fat_g: 34.9
+    energyKcal: 604
+    energyKj: 2528
+    protein_g: 29
+    fat_g: 34.8
     satFat_g: 18.1
-    carbs_g: 51.4
-    fiber_g: 7.4
-    sugar_g: 5.7
+    carbs_g: 47.1
+    fiber_g: 7
+    sugar_g: 5.5
     sodium_mg: 928
-    availableCarb_g: 44
+    availableCarb_g: 40.2
   glycemic:
     gi: 67
-    gl: 29
+    gl: 27
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -167,27 +167,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.9
-    nr: 44.6
-    lim: 20.7
+    nrf: 24.3
+    nr: 46
+    lim: 21.7
     penalties:
-      satFat: 14.3
+      satFat: 15
       freeSugar: 0
-      sodium: 6.4
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 30
+        pct: 28
       - name: "Trappist cheese"
-        pct: 23
+        pct: 24
       - name: "quark"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 53
-    niacin: 51
     vitC: 50
+    niacin: 50
     copper: 43
     calcium: 41
     phosphorus: 40
@@ -206,8 +206,8 @@ nutrition:
     vitE: 17
     folate: 16
   processing:
-    minimallyProcessedPct: 58.9
-    ultraProcessedPct: 27.7
+    minimallyProcessedPct: 57.7
+    ultraProcessedPct: 28.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

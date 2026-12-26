@@ -112,8 +112,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1470
+    energyKcal: 374
+    energyKj: 1565
     protein_g: 2.6
     fat_g: 16.2
     satFat_g: 10.3
@@ -136,38 +136,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -17.6
-    nr: 22.5
-    lim: 40.1
+    nrf: -17.1
+    nr: 20.6
+    lim: 37.7
     penalties:
-      satFat: 14.7
-      freeSugar: 25.3
+      satFat: 13.8
+      freeSugar: 23.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 44
+        pct: 45
       - name: "reduced-fat coconut milk"
-        pct: 28
+        pct: 29
       - name: "fresh apricots"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 23
     manganese: 23
-    vitE: 15
     iron: 14
+    vitE: 13
     vitC: 10
   processing:
-    minimallyProcessedPct: 71.6
-    ultraProcessedPct: 28.4
+    minimallyProcessedPct: 71.4
+    ultraProcessedPct: 28.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,7 +199,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

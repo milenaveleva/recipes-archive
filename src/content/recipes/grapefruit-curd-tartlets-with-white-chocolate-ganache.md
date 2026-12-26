@@ -194,16 +194,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 602
-    energyKj: 2519
+    energyKcal: 601
+    energyKj: 2514
     protein_g: 12.5
     fat_g: 37.4
     satFat_g: 10.3
-    carbs_g: 56.1
-    fiber_g: 4.2
-    sugar_g: 34.3
+    carbs_g: 55.7
+    fiber_g: 4.1
+    sugar_g: 33.8
     sodium_mg: 75
-    availableCarb_g: 52
+    availableCarb_g: 51.5
   glycemic:
     gi: 58
     gl: 30
@@ -224,21 +224,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.6
+    nrf: 4.8
     nr: 24.9
-    lim: 20.3
+    lim: 20.2
     penalties:
       satFat: 8.5
-      freeSugar: 11.2
+      freeSugar: 11.1
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
       - name: "white chocolate"
-        pct: 22
+        pct: 23
       - name: "whole-wheat flour"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -261,8 +261,8 @@ nutrition:
     vitA: 10
     vitC: 10
   processing:
-    minimallyProcessedPct: 76.7
-    ultraProcessedPct: 23.3
+    minimallyProcessedPct: 76.2
+    ultraProcessedPct: 23.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -273,11 +273,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.149
+    load: 7.148
     estimatedShare: 0
     ratios:
-      oligos: 1.724
-      fructose: 7.149
+      oligos: 1.725
+      fructose: 7.148
       polyols: 0
       lactose: 0.006
     perServing:

@@ -188,26 +188,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1510
-    energyKj: 6317
-    protein_g: 72
-    fat_g: 92.1
-    satFat_g: 18.9
-    carbs_g: 107
-    fiber_g: 16.8
-    sugar_g: 24.5
+    energyKcal: 1436
+    energyKj: 6010
+    protein_g: 69.1
+    fat_g: 85.8
+    satFat_g: 17.5
+    carbs_g: 106.6
+    fiber_g: 19.3
+    sugar_g: 24.4
     sodium_mg: 1555
-    availableCarb_g: 90
+    availableCarb_g: 87.1
   glycemic:
     gi: 45
-    gl: 40
+    gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -217,27 +217,27 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 27.9
-    nr: 41
-    lim: 13.1
+    nrf: 30.1
+    nr: 43.4
+    lim: 13.3
     penalties:
-      satFat: 6.3
-      freeSugar: 2.4
-      sodium: 4.5
+      satFat: 6.1
+      freeSugar: 2.5
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 31
+        pct: 27
       - name: "black rice"
         pct: 19
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 275
+    niacin: 272
     vitB12: 263
     manganese: 192
     vitK: 180
@@ -260,7 +260,7 @@ nutrition:
     vitA: 34
     calcium: 27
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 93.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -269,21 +269,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.412
-    estimatedShare: 0.897
+    load: 23.268
+    estimatedShare: 0.896
     ratios:
-      oligos: 23.412
+      oligos: 23.268
       fructose: 12.671
-      polyols: 1.013
+      polyols: 1.045
       lactose: 0.019
     perServing:
-      fructan_g: 4.638
+      fructan_g: 4.61
       gos_g: 0.135
       excessFructose_g: 1.901
       lactose_g: 0.019
       sorbitol_g: 0
-      mannitol_g: 0.202
-      total_g: 6.895
+      mannitol_g: 0.209
+      total_g: 6.873
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

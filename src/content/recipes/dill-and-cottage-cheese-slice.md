@@ -76,14 +76,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 648
-    energyKj: 2711
-    protein_g: 30.5
+    energyKcal: 631
+    energyKj: 2639
+    protein_g: 29.7
     fat_g: 35.9
     satFat_g: 12
     carbs_g: 50.7
     fiber_g: 7.1
-    sugar_g: 4.7
+    sugar_g: 4.5
     sodium_mg: 302
     availableCarb_g: 43.5
   glycemic:
@@ -106,26 +106,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.6
-    nr: 34.9
-    lim: 11.3
+    nrf: 24
+    nr: 35.5
+    lim: 11.6
     penalties:
-      satFat: 9.3
+      satFat: 9.5
       freeSugar: 0
-      sodium: 2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 35
       - name: "quark"
-        pct: 29
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 105
-    niacin: 52
+    niacin: 51
     phosphorus: 44
     selenium: 42
     copper: 39
@@ -143,8 +143,8 @@ nutrition:
     potassium: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 96.7
+    ultraProcessedPct: 3.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,7 +174,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

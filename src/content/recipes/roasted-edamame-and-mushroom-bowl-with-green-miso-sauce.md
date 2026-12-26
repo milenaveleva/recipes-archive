@@ -63,7 +63,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 454 g mushrooms, sliced
@@ -247,18 +247,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1728
-    protein_g: 18.4
+    energyKcal: 410
+    energyKj: 1715
+    protein_g: 17.9
     fat_g: 22.5
     satFat_g: 2.4
-    carbs_g: 40.1
-    fiber_g: 8.9
-    sugar_g: 14.6
+    carbs_g: 39.5
+    fiber_g: 9.6
+    sugar_g: 16.2
     sodium_mg: 577
-    availableCarb_g: 31.2
+    availableCarb_g: 28.3
   glycemic:
-    gi: 43
+    gi: 44
     gl: 12
     giBand: low
     glBand: medium
@@ -278,12 +278,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 49.2
-    lim: 12.3
+    nrf: 37.7
+    nr: 50.1
+    lim: 12.4
     penalties:
-      satFat: 2.8
-      freeSugar: 3.3
+      satFat: 2.9
+      freeSugar: 3.4
       sodium: 6.1
     coverage: 1
     energySources:
@@ -303,7 +303,7 @@ nutrition:
     riboflavin: 55
     folate: 53
     pantothenicAcid: 37
-    vitC: 34
+    vitC: 33
     magnesium: 30
     vitB6: 28
     phosphorus: 28
@@ -311,11 +311,11 @@ nutrition:
     thiamin: 26
     zinc: 25
     potassium: 23
-    iron: 21
+    iron: 22
     choline: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 95.2
+    minimallyProcessedPct: 95.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -324,21 +324,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.859
-    estimatedShare: 0.064
+    load: 7.485
+    estimatedShare: 0.016
     ratios:
       oligos: 6.436
       fructose: 3.976
-      polyols: 8.859
+      polyols: 7.485
       lactose: 0
     perServing:
       fructan_g: 1.215
       gos_g: 0.331
       excessFructose_g: 0.596
       lactose_g: 0
-      sorbitol_g: 0.13
-      mannitol_g: 1.772
-      total_g: 4.045
+      sorbitol_g: 0.129
+      mannitol_g: 1.497
+      total_g: 3.769
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

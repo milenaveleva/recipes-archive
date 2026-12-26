@@ -108,8 +108,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1945
+    energyKcal: 453
+    energyKj: 1894
     protein_g: 17.6
     fat_g: 13.1
     satFat_g: 3
@@ -138,17 +138,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.5
-    nr: 41.9
-    lim: 6.4
+    nrf: 36
+    nr: 42.6
+    lim: 6.6
     penalties:
       satFat: 3.3
-      freeSugar: 2.2
+      freeSugar: 2.3
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
+        pct: 48
       - name: "eggs"
         pct: 15
       - name: "extra virgin olive oil"
@@ -170,13 +170,13 @@ nutrition:
     pantothenicAcid: 23
     vitB6: 23
     iron: 21
-    vitE: 19
+    vitE: 17
     vitB12: 16
     folate: 13
     vitK: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 92.7
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -190,16 +190,16 @@ nutrition:
     ratios:
       oligos: 3.699
       fructose: 2.903
-      polyols: 0
+      polyols: 0.021
       lactose: 0
     perServing:
       fructan_g: 0.808
       gos_g: 0.245
       excessFructose_g: 0.435
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 1.489
+      total_g: 1.493
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

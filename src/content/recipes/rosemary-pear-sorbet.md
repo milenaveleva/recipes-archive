@@ -55,7 +55,7 @@ ingredients:
     item: grated lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
   - raw: 100 ml water
@@ -71,26 +71,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 725
+    energyKcal: 155
+    energyKj: 647
     protein_g: 0.7
     fat_g: 0.3
     satFat_g: 0
-    carbs_g: 46.6
-    fiber_g: 5.3
-    sugar_g: 37
+    carbs_g: 41.5
+    fiber_g: 4.3
+    sugar_g: 33.8
     sodium_mg: 3
-    availableCarb_g: 38
+    availableCarb_g: 33.2
   glycemic:
-    gi: 46
-    gl: 17
+    gi: 49
+    gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -101,23 +101,24 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 0.3
-    nr: 24.4
-    lim: 24.1
+    nrf: -1.9
+    nr: 25.2
+    lim: 27
     penalties:
-      satFat: 0.1
-      freeSugar: 23.9
+      satFat: 0.2
+      freeSugar: 26.8
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "pears"
-        pct: 55
       - name: "honey"
-        pct: 44
+        pct: 53
+      - name: "pears"
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 15
+    vitC: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -128,21 +129,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 70.318
+    load: 69.799
     estimatedShare: 0
     ratios:
-      oligos: 0.014
-      fructose: 51.151
-      polyols: 19.167
+      oligos: 0.015
+      fructose: 51.153
+      polyols: 18.646
       lactose: 0
     perServing:
       fructan_g: 0.003
       gos_g: 0
       excessFructose_g: 7.673
       lactose_g: 0
-      sorbitol_g: 3.833
+      sorbitol_g: 3.729
       mannitol_g: 0
-      total_g: 11.509
+      total_g: 11.405
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -153,6 +154,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -51,6 +51,7 @@ import NUTRI_FOODS from '../data/nutriscore-foods.json';
 import { dishNutriScore, isDoughFood, type NutriFoodTable } from './nutriscoreDish';
 
 const NUTRI = NUTRI_FOODS as unknown as NutriFoodTable;
+import { fryingOilShares, isFryingBath, weighsWholeBath } from './fryingOil';
 
 export { isPlainWater, isWaterLike };
 
@@ -89,7 +90,8 @@ export type IssueCode =
   | 'LIQUID_FATE'
   | 'KEPT_WATER_SHARE'
   | 'NUTRI_CATEGORY'
-  | 'GI_UNREVIEWED';
+  | 'GI_UNREVIEWED'
+  | 'FRYING_OIL';
 
 export interface Issue {
   code: IssueCode;
@@ -122,6 +124,9 @@ export interface ValidatableIngredient {
   prep?: string | null;
   /** The line's cooking liquid is eaten (`kept`) or poured off (`drained`). */
   liquid?: string | null;
+  milliliters?: number | null;
+  /** The eaten share of a mostly discarded ingredient (a frying bath, a marinade). */
+  eatenFraction?: number | null;
 }
 
 /** The subset of a stored recipe the validator reads. */
@@ -614,6 +619,21 @@ export function validateRecipe(
   const house = checkHouseRules(recipe, foodById);
   for (const { severity, ...issue } of house) push(severity, issue);
   const notDry = new Set(house.filter((i) => i.code === 'NOT_DRY_STAPLE').map((i) => i.ingredientIndex));
+
+  // A frying bath's eaten share follows from the food fried in it (fryingOil.ts); a bath over
+  // 30 g that is counted whole, or whose share is off the derived one, is reported.
+  const fryShares = fryingOilShares(ings, (id) => foodById.get(id));
+  ings.forEach((ing, idx) => {
+    const food = ing.fdcId != null ? foodById.get(ing.fdcId) : undefined;
+    if (ing.excludeFromNutrition || !isFryingBath(ing, food) || !((ing.grams ?? 0) > 30)) return;
+    const stored = ing.eatenFraction ?? 1;
+    const derived = fryShares[idx];
+    if (derived != null && Math.abs(derived - stored) > 0.05) {
+      push('warn', { code: 'FRYING_OIL', ingredientIndex: idx, message: `${label(ing)}: eaten share ${stored} of the bath, the fried food absorbs ${derived} (Bognár uptake; scripts/derive-frying-oil.mjs)` });
+    } else if (derived == null && ing.eatenFraction == null && weighsWholeBath(ing)) {
+      push('warn', { code: 'FRYING_OIL', ingredientIndex: idx, message: `${label(ing)}: a ${ing.grams} g frying bath counted whole, with no fried food to derive its eaten share from` });
+    }
+  });
 
   ings.forEach((ing, idx) => {
     const item = ing.item || ing.raw;

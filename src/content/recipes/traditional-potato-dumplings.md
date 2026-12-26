@@ -59,19 +59,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1473
-    protein_g: 11.8
+    energyKcal: 322
+    energyKj: 1346
+    protein_g: 11.6
     fat_g: 7.3
     satFat_g: 1.4
-    carbs_g: 60.3
-    fiber_g: 7.9
-    sugar_g: 1.6
+    carbs_g: 56.2
+    fiber_g: 7.7
+    sugar_g: 1.5
     sodium_mg: 34
-    availableCarb_g: 52.4
+    availableCarb_g: 48.5
   glycemic:
     gi: 74
-    gl: 39
+    gl: 36
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -83,27 +83,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 43.6
-    lim: 2.4
+    nrf: 44.7
+    nr: 47.3
+    lim: 2.6
     penalties:
-      satFat: 1.9
+      satFat: 2.1
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 44
       - name: "floury potatoes"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -154,10 +154,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

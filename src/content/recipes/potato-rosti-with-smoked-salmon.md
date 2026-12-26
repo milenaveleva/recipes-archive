@@ -83,14 +83,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1212
-    energyKj: 5071
+    energyKcal: 1200
+    energyKj: 5019
     protein_g: 41.3
     fat_g: 66.7
     satFat_g: 9.7
     carbs_g: 115.6
     fiber_g: 14.3
-    sugar_g: 10
+    sugar_g: 9.6
     sodium_mg: 1948
     availableCarb_g: 101.3
   glycemic:
@@ -114,19 +114,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.2
-    nr: 44.5
-    lim: 11.3
+    nrf: 31.6
+    nr: 43.1
+    lim: 11.4
     penalties:
       satFat: 4
       freeSugar: 0.3
-      sodium: 7
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 45
       - name: "potatoes"
-        pct: 38
+        pct: 37
       - name: "smoked salmon"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,9 +134,9 @@ nutrition:
   micronutrients:
     vitC: 138
     vitB6: 106
-    vitE: 103
     copper: 85
     niacin: 82
+    vitE: 80
     potassium: 69
     manganese: 55
     magnesium: 44
@@ -152,7 +152,7 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 85.3
-    ultraProcessedPct: 2.6
+    ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -182,12 +182,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

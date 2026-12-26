@@ -55,7 +55,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp lemon zest
@@ -64,7 +64,7 @@ ingredients:
     item: lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -80,16 +80,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 946
+    energyKcal: 230
+    energyKj: 961
     protein_g: 4.2
     fat_g: 4.8
-    satFat_g: 1.1
-    carbs_g: 42.7
+    satFat_g: 1.2
+    carbs_g: 42.6
     fiber_g: 0.5
     sugar_g: 33
     sodium_mg: 52
-    availableCarb_g: 42.2
+    availableCarb_g: 42.1
   glycemic:
     gi: 68
     gl: 28
@@ -110,19 +110,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -15.6
-    nr: 15.5
-    lim: 31.1
+    nrf: -15.4
+    nr: 15.3
+    lim: 30.7
     penalties:
-      satFat: 2.5
-      freeSugar: 27.6
+      satFat: 2.6
+      freeSugar: 27.2
       sodium: 1
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 53
+        pct: 54
       - name: "eggs"
-        pct: 16
+        pct: 15
       - name: "brown rice flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -133,7 +133,7 @@ nutrition:
     choline: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 91
+    minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -142,26 +142,27 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.145
+    load: 0.143
     estimatedShare: 0
     ratios:
-      oligos: 0.145
-      fructose: 0.081
+      oligos: 0.143
+      fructose: 0.076
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.021
       gos_g: 0.02
-      excessFructose_g: 0.012
+      excessFructose_g: 0.011
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.053
+      total_g: 0.052
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

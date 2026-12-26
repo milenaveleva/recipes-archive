@@ -59,8 +59,8 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: olive oil
-    grams: 18.3
-    fdcId: 171413
+    grams: 20.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 100 g salad leaves
@@ -96,18 +96,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 629
-    energyKj: 2632
-    protein_g: 36.6
-    fat_g: 41.1
-    satFat_g: 8
-    carbs_g: 30.3
-    fiber_g: 9
+    energyKcal: 589
+    energyKj: 2464
+    protein_g: 35
+    fat_g: 38.1
+    satFat_g: 7.4
+    carbs_g: 31.6
+    fiber_g: 10.3
     sugar_g: 8.2
     sodium_mg: 188
-    availableCarb_g: 21.3
+    availableCarb_g: 21.4
   glycemic:
-    gi: 69
+    gi: 68
     gl: 14
     giBand: medium
     glBand: medium
@@ -120,41 +120,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 51.4
-    nr: 59.1
+    nrf: 56.1
+    nr: 63.8
     lim: 7.7
     penalties:
-      satFat: 6.4
+      satFat: 6.3
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 50
+        pct: 44
       - name: "avocado"
-        pct: 19
+        pct: 21
       - name: "olive oil"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 172
-    niacin: 137
+    niacin: 136
     vitB6: 80
     vitA: 76
     pantothenicAcid: 74
     selenium: 68
     vitD: 66
-    vitE: 53
+    vitE: 56
     copper: 52
     vitC: 47
-    vitK: 45
+    vitK: 46
     thiamin: 43
     phosphorus: 41
     folate: 39
@@ -175,21 +175,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.943
+    load: 2.946
     estimatedShare: 0.026
     ratios:
-      oligos: 2.943
+      oligos: 2.946
       fructose: 0.922
-      polyols: 0.3
+      polyols: 1.555
       lactose: 0
     perServing:
-      fructan_g: 0.557
+      fructan_g: 0.558
       gos_g: 0.031
       excessFructose_g: 0.138
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.06
-      total_g: 0.787
+      sorbitol_g: 0.032
+      mannitol_g: 0.311
+      total_g: 1.071
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

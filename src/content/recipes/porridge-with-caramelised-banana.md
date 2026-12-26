@@ -93,8 +93,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1404
+    energyKcal: 341
+    energyKj: 1427
     protein_g: 8.4
     fat_g: 7.5
     satFat_g: 1.2
@@ -123,20 +123,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.2
-    nr: 28.7
-    lim: 7.5
+    nrf: 20.8
+    nr: 28.2
+    lim: 7.4
     penalties:
       satFat: 1.8
-      freeSugar: 5.2
+      freeSugar: 5.1
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "fine rolled oats"
         pct: 56
-      - name: "oat milk"
-        pct: 14
       - name: "banana"
+        pct: 14
+      - name: "oat milk"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -145,15 +145,15 @@ nutrition:
     copper: 49
     magnesium: 21
     niacin: 17
+    pantothenicAcid: 17
     phosphorus: 17
     selenium: 17
     vitB6: 16
     thiamin: 15
-    pantothenicAcid: 15
     zinc: 14
     iron: 13
   processing:
-    minimallyProcessedPct: 86.5
+    minimallyProcessedPct: 86.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -162,21 +162,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.668
+    load: 3.703
     estimatedShare: 0
     ratios:
       oligos: 2.648
       fructose: 3.668
-      polyols: 0
+      polyols: 0.036
       lactose: 0
     perServing:
       fructan_g: 0.486
-      gos_g: 0.223
+      gos_g: 0.224
       excessFructose_g: 0.55
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.007
       mannitol_g: 0
-      total_g: 1.26
+      total_g: 1.267
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -34,7 +34,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp paprika
@@ -158,19 +158,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 580
-    energyKj: 2428
-    protein_g: 21.4
+    energyKcal: 566
+    energyKj: 2369
+    protein_g: 21.3
     fat_g: 27.4
     satFat_g: 6.2
-    carbs_g: 67.5
+    carbs_g: 66.6
     fiber_g: 15.9
-    sugar_g: 7.2
+    sugar_g: 7
     sodium_mg: 472
-    availableCarb_g: 51.6
+    availableCarb_g: 50.7
   glycemic:
     gi: 43
-    gl: 21
+    gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -189,21 +189,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31
-    nr: 40.7
-    lim: 9.8
+    nrf: 31.7
+    nr: 41.7
+    lim: 10
     penalties:
-      satFat: 5.3
+      satFat: 5.5
       freeSugar: 0.9
-      sodium: 3.5
+      sodium: 3.6
     coverage: 1
     energySources:
-      - name: "whole-wheat tortillas"
-        pct: 37
       - name: "tahini"
-        pct: 35
+        pct: 37
+      - name: "whole-wheat tortillas"
+        pct: 36
       - name: "chickpeas"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -212,9 +212,9 @@ nutrition:
     thiamin: 96
     manganese: 95
     folate: 65
+    selenium: 62
     niacin: 61
     phosphorus: 48
-    selenium: 48
     riboflavin: 37
     zinc: 36
     calcium: 32
@@ -227,8 +227,8 @@ nutrition:
     potassium: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 62.6
-    ultraProcessedPct: 37.4
+    minimallyProcessedPct: 64
+    ultraProcessedPct: 36
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

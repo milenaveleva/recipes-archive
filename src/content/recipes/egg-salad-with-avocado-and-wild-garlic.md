@@ -103,23 +103,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 185
-    energyKj: 773
+    energyKcal: 182
+    energyKj: 762
     protein_g: 8.1
     fat_g: 9.3
     satFat_g: 2.5
-    carbs_g: 17.5
-    fiber_g: 2.4
+    carbs_g: 17.9
+    fiber_g: 2.8
     sugar_g: 0.6
     sodium_mg: 215
-    availableCarb_g: 15
+    availableCarb_g: 15.1
   glycemic:
     gi: 71
     gl: 10
     giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 3
@@ -133,11 +133,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.1
-    nr: 39.1
-    lim: 12
+    nrf: 28.1
+    nr: 40.3
+    lim: 12.2
     penalties:
-      satFat: 6.9
+      satFat: 7
       freeSugar: 0.1
       sodium: 5.1
     coverage: 1
@@ -147,7 +147,7 @@ nutrition:
       - name: "eggs"
         pct: 29
       - name: "ripe avocado"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -164,8 +164,8 @@ nutrition:
     phosphorus: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 54.8
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 55.3
+    ultraProcessedPct: 3.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -197,7 +197,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

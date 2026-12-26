@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 198
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 35 g sunflower seeds
@@ -114,19 +114,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 212
-    energyKj: 888
-    protein_g: 6.8
-    fat_g: 10.4
+    energyKcal: 210
+    energyKj: 880
+    protein_g: 6.6
+    fat_g: 10.2
     satFat_g: 1.2
-    carbs_g: 25.7
-    fiber_g: 3.9
-    sugar_g: 8.5
+    carbs_g: 24.7
+    fiber_g: 3.8
+    sugar_g: 8.4
     sodium_mg: 3
-    availableCarb_g: 21.7
+    availableCarb_g: 20.9
   glycemic:
     gi: 54
-    gl: 12
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -144,34 +144,35 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.3
-    nr: 44.2
-    lim: 9.8
+    nrf: 33.3
+    nr: 43.2
+    lim: 9.9
     penalties:
       satFat: 2.8
-      freeSugar: 6.9
+      freeSugar: 7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 36
+        pct: 33
       - name: "sunflower seed butter"
-        pct: 19
+        pct: 20
       - name: "maple syrup"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 43
-    copper: 32
-    magnesium: 25
+    manganese: 66
+    copper: 39
+    magnesium: 24
     vitE: 21
-    selenium: 17
+    selenium: 19
+    zinc: 16
+    niacin: 15
+    phosphorus: 15
     riboflavin: 14
-    niacin: 13
-    iron: 11
-    zinc: 11
-    phosphorus: 10
+    thiamin: 13
+    iron: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -182,21 +183,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.151
-    estimatedShare: 0.436
+    load: 1.18
+    estimatedShare: 0.426
     ratios:
-      oligos: 1.151
+      oligos: 1.18
       fructose: 0.02
       polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.206
-      gos_g: 0.14
+      fructan_g: 0.216
+      gos_g: 0.138
       excessFructose_g: 0.003
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.35
+      total_g: 0.358
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -211,8 +212,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

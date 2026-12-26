@@ -72,7 +72,7 @@ ingredients:
     unit: g
     item: button mushrooms
     grams: 100
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: boiled
   - raw: 125 g baby spinach
@@ -113,19 +113,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1671
-    protein_g: 15
-    fat_g: 9.7
+    energyKcal: 391
+    energyKj: 1638
+    protein_g: 14.5
+    fat_g: 9.6
     satFat_g: 1.4
-    carbs_g: 70.1
-    fiber_g: 11
-    sugar_g: 7.6
+    carbs_g: 67.1
+    fiber_g: 10.5
+    sugar_g: 7.5
     sodium_mg: 79
-    availableCarb_g: 59.1
+    availableCarb_g: 56.2
   glycemic:
-    gi: 47
-    gl: 27
+    gi: 46
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -144,9 +144,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.9
+    nrf: 53.8
     nr: 56.6
-    lim: 2.7
+    lim: 2.8
     penalties:
       satFat: 1.8
       freeSugar: 0.1
@@ -154,7 +154,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 71
+        pct: 70
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,24 +162,24 @@ nutrition:
   micronutrients:
     vitK: 138
     manganese: 129
-    selenium: 123
-    copper: 69
-    niacin: 57
+    selenium: 118
+    copper: 67
+    niacin: 56
     magnesium: 34
     vitC: 32
-    riboflavin: 30
     vitB6: 30
     thiamin: 29
+    riboflavin: 29
     zinc: 28
     folate: 27
     phosphorus: 26
-    vitE: 24
     pantothenicAcid: 23
+    vitE: 21
     iron: 21
     vitA: 20
     potassium: 20
   processing:
-    minimallyProcessedPct: 97
+    minimallyProcessedPct: 97.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -188,25 +188,26 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.562
+    load: 5.559
     estimatedShare: 0.14
     ratios:
-      oligos: 5.562
+      oligos: 5.559
       fructose: 2.583
-      polyols: 1.625
+      polyols: 1.649
       lactose: 0
     perServing:
       fructan_g: 1.106
       gos_g: 0.062
       excessFructose_g: 0.388
       lactose_g: 0
-      sorbitol_g: 0.018
-      mannitol_g: 0.325
-      total_g: 1.898
+      sorbitol_g: 0.021
+      mannitol_g: 0.33
+      total_g: 1.906
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -214,6 +215,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

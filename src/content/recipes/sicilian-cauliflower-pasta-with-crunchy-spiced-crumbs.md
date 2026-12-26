@@ -122,19 +122,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 598
-    energyKj: 2501
-    protein_g: 21.7
+    energyKcal: 593
+    energyKj: 2480
+    protein_g: 21.5
     fat_g: 24.8
     satFat_g: 4.6
-    carbs_g: 80
+    carbs_g: 77.5
     fiber_g: 11.8
-    sugar_g: 10.9
+    sugar_g: 10.7
     sodium_mg: 231
-    availableCarb_g: 66.4
+    availableCarb_g: 63.9
   glycemic:
     gi: 49
-    gl: 33
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -146,16 +146,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 46.3
-    lim: 5.7
+    nrf: 40
+    nr: 45.8
+    lim: 5.8
     penalties:
       satFat: 3.9
       freeSugar: 0.2
@@ -163,11 +163,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 20
       - name: "pine nuts"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -181,9 +181,9 @@ nutrition:
     zinc: 36
     magnesium: 35
     pantothenicAcid: 32
-    vitE: 31
     thiamin: 31
     vitB6: 29
+    vitE: 26
     folate: 26
     riboflavin: 23
     iron: 22
@@ -191,8 +191,8 @@ nutrition:
     potassium: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 85.3
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 85.8
+    ultraProcessedPct: 6.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -205,18 +205,18 @@ nutrition:
     load: 17.606
     estimatedShare: 0.001
     ratios:
-      oligos: 4.324
+      oligos: 4.333
       fructose: 3.263
       polyols: 17.606
       lactose: 0.014
     perServing:
-      fructan_g: 0.866
+      fructan_g: 0.867
       gos_g: 0.096
       excessFructose_g: 0.489
       lactose_g: 0.014
       sorbitol_g: 0.002
       mannitol_g: 3.521
-      total_g: 4.988
+      total_g: 4.99
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
@@ -229,6 +229,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

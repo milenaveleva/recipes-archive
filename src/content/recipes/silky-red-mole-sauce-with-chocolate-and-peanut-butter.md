@@ -18,19 +18,19 @@ lists:
 ingredients:
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp mild chili powder
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: mild chili powder
-    grams: 8
-    milliliters: 14.7868
+    grams: 10.8
+    milliliters: 20
     fdcId: 171319
     matchConfidence: medium
     cooking: fried
@@ -134,23 +134,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 153
-    energyKj: 639
+    energyKcal: 171
+    energyKj: 717
     protein_g: 3.7
-    fat_g: 12.2
-    satFat_g: 3.1
-    carbs_g: 9.2
-    fiber_g: 2.5
+    fat_g: 13.8
+    satFat_g: 3.4
+    carbs_g: 9.4
+    fiber_g: 2.7
     sugar_g: 4.5
-    sodium_mg: 258
-    availableCarb_g: 6.6
+    sodium_mg: 270
+    availableCarb_g: 6.7
   glycemic:
     gi: 21
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 4
@@ -165,34 +165,35 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.1
-    nr: 46.9
-    lim: 19.7
+    nrf: 25.3
+    nr: 44.2
+    lim: 18.8
     penalties:
-      satFat: 10.2
-      freeSugar: 2.2
-      sodium: 7.4
+      satFat: 10
+      freeSugar: 2
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 37
+        pct: 34
       - name: "garlic-infused olive oil"
-        pct: 26
+        pct: 32
       - name: "dark chocolate (70 %)"
-        pct: 20
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 27
-    manganese: 20
-    vitE: 17
+    copper: 28
+    manganese: 21
+    vitE: 19
     niacin: 16
-    vitK: 10
-    magnesium: 10
+    vitK: 11
+    magnesium: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 78
-    ultraProcessedPct: 22
-    band: highly-processed
+    minimallyProcessedPct: 80.9
+    ultraProcessedPct: 19.1
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "low-FODMAP vegetable stock"
@@ -202,21 +203,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.459
-    estimatedShare: 0.96
+    load: 0.514
+    estimatedShare: 0.964
     ratios:
-      oligos: 0.459
-      fructose: 0.345
-      polyols: 0.034
+      oligos: 0.514
+      fructose: 0.412
+      polyols: 0.043
       lactose: 0
     perServing:
-      fructan_g: 0.101
+      fructan_g: 0.112
       gos_g: 0.013
-      excessFructose_g: 0.052
+      excessFructose_g: 0.062
       lactose_g: 0
-      sorbitol_g: 0.007
+      sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 0.173
+      total_g: 0.195
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -226,7 +227,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

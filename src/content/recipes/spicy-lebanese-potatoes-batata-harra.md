@@ -86,8 +86,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1360
+    energyKcal: 323
+    energyKj: 1352
     protein_g: 5.8
     fat_g: 14
     satFat_g: 1.5
@@ -117,8 +117,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.1
-    nr: 59.8
+    nrf: 57.4
+    nr: 60.1
     lim: 2.7
     penalties:
       satFat: 2.3
@@ -127,9 +127,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 59
+        pct: 58
       - name: "sunflower oil"
-        pct: 37
+        pct: 38
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -176,13 +176,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

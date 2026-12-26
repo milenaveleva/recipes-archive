@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp olive oil
@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 454 g oyster mushrooms, sliced
@@ -152,16 +152,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1935
-    protein_g: 15.6
+    energyKcal: 459
+    energyKj: 1920
+    protein_g: 15.4
     fat_g: 24.3
-    satFat_g: 6.1
+    satFat_g: 6.3
     carbs_g: 50.4
     fiber_g: 11.3
     sugar_g: 4.5
     sodium_mg: 553
-    availableCarb_g: 38.6
+    availableCarb_g: 38.9
   glycemic:
     gi: 49
     gl: 18
@@ -171,7 +171,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -183,21 +183,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.4
+    nrf: 35.1
     nr: 47.8
-    lim: 12.4
+    lim: 12.7
     penalties:
-      satFat: 6.6
+      satFat: 6.9
       freeSugar: 0.6
       sodium: 5.2
     coverage: 1
     energySources:
       - name: "burrito-size whole-wheat tortillas"
-        pct: 47
+        pct: 44
       - name: "cashews"
-        pct: 21
+        pct: 22
       - name: "olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -216,14 +216,14 @@ nutrition:
     iron: 31
     vitB6: 29
     potassium: 21
-    vitE: 18
+    vitE: 17
     calcium: 17
     vitA: 14
     choline: 13
     vitC: 10
   processing:
-    minimallyProcessedPct: 51.7
-    ultraProcessedPct: 46.9
+    minimallyProcessedPct: 54.3
+    ultraProcessedPct: 44.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -238,7 +238,7 @@ nutrition:
     ratios:
       oligos: 5.351
       fructose: 0.15
-      polyols: 0.908
+      polyols: 1.135
       lactose: 0
     perServing:
       fructan_g: 0.735
@@ -246,8 +246,8 @@ nutrition:
       excessFructose_g: 0.023
       lactose_g: 0
       sorbitol_g: 0.047
-      mannitol_g: 0.182
-      total_g: 1.64
+      mannitol_g: 0.227
+      total_g: 1.685
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 shallot, finely diced
@@ -144,23 +144,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1366
-    protein_g: 8.1
+    energyKcal: 324
+    energyKj: 1356
+    protein_g: 8
     fat_g: 10.4
-    satFat_g: 1.1
-    carbs_g: 52.7
+    satFat_g: 1.2
+    carbs_g: 52.1
     fiber_g: 5
-    sugar_g: 30.9
+    sugar_g: 30.8
     sodium_mg: 509
-    availableCarb_g: 47.7
+    availableCarb_g: 47.1
   glycemic:
-    gi: 53
-    gl: 25
+    gi: 54
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 2
@@ -176,10 +176,10 @@ nutrition:
     score: 6
     band: moderate
     nrf: 44.9
-    nr: 53.6
-    lim: 8.7
+    nr: 53.8
+    lim: 8.8
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.2
       sodium: 6.8
     coverage: 1
@@ -187,15 +187,15 @@ nutrition:
       - name: "canned pumpkin purée"
         pct: 34
       - name: "chickpeas"
-        pct: 25
+        pct: 23
       - name: "almond butter"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 70
     manganese: 56
-    copper: 29
+    copper: 30
     vitE: 21
     folate: 21
     niacin: 15
@@ -205,10 +205,9 @@ nutrition:
     iron: 11
     phosphorus: 11
     potassium: 11
-    thiamin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 52.3
+    minimallyProcessedPct: 51.9
     ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true
@@ -222,28 +221,28 @@ nutrition:
     load: 9.563
     estimatedShare: 1
     ratios:
-      oligos: 7.427
-      fructose: 0.186
+      oligos: 7.426
+      fructose: 0.179
       polyols: 9.563
       lactose: 0
     perServing:
       fructan_g: 1.393
       gos_g: 0.246
-      excessFructose_g: 0.028
+      excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 1.913
-      total_g: 3.58
+      total_g: 3.579
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

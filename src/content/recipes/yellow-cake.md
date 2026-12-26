@@ -39,7 +39,7 @@ ingredients:
     item: olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 330 g granulated sugar
@@ -79,11 +79,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 789
+    energyKcal: 191
+    energyKj: 800
     protein_g: 2.2
     fat_g: 8.4
-    satFat_g: 1.3
+    satFat_g: 1.5
     carbs_g: 26.9
     fiber_g: 0.6
     sugar_g: 14.2
@@ -109,13 +109,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.3
-    nr: 15.1
+    nrf: -4.1
+    nr: 15.3
     lim: 19.4
     penalties:
-      satFat: 3.6
-      freeSugar: 14.6
-      sodium: 1.3
+      satFat: 3.8
+      freeSugar: 14.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -123,11 +123,12 @@ nutrition:
       - name: "brown rice flour"
         pct: 29
       - name: "granulated sugar"
-        pct: 28
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 27
+    vitE: 10
   processing:
     minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
@@ -158,6 +159,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

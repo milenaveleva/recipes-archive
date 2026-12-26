@@ -41,7 +41,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 255
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g pecans
@@ -127,21 +127,21 @@ nutrition:
   perServing:
     energyKcal: 696
     energyKj: 2910
-    protein_g: 19.3
-    fat_g: 43.4
-    satFat_g: 4.7
-    carbs_g: 65.5
-    fiber_g: 12
-    sugar_g: 7.9
-    sodium_mg: 503
-    availableCarb_g: 53.4
+    protein_g: 18.9
+    fat_g: 43
+    satFat_g: 4.6
+    carbs_g: 64
+    fiber_g: 11.6
+    sugar_g: 8.7
+    sodium_mg: 502
+    availableCarb_g: 52.4
   glycemic:
-    gi: 51
-    gl: 27
+    gi: 50
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 1
@@ -149,26 +149,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
     score: 6
     band: moderate
-    nrf: 34.1
-    nr: 40.8
+    nrf: 35.9
+    nr: 42.4
     lim: 6.6
     penalties:
-      satFat: 3.4
+      satFat: 3.3
       freeSugar: 0.1
       sodium: 3.1
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 41
+        pct: 38
       - name: "pecans"
-        pct: 33
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,21 +179,22 @@ nutrition:
     magnesium: 57
     folate: 53
     thiamin: 45
+    vitE: 43
+    vitC: 42
     phosphorus: 42
     zinc: 42
-    vitE: 39
-    vitC: 36
-    niacin: 35
+    niacin: 34
     vitB6: 33
-    iron: 32
     riboflavin: 31
+    iron: 31
+    potassium: 24
     pantothenicAcid: 23
-    potassium: 23
     vitK: 19
     choline: 16
     selenium: 15
+    vitA: 11
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -202,21 +203,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.41
+    load: 3.415
     estimatedShare: 0.546
     ratios:
-      oligos: 3.41
+      oligos: 3.415
       fructose: 2.171
       polyols: 0.375
       lactose: 0
     perServing:
-      fructan_g: 0.563
+      fructan_g: 0.564
       gos_g: 0.358
       excessFructose_g: 0.326
       lactose_g: 0
       sorbitol_g: 0.029
       mannitol_g: 0.075
-      total_g: 1.351
+      total_g: 1.352
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -224,7 +225,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -83,7 +83,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -140,23 +140,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 597
-    energyKj: 2499
-    protein_g: 28.2
-    fat_g: 30
-    satFat_g: 11.3
+    energyKcal: 580
+    energyKj: 2426
+    protein_g: 27.5
+    fat_g: 29.6
+    satFat_g: 11.2
     carbs_g: 57.3
     fiber_g: 12.7
     sugar_g: 14.3
     sodium_mg: 578
-    availableCarb_g: 43
+    availableCarb_g: 44.6
   glycemic:
     gi: 63
-    gl: 26
+    gl: 27
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 1
@@ -171,13 +171,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 55.7
-    lim: 13.7
+    nrf: 43
+    nr: 57
+    lim: 14
     penalties:
-      satFat: 9.4
+      satFat: 9.7
       freeSugar: 0
-      sodium: 4.2
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "grated Trappist cheese"
@@ -190,7 +190,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 100
-    niacin: 57
+    niacin: 56
     vitC: 54
     copper: 50
     phosphorus: 47
@@ -203,16 +203,16 @@ nutrition:
     manganese: 37
     zinc: 34
     pantothenicAcid: 32
-    vitE: 29
     vitB12: 29
     magnesium: 29
+    vitE: 28
     vitA: 22
     thiamin: 21
     choline: 20
     iron: 18
   processing:
-    minimallyProcessedPct: 63.3
-    ultraProcessedPct: 36.7
+    minimallyProcessedPct: 63.6
+    ultraProcessedPct: 36.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -250,6 +250,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

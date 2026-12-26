@@ -189,23 +189,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 634
-    energyKj: 2654
-    protein_g: 31.7
+    energyKcal: 638
+    energyKj: 2669
+    protein_g: 31.5
     fat_g: 17.7
     satFat_g: 2.6
-    carbs_g: 98.9
-    fiber_g: 19
-    sugar_g: 14.4
+    carbs_g: 98.2
+    fiber_g: 19.1
+    sugar_g: 15.3
     sodium_mg: 241
-    availableCarb_g: 79.9
+    availableCarb_g: 77.7
   glycemic:
-    gi: 47
-    gl: 37
+    gi: 46
+    gl: 36
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: -3
@@ -220,19 +220,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
-    nr: 50.2
-    lim: 4.8
+    nrf: 45.2
+    nr: 50
+    lim: 4.7
     penalties:
       satFat: 2
       freeSugar: 1.1
-      sodium: 1.7
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 44
+        pct: 43
       - name: "tempeh"
-        pct: 13
+        pct: 14
       - name: "tahini"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -241,7 +241,7 @@ nutrition:
     manganese: 195
     vitK: 144
     copper: 141
-    selenium: 130
+    selenium: 135
     niacin: 104
     riboflavin: 76
     thiamin: 52
@@ -258,30 +258,30 @@ nutrition:
     vitE: 16
     vitA: 15
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.087
-    estimatedShare: 0.187
+    load: 5.988
+    estimatedShare: 0.164
     ratios:
       oligos: 5.499
       fructose: 4.004
-      polyols: 7.087
+      polyols: 5.988
       lactose: 0
     perServing:
       fructan_g: 1.007
       gos_g: 0.324
       excessFructose_g: 0.601
       lactose_g: 0
-      sorbitol_g: 0.367
-      mannitol_g: 1.417
-      total_g: 3.716
+      sorbitol_g: 0.366
+      mannitol_g: 1.198
+      total_g: 3.495
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

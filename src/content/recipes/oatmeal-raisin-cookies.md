@@ -127,15 +127,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 111
-    energyKj: 463
+    energyKj: 464
     protein_g: 1.8
     fat_g: 3.7
-    satFat_g: 0.6
-    carbs_g: 18.4
+    satFat_g: 0.5
+    carbs_g: 18.2
     fiber_g: 1.4
     sugar_g: 10.1
     sodium_mg: 45
-    availableCarb_g: 17
+    availableCarb_g: 16.8
   glycemic:
     gi: 55
     gl: 9
@@ -156,21 +156,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.7
-    nr: 22.5
-    lim: 15.8
+    nrf: 6.6
+    nr: 22.3
+    lim: 15.7
     penalties:
       satFat: 2.5
       freeSugar: 11.5
       sodium: 1.8
     coverage: 1
     energySources:
+      - name: "raw honey"
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 22
       - name: "gluten-free rolled oats"
-        pct: 21
-      - name: "raw honey"
-        pct: 21
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

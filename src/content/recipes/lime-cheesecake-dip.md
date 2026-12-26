@@ -66,7 +66,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp lime zest
@@ -82,11 +82,11 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 153
-    energyKj: 640
+    energyKcal: 154
+    energyKj: 643
     protein_g: 3.4
     fat_g: 12.5
-    satFat_g: 6.1
+    satFat_g: 6.2
     carbs_g: 7.1
     fiber_g: 0.1
     sugar_g: 6.2
@@ -112,11 +112,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.5
-    nr: 19.9
+    nrf: -9.4
+    nr: 20
     lim: 29.4
     penalties:
-      satFat: 20
+      satFat: 20.1
       freeSugar: 6.6
       sodium: 2.8
     coverage: 1
@@ -132,8 +132,8 @@ nutrition:
   micronutrients:
     vitA: 10
   processing:
-    minimallyProcessedPct: 33.9
-    ultraProcessedPct: 66.1
+    minimallyProcessedPct: 34.4
+    ultraProcessedPct: 65.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -148,7 +148,7 @@ nutrition:
     estimatedShare: 0
     ratios:
       oligos: 0.071
-      fructose: 0.006
+      fructose: 0.005
       polyols: 0
       lactose: 0.014
     perServing:

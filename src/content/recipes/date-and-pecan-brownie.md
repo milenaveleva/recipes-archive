@@ -65,8 +65,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 202
-    energyKj: 844
+    energyKcal: 209
+    energyKj: 872
     protein_g: 2.6
     fat_g: 9
     satFat_g: 2.5
@@ -84,7 +84,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 14
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -93,23 +93,23 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 17.3
-    nr: 29.8
-    lim: 12.5
+    score: 4
+    band: low
+    nrf: 16.7
+    nr: 28.8
+    lim: 12
     penalties:
-      satFat: 6.2
-      freeSugar: 6.2
+      satFat: 6
+      freeSugar: 6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pitted dates"
-        pct: 52
+        pct: 53
       - name: "pecans"
         pct: 17
       - name: "sugar-free dark chocolate"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -42,7 +42,7 @@ ingredients:
     item: rolled oats
     note: finely ground
     grams: 25
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 20 g desiccated coconut
@@ -61,18 +61,18 @@ nutrition:
     protein_g: 0.8
     fat_g: 1.5
     satFat_g: 1.2
-    carbs_g: 6.3
+    carbs_g: 6.2
     fiber_g: 0.9
     sugar_g: 1.5
     sodium_mg: 1
-    availableCarb_g: 5.4
+    availableCarb_g: 5.3
   glycemic:
     gi: 47
-    gl: 3
+    gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 50
   nutriScore:
     grade: C
     points: 7
@@ -86,11 +86,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.7
-    nr: 35.5
+    nrf: 18
+    nr: 34.7
     lim: 16.7
     penalties:
-      satFat: 15
+      satFat: 14.9
       freeSugar: 1.6
       sodium: 0.1
     coverage: 1
@@ -100,7 +100,7 @@ nutrition:
       - name: "plain unsweetened chestnut purée"
         pct: 30
       - name: "rolled oats"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -116,25 +116,32 @@ nutrition:
     load: 1.408
     estimatedShare: 0
     ratios:
-      oligos: 0.264
+      oligos: 0.277
       fructose: 0.066
       polyols: 1.342
       lactose: 0
     perServing:
-      fructan_g: 0.049
-      gos_g: 0.026
+      fructan_g: 0.05
+      gos_g: 0.029
       excessFructose_g: 0.01
       lactose_g: 0
       sorbitol_g: 0.268
       mannitol_g: 0
-      total_g: 0.353
+      total_g: 0.357
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

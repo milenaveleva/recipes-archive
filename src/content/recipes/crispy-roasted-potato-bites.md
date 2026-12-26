@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp parsley, fresh, chopped
@@ -47,49 +47,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1034
+    energyKcal: 245
+    energyKj: 1024
     protein_g: 4.3
     fat_g: 9.6
-    satFat_g: 1.4
+    satFat_g: 1.6
     carbs_g: 37.3
-    fiber_g: 32.3
+    fiber_g: 4
     sugar_g: 1.5
     sodium_mg: 6
-    availableCarb_g: 5
+    availableCarb_g: 33.3
   glycemic:
-    gi: 0
-    gl: 0
-    giBand: low
-    glBand: low
+    gi: 83
+    gl: 28
+    giBand: high
+    glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: -4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
-    nrf: 88.4
-    nr: 91.3
-    lim: 3
+    score: 6
+    band: moderate
+    nrf: 48.1
+    nr: 51.4
+    lim: 3.3
     penalties:
-      satFat: 2.9
+      satFat: 3.2
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "Yukon Gold potatoes"
-        pct: 68
+        pct: 67
       - name: "olive oil"
-        pct: 32
+        pct: 33
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -102,6 +102,7 @@ nutrition:
     manganese: 16
     magnesium: 13
     phosphorus: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -131,8 +132,10 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

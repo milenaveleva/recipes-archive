@@ -140,8 +140,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 95
-    energyKj: 398
+    energyKcal: 97
+    energyKj: 407
     protein_g: 1.4
     fat_g: 4.1
     satFat_g: 0.5
@@ -170,21 +170,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.5
-    nr: 27.4
-    lim: 17.8
+    nrf: 9.3
+    nr: 26.7
+    lim: 17.4
     penalties:
-      satFat: 2.8
-      freeSugar: 14
+      satFat: 2.7
+      freeSugar: 13.7
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 25
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 23
       - name: "oat flour"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -222,7 +222,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

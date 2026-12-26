@@ -68,7 +68,7 @@ ingredients:
     group: Quark and rice dumplings
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
   - raw: 60 g honey
@@ -120,19 +120,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 676
-    energyKj: 2828
-    protein_g: 26.4
-    fat_g: 22.4
+    energyKcal: 659
+    energyKj: 2756
+    protein_g: 26.3
+    fat_g: 22.3
     satFat_g: 7
-    carbs_g: 93.9
-    fiber_g: 7.4
-    sugar_g: 25.5
+    carbs_g: 91.9
+    fiber_g: 7.5
+    sugar_g: 25.6
     sodium_mg: 341
-    availableCarb_g: 86.5
+    availableCarb_g: 84.4
   glycemic:
     gi: 68
-    gl: 58
+    gl: 57
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -150,19 +150,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.6
-    nr: 29.7
-    lim: 14.1
+    nrf: 15.7
+    nr: 30.2
+    lim: 14.4
     penalties:
-      satFat: 5.2
-      freeSugar: 6.7
+      satFat: 5.3
+      freeSugar: 6.9
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat breadcrumbs"
         pct: 21
       - name: "short-grain brown rice"
-        pct: 19
+        pct: 18
       - name: "quark"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,12 +170,12 @@ nutrition:
   micronutrients:
     manganese: 99
     selenium: 53
-    niacin: 52
+    niacin: 51
     magnesium: 35
     copper: 35
     phosphorus: 31
-    vitE: 29
     thiamin: 28
+    vitE: 25
     iron: 21
     zinc: 21
     riboflavin: 19
@@ -187,8 +187,8 @@ nutrition:
     vitK: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 75.3
-    ultraProcessedPct: 24.7
+    minimallyProcessedPct: 75.9
+    ultraProcessedPct: 24.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,21 +199,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.65
+    load: 8.66
     estimatedShare: 0
     ratios:
-      oligos: 2.533
-      fructose: 8.65
+      oligos: 2.53
+      fructose: 8.66
       polyols: 0
       lactose: 1.965
     perServing:
-      fructan_g: 0.425
+      fructan_g: 0.424
       gos_g: 0.334
-      excessFructose_g: 1.297
+      excessFructose_g: 1.299
       lactose_g: 1.965
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.021
+      total_g: 4.022
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

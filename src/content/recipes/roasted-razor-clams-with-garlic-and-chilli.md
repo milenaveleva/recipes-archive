@@ -82,9 +82,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1466
-    protein_g: 21.6
+    energyKcal: 340
+    energyKj: 1422
+    protein_g: 20.9
     fat_g: 16.2
     satFat_g: 2.5
     carbs_g: 29.4
@@ -113,28 +113,28 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.5
-    nr: 52.7
-    lim: 15.2
+    nrf: 38.2
+    nr: 53.9
+    lim: 15.7
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 1.4
-      sodium: 10.3
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "slices whole-grain sourdough bread"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "razor clams in the shell"
-        pct: 25
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 471
     selenium: 80
     manganese: 57
-    niacin: 40
+    niacin: 39
     vitE: 35
     vitC: 33
     phosphorus: 26
@@ -151,7 +151,7 @@ nutrition:
     pantothenicAcid: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 64
+    minimallyProcessedPct: 64.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

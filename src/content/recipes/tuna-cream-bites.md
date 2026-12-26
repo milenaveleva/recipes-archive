@@ -113,8 +113,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2194
+    energyKcal: 517
+    energyKj: 2161
     protein_g: 31.6
     fat_g: 22.8
     satFat_g: 11.7
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.2
-    nr: 35.3
-    lim: 18.1
+    nrf: 17.4
+    nr: 35.8
+    lim: 18.4
     penalties:
-      satFat: 11.1
+      satFat: 11.3
       freeSugar: 0.1
-      sodium: 6.9
+      sodium: 7
     coverage: 1
     energySources:
       - name: "whole-grain baguettes"
         pct: 36
       - name: "plain cream cheese"
-        pct: 33
+        pct: 34
       - name: "eggs"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -184,7 +184,7 @@ nutrition:
     vitC: 10
   processing:
     minimallyProcessedPct: 18.4
-    ultraProcessedPct: 33.1
+    ultraProcessedPct: 33.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -214,7 +214,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

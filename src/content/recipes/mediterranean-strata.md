@@ -51,7 +51,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 100 g pitted black olives, sliced
@@ -142,18 +142,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1786
-    protein_g: 21.9
-    fat_g: 25.1
+    energyKcal: 421
+    energyKj: 1761
+    protein_g: 21.5
+    fat_g: 25.2
     satFat_g: 10.1
-    carbs_g: 28.7
-    fiber_g: 5
-    sugar_g: 6.6
-    sodium_mg: 1089
-    availableCarb_g: 23.9
+    carbs_g: 29.6
+    fiber_g: 4.9
+    sugar_g: 6.9
+    sodium_mg: 1088
+    availableCarb_g: 24.7
   glycemic:
-    gi: 67
+    gi: 66
     gl: 15
     giBand: medium
     glBand: medium
@@ -166,28 +166,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
     score: 5
     band: moderate
-    nrf: 21.2
-    nr: 44.9
-    lim: 23.7
+    nrf: 22.1
+    nr: 46.1
+    lim: 24
     penalties:
-      satFat: 11.9
+      satFat: 12
       freeSugar: 0.8
-      sodium: 11.1
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "slices stale whole-wheat bread"
-        pct: 26
+        pct: 25
       - name: "feta"
         pct: 21
       - name: "eggs"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -202,17 +202,17 @@ nutrition:
     choline: 25
     calcium: 25
     vitE: 24
-    thiamin: 24
+    thiamin: 23
     vitB6: 23
     iron: 23
     copper: 23
-    vitA: 20
-    vitC: 15
+    vitA: 22
+    vitC: 17
     folate: 15
     magnesium: 15
   processing:
-    minimallyProcessedPct: 31.3
-    ultraProcessedPct: 25.6
+    minimallyProcessedPct: 31.9
+    ultraProcessedPct: 24.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -222,10 +222,10 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.979
+    load: 4.98
     estimatedShare: 0.006
     ratios:
-      oligos: 4.979
+      oligos: 4.98
       fructose: 4.49
       polyols: 0
       lactose: 0.073

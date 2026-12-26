@@ -193,26 +193,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 366
-    energyKj: 1531
+    energyKcal: 363
+    energyKj: 1521
     protein_g: 19.5
     fat_g: 7.2
     satFat_g: 0.9
-    carbs_g: 61.6
+    carbs_g: 61.2
     fiber_g: 12.1
-    sugar_g: 15.9
+    sugar_g: 15.7
     sodium_mg: 152
-    availableCarb_g: 49.5
+    availableCarb_g: 49.2
   glycemic:
     gi: 29
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 77
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -224,8 +224,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.9
-    nr: 82.2
+    nrf: 79.8
+    nr: 83.2
     lim: 3.4
     penalties:
       satFat: 1.2
@@ -234,7 +234,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 47
+        pct: 46
       - name: "wheat germ"
         pct: 14
       - name: "sunflower seeds"
@@ -243,22 +243,22 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 144
-    copper: 96
+    copper: 100
     vitC: 83
-    vitK: 59
-    thiamin: 52
-    vitE: 43
-    vitB6: 40
+    vitK: 60
+    thiamin: 53
+    vitE: 44
+    vitB6: 41
     niacin: 39
+    folate: 38
     zinc: 38
-    folate: 37
-    iron: 32
+    iron: 33
     magnesium: 29
     phosphorus: 29
     selenium: 25
-    riboflavin: 19
+    riboflavin: 20
     potassium: 19
-    pantothenicAcid: 16
+    pantothenicAcid: 17
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -71,7 +71,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 41
-    energyKj: 174
+    energyKj: 173
     protein_g: 1.1
     fat_g: 0.2
     satFat_g: 0
@@ -101,25 +101,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -25.8
-    nr: 25
-    lim: 50.8
+    nrf: -25.9
+    nr: 25.1
+    lim: 51
     penalties:
       satFat: 0.5
-      freeSugar: 21
-      sodium: 29.3
+      freeSugar: 21.1
+      sodium: 29.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 39
+        pct: 42
       - name: "white miso"
         pct: 32
       - name: "rice vinegar"
-        pct: 12
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 63.1
+    minimallyProcessedPct: 62.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -128,21 +128,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.879
+    load: 1.854
     estimatedShare: 0
     ratios:
       oligos: 1.382
-      fructose: 1.879
+      fructose: 1.854
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.273
       gos_g: 0.006
-      excessFructose_g: 0.282
+      excessFructose_g: 0.278
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.562
+      total_g: 0.558
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

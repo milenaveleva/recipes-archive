@@ -40,7 +40,7 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
+    grams: 33.8
     milliliters: 36.967
     fdcId: 92008112
     matchConfidence: high
@@ -88,7 +88,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for brushing after baking
-    grams: 23
+    grams: 27
     milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
@@ -127,7 +127,7 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45
+    grams: 47.3
     milliliters: 51.7538
     fdcId: 92008112
     matchConfidence: high
@@ -181,10 +181,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 688
-    energyKj: 2879
-    protein_g: 14.9
-    fat_g: 39.3
+    energyKcal: 686
+    energyKj: 2871
+    protein_g: 14.8
+    fat_g: 39.5
     satFat_g: 6.7
     carbs_g: 72.3
     fiber_g: 8.7
@@ -205,25 +205,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 28.2
-    nr: 41.8
-    lim: 13.6
+    nrf: 28.3
+    nr: 41.9
+    lim: 13.7
     penalties:
-      satFat: 4.8
-      freeSugar: 8.4
+      satFat: 4.9
+      freeSugar: 8.5
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 33
       - name: "whole-wheat flour"
-        pct: 22
+        pct: 21
       - name: "ground poppy seeds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -235,7 +235,7 @@ nutrition:
     vitE: 45
     thiamin: 34
     magnesium: 33
-    niacin: 32
+    niacin: 31
     zinc: 31
     selenium: 31
     phosphorus: 30
@@ -248,8 +248,8 @@ nutrition:
     vitB6: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 89.6
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 89.4
+    ultraProcessedPct: 6.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -259,12 +259,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.21
+    load: 8.209
     estimatedShare: 0.008
     ratios:
       oligos: 2.946
       fructose: 8.16
-      polyols: 0.05
+      polyols: 0.048
       lactose: 0.627
     perServing:
       fructan_g: 0.623

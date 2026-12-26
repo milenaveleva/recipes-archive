@@ -35,7 +35,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: grilled
   - raw: 15 g mint, fresh
@@ -99,23 +99,23 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 696
-    energyKj: 2911
-    protein_g: 29.4
-    fat_g: 51.6
+    energyKcal: 709
+    energyKj: 2965
+    protein_g: 28.4
+    fat_g: 51.7
     satFat_g: 24.5
-    carbs_g: 32.6
-    fiber_g: 4.6
-    sugar_g: 27.5
-    sodium_mg: 1401
-    availableCarb_g: 28
+    carbs_g: 34.6
+    fiber_g: 4.3
+    sugar_g: 28.7
+    sodium_mg: 1399
+    availableCarb_g: 30.3
   glycemic:
-    gi: 43
-    gl: 12
+    gi: 42
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 79
   nutriScore:
     grade: C
     points: 6
@@ -130,33 +130,33 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.7
-    nr: 49.1
-    lim: 31.4
+    nrf: 19.1
+    nr: 49.9
+    lim: 30.8
     penalties:
-      satFat: 17.6
-      freeSugar: 5.1
-      sodium: 8.8
+      satFat: 17.3
+      freeSugar: 5
+      sodium: 8.6
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 55
+        pct: 53
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
       - name: "honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitC: 74
     calcium: 72
-    vitC: 68
     phosphorus: 63
     selenium: 49
-    niacin: 40
+    vitA: 40
+    vitE: 40
     zinc: 39
     riboflavin: 38
-    vitE: 35
-    vitA: 34
+    niacin: 38
     manganese: 28
     copper: 26
     vitB6: 25
@@ -166,10 +166,10 @@ nutrition:
     vitK: 18
     folate: 17
     pantothenicAcid: 14
-    iron: 14
     thiamin: 13
+    iron: 13
   processing:
-    minimallyProcessedPct: 44.7
+    minimallyProcessedPct: 46.5
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -181,7 +181,7 @@ nutrition:
     load: 13.646
     estimatedShare: 0.002
     ratios:
-      oligos: 1.412
+      oligos: 1.41
       fructose: 13.628
       polyols: 0.018
       lactose: 1.25
@@ -202,7 +202,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 848
+    energyKcal: 199
+    energyKj: 833
     protein_g: 4
     fat_g: 1.5
     satFat_g: 0.4
@@ -109,21 +109,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.6
-    nr: 101.1
-    lim: 16.5
+    nrf: 86.2
+    nr: 103
+    lim: 16.8
     penalties:
       satFat: 0.9
-      freeSugar: 12.8
+      freeSugar: 13
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "frozen banana"
-        pct: 26
+        pct: 28
       - name: "raspberries"
-        pct: 24
+        pct: 21
       - name: "mango"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,21 +150,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.995
+    load: 16.037
     estimatedShare: 0
     ratios:
       oligos: 2.651
       fructose: 14.87
-      polyols: 1.125
+      polyols: 1.167
       lactose: 0
     perServing:
       fructan_g: 0.537
       gos_g: 0.008
       excessFructose_g: 2.23
       lactose_g: 0
-      sorbitol_g: 0.225
+      sorbitol_g: 0.233
       mannitol_g: 0.185
-      total_g: 3.186
+      total_g: 3.194
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -172,7 +172,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

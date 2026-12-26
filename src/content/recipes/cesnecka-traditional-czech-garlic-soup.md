@@ -87,15 +87,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 460
+    energyKcal: 109
+    energyKj: 457
     protein_g: 2.6
     fat_g: 3.6
     satFat_g: 0.6
     carbs_g: 17.5
     fiber_g: 1.9
     sugar_g: 2.2
-    sodium_mg: 834
+    sodium_mg: 835
     availableCarb_g: 15.5
   glycemic:
     gi: 61
@@ -118,33 +118,33 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.3
-    nr: 50
-    lim: 36.7
+    nrf: 14.1
+    nr: 51
+    lim: 36.9
     penalties:
       satFat: 2.6
       freeSugar: 1.1
-      sodium: 33
+      sodium: 33.2
     coverage: 1
     energySources:
       - name: "all-purpose potatoes"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
         pct: 27
       - name: "vegetable stock"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 19
-    vitC: 14
-    copper: 14
-    manganese: 11
+    vitC: 15
+    copper: 15
+    manganese: 12
     thiamin: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 87.3
-    ultraProcessedPct: 12.7
+    minimallyProcessedPct: 86.4
+    ultraProcessedPct: 13.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -173,7 +173,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

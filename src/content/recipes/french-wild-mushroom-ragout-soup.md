@@ -162,18 +162,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1117
-    protein_g: 6.8
+    energyKcal: 275
+    energyKj: 1149
+    protein_g: 6.6
     fat_g: 19.4
     satFat_g: 2.6
     carbs_g: 19.9
     fiber_g: 2.8
     sugar_g: 6.1
     sodium_mg: 687
-    availableCarb_g: 16.8
+    availableCarb_g: 17.1
   glycemic:
-    gi: 37
+    gi: 38
     gl: 5
     giBand: low
     glBand: low
@@ -193,33 +193,33 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.8
-    nr: 44.3
-    lim: 16.6
+    nrf: 25.1
+    nr: 41.2
+    lim: 16.1
     penalties:
-      satFat: 4.9
+      satFat: 4.8
       freeSugar: 0.5
-      sodium: 11.2
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 44
       - name: "plant-based cooking cream"
         pct: 21
       - name: "cremini mushrooms"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 110
+    copper: 111
     selenium: 66
     vitK: 61
-    pantothenicAcid: 55
+    pantothenicAcid: 59
     riboflavin: 54
     niacin: 41
-    vitE: 34
+    vitE: 29
     manganese: 25
-    zinc: 20
+    zinc: 21
     vitB6: 19
     phosphorus: 18
     potassium: 18
@@ -228,8 +228,8 @@ nutrition:
     folate: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 25.6
+    minimallyProcessedPct: 74.7
+    ultraProcessedPct: 25.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -246,7 +246,7 @@ nutrition:
     ratios:
       oligos: 15.356
       fructose: 0.522
-      polyols: 11.064
+      polyols: 11.651
       lactose: 0
     perServing:
       fructan_g: 2.876
@@ -254,8 +254,8 @@ nutrition:
       excessFructose_g: 0.078
       lactose_g: 0
       sorbitol_g: 0.132
-      mannitol_g: 2.213
-      total_g: 5.583
+      mannitol_g: 2.33
+      total_g: 5.7
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -267,6 +267,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

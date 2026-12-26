@@ -21,7 +21,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 45 ml fresh lemon juice
@@ -86,11 +86,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 125
-    energyKj: 525
+    energyKcal: 128
+    energyKj: 535
     protein_g: 0.5
     fat_g: 13.7
-    satFat_g: 1.9
+    satFat_g: 2.1
     carbs_g: 0.9
     fiber_g: 0.3
     sugar_g: 0.3
@@ -105,7 +105,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -117,11 +117,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.6
-    nr: 22.7
-    lim: 10.1
+    nrf: 12.7
+    nr: 23.5
+    lim: 10.7
     penalties:
-      satFat: 7.6
+      satFat: 8.3
       freeSugar: 0.2
       sodium: 2.2
     coverage: 1
@@ -131,10 +131,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 40
-    vitE: 13
+    vitK: 39
+    vitE: 15
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -162,10 +162,10 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

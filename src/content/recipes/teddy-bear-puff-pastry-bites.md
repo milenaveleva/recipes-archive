@@ -61,9 +61,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: grated lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 50 g blueberries or strawberries
@@ -103,9 +103,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 515
-    energyKj: 2154
-    protein_g: 9.1
+    energyKcal: 514
+    energyKj: 2153
+    protein_g: 9
     fat_g: 35.9
     satFat_g: 9.2
     carbs_g: 39.4
@@ -160,8 +160,8 @@ nutrition:
     vitE: 11
     copper: 11
   processing:
-    minimallyProcessedPct: 19.7
-    ultraProcessedPct: 80.3
+    minimallyProcessedPct: 19.9
+    ultraProcessedPct: 80.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,7 +192,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

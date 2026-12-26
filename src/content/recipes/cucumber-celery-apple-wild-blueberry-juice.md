@@ -52,8 +52,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 236
-    energyKj: 987
+    energyKcal: 231
+    energyKj: 967
     protein_g: 4.3
     fat_g: 1.3
     satFat_g: 0.3
@@ -61,14 +61,14 @@ nutrition:
     fiber_g: 1.8
     sugar_g: 40.6
     sodium_mg: 140
-    availableCarb_g: 47.5
+    availableCarb_g: 47.7
   glycemic:
     gi: 43
     gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: B
     points: -1
@@ -82,26 +82,25 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20
-    nr: 57.6
-    lim: 37.7
+    nrf: 16.8
+    nr: 55.2
+    lim: 38.4
     penalties:
       satFat: 0.7
-      freeSugar: 34.4
+      freeSugar: 35.1
       sodium: 2.6
-    coverage: 1
+    coverage: 0
     energySources:
       - name: "apples"
-        pct: 49
+        pct: 50
       - name: "cucumbers"
-        pct: 24
+        pct: 28
       - name: "wild blueberries"
-        pct: 19
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 140
-    vitK: 97
     copper: 33
     vitC: 32
     pantothenicAcid: 31
@@ -126,29 +125,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 65.321
+    load: 66.975
     estimatedShare: 0
     ratios:
       oligos: 0.059
       fructose: 61.662
-      polyols: 9.9
+      polyols: 8.061
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.012
       excessFructose_g: 9.249
       lactose_g: 0
-      sorbitol_g: 0.732
-      mannitol_g: 1.98
-      total_g: 11.973
+      sorbitol_g: 1.063
+      mannitol_g: 1.612
+      total_g: 11.936
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

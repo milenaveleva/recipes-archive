@@ -169,15 +169,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 797
-    energyKj: 3335
-    protein_g: 27.1
+    energyKcal: 798
+    energyKj: 3339
+    protein_g: 27
     fat_g: 20
     satFat_g: 9.5
     carbs_g: 134.8
     fiber_g: 14.8
-    sugar_g: 12.8
-    sodium_mg: 237
+    sugar_g: 12.9
+    sodium_mg: 238
     availableCarb_g: 119.9
   glycemic:
     gi: 50
@@ -187,8 +187,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -200,9 +200,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.8
-    nr: 44.1
-    lim: 7.2
+    nrf: 37.6
+    nr: 44.8
+    lim: 7.3
     penalties:
       satFat: 5.9
       freeSugar: 0
@@ -212,33 +212,34 @@ nutrition:
       - name: "brown basmati rice"
         pct: 35
       - name: "red lentils"
-        pct: 28
+        pct: 27
       - name: "sweet potato"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 156
-    copper: 146
-    niacin: 80
-    iron: 62
-    thiamin: 52
-    magnesium: 46
-    phosphorus: 43
-    vitB6: 41
-    zinc: 41
-    vitA: 39
-    pantothenicAcid: 36
-    vitC: 34
-    vitK: 28
-    potassium: 28
+    manganese: 157
+    copper: 152
+    niacin: 81
+    iron: 63
+    thiamin: 53
+    magnesium: 47
+    pantothenicAcid: 44
+    phosphorus: 44
+    vitA: 43
+    vitB6: 42
+    zinc: 42
+    vitC: 35
+    vitK: 29
+    folate: 29
+    potassium: 29
     selenium: 28
-    vitE: 27
-    folate: 27
+    vitE: 24
     riboflavin: 14
+    calcium: 10
   processing:
-    minimallyProcessedPct: 86
-    ultraProcessedPct: 10
+    minimallyProcessedPct: 85
+    ultraProcessedPct: 10.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -252,17 +253,17 @@ nutrition:
     estimatedShare: 0.443
     ratios:
       oligos: 11.597
-      fructose: 2.14
+      fructose: 2.107
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.883
       gos_g: 0.861
-      excessFructose_g: 0.321
+      excessFructose_g: 0.316
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.066
+      total_g: 3.061
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

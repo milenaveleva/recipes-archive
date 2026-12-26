@@ -119,9 +119,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 451
-    energyKj: 1887
-    protein_g: 22.4
+    energyKcal: 439
+    energyKj: 1839
+    protein_g: 21.9
     fat_g: 23.6
     satFat_g: 8.8
     carbs_g: 40.5
@@ -150,17 +150,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.8
-    nr: 56.2
-    lim: 17.4
+    nrf: 39.6
+    nr: 57.5
+    lim: 17.9
     penalties:
-      satFat: 9.7
+      satFat: 10
       freeSugar: 0.8
-      sodium: 6.9
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "whole-wheat breadcrumbs"
-        pct: 26
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 20
       - name: "mozzarella"
@@ -190,8 +190,8 @@ nutrition:
     vitC: 16
     choline: 13
   processing:
-    minimallyProcessedPct: 36.4
-    ultraProcessedPct: 25.7
+    minimallyProcessedPct: 36.3
+    ultraProcessedPct: 25.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,21 +201,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.197
+    load: 2.754
     estimatedShare: 0
     ratios:
       oligos: 2.754
       fructose: 2.097
-      polyols: 1.1
+      polyols: 0
       lactose: 0.127
     perServing:
       fructan_g: 0.525
       gos_g: 0.094
       excessFructose_g: 0.315
       lactose_g: 0.127
-      sorbitol_g: 0.22
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.281
+      total_g: 1.061
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -223,7 +223,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

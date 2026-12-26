@@ -128,8 +128,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 646
-    energyKj: 2703
+    energyKcal: 666
+    energyKj: 2787
     protein_g: 44
     fat_g: 36.4
     satFat_g: 5.9
@@ -137,7 +137,7 @@ nutrition:
     fiber_g: 9.7
     sugar_g: 11.6
     sodium_mg: 503
-    availableCarb_g: 35.7
+    availableCarb_g: 35.8
   glycemic:
     gi: 62
     gl: 21
@@ -152,28 +152,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.008
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 49.5
-    nr: 59.2
-    lim: 9.7
+    nrf: 47.2
+    nr: 56.6
+    lim: 9.4
     penalties:
-      satFat: 4.6
+      satFat: 4.4
       freeSugar: 1.7
-      sodium: 3.4
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 38
+        pct: 39
       - name: "slices whole-wheat bread"
-        pct: 27
+        pct: 25
       - name: "natural peanut butter"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -183,9 +183,9 @@ nutrition:
     niacin: 89
     selenium: 88
     thiamin: 50
-    vitE: 48
     magnesium: 48
     phosphorus: 46
+    vitE: 43
     zinc: 43
     iron: 39
     riboflavin: 33
@@ -195,8 +195,8 @@ nutrition:
     pantothenicAcid: 22
     potassium: 18
   processing:
-    minimallyProcessedPct: 35.2
-    ultraProcessedPct: 26.5
+    minimallyProcessedPct: 35.8
+    ultraProcessedPct: 24.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,30 +206,30 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.545
+    load: 5.538
     estimatedShare: 0
     ratios:
       oligos: 2.856
-      fructose: 5.545
-      polyols: 0.25
+      fructose: 5.538
+      polyols: 0.018
       lactose: 0.007
     perServing:
       fructan_g: 0.414
       gos_g: 0.441
-      excessFructose_g: 0.832
+      excessFructose_g: 0.831
       lactose_g: 0.007
       sorbitol_g: 0
-      mannitol_g: 0.05
-      total_g: 1.744
+      mannitol_g: 0.004
+      total_g: 1.697
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

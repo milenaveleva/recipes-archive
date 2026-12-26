@@ -52,7 +52,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g cucumber, chopped
@@ -137,18 +137,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1490
-    protein_g: 20.5
+    energyKcal: 361
+    energyKj: 1511
+    protein_g: 20.6
     fat_g: 22.5
-    satFat_g: 5
-    carbs_g: 20.4
-    fiber_g: 4.8
-    sugar_g: 6
-    sodium_mg: 485
-    availableCarb_g: 15.6
+    satFat_g: 5.1
+    carbs_g: 21.4
+    fiber_g: 4.5
+    sugar_g: 6.8
+    sodium_mg: 484
+    availableCarb_g: 16.8
   glycemic:
-    gi: 44
+    gi: 42
     gl: 7
     giBand: low
     glBand: low
@@ -161,27 +161,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 55.5
-    nr: 68.5
-    lim: 13
+    nrf: 58
+    nr: 70.8
+    lim: 12.8
     penalties:
-      satFat: 7.1
+      satFat: 7
       freeSugar: 0
-      sodium: 5.9
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
-      - name: "quinoa"
-        pct: 15
+        pct: 33
       - name: "canned tuna in water"
         pct: 14
+      - name: "quinoa"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -189,24 +189,24 @@ nutrition:
     vitK: 79
     vitB12: 74
     niacin: 69
-    vitA: 53
+    vitA: 58
     manganese: 40
     copper: 36
-    vitC: 30
+    vitC: 35
+    vitE: 32
     folate: 29
     phosphorus: 29
-    vitE: 28
     vitB6: 28
     magnesium: 28
     riboflavin: 24
     zinc: 22
-    iron: 20
+    iron: 19
     thiamin: 17
     pantothenicAcid: 16
     potassium: 16
     calcium: 10
   processing:
-    minimallyProcessedPct: 73.6
+    minimallyProcessedPct: 73.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -215,33 +215,33 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.997
-    estimatedShare: 0.012
+    load: 3.158
+    estimatedShare: 0.078
     ratios:
-      oligos: 1.155
+      oligos: 1.163
       fructose: 2.971
-      polyols: 0.618
+      polyols: 1.641
       lactose: 0.005
     perServing:
-      fructan_g: 0.156
+      fructan_g: 0.157
       gos_g: 0.14
       excessFructose_g: 0.446
       lactose_g: 0.005
-      sorbitol_g: 0.005
-      mannitol_g: 0.124
-      total_g: 0.874
+      sorbitol_g: 0.037
+      mannitol_g: 0.328
+      total_g: 1.113
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

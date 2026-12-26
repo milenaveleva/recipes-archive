@@ -95,9 +95,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2398
-    protein_g: 18.6
+    energyKcal: 576
+    energyKj: 2409
+    protein_g: 18.5
     fat_g: 46.5
     satFat_g: 9.1
     carbs_g: 23.8
@@ -114,7 +114,7 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -126,17 +126,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.6
-    nr: 46.7
+    nrf: 35.4
+    nr: 46.5
     lim: 11.1
     penalties:
-      satFat: 8
+      satFat: 7.9
       freeSugar: 0
       sodium: 3.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 36
       - name: "shelled unsalted pistachios"
         pct: 26
       - name: "Parmesan"
@@ -165,7 +165,7 @@ nutrition:
     vitB12: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 73.6
+    minimallyProcessedPct: 73.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -174,21 +174,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.241
+    load: 8.233
     estimatedShare: 0.602
     ratios:
-      oligos: 8.241
+      oligos: 8.233
       fructose: 7.265
       polyols: 0.027
       lactose: 0.028
     perServing:
-      fructan_g: 0.957
+      fructan_g: 0.956
       gos_g: 1.106
       excessFructose_g: 1.09
       lactose_g: 0.028
       sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 3.186
+      total_g: 3.185
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -81,15 +81,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 67
-    energyKj: 282
+    energyKcal: 70
+    energyKj: 292
     protein_g: 6.1
     fat_g: 2.9
     satFat_g: 0.4
     carbs_g: 5.7
     fiber_g: 1.5
     sugar_g: 1.5
-    sodium_mg: 739
+    sodium_mg: 744
     availableCarb_g: 4.1
   glycemic:
     gi: 89
@@ -111,19 +111,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16.1
-    nr: 66.9
-    lim: 50.9
+    nrf: 15.6
+    nr: 65.1
+    lim: 49.5
     penalties:
-      satFat: 3.3
+      satFat: 3.2
       freeSugar: 0
-      sodium: 47.6
+      sodium: 46.4
     coverage: 1
     energySources:
       - name: "miso"
-        pct: 50
+        pct: 48
       - name: "soft/silken tofu"
-        pct: 45
+        pct: 47
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -132,7 +132,7 @@ nutrition:
     vitK: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 5.3
+    minimallyProcessedPct: 5.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

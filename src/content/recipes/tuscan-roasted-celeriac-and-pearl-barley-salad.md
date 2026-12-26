@@ -113,26 +113,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2762
-    protein_g: 18.5
-    fat_g: 33.3
+    energyKcal: 642
+    energyKj: 2687
+    protein_g: 18.1
+    fat_g: 33.1
     satFat_g: 8.1
-    carbs_g: 76.8
-    fiber_g: 9.9
-    sugar_g: 6.7
+    carbs_g: 75.9
+    fiber_g: 13.7
+    sugar_g: 6.6
     sodium_mg: 348
-    availableCarb_g: 64.2
+    availableCarb_g: 59.4
   glycemic:
     gi: 31
-    gl: 20
+    gl: 18
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -144,19 +144,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.3
-    nr: 31.2
-    lim: 8.9
+    nrf: 25
+    nr: 34.1
+    lim: 9.1
     penalties:
-      satFat: 6.1
-      freeSugar: 0.4
-      sodium: 2.3
+      satFat: 6.3
+      freeSugar: 0.5
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 40
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,7 +182,7 @@ nutrition:
     folate: 13
     vitC: 12
   processing:
-    minimallyProcessedPct: 85.6
+    minimallyProcessedPct: 85
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -192,20 +192,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 13.75
-    estimatedShare: 0
+    estimatedShare: 0.052
     ratios:
       oligos: 8.127
-      fructose: 1.98
+      fructose: 2.813
       polyols: 13.75
       lactose: 0
     perServing:
       fructan_g: 2.159
       gos_g: 0.123
-      excessFructose_g: 0.297
+      excessFructose_g: 0.422
       lactose_g: 0
-      sorbitol_g: 0.275
+      sorbitol_g: 0.151
       mannitol_g: 2.75
-      total_g: 5.604
+      total_g: 5.605
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

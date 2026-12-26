@@ -104,7 +104,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -117,26 +117,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 838
+    energyKcal: 203
+    energyKj: 849
     protein_g: 4.1
     fat_g: 8.9
     satFat_g: 1.5
-    carbs_g: 28.2
-    fiber_g: 4.4
-    sugar_g: 1.5
+    carbs_g: 29.1
+    fiber_g: 5
+    sugar_g: 2.2
     sodium_mg: 8
-    availableCarb_g: 23.8
+    availableCarb_g: 24.1
   glycemic:
     gi: 48
-    gl: 11
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -148,11 +148,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
-    nr: 35.3
+    nrf: 31.9
+    nr: 36
     lim: 4.1
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 0.2
       sodium: 0.2
     coverage: 1
@@ -175,8 +175,8 @@ nutrition:
     manganese: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 37.8
-    ultraProcessedPct: 62.2
+    minimallyProcessedPct: 38.2
+    ultraProcessedPct: 61.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -45,8 +45,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 480
+    energyKcal: 111
+    energyKj: 466
     protein_g: 0.7
     fat_g: 0
     satFat_g: 0
@@ -75,17 +75,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -11.5
-    nr: 24.7
-    lim: 36.2
+    nrf: -12
+    nr: 25.3
+    lim: 37.3
     penalties:
       satFat: 0
-      freeSugar: 35.8
+      freeSugar: 36.9
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "wild blueberry juice"
-        pct: 98
+        pct: 97
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

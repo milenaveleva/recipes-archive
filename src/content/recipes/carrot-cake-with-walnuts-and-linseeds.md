@@ -141,19 +141,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1501
+    energyKcal: 361
+    energyKj: 1509
     protein_g: 6.2
     fat_g: 25.2
     satFat_g: 2.3
-    carbs_g: 29.7
-    fiber_g: 4.5
-    sugar_g: 15
+    carbs_g: 29.6
+    fiber_g: 4.6
+    sugar_g: 14.9
     sodium_mg: 101
-    availableCarb_g: 25.2
+    availableCarb_g: 25
   glycemic:
     gi: 58
-    gl: 15
+    gl: 14
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -171,12 +171,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.5
-    nr: 32.5
-    lim: 11
+    nrf: 21.4
+    nr: 32.3
+    lim: 10.9
     penalties:
       satFat: 3.2
-      freeSugar: 6.6
+      freeSugar: 6.5
       sodium: 1.2
     coverage: 1
     energySources:
@@ -202,7 +202,7 @@ nutrition:
     vitB6: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -213,21 +213,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.133
-    estimatedShare: 0.714
+    load: 1.329
+    estimatedShare: 1
     ratios:
-      oligos: 1.133
+      oligos: 1.136
       fructose: 0.232
-      polyols: 0.256
+      polyols: 1.329
       lactose: 0
     perServing:
       fructan_g: 0.233
       gos_g: 0.076
       excessFructose_g: 0.035
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.051
-      total_g: 0.395
+      sorbitol_g: 0.028
+      mannitol_g: 0.266
+      total_g: 0.638
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

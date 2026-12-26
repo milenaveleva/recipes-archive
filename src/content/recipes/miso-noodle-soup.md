@@ -125,15 +125,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 873
+    energyKcal: 214
+    energyKj: 895
     protein_g: 15.9
     fat_g: 10
     satFat_g: 1.4
     carbs_g: 19
     fiber_g: 7.9
     sugar_g: 7.4
-    sodium_mg: 626
+    sodium_mg: 628
     availableCarb_g: 11.1
   glycemic:
     gi: 56
@@ -155,45 +155,45 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.1
-    nr: 84.1
-    lim: 19.1
+    nrf: 65.2
+    nr: 83.8
+    lim: 18.6
     penalties:
-      satFat: 3.4
-      freeSugar: 2.6
-      sodium: 13.1
+      satFat: 3.3
+      freeSugar: 2.5
+      sodium: 12.8
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 46
+        pct: 48
       - name: "white miso"
-        pct: 17
+        pct: 16
       - name: "sesame seeds"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 46
+    copper: 47
     manganese: 43
     calcium: 42
-    niacin: 32
+    niacin: 33
     vitK: 30
     selenium: 29
     iron: 21
-    magnesium: 19
-    phosphorus: 18
+    magnesium: 20
+    vitC: 19
+    phosphorus: 19
     zinc: 18
-    vitC: 17
     riboflavin: 17
     vitB12: 17
+    pantothenicAcid: 15
     thiamin: 13
     vitB6: 13
-    pantothenicAcid: 12
     potassium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 24.3
-    ultraProcessedPct: 6.2
+    minimallyProcessedPct: 24
+    ultraProcessedPct: 5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -203,27 +203,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.938
-    estimatedShare: 0.594
+    load: 6.931
+    estimatedShare: 0.593
     ratios:
-      oligos: 6.938
+      oligos: 6.931
       fructose: 0.131
-      polyols: 0.388
+      polyols: 0.303
       lactose: 0
     perServing:
-      fructan_g: 1.194
+      fructan_g: 1.193
       gos_g: 0.258
       excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0.034
-      mannitol_g: 0.078
-      total_g: 1.583
+      mannitol_g: 0.061
+      total_g: 1.565
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

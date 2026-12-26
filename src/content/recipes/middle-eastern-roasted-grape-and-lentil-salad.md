@@ -128,16 +128,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 586
-    energyKj: 2452
-    protein_g: 24.4
+    energyKcal: 577
+    energyKj: 2413
+    protein_g: 24.1
     fat_g: 29.6
     satFat_g: 7.2
-    carbs_g: 60
+    carbs_g: 58.4
     fiber_g: 10
     sugar_g: 14.7
     sodium_mg: 585
-    availableCarb_g: 50
+    availableCarb_g: 48.3
   glycemic:
     gi: 27
     gl: 13
@@ -152,26 +152,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
     score: 6
     band: moderate
-    nrf: 32.6
-    nr: 43.2
-    lim: 10.6
+    nrf: 33
+    nr: 43.7
+    lim: 10.8
     penalties:
-      satFat: 6.2
+      satFat: 6.3
       freeSugar: 0.1
-      sodium: 4.3
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "walnuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -199,7 +199,7 @@ nutrition:
     choline: 15
     selenium: 10
   processing:
-    minimallyProcessedPct: 86.2
+    minimallyProcessedPct: 85.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

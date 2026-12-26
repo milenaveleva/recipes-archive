@@ -120,16 +120,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1702
+    energyKcal: 415
+    energyKj: 1737
     protein_g: 16
     fat_g: 17.8
     satFat_g: 3.4
     carbs_g: 52.5
     fiber_g: 12
     sugar_g: 33
-    sodium_mg: 17
-    availableCarb_g: 40.4
+    sodium_mg: 23
+    availableCarb_g: 40.5
   glycemic:
     gi: 48
     gl: 19
@@ -150,20 +150,20 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53
-    nr: 61.2
-    lim: 8.2
+    nrf: 51.9
+    nr: 59.9
+    lim: 8.1
     penalties:
-      satFat: 4.2
-      freeSugar: 3.8
+      satFat: 4.1
+      freeSugar: 3.7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 22
+        pct: 23
       - name: "frozen blueberries"
-        pct: 20
-      - name: "silken tofu"
+        pct: 21
+      - name: "Medjool date"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -178,17 +178,17 @@ nutrition:
     zinc: 30
     vitC: 28
     iron: 25
+    vitB6: 24
+    thiamin: 22
     folate: 22
     potassium: 21
-    thiamin: 19
     pantothenicAcid: 18
-    vitB6: 16
+    riboflavin: 14
     vitE: 12
     vitA: 11
-    riboflavin: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 83.3
+    minimallyProcessedPct: 84.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

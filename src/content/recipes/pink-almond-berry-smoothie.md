@@ -26,7 +26,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 40
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -68,14 +68,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 93
-    energyKj: 391
+    energyKcal: 92
+    energyKj: 383
     protein_g: 2.1
-    fat_g: 2.7
+    fat_g: 2.6
     satFat_g: 0.2
     carbs_g: 17.4
-    fiber_g: 5
-    sugar_g: 10
+    fiber_g: 5.1
+    sugar_g: 10.3
     sodium_mg: 161
     availableCarb_g: 12.3
   glycemic:
@@ -98,61 +98,60 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 94.7
-    nr: 107.7
-    lim: 13
+    nrf: 105.1
+    nr: 118.5
+    lim: 13.3
     penalties:
       satFat: 1.1
-      freeSugar: 4.4
-      sodium: 7.5
+      freeSugar: 4.6
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "almond milk"
-        pct: 36
+        pct: 37
       - name: "blueberries"
-        pct: 27
+        pct: 29
       - name: "raspberries"
-        pct: 22
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 43
+    vitC: 51
     manganese: 30
     vitK: 17
     copper: 15
     vitE: 12
   processing:
-    minimallyProcessedPct: 64.4
+    minimallyProcessedPct: 63.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 2.777
+    load: 1.843
     estimatedShare: 0
     ratios:
       oligos: 0.272
-      fructose: 2.777
+      fructose: 1.843
       polyols: 0.2
       lactose: 0
     perServing:
       fructan_g: 0.049
       gos_g: 0.033
-      excessFructose_g: 0.416
+      excessFructose_g: 0.276
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.04
-      total_g: 0.538
+      total_g: 0.398
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

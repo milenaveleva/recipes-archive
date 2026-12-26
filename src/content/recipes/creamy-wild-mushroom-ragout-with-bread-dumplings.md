@@ -197,9 +197,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 498
-    energyKj: 2085
-    protein_g: 12.5
+    energyKcal: 501
+    energyKj: 2097
+    protein_g: 12.3
     fat_g: 37.5
     satFat_g: 5.3
     carbs_g: 30.8
@@ -221,16 +221,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.4
-    nr: 38.3
-    lim: 8
+    nrf: 28.7
+    nr: 36.6
+    lim: 7.9
     penalties:
       satFat: 5.3
       freeSugar: 0.8
@@ -238,7 +238,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 34
       - name: "plant-based cooking cream"
         pct: 29
       - name: "whole-wheat bread rolls"
@@ -247,7 +247,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 78
-    vitE: 74
+    vitE: 67
     selenium: 59
     riboflavin: 47
     pantothenicAcid: 44
@@ -266,8 +266,8 @@ nutrition:
     vitA: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 51.4
-    ultraProcessedPct: 48.6
+    minimallyProcessedPct: 51.6
+    ultraProcessedPct: 48.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -283,7 +283,7 @@ nutrition:
     ratios:
       oligos: 12.122
       fructose: 0.02
-      polyols: 8.269
+      polyols: 8.746
       lactose: 0
     perServing:
       fructan_g: 1.983
@@ -291,8 +291,8 @@ nutrition:
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0.096
-      mannitol_g: 1.654
-      total_g: 4.408
+      mannitol_g: 1.749
+      total_g: 4.503
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

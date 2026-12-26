@@ -98,18 +98,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 130
-    energyKj: 544
+    energyKcal: 125
+    energyKj: 524
     protein_g: 9.2
     fat_g: 5.3
     satFat_g: 0.7
-    carbs_g: 12.1
+    carbs_g: 11.7
     fiber_g: 2.9
     sugar_g: 2.9
     sodium_mg: 78
-    availableCarb_g: 9.3
+    availableCarb_g: 8.9
   glycemic:
-    gi: 36
+    gi: 35
     gl: 3
     giBand: low
     glBand: low
@@ -129,21 +129,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 49.6
-    lim: 5.4
+    nrf: 45.7
+    nr: 51.3
+    lim: 5.6
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 46
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "canned light tuna in water"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -153,7 +153,7 @@ nutrition:
     manganese: 29
     folate: 10
   processing:
-    minimallyProcessedPct: 81.2
+    minimallyProcessedPct: 80.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -183,9 +183,9 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

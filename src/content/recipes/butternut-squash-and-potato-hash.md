@@ -108,12 +108,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1300
-    protein_g: 8.4
+    energyKcal: 313
+    energyKj: 1308
+    protein_g: 8.3
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 73.4
+    carbs_g: 73.3
     fiber_g: 11.3
     sugar_g: 9.1
     sodium_mg: 195
@@ -127,7 +127,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -139,8 +139,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 126.8
-    nr: 130.1
+    nrf: 125.9
+    nr: 129.2
     lim: 3.3
     penalties:
       satFat: 0.4
@@ -149,9 +149,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 56
+        pct: 54
       - name: "butternut squash"
-        pct: 30
+        pct: 32
       - name: "onion"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -212,9 +212,9 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

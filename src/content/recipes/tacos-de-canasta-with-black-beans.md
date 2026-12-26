@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 493
-    energyKj: 2064
-    protein_g: 11.9
+    energyKcal: 486
+    energyKj: 2033
+    protein_g: 11.7
     fat_g: 25.3
     satFat_g: 2.7
-    carbs_g: 58.7
+    carbs_g: 57.9
     fiber_g: 10.3
     sugar_g: 4
     sodium_mg: 16
-    availableCarb_g: 48.4
+    availableCarb_g: 47.6
   glycemic:
     gi: 40
     gl: 18
@@ -128,32 +128,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 43.6
+    nrf: 37.9
+    nr: 41
     lim: 3
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 41
+        pct: 43
       - name: "corn tortillas"
-        pct: 29
+        pct: 30
       - name: "black beans"
-        pct: 23
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 69
+    vitE: 53
     folate: 49
     copper: 41
     manganese: 33
@@ -169,8 +169,8 @@ nutrition:
     zinc: 13
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 70.8
-    ultraProcessedPct: 29.2
+    minimallyProcessedPct: 70.4
+    ultraProcessedPct: 29.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

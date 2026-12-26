@@ -96,30 +96,30 @@ ingredients:
   - raw: 1 tbsp apple cider vinegar
     group: Dressing
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: apple cider vinegar
-    grams: 20
-    milliliters: 14.7868
+    grams: 20.3
+    milliliters: 20
     fdcId: 173469
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp pure maple syrup
     group: Dressing
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: pure maple syrup
-    grams: 40
-    milliliters: 29.5736
+    grams: 54.1
+    milliliters: 40
     fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp wholegrain mustard
     group: Dressing
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: wholegrain mustard
     grams: 20
-    milliliters: 14.7868
+    milliliters: 20
     fdcId: 83170365
     matchConfidence: high
     cooking: raw
@@ -133,60 +133,60 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 630
-    protein_g: 8
-    fat_g: 7.7
+    energyKcal: 159
+    energyKj: 665
+    protein_g: 7.8
+    fat_g: 7.6
     satFat_g: 1.9
-    carbs_g: 16.1
-    fiber_g: 4.7
-    sugar_g: 9.8
+    carbs_g: 17.1
+    fiber_g: 4.6
+    sugar_g: 10.8
     sodium_mg: 221
-    availableCarb_g: 11.4
+    availableCarb_g: 12.5
   glycemic:
-    gi: 36
-    gl: 4
+    gi: 38
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 77
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 9
     band: high
-    nrf: 129.9
-    nr: 146.6
-    lim: 16.7
+    nrf: 121.2
+    nr: 138.3
+    lim: 17.1
     penalties:
-      satFat: 6.3
-      freeSugar: 4
-      sodium: 6.4
+      satFat: 5.9
+      freeSugar: 5.1
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 33
+        pct: 31
       - name: "sun-dried tomatoes"
         pct: 14
       - name: "feta"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 109
     vitK: 58
+    manganese: 34
     copper: 31
-    manganese: 31
-    riboflavin: 22
+    riboflavin: 23
     niacin: 16
     magnesium: 15
     potassium: 15
@@ -195,12 +195,13 @@ nutrition:
     vitB6: 13
     folate: 12
     iron: 12
+    thiamin: 10
     pantothenicAcid: 10
     vitB12: 10
     calcium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 83.8
+    minimallyProcessedPct: 84.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -209,11 +210,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.417
+    load: 7.418
     estimatedShare: 0.203
     ratios:
       oligos: 0.747
-      fructose: 6.226
+      fructose: 6.227
       polyols: 1.191
       lactose: 0.002
     perServing:

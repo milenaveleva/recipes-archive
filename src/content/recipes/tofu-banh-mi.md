@@ -246,16 +246,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1796
+    energyKcal: 438
+    energyKj: 1832
     protein_g: 26
     fat_g: 20.5
     satFat_g: 3.4
     carbs_g: 40.6
-    fiber_g: 6.3
+    fiber_g: 6.2
     sugar_g: 13.6
     sodium_mg: 947
-    availableCarb_g: 34.3
+    availableCarb_g: 34.4
   glycemic:
     gi: 63
     gl: 21
@@ -268,28 +268,28 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.99
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 48.9
-    nr: 65.5
-    lim: 16.6
+    nrf: 46.7
+    nr: 63
+    lim: 16.3
     penalties:
       satFat: 3.9
-      freeSugar: 3.1
-      sodium: 9.6
-    coverage: 1
+      freeSugar: 3
+      sodium: 9.4
+    coverage: 0.99
     energySources:
       - name: "firm tofu"
-        pct: 34
+        pct: 35
       - name: "piece whole-wheat baguette"
-        pct: 22
+        pct: 21
       - name: "avocado oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -305,9 +305,9 @@ nutrition:
     riboflavin: 30
     magnesium: 28
     phosphorus: 28
-    vitE: 27
     folate: 26
     zinc: 23
+    vitE: 22
     iron: 21
     vitB6: 20
     vitC: 19
@@ -316,8 +316,8 @@ nutrition:
     vitB12: 14
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 41.8
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 41.5
+    ultraProcessedPct: 1.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -327,31 +327,29 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.077
-    estimatedShare: 0.413
+    load: 2.081
+    estimatedShare: 0.412
     ratios:
-      oligos: 2.077
-      fructose: 1.301
-      polyols: 0.563
-      lactose: 1.043
+      oligos: 2.081
+      fructose: 1.267
+      polyols: 1.958
+      lactose: 1.6
     perServing:
-      fructan_g: 0.295
+      fructan_g: 0.296
       gos_g: 0.254
-      excessFructose_g: 0.195
-      lactose_g: 1.043
-      sorbitol_g: 0.03
-      mannitol_g: 0.113
-      total_g: 1.93
+      excessFructose_g: 0.19
+      lactose_g: 1.6
+      sorbitol_g: 0.07
+      mannitol_g: 0.392
+      total_g: 2.802
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

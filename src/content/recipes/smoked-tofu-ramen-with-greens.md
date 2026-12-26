@@ -110,16 +110,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1736
+    energyKcal: 409
+    energyKj: 1710
     protein_g: 16
     fat_g: 14.9
     satFat_g: 1.9
-    carbs_g: 55.2
+    carbs_g: 54.9
     fiber_g: 4.6
     sugar_g: 2.9
-    sodium_mg: 1050
-    availableCarb_g: 50.6
+    sodium_mg: 1051
+    availableCarb_g: 50.3
   glycemic:
     gi: 50
     gl: 25
@@ -128,8 +128,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -141,40 +141,40 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.1
-    nr: 45.4
-    lim: 13.3
+    nrf: 33.5
+    nr: 47
+    lim: 13.5
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 11
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "blocks brown rice ramen noodles"
-        pct: 58
+        pct: 57
       - name: "smoked tofu"
         pct: 20
       - name: "avocado oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 183
-    manganese: 49
-    magnesium: 39
-    vitE: 29
-    vitC: 25
+    manganese: 51
+    magnesium: 41
+    vitC: 29
+    vitE: 24
     niacin: 21
-    copper: 19
+    copper: 20
     vitA: 16
+    iron: 15
     riboflavin: 14
-    iron: 14
     phosphorus: 12
-    calcium: 10
+    calcium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 76.8
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,31 +184,28 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.826
+    load: 0.825
     estimatedShare: 0.543
     ratios:
-      oligos: 0.826
-      fructose: 0.37
+      oligos: 0.825
+      fructose: 0.36
       polyols: 0.206
       lactose: 0
     perServing:
       fructan_g: 0.078
       gos_g: 0.142
-      excessFructose_g: 0.056
+      excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0.041
       mannitol_g: 0
-      total_g: 0.316
+      total_g: 0.315
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

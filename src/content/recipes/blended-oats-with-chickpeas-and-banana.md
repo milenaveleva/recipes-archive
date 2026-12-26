@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 85
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: boiled
     liquid: drained
@@ -107,26 +107,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1674
-    protein_g: 19.4
-    fat_g: 8.4
+    energyKcal: 381
+    energyKj: 1596
+    protein_g: 19
+    fat_g: 8.1
     satFat_g: 1
-    carbs_g: 67.9
-    fiber_g: 8.5
-    sugar_g: 27.3
+    carbs_g: 62.3
+    fiber_g: 7.9
+    sugar_g: 23.9
     sodium_mg: 147
-    availableCarb_g: 58.9
+    availableCarb_g: 53.9
   glycemic:
     gi: 54
-    gl: 32
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -137,41 +137,41 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 44.2
+    nrf: 41.9
+    nr: 44.9
     lim: 2.9
     penalties:
       satFat: 1.3
       freeSugar: 0
-      sodium: 1.6
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 27
+        pct: 26
       - name: "Medjool dates"
-        pct: 17
+        pct: 15
       - name: "oat milk"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 71
-    copper: 37
-    magnesium: 32
-    niacin: 30
-    iron: 29
+    manganese: 104
+    copper: 47
+    niacin: 32
+    magnesium: 31
+    iron: 28
+    thiamin: 25
+    vitB6: 23
+    phosphorus: 23
     vitC: 20
-    vitB6: 20
-    thiamin: 18
-    folate: 17
-    phosphorus: 17
+    zinc: 19
+    pantothenicAcid: 18
+    folate: 18
     potassium: 15
-    pantothenicAcid: 13
-    zinc: 13
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 9.2
-    band: minimally-processed
+    minimallyProcessedPct: 75.6
+    ultraProcessedPct: 10.1
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "scoop unsweetened pea protein powder"
@@ -183,18 +183,18 @@ nutrition:
     load: 5.165
     estimatedShare: 0.08
     ratios:
-      oligos: 3.021
+      oligos: 3.065
       fructose: 0.268
       polyols: 5.165
       lactose: 0.005
     perServing:
-      fructan_g: 0.495
-      gos_g: 0.316
+      fructan_g: 0.51
+      gos_g: 0.314
       excessFructose_g: 0.04
       lactose_g: 0.005
-      sorbitol_g: 0.09
+      sorbitol_g: 0.095
       mannitol_g: 1.033
-      total_g: 1.979
+      total_g: 1.996
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

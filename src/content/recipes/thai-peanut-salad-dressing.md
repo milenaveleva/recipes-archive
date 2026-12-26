@@ -100,7 +100,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 62
-    energyKj: 258
+    energyKj: 260
     protein_g: 7.2
     fat_g: 0.1
     satFat_g: 0
@@ -130,19 +130,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.8
-    nr: 76.1
-    lim: 23.3
+    nrf: 52.5
+    nr: 75.6
+    lim: 23.1
     penalties:
       satFat: 0.1
       freeSugar: 10.4
-      sodium: 12.7
+      sodium: 12.6
     coverage: 1
     energySources:
       - name: "powdered peanut butter"
-        pct: 69
+        pct: 67
       - name: "honey"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -152,7 +152,7 @@ nutrition:
     magnesium: 12
   processing:
     minimallyProcessedPct: 94.4
-    ultraProcessedPct: 2.5
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -162,17 +162,17 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.4
+    load: 1.396
     estimatedShare: 0
     ratios:
       oligos: 1.075
-      fructose: 1.4
+      fructose: 1.396
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.232
       gos_g: 0.015
-      excessFructose_g: 0.21
+      excessFructose_g: 0.209
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

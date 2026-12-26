@@ -59,7 +59,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp garlic powder
@@ -156,23 +156,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1836
-    protein_g: 16.2
+    energyKcal: 444
+    energyKj: 1857
+    protein_g: 16.1
     fat_g: 21.3
     satFat_g: 2.9
-    carbs_g: 52.8
+    carbs_g: 52.9
     fiber_g: 11.9
-    sugar_g: 17
+    sugar_g: 16.9
     sodium_mg: 402
-    availableCarb_g: 40.8
+    availableCarb_g: 40.9
   glycemic:
-    gi: 57
+    gi: 56
     gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -1
@@ -187,19 +187,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.1
-    nr: 74.4
-    lim: 11.3
+    nrf: 62.4
+    nr: 73.6
+    lim: 11.2
     penalties:
       satFat: 3.3
-      freeSugar: 4.1
-      sodium: 4
+      freeSugar: 4
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 39
+        pct: 40
       - name: "chickpeas"
-        pct: 19
+        pct: 17
       - name: "medium-large sweet potato"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -208,7 +208,7 @@ nutrition:
     vitC: 126
     copper: 82
     manganese: 78
-    vitK: 70
+    vitK: 69
     thiamin: 47
     niacin: 34
     vitA: 31
@@ -223,6 +223,7 @@ nutrition:
     potassium: 19
     iron: 18
     calcium: 17
+    selenium: 15
   processing:
     minimallyProcessedPct: 94.8
     ultraProcessedPct: 0

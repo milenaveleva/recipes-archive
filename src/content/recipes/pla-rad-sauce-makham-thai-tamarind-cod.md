@@ -85,7 +85,7 @@ ingredients:
     milliliters: 50
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.4
+    eatenFraction: 0.126
     cooking: fried
   - raw: 2 tbsp water
     group: Tamarind sauce and oil
@@ -121,7 +121,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 10 g coriander, fresh
@@ -136,72 +136,74 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 738
-    energyKj: 3087
-    protein_g: 44.5
-    fat_g: 20.4
-    satFat_g: 2.9
-    carbs_g: 95.1
+    energyKcal: 594
+    energyKj: 2487
+    protein_g: 42.8
+    fat_g: 6.7
+    satFat_g: 1
+    carbs_g: 93.5
     fiber_g: 5.5
-    sugar_g: 18.4
+    sugar_g: 17.6
     sodium_mg: 1558
-    availableCarb_g: 89.6
+    availableCarb_g: 88
   glycemic:
     gi: 68
-    gl: 58
+    gl: 57
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 21.4
-    nr: 34.6
-    lim: 13.2
+    nrf: 25.8
+    nr: 40.6
+    lim: 14.9
     penalties:
-      satFat: 1.9
-      freeSugar: 2.1
-      sodium: 9.2
+      satFat: 0.9
+      freeSugar: 2.6
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 40
+        pct: 48
       - name: "cod fillets"
-        pct: 21
-      - name: "sunflower oil"
-        pct: 11
+        pct: 24
+      - name: "cornstarch"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 111
-    niacin: 84
-    magnesium: 48
-    vitE: 42
-    vitB6: 39
-    thiamin: 36
-    copper: 36
+    manganese: 112
+    niacin: 83
+    magnesium: 49
+    vitB6: 41
+    thiamin: 37
+    copper: 37
     selenium: 31
     potassium: 27
-    phosphorus: 23
+    phosphorus: 24
+    pantothenicAcid: 21
+    vitE: 19
     zinc: 19
-    pantothenicAcid: 17
+    vitC: 17
+    vitK: 15
     iron: 15
-    vitK: 14
     riboflavin: 10
+    folate: 10
   processing:
-    minimallyProcessedPct: 90
+    minimallyProcessedPct: 98.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -214,17 +216,17 @@ nutrition:
     estimatedShare: 0.09
     ratios:
       oligos: 28.069
-      fructose: 4.23
-      polyols: 0.165
+      fructose: 4.392
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 5.468
       gos_g: 0.163
-      excessFructose_g: 0.635
+      excessFructose_g: 0.659
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 6.298
+      total_g: 6.294
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

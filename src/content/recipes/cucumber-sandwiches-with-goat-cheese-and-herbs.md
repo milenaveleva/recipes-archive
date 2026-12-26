@@ -82,8 +82,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 806
+    energyKcal: 189
+    energyKj: 789
     protein_g: 11.6
     fat_g: 7.4
     satFat_g: 4.3
@@ -106,23 +106,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 26.4
-    nr: 45.6
-    lim: 19.3
+    nrf: 26.9
+    nr: 46.6
+    lim: 19.7
     penalties:
-      satFat: 11.2
+      satFat: 11.4
       freeSugar: 1.6
-      sodium: 6.6
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "whole-grain sandwich bread"
-        pct: 52
+        pct: 51
       - name: "fresh goat cheese"
         pct: 24
       - name: "semi-fat quark"
@@ -139,8 +139,8 @@ nutrition:
     copper: 13
     magnesium: 11
   processing:
-    minimallyProcessedPct: 24
-    ultraProcessedPct: 52.3
+    minimallyProcessedPct: 25.2
+    ultraProcessedPct: 50.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -155,7 +155,7 @@ nutrition:
     ratios:
       oligos: 0.955
       fructose: 3.419
-      polyols: 0.25
+      polyols: 0.018
       lactose: 1.279
     perServing:
       fructan_g: 0.175
@@ -163,8 +163,8 @@ nutrition:
       excessFructose_g: 0.513
       lactose_g: 1.279
       sorbitol_g: 0
-      mannitol_g: 0.05
-      total_g: 2.093
+      mannitol_g: 0.004
+      total_g: 2.046
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -172,7 +172,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -135,7 +135,7 @@ nutrition:
     score: 8
     band: high
     nrf: 93.3
-    nr: 98.4
+    nr: 98.3
     lim: 5
     penalties:
       satFat: 3.5
@@ -144,9 +144,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 42
+        pct: 43
       - name: "savoy cabbage"
-        pct: 24
+        pct: 23
       - name: "sunflower seeds"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -169,8 +169,8 @@ nutrition:
     iron: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 88.3
-    ultraProcessedPct: 11.7
+    minimallyProcessedPct: 89
+    ultraProcessedPct: 11
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -185,27 +185,27 @@ nutrition:
     ratios:
       oligos: 3.591
       fructose: 0.197
-      polyols: 1.636
+      polyols: 1.124
       lactose: 0.135
     perServing:
       fructan_g: 0.612
       gos_g: 0.195
       excessFructose_g: 0.029
       lactose_g: 0.135
-      sorbitol_g: 0.327
+      sorbitol_g: 0.225
       mannitol_g: 0
-      total_g: 1.299
+      total_g: 1.197
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

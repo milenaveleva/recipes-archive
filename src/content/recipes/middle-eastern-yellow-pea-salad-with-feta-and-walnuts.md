@@ -149,19 +149,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1426
-    energyKj: 5965
-    protein_g: 61.9
+    energyKcal: 1416
+    energyKj: 5923
+    protein_g: 61.2
     fat_g: 65.6
     satFat_g: 17.1
-    carbs_g: 163.1
+    carbs_g: 159.2
     fiber_g: 28.1
-    sugar_g: 22.8
+    sugar_g: 22.7
     sodium_mg: 1637
-    availableCarb_g: 135
+    availableCarb_g: 131.1
   glycemic:
     gi: 36
-    gl: 46
+    gl: 45
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -180,9 +180,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.3
-    nr: 38.7
-    lim: 11.3
+    nrf: 27.4
+    nr: 38.8
+    lim: 11.4
     penalties:
       satFat: 6
       freeSugar: 0.4
@@ -190,7 +190,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "yellow split peas"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 17
       - name: "feta"
@@ -203,7 +203,7 @@ nutrition:
     copper: 178
     selenium: 115
     thiamin: 105
-    niacin: 104
+    niacin: 103
     zinc: 87
     riboflavin: 82
     phosphorus: 80
@@ -220,8 +220,8 @@ nutrition:
     vitA: 22
     choline: 11
   processing:
-    minimallyProcessedPct: 73.9
-    ultraProcessedPct: 11.9
+    minimallyProcessedPct: 73.5
+    ultraProcessedPct: 12.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -236,7 +236,7 @@ nutrition:
     ratios:
       oligos: 18.364
       fructose: 8.646
-      polyols: 0.75
+      polyols: 0.053
       lactose: 0.031
     perServing:
       fructan_g: 3.159
@@ -244,8 +244,8 @@ nutrition:
       excessFructose_g: 1.297
       lactose_g: 0.031
       sorbitol_g: 0
-      mannitol_g: 0.15
-      total_g: 5.901
+      mannitol_g: 0.011
+      total_g: 5.762
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

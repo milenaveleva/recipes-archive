@@ -110,8 +110,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 856
+    energyKcal: 211
+    energyKj: 884
     protein_g: 2.7
     fat_g: 5.3
     satFat_g: 0.7
@@ -141,18 +141,18 @@ nutrition:
     score: 2
     band: poor
     nrf: -1.3
-    nr: 20.7
-    lim: 22.1
+    nr: 20.1
+    lim: 21.4
     penalties:
-      satFat: 1.8
-      freeSugar: 18.7
+      satFat: 1.7
+      freeSugar: 18.1
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 43
+        pct: 42
       - name: "honey"
-        pct: 34
+        pct: 36
       - name: "plant-based whipping cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,8 +163,8 @@ nutrition:
     vitE: 13
     copper: 12
   processing:
-    minimallyProcessedPct: 42
-    ultraProcessedPct: 14.9
+    minimallyProcessedPct: 43.7
+    ultraProcessedPct: 14.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,6 +196,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

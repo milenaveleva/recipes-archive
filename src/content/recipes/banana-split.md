@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: frozen strawberries
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -190,15 +190,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 995
-    energyKj: 4164
+    energyKcal: 1031
+    energyKj: 4314
     protein_g: 10.7
     fat_g: 2.7
     satFat_g: 0.8
     carbs_g: 253.9
-    fiber_g: 27.6
-    sugar_g: 163.7
-    sodium_mg: 22
+    fiber_g: 27.7
+    sugar_g: 164.2
+    sodium_mg: 21
     availableCarb_g: 225.6
   glycemic:
     gi: 49
@@ -208,8 +208,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -220,17 +220,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.6
-    nr: 75.6
-    lim: 13
+    nrf: 61.9
+    nr: 74.4
+    lim: 12.5
     penalties:
       satFat: 0.4
-      freeSugar: 12.5
+      freeSugar: 12.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "frozen bananas"
-        pct: 47
+        pct: 48
       - name: "Medjool dates"
         pct: 13
       - name: "bananas"
@@ -238,12 +238,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 451
+    vitC: 465
     manganese: 183
     vitB6: 152
     copper: 83
     potassium: 65
-    magnesium: 58
+    magnesium: 59
     pantothenicAcid: 54
     niacin: 48
     riboflavin: 40
@@ -252,13 +252,13 @@ nutrition:
     thiamin: 22
     phosphorus: 16
     zinc: 16
-    vitE: 15
+    vitE: 14
     choline: 14
     selenium: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 85.6
-    ultraProcessedPct: 14.4
+    minimallyProcessedPct: 85.7
+    ultraProcessedPct: 14.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -273,17 +273,17 @@ nutrition:
     estimatedShare: 0.056
     ratios:
       oligos: 11.953
-      fructose: 4.574
-      polyols: 4.782
+      fructose: 2.825
+      polyols: 4.219
       lactose: 0
     perServing:
       fructan_g: 2.368
       gos_g: 0.023
-      excessFructose_g: 0.686
+      excessFructose_g: 0.424
       lactose_g: 0
-      sorbitol_g: 0.956
+      sorbitol_g: 0.844
       mannitol_g: 0
-      total_g: 4.033
+      total_g: 3.658
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -291,6 +291,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

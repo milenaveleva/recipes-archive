@@ -80,8 +80,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 538
+    energyKcal: 134
+    energyKj: 559
     protein_g: 1.9
     fat_g: 6.5
     satFat_g: 1.4
@@ -111,18 +111,18 @@ nutrition:
     score: 3
     band: low
     nrf: 1.1
-    nr: 22.5
-    lim: 21.4
+    nr: 21.7
+    lim: 20.6
     penalties:
-      satFat: 5.3
-      freeSugar: 13
-      sodium: 3.1
+      satFat: 5.1
+      freeSugar: 12.5
+      sodium: 3
     coverage: 1
     energySources:
       - name: "graham crackers"
-        pct: 37
+        pct: 36
       - name: "semisweet chocolate (about 60 %)"
-        pct: 25
+        pct: 27
       - name: "pecan halves"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -131,8 +131,8 @@ nutrition:
     manganese: 18
     copper: 11
   processing:
-    minimallyProcessedPct: 37.7
-    ultraProcessedPct: 25.1
+    minimallyProcessedPct: 37.4
+    ultraProcessedPct: 26.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

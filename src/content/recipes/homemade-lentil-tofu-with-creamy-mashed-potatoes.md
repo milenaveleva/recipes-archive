@@ -120,7 +120,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -156,19 +156,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 566
-    energyKj: 2370
-    protein_g: 21.9
-    fat_g: 16.4
-    satFat_g: 2.6
-    carbs_g: 85
-    fiber_g: 11.9
-    sugar_g: 7.7
+    energyKcal: 532
+    energyKj: 2226
+    protein_g: 21.6
+    fat_g: 15.8
+    satFat_g: 2.5
+    carbs_g: 80.8
+    fiber_g: 11.5
+    sugar_g: 7.5
     sodium_mg: 428
-    availableCarb_g: 73.1
+    availableCarb_g: 69.3
   glycemic:
-    gi: 51
-    gl: 36
+    gi: 50
+    gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -186,45 +186,45 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.3
-    nr: 43.9
-    lim: 5.6
+    nrf: 40.4
+    nr: 46.3
+    lim: 5.9
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.5
     coverage: 1
     energySources:
-      - name: "floury potatoes"
-        pct: 34
       - name: "red lentils"
+        pct: 33
+      - name: "floury potatoes"
         pct: 32
       - name: "rapeseed or sunflower oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 83
+    copper: 87
     manganese: 60
     vitB6: 53
-    vitC: 46
+    vitC: 47
     niacin: 44
     vitK: 39
-    thiamin: 35
-    iron: 29
-    potassium: 29
-    phosphorus: 28
+    thiamin: 36
+    iron: 30
+    potassium: 30
+    phosphorus: 29
+    zinc: 25
+    folate: 24
     magnesium: 24
-    zinc: 24
-    folate: 22
-    vitE: 21
+    vitE: 18
     riboflavin: 18
-    pantothenicAcid: 17
+    pantothenicAcid: 18
     vitB12: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 93.2
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 92.8
+    ultraProcessedPct: 1.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -240,28 +240,26 @@ nutrition:
       oligos: 6.75
       fructose: 0.141
       polyols: 0.024
-      lactose: 0.978
+      lactose: 1.5
     perServing:
       fructan_g: 1.024
       gos_g: 0.645
       excessFructose_g: 0.021
-      lactose_g: 0.978
+      lactose_g: 1.5
       sorbitol_g: 0
       mannitol_g: 0.005
-      total_g: 2.673
+      total_g: 3.195
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

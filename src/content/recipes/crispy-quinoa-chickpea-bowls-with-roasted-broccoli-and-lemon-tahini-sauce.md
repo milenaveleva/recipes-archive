@@ -91,7 +91,7 @@ ingredients:
     group: Tahini sauce
     item: zest of 1 Meyer lemon
     grams: 3
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 45 ml Meyer lemon juice
@@ -199,26 +199,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1084
-    energyKj: 4534
-    protein_g: 35.9
+    energyKcal: 1082
+    energyKj: 4529
+    protein_g: 35.7
     fat_g: 56.6
     satFat_g: 8.2
-    carbs_g: 121.4
-    fiber_g: 23.8
-    sugar_g: 19.3
+    carbs_g: 120.3
+    fiber_g: 24.8
+    sugar_g: 18.9
     sodium_mg: 196
-    availableCarb_g: 96.8
+    availableCarb_g: 94.7
   glycemic:
     gi: 45
-    gl: 42
+    gl: 41
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 83
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -230,8 +230,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.8
-    nr: 55.7
+    nrf: 49.7
+    nr: 55.5
     lim: 5.9
     penalties:
       satFat: 3.8
@@ -242,9 +242,9 @@ nutrition:
       - name: "quinoa"
         pct: 26
       - name: "tahini"
-        pct: 21
-      - name: "chickpeas"
-        pct: 18
+        pct: 22
+      - name: "extra virgin olive oil"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -256,20 +256,20 @@ nutrition:
     thiamin: 89
     niacin: 77
     phosphorus: 74
-    vitE: 67
     vitB6: 67
     magnesium: 67
     riboflavin: 64
+    vitE: 62
+    pantothenicAcid: 62
     zinc: 62
-    pantothenicAcid: 60
     iron: 44
     potassium: 40
+    selenium: 38
     choline: 28
     calcium: 27
-    selenium: 23
     vitA: 10
   processing:
-    minimallyProcessedPct: 99.6
+    minimallyProcessedPct: 99.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -278,21 +278,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.447
-    estimatedShare: 0.02
+    load: 9.13
+    estimatedShare: 0.493
     ratios:
-      oligos: 8.895
-      fructose: 5.285
-      polyols: 4.161
+      oligos: 8.894
+      fructose: 5.279
+      polyols: 3.851
       lactose: 0.42
     perServing:
-      fructan_g: 1.089
+      fructan_g: 1.088
       gos_g: 1.318
-      excessFructose_g: 0.793
+      excessFructose_g: 0.792
       lactose_g: 0.42
-      sorbitol_g: 0.832
+      sorbitol_g: 0.77
       mannitol_g: 0.075
-      total_g: 4.527
+      total_g: 4.463
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

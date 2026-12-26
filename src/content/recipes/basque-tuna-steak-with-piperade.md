@@ -117,23 +117,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 509
-    energyKj: 2130
-    protein_g: 53.3
+    energyKcal: 480
+    energyKj: 2010
+    protein_g: 50.6
     fat_g: 21.8
     satFat_g: 3.4
-    carbs_g: 25.4
-    fiber_g: 6.3
-    sugar_g: 13
+    carbs_g: 23.9
+    fiber_g: 6.1
+    sugar_g: 12.1
     sodium_mg: 285
-    availableCarb_g: 18.1
+    availableCarb_g: 16.9
   glycemic:
     gi: 33
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 36
   nutriScore:
     grade: A
     points: -5
@@ -141,39 +141,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
     score: 8
     band: high
-    nrf: 94
-    nr: 99.7
-    lim: 5.7
+    nrf: 96.8
+    nr: 102.9
+    lim: 6.1
     penalties:
-      satFat: 3.3
+      satFat: 3.5
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "fresh tuna steak"
-        pct: 43
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 37
       - name: "canned chopped tomatoes"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 332
-    niacin: 304
+    niacin: 301
     vitC: 201
     vitB12: 156
     vitB6: 141
     vitK: 93
-    vitE: 57
     phosphorus: 52
+    vitE: 49
     copper: 46
     riboflavin: 36
     potassium: 35
@@ -188,7 +188,7 @@ nutrition:
     vitD: 15
     zinc: 14
   processing:
-    minimallyProcessedPct: 93.7
+    minimallyProcessedPct: 92.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -216,14 +216,13 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -54,8 +54,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 98
-    energyKj: 411
+    energyKcal: 97
+    energyKj: 407
     protein_g: 3.6
     fat_g: 4.2
     satFat_g: 1
@@ -84,9 +84,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.5
-    nr: 28.2
-    lim: 6.7
+    nrf: 21.7
+    nr: 28.5
+    lim: 6.8
     penalties:
       satFat: 5.1
       freeSugar: 0
@@ -94,7 +94,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 45
+        pct: 46
       - name: "eggs"
         pct: 30
       - name: "extra virgin olive oil"
@@ -105,7 +105,7 @@ nutrition:
     manganese: 23
     selenium: 12
   processing:
-    minimallyProcessedPct: 90.8
+    minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

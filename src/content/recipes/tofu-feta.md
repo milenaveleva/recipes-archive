@@ -92,8 +92,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 146
-    energyKj: 610
+    energyKcal: 154
+    energyKj: 646
     protein_g: 16.5
     fat_g: 8.1
     satFat_g: 1.2
@@ -123,17 +123,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.8
-    nr: 87.9
-    lim: 7.1
+    nrf: 76.2
+    nr: 82.9
+    lim: 6.7
     penalties:
-      satFat: 4
+      satFat: 3.8
       freeSugar: 0.2
-      sodium: 2.9
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "super firm tofu"
-        pct: 90
+        pct: 91
       - name: "white miso"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -150,7 +150,7 @@ nutrition:
     zinc: 14
     magnesium: 13
   processing:
-    minimallyProcessedPct: 5.4
+    minimallyProcessedPct: 4.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -164,7 +164,7 @@ nutrition:
     ratios:
       oligos: 2.173
       fructose: 0.136
-      polyols: 0.002
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.338
@@ -179,7 +179,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

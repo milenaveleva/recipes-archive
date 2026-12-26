@@ -67,8 +67,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 918
+    energyKcal: 226
+    energyKj: 944
     protein_g: 3.9
     fat_g: 11
     satFat_g: 3
@@ -97,21 +97,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.8
-    nr: 42.2
-    lim: 7.4
+    nrf: 33.8
+    nr: 41
+    lim: 7.2
     penalties:
-      satFat: 6.9
+      satFat: 6.7
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
-        pct: 35
+        pct: 34
       - name: "sour cherries"
-        pct: 28
+        pct: 29
       - name: "dates"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -121,8 +121,8 @@ nutrition:
     manganese: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 53.3
-    ultraProcessedPct: 46.7
+    minimallyProcessedPct: 54.2
+    ultraProcessedPct: 45.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -133,21 +133,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.544
-    estimatedShare: 0.039
+    load: 7.877
+    estimatedShare: 0.996
     ratios:
       oligos: 2.872
       fructose: 0.034
-      polyols: 6.511
+      polyols: 7.843
       lactose: 0.221
     perServing:
       fructan_g: 0.327
       gos_g: 0.384
       excessFructose_g: 0.005
       lactose_g: 0.221
-      sorbitol_g: 1.302
+      sorbitol_g: 1.569
       mannitol_g: 0
-      total_g: 2.239
+      total_g: 2.505
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

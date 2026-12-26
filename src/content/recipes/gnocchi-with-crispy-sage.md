@@ -19,7 +19,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37.5
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
@@ -70,19 +70,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 675
-    energyKj: 2826
+    energyKcal: 671
+    energyKj: 2806
     protein_g: 17.6
-    fat_g: 26
-    satFat_g: 5.7
-    carbs_g: 95.9
+    fat_g: 27.5
+    satFat_g: 5.9
+    carbs_g: 91.5
     fiber_g: 6.6
-    sugar_g: 8
+    sugar_g: 7.6
     sodium_mg: 762
-    availableCarb_g: 89.3
+    availableCarb_g: 84.9
   glycemic:
     gi: 67
-    gl: 60
+    gl: 57
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -101,32 +101,32 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.6
-    nr: 20.8
-    lim: 9.1
+    nrf: 10.8
+    nr: 20.1
+    lim: 9.3
     penalties:
-      satFat: 4.2
+      satFat: 4.4
       freeSugar: 0
       sodium: 4.9
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 65
+        pct: 63
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 27
       - name: "Parmesan"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 29
+    vitE: 24
     niacin: 19
     manganese: 19
     calcium: 16
     vitK: 15
     magnesium: 12
   processing:
-    minimallyProcessedPct: 26.1
+    minimallyProcessedPct: 28.5
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -156,7 +156,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

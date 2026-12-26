@@ -121,8 +121,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 521
-    energyKj: 2178
+    energyKcal: 527
+    energyKj: 2205
     protein_g: 7.5
     fat_g: 4.8
     satFat_g: 0.6
@@ -151,20 +151,20 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.8
-    nr: 63.9
-    lim: 10.1
+    nrf: 53.2
+    nr: 63.1
+    lim: 9.9
     penalties:
       satFat: 0.6
-      freeSugar: 7.7
-      sodium: 1.9
+      freeSugar: 7.6
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 40
-      - name: "gooseberries"
-        pct: 13
+        pct: 42
       - name: "Medjool date"
+        pct: 13
+      - name: "Medjool date, pitted"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -193,24 +193,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 25.893
-    estimatedShare: 0.037
+    load: 4.789
+    estimatedShare: 0.091
     ratios:
       oligos: 4.789
-      fructose: 5.417
-      polyols: 20.476
+      fructose: 2.277
+      polyols: 1.07
       lactose: 0
     perServing:
       fructan_g: 0.925
       gos_g: 0.069
-      excessFructose_g: 0.812
+      excessFructose_g: 0.341
       lactose_g: 0
-      sorbitol_g: 4.095
+      sorbitol_g: 0.214
       mannitol_g: 0
-      total_g: 5.903
+      total_g: 1.55
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -219,6 +219,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

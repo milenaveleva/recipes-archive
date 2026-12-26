@@ -27,11 +27,11 @@ ingredients:
     cooking: boiled
   - raw: 1.5 tbsp garlic-infused olive oil
     quantity: 1.5
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 20.3
-    milliliters: 22.1802
-    fdcId: 171413
+    grams: 27.4
+    milliliters: 30
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp ground cumin
@@ -52,56 +52,56 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 99
-    energyKj: 413
-    protein_g: 1.3
-    fat_g: 5.5
-    satFat_g: 0.8
-    carbs_g: 12.3
-    fiber_g: 3.6
-    sugar_g: 5.9
+    energyKcal: 108
+    energyKj: 451
+    protein_g: 1.2
+    fat_g: 7.2
+    satFat_g: 1.1
+    carbs_g: 11.2
+    fiber_g: 3.3
+    sugar_g: 5.3
     sodium_mg: 83
-    availableCarb_g: 8.7
+    availableCarb_g: 7.9
   glycemic:
     gi: 31
-    gl: 3
+    gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 9
     band: high
-    nrf: 144.2
-    nr: 151.7
-    lim: 7.5
+    nrf: 137
+    nr: 145.5
+    lim: 8.5
     penalties:
-      satFat: 3.8
+      satFat: 5.1
       freeSugar: 0
-      sodium: 3.7
+      sodium: 3.3
     coverage: 1
     energySources:
-      - name: "carrots"
-        pct: 52
       - name: "garlic-infused olive oil"
-        pct: 45
+        pct: 57
+      - name: "carrots"
+        pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 104
-    vitK: 16
-    vitE: 10
+    vitK: 17
+    vitE: 13
     vitB6: 10
   processing:
     minimallyProcessedPct: 100
@@ -110,32 +110,32 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
+    rating: 10
+    band: high
     lowFodmap: false
-    load: 1.523
-    estimatedShare: 0.008
+    load: 6.481
+    estimatedShare: 1
     ratios:
-      oligos: 1.523
+      oligos: 1.538
       fructose: 0
-      polyols: 1.25
+      polyols: 6.481
       lactose: 0
     perServing:
-      fructan_g: 0.292
+      fructan_g: 0.295
       gos_g: 0.013
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.25
-      total_g: 0.555
+      sorbitol_g: 0.134
+      mannitol_g: 1.296
+      total_g: 1.738
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

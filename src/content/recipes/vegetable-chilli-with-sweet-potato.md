@@ -163,15 +163,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 941
+    energyKcal: 230
+    energyKj: 960
     protein_g: 6.2
     fat_g: 5.7
     satFat_g: 0.9
     carbs_g: 43.1
     fiber_g: 9
     sugar_g: 17.9
-    sodium_mg: 335
+    sodium_mg: 337
     availableCarb_g: 33.1
   glycemic:
     gi: 38
@@ -194,44 +194,44 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 182.6
-    nr: 191.3
-    lim: 8.7
+    nrf: 185.7
+    nr: 194.2
+    lim: 8.5
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 0.1
-      sodium: 6.5
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 26
+        pct: 25
       - name: "canned chopped tomatoes"
-        pct: 19
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 218
-    vitK: 73
-    copper: 57
+    vitC: 230
+    vitK: 74
+    copper: 58
     vitB6: 56
-    vitA: 49
-    vitE: 43
-    manganese: 36
+    vitA: 53
+    vitE: 42
+    manganese: 38
     niacin: 32
+    pantothenicAcid: 29
     riboflavin: 28
-    pantothenicAcid: 25
-    potassium: 24
+    potassium: 26
+    folate: 24
+    thiamin: 23
     iron: 23
-    thiamin: 22
-    folate: 21
-    magnesium: 17
+    magnesium: 18
     phosphorus: 12
     zinc: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 81
+    minimallyProcessedPct: 80
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -267,6 +267,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

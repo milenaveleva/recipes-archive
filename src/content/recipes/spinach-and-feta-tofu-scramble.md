@@ -115,16 +115,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1786
-    protein_g: 33.1
+    energyKcal: 448
+    energyKj: 1873
+    protein_g: 32.9
     fat_g: 30.4
     satFat_g: 10.2
-    carbs_g: 14
-    fiber_g: 6.5
+    carbs_g: 13.8
+    fiber_g: 6.4
     sugar_g: 3.1
     sodium_mg: 337
-    availableCarb_g: 7.5
+    availableCarb_g: 7.4
   glycemic:
     gi: 44
     gl: 3
@@ -139,24 +139,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.036
   balance:
     score: 7
     band: moderate
-    nrf: 68.3
-    nr: 83.8
-    lim: 15.5
+    nrf: 63.8
+    nr: 78.6
+    lim: 14.8
     penalties:
-      satFat: 12
+      satFat: 11.4
       freeSugar: 0.1
-      sodium: 3.4
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 59
+        pct: 60
       - name: "plant-based feta"
         pct: 20
       - name: "avocado oil"
@@ -176,16 +176,16 @@ nutrition:
     folate: 35
     vitA: 32
     phosphorus: 31
-    vitE: 30
     zinc: 30
+    vitE: 25
     riboflavin: 24
     vitB6: 17
     potassium: 17
     vitC: 13
   processing:
-    minimallyProcessedPct: 20.6
-    ultraProcessedPct: 20.4
-    band: highly-processed
+    minimallyProcessedPct: 19.8
+    ultraProcessedPct: 19.9
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based feta"
@@ -199,25 +199,23 @@ nutrition:
     ratios:
       oligos: 3.327
       fructose: 0.564
-      polyols: 0.004
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.222
       gos_g: 0.569
       excessFructose_g: 0.085
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.876
+      total_g: 0.875
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

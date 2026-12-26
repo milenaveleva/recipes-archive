@@ -93,8 +93,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 86
-    energyKj: 361
+    energyKcal: 89
+    energyKj: 373
     protein_g: 6
     fat_g: 0.8
     satFat_g: 0.1
@@ -102,14 +102,14 @@ nutrition:
     fiber_g: 7.2
     sugar_g: 8.1
     sodium_mg: 139
-    availableCarb_g: 10.9
+    availableCarb_g: 11
   glycemic:
     gi: 31
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 45
   nutriScore:
     grade: A
     points: -5
@@ -123,20 +123,20 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 249
-    nr: 263
-    lim: 14
+    nrf: 241.1
+    nr: 254.7
+    lim: 13.5
     penalties:
-      satFat: 0.9
-      freeSugar: 6.1
-      sodium: 7
+      satFat: 0.8
+      freeSugar: 5.9
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "romaine lettuce"
-        pct: 18
+        pct: 17
       - name: "orange juice"
         pct: 16
-      - name: "sheets nori"
+      - name: "asparagus spears"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -169,30 +169,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.837
-    estimatedShare: 0.689
+    load: 8.796
+    estimatedShare: 0.688
     ratios:
-      oligos: 8.837
+      oligos: 8.796
       fructose: 5.974
-      polyols: 0.668
+      polyols: 0.329
       lactose: 0
     perServing:
-      fructan_g: 1.683
+      fructan_g: 1.675
       gos_g: 0.084
       excessFructose_g: 0.896
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.134
-      total_g: 2.797
+      mannitol_g: 0.066
+      total_g: 2.721
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

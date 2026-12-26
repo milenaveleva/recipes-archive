@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 400 g carrots, peeled and thickly sliced
@@ -81,11 +81,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 311
+    energyKcal: 72
+    energyKj: 299
     protein_g: 1
     fat_g: 3.7
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 10.1
     fiber_g: 3
     sugar_g: 4.9
@@ -112,19 +112,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 152.9
-    nr: 160.5
-    lim: 7.6
+    nrf: 153.5
+    nr: 161.8
+    lim: 8.3
     penalties:
-      satFat: 3.5
+      satFat: 4
       freeSugar: 0.1
-      sodium: 4.1
-    coverage: 1
+      sodium: 4.2
+    coverage: 0.99
     energySources:
       - name: "carrots"
-        pct: 55
+        pct: 54
       - name: "olive oil"
-        pct: 40
+        pct: 42
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -137,30 +137,29 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
+    rating: 9
+    band: high
     lowFodmap: false
-    load: 1.225
-    estimatedShare: 0
+    load: 5.185
+    estimatedShare: 1
     ratios:
-      oligos: 1.225
+      oligos: 1.236
       fructose: 0.009
-      polyols: 1
+      polyols: 5.185
       lactose: 0
     perServing:
-      fructan_g: 0.237
+      fructan_g: 0.239
       gos_g: 0.008
       excessFructose_g: 0.001
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.2
-      total_g: 0.446
+      sorbitol_g: 0.107
+      mannitol_g: 1.037
+      total_g: 1.393
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -68,7 +68,7 @@ ingredients:
     quantity: 1.333
     unit: tbsp
     item: extra virgin olive oil
-    grams: 18.8
+    grams: 18
     milliliters: 19.710804399999997
     fdcId: 92008112
     matchConfidence: high
@@ -93,11 +93,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1561
+    energyKcal: 371
+    energyKj: 1550
     protein_g: 7.8
-    fat_g: 19.9
-    satFat_g: 4.8
+    fat_g: 19.6
+    satFat_g: 4.7
     carbs_g: 42.2
     fiber_g: 3.1
     sugar_g: 27.1
@@ -124,19 +124,19 @@ nutrition:
     score: 3
     band: low
     nrf: 7.3
-    nr: 26.8
-    lim: 19.5
+    nr: 26.9
+    lim: 19.6
     penalties:
       satFat: 6.4
-      freeSugar: 12.2
+      freeSugar: 12.3
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "dark baking chocolate"
         pct: 24
-      - name: "plant-based sour cream"
-        pct: 16
       - name: "honey"
+        pct: 16
+      - name: "ground hazelnuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -151,8 +151,8 @@ nutrition:
     phosphorus: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 49.8
-    ultraProcessedPct: 40.4
+    minimallyProcessedPct: 51.1
+    ultraProcessedPct: 39
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

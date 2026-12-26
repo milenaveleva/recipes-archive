@@ -124,9 +124,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1399
-    protein_g: 8.7
+    energyKcal: 328
+    energyKj: 1370
+    protein_g: 8.6
     fat_g: 14.9
     satFat_g: 2.6
     carbs_g: 41.7
@@ -143,7 +143,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -155,19 +155,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.8
-    nr: 28
-    lim: 16.3
+    nrf: 10.6
+    nr: 27.2
+    lim: 16.6
     penalties:
-      satFat: 3.8
+      satFat: 3.9
       freeSugar: 0.3
-      sodium: 12.1
+      sodium: 12.4
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "egg yolks"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,17 +178,17 @@ nutrition:
     niacin: 28
     folate: 24
     copper: 23
-    vitE: 21
     riboflavin: 21
     vitB6: 17
+    vitE: 16
     manganese: 16
     phosphorus: 14
     choline: 12
     zinc: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 51.8
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 52.2
+    ultraProcessedPct: 3.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -220,7 +220,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

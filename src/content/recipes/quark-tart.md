@@ -67,7 +67,7 @@ ingredients:
     unit: g
     item: lemon zest
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 40 g cornstarch
@@ -100,23 +100,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1311
-    protein_g: 12.1
+    energyKcal: 307
+    energyKj: 1287
+    protein_g: 11.7
     fat_g: 15.2
     satFat_g: 5
-    carbs_g: 32.3
+    carbs_g: 32
     fiber_g: 2.8
     sugar_g: 10.8
     sodium_mg: 42
-    availableCarb_g: 29.5
+    availableCarb_g: 29.3
   glycemic:
     gi: 71
-    gl: 21
+    gl: 20
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 5
@@ -130,31 +130,30 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.2
-    nr: 25.5
-    lim: 14.4
+    nrf: 11.1
+    nr: 25.8
+    lim: 14.6
     penalties:
-      satFat: 8
-      freeSugar: 5.8
+      satFat: 8.2
+      freeSugar: 5.9
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 28
       - name: "quark"
         pct: 24
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 39
-    niacin: 21
+    niacin: 20
     selenium: 19
     vitE: 14
     copper: 14
     magnesium: 10
-    phosphorus: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -165,21 +164,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.814
+    load: 3.81
     estimatedShare: 0
     ratios:
-      oligos: 1.188
-      fructose: 3.814
+      oligos: 1.187
+      fructose: 3.81
       polyols: 0
       lactose: 1.5
     perServing:
       fructan_g: 0.268
       gos_g: 0.088
-      excessFructose_g: 0.572
+      excessFructose_g: 0.571
       lactose_g: 1.5
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.428
+      total_g: 2.427
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

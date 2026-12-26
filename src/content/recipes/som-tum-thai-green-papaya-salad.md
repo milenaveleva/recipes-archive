@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g green beans
@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1320
-    protein_g: 12.3
-    fat_g: 18.9
+    energyKcal: 334
+    energyKj: 1398
+    protein_g: 12.4
+    fat_g: 19
     satFat_g: 2.5
-    carbs_g: 30.9
-    fiber_g: 7.2
-    sugar_g: 19.5
-    sodium_mg: 1082
-    availableCarb_g: 23.8
+    carbs_g: 31.9
+    fiber_g: 7
+    sugar_g: 20.1
+    sodium_mg: 1081
+    availableCarb_g: 24.9
   glycemic:
     gi: 40
     gl: 9
@@ -144,44 +144,44 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.1
-    nr: 86.8
-    lim: 21.7
+    nrf: 63.9
+    nr: 84.4
+    lim: 20.5
     penalties:
-      satFat: 3.9
-      freeSugar: 2.8
-      sodium: 14.9
+      satFat: 3.7
+      freeSugar: 2.7
+      sodium: 14.1
     coverage: 1
     energySources:
       - name: "roasted unsalted peanuts"
         pct: 67
       - name: "green papaya"
         pct: 17
-      - name: "honey"
+      - name: "cherry tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 118
+    vitC: 121
     copper: 64
     niacin: 49
     manganese: 44
     folate: 42
     magnesium: 31
+    vitE: 28
     thiamin: 27
-    vitE: 25
     vitB6: 23
     pantothenicAcid: 22
     vitK: 21
+    potassium: 17
     iron: 16
-    potassium: 16
     phosphorus: 15
     zinc: 15
+    vitA: 13
     riboflavin: 11
-    vitA: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -190,15 +190,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.741
+    load: 3.744
     estimatedShare: 0.311
     ratios:
-      oligos: 3.741
+      oligos: 3.744
       fructose: 3.041
       polyols: 0.211
       lactose: 0
     perServing:
-      fructan_g: 0.786
+      fructan_g: 0.787
       gos_g: 0.047
       excessFructose_g: 0.456
       lactose_g: 0

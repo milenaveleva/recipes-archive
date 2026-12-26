@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 150 g feta
@@ -126,23 +126,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 751
-    energyKj: 3142
-    protein_g: 43.8
-    fat_g: 53.6
+    energyKcal: 765
+    energyKj: 3202
+    protein_g: 42.6
+    fat_g: 53.8
     satFat_g: 16.5
-    carbs_g: 28.7
-    fiber_g: 7.5
-    sugar_g: 15.3
-    sodium_mg: 2040
-    availableCarb_g: 21.2
+    carbs_g: 31.2
+    fiber_g: 7.1
+    sugar_g: 16.7
+    sodium_mg: 2038
+    availableCarb_g: 24.1
   glycemic:
-    gi: 54
-    gl: 10
+    gi: 51
+    gl: 11
     giBand: low
-    glBand: low
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 59
   nutriScore:
     grade: C
     points: 3
@@ -150,36 +150,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.7
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
-    nr: 58.2
-    lim: 24.5
+    nrf: 36.3
+    nr: 60.4
+    lim: 24
     penalties:
-      satFat: 11
+      satFat: 10.8
       freeSugar: 1.7
-      sodium: 11.8
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 31
       - name: "feta"
         pct: 27
       - name: "shrimp"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 84
-    vitC: 59
-    iron: 56
+    vitE: 97
+    vitC: 67
     riboflavin: 55
-    niacin: 55
+    niacin: 54
+    iron: 54
     vitB12: 53
     calcium: 48
     vitK: 38
@@ -188,15 +188,15 @@ nutrition:
     copper: 32
     pantothenicAcid: 30
     phosphorus: 29
-    potassium: 27
+    potassium: 28
     zinc: 27
+    vitA: 24
     selenium: 23
     manganese: 22
     thiamin: 21
     folate: 19
-    vitA: 16
   processing:
-    minimallyProcessedPct: 61.5
+    minimallyProcessedPct: 61.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -205,34 +205,33 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.395
+    load: 14.402
     estimatedShare: 0.007
     ratios:
-      oligos: 14.395
+      oligos: 14.402
       fructose: 3.836
-      polyols: 0.75
+      polyols: 0.053
       lactose: 0.023
     perServing:
-      fructan_g: 2.747
+      fructan_g: 2.748
       gos_g: 0.132
       excessFructose_g: 0.575
       lactose_g: 0.023
       sorbitol_g: 0
-      mannitol_g: 0.15
-      total_g: 3.627
+      mannitol_g: 0.011
+      total_g: 3.489
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

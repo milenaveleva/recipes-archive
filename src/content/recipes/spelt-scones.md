@@ -97,7 +97,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 215
-    energyKj: 899
+    energyKj: 900
     protein_g: 5.7
     fat_g: 7.5
     satFat_g: 1.2
@@ -126,7 +126,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
+    nrf: 43.4
     nr: 57.8
     lim: 14.4
     penalties:
@@ -136,7 +136,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 21
       - name: "strawberry or raspberry fruit spread"
@@ -149,7 +149,7 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 79.5
-    ultraProcessedPct: 19.1
+    ultraProcessedPct: 19.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -78,8 +78,8 @@ nutrition:
     protein_g: 3.8
     fat_g: 8.7
     satFat_g: 1
-    carbs_g: 20
-    fiber_g: 5.4
+    carbs_g: 19.7
+    fiber_g: 5.1
     sugar_g: 11.3
     sodium_mg: 42
     availableCarb_g: 14.3
@@ -104,8 +104,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 113.7
-    nr: 117.9
+    nrf: 113.3
+    nr: 117.4
     lim: 4.2
     penalties:
       satFat: 3
@@ -116,7 +116,7 @@ nutrition:
       - name: "walnuts"
         pct: 33
       - name: "red cabbage"
-        pct: 29
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,21 +142,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.589
+    load: 11.895
     estimatedShare: 0
     ratios:
       oligos: 0.222
       fructose: 10.41
-      polyols: 1.179
+      polyols: 1.485
       lactose: 0
     perServing:
       fructan_g: 0.028
       gos_g: 0.029
       excessFructose_g: 1.562
       lactose_g: 0
-      sorbitol_g: 0.236
+      sorbitol_g: 0.297
       mannitol_g: 0
-      total_g: 1.854
+      total_g: 1.915
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -164,7 +164,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

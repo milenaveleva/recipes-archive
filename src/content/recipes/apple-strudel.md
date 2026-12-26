@@ -77,7 +77,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -109,7 +109,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 74
-    energyKj: 309
+    energyKj: 310
     protein_g: 1.2
     fat_g: 2.9
     satFat_g: 0.4
@@ -138,8 +138,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.9
-    nr: 19
+    nrf: 5.8
+    nr: 18.9
     lim: 13.1
     penalties:
       satFat: 2.6
@@ -156,8 +156,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 63.9
-    ultraProcessedPct: 36.1
+    minimallyProcessedPct: 64.3
+    ultraProcessedPct: 35.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -168,21 +168,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.074
+    load: 4.176
     estimatedShare: 0
     ratios:
-      oligos: 0.192
+      oligos: 0.191
       fructose: 3.849
-      polyols: 0.225
+      polyols: 0.327
       lactose: 0
     perServing:
       fructan_g: 0.033
       gos_g: 0.023
       excessFructose_g: 0.577
       lactose_g: 0
-      sorbitol_g: 0.045
+      sorbitol_g: 0.065
       mannitol_g: 0
-      total_g: 0.679
+      total_g: 0.699
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

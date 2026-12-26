@@ -61,23 +61,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 120
-    energyKj: 504
+    energyKcal: 122
+    energyKj: 510
     protein_g: 4
     fat_g: 6.6
     satFat_g: 0.8
-    carbs_g: 12.7
+    carbs_g: 12.4
     fiber_g: 1.5
-    sugar_g: 10.6
+    sugar_g: 10.3
     sodium_mg: 33
-    availableCarb_g: 11.2
+    availableCarb_g: 10.9
   glycemic:
     gi: 60
     gl: 7
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: C
     points: 6
@@ -91,21 +91,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.5
-    nr: 49.1
-    lim: 19.6
+    nrf: 29.2
+    nr: 48.5
+    lim: 19.3
     penalties:
       satFat: 3.3
-      freeSugar: 15.1
+      freeSugar: 14.8
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "sliced almonds"
-        pct: 52
+        pct: 53
       - name: "sugar"
-        pct: 28
+        pct: 29
       - name: "eggs"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -142,10 +142,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

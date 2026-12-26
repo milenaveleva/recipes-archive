@@ -28,10 +28,11 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for frying
-    grams: 70
+    grams: 243
     milliliters: 266.1624
     fdcId: 92008112
     matchConfidence: high
+    eatenFraction: 0.41
     cooking: fried
   - raw: 100 g whole-wheat flour
     quantity: 100
@@ -86,11 +87,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 531
-    energyKj: 2222
-    protein_g: 15.8
-    fat_g: 23.3
-    satFat_g: 4.2
+    energyKcal: 584
+    energyKj: 2443
+    protein_g: 15.7
+    fat_g: 30.6
+    satFat_g: 5.2
     carbs_g: 65.5
     fiber_g: 8.3
     sugar_g: 3.3
@@ -104,8 +105,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -117,21 +118,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38
-    nr: 42.7
-    lim: 4.8
+    nrf: 34
+    nr: 39.2
+    lim: 5.2
     penalties:
-      satFat: 4
+      satFat: 4.5
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.7
     coverage: 1
     energySources:
-      - name: "floury potatoes"
-        pct: 36
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 38
+      - name: "floury potatoes"
+        pct: 32
       - name: "whole-wheat flour"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -141,7 +142,7 @@ nutrition:
     vitC: 44
     selenium: 42
     niacin: 41
-    vitE: 31
+    vitE: 33
     choline: 30
     pantothenicAcid: 29
     phosphorus: 28
@@ -151,11 +152,11 @@ nutrition:
     iron: 24
     magnesium: 24
     zinc: 21
-    vitK: 16
+    vitK: 19
     vitB12: 16
     folate: 14
   processing:
-    minimallyProcessedPct: 97.9
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -183,7 +184,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

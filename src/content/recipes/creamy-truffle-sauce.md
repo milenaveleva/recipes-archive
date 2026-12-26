@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: black truffle
     grams: 10
-    fdcId: 84005946
+    fdcId: 169251
     matchConfidence: medium
     cooking: fried
     proxyOk: true
@@ -31,7 +31,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -86,23 +86,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1301
+    energyKcal: 303
+    energyKj: 1267
     protein_g: 6.5
-    fat_g: 26.2
-    satFat_g: 3.2
-    carbs_g: 13.1
+    fat_g: 25.5
+    satFat_g: 3.1
+    carbs_g: 12.8
     fiber_g: 1.6
-    sugar_g: 2.8
+    sugar_g: 2.9
     sodium_mg: 378
-    availableCarb_g: 11.4
+    availableCarb_g: 11.1
   glycemic:
-    gi: 47
-    gl: 5
+    gi: 46
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 60
   nutriScore:
     grade: B
     points: 2
@@ -117,27 +117,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.8
-    nr: 35.4
-    lim: 10.6
+    nrf: 24.4
+    nr: 35.1
+    lim: 10.7
     penalties:
-      satFat: 5.2
+      satFat: 5.1
       freeSugar: 0.2
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 61
+        pct: 63
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
       - name: "whole-wheat flour"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 56
+    vitE: 52
     manganese: 34
-    copper: 27
+    copper: 26
     vitK: 12
     niacin: 12
     vitB6: 11
@@ -145,8 +145,8 @@ nutrition:
     vitA: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 37
-    ultraProcessedPct: 63
+    minimallyProcessedPct: 34.6
+    ultraProcessedPct: 65.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -162,7 +162,7 @@ nutrition:
     ratios:
       oligos: 10.024
       fructose: 0.094
-      polyols: 0.325
+      polyols: 0.33
       lactose: 0
     perServing:
       fructan_g: 1.551
@@ -170,18 +170,20 @@ nutrition:
       excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0.004
-      mannitol_g: 0.065
-      total_g: 2.371
+      mannitol_g: 0.066
+      total_g: 2.372
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

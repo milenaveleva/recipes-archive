@@ -90,15 +90,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 852
-    energyKj: 3566
+    energyKcal: 838
+    energyKj: 3506
     protein_g: 88.4
     fat_g: 25.1
     satFat_g: 4.7
     carbs_g: 70
     fiber_g: 10.7
     sugar_g: 6.4
-    sodium_mg: 209
+    sodium_mg: 226
     availableCarb_g: 59.3
   glycemic:
     gi: 48
@@ -114,49 +114,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 49.1
-    nr: 53
-    lim: 3.8
+    nrf: 53
+    nr: 57
+    lim: 4
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0
-      sodium: 1.1
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "carp"
-        pct: 56
+        pct: 54
       - name: "whole-wheat thin noodles"
-        pct: 33
+        pct: 34
       - name: "carp roe"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitB12: 462
-    vitD: 333
-    selenium: 256
-    niacin: 159
-    phosphorus: 145
-    manganese: 119
-    zinc: 91
-    pantothenicAcid: 79
-    copper: 78
-    thiamin: 71
-    vitB6: 61
-    vitE: 50
-    riboflavin: 50
-    magnesium: 49
-    iron: 47
+    vitB12: 517
+    vitD: 426
+    selenium: 272
+    niacin: 174
+    phosphorus: 159
+    manganese: 121
+    pantothenicAcid: 93
+    zinc: 88
+    thiamin: 82
+    copper: 82
+    vitB6: 67
+    magnesium: 56
+    riboflavin: 55
+    vitE: 54
+    iron: 51
     choline: 46
-    potassium: 32
-    vitC: 24
-    folate: 24
+    potassium: 41
+    folate: 26
+    vitC: 25
     vitA: 19
     calcium: 16
   processing:

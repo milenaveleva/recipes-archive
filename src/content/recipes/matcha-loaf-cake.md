@@ -140,19 +140,19 @@ ingredients:
     item: fresh strawberries
     note: to decorate
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1685
+    energyKcal: 399
+    energyKj: 1670
     protein_g: 7.7
     fat_g: 28.3
     satFat_g: 9.3
     carbs_g: 30
     fiber_g: 3.2
-    sugar_g: 9.7
+    sugar_g: 9.8
     sodium_mg: 82
     availableCarb_g: 26.8
   glycemic:
@@ -175,11 +175,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.1
-    nr: 26.4
-    lim: 16.3
+    nrf: 10.7
+    nr: 27.2
+    lim: 16.5
     penalties:
-      satFat: 11.5
+      satFat: 11.6
       freeSugar: 3.9
       sodium: 0.9
     coverage: 1
@@ -187,7 +187,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 33
       - name: "whole-wheat flour"
-        pct: 25
+        pct: 24
       - name: "mascarpone"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -206,30 +206,30 @@ nutrition:
     magnesium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 75.7
+    minimallyProcessedPct: 75.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.618
+    load: 3.385
     estimatedShare: 0
     ratios:
       oligos: 1.312
-      fructose: 3.618
+      fructose: 3.385
       polyols: 0
       lactose: 0.748
     perServing:
       fructan_g: 0.294
       gos_g: 0.099
-      excessFructose_g: 0.543
+      excessFructose_g: 0.508
       lactose_g: 0.748
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.683
+      total_g: 1.648
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

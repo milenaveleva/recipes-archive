@@ -148,19 +148,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 598
-    energyKj: 2503
-    protein_g: 23.8
+    energyKcal: 573
+    energyKj: 2398
+    protein_g: 23.3
     fat_g: 21.8
-    satFat_g: 3.2
-    carbs_g: 80.9
+    satFat_g: 3.1
+    carbs_g: 77.7
     fiber_g: 13.5
-    sugar_g: 7.8
+    sugar_g: 7.5
     sodium_mg: 72
-    availableCarb_g: 67.3
+    availableCarb_g: 64.1
   glycemic:
     gi: 67
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -179,19 +179,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.3
-    nr: 52.4
-    lim: 3.2
+    nrf: 50.1
+    nr: 53.4
+    lim: 3.3
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 54
+        pct: 51
       - name: "sunflower oil"
-        pct: 15
+        pct: 16
       - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -200,14 +200,14 @@ nutrition:
     manganese: 159
     copper: 142
     selenium: 118
-    niacin: 90
+    niacin: 89
     riboflavin: 76
     vitK: 64
     pantothenicAcid: 52
-    vitE: 51
     zinc: 48
     phosphorus: 47
     thiamin: 46
+    vitE: 44
     vitB6: 41
     vitC: 40
     magnesium: 39
@@ -234,7 +234,7 @@ nutrition:
     ratios:
       oligos: 15.224
       fructose: 1.595
-      polyols: 12.595
+      polyols: 13.449
       lactose: 0.09
     perServing:
       fructan_g: 2.964
@@ -242,19 +242,19 @@ nutrition:
       excessFructose_g: 0.239
       lactose_g: 0.09
       sorbitol_g: 0.161
-      mannitol_g: 2.519
-      total_g: 6.509
+      mannitol_g: 2.69
+      total_g: 6.68
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

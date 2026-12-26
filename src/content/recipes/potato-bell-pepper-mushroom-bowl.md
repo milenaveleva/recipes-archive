@@ -100,23 +100,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 906
-    protein_g: 7.3
+    energyKcal: 205
+    energyKj: 859
+    protein_g: 7
     fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 48.3
-    fiber_g: 7.1
-    sugar_g: 6.5
+    carbs_g: 46.3
+    fiber_g: 6.9
+    sugar_g: 6.4
     sodium_mg: 27
-    availableCarb_g: 40.9
+    availableCarb_g: 39.2
   glycemic:
     gi: 59
-    gl: 23
+    gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -124,25 +124,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 91
-    nr: 91.9
+    nrf: 95.1
+    nr: 96
     lim: 0.9
     penalties:
       satFat: 0.3
       freeSugar: 0.1
-      sodium: 0.5
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 80
+        pct: 78
       - name: "portobello mushrooms"
-        pct: 9
+        pct: 10
       - name: "onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,7 +152,7 @@ nutrition:
     vitC: 83
     copper: 58
     vitB6: 51
-    niacin: 46
+    niacin: 45
     pantothenicAcid: 32
     selenium: 31
     potassium: 28
@@ -174,12 +174,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.503
-    estimatedShare: 0.059
+    load: 6.944
+    estimatedShare: 0.055
     ratios:
       oligos: 6.039
       fructose: 0.468
-      polyols: 6.503
+      polyols: 6.944
       lactose: 0
     perServing:
       fructan_g: 1.138
@@ -187,17 +187,16 @@ nutrition:
       excessFructose_g: 0.07
       lactose_g: 0
       sorbitol_g: 0.081
-      mannitol_g: 1.301
-      total_g: 2.66
+      mannitol_g: 1.389
+      total_g: 2.748
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

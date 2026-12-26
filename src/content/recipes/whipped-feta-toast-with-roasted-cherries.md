@@ -86,8 +86,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 675
-    energyKj: 2825
+    energyKcal: 672
+    energyKj: 2812
     protein_g: 25.8
     fat_g: 34.3
     satFat_g: 14
@@ -117,19 +117,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.3
-    nr: 32
-    lim: 27.7
+    nrf: 3.6
+    nr: 31.4
+    lim: 27.8
     penalties:
       satFat: 10.4
-      freeSugar: 6
-      sodium: 11.3
+      freeSugar: 6.1
+      sodium: 11.4
     coverage: 1
     energySources:
-      - name: "slices whole-grain sourdough bread"
-        pct: 30
       - name: "feta"
         pct: 30
+      - name: "slices whole-grain sourdough bread"
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,10 +142,10 @@ nutrition:
     niacin: 55
     thiamin: 38
     phosphorus: 38
-    vitE: 36
     calcium: 36
     zinc: 35
     vitB6: 33
+    vitE: 31
     pantothenicAcid: 31
     copper: 31
     magnesium: 20
@@ -155,7 +155,7 @@ nutrition:
     vitA: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 40.1
+    minimallyProcessedPct: 41.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -164,21 +164,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.835
-    estimatedShare: 0
+    load: 15.098
+    estimatedShare: 0.585
     ratios:
       oligos: 2.323
       fructose: 7.335
-      polyols: 10.5
-      lactose: 0.617
+      polyols: 7.763
+      lactose: 0.931
     perServing:
       fructan_g: 0.404
       gos_g: 0.151
       excessFructose_g: 1.1
-      lactose_g: 0.617
-      sorbitol_g: 2.1
+      lactose_g: 0.931
+      sorbitol_g: 1.553
       mannitol_g: 0
-      total_g: 4.372
+      total_g: 4.137
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

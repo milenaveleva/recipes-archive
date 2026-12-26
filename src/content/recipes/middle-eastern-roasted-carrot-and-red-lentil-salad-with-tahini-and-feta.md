@@ -172,19 +172,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 806
-    energyKj: 3372
-    protein_g: 34.9
+    energyKcal: 786
+    energyKj: 3287
+    protein_g: 34.5
     fat_g: 44.7
     satFat_g: 9.8
-    carbs_g: 73.5
+    carbs_g: 71.5
     fiber_g: 20.2
     sugar_g: 7.8
     sodium_mg: 807
-    availableCarb_g: 53.2
+    availableCarb_g: 51.3
   glycemic:
     gi: 19
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -203,17 +203,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.8
-    nr: 56.2
-    lim: 10.5
+    nrf: 46.8
+    nr: 57.6
+    lim: 10.7
     penalties:
-      satFat: 6.1
+      satFat: 6.2
       freeSugar: 0.1
-      sodium: 4.4
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 33
+        pct: 32
       - name: "feta"
         pct: 13
       - name: "pomegranate seeds"
@@ -235,14 +235,14 @@ nutrition:
     vitB6: 45
     magnesium: 45
     calcium: 30
+    selenium: 28
     vitE: 27
     vitC: 26
     vitB12: 26
     potassium: 26
     pantothenicAcid: 25
-    selenium: 22
   processing:
-    minimallyProcessedPct: 87.4
+    minimallyProcessedPct: 87.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -251,21 +251,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.092
+    load: 13.103
     estimatedShare: 0.466
     ratios:
-      oligos: 13.092
+      oligos: 13.103
       fructose: 0.172
-      polyols: 1
+      polyols: 5.185
       lactose: 0.011
     perServing:
-      fructan_g: 2.155
+      fructan_g: 2.158
       gos_g: 0.995
       excessFructose_g: 0.026
       lactose_g: 0.011
-      sorbitol_g: 0
-      mannitol_g: 0.2
-      total_g: 3.388
+      sorbitol_g: 0.107
+      mannitol_g: 1.037
+      total_g: 4.334
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

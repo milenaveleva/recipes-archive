@@ -214,8 +214,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1049
+    energyKcal: 254
+    energyKj: 1063
     protein_g: 3.6
     fat_g: 9.9
     satFat_g: 3
@@ -245,12 +245,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -11.7
-    nr: 20.5
-    lim: 32.2
+    nrf: -11.5
+    nr: 20.2
+    lim: 31.8
     penalties:
-      satFat: 6
-      freeSugar: 24.2
+      satFat: 5.9
+      freeSugar: 23.9
       sodium: 2
     coverage: 1
     energySources:
@@ -299,12 +299,10 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

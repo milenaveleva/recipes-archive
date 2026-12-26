@@ -104,23 +104,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1673
-    protein_g: 21.1
+    energyKcal: 393
+    energyKj: 1644
+    protein_g: 20.4
     fat_g: 20.7
     satFat_g: 8.1
-    carbs_g: 38.1
+    carbs_g: 37.3
     fiber_g: 11.9
-    sugar_g: 10.9
+    sugar_g: 10.5
     sodium_mg: 525
-    availableCarb_g: 26
+    availableCarb_g: 25.3
   glycemic:
     gi: 32
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -4
@@ -135,17 +135,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 58
-    lim: 15.8
+    nrf: 42.6
+    nr: 58.7
+    lim: 16.1
     penalties:
-      satFat: 10.1
+      satFat: 10.2
       freeSugar: 0
-      sodium: 5.7
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 26
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 23
       - name: "mozzarella"
@@ -155,7 +155,7 @@ nutrition:
   micronutrients:
     copper: 60
     manganese: 55
-    niacin: 37
+    niacin: 36
     vitE: 28
     calcium: 28
     folate: 27
@@ -174,7 +174,7 @@ nutrition:
     vitA: 14
     vitC: 14
   processing:
-    minimallyProcessedPct: 58.9
+    minimallyProcessedPct: 58.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -188,16 +188,16 @@ nutrition:
     ratios:
       oligos: 3.82
       fructose: 2.097
-      polyols: 0.825
-      lactose: 0.129
+      polyols: 0
+      lactose: 0.223
     perServing:
       fructan_g: 0.682
       gos_g: 0.257
       excessFructose_g: 0.315
-      lactose_g: 0.129
-      sorbitol_g: 0.165
+      lactose_g: 0.223
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.548
+      total_g: 1.477
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

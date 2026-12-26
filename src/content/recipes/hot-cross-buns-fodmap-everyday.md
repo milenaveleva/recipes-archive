@@ -147,7 +147,7 @@ ingredients:
     item: olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 egg yolk, for brushing
@@ -177,23 +177,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1459
+    energyKcal: 343
+    energyKj: 1435
     protein_g: 3.5
     fat_g: 16.3
-    satFat_g: 2.6
-    carbs_g: 47.1
+    satFat_g: 2.8
+    carbs_g: 46.1
     fiber_g: 2
     sugar_g: 12.1
     sodium_mg: 32
-    availableCarb_g: 45.1
+    availableCarb_g: 44.1
   glycemic:
-    gi: 81
-    gl: 36
+    gi: 80
+    gl: 35
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 54
   nutriScore:
     grade: C
     points: 5
@@ -207,32 +207,32 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.4
-    nr: 15.3
-    lim: 9.9
+    nrf: 5.7
+    nr: 16
+    lim: 10.4
     penalties:
-      satFat: 3.7
-      freeSugar: 5.8
+      satFat: 4.1
+      freeSugar: 5.9
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 36
+        pct: 37
       - name: "cornstarch"
-        pct: 24
+        pct: 22
       - name: "powdered sugar"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitE: 18
     manganese: 18
-    vitE: 16
     thiamin: 14
     selenium: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 96
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 96.3
+    ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -242,19 +242,19 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.397
-    estimatedShare: 0.009
+    load: 0.393
+    estimatedShare: 0
     ratios:
       oligos: 0.148
-      fructose: 0.394
-      polyols: 0.003
+      fructose: 0.393
+      polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.03
       gos_g: 0.013
       excessFructose_g: 0.059
       lactose_g: 0.001
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
       total_g: 0.103
     method: FODMAP v2 (Varney 2017 cut-offs)
@@ -263,6 +263,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

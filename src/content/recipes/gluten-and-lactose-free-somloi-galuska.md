@@ -206,7 +206,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 3
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
   - raw: 75 g honey
@@ -278,16 +278,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 624
-    energyKj: 2611
+    energyKcal: 643
+    energyKj: 2692
     protein_g: 15
     fat_g: 22.5
     satFat_g: 4.5
-    carbs_g: 97
+    carbs_g: 96.9
     fiber_g: 3.3
-    sugar_g: 68
+    sugar_g: 67.9
     sodium_mg: 280
-    availableCarb_g: 93.7
+    availableCarb_g: 93.6
   glycemic:
     gi: 62
     gl: 58
@@ -309,16 +309,16 @@ nutrition:
     score: 3
     band: low
     nrf: 1.2
-    nr: 26
-    lim: 24.7
+    nr: 25.3
+    lim: 24
     penalties:
-      satFat: 3.6
-      freeSugar: 19.2
+      satFat: 3.5
+      freeSugar: 18.6
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 34
+        pct: 36
       - name: "brown rice flour"
         pct: 16
       - name: "ground walnuts"
@@ -346,8 +346,8 @@ nutrition:
     thiamin: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 92.5
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 6.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -361,7 +361,7 @@ nutrition:
     load: 27.174
     estimatedShare: 0
     ratios:
-      oligos: 0.826
+      oligos: 0.827
       fructose: 27.174
       polyols: 0
       lactose: 0.005

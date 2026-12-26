@@ -134,7 +134,7 @@ nutrition:
     band: moderate
     nrf: 17.6
     nr: 25.8
-    lim: 8.2
+    lim: 8.1
     penalties:
       satFat: 1.2
       freeSugar: 4.4
@@ -142,11 +142,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 48
+        pct: 46
       - name: "tapioca starch"
-        pct: 24
+        pct: 25
       - name: "millet flour"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

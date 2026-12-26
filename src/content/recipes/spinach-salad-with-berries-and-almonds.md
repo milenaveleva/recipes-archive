@@ -37,7 +37,7 @@ ingredients:
     item: strawberries
     note: diced
     grams: 165
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 130 g cucumber, diced
@@ -99,14 +99,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 687
+    energyKcal: 167
+    energyKj: 698
     protein_g: 3.7
     fat_g: 11.7
     satFat_g: 1.3
-    carbs_g: 13.6
+    carbs_g: 13.7
     fiber_g: 3.8
-    sugar_g: 7.5
+    sugar_g: 7.8
     sodium_mg: 55
     availableCarb_g: 9.8
   glycemic:
@@ -129,17 +129,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.2
-    nr: 90.7
-    lim: 5.6
+    nrf: 88.7
+    nr: 94.2
+    lim: 5.4
     penalties:
-      satFat: 4.1
+      satFat: 4
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 36
       - name: "almonds"
         pct: 32
       - name: "blueberries"
@@ -148,7 +148,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 135
-    vitC: 41
+    vitC: 49
     manganese: 35
     vitE: 32
     copper: 21
@@ -165,35 +165,32 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 2.03
+    load: 1.067
     estimatedShare: 0
     ratios:
       oligos: 0.332
-      fructose: 2.029
-      polyols: 0.163
+      fructose: 1.067
+      polyols: 0.012
       lactose: 0
     perServing:
       fructan_g: 0.077
       gos_g: 0.011
-      excessFructose_g: 0.304
+      excessFructose_g: 0.16
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.033
-      total_g: 0.425
+      mannitol_g: 0.002
+      total_g: 0.25
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

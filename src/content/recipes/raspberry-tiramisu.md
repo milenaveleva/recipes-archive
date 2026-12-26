@@ -92,23 +92,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2269
-    protein_g: 13.6
+    energyKcal: 534
+    energyKj: 2232
+    protein_g: 13.5
     fat_g: 37
     satFat_g: 23.5
-    carbs_g: 40
-    fiber_g: 5.5
-    sugar_g: 26
+    carbs_g: 38.8
+    fiber_g: 4.8
+    sugar_g: 25.6
     sodium_mg: 117
-    availableCarb_g: 34.5
+    availableCarb_g: 34
   glycemic:
     gi: 52
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 83
   nutriScore:
     grade: D
     points: 14
@@ -120,21 +120,21 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 1.2
-    nr: 30.9
-    lim: 29.7
+    score: 2
+    band: poor
+    nrf: 0.6
+    nr: 30.8
+    lim: 30.2
     penalties:
-      satFat: 21.7
-      freeSugar: 7.1
-      sodium: 0.9
+      satFat: 22
+      freeSugar: 7.2
+      sodium: 1
     coverage: 1
     energySources:
       - name: "mascarpone"
-        pct: 57
+        pct: 58
       - name: "whole-wheat ladyfingers"
-        pct: 13
+        pct: 14
       - name: "eggs"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,10 +156,9 @@ nutrition:
     folate: 12
     iron: 12
     copper: 11
-    magnesium: 10
   processing:
-    minimallyProcessedPct: 29.9
-    ultraProcessedPct: 13.4
+    minimallyProcessedPct: 28.8
+    ultraProcessedPct: 13.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -169,21 +168,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.336
+    load: 8.299
     estimatedShare: 0
     ratios:
       oligos: 0.4
-      fructose: 8.336
+      fructose: 8.299
       polyols: 0.25
       lactose: 2.492
     perServing:
       fructan_g: 0.069
       gos_g: 0.05
-      excessFructose_g: 1.25
+      excessFructose_g: 1.245
       lactose_g: 2.492
       sorbitol_g: 0
       mannitol_g: 0.05
-      total_g: 3.911
+      total_g: 3.906
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

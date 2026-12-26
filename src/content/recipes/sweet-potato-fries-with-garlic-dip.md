@@ -149,8 +149,8 @@ nutrition:
     vitK: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 5.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

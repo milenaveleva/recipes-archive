@@ -106,9 +106,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 807
-    energyKj: 3377
-    protein_g: 32.3
+    energyKcal: 775
+    energyKj: 3243
+    protein_g: 31.7
     fat_g: 34.5
     satFat_g: 12.7
     carbs_g: 91.3
@@ -136,17 +136,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.8
-    nr: 34.2
-    lim: 12.5
+    nrf: 22.5
+    nr: 35.5
+    lim: 13
     penalties:
-      satFat: 7.8
+      satFat: 8.2
       freeSugar: 0.4
-      sodium: 4.3
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 57
+        pct: 56
       - name: "extra virgin olive oil"
         pct: 17
       - name: "aged pecorino"
@@ -173,7 +173,7 @@ nutrition:
     vitB12: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 75.4
+    minimallyProcessedPct: 75.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -187,16 +187,16 @@ nutrition:
     ratios:
       oligos: 5.92
       fructose: 0.614
-      polyols: 0.005
+      polyols: 0
       lactose: 0.111
     perServing:
       fructan_g: 1.336
       gos_g: 0.44
       excessFructose_g: 0.092
       lactose_g: 0.111
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.98
+      total_g: 1.979
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

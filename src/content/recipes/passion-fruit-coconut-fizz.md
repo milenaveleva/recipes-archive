@@ -53,8 +53,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 678
+    energyKcal: 159
+    energyKj: 664
     protein_g: 0.9
     fat_g: 0.3
     satFat_g: 0
@@ -77,25 +77,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -7
-    nr: 33.4
-    lim: 40.4
+    nrf: -7.1
+    nr: 34.1
+    lim: 41.2
     penalties:
       satFat: 0.1
-      freeSugar: 39.1
+      freeSugar: 39.9
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "simple syrup"
-        pct: 78
+        pct: 80
       - name: "passion fruit pulp"
-        pct: 22
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

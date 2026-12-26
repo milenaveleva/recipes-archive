@@ -52,11 +52,11 @@ ingredients:
     cooking: raw
   - raw: 1½ tbsp garlic-infused olive oil
     quantity: 1.5
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 20.3
-    milliliters: 22.1802
-    fdcId: 171413
+    grams: 27.4
+    milliliters: 30
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -86,11 +86,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 67
-    energyKj: 281
+    energyKcal: 75
+    energyKj: 312
     protein_g: 1.6
-    fat_g: 4.5
-    satFat_g: 0.6
+    fat_g: 5.4
+    satFat_g: 0.8
     carbs_g: 6.4
     fiber_g: 3.1
     sugar_g: 3.2
@@ -110,28 +110,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 47.2
-    nr: 52.5
-    lim: 5.2
+    nrf: 43
+    nr: 49
+    lim: 5.9
     penalties:
-      satFat: 4.7
+      satFat: 5.5
       freeSugar: 0.1
       sodium: 0.3
     coverage: 1
     energySources:
-      - name: "eggplant"
-        pct: 33
       - name: "garlic-infused olive oil"
-        pct: 33
+        pct: 41
       - name: "tahini"
-        pct: 32
+        pct: 30
+      - name: "eggplant"
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -147,29 +147,29 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.509
-    estimatedShare: 0.003
+    load: 0.227
+    estimatedShare: 0.435
     ratios:
       oligos: 0.227
       fructose: 0.026
-      polyols: 0.483
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.029
       gos_g: 0.038
       excessFructose_g: 0.004
       lactose_g: 0
-      sorbitol_g: 0.097
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.168
+      total_g: 0.072
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

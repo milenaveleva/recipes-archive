@@ -96,8 +96,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 758
+    energyKcal: 183
+    energyKj: 766
     protein_g: 3.4
     fat_g: 13.3
     satFat_g: 1.4
@@ -127,19 +127,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.5
-    nr: 40
-    lim: 11.6
+    nrf: 28.2
+    nr: 39.6
+    lim: 11.4
     penalties:
-      satFat: 3.9
-      freeSugar: 7.1
+      satFat: 3.8
+      freeSugar: 7
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "almond flour"
         pct: 50
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 26
       - name: "arrowroot flour"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,10 +179,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

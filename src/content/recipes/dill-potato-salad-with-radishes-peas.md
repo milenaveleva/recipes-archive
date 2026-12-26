@@ -111,23 +111,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1059
-    protein_g: 8.4
+    energyKcal: 243
+    energyKj: 1019
+    protein_g: 8.2
     fat_g: 7.6
     satFat_g: 1.1
-    carbs_g: 40.8
-    fiber_g: 7.4
-    sugar_g: 4.3
+    carbs_g: 39.2
+    fiber_g: 7.2
+    sugar_g: 4.2
     sodium_mg: 30
-    availableCarb_g: 33.3
+    availableCarb_g: 32
   glycemic:
     gi: 56
-    gl: 18
+    gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: 0
@@ -142,9 +142,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.2
-    nr: 62.2
-    lim: 3
+    nrf: 61.1
+    nr: 64.2
+    lim: 3.1
     penalties:
       satFat: 2.2
       freeSugar: 0.3
@@ -152,11 +152,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "small new potatoes"
-        pct: 52
+        pct: 50
       - name: "tahini"
-        pct: 34
+        pct: 36
       - name: "green peas"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -190,16 +190,16 @@ nutrition:
     ratios:
       oligos: 2.714
       fructose: 0.78
-      polyols: 0.126
+      polyols: 0.059
       lactose: 0
     perServing:
       fructan_g: 0.46
       gos_g: 0.171
       excessFructose_g: 0.117
       lactose_g: 0
-      sorbitol_g: 0.025
-      mannitol_g: 0.018
-      total_g: 0.791
+      sorbitol_g: 0.012
+      mannitol_g: 0
+      total_g: 0.76
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -215,7 +215,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

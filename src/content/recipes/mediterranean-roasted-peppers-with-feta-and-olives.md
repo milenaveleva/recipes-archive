@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 red onions
@@ -117,23 +117,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 396
-    energyKj: 1657
-    protein_g: 12
+    energyKcal: 402
+    energyKj: 1683
+    protein_g: 11.7
     fat_g: 29.3
     satFat_g: 9.8
-    carbs_g: 24.9
-    fiber_g: 6.5
-    sugar_g: 13.3
-    sodium_mg: 1105
-    availableCarb_g: 17.7
+    carbs_g: 26.5
+    fiber_g: 6.3
+    sugar_g: 14
+    sodium_mg: 1103
+    availableCarb_g: 19.1
   glycemic:
     gi: 34
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 13
+    measuredGiPct: 20
   nutriScore:
     grade: B
     points: 1
@@ -141,24 +141,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.033
   balance:
     score: 8
     band: high
-    nrf: 98.3
-    nr: 122.9
-    lim: 24.5
+    nrf: 99
+    nr: 123.2
+    lim: 24.2
     penalties:
-      satFat: 12.4
+      satFat: 12.2
       freeSugar: 0
-      sodium: 12.1
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "feta"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 30
       - name: "pitted black olives"
@@ -166,16 +166,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 290
+    vitC: 294
     riboflavin: 53
+    vitE: 52
     vitB6: 51
-    vitE: 49
-    niacin: 30
-    vitA: 29
+    vitA: 33
+    niacin: 29
     manganese: 27
     vitK: 26
     folate: 25
-    iron: 23
+    iron: 22
     calcium: 21
     phosphorus: 21
     copper: 21
@@ -183,11 +183,11 @@ nutrition:
     vitB12: 19
     zinc: 19
     thiamin: 18
-    potassium: 15
+    potassium: 16
     selenium: 15
     magnesium: 12
   processing:
-    minimallyProcessedPct: 55.1
+    minimallyProcessedPct: 56.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -196,26 +196,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.081
+    load: 12.085
     estimatedShare: 0.004
     ratios:
-      oligos: 12.081
+      oligos: 12.085
       fructose: 4.211
       polyols: 0.357
       lactose: 0.015
     perServing:
-      fructan_g: 2.299
+      fructan_g: 2.3
       gos_g: 0.117
       excessFructose_g: 0.632
       lactose_g: 0.015
       sorbitol_g: 0.071
       mannitol_g: 0
-      total_g: 3.134
+      total_g: 3.135
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

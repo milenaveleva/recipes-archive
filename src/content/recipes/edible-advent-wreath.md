@@ -224,8 +224,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1629
+    energyKcal: 386
+    energyKj: 1614
     protein_g: 7.7
     fat_g: 19.7
     satFat_g: 5.7
@@ -254,17 +254,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.7
-    nr: 24.6
-    lim: 12.9
+    nrf: 11.8
+    nr: 24.8
+    lim: 13
     penalties:
-      satFat: 7.3
+      satFat: 7.4
       freeSugar: 5.3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 26
       - name: "white chocolate"
@@ -286,8 +286,8 @@ nutrition:
     pantothenicAcid: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 86.1
-    ultraProcessedPct: 12.9
+    minimallyProcessedPct: 85.9
+    ultraProcessedPct: 13.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -299,12 +299,12 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.632
+    load: 3.63
     estimatedShare: 0.022
     ratios:
       oligos: 2.065
       fructose: 2.976
-      polyols: 0.656
+      polyols: 0.655
       lactose: 0.002
     perServing:
       fructan_g: 0.433

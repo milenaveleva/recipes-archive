@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 75
-    energyKj: 315
+    energyKcal: 78
+    energyKj: 327
     protein_g: 0.8
     fat_g: 0.3
     satFat_g: 0
@@ -76,18 +76,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 34.2
-    nr: 45.4
-    lim: 11.2
+    nrf: 32.9
+    nr: 43.7
+    lim: 10.8
     penalties:
       satFat: 0.2
-      freeSugar: 10.9
+      freeSugar: 10.5
       sodium: 0.1
     coverage: 1
     energySources:

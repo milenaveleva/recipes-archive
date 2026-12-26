@@ -81,7 +81,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -148,19 +148,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 949
-    protein_g: 5.1
-    fat_g: 12.9
+    energyKcal: 229
+    energyKj: 956
+    protein_g: 5
+    fat_g: 12.8
     satFat_g: 6.6
     carbs_g: 24.8
     fiber_g: 3
     sugar_g: 5.7
-    sodium_mg: 661
+    sodium_mg: 662
     availableCarb_g: 21.8
   glycemic:
     gi: 52
-    gl: 8
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -180,40 +180,40 @@ nutrition:
     score: 5
     band: moderate
     nrf: 21.8
-    nr: 49.4
-    lim: 27.6
+    nr: 49.3
+    lim: 27.4
     penalties:
-      satFat: 14.6
+      satFat: 14.4
       freeSugar: 0.4
-      sodium: 12.7
+      sodium: 12.6
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 23
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "potatoes"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 40
-    manganese: 32
-    copper: 27
+    manganese: 33
+    copper: 28
     vitB6: 23
-    vitC: 19
-    iron: 17
-    vitE: 14
+    vitC: 20
+    iron: 18
     niacin: 14
+    folate: 13
+    vitE: 12
     magnesium: 12
     thiamin: 11
-    folate: 11
+    potassium: 11
     vitA: 10
     phosphorus: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 65.2
-    ultraProcessedPct: 27.9
+    minimallyProcessedPct: 63.8
+    ultraProcessedPct: 29.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

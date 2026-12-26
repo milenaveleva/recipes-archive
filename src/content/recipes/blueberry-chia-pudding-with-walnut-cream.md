@@ -31,7 +31,7 @@ ingredients:
     item: lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp honey
@@ -131,16 +131,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1777
+    energyKcal: 430
+    energyKj: 1797
     protein_g: 8.8
     fat_g: 26.4
     satFat_g: 2.5
-    carbs_g: 42.7
+    carbs_g: 42.6
     fiber_g: 10.3
-    sugar_g: 25.4
+    sugar_g: 25.2
     sodium_mg: 39
-    availableCarb_g: 32.4
+    availableCarb_g: 32.3
   glycemic:
     gi: 57
     gl: 18
@@ -161,9 +161,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.9
-    nr: 30.2
-    lim: 5.4
+    nrf: 24.5
+    nr: 29.8
+    lim: 5.3
     penalties:
       satFat: 2.9
       freeSugar: 2
@@ -171,7 +171,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "walnut pieces"
-        pct: 49
+        pct: 48
       - name: "chia seeds"
         pct: 17
       - name: "Medjool dates"
@@ -192,7 +192,7 @@ nutrition:
     calcium: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 88.8
+    minimallyProcessedPct: 88.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -201,21 +201,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.419
-    estimatedShare: 0.178
+    load: 2.409
+    estimatedShare: 0.179
     ratios:
-      oligos: 1.772
-      fructose: 2.081
+      oligos: 1.769
+      fructose: 2.071
       polyols: 0.338
       lactose: 0
     perServing:
       fructan_g: 0.289
       gos_g: 0.226
-      excessFructose_g: 0.312
+      excessFructose_g: 0.311
       lactose_g: 0
       sorbitol_g: 0.068
       mannitol_g: 0
-      total_g: 0.895
+      total_g: 0.892
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

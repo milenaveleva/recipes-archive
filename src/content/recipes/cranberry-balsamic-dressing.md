@@ -107,44 +107,44 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 54
-    energyKj: 225
+    energyKcal: 46
+    energyKj: 193
     protein_g: 0.4
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 13.2
-    fiber_g: 1.5
-    sugar_g: 10.4
+    carbs_g: 11.3
+    fiber_g: 1.2
+    sugar_g: 9
     sodium_mg: 27
-    availableCarb_g: 11.7
+    availableCarb_g: 10.1
   glycemic:
     gi: 54
-    gl: 6
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 6
     band: moderate
-    nrf: 37
-    nr: 41.2
-    lim: 4.3
+    nrf: 41
+    nr: 46
+    lim: 5
     penalties:
       satFat: 0.2
-      freeSugar: 2
-      sodium: 2.1
+      freeSugar: 2.3
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "Medjool dates"
@@ -152,13 +152,13 @@ nutrition:
       - name: "balsamic vinegar"
         pct: 23
       - name: "cranberries"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 16
   processing:
-    minimallyProcessedPct: 97.2
+    minimallyProcessedPct: 96.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -167,11 +167,11 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.19
+    load: 1.189
     estimatedShare: 0.193
     ratios:
       oligos: 0.64
-      fructose: 1.009
+      fructose: 1.008
       polyols: 0.181
       lactose: 0
     perServing:

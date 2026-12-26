@@ -100,9 +100,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 977
-    protein_g: 10
+    energyKcal: 235
+    energyKj: 981
+    protein_g: 9.9
     fat_g: 15.2
     satFat_g: 2.7
     carbs_g: 15.4
@@ -130,17 +130,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.6
-    nr: 43.5
+    nrf: 32.4
+    nr: 43.3
     lim: 10.9
     penalties:
-      satFat: 5.9
+      satFat: 5.8
       freeSugar: 4.1
       sodium: 1
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 54
+        pct: 55
       - name: "semi-fat quark"
         pct: 11
       - name: "egg yolks"
@@ -157,8 +157,8 @@ nutrition:
     selenium: 13
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 90.8
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 90.9
+    ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

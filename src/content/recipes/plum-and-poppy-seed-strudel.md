@@ -102,8 +102,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 455
-    energyKj: 1904
+    energyKcal: 457
+    energyKj: 1912
     protein_g: 10.4
     fat_g: 24.9
     satFat_g: 3.1
@@ -132,13 +132,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
-    nr: 43
-    lim: 11.8
+    nrf: 31.1
+    nr: 42.8
+    lim: 11.7
     penalties:
       satFat: 3.4
       freeSugar: 6.6
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "ground poppy seeds"
@@ -165,8 +165,8 @@ nutrition:
     vitK: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 79.6
-    ultraProcessedPct: 20.4
+    minimallyProcessedPct: 80
+    ultraProcessedPct: 20
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

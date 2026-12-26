@@ -94,19 +94,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1613
+    energyKcal: 380
+    energyKj: 1589
     protein_g: 14.1
     fat_g: 7.6
     satFat_g: 1
-    carbs_g: 69.3
+    carbs_g: 66.3
     fiber_g: 4.8
     sugar_g: 2.6
     sodium_mg: 303
-    availableCarb_g: 64
+    availableCarb_g: 61
   glycemic:
     gi: 50
-    gl: 32
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -118,26 +118,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 45.6
-    nr: 50.3
-    lim: 4.7
+    nrf: 46.3
+    nr: 51.1
+    lim: 4.8
     penalties:
       satFat: 1.3
       freeSugar: 0
-      sodium: 3.4
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 74
+        pct: 72
       - name: "tofu"
-        pct: 11
+        pct: 12
       - name: "sesame oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,7 +156,7 @@ nutrition:
     calcium: 13
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 88.1
+    minimallyProcessedPct: 86.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -169,22 +169,21 @@ nutrition:
     estimatedShare: 0.128
     ratios:
       oligos: 3.184
-      fructose: 0.951
-      polyols: 0.567
+      fructose: 0.941
+      polyols: 0.528
       lactose: 0.053
     perServing:
       fructan_g: 0.526
       gos_g: 0.157
-      excessFructose_g: 0.143
+      excessFructose_g: 0.141
       lactose_g: 0.053
-      sorbitol_g: 0.113
+      sorbitol_g: 0.106
       mannitol_g: 0
-      total_g: 0.991
+      total_g: 0.982
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

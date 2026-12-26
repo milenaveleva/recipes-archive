@@ -87,8 +87,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 216
-    energyKj: 904
+    energyKcal: 228
+    energyKj: 955
     protein_g: 4.9
     fat_g: 13.5
     satFat_g: 3.2
@@ -117,19 +117,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.3
-    nr: 25.1
-    lim: 15.8
+    nrf: 8.8
+    nr: 23.7
+    lim: 14.9
     penalties:
-      satFat: 7.4
-      freeSugar: 8.3
+      satFat: 7
+      freeSugar: 7.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "natural creamy peanut butter"
         pct: 35
       - name: "semisweet chocolate (50–60 %)"
-        pct: 23
+        pct: 25
       - name: "roasted peanuts"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,8 +141,8 @@ nutrition:
     copper: 13
     magnesium: 12
   processing:
-    minimallyProcessedPct: 76.7
-    ultraProcessedPct: 23.3
+    minimallyProcessedPct: 75.4
+    ultraProcessedPct: 24.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,7 +174,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -39,8 +39,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1037
+    energyKcal: 261
+    energyKj: 1091
     protein_g: 1.6
     fat_g: 0.3
     satFat_g: 0
@@ -63,14 +63,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 27.5
-    nr: 27.6
+    nrf: 26.1
+    nr: 26.2
     lim: 0.1
     penalties:
       satFat: 0.1
@@ -79,9 +79,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 80
+        pct: 81
       - name: "apple"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -101,21 +101,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.525
-    estimatedShare: 0.074
+    load: 24.136
+    estimatedShare: 0.071
     ratios:
       oligos: 0.63
       fructose: 20.823
-      polyols: 2.702
+      polyols: 3.313
       lactose: 0
     perServing:
       fructan_g: 0.089
       gos_g: 0.037
       excessFructose_g: 3.123
       lactose_g: 0
-      sorbitol_g: 0.54
+      sorbitol_g: 0.663
       mannitol_g: 0
-      total_g: 3.79
+      total_g: 3.912
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -124,6 +124,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -78,16 +78,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 100
-    energyKj: 419
-    protein_g: 2.6
+    energyKcal: 102
+    energyKj: 425
+    protein_g: 2.7
     fat_g: 2.1
     satFat_g: 1.3
     carbs_g: 18.5
-    fiber_g: 3.2
-    sugar_g: 10.6
-    sodium_mg: 28
-    availableCarb_g: 15.3
+    fiber_g: 3.3
+    sugar_g: 11.1
+    sodium_mg: 27
+    availableCarb_g: 15.2
   glycemic:
     gi: 44
     gl: 7
@@ -102,31 +102,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 88.5
-    nr: 100.3
+    nrf: 101.7
+    nr: 113.5
     lim: 11.8
     penalties:
-      satFat: 6.3
-      freeSugar: 4.3
+      satFat: 6.2
+      freeSugar: 4.4
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 36
+        pct: 37
       - name: "kefir"
         pct: 31
       - name: "strawberries"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 53
+    vitC: 67
     manganese: 28
     vitB6: 12
     riboflavin: 11
@@ -138,24 +138,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.256
+    load: 1.741
     estimatedShare: 0
     ratios:
       oligos: 0.678
-      fructose: 2.256
-      polyols: 0
+      fructose: 0.506
+      polyols: 0.029
       lactose: 1.741
     perServing:
       fructan_g: 0.136
       gos_g: 0
-      excessFructose_g: 0.338
+      excessFructose_g: 0.076
       lactose_g: 1.741
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 2.215
+      total_g: 1.958
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -164,6 +164,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

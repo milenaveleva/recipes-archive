@@ -64,8 +64,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1433
+    energyKcal: 347
+    energyKj: 1450
     protein_g: 5.9
     fat_g: 14.2
     satFat_g: 3.3
@@ -94,12 +94,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.2
-    nr: 37.6
-    lim: 15.4
+    nrf: 22
+    nr: 37.2
+    lim: 15.2
     penalties:
-      satFat: 4.9
-      freeSugar: 10.2
+      satFat: 4.8
+      freeSugar: 10.1
       sodium: 0.3
     coverage: 1
     energySources:
@@ -108,7 +108,7 @@ nutrition:
       - name: "plant-based whipping cream"
         pct: 33
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -120,8 +120,8 @@ nutrition:
     magnesium: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 53.6
-    ultraProcessedPct: 46.4
+    minimallyProcessedPct: 54.3
+    ultraProcessedPct: 45.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -135,18 +135,18 @@ nutrition:
     load: 6.055
     estimatedShare: 0
     ratios:
-      oligos: 2.643
+      oligos: 2.739
       fructose: 6.055
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.224
-      gos_g: 0.569
+      gos_g: 0.598
       excessFructose_g: 0.908
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.701
+      total_g: 1.73
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

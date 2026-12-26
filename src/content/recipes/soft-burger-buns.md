@@ -81,9 +81,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1414
-    protein_g: 10.8
+    energyKcal: 326
+    energyKj: 1365
+    protein_g: 10.7
     fat_g: 10
     satFat_g: 1.5
     carbs_g: 51.6
@@ -111,21 +111,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.6
-    nr: 31
-    lim: 5.5
+    nrf: 26.5
+    nr: 32.1
+    lim: 5.7
     penalties:
-      satFat: 2.3
-      freeSugar: 2.9
+      satFat: 2.4
+      freeSugar: 3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat bread flour"
-        pct: 68
+        pct: 66
       - name: "extra virgin olive oil"
         pct: 20
       - name: "honey"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -144,7 +144,7 @@ nutrition:
     folate: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 96.5
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -158,16 +158,16 @@ nutrition:
     ratios:
       oligos: 2.997
       fructose: 2.076
-      polyols: 0.003
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.672
       gos_g: 0.227
       excessFructose_g: 0.311
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.211
+      total_g: 1.21
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

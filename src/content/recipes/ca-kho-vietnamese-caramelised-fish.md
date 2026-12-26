@@ -118,19 +118,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 435
-    energyKj: 1820
-    protein_g: 25.9
-    fat_g: 3.3
-    satFat_g: 0.6
-    carbs_g: 76.1
-    fiber_g: 3.8
-    sugar_g: 11.8
+    energyKcal: 394
+    energyKj: 1648
+    protein_g: 21.1
+    fat_g: 2.9
+    satFat_g: 0.5
+    carbs_g: 72.5
+    fiber_g: 3.6
+    sugar_g: 11.4
     sodium_mg: 1981
-    availableCarb_g: 72.3
+    availableCarb_g: 69
   glycemic:
     gi: 67
-    gl: 48
+    gl: 46
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -142,33 +142,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: 0
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 4
     band: low
-    nrf: 11.7
-    nr: 36.2
-    lim: 24.5
+    nrf: 10.4
+    nr: 37.4
+    lim: 27
     penalties:
       satFat: 0.7
-      freeSugar: 4
-      sodium: 19.8
+      freeSugar: 4.4
+      sodium: 21.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 68
+        pct: 69
       - name: "white fish fillet"
-        pct: 17
+        pct: 15
       - name: "honey"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 108
-    niacin: 65
+    niacin: 60
     magnesium: 41
     copper: 33
     vitB6: 32
@@ -181,7 +181,7 @@ nutrition:
     iron: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -194,27 +194,28 @@ nutrition:
     estimatedShare: 0.008
     ratios:
       oligos: 6.39
-      fructose: 4.082
+      fructose: 3.982
       polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 1.214
       gos_g: 0.081
-      excessFructose_g: 0.612
+      excessFructose_g: 0.597
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.908
+      total_g: 1.893
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

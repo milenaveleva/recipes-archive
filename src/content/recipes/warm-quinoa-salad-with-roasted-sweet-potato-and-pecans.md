@@ -86,7 +86,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 480 g quinoa, dry
@@ -177,26 +177,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 599
-    energyKj: 2506
-    protein_g: 15.2
-    fat_g: 20.1
+    energyKcal: 583
+    energyKj: 2440
+    protein_g: 14.7
+    fat_g: 19.6
     satFat_g: 2.4
-    carbs_g: 95.3
-    fiber_g: 10.5
-    sugar_g: 14.8
+    carbs_g: 92.2
+    fiber_g: 10.3
+    sugar_g: 14.6
     sodium_mg: 524
-    availableCarb_g: 84.8
+    availableCarb_g: 81.9
   glycemic:
     gi: 66
-    gl: 55
+    gl: 53
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -208,19 +208,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 49.5
-    lim: 6.4
+    nrf: 44
+    nr: 50.6
+    lim: 6.5
     penalties:
       satFat: 2
       freeSugar: 0.6
-      sodium: 3.8
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 48
+        pct: 46
       - name: "sweet potatoes"
-        pct: 24
+        pct: 25
       - name: "pecans"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -245,8 +245,8 @@ nutrition:
     selenium: 16
     choline: 15
   processing:
-    minimallyProcessedPct: 98.5
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 1.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

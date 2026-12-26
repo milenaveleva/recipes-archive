@@ -171,16 +171,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 742
-    energyKj: 3103
-    protein_g: 28.9
+    energyKcal: 748
+    energyKj: 3130
+    protein_g: 28.7
     fat_g: 32
     satFat_g: 4.9
-    carbs_g: 92.1
+    carbs_g: 91.9
     fiber_g: 10.5
     sugar_g: 14.4
     sodium_mg: 721
-    availableCarb_g: 81
+    availableCarb_g: 80.8
   glycemic:
     gi: 63
     gl: 49
@@ -189,8 +189,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -202,9 +202,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.6
-    nr: 58.2
-    lim: 8.6
+    nrf: 48.8
+    nr: 57.3
+    lim: 8.5
     penalties:
       satFat: 3.3
       freeSugar: 1
@@ -212,11 +212,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
-        pct: 40
+        pct: 38
       - name: "peanut butter"
         pct: 22
       - name: "plain firm tofu"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -230,10 +230,10 @@ nutrition:
     selenium: 53
     thiamin: 51
     phosphorus: 46
-    vitE: 42
     calcium: 42
+    vitE: 39
+    pantothenicAcid: 39
     zinc: 38
-    pantothenicAcid: 35
     riboflavin: 33
     folate: 31
     vitA: 30
@@ -241,7 +241,7 @@ nutrition:
     potassium: 23
     choline: 11
   processing:
-    minimallyProcessedPct: 85.7
+    minimallyProcessedPct: 84.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -250,21 +250,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.664
+    load: 13.667
     estimatedShare: 0.14
     ratios:
-      oligos: 13.664
+      oligos: 13.667
       fructose: 3.185
-      polyols: 1.532
+      polyols: 1.554
       lactose: 0.14
     perServing:
-      fructan_g: 2.483
+      fructan_g: 2.484
       gos_g: 0.395
       excessFructose_g: 0.478
       lactose_g: 0.14
-      sorbitol_g: 0.306
-      mannitol_g: 0.064
-      total_g: 3.866
+      sorbitol_g: 0.311
+      mannitol_g: 0.259
+      total_g: 4.067
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

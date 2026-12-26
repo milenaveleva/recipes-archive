@@ -95,7 +95,7 @@ ingredients:
     unit: g
     item: frozen strawberries
     grams: 280
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 65 g sugar
@@ -119,16 +119,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 972
+    energyKcal: 234
+    energyKj: 979
     protein_g: 3.2
-    fat_g: 8.3
+    fat_g: 8.2
     satFat_g: 0.9
-    carbs_g: 37.7
-    fiber_g: 1
-    sugar_g: 32.8
+    carbs_g: 37
+    fiber_g: 0.8
+    sugar_g: 32.5
     sodium_mg: 38
-    availableCarb_g: 36.8
+    availableCarb_g: 36.2
   glycemic:
     gi: 63
     gl: 23
@@ -149,17 +149,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.2
-    nr: 30.2
-    lim: 26.1
+    nrf: 6.6
+    nr: 32.5
+    lim: 25.8
     penalties:
       satFat: 2
-      freeSugar: 23.3
+      freeSugar: 23.1
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 45
+        pct: 46
       - name: "plant-based cooking cream"
         pct: 33
       - name: "oat milk"
@@ -167,37 +167,37 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 25
+    vitC: 31
     vitE: 20
     manganese: 16
     copper: 11
   processing:
     minimallyProcessedPct: 53.6
-    ultraProcessedPct: 32.7
+    ultraProcessedPct: 32.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.457
+    load: 1.12
     estimatedShare: 0
     ratios:
       oligos: 1.12
-      fructose: 1.457
+      fructose: 0.368
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.044
       gos_g: 0.29
-      excessFructose_g: 0.219
+      excessFructose_g: 0.055
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.553
+      total_g: 0.39
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

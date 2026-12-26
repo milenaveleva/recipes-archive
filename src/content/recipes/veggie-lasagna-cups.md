@@ -125,8 +125,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 344
-    energyKj: 1438
+    energyKcal: 355
+    energyKj: 1485
     protein_g: 10.4
     fat_g: 18.1
     satFat_g: 3.2
@@ -156,19 +156,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.9
-    nr: 52.5
-    lim: 6.6
+    nrf: 44.4
+    nr: 50.8
+    lim: 6.4
     penalties:
-      satFat: 4.6
-      freeSugar: 1.8
+      satFat: 4.4
+      freeSugar: 1.7
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 56
+        pct: 57
       - name: "Yukon Gold potatoes"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -200,21 +200,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.121
+    load: 9.118
     estimatedShare: 0.538
     ratios:
-      oligos: 9.121
+      oligos: 9.118
       fructose: 3.47
       polyols: 0.056
       lactose: 0
     perServing:
-      fructan_g: 1.217
+      fructan_g: 1.216
       gos_g: 1.005
       excessFructose_g: 0.52
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
-      total_g: 2.754
+      total_g: 2.753
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

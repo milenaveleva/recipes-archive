@@ -76,19 +76,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1359
-    energyKj: 5685
-    protein_g: 85.6
-    fat_g: 78.4
+    energyKcal: 1313
+    energyKj: 5495
+    protein_g: 82.2
+    fat_g: 78.2
     satFat_g: 15.5
-    carbs_g: 79.6
-    fiber_g: 14.7
-    sugar_g: 5.4
+    carbs_g: 78.4
+    fiber_g: 16.3
+    sugar_g: 5.3
     sodium_mg: 203
-    availableCarb_g: 64.9
+    availableCarb_g: 62.1
   glycemic:
     gi: 64
-    gl: 41
+    gl: 39
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -107,26 +107,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.4
-    nr: 40.8
-    lim: 6.4
+    nrf: 35.4
+    nr: 42
+    lim: 6.6
     penalties:
-      satFat: 5.7
+      satFat: 5.9
       freeSugar: 0
-      sodium: 0.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 46
+        pct: 45
       - name: "brown rice"
-        pct: 22
+        pct: 21
       - name: "guacamole"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 303
     vitB12: 303
+    niacin: 299
     manganese: 167
     selenium: 157
     vitB6: 150
@@ -137,7 +137,7 @@ nutrition:
     vitK: 108
     phosphorus: 98
     thiamin: 95
-    vitE: 88
+    vitE: 86
     riboflavin: 80
     magnesium: 72
     choline: 62
@@ -182,7 +182,6 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

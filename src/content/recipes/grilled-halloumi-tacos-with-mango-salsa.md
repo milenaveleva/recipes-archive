@@ -80,7 +80,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -105,23 +105,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 908
-    energyKj: 3798
-    protein_g: 30.3
-    fat_g: 62.3
-    satFat_g: 24.9
-    carbs_g: 62.4
-    fiber_g: 10.1
-    sugar_g: 18.6
+    energyKcal: 845
+    energyKj: 3537
+    protein_g: 29.3
+    fat_g: 54.8
+    satFat_g: 23.7
+    carbs_g: 64.4
+    fiber_g: 11.5
+    sugar_g: 19
     sodium_mg: 1255
-    availableCarb_g: 52.3
+    availableCarb_g: 52.9
   glycemic:
     gi: 47
-    gl: 23
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 10
@@ -136,47 +136,47 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.3
-    nr: 40.2
-    lim: 19.8
+    nrf: 23.4
+    nr: 44
+    lim: 20.6
     penalties:
-      satFat: 13.7
+      satFat: 14
       freeSugar: 0.1
-      sodium: 6
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 38
+        pct: 40
       - name: "corn tortillas"
-        pct: 18
+        pct: 20
       - name: "ripe avocado"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 74
-    phosphorus: 73
-    folate: 64
-    vitC: 60
+    phosphorus: 74
+    vitC: 72
+    folate: 65
     niacin: 52
-    copper: 50
+    copper: 51
     selenium: 45
-    vitE: 43
-    vitK: 43
-    zinc: 39
-    riboflavin: 36
+    vitK: 44
+    zinc: 40
+    riboflavin: 37
+    vitB6: 36
     vitA: 34
-    vitB6: 34
+    vitE: 34
     pantothenicAcid: 32
-    magnesium: 28
-    manganese: 26
+    magnesium: 29
+    manganese: 27
     vitB12: 21
-    potassium: 18
+    potassium: 19
     thiamin: 17
     iron: 11
   processing:
-    minimallyProcessedPct: 36.1
-    ultraProcessedPct: 18.3
+    minimallyProcessedPct: 40
+    ultraProcessedPct: 19.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -186,21 +186,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.975
-    estimatedShare: 0.012
+    load: 17.992
+    estimatedShare: 0.001
     ratios:
       oligos: 9.357
-      fructose: 17.81
-      polyols: 0.165
+      fructose: 17.972
+      polyols: 0.02
       lactose: 1.125
     perServing:
       fructan_g: 1.763
       gos_g: 0.109
-      excessFructose_g: 2.672
+      excessFructose_g: 2.696
       lactose_g: 1.125
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 5.701
+      total_g: 5.697
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -213,7 +213,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

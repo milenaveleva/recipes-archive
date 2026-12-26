@@ -86,9 +86,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1290
-    protein_g: 16.4
+    energyKcal: 301
+    energyKj: 1260
+    protein_g: 16.1
     fat_g: 10.8
     satFat_g: 2.5
     carbs_g: 35.9
@@ -104,8 +104,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -116,17 +116,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.9
-    nr: 33.7
-    lim: 10.8
+    nrf: 22.7
+    nr: 33.8
+    lim: 11.1
     penalties:
-      satFat: 4
-      freeSugar: 5.3
-      sodium: 1.5
+      satFat: 4.1
+      freeSugar: 5.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 35
       - name: "egg"
         pct: 23
       - name: "extra virgin olive oil"
@@ -137,20 +137,20 @@ nutrition:
     manganese: 51
     selenium: 50
     riboflavin: 31
-    niacin: 28
     vitB12: 28
+    niacin: 27
     choline: 26
     phosphorus: 23
     copper: 22
     pantothenicAcid: 18
     zinc: 18
-    vitE: 13
     thiamin: 13
     magnesium: 13
     iron: 12
+    vitE: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 92.6
+    minimallyProcessedPct: 92.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

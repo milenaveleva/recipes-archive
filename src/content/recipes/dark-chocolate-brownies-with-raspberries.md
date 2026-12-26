@@ -82,8 +82,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1449
+    energyKcal: 344
+    energyKj: 1439
     protein_g: 4.9
     fat_g: 22.3
     satFat_g: 6.4
@@ -113,20 +113,20 @@ nutrition:
     score: 3
     band: low
     nrf: 4.9
-    nr: 25.8
-    lim: 21
+    nr: 26
+    lim: 21.1
     penalties:
-      satFat: 9.3
-      freeSugar: 11
+      satFat: 9.4
+      freeSugar: 11.1
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "dark chocolate"
-        pct: 29
+        pct: 28
       - name: "honey"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -140,8 +140,8 @@ nutrition:
     niacin: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 71.2
-    ultraProcessedPct: 28.8
+    minimallyProcessedPct: 72.1
+    ultraProcessedPct: 27.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -34,7 +34,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp smoked paprika
@@ -223,23 +223,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1403
-    protein_g: 11.2
+    energyKcal: 331
+    energyKj: 1385
+    protein_g: 11.1
     fat_g: 15.2
-    satFat_g: 1.7
-    carbs_g: 41.9
+    satFat_g: 1.8
+    carbs_g: 41.4
     fiber_g: 8
-    sugar_g: 13.4
+    sugar_g: 13.3
     sodium_mg: 228
-    availableCarb_g: 33.9
+    availableCarb_g: 33.4
   glycemic:
     gi: 60
     gl: 19
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -1
@@ -254,17 +254,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.3
-    nr: 65.5
-    lim: 7.2
+    nrf: 59.1
+    nr: 66.5
+    lim: 7.4
     penalties:
-      satFat: 2.5
-      freeSugar: 1.7
+      satFat: 2.6
+      freeSugar: 1.8
       sodium: 3
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 24
+        pct: 23
       - name: "sweet potatoes"
         pct: 17
       - name: "walnuts"
@@ -289,9 +289,9 @@ nutrition:
     zinc: 18
     potassium: 15
     calcium: 13
-    vitE: 10
+    vitE: 11
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 96.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

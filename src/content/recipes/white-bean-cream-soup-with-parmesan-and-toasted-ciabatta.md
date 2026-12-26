@@ -106,16 +106,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1776
-    protein_g: 12.9
+    energyKcal: 415
+    energyKj: 1736
+    protein_g: 12.7
     fat_g: 24.4
     satFat_g: 4.1
-    carbs_g: 40.7
+    carbs_g: 40.1
     fiber_g: 8
-    sugar_g: 6.1
+    sugar_g: 5.8
     sodium_mg: 239
-    availableCarb_g: 32.7
+    availableCarb_g: 32.1
   glycemic:
     gi: 53
     gl: 15
@@ -137,17 +137,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.6
-    nr: 37.5
-    lim: 7.9
+    nrf: 28.2
+    nr: 36.3
+    lim: 8.1
     penalties:
-      satFat: 4.8
+      satFat: 4.9
       freeSugar: 0.7
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 47
       - name: "slices whole-wheat ciabatta"
         pct: 22
       - name: "white beans"
@@ -156,8 +156,8 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 68
-    vitE: 40
     copper: 35
+    vitE: 32
     selenium: 27
     niacin: 26
     thiamin: 22
@@ -173,8 +173,8 @@ nutrition:
     riboflavin: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 74.1
-    ultraProcessedPct: 22.3
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 21.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,22 +190,21 @@ nutrition:
       oligos: 18.169
       fructose: 3.024
       polyols: 0
-      lactose: 0.009
+      lactose: 0.038
     perServing:
       fructan_g: 3.404
       gos_g: 0.417
       excessFructose_g: 0.454
-      lactose_g: 0.009
+      lactose_g: 0.038
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.284
+      total_g: 4.312
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

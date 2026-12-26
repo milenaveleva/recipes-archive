@@ -47,7 +47,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 2 tsp raw honey
@@ -143,19 +143,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 941
-    protein_g: 5.7
+    energyKcal: 214
+    energyKj: 896
+    protein_g: 5.5
     fat_g: 1.6
     satFat_g: 0.3
-    carbs_g: 49.2
-    fiber_g: 5.3
-    sugar_g: 7.3
+    carbs_g: 47
+    fiber_g: 5
+    sugar_g: 7.1
     sodium_mg: 51
-    availableCarb_g: 43.9
+    availableCarb_g: 41.9
   glycemic:
     gi: 61
-    gl: 26
+    gl: 25
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -174,17 +174,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.5
-    nr: 57
-    lim: 4.4
+    nrf: 54.4
+    nr: 59
+    lim: 4.6
     penalties:
       satFat: 0.6
-      freeSugar: 2.8
+      freeSugar: 3
       sodium: 1
     coverage: 1
     energySources:
       - name: "red potatoes"
-        pct: 86
+        pct: 84
+      - name: "extra virgin olive oil"
+        pct: 5
       - name: "raw honey"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,8 +196,8 @@ nutrition:
     copper: 41
     vitC: 35
     vitB6: 29
-    niacin: 26
     potassium: 26
+    niacin: 25
     manganese: 19
     thiamin: 16
     pantothenicAcid: 15
@@ -213,21 +215,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.837
+    load: 3.836
     estimatedShare: 0.113
     ratios:
-      oligos: 3.837
-      fructose: 1.42
+      oligos: 3.836
+      fructose: 1.416
       polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 0.738
       gos_g: 0.029
-      excessFructose_g: 0.213
+      excessFructose_g: 0.212
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.981
+      total_g: 0.98
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -235,7 +237,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

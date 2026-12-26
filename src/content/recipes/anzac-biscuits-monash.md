@@ -44,10 +44,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp boiling water
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: boiling water
-    grams: 14.8
-    milliliters: 14.7868
+    grams: 20
+    milliliters: 20
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -84,7 +84,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 75
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
     starchForm: biscuit
@@ -106,10 +106,10 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp boiling water
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: boiling water
-    grams: 29.6
-    milliliters: 29.5736
+    grams: 40.1
+    milliliters: 40
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -118,17 +118,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 161
-    energyKj: 675
+    energyKj: 673
     protein_g: 2
     fat_g: 9
     satFat_g: 3
-    carbs_g: 19.1
+    carbs_g: 18.9
     fiber_g: 1.7
     sugar_g: 9.5
     sodium_mg: 90
-    availableCarb_g: 17.4
+    availableCarb_g: 17.2
   glycemic:
-    gi: 57
+    gi: 58
     gl: 10
     giBand: medium
     glBand: low
@@ -136,7 +136,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: E
-    points: 23
+    points: 24
     category: general
     version: "2023"
     coverage: 1
@@ -145,14 +145,14 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 1.2
-    nr: 24.2
+    score: 2
+    band: poor
+    nrf: 0.8
+    nr: 23.9
     lim: 23.1
     penalties:
       satFat: 9.3
-      freeSugar: 11.3
+      freeSugar: 11.4
       sodium: 2.4
     coverage: 1
     energySources:
@@ -165,9 +165,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 18
+    manganese: 24
     vitE: 15
-    copper: 10
+    copper: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -178,21 +178,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.291
-    estimatedShare: 0.503
+    load: 0.299
+    estimatedShare: 0.491
     ratios:
-      oligos: 0.291
+      oligos: 0.299
       fructose: 0.121
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.059
+      fructan_g: 0.062
       gos_g: 0.028
       excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.106
+      total_g: 0.108
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -208,8 +208,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

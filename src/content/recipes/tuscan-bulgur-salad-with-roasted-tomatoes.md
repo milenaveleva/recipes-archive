@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 1 red onion
@@ -139,19 +139,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 601
-    energyKj: 2515
-    protein_g: 18.9
+    energyKcal: 597
+    energyKj: 2499
+    protein_g: 18.5
     fat_g: 27.1
     satFat_g: 4.8
-    carbs_g: 76.7
-    fiber_g: 11.7
-    sugar_g: 10.6
-    sodium_mg: 321
-    availableCarb_g: 65.2
+    carbs_g: 75.5
+    fiber_g: 11.2
+    sugar_g: 11.4
+    sodium_mg: 320
+    availableCarb_g: 64.3
   glycemic:
     gi: 44
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -170,9 +170,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.5
-    nr: 43.9
-    lim: 6.3
+    nrf: 39.4
+    nr: 45.8
+    lim: 6.4
     penalties:
       satFat: 4
       freeSugar: 0
@@ -180,11 +180,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 46
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 20
-      - name: "parmesan"
-        pct: 8
+      - name: "pine nuts"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -192,22 +192,23 @@ nutrition:
     copper: 73
     niacin: 60
     vitK: 37
-    iron: 36
+    vitC: 36
+    iron: 35
     phosphorus: 35
     zinc: 35
+    vitE: 34
     magnesium: 34
-    vitC: 32
-    vitE: 30
     potassium: 25
     thiamin: 23
     calcium: 20
     pantothenicAcid: 17
     folate: 14
     selenium: 14
+    vitA: 12
     riboflavin: 12
     vitB6: 10
   processing:
-    minimallyProcessedPct: 86.2
+    minimallyProcessedPct: 86.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -216,21 +217,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.098
+    load: 11.102
     estimatedShare: 0.021
     ratios:
-      oligos: 11.098
+      oligos: 11.102
       fructose: 9.02
       polyols: 0
       lactose: 0.014
     perServing:
-      fructan_g: 2.244
+      fructan_g: 2.245
       gos_g: 0.372
       excessFructose_g: 1.353
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.983
+      total_g: 3.984
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

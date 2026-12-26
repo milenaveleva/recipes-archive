@@ -160,9 +160,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 499
-    energyKj: 2088
-    protein_g: 14.9
+    energyKcal: 491
+    energyKj: 2052
+    protein_g: 14.6
     fat_g: 31.1
     satFat_g: 8.7
     carbs_g: 41.3
@@ -191,19 +191,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.1
-    nr: 45.3
-    lim: 14.3
+    nrf: 31.5
+    nr: 46
+    lim: 14.5
     penalties:
-      satFat: 8.8
+      satFat: 8.9
       freeSugar: 0
-      sodium: 5.5
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 30
       - name: "feta"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -231,7 +231,7 @@ nutrition:
     vitK: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 82
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

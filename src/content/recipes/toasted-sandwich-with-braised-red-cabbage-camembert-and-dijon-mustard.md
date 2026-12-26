@@ -61,19 +61,20 @@ ingredients:
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
+    eatenFraction: 0.963
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1827
-    protein_g: 15
-    fat_g: 22.3
+    energyKcal: 430
+    energyKj: 1799
+    protein_g: 14.5
+    fat_g: 22.1
     satFat_g: 10.3
-    carbs_g: 48.6
+    carbs_g: 48.8
     fiber_g: 10.9
     sugar_g: 6.3
     sodium_mg: 1468
-    availableCarb_g: 37.6
+    availableCarb_g: 37.8
   glycemic:
     gi: 57
     gl: 21
@@ -94,21 +95,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.9
-    nr: 51.2
-    lim: 27.2
+    nrf: 23.5
+    nr: 51.1
+    lim: 27.6
     penalties:
-      satFat: 11.8
+      satFat: 11.9
       freeSugar: 0.8
-      sodium: 14.6
+      sodium: 14.8
     coverage: 1
     energySources:
       - name: "slices whole-grain rye bread"
         pct: 38
       - name: "Camembert"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -120,7 +121,6 @@ nutrition:
     phosphorus: 22
     niacin: 21
     zinc: 21
-    vitE: 15
     vitB12: 15
     iron: 15
     selenium: 15
@@ -128,10 +128,11 @@ nutrition:
     magnesium: 14
     thiamin: 13
     copper: 13
+    vitE: 12
     folate: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 13.7
+    minimallyProcessedPct: 13.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

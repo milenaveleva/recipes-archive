@@ -179,52 +179,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1723
-    protein_g: 22.2
-    fat_g: 22
-    satFat_g: 3
-    carbs_g: 40.4
-    fiber_g: 11.9
-    sugar_g: 8.3
+    energyKcal: 414
+    energyKj: 1733
+    protein_g: 21.5
+    fat_g: 21.7
+    satFat_g: 2.9
+    carbs_g: 39.2
+    fiber_g: 11.7
+    sugar_g: 8.1
     sodium_mg: 197
-    availableCarb_g: 28.5
+    availableCarb_g: 27.5
   glycemic:
     gi: 40
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 75
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 7
     band: moderate
-    nrf: 53.9
-    nr: 61.8
-    lim: 7.9
+    nrf: 53.1
+    nr: 60.9
+    lim: 7.8
     penalties:
       satFat: 3.6
-      freeSugar: 2.2
+      freeSugar: 2.1
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "tahini"
         pct: 28
-      - name: "quinoa"
-        pct: 13
       - name: "hemp seeds"
-        pct: 13
+        pct: 14
+      - name: "quinoa"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -232,22 +232,22 @@ nutrition:
     copper: 103
     vitK: 95
     magnesium: 53
-    thiamin: 49
+    thiamin: 50
     phosphorus: 49
-    niacin: 47
+    niacin: 46
     folate: 45
     riboflavin: 43
     zinc: 39
     vitC: 34
+    selenium: 32
     iron: 30
-    selenium: 24
     vitB6: 21
     potassium: 19
     calcium: 15
     pantothenicAcid: 14
     vitE: 10
   processing:
-    minimallyProcessedPct: 99.4
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -280,7 +280,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

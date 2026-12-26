@@ -76,7 +76,7 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 11.3
+    grams: 10.1
     milliliters: 11.0901
     fdcId: 92008112
     matchConfidence: high
@@ -126,23 +126,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1256
-    protein_g: 10
-    fat_g: 16
-    satFat_g: 2.1
-    carbs_g: 30.8
+    energyKcal: 288
+    energyKj: 1204
+    protein_g: 9.8
+    fat_g: 15.7
+    satFat_g: 2
+    carbs_g: 29.8
     fiber_g: 5.9
-    sugar_g: 6.7
+    sugar_g: 6.5
     sodium_mg: 462
-    availableCarb_g: 24.9
+    availableCarb_g: 23.9
   glycemic:
     gi: 34
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 1
@@ -150,35 +150,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 5
     band: moderate
-    nrf: 26
-    nr: 36.3
-    lim: 10.3
+    nrf: 25.7
+    nr: 36.4
+    lim: 10.7
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 0.2
-      sodium: 6.7
+      sodium: 7
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "plant-based cooking cream"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 81
-    vitE: 27
     folate: 27
     copper: 27
+    vitE: 23
     niacin: 15
     thiamin: 14
     vitB6: 14
@@ -188,8 +188,8 @@ nutrition:
     vitK: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 84.8
-    ultraProcessedPct: 15.2
+    minimallyProcessedPct: 83.9
+    ultraProcessedPct: 16.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

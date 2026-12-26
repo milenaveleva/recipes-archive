@@ -64,8 +64,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 486
-    energyKj: 2035
+    energyKcal: 511
+    energyKj: 2137
     protein_g: 12.4
     fat_g: 2.4
     satFat_g: 0.6
@@ -94,13 +94,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70.2
-    nr: 73.1
-    lim: 2.9
+    nrf: 66.9
+    nr: 69.6
+    lim: 2.8
     penalties:
-      satFat: 0.7
+      satFat: 0.6
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "bananas"
@@ -145,22 +145,23 @@ nutrition:
     ratios:
       oligos: 17.526
       fructose: 0.649
-      polyols: 0
+      polyols: 0.337
       lactose: 0
     perServing:
       fructan_g: 3.39
       gos_g: 0.115
       excessFructose_g: 0.097
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.067
       mannitol_g: 0
-      total_g: 3.603
+      total_g: 3.67
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

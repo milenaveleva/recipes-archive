@@ -130,23 +130,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2041
-    protein_g: 19.2
+    energyKcal: 469
+    energyKj: 1963
+    protein_g: 19
     fat_g: 31
     satFat_g: 8.2
-    carbs_g: 36
+    carbs_g: 35.3
     fiber_g: 12.9
-    sugar_g: 6.5
+    sugar_g: 6.4
     sodium_mg: 699
-    availableCarb_g: 22.4
+    availableCarb_g: 21.7
   glycemic:
     gi: 41
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 64
   nutriScore:
     grade: B
     points: 1
@@ -161,21 +161,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.7
-    nr: 66.5
-    lim: 14.8
+    nrf: 53.6
+    nr: 69
+    lim: 15.4
     penalties:
-      satFat: 8.4
+      satFat: 8.8
       freeSugar: 0.1
-      sodium: 6.2
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "borlotti beans"
-        pct: 28
+        pct: 25
       - name: "walnuts"
-        pct: 22
+        pct: 23
       - name: "feta"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -200,7 +200,7 @@ nutrition:
     calcium: 18
     potassium: 16
   processing:
-    minimallyProcessedPct: 79.2
+    minimallyProcessedPct: 78.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -36,11 +36,11 @@ ingredients:
     cooking: raw
   - raw: 0.75 tbsp garlic-infused olive oil
     quantity: 0.75
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 10.1
-    milliliters: 11.0901
-    fdcId: 171413
+    grams: 13.7
+    milliliters: 15
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 32 g coriander, fresh, leaves and stems, chopped
@@ -72,11 +72,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 33
-    energyKj: 137
+    energyKcal: 37
+    energyKj: 153
     protein_g: 0.8
-    fat_g: 1.7
-    satFat_g: 0.2
+    fat_g: 2.1
+    satFat_g: 0.3
     carbs_g: 4.5
     fiber_g: 1.5
     sugar_g: 2.9
@@ -96,27 +96,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 9
+    score: 8
     band: high
-    nrf: 114.6
-    nr: 118.9
-    lim: 4.3
+    nrf: 102.9
+    nr: 107.7
+    lim: 4.8
     penalties:
-      satFat: 3.7
-      freeSugar: 0.2
+      satFat: 4.3
+      freeSugar: 0.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "tomatillos"
-        pct: 61
+        pct: 55
       - name: "garlic-infused olive oil"
-        pct: 27
+        pct: 34
       - name: "spring onion greens"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -151,6 +151,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

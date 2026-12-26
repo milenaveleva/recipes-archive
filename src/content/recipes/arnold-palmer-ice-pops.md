@@ -55,8 +55,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 71
-    energyKj: 298
+    energyKcal: 76
+    energyKj: 319
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
@@ -79,25 +79,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -25.4
-    nr: 23.3
-    lim: 48.6
+    nrf: -23.7
+    nr: 21.8
+    lim: 45.5
     penalties:
       satFat: 0.1
-      freeSugar: 48.4
+      freeSugar: 45.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 90
+        pct: 87
       - name: "fresh lemon juice"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

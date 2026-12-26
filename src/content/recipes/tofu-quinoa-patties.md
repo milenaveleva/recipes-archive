@@ -100,23 +100,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 255
-    energyKj: 1069
-    protein_g: 22.9
-    fat_g: 11
+    energyKcal: 263
+    energyKj: 1101
+    protein_g: 22.8
+    fat_g: 10.9
     satFat_g: 1.6
-    carbs_g: 21.5
-    fiber_g: 5
+    carbs_g: 20.9
+    fiber_g: 4.9
     sugar_g: 7.5
     sodium_mg: 469
-    availableCarb_g: 16.5
+    availableCarb_g: 16
   glycemic:
-    gi: 61
+    gi: 62
     gl: 10
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 51
   nutriScore:
     grade: A
     points: 0
@@ -130,19 +130,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.9
-    nr: 80.4
-    lim: 14.5
+    nrf: 63.9
+    nr: 77.9
+    lim: 14.1
     penalties:
-      satFat: 3.1
-      freeSugar: 3.4
-      sodium: 8
+      satFat: 3
+      freeSugar: 3.3
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 64
+        pct: 67
       - name: "quinoa"
-        pct: 17
+        pct: 15
       - name: "gochujang"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,8 +164,8 @@ nutrition:
     vitB6: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 22.7
-    ultraProcessedPct: 9
+    minimallyProcessedPct: 21.1
+    ultraProcessedPct: 8.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -197,9 +197,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp cumin seeds
@@ -149,26 +149,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1555
+    energyKcal: 357
+    energyKj: 1493
     protein_g: 18.3
     fat_g: 5.1
-    satFat_g: 0.8
-    carbs_g: 65.8
+    satFat_g: 0.9
+    carbs_g: 65.7
     fiber_g: 12.2
     sugar_g: 3.3
     sodium_mg: 22
-    availableCarb_g: 53.6
+    availableCarb_g: 53.5
   glycemic:
     gi: 34
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -180,39 +180,39 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.6
-    nr: 58
-    lim: 1.4
+    nrf: 59.4
+    nr: 60.8
+    lim: 1.5
     penalties:
-      satFat: 1.1
+      satFat: 1.2
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 46
+        pct: 47
       - name: "steel-cut oats"
-        pct: 41
+        pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 122
     vitK: 87
-    copper: 71
+    copper: 75
     vitC: 47
-    iron: 32
+    iron: 33
     niacin: 27
+    zinc: 27
+    thiamin: 26
     phosphorus: 26
-    zinc: 26
-    thiamin: 25
     selenium: 23
-    magnesium: 21
-    folate: 18
-    vitB6: 16
+    magnesium: 22
+    folate: 19
+    vitB6: 17
     potassium: 13
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -221,26 +221,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.565
+    load: 9.566
     estimatedShare: 0.383
     ratios:
-      oligos: 9.565
-      fructose: 0.304
+      oligos: 9.566
+      fructose: 0.294
       polyols: 0.134
       lactose: 0
     perServing:
       fructan_g: 1.557
       gos_g: 0.738
-      excessFructose_g: 0.046
+      excessFructose_g: 0.044
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0
-      total_g: 2.367
+      total_g: 2.366
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -112,8 +112,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 107
-    energyKj: 448
+    energyKcal: 113
+    energyKj: 473
     protein_g: 4.9
     fat_g: 6.7
     satFat_g: 0.6
@@ -143,17 +143,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.2
-    nr: 53.6
-    lim: 7.5
+    nrf: 43.7
+    nr: 50.8
+    lim: 7.1
     penalties:
-      satFat: 3
+      satFat: 2.9
       freeSugar: 0.2
-      sodium: 4.2
+      sodium: 4
     coverage: 1
     energySources:
       - name: "hemp seeds"
-        pct: 69
+        pct: 70
       - name: "Medjool dates"
         pct: 16
       - name: "white miso"
@@ -169,7 +169,7 @@ nutrition:
     niacin: 14
     zinc: 13
   processing:
-    minimallyProcessedPct: 91.8
+    minimallyProcessedPct: 92.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -197,7 +197,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

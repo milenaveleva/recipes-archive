@@ -84,15 +84,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2108
+    energyKcal: 497
+    energyKj: 2081
     protein_g: 25.6
     fat_g: 8.9
     satFat_g: 1.3
     carbs_g: 85
     fiber_g: 12.8
     sugar_g: 2.9
-    sodium_mg: 6
+    sodium_mg: 7
     availableCarb_g: 72.2
   glycemic:
     gi: 31
@@ -108,46 +108,47 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 6
     band: moderate
-    nrf: 33.3
-    nr: 34.6
+    nrf: 35.9
+    nr: 37.3
     lim: 1.3
     penalties:
       satFat: 1.3
       freeSugar: 0
-      sodium: 0
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "lentils"
-        pct: 52
+        pct: 51
       - name: "whole-wheat tagliatelle"
-        pct: 35
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 112
+    manganese: 113
+    copper: 73
     selenium: 71
-    copper: 67
-    niacin: 52
-    folate: 46
-    thiamin: 44
-    zinc: 33
-    iron: 29
-    pantothenicAcid: 26
-    phosphorus: 26
-    vitB6: 24
-    magnesium: 19
-    riboflavin: 15
+    niacin: 60
+    folate: 51
+    thiamin: 49
+    zinc: 34
+    iron: 33
+    pantothenicAcid: 32
+    phosphorus: 29
+    vitB6: 26
+    magnesium: 22
+    riboflavin: 17
     vitE: 14
     choline: 13
+    potassium: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -184,6 +185,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -147,8 +147,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1331
+    energyKcal: 321
+    energyKj: 1343
     protein_g: 4.1
     fat_g: 12.5
     satFat_g: 1.8
@@ -178,11 +178,11 @@ nutrition:
     score: 2
     band: poor
     nrf: -0.4
-    nr: 19.4
-    lim: 19.8
+    nr: 19.2
+    lim: 19.6
     penalties:
       satFat: 2.9
-      freeSugar: 15
+      freeSugar: 14.8
       sodium: 1.9
     coverage: 1
     energySources:
@@ -191,7 +191,7 @@ nutrition:
       - name: "canola oil"
         pct: 27
       - name: "sugar"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -129,8 +129,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1498
+    energyKcal: 360
+    energyKj: 1504
     protein_g: 4.6
     fat_g: 17.5
     satFat_g: 2.2
@@ -160,8 +160,8 @@ nutrition:
     score: 4
     band: low
     nrf: 11.9
-    nr: 23.8
-    lim: 11.9
+    nr: 23.7
+    lim: 11.8
     penalties:
       satFat: 3.1
       freeSugar: 8.3
@@ -192,31 +192,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 43.212
+    load: 44.23
     estimatedShare: 0
     ratios:
       oligos: 0.883
       fructose: 40.962
-      polyols: 2.25
+      polyols: 3.268
       lactose: 0.001
     perServing:
       fructan_g: 0.198
       gos_g: 0.066
       excessFructose_g: 6.144
       lactose_g: 0.001
-      sorbitol_g: 0.45
+      sorbitol_g: 0.654
       mannitol_g: 0
-      total_g: 6.86
+      total_g: 7.063
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

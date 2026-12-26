@@ -30,7 +30,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml lemon juice
@@ -84,7 +84,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 48 g spring onion greens, chopped
@@ -126,52 +126,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 777
-    protein_g: 14
+    energyKcal: 173
+    energyKj: 724
+    protein_g: 10.8
     fat_g: 11.5
-    satFat_g: 1.7
-    carbs_g: 6.6
-    fiber_g: 1.7
-    sugar_g: 1.8
-    sodium_mg: 274
-    availableCarb_g: 4.9
+    satFat_g: 1.9
+    carbs_g: 7.3
+    fiber_g: 1.6
+    sugar_g: 2.2
+    sodium_mg: 273
+    availableCarb_g: 5.7
   glycemic:
-    gi: 71
-    gl: 3
-    giBand: high
+    gi: 65
+    gl: 4
+    giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 45.2
-    nr: 56.3
-    lim: 11.1
+    nrf: 48.4
+    nr: 60.7
+    lim: 12.4
     penalties:
-      satFat: 4.6
+      satFat: 5.4
       freeSugar: 0.1
-      sodium: 6.4
+      sodium: 6.9
     coverage: 1
     energySources:
-      - name: "cleaned squid"
-        pct: 42
       - name: "garlic-infused olive oil"
-        pct: 40
+        pct: 44
+      - name: "cleaned squid"
+        pct: 35
       - name: "pitted Kalamata olives"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -179,15 +179,15 @@ nutrition:
     vitK: 68
     selenium: 62
     vitB12: 28
-    niacin: 25
-    vitC: 23
+    vitC: 25
     riboflavin: 22
-    vitE: 17
+    niacin: 22
+    vitE: 20
     zinc: 13
     phosphorus: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 89.6
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -199,12 +199,12 @@ nutrition:
     load: 0.97
     estimatedShare: 0
     ratios:
-      oligos: 0.162
+      oligos: 0.164
       fructose: 0.97
       polyols: 0.25
       lactose: 0
     perServing:
-      fructan_g: 0.027
+      fructan_g: 0.028
       gos_g: 0.005
       excessFructose_g: 0.146
       lactose_g: 0
@@ -215,11 +215,13 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

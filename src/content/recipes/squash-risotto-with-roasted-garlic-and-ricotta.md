@@ -139,14 +139,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 545
-    energyKj: 2281
+    energyKcal: 544
+    energyKj: 2276
     protein_g: 16.5
     fat_g: 18.4
     satFat_g: 6.2
     carbs_g: 80.2
     fiber_g: 4.1
-    sugar_g: 8
+    sugar_g: 7.8
     sodium_mg: 1021
     availableCarb_g: 76
   glycemic:
@@ -157,8 +157,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -170,17 +170,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.3
-    nr: 50.3
+    nrf: 35.9
+    nr: 50
     lim: 14.1
     penalties:
       satFat: 5.7
       freeSugar: 0.2
-      sodium: 8.1
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 53
+        pct: 52
       - name: "extra virgin olive oil"
         pct: 11
       - name: "ricotta"
@@ -192,13 +192,13 @@ nutrition:
     vitA: 80
     copper: 54
     niacin: 47
+    pantothenicAcid: 40
     vitB6: 37
     magnesium: 37
-    pantothenicAcid: 35
     phosphorus: 35
     thiamin: 34
-    vitE: 32
     riboflavin: 31
+    vitE: 30
     zinc: 26
     calcium: 23
     vitB12: 20
@@ -208,8 +208,8 @@ nutrition:
     selenium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 74.3
-    ultraProcessedPct: 16.2
+    minimallyProcessedPct: 74.1
+    ultraProcessedPct: 16.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -225,22 +225,21 @@ nutrition:
     estimatedShare: 0.248
     ratios:
       oligos: 11.485
-      fructose: 0.078
+      fructose: 2.078
       polyols: 5.969
-      lactose: 1.52
+      lactose: 1.614
     perServing:
       fructan_g: 2.105
       gos_g: 0.237
-      excessFructose_g: 0.012
-      lactose_g: 1.52
+      excessFructose_g: 0.312
+      lactose_g: 1.614
       sorbitol_g: 0
       mannitol_g: 1.194
-      total_g: 5.068
+      total_g: 5.462
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

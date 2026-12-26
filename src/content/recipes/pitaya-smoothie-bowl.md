@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1482
+    energyKcal: 362
+    energyKj: 1516
     protein_g: 5.9
     fat_g: 1.9
     satFat_g: 0.4
@@ -91,10 +91,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
-    nrf: 75.5
-    nr: 77.8
+    score: 7
+    band: moderate
+    nrf: 73.8
+    nr: 76
     lim: 2.3
     penalties:
       satFat: 0.6
@@ -103,11 +103,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "frozen banana"
-        pct: 38
+        pct: 39
       - name: "frozen mango"
-        pct: 28
+        pct: 29
       - name: "frozen red dragon fruit"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -135,27 +135,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.613
+    load: 35.72
     estimatedShare: 0.108
     ratios:
       oligos: 2.854
       fructose: 35.613
-      polyols: 0
+      polyols: 0.107
       lactose: 0
     perServing:
       fructan_g: 0.574
       gos_g: 0.004
       excessFructose_g: 5.342
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.021
       mannitol_g: 0
-      total_g: 5.92
+      total_g: 5.942
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

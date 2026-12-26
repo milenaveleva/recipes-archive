@@ -72,8 +72,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1095
+    energyKcal: 259
+    energyKj: 1082
     protein_g: 15
     fat_g: 18.7
     satFat_g: 4.5
@@ -103,17 +103,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 86.7
-    nr: 98
-    lim: 11.3
+    nrf: 87.8
+    nr: 99.2
+    lim: 11.4
     penalties:
-      satFat: 8.6
+      satFat: 8.7
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 55
+        pct: 54
       - name: "extra virgin olive oil"
         pct: 31
       - name: "fresh broccoli florets"
@@ -149,21 +149,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.02
-    estimatedShare: 0.034
+    load: 2.917
+    estimatedShare: 0.524
     ratios:
       oligos: 2.317
       fructose: 1.598
-      polyols: 1.422
+      polyols: 1.319
       lactose: 0.14
     perServing:
       fructan_g: 0.357
       gos_g: 0.106
       excessFructose_g: 0.24
       lactose_g: 0.14
-      sorbitol_g: 0.284
+      sorbitol_g: 0.264
       mannitol_g: 0
-      total_g: 1.128
+      total_g: 1.107
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

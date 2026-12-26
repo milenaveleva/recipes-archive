@@ -170,8 +170,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 168.4
-    nr: 245.9
+    nrf: 171.2
+    nr: 248.7
     lim: 77.5
     penalties:
       satFat: 1.3
@@ -180,9 +180,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "napa cabbage"
-        pct: 46
+        pct: 44
       - name: "Korean chilli flakes"
-        pct: 27
+        pct: 29
       - name: "turbinado sugar"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -197,28 +197,27 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.243
-    estimatedShare: 0.111
+    load: 0.246
+    estimatedShare: 0.123
     ratios:
       oligos: 0.072
       fructose: 0.191
-      polyols: 0.052
+      polyols: 0.055
       lactose: 0
     perServing:
       fructan_g: 0.013
       gos_g: 0.001
       excessFructose_g: 0.029
       lactose_g: 0
-      sorbitol_g: 0.01
-      mannitol_g: 0.001
-      total_g: 0.055
+      sorbitol_g: 0.011
+      mannitol_g: 0.005
+      total_g: 0.059
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -227,6 +226,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

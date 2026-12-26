@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -121,18 +121,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 586
-    energyKj: 2453
+    energyKcal: 583
+    energyKj: 2441
     protein_g: 20.1
-    fat_g: 25.7
+    fat_g: 25.8
     satFat_g: 3.5
-    carbs_g: 75.2
-    fiber_g: 16.6
-    sugar_g: 23.6
-    sodium_mg: 52
-    availableCarb_g: 58.5
+    carbs_g: 75.9
+    fiber_g: 16.2
+    sugar_g: 24.7
+    sodium_mg: 49
+    availableCarb_g: 59.6
   glycemic:
-    gi: 38
+    gi: 37
     gl: 21
     giBand: low
     glBand: high
@@ -152,43 +152,43 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62
-    nr: 65.5
-    lim: 3.5
+    nrf: 65.6
+    nr: 69.1
+    lim: 3.6
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0.2
       sodium: 0.4
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "chickpeas"
-        pct: 46
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 31
-      - name: "pomegranate seeds"
-        pct: 6
+      - name: "cherry tomatoes"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 451
     manganese: 157
-    vitC: 108
+    vitC: 116
     folate: 76
     copper: 69
-    iron: 44
-    vitE: 40
+    vitE: 45
+    iron: 43
     niacin: 35
     thiamin: 34
     pantothenicAcid: 34
+    potassium: 31
     vitB6: 30
-    potassium: 30
+    vitA: 29
     magnesium: 28
     zinc: 27
     phosphorus: 24
-    vitA: 20
     riboflavin: 19
     choline: 16
-    calcium: 14
+    calcium: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -199,26 +199,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.27
+    load: 19.278
     estimatedShare: 0.001
     ratios:
-      oligos: 19.27
+      oligos: 19.278
       fructose: 6.172
-      polyols: 0.75
+      polyols: 0.053
       lactose: 0
     perServing:
-      fructan_g: 3.521
+      fructan_g: 3.523
       gos_g: 0.715
       excessFructose_g: 0.926
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.15
-      total_g: 5.312
+      mannitol_g: 0.011
+      total_g: 5.174
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

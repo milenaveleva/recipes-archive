@@ -33,7 +33,7 @@ ingredients:
     item: olive oil from the sun-dried tomato jar
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 large shallot, finely chopped
@@ -159,19 +159,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 795
-    energyKj: 3324
-    protein_g: 38.3
+    energyKcal: 774
+    energyKj: 3239
+    protein_g: 37.8
     fat_g: 34.3
-    satFat_g: 9.1
-    carbs_g: 87.8
+    satFat_g: 9.2
+    carbs_g: 85.9
     fiber_g: 14.7
-    sugar_g: 18.6
+    sugar_g: 18.2
     sodium_mg: 982
-    availableCarb_g: 73.2
+    availableCarb_g: 71.2
   glycemic:
     gi: 48
-    gl: 33
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -190,17 +190,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.4
-    nr: 45.5
-    lim: 11.1
+    nrf: 34.9
+    nr: 46.4
+    lim: 11.5
     penalties:
-      satFat: 5.7
+      satFat: 5.9
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 36
+        pct: 34
       - name: "grated Parmesan"
         pct: 20
       - name: "whole-wheat baguette"
@@ -211,7 +211,7 @@ nutrition:
     manganese: 153
     copper: 78
     folate: 69
-    niacin: 68
+    niacin: 67
     thiamin: 50
     phosphorus: 50
     vitC: 49
@@ -220,9 +220,9 @@ nutrition:
     riboflavin: 42
     zinc: 37
     vitB6: 36
-    vitE: 33
     magnesium: 32
-    iron: 29
+    vitE: 31
+    iron: 28
     potassium: 27
     vitK: 23
     pantothenicAcid: 23
@@ -230,8 +230,8 @@ nutrition:
     choline: 16
     vitB12: 11
   processing:
-    minimallyProcessedPct: 47.4
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 46.3
+    ultraProcessedPct: 6.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -268,6 +268,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

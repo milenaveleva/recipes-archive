@@ -112,16 +112,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 834
-    energyKj: 3489
-    protein_g: 29.7
+    energyKcal: 830
+    energyKj: 3472
+    protein_g: 28.8
     fat_g: 49.8
     satFat_g: 20
     carbs_g: 72.2
     fiber_g: 11.3
     sugar_g: 10.3
     sodium_mg: 610
-    availableCarb_g: 60.3
+    availableCarb_g: 60.7
   glycemic:
     gi: 75
     gl: 42
@@ -144,8 +144,8 @@ nutrition:
     score: 6
     band: moderate
     nrf: 33.4
-    nr: 48.7
-    lim: 15.3
+    nr: 48.8
+    lim: 15.4
     penalties:
       satFat: 12
       freeSugar: 0.1
@@ -153,7 +153,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "Camembert"
-        pct: 36
+        pct: 35
       - name: "baby red potatoes"
         pct: 27
       - name: "extra virgin olive oil"
@@ -162,7 +162,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 158
-    niacin: 103
+    niacin: 102
     copper: 98
     riboflavin: 82
     pantothenicAcid: 74
@@ -183,7 +183,7 @@ nutrition:
     vitB12: 27
     choline: 26
   processing:
-    minimallyProcessedPct: 64.3
+    minimallyProcessedPct: 65.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -197,7 +197,7 @@ nutrition:
     ratios:
       oligos: 25.422
       fructose: 1.133
-      polyols: 1.2
+      polyols: 1.5
       lactose: 0
     perServing:
       fructan_g: 4.978
@@ -205,13 +205,12 @@ nutrition:
       excessFructose_g: 0.17
       lactose_g: 0
       sorbitol_g: 0.062
-      mannitol_g: 0.24
-      total_g: 5.556
+      mannitol_g: 0.3
+      total_g: 5.616
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -220,6 +219,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

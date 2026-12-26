@@ -52,7 +52,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 100 g mozzarella
@@ -110,19 +110,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 521
-    energyKj: 2180
-    protein_g: 20.8
-    fat_g: 23.1
+    energyKcal: 504
+    energyKj: 2107
+    protein_g: 20.2
+    fat_g: 23
     satFat_g: 7.6
-    carbs_g: 57.8
+    carbs_g: 56.1
     fiber_g: 4.4
     sugar_g: 1.4
     sodium_mg: 397
-    availableCarb_g: 53.4
+    availableCarb_g: 51.7
   glycemic:
     gi: 71
-    gl: 38
+    gl: 36
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -141,29 +141,29 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.9
-    nr: 34.9
-    lim: 10.9
+    nrf: 23.3
+    nr: 34.6
+    lim: 11.3
     penalties:
-      satFat: 7.3
+      satFat: 7.5
       freeSugar: 0.4
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 31
       - name: "sunflower oil, for frying"
-        pct: 17
+        pct: 18
       - name: "mozzarella"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 51
     selenium: 40
-    vitE: 37
     phosphorus: 35
-    niacin: 34
+    niacin: 33
+    vitE: 30
     magnesium: 28
     riboflavin: 24
     calcium: 24
@@ -178,7 +178,7 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 66.2
-    ultraProcessedPct: 12.1
+    ultraProcessedPct: 11.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -188,15 +188,15 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.9
+    load: 1.903
     estimatedShare: 0
     ratios:
       oligos: 1.181
-      fructose: 1.9
+      fructose: 1.903
       polyols: 0
       lactose: 0.105
     perServing:
-      fructan_g: 0.225
+      fructan_g: 0.226
       gos_g: 0.129
       excessFructose_g: 0.285
       lactose_g: 0.105
@@ -209,7 +209,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

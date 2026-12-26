@@ -93,26 +93,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 760
-    energyKj: 3179
+    energyKcal: 763
+    energyKj: 3194
     protein_g: 29.9
     fat_g: 42.2
     satFat_g: 12.9
-    carbs_g: 73.2
+    carbs_g: 70.6
     fiber_g: 9.1
-    sugar_g: 4.8
+    sugar_g: 4.7
     sodium_mg: 466
-    availableCarb_g: 64
+    availableCarb_g: 61.5
   glycemic:
     gi: 47
-    gl: 29
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -124,8 +124,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.5
-    nr: 38.8
+    nrf: 27.3
+    nr: 38.6
     lim: 11.3
     penalties:
       satFat: 8.5
@@ -134,7 +134,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 37
+        pct: 36
       - name: "ricotta cheese"
         pct: 20
       - name: "extra virgin olive oil"
@@ -163,8 +163,8 @@ nutrition:
     vitC: 18
     potassium: 14
   processing:
-    minimallyProcessedPct: 69.3
-    ultraProcessedPct: 19.7
+    minimallyProcessedPct: 69.5
+    ultraProcessedPct: 19.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,21 +174,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.32
-    estimatedShare: 0.993
+    load: 4.47
+    estimatedShare: 1
     ratios:
       oligos: 2.992
       fructose: 0.512
       polyols: 0
-      lactose: 4.32
+      lactose: 4.47
     perServing:
       fructan_g: 0.591
       gos_g: 0.1
       excessFructose_g: 0.077
-      lactose_g: 4.32
+      lactose_g: 4.47
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.088
+      total_g: 5.238
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -201,6 +201,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

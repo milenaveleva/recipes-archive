@@ -62,26 +62,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 53
-    energyKj: 223
+    energyKcal: 50
+    energyKj: 210
     protein_g: 0.3
     fat_g: 0
     satFat_g: 0
-    carbs_g: 13.6
-    fiber_g: 0.4
-    sugar_g: 12.5
+    carbs_g: 12.4
+    fiber_g: 0.3
+    sugar_g: 11.5
     sodium_mg: 3
-    availableCarb_g: 13.2
+    availableCarb_g: 12.1
   glycemic:
     gi: 61
-    gl: 8
+    gl: 7
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: D
-    points: 14
+    grade: C
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -92,21 +92,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -18.1
-    nr: 10.6
-    lim: 28.6
+    nrf: -19.7
+    nr: 10.7
+    lim: 30.4
     penalties:
       satFat: 0.1
-      freeSugar: 28.4
+      freeSugar: 30
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 49
+        pct: 54
       - name: "raisins"
-        pct: 42
+        pct: 39
       - name: "red grape juice"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -139,7 +139,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

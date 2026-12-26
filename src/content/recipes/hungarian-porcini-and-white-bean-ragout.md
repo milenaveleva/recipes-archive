@@ -160,23 +160,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1174
-    protein_g: 14.5
+    energyKcal: 281
+    energyKj: 1177
+    protein_g: 14.2
     fat_g: 8.5
     satFat_g: 1
-    carbs_g: 45
+    carbs_g: 44.1
     fiber_g: 13.4
-    sugar_g: 7.9
-    sodium_mg: 48
-    availableCarb_g: 30.7
+    sugar_g: 7.5
+    sodium_mg: 50
+    availableCarb_g: 29.8
   glycemic:
     gi: 30
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: -4
@@ -184,27 +184,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
     score: 8
     band: high
-    nrf: 91.8
-    nr: 94.3
+    nrf: 90
+    nr: 92.5
     lim: 2.5
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 44
+        pct: 43
       - name: "sunflower oil"
-        pct: 21
-      - name: "carrots"
+        pct: 22
+      - name: "cremini mushrooms"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -212,21 +212,21 @@ nutrition:
     copper: 83
     vitK: 64
     vitA: 61
-    manganese: 52
+    manganese: 53
     selenium: 47
     riboflavin: 40
-    niacin: 40
-    vitE: 34
-    pantothenicAcid: 30
+    niacin: 39
+    pantothenicAcid: 31
+    vitE: 29
     vitB6: 27
     folate: 27
     potassium: 27
     iron: 25
     zinc: 24
     thiamin: 21
-    magnesium: 20
-    phosphorus: 20
-    vitC: 11
+    magnesium: 21
+    phosphorus: 21
+    vitC: 12
     choline: 10
     calcium: 10
   processing:
@@ -239,26 +239,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.876
+    load: 13.882
     estimatedShare: 0.001
     ratios:
-      oligos: 13.876
+      oligos: 13.882
       fructose: 1.611
-      polyols: 10.63
+      polyols: 13.15
       lactose: 0
     perServing:
-      fructan_g: 2.572
+      fructan_g: 2.573
       gos_g: 0.413
       excessFructose_g: 0.242
       lactose_g: 0
-      sorbitol_g: 0.125
-      mannitol_g: 2.126
-      total_g: 5.478
+      sorbitol_g: 0.179
+      mannitol_g: 2.63
+      total_g: 6.037
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

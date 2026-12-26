@@ -169,19 +169,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1745
-    protein_g: 11.8
-    fat_g: 1.4
-    satFat_g: 0.4
-    carbs_g: 94
-    fiber_g: 13
-    sugar_g: 10.6
+    energyKcal: 372
+    energyKj: 1557
+    protein_g: 11.1
+    fat_g: 1.3
+    satFat_g: 0.3
+    carbs_g: 85.3
+    fiber_g: 12.2
+    sugar_g: 9.6
     sodium_mg: 398
-    availableCarb_g: 80.2
+    availableCarb_g: 72.4
   glycemic:
     gi: 68
-    gl: 53
+    gl: 48
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -193,24 +193,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
     score: 8
     band: high
-    nrf: 89
-    nr: 93.8
-    lim: 4.7
+    nrf: 98.7
+    nr: 104
+    lim: 5.3
     penalties:
       satFat: 0.4
       freeSugar: 0.2
-      sodium: 4.1
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 83
+        pct: 82
       - name: "red bell pepper"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -220,7 +220,7 @@ nutrition:
     vitB6: 96
     copper: 67
     manganese: 58
-    niacin: 49
+    niacin: 48
     potassium: 45
     thiamin: 34
     magnesium: 30
@@ -235,8 +235,8 @@ nutrition:
     vitE: 12
     choline: 12
   processing:
-    minimallyProcessedPct: 98.6
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 98.3
+    ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -250,22 +250,21 @@ nutrition:
     estimatedShare: 0.098
     ratios:
       oligos: 10.519
-      fructose: 1.553
+      fructose: 1.546
       polyols: 0.141
       lactose: 0
     perServing:
       fructan_g: 1.998
       gos_g: 0.106
-      excessFructose_g: 0.233
+      excessFructose_g: 0.232
       lactose_g: 0
       sorbitol_g: 0.028
       mannitol_g: 0
-      total_g: 2.365
+      total_g: 2.364
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

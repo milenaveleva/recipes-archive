@@ -50,7 +50,7 @@ ingredients:
     item: olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 33 g rolled oats
@@ -58,7 +58,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 33
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp light brown sugar
@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1225
-    protein_g: 3.4
+    energyKcal: 295
+    energyKj: 1235
+    protein_g: 3.3
     fat_g: 11.8
     satFat_g: 1.4
-    carbs_g: 44.8
-    fiber_g: 1.3
-    sugar_g: 39
+    carbs_g: 44.2
+    fiber_g: 1.1
+    sugar_g: 38.9
     sodium_mg: 27
-    availableCarb_g: 43.6
+    availableCarb_g: 43.1
   glycemic:
     gi: 63
     gl: 27
@@ -140,17 +140,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 21.9
-    lim: 27.7
+    nrf: -6.3
+    nr: 21.3
+    lim: 27.5
     penalties:
       satFat: 2.4
-      freeSugar: 24.9
+      freeSugar: 24.7
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 46
+        pct: 47
       - name: "plant-based whipping cream"
         pct: 35
       - name: "rolled oats"
@@ -160,11 +160,11 @@ nutrition:
   micronutrients:
     vitE: 27
     vitK: 16
-    manganese: 11
-    copper: 10
+    manganese: 16
+    copper: 12
   processing:
     minimallyProcessedPct: 61.5
-    ultraProcessedPct: 35
+    ultraProcessedPct: 35.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,21 +174,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.44
+    load: 1.446
     estimatedShare: 0.011
     ratios:
-      oligos: 1.44
-      fructose: 0
+      oligos: 1.446
+      fructose: 0.309
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.048
+      fructan_g: 0.05
       gos_g: 0.381
-      excessFructose_g: 0
+      excessFructose_g: 0.046
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.43
+      total_g: 0.478
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -201,8 +201,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -109,8 +109,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2274
+    energyKcal: 565
+    energyKj: 2364
     protein_g: 10.6
     fat_g: 1.8
     satFat_g: 0.3
@@ -140,19 +140,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.6
-    nr: 37.5
-    lim: 19.8
+    nrf: 17
+    nr: 36
+    lim: 19.1
     penalties:
-      satFat: 0.3
-      freeSugar: 19.3
+      satFat: 0.2
+      freeSugar: 18.6
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "russet potato"
-        pct: 54
+        pct: 52
       - name: "raw honey"
-        pct: 35
+        pct: 37
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

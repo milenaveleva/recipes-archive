@@ -81,8 +81,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1934
+    energyKcal: 466
+    energyKj: 1952
     protein_g: 18
     fat_g: 26.1
     satFat_g: 7.2
@@ -112,11 +112,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.3
-    nr: 77.8
-    lim: 10.5
+    nrf: 66.7
+    nr: 77.1
+    lim: 10.4
     penalties:
-      satFat: 7.8
+      satFat: 7.7
       freeSugar: 0.6
       sodium: 2
     coverage: 1
@@ -124,9 +124,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "slices whole-wheat sourdough bread"
-        pct: 22
-      - name: "quark"
         pct: 21
+      - name: "butternut squash"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -149,7 +149,7 @@ nutrition:
     zinc: 16
     vitK: 14
   processing:
-    minimallyProcessedPct: 78.2
+    minimallyProcessedPct: 79.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

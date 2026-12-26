@@ -46,10 +46,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp Dijon mustard
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: Dijon mustard
-    grams: 15
-    milliliters: 14.7868
+    grams: 20.3
+    milliliters: 20
     fdcId: 82011013
     matchConfidence: high
     cooking: baked
@@ -59,7 +59,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: ½ tsp black pepper
@@ -131,28 +131,28 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 252
-    energyKj: 1055
-    protein_g: 8.5
-    fat_g: 11.3
-    satFat_g: 3.5
-    carbs_g: 30.3
+    energyKcal: 250
+    energyKj: 1048
+    protein_g: 8.4
+    fat_g: 11.4
+    satFat_g: 3.6
+    carbs_g: 30.5
     fiber_g: 3.7
-    sugar_g: 3.2
-    sodium_mg: 275
-    availableCarb_g: 26.6
+    sugar_g: 3.3
+    sodium_mg: 296
+    availableCarb_g: 26.8
   glycemic:
     gi: 79
     gl: 21
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: B
     points: 2
@@ -167,17 +167,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.2
-    nr: 49.8
-    lim: 11.7
+    nrf: 38.3
+    nr: 50.5
+    lim: 12.2
     penalties:
-      satFat: 6.9
+      satFat: 7.1
       freeSugar: 0
-      sodium: 4.7
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 46
+        pct: 45
       - name: "Manchego cheese"
         pct: 21
       - name: "plant-based cooking cream"
@@ -199,8 +199,8 @@ nutrition:
     pantothenicAcid: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 54.8
-    ultraProcessedPct: 16.1
+    minimallyProcessedPct: 54.1
+    ultraProcessedPct: 16.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -230,12 +230,12 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

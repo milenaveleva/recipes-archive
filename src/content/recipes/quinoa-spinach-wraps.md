@@ -72,16 +72,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 62
-    energyKj: 260
-    protein_g: 2.5
-    fat_g: 1.6
+    energyKcal: 59
+    energyKj: 246
+    protein_g: 2.4
+    fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 10.4
-    fiber_g: 1.8
+    carbs_g: 9.8
+    fiber_g: 1.7
     sugar_g: 0.6
     sodium_mg: 85
-    availableCarb_g: 8.6
+    availableCarb_g: 8.1
   glycemic:
     gi: 52
     gl: 4
@@ -96,34 +96,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 45.8
-    nr: 53.3
-    lim: 7.5
+    nrf: 47.8
+    nr: 55.6
+    lim: 7.9
     penalties:
       satFat: 1.4
       freeSugar: 0.2
-      sodium: 5.9
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 81
+        pct: 80
       - name: "chia seeds"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 17
     copper: 13
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 2.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

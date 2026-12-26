@@ -149,16 +149,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 671
-    energyKj: 2809
-    protein_g: 20.2
+    energyKcal: 658
+    energyKj: 2754
+    protein_g: 20.1
     fat_g: 25.2
     satFat_g: 7
-    carbs_g: 94.9
+    carbs_g: 94.3
     fiber_g: 12.8
-    sugar_g: 6.6
+    sugar_g: 6.5
     sodium_mg: 577
-    availableCarb_g: 82.2
+    availableCarb_g: 81.5
   glycemic:
     gi: 45
     gl: 35
@@ -180,13 +180,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28
-    nr: 37
-    lim: 9
+    nrf: 27.8
+    nr: 36.9
+    lim: 9.2
     penalties:
-      satFat: 5.2
+      satFat: 5.3
       freeSugar: 0
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "masa harina"
@@ -194,7 +194,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
       - name: "black beans"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -207,19 +207,19 @@ nutrition:
     vitB6: 31
     zinc: 29
     vitC: 26
-    vitE: 26
     riboflavin: 26
     iron: 26
     vitK: 24
     folate: 23
     calcium: 22
+    vitE: 21
     vitB12: 21
     potassium: 18
     pantothenicAcid: 12
     selenium: 12
   processing:
-    minimallyProcessedPct: 85.9
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 85.8
+    ultraProcessedPct: 1.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

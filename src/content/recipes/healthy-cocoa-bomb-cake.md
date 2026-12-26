@@ -115,18 +115,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1368
-    protein_g: 7.1
-    fat_g: 9.6
+    energyKcal: 326
+    energyKj: 1366
+    protein_g: 6.9
+    fat_g: 9.3
     satFat_g: 3
-    carbs_g: 59.4
-    fiber_g: 9.2
-    sugar_g: 23.1
+    carbs_g: 58.4
+    fiber_g: 9
+    sugar_g: 23
     sodium_mg: 226
-    availableCarb_g: 49.9
+    availableCarb_g: 49.1
   glycemic:
-    gi: 50
+    gi: 49
     gl: 24
     giBand: low
     glBand: high
@@ -134,7 +134,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.6
-    nr: 51.4
-    lim: 13.8
+    nrf: 37.5
+    nr: 51.3
+    lim: 13.7
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 6.2
       sodium: 3
     coverage: 1
     energySources:
       - name: "quick-cooking oats"
-        pct: 36
+        pct: 34
       - name: "bananas"
-        pct: 23
+        pct: 24
       - name: "Dutch-process cocoa powder"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -188,21 +188,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.619
-    estimatedShare: 0
+    load: 13.126
+    estimatedShare: 0.017
     ratios:
-      oligos: 2.707
+      oligos: 2.711
       fructose: 12.019
-      polyols: 0.6
+      polyols: 1.685
       lactose: 0
     perServing:
-      fructan_g: 0.528
+      fructan_g: 0.529
       gos_g: 0.101
       excessFructose_g: 1.803
       lactose_g: 0
-      sorbitol_g: 0.12
-      mannitol_g: 0.065
-      total_g: 2.617
+      sorbitol_g: 0.221
+      mannitol_g: 0.337
+      total_g: 2.991
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -210,7 +210,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

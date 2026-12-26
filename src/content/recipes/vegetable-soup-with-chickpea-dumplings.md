@@ -172,23 +172,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1306
+    energyKcal: 300
+    energyKj: 1253
     protein_g: 15.4
     fat_g: 4.3
     satFat_g: 0.7
     carbs_g: 55.2
     fiber_g: 10.3
     sugar_g: 17.7
-    sodium_mg: 2982
+    sodium_mg: 2986
     availableCarb_g: 44.4
   glycemic:
     gi: 42
-    gl: 15
+    gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 67
   nutriScore:
     grade: C
     points: 3
@@ -196,51 +196,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 6
     band: moderate
-    nrf: 43.8
-    nr: 87.8
-    lim: 44
+    nrf: 46.5
+    nr: 92.4
+    lim: 45.9
     penalties:
-      satFat: 1.1
-      freeSugar: 1.3
-      sodium: 41.5
+      satFat: 1.2
+      freeSugar: 1.4
+      sodium: 43.3
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 57
+        pct: 55
       - name: "vegetable broth"
-        pct: 15
+        pct: 17
       - name: "onion"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 183
+    vitK: 189
     vitA: 75
     copper: 72
-    folate: 63
-    manganese: 56
+    folate: 64
+    manganese: 57
     thiamin: 44
     niacin: 35
     vitB6: 35
-    vitC: 29
-    magnesium: 28
+    vitC: 30
+    magnesium: 29
     riboflavin: 27
     iron: 27
+    pantothenicAcid: 26
     phosphorus: 25
-    pantothenicAcid: 24
-    potassium: 24
+    potassium: 25
     zinc: 20
     calcium: 14
+    selenium: 10
   processing:
-    minimallyProcessedPct: 84.8
-    ultraProcessedPct: 15.2
+    minimallyProcessedPct: 83.2
+    ultraProcessedPct: 16.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -250,30 +251,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.038
-    estimatedShare: 0.212
+    load: 30.638
+    estimatedShare: 0.236
     ratios:
-      oligos: 33.038
+      oligos: 30.638
       fructose: 0.288
-      polyols: 3.15
+      polyols: 5.87
       lactose: 0
     perServing:
-      fructan_g: 6.146
+      fructan_g: 5.425
       gos_g: 0.944
       excessFructose_g: 0.043
       lactose_g: 0
-      sorbitol_g: 0.002
-      mannitol_g: 0.63
-      total_g: 7.765
+      sorbitol_g: 0.072
+      mannitol_g: 1.174
+      total_g: 7.658
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

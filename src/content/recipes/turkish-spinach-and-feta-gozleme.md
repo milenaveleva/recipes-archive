@@ -97,9 +97,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2234
-    protein_g: 21.6
+    energyKcal: 518
+    energyKj: 2167
+    protein_g: 21.2
     fat_g: 25.2
     satFat_g: 9.3
     carbs_g: 56.3
@@ -128,19 +128,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.2
-    nr: 48.9
-    lim: 16.6
+    nrf: 32.6
+    nr: 49.7
+    lim: 17.2
     penalties:
-      satFat: 8.7
+      satFat: 9
       freeSugar: 0
-      sodium: 7.9
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 50
       - name: "feta"
-        pct: 25
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,7 +148,7 @@ nutrition:
   micronutrients:
     vitK: 259
     manganese: 142
-    niacin: 52
+    niacin: 51
     copper: 49
     riboflavin: 48
     selenium: 47
@@ -158,7 +158,7 @@ nutrition:
     vitA: 36
     folate: 34
     thiamin: 32
-    vitE: 30
+    vitE: 28
     vitB6: 28
     iron: 27
     calcium: 22
@@ -167,7 +167,7 @@ nutrition:
     pantothenicAcid: 15
     potassium: 14
   processing:
-    minimallyProcessedPct: 74.7
+    minimallyProcessedPct: 74.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

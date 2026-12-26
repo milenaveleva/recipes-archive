@@ -80,8 +80,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 563
+    energyKcal: 141
+    energyKj: 592
     protein_g: 3.4
     fat_g: 8.7
     satFat_g: 1.2
@@ -111,19 +111,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.1
-    nr: 28
-    lim: 15.8
+    nrf: 11.6
+    nr: 26.6
+    lim: 15.1
     penalties:
-      satFat: 4.6
-      freeSugar: 10.8
-      sodium: 0.5
+      satFat: 4.3
+      freeSugar: 10.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 76
+        pct: 75
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -142,21 +142,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.037
+    load: 3.033
     estimatedShare: 0
     ratios:
       oligos: 1.837
-      fructose: 3.037
+      fructose: 3.033
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.29
       gos_g: 0.183
-      excessFructose_g: 0.456
+      excessFructose_g: 0.455
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.929
+      total_g: 0.928
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -164,6 +164,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

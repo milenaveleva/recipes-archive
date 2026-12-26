@@ -72,19 +72,19 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: flaked almonds
-    grams: 6
+    grams: 5.8
     milliliters: 14.7868
     fdcId: 83140870
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2005
+    energyKcal: 485
+    energyKj: 2028
     protein_g: 6.6
     fat_g: 32.2
     satFat_g: 19.9
-    carbs_g: 43.6
+    carbs_g: 43.8
     fiber_g: 3.6
     sugar_g: 39.9
     sodium_mg: 26
@@ -110,20 +110,20 @@ nutrition:
     score: 2
     band: poor
     nrf: -2.6
-    nr: 25.7
-    lim: 28.3
+    nr: 25.3
+    lim: 27.9
     penalties:
-      satFat: 20.8
-      freeSugar: 7.3
+      satFat: 20.5
+      freeSugar: 7.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "mascarpone"
-        pct: 58
+        pct: 57
       - name: "plums"
         pct: 19
       - name: "honey"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -140,7 +140,7 @@ nutrition:
     phosphorus: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 42.3
+    minimallyProcessedPct: 42.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -152,18 +152,18 @@ nutrition:
     load: 20.338
     estimatedShare: 0
     ratios:
-      oligos: 0.072
+      oligos: 0.07
       fructose: 7.338
       polyols: 13
       lactose: 2.243
     perServing:
-      fructan_g: 0.018
-      gos_g: 0.004
+      fructan_g: 0.017
+      gos_g: 0.003
       excessFructose_g: 1.101
       lactose_g: 2.243
       sorbitol_g: 2.6
       mannitol_g: 0
-      total_g: 5.965
+      total_g: 5.964
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

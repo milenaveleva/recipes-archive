@@ -68,8 +68,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1259
+    energyKcal: 302
+    energyKj: 1264
     protein_g: 3.8
     fat_g: 1.1
     satFat_g: 0.2
@@ -98,7 +98,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.6
+    nrf: 10.5
     nr: 11
     lim: 0.4
     penalties:
@@ -108,7 +108,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet white rice flour"
-        pct: 29
+        pct: 30
       - name: "potato starch"
         pct: 27
       - name: "brown rice flour"
@@ -122,8 +122,8 @@ nutrition:
     thiamin: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 99.2
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 99.6
+    ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -153,10 +153,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

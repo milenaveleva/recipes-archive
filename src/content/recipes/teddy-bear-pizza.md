@@ -99,18 +99,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2598
-    protein_g: 19.4
-    fat_g: 40
+    energyKcal: 615
+    energyKj: 2574
+    protein_g: 18.6
+    fat_g: 39.9
     satFat_g: 8.1
-    carbs_g: 50.8
-    fiber_g: 9
-    sugar_g: 8.5
+    carbs_g: 49.7
+    fiber_g: 8.8
+    sugar_g: 7.8
     sodium_mg: 473
-    availableCarb_g: 41.8
+    availableCarb_g: 41
   glycemic:
-    gi: 54
+    gi: 55
     gl: 22
     giBand: low
     glBand: high
@@ -134,17 +134,17 @@ nutrition:
     nr: 45.6
     lim: 9.9
     penalties:
-      satFat: 6.5
+      satFat: 6.6
       freeSugar: 0
       sodium: 3.3
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 39
+        pct: 40
       - name: "whole spelt flour"
         pct: 28
       - name: "mozzarella or maasdam cheese"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -153,7 +153,7 @@ nutrition:
     vitC: 39
     phosphorus: 32
     calcium: 31
-    niacin: 30
+    niacin: 29
     vitA: 24
     iron: 24
     magnesium: 23
@@ -167,7 +167,7 @@ nutrition:
     thiamin: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 79.3
+    minimallyProcessedPct: 79.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

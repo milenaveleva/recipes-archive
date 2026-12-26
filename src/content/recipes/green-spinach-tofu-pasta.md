@@ -128,23 +128,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2602
-    protein_g: 39.5
+    energyKcal: 630
+    energyKj: 2636
+    protein_g: 39.4
     fat_g: 23.6
     satFat_g: 3.4
-    carbs_g: 75.5
-    fiber_g: 15.3
-    sugar_g: 7.5
+    carbs_g: 72.7
+    fiber_g: 15.2
+    sugar_g: 7.4
     sodium_mg: 409
-    availableCarb_g: 60.3
+    availableCarb_g: 57.5
   glycemic:
     gi: 48
-    gl: 29
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -2
@@ -159,19 +159,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59
-    nr: 65.3
-    lim: 6.3
+    nrf: 58.2
+    nr: 64.4
+    lim: 6.2
     penalties:
       satFat: 2.7
       freeSugar: 0.7
-      sodium: 2.9
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 45
+        pct: 44
       - name: "tofu"
-        pct: 31
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -197,7 +197,7 @@ nutrition:
     pantothenicAcid: 24
     potassium: 19
   processing:
-    minimallyProcessedPct: 64.7
+    minimallyProcessedPct: 63
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -206,21 +206,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.456
-    estimatedShare: 0.739
+    load: 28.352
+    estimatedShare: 0.738
     ratios:
-      oligos: 28.456
+      oligos: 28.352
       fructose: 1.417
-      polyols: 0.019
+      polyols: 0.006
       lactose: 0
     perServing:
-      fructan_g: 4.5
+      fructan_g: 4.48
       gos_g: 1.342
       excessFructose_g: 0.213
       lactose_g: 0
-      sorbitol_g: 0.004
+      sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 6.059
+      total_g: 6.035
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -233,6 +233,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

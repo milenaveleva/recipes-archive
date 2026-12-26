@@ -95,21 +95,21 @@ ingredients:
     item: strawberries
     note: sliced
     grams: 225
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1898
-    protein_g: 13.7
-    fat_g: 18.2
+    energyKcal: 449
+    energyKj: 1877
+    protein_g: 13.8
+    fat_g: 18.1
     satFat_g: 3.1
     carbs_g: 61.5
     fiber_g: 11.1
-    sugar_g: 16
-    sodium_mg: 105
-    availableCarb_g: 50.5
+    sugar_g: 16.5
+    sodium_mg: 104
+    availableCarb_g: 50.4
   glycemic:
     gi: 46
     gl: 23
@@ -130,8 +130,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.3
-    nr: 46.2
+    nrf: 42.1
+    nr: 50.1
     lim: 8
     penalties:
       satFat: 3.4
@@ -140,17 +140,17 @@ nutrition:
     coverage: 1
     energySources:
       - name: "steel-cut oats"
-        pct: 45
+        pct: 42
       - name: "natural peanut butter"
-        pct: 28
+        pct: 30
       - name: "ground flaxseed"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 137
+    vitC: 63
     copper: 51
-    vitC: 49
     selenium: 48
     niacin: 39
     magnesium: 36
@@ -162,9 +162,9 @@ nutrition:
     iron: 19
     folate: 14
     vitB6: 13
-    potassium: 11
+    potassium: 12
   processing:
-    minimallyProcessedPct: 95.6
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -173,21 +173,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.252
-    estimatedShare: 0
+    load: 2.095
+    estimatedShare: 0.423
     ratios:
       oligos: 2.095
-      fructose: 2.252
+      fructose: 0.502
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.393
       gos_g: 0.236
-      excessFructose_g: 0.338
+      excessFructose_g: 0.075
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.966
+      total_g: 0.704
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

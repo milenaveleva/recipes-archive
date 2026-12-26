@@ -111,16 +111,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 606
-    energyKj: 2535
-    protein_g: 19.4
+    energyKcal: 596
+    energyKj: 2492
+    protein_g: 18.6
     fat_g: 41.6
     satFat_g: 6.1
-    carbs_g: 45.4
-    fiber_g: 12
-    sugar_g: 15.8
+    carbs_g: 44.2
+    fiber_g: 11.6
+    sugar_g: 15.5
     sodium_mg: 655
-    availableCarb_g: 29.2
+    availableCarb_g: 28.6
   glycemic:
     gi: 28
     gl: 9
@@ -142,17 +142,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.9
+    nrf: 60.8
     nr: 70.9
-    lim: 10
+    lim: 10.1
     penalties:
       satFat: 5.1
       freeSugar: 0.2
-      sodium: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 31
+        pct: 32
       - name: "Greek yogurt"
         pct: 16
       - name: "extra virgin olive oil"
@@ -162,14 +162,14 @@ nutrition:
   micronutrients:
     vitC: 157
     manganese: 109
-    vitE: 60
+    vitE: 56
     vitK: 56
     copper: 51
     vitB6: 50
     pantothenicAcid: 46
     iron: 44
     riboflavin: 43
-    niacin: 43
+    niacin: 42
     folate: 40
     potassium: 39
     choline: 31
@@ -193,18 +193,18 @@ nutrition:
     load: 42.255
     estimatedShare: 0
     ratios:
-      oligos: 7.225
-      fructose: 2.09
+      oligos: 7.246
+      fructose: 2.006
       polyols: 42.255
-      lactose: 2.608
+      lactose: 4
     perServing:
-      fructan_g: 1.376
+      fructan_g: 1.38
       gos_g: 0.069
-      excessFructose_g: 0.313
-      lactose_g: 2.608
+      excessFructose_g: 0.301
+      lactose_g: 4
       sorbitol_g: 0
       mannitol_g: 8.451
-      total_g: 12.818
+      total_g: 14.201
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

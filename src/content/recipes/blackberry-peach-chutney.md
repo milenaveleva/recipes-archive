@@ -96,19 +96,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 60
-    energyKj: 249
+    energyKcal: 57
+    energyKj: 240
     protein_g: 0.3
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 12.7
-    fiber_g: 0.8
-    sugar_g: 11.9
+    carbs_g: 12.3
+    fiber_g: 0.6
+    sugar_g: 11.6
     sodium_mg: 2
-    availableCarb_g: 11.6
+    availableCarb_g: 11.3
   glycemic:
     gi: 64
-    gl: 8
+    gl: 7
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9
-    nr: 25.2
-    lim: 34.3
+    nrf: -10.7
+    nr: 24.9
+    lim: 35.6
     penalties:
       satFat: 0.7
-      freeSugar: 33.4
+      freeSugar: 34.7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 66
+        pct: 69
       - name: "canola oil"
-        pct: 13
+        pct: 14
       - name: "yellow peaches"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -155,28 +155,27 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.282
-    estimatedShare: 0
+    load: 1.88
+    estimatedShare: 0.716
     ratios:
       oligos: 0.43
       fructose: 0.376
-      polyols: 1.906
+      polyols: 1.504
       lactose: 0
     perServing:
       fructan_g: 0.08
       gos_g: 0.006
       excessFructose_g: 0.056
       lactose_g: 0
-      sorbitol_g: 0.381
+      sorbitol_g: 0.301
       mannitol_g: 0.019
-      total_g: 0.542
+      total_g: 0.462
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

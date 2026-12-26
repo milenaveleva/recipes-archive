@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: fried
   - raw: 40 g oat bran
@@ -95,16 +95,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 224
-    energyKj: 938
-    protein_g: 7.3
-    fat_g: 6.4
+    energyKcal: 227
+    energyKj: 952
+    protein_g: 7.1
+    fat_g: 6.2
     satFat_g: 1.3
-    carbs_g: 38.6
-    fiber_g: 4.2
-    sugar_g: 4.7
+    carbs_g: 37.8
+    fiber_g: 4.1
+    sugar_g: 4.6
     sodium_mg: 158
-    availableCarb_g: 34.4
+    availableCarb_g: 33.7
   glycemic:
     gi: 65
     gl: 22
@@ -125,37 +125,38 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.5
-    nr: 38.5
-    lim: 6
+    nrf: 30.6
+    nr: 36.5
+    lim: 5.9
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 3.1
+      sodium: 3
     coverage: 1
     energySources:
-      - name: "rolled oats"
-        pct: 28
       - name: "brown rice flour"
         pct: 27
-      - name: "eggs"
+      - name: "rolled oats"
+        pct: 25
+      - name: "oat bran"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 53
-    phosphorus: 24
+    manganese: 72
+    phosphorus: 28
+    copper: 18
+    selenium: 17
+    thiamin: 16
+    niacin: 16
+    vitB6: 16
     magnesium: 16
-    niacin: 15
-    selenium: 15
-    vitB6: 14
-    thiamin: 12
-    pantothenicAcid: 12
-    copper: 12
+    pantothenicAcid: 15
+    zinc: 12
     calcium: 11
-    iron: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 93.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -164,21 +165,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.051
+    load: 1.075
     estimatedShare: 0
     ratios:
-      oligos: 1.051
+      oligos: 1.075
       fructose: 0.002
-      polyols: 0
+      polyols: 0.018
       lactose: 0
     perServing:
-      fructan_g: 0.179
-      gos_g: 0.094
+      fructan_g: 0.187
+      gos_g: 0.093
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.273
+      total_g: 0.284
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -192,8 +193,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

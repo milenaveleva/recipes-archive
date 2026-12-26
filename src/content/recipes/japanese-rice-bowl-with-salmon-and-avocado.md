@@ -139,16 +139,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 832
-    energyKj: 3480
-    protein_g: 35.9
+    energyKcal: 818
+    energyKj: 3423
+    protein_g: 34.7
     fat_g: 40.1
     satFat_g: 7.6
-    carbs_g: 83.2
-    fiber_g: 8.8
+    carbs_g: 84.8
+    fiber_g: 10.3
     sugar_g: 13
     sodium_mg: 842
-    availableCarb_g: 74.4
+    availableCarb_g: 74.5
   glycemic:
     gi: 66
     gl: 48
@@ -170,34 +170,34 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.8
-    nr: 38.8
-    lim: 11.1
+    nrf: 28
+    nr: 39.3
+    lim: 11.2
     penalties:
       satFat: 4.6
       freeSugar: 2.1
-      sodium: 4.4
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
         pct: 35
       - name: "salmon fillets"
-        pct: 31
+        pct: 30
       - name: "ripe avocado"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 152
+    niacin: 151
     vitB12: 126
     manganese: 120
     vitB6: 86
     selenium: 81
-    pantothenicAcid: 76
-    vitE: 60
+    pantothenicAcid: 79
     thiamin: 58
     copper: 58
     vitD: 55
+    vitE: 55
     phosphorus: 52
     vitA: 50
     magnesium: 42
@@ -210,7 +210,7 @@ nutrition:
     vitC: 19
     iron: 14
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -219,21 +219,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.082
-    estimatedShare: 0
+    load: 4.324
+    estimatedShare: 0.073
     ratios:
-      oligos: 2.808
+      oligos: 2.814
       fructose: 4.082
-      polyols: 0.7
+      polyols: 2.351
       lactose: 0
     perServing:
-      fructan_g: 0.532
+      fructan_g: 0.533
       gos_g: 0.066
       excessFructose_g: 0.612
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.14
-      total_g: 1.351
+      sorbitol_g: 0.048
+      mannitol_g: 0.47
+      total_g: 1.73
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

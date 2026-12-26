@@ -105,8 +105,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 456
-    energyKj: 1908
+    energyKcal: 471
+    energyKj: 1970
     protein_g: 15.2
     fat_g: 28.5
     satFat_g: 3.9
@@ -129,25 +129,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 47.1
-    nr: 54.8
-    lim: 7.7
+    nrf: 45.6
+    nr: 53
+    lim: 7.5
     penalties:
-      satFat: 4.3
-      freeSugar: 1.8
+      satFat: 4.2
+      freeSugar: 1.7
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 42
+        pct: 43
       - name: "chia seeds"
-        pct: 24
+        pct: 23
       - name: "Medjool dates"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,7 +172,7 @@ nutrition:
     vitC: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 92.3
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

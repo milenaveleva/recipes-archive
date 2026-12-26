@@ -97,7 +97,7 @@ nutrition:
     protein_g: 6.8
     fat_g: 14.8
     satFat_g: 1.6
-    carbs_g: 3
+    carbs_g: 4.2
     fiber_g: 3.1
     sugar_g: 1.7
     sodium_mg: 81
@@ -123,8 +123,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56
-    nr: 62.8
+    nrf: 55.9
+    nr: 62.7
     lim: 6.8
     penalties:
       satFat: 4.8
@@ -135,7 +135,7 @@ nutrition:
       - name: "ground almonds"
         pct: 72
       - name: "eggs"
-        pct: 13
+        pct: 12
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,21 +158,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.076
+    load: 1.075
     estimatedShare: 0.581
     ratios:
-      oligos: 1.076
+      oligos: 1.075
       fructose: 0.625
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.24
+      fructan_g: 0.239
       gos_g: 0.027
       excessFructose_g: 0.094
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.361
+      total_g: 0.36
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

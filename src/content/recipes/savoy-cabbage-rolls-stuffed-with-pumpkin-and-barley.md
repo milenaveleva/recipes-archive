@@ -130,23 +130,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1491
-    protein_g: 11.3
-    fat_g: 12.3
+    energyKcal: 355
+    energyKj: 1484
+    protein_g: 11.1
+    fat_g: 12.2
     satFat_g: 1.4
-    carbs_g: 56.3
-    fiber_g: 8.8
-    sugar_g: 7.8
+    carbs_g: 55.7
+    fiber_g: 11.2
+    sugar_g: 7.7
     sodium_mg: 391
-    availableCarb_g: 47.5
+    availableCarb_g: 44.5
   glycemic:
     gi: 33
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -1
@@ -161,8 +161,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.2
-    nr: 72.1
+    nrf: 67.8
+    nr: 74.8
     lim: 6.9
     penalties:
       satFat: 2
@@ -171,18 +171,18 @@ nutrition:
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 47
+        pct: 44
       - name: "sunflower oil"
-        pct: 25
-      - name: "savoy cabbage leaves"
-        pct: 6
+        pct: 26
+      - name: "pumpkin"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 151
     copper: 77
     vitA: 51
-    niacin: 51
+    niacin: 50
     manganese: 50
     vitC: 43
     selenium: 43
@@ -198,8 +198,8 @@ nutrition:
     iron: 19
     zinc: 18
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 6.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -214,17 +214,17 @@ nutrition:
     estimatedShare: 0.106
     ratios:
       oligos: 13.109
-      fructose: 0.346
-      polyols: 7.68
+      fructose: 1.513
+      polyols: 7.965
       lactose: 0.068
     perServing:
       fructan_g: 2.839
       gos_g: 0.209
-      excessFructose_g: 0.052
+      excessFructose_g: 0.227
       lactose_g: 0.068
-      sorbitol_g: 0.148
-      mannitol_g: 1.536
-      total_g: 4.851
+      sorbitol_g: 0.117
+      mannitol_g: 1.593
+      total_g: 5.052
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -237,6 +237,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

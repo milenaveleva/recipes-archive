@@ -174,26 +174,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2126
-    protein_g: 33.9
+    energyKcal: 533
+    energyKj: 2229
+    protein_g: 33.6
     fat_g: 22.5
     satFat_g: 5.4
-    carbs_g: 51.8
+    carbs_g: 57.2
     fiber_g: 16.6
-    sugar_g: 18.2
+    sugar_g: 17.5
     sodium_mg: 202
-    availableCarb_g: 35.1
+    availableCarb_g: 40.6
   glycemic:
-    gi: 30
-    gl: 9
+    gi: 28
+    gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 62
   nutriScore:
     grade: A
-    points: -7
+    points: -6
     category: general
     version: "2023"
     coverage: 0.99
@@ -205,21 +205,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.3
-    nr: 96.5
-    lim: 7.2
+    nrf: 84.6
+    nr: 91.5
+    lim: 6.9
     penalties:
-      satFat: 5.3
+      satFat: 5.1
       freeSugar: 0.2
-      sodium: 1.7
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "marinated tempeh"
-        pct: 35
+        pct: 38
       - name: "red kidney beans"
-        pct: 13
+        pct: 11
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -233,8 +233,8 @@ nutrition:
     magnesium: 44
     folate: 42
     potassium: 39
-    vitE: 37
     vitK: 36
+    vitE: 35
     zinc: 34
     thiamin: 32
     iron: 32
@@ -244,8 +244,8 @@ nutrition:
     vitA: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 83.1
-    ultraProcessedPct: 13.7
+    minimallyProcessedPct: 83.7
+    ultraProcessedPct: 12.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -256,21 +256,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.59
+    load: 15.578
     estimatedShare: 0.013
     ratios:
-      oligos: 15.59
+      oligos: 15.578
       fructose: 7.568
       polyols: 0.632
       lactose: 0.054
     perServing:
-      fructan_g: 2.917
+      fructan_g: 2.915
       gos_g: 0.351
       excessFructose_g: 1.135
       lactose_g: 0.054
       sorbitol_g: 0.126
       mannitol_g: 0
-      total_g: 4.584
+      total_g: 4.582
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -81,7 +81,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 255
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 8 g dill, fresh, chopped
@@ -118,7 +118,7 @@ ingredients:
     note: finely grated
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -134,16 +134,16 @@ nutrition:
     energyKcal: 297
     energyKj: 1241
     protein_g: 8.6
-    fat_g: 10.6
+    fat_g: 10.7
     satFat_g: 1.5
-    carbs_g: 45.6
-    fiber_g: 6.3
-    sugar_g: 3.9
-    sodium_mg: 12
-    availableCarb_g: 39.3
+    carbs_g: 44.5
+    fiber_g: 6.2
+    sugar_g: 4.1
+    sodium_mg: 11
+    availableCarb_g: 38.3
   glycemic:
     gi: 49
-    gl: 19
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -162,8 +162,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.2
-    nr: 39
+    nrf: 38.5
+    nr: 41.3
     lim: 2.8
     penalties:
       satFat: 2.6
@@ -172,7 +172,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 67
+        pct: 66
       - name: "extra virgin olive oil"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,15 +183,15 @@ nutrition:
     copper: 33
     niacin: 31
     vitK: 30
-    vitC: 20
+    vitC: 23
+    vitE: 18
     magnesium: 17
     zinc: 17
-    vitE: 16
     thiamin: 15
     phosphorus: 15
     pantothenicAcid: 12
-    iron: 12
     folate: 11
+    iron: 11
     vitB6: 10
   processing:
     minimallyProcessedPct: 99.9
@@ -203,32 +203,32 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.372
+    load: 1.365
     estimatedShare: 0
     ratios:
       oligos: 0.477
-      fructose: 1.372
-      polyols: 0.108
+      fructose: 1.365
+      polyols: 0.008
       lactose: 0
     perServing:
-      fructan_g: 0.113
+      fructan_g: 0.114
       gos_g: 0.021
-      excessFructose_g: 0.206
+      excessFructose_g: 0.205
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.022
-      total_g: 0.362
+      mannitol_g: 0.002
+      total_g: 0.341
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

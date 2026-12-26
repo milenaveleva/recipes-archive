@@ -65,13 +65,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 73
-    energyKj: 306
+    energyKj: 307
     protein_g: 2.2
     fat_g: 0.7
     satFat_g: 0.2
     carbs_g: 15.8
     fiber_g: 2.6
-    sugar_g: 11.4
+    sugar_g: 11.5
     sodium_mg: 56
     availableCarb_g: 13.1
   glycemic:
@@ -83,32 +83,32 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 10
     band: excellent
-    nrf: 199.3
-    nr: 234.9
+    nrf: 188.6
+    nr: 224.2
     lim: 35.6
     penalties:
       satFat: 1.4
       freeSugar: 30.8
       sodium: 3.3
-    coverage: 1
+    coverage: 0.06
     energySources:
       - name: "mango"
-        pct: 44
+        pct: 46
       - name: "carrots"
-        pct: 33
+        pct: 31
       - name: "mint"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -119,7 +119,6 @@ nutrition:
     copper: 18
     folate: 17
     vitB6: 13
-    vitK: 12
     niacin: 11
     potassium: 10
   processing:
@@ -132,21 +131,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.137
-    estimatedShare: 0
+    load: 10.5
+    estimatedShare: 0.046
     ratios:
-      oligos: 0.817
+      oligos: 0.825
       fructose: 10.136
-      polyols: 0.676
+      polyols: 3.505
       lactose: 0
     perServing:
-      fructan_g: 0.158
+      fructan_g: 0.159
       gos_g: 0.006
       excessFructose_g: 1.52
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.135
-      total_g: 1.819
+      sorbitol_g: 0.073
+      mannitol_g: 0.701
+      total_g: 2.459
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

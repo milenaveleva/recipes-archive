@@ -121,9 +121,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 546
-    energyKj: 2284
-    protein_g: 21.6
+    energyKcal: 535
+    energyKj: 2240
+    protein_g: 21
     fat_g: 25.2
     satFat_g: 12.1
     carbs_g: 60.5
@@ -153,10 +153,10 @@ nutrition:
     score: 6
     band: moderate
     nrf: 35.9
-    nr: 50.4
-    lim: 14.6
+    nr: 50.7
+    lim: 14.9
     penalties:
-      satFat: 11.1
+      satFat: 11.3
       freeSugar: 0
       sodium: 3.5
     coverage: 1
@@ -188,11 +188,11 @@ nutrition:
     iron: 20
     selenium: 19
     vitB12: 18
-    vitE: 14
     vitA: 13
+    vitE: 11
   processing:
-    minimallyProcessedPct: 57.9
-    ultraProcessedPct: 42.1
+    minimallyProcessedPct: 57.8
+    ultraProcessedPct: 42.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -222,7 +222,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -230,6 +229,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

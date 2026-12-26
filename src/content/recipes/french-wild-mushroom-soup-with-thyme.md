@@ -118,9 +118,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 746
-    protein_g: 4
+    energyKcal: 184
+    energyKj: 769
+    protein_g: 3.9
     fat_g: 13.7
     satFat_g: 2
     carbs_g: 12.1
@@ -142,26 +142,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 5
-    band: moderate
-    nrf: 19.7
-    nr: 44.9
-    lim: 25.2
+    score: 4
+    band: low
+    nrf: 16.2
+    nr: 40.7
+    lim: 24.5
     penalties:
-      satFat: 5.6
+      satFat: 5.4
       freeSugar: 0.7
-      sodium: 18.9
+      sodium: 18.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 67
+        pct: 65
       - name: "mixed wild mushrooms"
-        pct: 12
+        pct: 14
       - name: "shallots"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,7 +173,7 @@ nutrition:
     riboflavin: 41
     pantothenicAcid: 32
     niacin: 28
-    vitE: 21
+    vitE: 16
     manganese: 16
     vitB6: 14
     thiamin: 13
@@ -182,8 +182,8 @@ nutrition:
     zinc: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 92.8
-    ultraProcessedPct: 7.2
+    minimallyProcessedPct: 92.5
+    ultraProcessedPct: 7.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,7 +199,7 @@ nutrition:
     ratios:
       oligos: 14.738
       fructose: 0.508
-      polyols: 8.397
+      polyols: 8.966
       lactose: 0
     perServing:
       fructan_g: 2.875
@@ -207,19 +207,19 @@ nutrition:
       excessFructose_g: 0.076
       lactose_g: 0
       sorbitol_g: 0.092
-      mannitol_g: 1.679
-      total_g: 4.795
+      mannitol_g: 1.793
+      total_g: 4.909
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

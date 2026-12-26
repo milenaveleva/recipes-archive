@@ -103,7 +103,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -152,11 +152,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 490
-    protein_g: 1.9
-    fat_g: 10.2
-    satFat_g: 1.5
+    energyKcal: 115
+    energyKj: 483
+    protein_g: 1.8
+    fat_g: 9.8
+    satFat_g: 1.4
     carbs_g: 5.7
     fiber_g: 1.2
     sugar_g: 3
@@ -176,27 +176,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 6.5
-    nr: 42.4
-    lim: 35.9
+    nrf: 3.1
+    nr: 39.2
+    lim: 36.1
     penalties:
-      satFat: 6.3
+      satFat: 6.1
       freeSugar: 1.1
-      sodium: 28.5
+      sodium: 28.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 76
+        pct: 74
       - name: "vegetable stock"
-        pct: 10
+        pct: 11
       - name: "cremini mushrooms"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -204,12 +204,12 @@ nutrition:
     copper: 21
     riboflavin: 17
     pantothenicAcid: 17
-    vitE: 15
     niacin: 14
     selenium: 14
+    vitE: 11
   processing:
-    minimallyProcessedPct: 89
-    ultraProcessedPct: 11
+    minimallyProcessedPct: 88.2
+    ultraProcessedPct: 11.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -225,26 +225,25 @@ nutrition:
     ratios:
       oligos: 3.851
       fructose: 0.103
-      polyols: 2.31
+      polyols: 2.538
       lactose: 0
     perServing:
       fructan_g: 0.743
       gos_g: 0.027
       excessFructose_g: 0.015
       lactose_g: 0
-      sorbitol_g: 0.028
-      mannitol_g: 0.462
-      total_g: 1.276
+      sorbitol_g: 0.032
+      mannitol_g: 0.508
+      total_g: 1.325
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

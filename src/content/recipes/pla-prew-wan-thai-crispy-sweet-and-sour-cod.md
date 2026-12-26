@@ -44,7 +44,7 @@ ingredients:
     milliliters: 59.1472
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.6
+    eatenFraction: 0.27
     cooking: fried
   - raw: 150 g pineapple
     group: Sweet and sour vegetables and sauce
@@ -165,75 +165,75 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 799
-    energyKj: 3343
-    protein_g: 45.4
-    fat_g: 20.3
-    satFat_g: 2.4
-    carbs_g: 112.1
+    energyKcal: 708
+    energyKj: 2961
+    protein_g: 43.6
+    fat_g: 11.3
+    satFat_g: 1.5
+    carbs_g: 111.6
     fiber_g: 6.6
     sugar_g: 31.5
     sodium_mg: 1104
-    availableCarb_g: 104.8
+    availableCarb_g: 104.2
   glycemic:
     gi: 70
-    gl: 73
+    gl: 72
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 84
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.6
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 55.4
-    lim: 12
+    nrf: 45
+    nr: 57.9
+    lim: 12.9
     penalties:
-      satFat: 1.5
-      freeSugar: 4.5
-      sodium: 6
+      satFat: 1.1
+      freeSugar: 5.1
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 37
+        pct: 40
       - name: "cod fillet"
-        pct: 19
-      - name: "sunflower oil"
-        pct: 18
+        pct: 20
+      - name: "honey"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 146
     vitC: 138
-    niacin: 93
-    vitE: 70
+    niacin: 91
     vitK: 58
     copper: 51
     vitB6: 47
     magnesium: 47
+    vitE: 41
     thiamin: 39
     potassium: 31
     selenium: 31
+    pantothenicAcid: 27
     phosphorus: 25
-    pantothenicAcid: 23
     riboflavin: 21
     zinc: 21
     iron: 19
     vitA: 17
     folate: 17
   processing:
-    minimallyProcessedPct: 99.1
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

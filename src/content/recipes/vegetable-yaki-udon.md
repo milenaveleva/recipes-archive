@@ -108,19 +108,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 765
-    energyKj: 3202
-    protein_g: 17
+    energyKcal: 762
+    energyKj: 3190
+    protein_g: 16.7
     fat_g: 48.5
     satFat_g: 7.6
-    carbs_g: 73.2
-    fiber_g: 9.4
-    sugar_g: 9.1
-    sodium_mg: 658
-    availableCarb_g: 63.7
+    carbs_g: 70.4
+    fiber_g: 9.5
+    sugar_g: 11.3
+    sodium_mg: 657
+    availableCarb_g: 58.6
   glycemic:
-    gi: 48
-    gl: 30
+    gi: 49
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -139,9 +139,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.6
-    nr: 21.9
-    lim: 10.2
+    nrf: 10.9
+    nr: 21.1
+    lim: 10.3
     penalties:
       satFat: 5
       freeSugar: 1.5
@@ -149,11 +149,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "vegetable oil"
-        pct: 53
+        pct: 54
       - name: "whole-wheat udon noodles"
-        pct: 37
-      - name: "mushrooms"
-        pct: 5
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -161,20 +159,20 @@ nutrition:
     manganese: 118
     copper: 98
     vitK: 97
-    niacin: 79
+    niacin: 78
     riboflavin: 59
     pantothenicAcid: 56
     phosphorus: 32
     zinc: 31
-    vitE: 28
     thiamin: 28
     magnesium: 28
     vitB6: 24
+    vitE: 22
     folate: 18
-    iron: 17
+    iron: 18
     potassium: 17
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -185,21 +183,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.708
-    estimatedShare: 0.052
+    load: 9.892
+    estimatedShare: 0
     ratios:
       oligos: 6.856
-      fructose: 2.948
-      polyols: 11.708
+      fructose: 2.931
+      polyols: 9.892
       lactose: 0
     perServing:
       fructan_g: 1.372
       gos_g: 0.07
-      excessFructose_g: 0.442
+      excessFructose_g: 0.44
       lactose_g: 0
-      sorbitol_g: 0.128
-      mannitol_g: 2.342
-      total_g: 4.355
+      sorbitol_g: 0.126
+      mannitol_g: 1.979
+      total_g: 3.987
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

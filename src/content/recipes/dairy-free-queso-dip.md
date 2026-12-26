@@ -184,23 +184,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 223
-    energyKj: 933
+    energyKcal: 225
+    energyKj: 942
     protein_g: 7.3
     fat_g: 10.7
     satFat_g: 1.9
-    carbs_g: 28.7
-    fiber_g: 4.9
+    carbs_g: 27.7
+    fiber_g: 4.8
     sugar_g: 7.5
     sodium_mg: 54
-    availableCarb_g: 23.2
+    availableCarb_g: 22.2
   glycemic:
-    gi: 48
+    gi: 47
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -1
@@ -215,19 +215,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 99.1
-    nr: 104.9
-    lim: 5.8
+    nrf: 97.9
+    nr: 103.6
+    lim: 5.7
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 0.4
-      sodium: 1.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 58
+        pct: 60
       - name: "potato"
-        pct: 21
+        pct: 18
       - name: "red bell pepper"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -261,21 +261,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.795
+    load: 4.797
     estimatedShare: 0.651
     ratios:
-      oligos: 4.795
+      oligos: 4.797
       fructose: 1.287
-      polyols: 1.573
+      polyols: 2.578
       lactose: 0
     perServing:
-      fructan_g: 0.551
+      fructan_g: 0.552
       gos_g: 0.673
       excessFructose_g: 0.193
       lactose_g: 0
-      sorbitol_g: 0.017
-      mannitol_g: 0.315
-      total_g: 1.749
+      sorbitol_g: 0.043
+      mannitol_g: 0.516
+      total_g: 1.976
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -284,7 +284,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

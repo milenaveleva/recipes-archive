@@ -81,19 +81,19 @@ ingredients:
     quantity: 2
     unit: tsp
     item: grated lemon zest
-    grams: 8.8
+    grams: 4
     milliliters: 9.85784
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 885
-    protein_g: 13.4
+    energyKcal: 210
+    energyKj: 877
+    protein_g: 13.1
     fat_g: 11.9
     satFat_g: 3.9
-    carbs_g: 16.7
+    carbs_g: 16.6
     fiber_g: 8.1
     sugar_g: 5.8
     sodium_mg: 293
@@ -107,7 +107,7 @@ nutrition:
     measuredGiPct: 7
   nutriScore:
     grade: A
-    points: -6
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -119,30 +119,30 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 142.6
-    nr: 157.9
-    lim: 15.3
+    nrf: 143.6
+    nr: 159.1
+    lim: 15.4
     penalties:
-      satFat: 9.3
+      satFat: 9.4
       freeSugar: 0
-      sodium: 6
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "Brussels sprouts"
         pct: 37
       - name: "Parmesan"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 250
     vitC: 190
     manganese: 26
-    niacin: 22
     vitB6: 22
     folate: 22
+    niacin: 21
     vitE: 20
     calcium: 20
     phosphorus: 19
@@ -156,7 +156,7 @@ nutrition:
     vitA: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 67.3
+    minimallyProcessedPct: 67.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -165,28 +165,27 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.459
+    load: 3.458
     estimatedShare: 0.471
     ratios:
-      oligos: 3.459
-      fructose: 0.033
+      oligos: 3.458
+      fructose: 0.037
       polyols: 1.325
-      lactose: 0.025
+      lactose: 0.15
     perServing:
       fructan_g: 0.68
       gos_g: 0.011
-      excessFructose_g: 0.005
-      lactose_g: 0.025
+      excessFructose_g: 0.006
+      lactose_g: 0.15
       sorbitol_g: 0.265
       mannitol_g: 0
-      total_g: 0.987
+      total_g: 1.112
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

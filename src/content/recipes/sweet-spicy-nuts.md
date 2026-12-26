@@ -106,8 +106,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 734
+    energyKcal: 182
+    energyKj: 762
     protein_g: 4.4
     fat_g: 15.2
     satFat_g: 2.3
@@ -137,19 +137,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.8
-    nr: 31.1
-    lim: 9.3
+    nrf: 20.3
+    nr: 29.2
+    lim: 8.9
     penalties:
-      satFat: 6.5
-      freeSugar: 2.5
+      satFat: 6.2
+      freeSugar: 2.4
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "mixed nuts"
-        pct: 76
+        pct: 77
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 16
       - name: "light brown sugar"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,7 +157,7 @@ nutrition:
   micronutrients:
     copper: 38
     manganese: 26
-    vitE: 15
+    vitE: 13
     niacin: 13
     magnesium: 12
   processing:
@@ -201,6 +201,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

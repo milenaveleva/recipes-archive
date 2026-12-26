@@ -62,7 +62,7 @@ ingredients:
     item: lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 10 g chives
@@ -95,16 +95,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1010
+    energyKcal: 237
+    energyKj: 992
     protein_g: 6.2
     fat_g: 16.1
     satFat_g: 5.1
-    carbs_g: 19.6
-    fiber_g: 5.8
+    carbs_g: 19.7
+    fiber_g: 5.9
     sugar_g: 9.6
     sodium_mg: 599
-    availableCarb_g: 13.9
+    availableCarb_g: 13.8
   glycemic:
     gi: 32
     gl: 4
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 98.4
-    nr: 119.8
-    lim: 21.4
+    nrf: 101
+    nr: 122.8
+    lim: 21.8
     penalties:
-      satFat: 10.6
+      satFat: 10.8
       freeSugar: 0
-      sodium: 10.8
+      sodium: 11
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
       - name: "carrots"
-        pct: 34
+        pct: 33
       - name: "feta"
-        pct: 28
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -152,9 +152,9 @@ nutrition:
     niacin: 20
     vitB12: 18
     pantothenicAcid: 15
+    vitC: 14
     thiamin: 14
     potassium: 14
-    vitC: 13
     calcium: 13
     phosphorus: 13
     copper: 13
@@ -162,30 +162,30 @@ nutrition:
     zinc: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 72
+    minimallyProcessedPct: 71.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 10
     band: high
     lowFodmap: false
-    load: 3.139
-    estimatedShare: 0.229
+    load: 10.37
+    estimatedShare: 1
     ratios:
-      oligos: 3.139
-      fructose: 0.024
-      polyols: 2
+      oligos: 3.165
+      fructose: 0.034
+      polyols: 10.37
       lactose: 0.008
     perServing:
-      fructan_g: 0.611
+      fructan_g: 0.616
       gos_g: 0.017
-      excessFructose_g: 0.004
+      excessFructose_g: 0.005
       lactose_g: 0.008
-      sorbitol_g: 0
-      mannitol_g: 0.4
-      total_g: 1.039
+      sorbitol_g: 0.215
+      mannitol_g: 2.074
+      total_g: 2.934
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -99,19 +99,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1653
-    protein_g: 12.6
+    energyKcal: 372
+    energyKj: 1556
+    protein_g: 12
     fat_g: 5.9
-    satFat_g: 0.8
-    carbs_g: 76.8
-    fiber_g: 11.2
-    sugar_g: 11.6
+    satFat_g: 0.7
+    carbs_g: 73.9
+    fiber_g: 10.9
+    sugar_g: 13.6
     sodium_mg: 32
-    availableCarb_g: 65.6
+    availableCarb_g: 60.9
   glycemic:
     gi: 68
-    gl: 40
+    gl: 38
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -130,9 +130,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.9
-    nr: 58.3
-    lim: 1.3
+    nrf: 59.9
+    nr: 61.2
+    lim: 1.4
     penalties:
       satFat: 1
       freeSugar: 0
@@ -140,10 +140,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 58
+        pct: 57
       - name: "onions"
-        pct: 20
-      - name: "mushrooms"
+        pct: 21
+      - name: "pine nuts"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -155,14 +155,14 @@ nutrition:
     pantothenicAcid: 58
     riboflavin: 53
     manganese: 51
-    potassium: 43
+    potassium: 42
     thiamin: 33
     phosphorus: 29
     selenium: 28
-    magnesium: 27
+    magnesium: 26
     folate: 22
+    iron: 20
     zinc: 20
-    iron: 19
     choline: 13
     vitK: 11
   processing:
@@ -180,16 +180,16 @@ nutrition:
     ratios:
       oligos: 35.338
       fructose: 0.02
-      polyols: 10.928
+      polyols: 9.233
       lactose: 0
     perServing:
       fructan_g: 6.679
       gos_g: 0.399
       excessFructose_g: 0.003
       lactose_g: 0
-      sorbitol_g: 0.12
-      mannitol_g: 2.186
-      total_g: 9.386
+      sorbitol_g: 0.118
+      mannitol_g: 1.847
+      total_g: 9.045
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

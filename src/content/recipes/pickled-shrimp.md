@@ -64,7 +64,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 283.5
     milliliters: 310.52279999999996
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 120 ml lemon juice
@@ -149,14 +149,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 193
-    energyKj: 808
-    protein_g: 4.3
+    energyKj: 807
+    protein_g: 3.2
     fat_g: 19.2
-    satFat_g: 2.7
+    satFat_g: 3
     carbs_g: 2
     fiber_g: 0.2
     sugar_g: 1.2
-    sodium_mg: 39
+    sodium_mg: 38
     availableCarb_g: 1.7
   glycemic:
     gi: 75
@@ -167,35 +167,35 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: C
-    points: 5
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 4
     band: low
-    nrf: 15.5
-    nr: 24.5
-    lim: 9
+    nrf: 15.4
+    nr: 25.3
+    lim: 9.9
     penalties:
-      satFat: 7
+      satFat: 7.9
       freeSugar: 1.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 87
+        pct: 88
       - name: "extra-large raw prawns"
-        pct: 11
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 21
+    vitE: 25
     vitK: 17
   processing:
     minimallyProcessedPct: 100
@@ -226,10 +226,11 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

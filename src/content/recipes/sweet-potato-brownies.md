@@ -111,8 +111,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1092
+    energyKcal: 268
+    energyKj: 1121
     protein_g: 6.6
     fat_g: 5.7
     satFat_g: 1.5
@@ -130,7 +130,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 48.5
-    lim: 8.1
+    nrf: 39.4
+    nr: 47.2
+    lim: 7.9
     penalties:
-      satFat: 2.9
-      freeSugar: 3.8
-      sodium: 1.4
+      satFat: 2.8
+      freeSugar: 3.7
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 32
+        pct: 33
       - name: "sweet potato"
-        pct: 20
+        pct: 19
       - name: "tahini"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

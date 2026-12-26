@@ -96,8 +96,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1780
+    energyKcal: 428
+    energyKj: 1792
     protein_g: 7.2
     fat_g: 9.8
     satFat_g: 1.1
@@ -126,8 +126,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.4
-    nr: 20.3
+    nrf: 15.3
+    nr: 20.2
     lim: 4.9
     penalties:
       satFat: 1.3
@@ -136,10 +136,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 43
-      - name: "walnuts"
-        pct: 17
+        pct: 42
       - name: "pitted dates"
+        pct: 17
+      - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -152,11 +152,11 @@ nutrition:
     vitB6: 22
     phosphorus: 20
     selenium: 17
+    pantothenicAcid: 16
     zinc: 15
-    pantothenicAcid: 14
     potassium: 10
   processing:
-    minimallyProcessedPct: 86.6
+    minimallyProcessedPct: 86.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -112,19 +112,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 813
-    energyKj: 3403
-    protein_g: 43.9
+    energyKcal: 794
+    energyKj: 3321
+    protein_g: 42.3
     fat_g: 31.6
     satFat_g: 6
-    carbs_g: 91.3
+    carbs_g: 88.3
     fiber_g: 6.3
     sugar_g: 21.1
     sodium_mg: 1073
-    availableCarb_g: 85
+    availableCarb_g: 82
   glycemic:
     gi: 53
-    gl: 44
+    gl: 42
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -143,26 +143,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.1
-    nr: 36.9
-    lim: 13.7
+    nrf: 23.3
+    nr: 37.3
+    lim: 14.1
     penalties:
-      satFat: 3.7
-      freeSugar: 4.3
-      sodium: 5.7
+      satFat: 3.8
+      freeSugar: 4.4
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 38
+        pct: 37
       - name: "brown rice noodles"
         pct: 35
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 151
-    niacin: 134
+    niacin: 133
     selenium: 71
     vitD: 66
     vitB6: 64
@@ -183,7 +183,7 @@ nutrition:
     vitA: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -192,21 +192,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.544
+    load: 7.494
     estimatedShare: 0
     ratios:
       oligos: 6.604
-      fructose: 7.544
+      fructose: 7.494
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.234
       gos_g: 0.157
-      excessFructose_g: 1.132
+      excessFructose_g: 1.124
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.523
+      total_g: 2.515
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

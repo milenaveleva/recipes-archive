@@ -134,26 +134,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 563
-    energyKj: 2357
+    energyKcal: 555
+    energyKj: 2320
     protein_g: 24.4
     fat_g: 16.4
     satFat_g: 4.1
-    carbs_g: 87.6
-    fiber_g: 14.1
-    sugar_g: 7.3
+    carbs_g: 84.5
+    fiber_g: 14
+    sugar_g: 6.7
     sodium_mg: 722
-    availableCarb_g: 73.4
+    availableCarb_g: 70.4
   glycemic:
     gi: 44
-    gl: 31
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -165,19 +165,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.9
-    nr: 42.3
-    lim: 9.4
+    nrf: 33.7
+    nr: 43.2
+    lim: 9.6
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 0.2
-      sodium: 5.6
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "whole-wheat short pasta"
         pct: 50
       - name: "white beans"
-        pct: 18
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -185,25 +185,25 @@ nutrition:
   micronutrients:
     manganese: 136
     selenium: 128
-    copper: 73
+    copper: 75
     niacin: 59
     zinc: 37
+    phosphorus: 36
     magnesium: 35
-    phosphorus: 35
-    thiamin: 31
-    folate: 27
-    iron: 24
+    thiamin: 32
+    folate: 29
+    iron: 25
+    vitB6: 23
     riboflavin: 22
-    vitB6: 22
     vitE: 21
-    pantothenicAcid: 20
+    pantothenicAcid: 21
+    calcium: 20
     vitA: 19
-    calcium: 19
     potassium: 15
-    vitK: 13
+    vitK: 14
   processing:
-    minimallyProcessedPct: 89.3
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 89.2
+    ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -213,21 +213,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.228
+    load: 10.229
     estimatedShare: 0.175
     ratios:
-      oligos: 10.228
+      oligos: 10.229
       fructose: 0.4
-      polyols: 0.65
-      lactose: 0.019
+      polyols: 1.278
+      lactose: 0.113
     perServing:
       fructan_g: 1.926
       gos_g: 0.349
       excessFructose_g: 0.06
-      lactose_g: 0.019
-      sorbitol_g: 0
-      mannitol_g: 0.13
-      total_g: 2.484
+      lactose_g: 0.113
+      sorbitol_g: 0.016
+      mannitol_g: 0.256
+      total_g: 2.72
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

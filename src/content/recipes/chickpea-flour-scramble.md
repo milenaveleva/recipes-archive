@@ -135,9 +135,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1171
-    protein_g: 13.8
+    energyKcal: 269
+    energyKj: 1127
+    protein_g: 13.7
     fat_g: 4.9
     satFat_g: 0.6
     carbs_g: 47.3
@@ -147,7 +147,7 @@ nutrition:
     availableCarb_g: 37.6
   glycemic:
     gi: 52
-    gl: 15
+    gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -166,17 +166,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 90.7
-    nr: 94.1
-    lim: 3.4
+    nrf: 94.2
+    nr: 97.7
+    lim: 3.6
     penalties:
-      satFat: 1
+      satFat: 1.1
       freeSugar: 0.3
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 64
+        pct: 61
       - name: "onion"
         pct: 8
       - name: "almond milk"
@@ -203,7 +203,7 @@ nutrition:
     pantothenicAcid: 13
     selenium: 11
   processing:
-    minimallyProcessedPct: 93
+    minimallyProcessedPct: 92.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -212,30 +212,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.675
+    load: 26.267
     estimatedShare: 0.005
     ratios:
-      oligos: 28.675
+      oligos: 26.267
       fructose: 1.909
       polyols: 0.119
       lactose: 0
     perServing:
-      fructan_g: 5.336
+      fructan_g: 4.613
       gos_g: 0.897
       excessFructose_g: 0.286
       lactose_g: 0
       sorbitol_g: 0.024
       mannitol_g: 0
-      total_g: 6.543
+      total_g: 5.82
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

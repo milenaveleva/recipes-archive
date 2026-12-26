@@ -133,18 +133,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2550
-    protein_g: 43.8
-    fat_g: 4.9
+    energyKcal: 569
+    energyKj: 2381
+    protein_g: 42.6
+    fat_g: 4.8
     satFat_g: 0.8
-    carbs_g: 107.9
-    fiber_g: 27.1
-    sugar_g: 21.8
-    sodium_mg: 774
-    availableCarb_g: 76.4
+    carbs_g: 105.2
+    fiber_g: 26.8
+    sugar_g: 24.9
+    sodium_mg: 773
+    availableCarb_g: 71
   glycemic:
-    gi: 20
+    gi: 21
     gl: 15
     giBand: low
     glBand: medium
@@ -152,7 +152,7 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -164,46 +164,46 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 86
-    nr: 92.4
-    lim: 6.4
+    nrf: 93
+    nr: 101.1
+    lim: 8
     penalties:
       satFat: 0.7
-      freeSugar: 0.2
-      sodium: 5.5
+      freeSugar: 1.4
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "lentils"
         pct: 38
       - name: "nutritional yeast"
-        pct: 16
+        pct: 18
       - name: "riced cauliflower"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     thiamin: 353
+    vitC: 173
     copper: 165
-    vitC: 163
-    niacin: 152
+    niacin: 151
     pantothenicAcid: 150
     folate: 138
     riboflavin: 124
     manganese: 107
     vitB6: 95
+    potassium: 80
     phosphorus: 74
-    potassium: 71
     zinc: 64
-    iron: 51
+    iron: 53
     vitK: 45
     choline: 45
     magnesium: 45
     selenium: 45
-    vitE: 18
     calcium: 17
-    vitA: 14
+    vitA: 16
+    vitE: 10
   processing:
-    minimallyProcessedPct: 89.8
+    minimallyProcessedPct: 91
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: true
@@ -214,21 +214,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 59.817
-    estimatedShare: 0.018
+    load: 57.094
+    estimatedShare: 0.001
     ratios:
-      oligos: 35.225
+      oligos: 35.348
       fructose: 3.435
-      polyols: 59.817
+      polyols: 57.094
       lactose: 0
     perServing:
-      fructan_g: 6.396
-      gos_g: 0.949
+      fructan_g: 6.415
+      gos_g: 0.954
       excessFructose_g: 0.515
       lactose_g: 0
-      sorbitol_g: 0.218
-      mannitol_g: 11.963
-      total_g: 20.042
+      sorbitol_g: 0.199
+      mannitol_g: 11.419
+      total_g: 19.503
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

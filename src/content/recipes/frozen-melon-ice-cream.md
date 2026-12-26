@@ -57,8 +57,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 978
+    energyKcal: 243
+    energyKj: 1018
     protein_g: 3.7
     fat_g: 11.3
     satFat_g: 1.3
@@ -81,27 +81,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 38.4
-    nr: 56.5
-    lim: 18.1
+    nrf: 36.9
+    nr: 54.3
+    lim: 17.4
     penalties:
-      satFat: 2.7
-      freeSugar: 14.9
+      satFat: 2.6
+      freeSugar: 14.3
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
-        pct: 49
+        pct: 47
       - name: "honey"
-        pct: 28
+        pct: 29
       - name: "watermelon, halved"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -112,8 +112,8 @@ nutrition:
     vitB6: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 51.2
-    ultraProcessedPct: 48.8
+    minimallyProcessedPct: 52.7
+    ultraProcessedPct: 47.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -128,7 +128,7 @@ nutrition:
     ratios:
       oligos: 3.774
       fructose: 22.462
-      polyols: 1.26
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.495
@@ -136,8 +136,8 @@ nutrition:
       excessFructose_g: 3.369
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.252
-      total_g: 4.518
+      mannitol_g: 0
+      total_g: 4.266
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -145,6 +145,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

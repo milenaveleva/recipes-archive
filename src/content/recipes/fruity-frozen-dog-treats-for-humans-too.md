@@ -57,8 +57,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 13
-    energyKj: 56
+    energyKcal: 14
+    energyKj: 58
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
@@ -87,8 +87,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43
-    nr: 43.6
+    nrf: 41.5
+    nr: 42.1
     lim: 0.5
     penalties:
       satFat: 0.5
@@ -97,9 +97,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 60
+        pct: 61
       - name: "apple"
-        pct: 23
+        pct: 22
       - name: "blueberries"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -114,28 +114,27 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.502
+    load: 1.549
     estimatedShare: 0
     ratios:
       oligos: 0.154
       fructose: 1.412
-      polyols: 0.09
+      polyols: 0.137
       lactose: 0
     perServing:
       fructan_g: 0.031
       gos_g: 0
       excessFructose_g: 0.212
       lactose_g: 0
-      sorbitol_g: 0.018
+      sorbitol_g: 0.027
       mannitol_g: 0
-      total_g: 0.261
+      total_g: 0.27
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 160
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 28 g ground flaxseed
@@ -94,26 +94,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 826
-    protein_g: 6.6
-    fat_g: 10.4
-    satFat_g: 1.8
-    carbs_g: 22
-    fiber_g: 3
-    sugar_g: 8.6
+    energyKcal: 198
+    energyKj: 827
+    protein_g: 6.5
+    fat_g: 10.3
+    satFat_g: 1.7
+    carbs_g: 21.3
+    fiber_g: 3.5
+    sugar_g: 7.8
     sodium_mg: 4
-    availableCarb_g: 19
+    availableCarb_g: 17.8
   glycemic:
     gi: 49
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 87
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -124,30 +124,32 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.2
+    nrf: 25.3
     nr: 35.3
-    lim: 10.1
+    lim: 10
     penalties:
-      satFat: 4.5
+      satFat: 4.4
       freeSugar: 5.5
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 33
+        pct: 34
       - name: "rolled oats"
-        pct: 26
+        pct: 23
       - name: "maple syrup"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 43
-    magnesium: 21
-    copper: 20
+    manganese: 58
+    copper: 25
+    magnesium: 20
     niacin: 19
+    zinc: 13
     riboflavin: 12
-    zinc: 10
+    phosphorus: 12
+    thiamin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -155,24 +157,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.987
-    estimatedShare: 0.513
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.007
+    estimatedShare: 0.503
     ratios:
-      oligos: 0.987
+      oligos: 1.007
       fructose: 0.029
       polyols: 0
       lactose: 0.002
     perServing:
-      fructan_g: 0.177
-      gos_g: 0.12
+      fructan_g: 0.183
+      gos_g: 0.119
       excessFructose_g: 0.004
       lactose_g: 0.002
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.303
+      total_g: 0.309
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -180,11 +182,15 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

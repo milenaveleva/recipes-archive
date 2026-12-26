@@ -69,8 +69,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 149
-    energyKj: 625
+    energyKcal: 150
+    energyKj: 629
     protein_g: 2.7
     fat_g: 9.3
     satFat_g: 1
@@ -93,18 +93,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 22.9
-    nr: 33.3
-    lim: 10.5
+    nrf: 22.7
+    nr: 33.1
+    lim: 10.4
     penalties:
       satFat: 3.4
-      freeSugar: 7
+      freeSugar: 6.9
       sodium: 0.1
     coverage: 1
     energySources:
@@ -122,8 +122,8 @@ nutrition:
     copper: 13
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 92.6
-    ultraProcessedPct: 7.4
+    minimallyProcessedPct: 92.7
+    ultraProcessedPct: 7.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

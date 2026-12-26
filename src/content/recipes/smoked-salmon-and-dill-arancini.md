@@ -45,19 +45,19 @@ ingredients:
     cooking: boiled
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
+    grams: 36.5
+    milliliters: 40
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -125,10 +125,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp prepared horseradish
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: prepared horseradish
-    grams: 20
-    milliliters: 14.7868
+    grams: 20.3
+    milliliters: 20
     fdcId: 173472
     matchConfidence: high
     cooking: baked
@@ -159,19 +159,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 715
-    energyKj: 2991
-    protein_g: 24.7
-    fat_g: 28.5
-    satFat_g: 8.5
-    carbs_g: 90
-    fiber_g: 5.1
-    sugar_g: 3.2
+    energyKcal: 728
+    energyKj: 3046
+    protein_g: 23.9
+    fat_g: 32
+    satFat_g: 9.1
+    carbs_g: 88.7
+    fiber_g: 5
+    sugar_g: 2.9
     sodium_mg: 1361
-    availableCarb_g: 85
+    availableCarb_g: 83.7
   glycemic:
     gi: 70
-    gl: 59
+    gl: 58
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -189,31 +189,31 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.8
-    nr: 28.3
-    lim: 14.5
+    nrf: 13
+    nr: 27.6
+    lim: 14.6
     penalties:
-      satFat: 6
+      satFat: 6.2
       freeSugar: 0.2
-      sodium: 8.3
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 41
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 15
       - name: "mozzarella"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 134
     niacin: 49
     magnesium: 35
-    vitE: 32
+    vitE: 33
+    pantothenicAcid: 33
     copper: 31
     vitB6: 29
-    pantothenicAcid: 28
     phosphorus: 28
     zinc: 28
     thiamin: 27
@@ -221,14 +221,14 @@ nutrition:
     vitB12: 21
     vitA: 20
     selenium: 19
-    vitK: 16
+    vitK: 17
     calcium: 15
     iron: 14
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 78.2
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -260,6 +260,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

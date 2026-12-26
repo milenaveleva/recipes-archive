@@ -106,14 +106,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 385
-    energyKj: 1612
+    energyKcal: 381
+    energyKj: 1593
     protein_g: 13.9
     fat_g: 17.5
     satFat_g: 8
     carbs_g: 46.2
     fiber_g: 8.4
-    sugar_g: 22.3
+    sugar_g: 22.2
     sodium_mg: 487
     availableCarb_g: 37.8
   glycemic:
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.6
-    nr: 48.6
-    lim: 25
+    nrf: 23.9
+    nr: 49.2
+    lim: 25.3
     penalties:
-      satFat: 10.4
-      freeSugar: 9.1
-      sodium: 5.5
+      satFat: 10.5
+      freeSugar: 9.2
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 39
+        pct: 38
       - name: "whole-grain spelt flour"
         pct: 14
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -168,8 +168,8 @@ nutrition:
     vitC: 11
     vitE: 11
   processing:
-    minimallyProcessedPct: 59.4
-    ultraProcessedPct: 40.6
+    minimallyProcessedPct: 60.5
+    ultraProcessedPct: 39.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -158,8 +158,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 292
-    energyKj: 1222
+    energyKcal: 295
+    energyKj: 1234
     protein_g: 3.1
     fat_g: 13.2
     satFat_g: 1.8
@@ -189,16 +189,16 @@ nutrition:
     score: 2
     band: poor
     nrf: -0.3
-    nr: 19.6
-    lim: 19.9
+    nr: 19.4
+    lim: 19.7
     penalties:
       satFat: 3.1
-      freeSugar: 14.7
+      freeSugar: 14.6
       sodium: 2
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 26
+        pct: 27
       - name: "brown rice flour"
         pct: 25
       - name: "canola oil"
@@ -212,8 +212,8 @@ nutrition:
     magnesium: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 85.5
-    ultraProcessedPct: 14.5
+    minimallyProcessedPct: 85.6
+    ultraProcessedPct: 14.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -246,7 +246,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

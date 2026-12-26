@@ -101,7 +101,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -139,11 +139,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1306
+    energyKcal: 304
+    energyKj: 1271
     protein_g: 12.1
     fat_g: 11.2
-    satFat_g: 1.5
+    satFat_g: 1.7
     carbs_g: 44.6
     fiber_g: 12
     sugar_g: 12.5
@@ -170,45 +170,45 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 88.8
-    nr: 96.7
-    lim: 7.9
+    nrf: 93.1
+    nr: 101.3
+    lim: 8.3
     penalties:
-      satFat: 2.5
+      satFat: 2.7
       freeSugar: 0.2
-      sodium: 5.2
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "frozen green peas"
-        pct: 26
+        pct: 24
       - name: "olive oil"
-        pct: 19
+        pct: 20
       - name: "sweet potato"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 125
-    vitK: 118
-    copper: 54
-    manganese: 43
-    thiamin: 37
+    vitC: 128
+    vitK: 120
+    copper: 56
+    manganese: 45
+    thiamin: 38
     vitB6: 37
-    niacin: 34
+    niacin: 35
     vitA: 27
-    folate: 24
+    folate: 26
     riboflavin: 22
+    potassium: 22
     magnesium: 21
-    potassium: 21
-    phosphorus: 20
-    zinc: 19
+    phosphorus: 21
+    zinc: 20
+    vitE: 18
+    pantothenicAcid: 18
     iron: 18
-    vitE: 17
-    pantothenicAcid: 17
     choline: 10
   processing:
-    minimallyProcessedPct: 98.1
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 98
+    ultraProcessedPct: 2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

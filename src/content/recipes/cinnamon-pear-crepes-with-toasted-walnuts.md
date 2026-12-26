@@ -123,8 +123,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 587
-    energyKj: 2455
+    energyKcal: 569
+    energyKj: 2383
     protein_g: 15.1
     fat_g: 24.3
     satFat_g: 3.2
@@ -132,9 +132,9 @@ nutrition:
     fiber_g: 12.6
     sugar_g: 28.4
     sodium_mg: 75
-    availableCarb_g: 64.9
+    availableCarb_g: 63
   glycemic:
-    gi: 58
+    gi: 59
     gl: 37
     giBand: medium
     glBand: high
@@ -153,9 +153,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.8
-    nr: 29.3
-    lim: 5.5
+    nrf: 24.1
+    nr: 29.8
+    lim: 5.6
     penalties:
       satFat: 2.8
       freeSugar: 2.2
@@ -163,9 +163,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 31
       - name: "walnuts"
-        pct: 24
+        pct: 25
       - name: "pears"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,15 +182,15 @@ nutrition:
     riboflavin: 20
     vitB6: 19
     iron: 19
-    vitE: 18
     choline: 17
+    vitE: 16
     pantothenicAcid: 16
     folate: 12
     potassium: 12
     vitK: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 92.3
+    minimallyProcessedPct: 92.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -199,21 +199,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 69.195
+    load: 68.632
     estimatedShare: 0
     ratios:
       oligos: 2.949
       fructose: 48.495
-      polyols: 20.7
+      polyols: 20.138
       lactose: 0
     perServing:
       fructan_g: 0.648
       gos_g: 0.236
       excessFructose_g: 7.274
       lactose_g: 0
-      sorbitol_g: 4.14
+      sorbitol_g: 4.028
       mannitol_g: 0
-      total_g: 12.298
+      total_g: 12.185
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -221,7 +221,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

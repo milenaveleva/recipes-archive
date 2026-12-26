@@ -56,7 +56,7 @@ ingredients:
     quantity: 1.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 23.6
     milliliters: 25.8769
     fdcId: 92008112
     matchConfidence: high
@@ -109,11 +109,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 681
-    energyKj: 2848
-    protein_g: 36.4
-    fat_g: 41.2
-    satFat_g: 16.3
+    energyKcal: 669
+    energyKj: 2797
+    protein_g: 35.8
+    fat_g: 41.7
+    satFat_g: 16.4
     carbs_g: 41.2
     fiber_g: 7.5
     sugar_g: 6.1
@@ -140,17 +140,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.8
-    nr: 53
-    lim: 19.1
+    nrf: 34.3
+    nr: 53.9
+    lim: 19.6
     penalties:
-      satFat: 12
+      satFat: 12.2
       freeSugar: 0.9
-      sodium: 6.3
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
-        pct: 30
+        pct: 29
       - name: "trappista cheese"
         pct: 29
       - name: "eggs"
@@ -166,7 +166,7 @@ nutrition:
     phosphorus: 54
     vitB12: 49
     choline: 48
-    vitE: 45
+    vitE: 46
     calcium: 45
     zinc: 45
     vitK: 41
@@ -181,8 +181,8 @@ nutrition:
     potassium: 13
     vitD: 12
   processing:
-    minimallyProcessedPct: 39.2
-    ultraProcessedPct: 60.1
+    minimallyProcessedPct: 39.9
+    ultraProcessedPct: 59.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

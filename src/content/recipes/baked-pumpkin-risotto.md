@@ -106,8 +106,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 364
-    energyKj: 1525
+    energyKcal: 370
+    energyKj: 1548
     protein_g: 8.9
     fat_g: 5
     satFat_g: 1
@@ -124,8 +124,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -137,37 +137,37 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.3
-    nr: 41.5
-    lim: 10.3
+    nrf: 31.7
+    nr: 41.8
+    lim: 10.1
     penalties:
       satFat: 1.4
       freeSugar: 0.3
-      sodium: 8.5
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 80
+        pct: 78
       - name: "pumpkin seeds"
         pct: 8
       - name: "pumpkin"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     magnesium: 38
-    vitA: 34
-    phosphorus: 27
-    copper: 22
+    vitA: 36
+    phosphorus: 28
+    copper: 23
     manganese: 19
     niacin: 15
     iron: 15
-    potassium: 12
+    potassium: 13
+    vitC: 11
     riboflavin: 11
-    vitC: 10
   processing:
-    minimallyProcessedPct: 96.7
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 3.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -181,17 +181,17 @@ nutrition:
     estimatedShare: 0.258
     ratios:
       oligos: 9.497
-      fructose: 0.065
+      fructose: 1.032
       polyols: 2.885
       lactose: 0
     perServing:
       fructan_g: 1.758
       gos_g: 0.186
-      excessFructose_g: 0.01
+      excessFructose_g: 0.155
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.577
-      total_g: 2.531
+      total_g: 2.676
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

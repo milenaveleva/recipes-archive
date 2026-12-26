@@ -136,19 +136,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2174
-    protein_g: 25.9
-    fat_g: 22.5
+    energyKcal: 502
+    energyKj: 2102
+    protein_g: 25.7
+    fat_g: 22.4
     satFat_g: 3.6
-    carbs_g: 52.9
-    fiber_g: 4.7
-    sugar_g: 4.6
+    carbs_g: 51.7
+    fiber_g: 4.6
+    sugar_g: 4.5
     sodium_mg: 932
-    availableCarb_g: 48.2
+    availableCarb_g: 47.1
   glycemic:
     gi: 70
-    gl: 33
+    gl: 32
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -167,21 +167,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27
-    nr: 38.7
-    lim: 11.7
+    nrf: 27.9
+    nr: 39.9
+    lim: 12.1
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0.4
-      sodium: 7.8
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 23
-      - name: "brown rice"
-        pct: 21
+        pct: 24
       - name: "whole-wheat flour"
         pct: 21
+      - name: "brown rice"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -203,7 +203,7 @@ nutrition:
     calcium: 18
     iron: 17
   processing:
-    minimallyProcessedPct: 76.3
+    minimallyProcessedPct: 76.4
     ultraProcessedPct: 1.5
     band: minimally-processed
     containsUltraProcessed: true
@@ -220,15 +220,15 @@ nutrition:
       oligos: 3.849
       fructose: 0.857
       polyols: 0
-      lactose: 0.391
+      lactose: 0.6
     perServing:
       fructan_g: 0.778
       gos_g: 0.154
       excessFructose_g: 0.129
-      lactose_g: 0.391
+      lactose_g: 0.6
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.452
+      total_g: 1.661
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 60 ml low-sodium soy sauce
@@ -108,8 +108,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 153
-    energyKj: 640
+    energyKcal: 161
+    energyKj: 673
     protein_g: 13.1
     fat_g: 7.2
     satFat_g: 1.2
@@ -132,28 +132,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.031
   balance:
     score: 6
     band: moderate
-    nrf: 37.7
-    nr: 66.1
-    lim: 28.3
+    nrf: 35.6
+    nr: 62.6
+    lim: 27
     penalties:
-      satFat: 4
-      freeSugar: 8.1
-      sodium: 16.2
+      satFat: 3.9
+      freeSugar: 7.7
+      sodium: 15.4
     coverage: 1
     energySources:
       - name: "super-firm tofu"
-        pct: 62
+        pct: 63
       - name: "honey"
-        pct: 14
+        pct: 15
       - name: "olive oil"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -170,8 +170,8 @@ nutrition:
     zinc: 13
     vitB6: 10
   processing:
-    minimallyProcessedPct: 31.3
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 29.7
+    ultraProcessedPct: 1.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -185,17 +185,17 @@ nutrition:
     estimatedShare: 0.138
     ratios:
       oligos: 4.736
-      fructose: 2.916
+      fructose: 2.899
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.862
       gos_g: 0.146
-      excessFructose_g: 0.437
+      excessFructose_g: 0.435
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.446
+      total_g: 1.443
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

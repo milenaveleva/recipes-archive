@@ -68,7 +68,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 105
-    energyKj: 439
+    energyKj: 438
     protein_g: 1.3
     fat_g: 8.6
     satFat_g: 1.2
@@ -78,12 +78,12 @@ nutrition:
     sodium_mg: 311
     availableCarb_g: 4.5
   glycemic:
-    gi: 52
+    gi: 53
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: C
     points: 3
@@ -97,9 +97,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
+    nrf: 40.3
     nr: 58.7
-    lim: 18.4
+    lim: 18.5
     penalties:
       satFat: 5.6
       freeSugar: 0
@@ -118,7 +118,7 @@ nutrition:
     vitK: 108
     vitC: 24
   processing:
-    minimallyProcessedPct: 17.5
+    minimallyProcessedPct: 17.4
     ultraProcessedPct: 60.1
     band: highly-processed
     containsUltraProcessed: true
@@ -148,7 +148,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

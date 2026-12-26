@@ -161,23 +161,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1177
+    energyKcal: 280
+    energyKj: 1172
     protein_g: 21.3
     fat_g: 9.1
     satFat_g: 1.1
     carbs_g: 30.1
     fiber_g: 3.4
     sugar_g: 6.7
-    sodium_mg: 439
-    availableCarb_g: 26.3
+    sodium_mg: 429
+    availableCarb_g: 26.5
   glycemic:
     gi: 52
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: A
     points: -1
@@ -192,13 +192,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
-    nr: 56.1
-    lim: 10.7
+    nrf: 45.7
+    nr: 56.3
+    lim: 10.6
     penalties:
       satFat: 2
       freeSugar: 1.9
-      sodium: 6.8
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "haddock fillets"
@@ -214,17 +214,18 @@ nutrition:
     niacin: 32
     vitB6: 22
     vitA: 21
-    vitE: 20
     copper: 20
+    vitE: 19
     potassium: 19
-    vitC: 14
+    vitC: 15
     magnesium: 14
-    manganese: 13
-    folate: 11
+    manganese: 14
+    folate: 12
+    pantothenicAcid: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 64.4
-    ultraProcessedPct: 35.6
+    minimallyProcessedPct: 64.3
+    ultraProcessedPct: 35.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -235,21 +236,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.623
-    estimatedShare: 0.061
+    load: 2.732
+    estimatedShare: 0.11
     ratios:
-      oligos: 2.508
+      oligos: 2.511
       fructose: 2.623
-      polyols: 0.737
+      polyols: 1.588
       lactose: 0
     perServing:
       fructan_g: 0.352
       gos_g: 0.225
       excessFructose_g: 0.393
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.147
-      total_g: 1.118
+      sorbitol_g: 0.022
+      mannitol_g: 0.318
+      total_g: 1.31
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -257,7 +258,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

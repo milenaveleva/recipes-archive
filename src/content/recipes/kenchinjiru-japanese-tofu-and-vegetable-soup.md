@@ -117,15 +117,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1867
+    energyKcal: 459
+    energyKj: 1918
     protein_g: 28.4
     fat_g: 21
     satFat_g: 3.1
     carbs_g: 42.1
     fiber_g: 9.7
     sugar_g: 12.9
-    sodium_mg: 1839
+    sodium_mg: 1842
     availableCarb_g: 32.4
   glycemic:
     gi: 60
@@ -141,52 +141,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 7
     band: moderate
-    nrf: 55.2
-    nr: 78.2
-    lim: 23
+    nrf: 54.6
+    nr: 77
+    lim: 22.4
     penalties:
-      satFat: 3.4
-      freeSugar: 1.7
-      sodium: 17.9
+      satFat: 3.3
+      freeSugar: 1.6
+      sodium: 17.5
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 40
+        pct: 42
       - name: "sesame oil"
         pct: 18
       - name: "potatoes"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 91
-    copper: 86
+    manganese: 93
+    copper: 88
     calcium: 71
     vitA: 68
-    niacin: 61
-    selenium: 46
+    niacin: 62
+    selenium: 47
     vitB6: 44
     vitK: 39
+    thiamin: 35
     riboflavin: 35
-    thiamin: 34
-    phosphorus: 34
+    pantothenicAcid: 35
+    phosphorus: 35
     magnesium: 32
-    zinc: 30
-    pantothenicAcid: 29
+    zinc: 31
     iron: 29
-    vitC: 26
-    potassium: 26
-    folate: 20
+    vitC: 28
+    potassium: 28
+    folate: 22
   processing:
-    minimallyProcessedPct: 47.2
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 45.5
+    ultraProcessedPct: 4.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,31 +196,31 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.319
+    load: 7.327
     estimatedShare: 0.511
     ratios:
-      oligos: 7.319
-      fructose: 0.168
-      polyols: 1.232
+      oligos: 7.327
+      fructose: 0.118
+      polyols: 4.265
       lactose: 0
     perServing:
-      fructan_g: 1.293
+      fructan_g: 1.294
       gos_g: 0.28
-      excessFructose_g: 0.025
+      excessFructose_g: 0.018
       lactose_g: 0
-      sorbitol_g: 0.015
-      mannitol_g: 0.246
-      total_g: 1.858
+      sorbitol_g: 0.095
+      mannitol_g: 0.853
+      total_g: 2.54
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

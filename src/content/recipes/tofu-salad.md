@@ -94,16 +94,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 123
-    energyKj: 515
+    energyKcal: 130
+    energyKj: 543
     protein_g: 13.5
     fat_g: 7
     satFat_g: 1.3
-    carbs_g: 4.2
+    carbs_g: 4.3
     fiber_g: 2.1
     sugar_g: 2.3
     sodium_mg: 70
-    availableCarb_g: 2
+    availableCarb_g: 2.1
   glycemic:
     gi: 25
     gl: 0
@@ -125,19 +125,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.9
-    nr: 90.8
-    lim: 7.9
+    nrf: 78.7
+    nr: 86.2
+    lim: 7.5
     penalties:
-      satFat: 5.4
+      satFat: 5.1
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 78
+        pct: 79
       - name: "Greek yogurt"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -154,37 +154,36 @@ nutrition:
     thiamin: 10
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 20
+    minimallyProcessedPct: 18.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.63
-    estimatedShare: 0.679
+    load: 0.86
+    estimatedShare: 0.636
     ratios:
-      oligos: 0.63
+      oligos: 0.631
       fructose: 0.055
-      polyols: 0.435
-      lactose: 0.491
+      polyols: 0.86
+      lactose: 0.753
     perServing:
-      fructan_g: 0.057
+      fructan_g: 0.058
       gos_g: 0.116
       excessFructose_g: 0.008
-      lactose_g: 0.491
-      sorbitol_g: 0
-      mannitol_g: 0.087
-      total_g: 0.76
+      lactose_g: 0.753
+      sorbitol_g: 0.011
+      mannitol_g: 0.172
+      total_g: 1.119
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -104,8 +104,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2608
+    energyKcal: 634
+    energyKj: 2651
     protein_g: 21
     fat_g: 55.3
     satFat_g: 19.3
@@ -128,28 +128,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 5
     band: moderate
-    nrf: 22.1
-    nr: 40
-    lim: 17.9
+    nrf: 22
+    nr: 39.7
+    lim: 17.6
     penalties:
-      satFat: 15.5
+      satFat: 15.2
       freeSugar: 0.1
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "burrata"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 28
       - name: "pine nuts"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -161,7 +161,7 @@ nutrition:
     niacin: 33
     vitA: 28
     vitB6: 26
-    magnesium: 23
+    magnesium: 25
     calcium: 21
     riboflavin: 20
     potassium: 17
@@ -172,7 +172,7 @@ nutrition:
     phosphorus: 14
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 53
+    minimallyProcessedPct: 53.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -184,18 +184,18 @@ nutrition:
     load: 5.264
     estimatedShare: 0
     ratios:
-      oligos: 4.748
+      oligos: 4.738
       fructose: 5.264
       polyols: 0
       lactose: 1.48
     perServing:
-      fructan_g: 0.957
+      fructan_g: 0.955
       gos_g: 0.03
       excessFructose_g: 0.79
       lactose_g: 1.48
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.256
+      total_g: 3.254
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

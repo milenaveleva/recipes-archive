@@ -128,26 +128,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1017
+    energyKcal: 246
+    energyKj: 1028
     protein_g: 4.4
     fat_g: 13.5
     satFat_g: 1.5
-    carbs_g: 29.1
-    fiber_g: 4.4
-    sugar_g: 20.3
+    carbs_g: 28.9
+    fiber_g: 4.9
+    sugar_g: 19.5
     sodium_mg: 2
-    availableCarb_g: 24.8
+    availableCarb_g: 24
   glycemic:
     gi: 52
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 87
   nutriScore:
     grade: C
-    points: 9
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -158,9 +158,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.2
-    nr: 25.4
-    lim: 3.2
+    nrf: 22.7
+    nr: 25.9
+    lim: 3.1
     penalties:
       satFat: 3.1
       freeSugar: 0
@@ -168,9 +168,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 52
+        pct: 51
       - name: "Medjool dates"
-        pct: 30
+        pct: 32
       - name: "quinoa"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)

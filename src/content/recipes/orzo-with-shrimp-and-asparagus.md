@@ -126,19 +126,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 671
-    energyKj: 2808
-    protein_g: 39.7
-    fat_g: 26
+    energyKcal: 658
+    energyKj: 2752
+    protein_g: 38.3
+    fat_g: 25.9
     satFat_g: 4.8
-    carbs_g: 77.1
-    fiber_g: 12.5
-    sugar_g: 13
+    carbs_g: 73.9
+    fiber_g: 12.2
+    sugar_g: 12.5
     sodium_mg: 331
-    availableCarb_g: 64.4
+    availableCarb_g: 61.5
   glycemic:
-    gi: 48
-    gl: 30
+    gi: 49
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -150,26 +150,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.6
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 7
     band: moderate
-    nrf: 49.9
-    nr: 56.7
-    lim: 6.8
+    nrf: 50.6
+    nr: 57.6
+    lim: 6.9
     penalties:
       satFat: 3.6
       freeSugar: 1.1
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
         pct: 42
       - name: "plant-based cooking cream"
-        pct: 20
+        pct: 21
       - name: "frozen peeled shrimp"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,8 +178,8 @@ nutrition:
     manganese: 128
     selenium: 126
     copper: 95
-    niacin: 81
-    vitE: 73
+    niacin: 80
+    vitE: 75
     vitK: 72
     iron: 51
     magnesium: 45
@@ -195,8 +195,8 @@ nutrition:
     potassium: 22
     vitA: 16
   processing:
-    minimallyProcessedPct: 73.8
-    ultraProcessedPct: 20.4
+    minimallyProcessedPct: 73.2
+    ultraProcessedPct: 21
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,35 +206,34 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.616
-    estimatedShare: 0.631
+    load: 29.488
+    estimatedShare: 0.63
     ratios:
-      oligos: 29.616
+      oligos: 29.488
       fructose: 5.035
-      polyols: 0.9
+      polyols: 0.929
       lactose: 0.011
     perServing:
-      fructan_g: 5.562
+      fructan_g: 5.536
       gos_g: 0.587
       excessFructose_g: 0.755
       lactose_g: 0.011
       sorbitol_g: 0
-      mannitol_g: 0.18
-      total_g: 7.095
+      mannitol_g: 0.186
+      total_g: 7.075
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -135,8 +135,8 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: olive oil
-    grams: 45.6
-    fdcId: 171413
+    grams: 47.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -152,14 +152,14 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 874
-    energyKj: 3656
+    energyKcal: 871
+    energyKj: 3643
     protein_g: 20.5
-    fat_g: 51.4
-    satFat_g: 17.4
+    fat_g: 51.8
+    satFat_g: 17.6
     carbs_g: 84.3
-    fiber_g: 7.3
-    sugar_g: 14.8
+    fiber_g: 7.2
+    sugar_g: 14.6
     sodium_mg: 1950
     availableCarb_g: 77
   glycemic:
@@ -183,17 +183,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.8
-    nr: 29.7
-    lim: 20
+    nrf: 9.9
+    nr: 30.1
+    lim: 20.2
     penalties:
-      satFat: 9.9
+      satFat: 10.1
       freeSugar: 0.3
       sodium: 9.7
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 19
       - name: "olive oil"
@@ -202,15 +202,15 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 159
+    vitE: 50
     niacin: 50
-    vitE: 48
-    copper: 46
+    copper: 47
     magnesium: 40
+    pantothenicAcid: 37
     vitB6: 37
     thiamin: 36
     phosphorus: 36
     folate: 33
-    pantothenicAcid: 32
     vitA: 29
     zinc: 27
     vitK: 25
@@ -221,8 +221,8 @@ nutrition:
     vitC: 17
     selenium: 13
   processing:
-    minimallyProcessedPct: 72.3
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 72.1
+    ultraProcessedPct: 3.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -238,15 +238,15 @@ nutrition:
       oligos: 16.383
       fructose: 1.837
       polyols: 0
-      lactose: 1.151
+      lactose: 1.245
     perServing:
       fructan_g: 3.05
       gos_g: 0.244
       excessFructose_g: 0.276
-      lactose_g: 1.151
+      lactose_g: 1.245
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.72
+      total_g: 4.814
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

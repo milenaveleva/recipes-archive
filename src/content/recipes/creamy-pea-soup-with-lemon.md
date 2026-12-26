@@ -71,9 +71,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 542
-    protein_g: 5.8
+    energyKcal: 122
+    energyKj: 512
+    protein_g: 5.7
     fat_g: 4
     satFat_g: 0.4
     carbs_g: 18.6
@@ -102,37 +102,37 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.2
-    nr: 81.2
-    lim: 20
+    nrf: 66.6
+    nr: 87.8
+    lim: 21.2
     penalties:
-      satFat: 1.5
-      freeSugar: 0.9
-      sodium: 17.6
+      satFat: 1.6
+      freeSugar: 1
+      sodium: 18.6
     coverage: 1
     energySources:
       - name: "frozen green peas"
-        pct: 55
+        pct: 51
       - name: "rapeseed oil"
-        pct: 24
+        pct: 26
       - name: "onion"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 38
-    thiamin: 21
-    copper: 21
-    vitK: 20
-    manganese: 19
+    vitC: 40
+    thiamin: 22
+    copper: 22
+    vitK: 21
+    manganese: 21
     niacin: 18
     vitB6: 14
+    folate: 14
     riboflavin: 12
-    folate: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 93.2
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 92.4
+    ultraProcessedPct: 7.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

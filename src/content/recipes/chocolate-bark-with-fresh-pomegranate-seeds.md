@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 98
-    energyKj: 409
+    energyKcal: 99
+    energyKj: 412
     protein_g: 0.9
     fat_g: 7.2
     satFat_g: 4.3
@@ -71,7 +71,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: E
-    points: 20
+    points: 19
     category: general
     version: "2023"
     coverage: 1
@@ -82,17 +82,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -13.4
-    nr: 18.7
-    lim: 32.1
+    nrf: -13.3
+    nr: 18.6
+    lim: 31.9
     penalties:
-      satFat: 22
+      satFat: 21.8
       freeSugar: 10
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "cacao butter"
-        pct: 58
+        pct: 57
       - name: "maple syrup"
         pct: 22
       - name: "raw cacao powder"
@@ -131,11 +131,11 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -74,8 +74,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 907
-    energyKj: 3796
+    energyKcal: 898
+    energyKj: 3757
     protein_g: 26.1
     fat_g: 38.3
     satFat_g: 6.7
@@ -83,7 +83,7 @@ nutrition:
     fiber_g: 10.5
     sugar_g: 18.3
     sodium_mg: 961
-    availableCarb_g: 107.1
+    availableCarb_g: 107
   glycemic:
     gi: 74
     gl: 79
@@ -105,19 +105,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.5
-    nr: 35.5
-    lim: 11
+    nrf: 24.7
+    nr: 35.8
+    lim: 11.1
     penalties:
       satFat: 3.7
       freeSugar: 2.7
-      sodium: 4.6
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread rolls"
         pct: 65
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "eggs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -140,7 +140,7 @@ nutrition:
     copper: 10
   processing:
     minimallyProcessedPct: 28.5
-    ultraProcessedPct: 65.3
+    ultraProcessedPct: 65.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -169,9 +169,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -64,7 +64,7 @@ ingredients:
     milliliters: 250
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.2
+    eatenFraction: 0.272
     cooking: fried
   - raw: 1 tsp ground black pepper
     group: Breaded celeriac
@@ -116,11 +116,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1834
-    protein_g: 18
-    fat_g: 18.6
-    satFat_g: 3.2
+    energyKcal: 459
+    energyKj: 1922
+    protein_g: 17.8
+    fat_g: 22.8
+    satFat_g: 3.6
     carbs_g: 51.8
     fiber_g: 8.6
     sugar_g: 6.7
@@ -128,7 +128,7 @@ nutrition:
     availableCarb_g: 38.9
   glycemic:
     gi: 55
-    gl: 24
+    gl: 23
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -140,35 +140,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 50.2
-    lim: 9.5
+    nrf: 38.4
+    nr: 48
+    lim: 9.6
     penalties:
-      satFat: 3.6
+      satFat: 3.9
       freeSugar: 0.8
-      sodium: 5.1
+      sodium: 4.8
     coverage: 1
     energySources:
-      - name: "whole-wheat breadcrumbs"
-        pct: 26
       - name: "sunflower oil"
-        pct: 23
+        pct: 31
+      - name: "whole-wheat breadcrumbs"
+        pct: 24
       - name: "celeriac"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 88
     vitK: 75
     selenium: 52
-    vitE: 47
+    vitE: 48
     niacin: 45
     copper: 42
     phosphorus: 39
@@ -186,8 +186,8 @@ nutrition:
     calcium: 16
     folate: 13
   processing:
-    minimallyProcessedPct: 69.2
-    ultraProcessedPct: 30.3
+    minimallyProcessedPct: 72.1
+    ultraProcessedPct: 27.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,25 +199,24 @@ nutrition:
     band: high
     lowFodmap: false
     load: 22
-    estimatedShare: 0
+    estimatedShare: 0.052
     ratios:
       oligos: 1.903
-      fructose: 1.362
+      fructose: 2.695
       polyols: 22
-      lactose: 0.72
+      lactose: 1.068
     perServing:
       fructan_g: 0.286
       gos_g: 0.265
-      excessFructose_g: 0.204
-      lactose_g: 0.72
-      sorbitol_g: 0.44
+      excessFructose_g: 0.404
+      lactose_g: 1.068
+      sorbitol_g: 0.242
       mannitol_g: 4.4
-      total_g: 6.315
+      total_g: 6.664
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

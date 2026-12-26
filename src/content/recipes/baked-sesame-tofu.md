@@ -196,23 +196,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1490
+    energyKcal: 366
+    energyKj: 1531
     protein_g: 23.3
     fat_g: 20.8
     satFat_g: 3
-    carbs_g: 24.3
+    carbs_g: 23.9
     fiber_g: 4.8
     sugar_g: 8.6
     sodium_mg: 965
-    availableCarb_g: 19.5
+    availableCarb_g: 19.1
   glycemic:
     gi: 79
     gl: 15
     giBand: high
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 44
   nutriScore:
     grade: C
     points: 5
@@ -227,21 +227,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.9
-    nr: 52.7
-    lim: 19.8
+    nrf: 32
+    nr: 51.3
+    lim: 19.3
     penalties:
-      satFat: 4.2
-      freeSugar: 3.8
-      sodium: 11.8
+      satFat: 4.1
+      freeSugar: 3.7
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 40
+        pct: 42
       - name: "sesame seeds"
         pct: 24
-      - name: "cornstarch"
-        pct: 9
+      - name: "sesame oil"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -259,8 +259,8 @@ nutrition:
     folate: 14
     vitB6: 13
   processing:
-    minimallyProcessedPct: 51.9
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 50.4
+    ultraProcessedPct: 2.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -275,17 +275,17 @@ nutrition:
     estimatedShare: 0.316
     ratios:
       oligos: 3.503
-      fructose: 2.864
+      fructose: 2.849
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.551
       gos_g: 0.335
-      excessFructose_g: 0.43
+      excessFructose_g: 0.427
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.315
+      total_g: 1.313
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

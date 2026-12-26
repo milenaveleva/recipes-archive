@@ -149,23 +149,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2187
-    protein_g: 13
-    fat_g: 26.3
-    satFat_g: 6.4
-    carbs_g: 64.2
-    fiber_g: 7.3
+    energyKcal: 519
+    energyKj: 2170
+    protein_g: 12.8
+    fat_g: 26.1
+    satFat_g: 6.3
+    carbs_g: 62.3
+    fiber_g: 7.2
     sugar_g: 14.1
     sodium_mg: 569
-    availableCarb_g: 55.5
+    availableCarb_g: 53.6
   glycemic:
     gi: 58
-    gl: 32
+    gl: 31
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 1
@@ -180,17 +180,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.3
-    nr: 91.1
-    lim: 10.8
+    nrf: 80.7
+    nr: 91.6
+    lim: 10.9
     penalties:
       satFat: 6.1
       freeSugar: 0
-      sodium: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 35
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 23
       - name: "feta"
@@ -218,7 +218,7 @@ nutrition:
     vitB12: 18
     calcium: 14
   processing:
-    minimallyProcessedPct: 84
+    minimallyProcessedPct: 83.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

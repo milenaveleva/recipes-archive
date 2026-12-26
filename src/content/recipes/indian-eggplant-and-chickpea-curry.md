@@ -147,16 +147,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2269
-    protein_g: 15.1
+    energyKcal: 540
+    energyKj: 2258
+    protein_g: 15
     fat_g: 15.8
     satFat_g: 5.1
-    carbs_g: 90.3
+    carbs_g: 89.7
     fiber_g: 10.6
-    sugar_g: 11.8
+    sugar_g: 11.7
     sodium_mg: 200
-    availableCarb_g: 79.6
+    availableCarb_g: 79
   glycemic:
     gi: 64
     gl: 49
@@ -178,8 +178,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.1
-    nr: 38.4
+    nrf: 31.9
+    nr: 38.2
     lim: 6.3
     penalties:
       satFat: 4.7
@@ -190,7 +190,7 @@ nutrition:
       - name: "brown basmati rice"
         pct: 52
       - name: "chickpeas"
-        pct: 15
+        pct: 14
       - name: "rapeseed oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -202,20 +202,20 @@ nutrition:
     magnesium: 38
     thiamin: 37
     iron: 35
+    pantothenicAcid: 32
     phosphorus: 30
-    pantothenicAcid: 29
     vitB6: 27
     selenium: 27
     folate: 26
     zinc: 25
-    vitE: 23
+    vitE: 21
     vitK: 20
     potassium: 19
     vitC: 16
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 86.7
-    ultraProcessedPct: 7.4
+    minimallyProcessedPct: 85.7
+    ultraProcessedPct: 7.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -229,17 +229,17 @@ nutrition:
     estimatedShare: 0.021
     ratios:
       oligos: 8.192
-      fructose: 2.134
-      polyols: 0.413
+      fructose: 2.1
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.502
       gos_g: 0.281
-      excessFructose_g: 0.32
+      excessFructose_g: 0.315
       lactose_g: 0
-      sorbitol_g: 0.083
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.186
+      total_g: 2.098
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

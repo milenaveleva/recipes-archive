@@ -36,11 +36,11 @@ ingredients:
     liquid: kept
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 50 g baby spinach
@@ -80,11 +80,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 907
+    energyKcal: 233
+    energyKj: 973
     protein_g: 4.8
-    fat_g: 6.1
-    satFat_g: 0.9
+    fat_g: 7.7
+    satFat_g: 1.3
     carbs_g: 37
     fiber_g: 1.9
     sugar_g: 1.2
@@ -110,35 +110,35 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.2
-    nr: 30.9
-    lim: 8.7
+    nrf: 20.3
+    nr: 29.1
+    lim: 8.8
     penalties:
-      satFat: 2.2
+      satFat: 2.7
       freeSugar: 0.3
-      sodium: 6.2
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 77
+        pct: 72
       - name: "garlic-infused olive oil"
-        pct: 18
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 46
+    vitK: 47
     manganese: 36
     niacin: 27
     copper: 23
     magnesium: 16
     thiamin: 15
     selenium: 15
+    pantothenicAcid: 12
     phosphorus: 12
-    pantothenicAcid: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 97.6
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -168,6 +168,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

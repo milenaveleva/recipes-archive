@@ -101,23 +101,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1094
-    energyKj: 4579
+    energyKcal: 1096
+    energyKj: 4585
     protein_g: 37.5
     fat_g: 70.3
     satFat_g: 24.4
-    carbs_g: 88.8
+    carbs_g: 86.3
     fiber_g: 15.8
-    sugar_g: 16.8
+    sugar_g: 16.7
     sodium_mg: 383
-    availableCarb_g: 73
+    availableCarb_g: 70.4
   glycemic:
-    gi: 47
-    gl: 33
+    gi: 46
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 2
@@ -132,9 +132,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.6
-    nr: 41.2
-    lim: 12.7
+    nrf: 28.7
+    nr: 41.4
+    lim: 12.6
     penalties:
       satFat: 11.1
       freeSugar: 0
@@ -144,7 +144,7 @@ nutrition:
       - name: "burrata cheeses"
         pct: 33
       - name: "whole-wheat orzo pasta"
-        pct: 26
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,7 +157,7 @@ nutrition:
     niacin: 81
     vitC: 80
     vitE: 62
-    magnesium: 46
+    magnesium: 48
     folate: 40
     calcium: 39
     vitA: 38
@@ -170,7 +170,7 @@ nutrition:
     riboflavin: 24
     vitB6: 24
   processing:
-    minimallyProcessedPct: 66.5
+    minimallyProcessedPct: 66.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

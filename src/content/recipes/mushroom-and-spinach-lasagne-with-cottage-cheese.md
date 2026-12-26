@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: white mushrooms
     grams: 500
-    fdcId: 88680485
+    fdcId: 169251
     matchConfidence: medium
     cooking: fried
   - raw: 35 g garlic
@@ -149,23 +149,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2363
-    protein_g: 28.8
-    fat_g: 19.5
-    satFat_g: 5.8
-    carbs_g: 77.5
-    fiber_g: 13.2
-    sugar_g: 7.3
-    sodium_mg: 478
-    availableCarb_g: 64.3
+    energyKcal: 548
+    energyKj: 2294
+    protein_g: 28.1
+    fat_g: 19.6
+    satFat_g: 5.9
+    carbs_g: 71.2
+    fiber_g: 11.6
+    sugar_g: 8.8
+    sodium_mg: 481
+    availableCarb_g: 58.1
   glycemic:
-    gi: 47
-    gl: 29
+    gi: 46
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: 0
@@ -173,20 +173,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
     score: 6
     band: moderate
-    nrf: 48.4
-    nr: 57.2
-    lim: 8.9
+    nrf: 47.5
+    nr: 56.7
+    lim: 9.2
     penalties:
-      satFat: 5.2
+      satFat: 5.4
       freeSugar: 0
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat lasagne sheets"
@@ -199,29 +199,29 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 255
-    manganese: 138
-    selenium: 136
-    copper: 65
-    niacin: 63
+    selenium: 153
+    manganese: 140
+    copper: 101
+    niacin: 83
+    riboflavin: 66
+    pantothenicAcid: 51
+    phosphorus: 47
     magnesium: 41
-    phosphorus: 40
+    zinc: 41
     vitA: 39
-    vitE: 39
-    riboflavin: 37
-    zinc: 37
-    folate: 32
-    vitB6: 31
-    iron: 31
-    thiamin: 25
-    calcium: 25
-    pantothenicAcid: 24
+    vitB6: 36
+    folate: 35
+    vitE: 34
+    thiamin: 31
+    iron: 30
+    calcium: 26
     potassium: 23
     vitC: 20
-    vitB12: 15
-    choline: 10
+    vitB12: 16
+    choline: 13
   processing:
-    minimallyProcessedPct: 76.4
-    ultraProcessedPct: 21.1
+    minimallyProcessedPct: 76.2
+    ultraProcessedPct: 21
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -237,26 +237,28 @@ nutrition:
     ratios:
       oligos: 12.723
       fructose: 1.483
-      polyols: 1.18
+      polyols: 6.595
       lactose: 1.282
     perServing:
       fructan_g: 2.519
       gos_g: 0.137
       excessFructose_g: 0.222
       lactose_g: 1.282
-      sorbitol_g: 0.036
-      mannitol_g: 0.236
-      total_g: 4.432
+      sorbitol_g: 0.084
+      mannitol_g: 1.319
+      total_g: 5.563
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

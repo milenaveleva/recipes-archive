@@ -111,8 +111,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 980
-    energyKj: 4102
+    energyKcal: 990
+    energyKj: 4141
     protein_g: 28.4
     fat_g: 55
     satFat_g: 14.3
@@ -130,7 +130,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -142,11 +142,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.3
-    nr: 57.7
-    lim: 10.4
+    nrf: 46.8
+    nr: 57.2
+    lim: 10.3
     penalties:
-      satFat: 7.3
+      satFat: 7.2
       freeSugar: 1.8
       sodium: 1.3
     coverage: 1
@@ -154,7 +154,7 @@ nutrition:
       - name: "bulgur"
         pct: 28
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 27
       - name: "ricotta"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,8 +171,8 @@ nutrition:
     zinc: 49
     riboflavin: 45
     vitB12: 44
+    pantothenicAcid: 35
     calcium: 35
-    pantothenicAcid: 34
     potassium: 34
     vitC: 33
     iron: 32
@@ -193,21 +193,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.575
-    estimatedShare: 0.075
+    load: 10.37
+    estimatedShare: 1
     ratios:
-      oligos: 7.575
+      oligos: 7.598
       fructose: 3.659
-      polyols: 2
+      polyols: 10.37
       lactose: 5.363
     perServing:
-      fructan_g: 1.478
+      fructan_g: 1.483
       gos_g: 0.525
       excessFructose_g: 0.549
       lactose_g: 5.363
-      sorbitol_g: 0
-      mannitol_g: 0.4
-      total_g: 8.315
+      sorbitol_g: 0.215
+      mannitol_g: 2.074
+      total_g: 10.208
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -218,7 +218,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -65,8 +65,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1896
+    energyKcal: 463
+    energyKj: 1939
     protein_g: 23.9
     fat_g: 20.4
     satFat_g: 5.8
@@ -95,20 +95,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 55.1
-    lim: 12.5
+    nrf: 41.7
+    nr: 53.9
+    lim: 12.2
     penalties:
-      satFat: 6.4
-      freeSugar: 5.4
+      satFat: 6.2
+      freeSugar: 5.3
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 43
-      - name: "chia seeds"
-        pct: 20
+        pct: 42
       - name: "ripe mango"
+        pct: 21
+      - name: "chia seeds"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -148,15 +148,15 @@ nutrition:
       oligos: 1.233
       fructose: 31.89
       polyols: 0
-      lactose: 5.216
+      lactose: 8
     perServing:
       fructan_g: 0.185
       gos_g: 0.185
       excessFructose_g: 4.783
-      lactose_g: 5.216
+      lactose_g: 8
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 10.369
+      total_g: 13.153
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

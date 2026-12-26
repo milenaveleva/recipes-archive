@@ -77,7 +77,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 53
-    energyKj: 220
+    energyKj: 222
     protein_g: 4.6
     fat_g: 2.5
     satFat_g: 1.2
@@ -106,47 +106,47 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.2
-    nr: 36.8
-    lim: 21.6
+    nrf: 15.1
+    nr: 36.5
+    lim: 21.4
     penalties:
-      satFat: 11.5
-      freeSugar: 2.2
-      sodium: 8
+      satFat: 11.4
+      freeSugar: 2.1
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 92
+        pct: 91
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 16
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.304
-    estimatedShare: 0
+    load: 2
+    estimatedShare: 1
     ratios:
       oligos: 0.284
       fructose: 0.237
       polyols: 0.001
-      lactose: 1.304
+      lactose: 2
     perServing:
       fructan_g: 0.054
       gos_g: 0.003
       excessFructose_g: 0.036
-      lactose_g: 1.304
+      lactose_g: 2
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.397
+      total_g: 2.093
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

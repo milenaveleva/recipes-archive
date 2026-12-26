@@ -147,6 +147,10 @@
   "betaCarotene_ug": 0,
   "source": "USDA FDC 167748 (nutrient 321)"
  },
+ "167749": {
+  "betaCarotene_ug": 7,
+  "source": "USDA FDC 167749 (nutrient 321)"
+ },
  "167750": {
   "betaCarotene_ug": 25,
   "source": "USDA FDC 167750 (nutrient 321)"
@@ -178,10 +182,6 @@
  "167761": {
   "betaCarotene_ug": 1,
   "source": "USDA FDC 167761 (nutrient 321)"
- },
- "167762": {
-  "betaCarotene_ug": 7,
-  "source": "USDA FDC 167762 (nutrient 321)"
  },
  "167763": {
   "betaCarotene_ug": 18,
@@ -950,8 +950,8 @@
   "source": "CNF 2026 4438 (nutrient 321)"
  },
  "168892": {
-  "betaCarotene_ug": 0,
-  "source": "CNF 2026 4443 (nutrient 321)"
+  "betaCarotene_ug": 21.52,
+  "source": "median of CNF 2026 4443 (nutrient 321); AFCD R3 F009536 (Beta-carotene); BLS 4.0 C114000 (CARTB); Fineli R20 115 (CARTB); Ciqual 2025 9660 (const 51330); Swiss FCDB 430 (Beta-carotene); MEXT 2023 01070 (β-カロテン); Taiwan FDA A0310101 (β-胡蘿蔔素); Frida 6.1 1084 (parameter 303)"
  },
  "168893": {
   "betaCarotene_ug": 4.868,
@@ -1614,8 +1614,8 @@
   "source": "CNF 2026 2601 (nutrient 321)"
  },
  "169410": {
-  "betaCarotene_ug": 39.3,
-  "source": "CNF 2026 2608 (nutrient 321)"
+  "betaCarotene_ug": 6.804,
+  "source": "median of CNF 2026 2608 (nutrient 321); MEXT 2023 05042 (β-カロテン); Livsmedelsverket 3602 (CARTBTOT); CoFID 2021 14-847 (BCAR); Ciqual 2025 15203 (const 51330); Fineli R20 11087 (CARTB); AFCD R3 F009076 (Beta-carotene)"
  },
  "169412": {
   "betaCarotene_ug": 40,
@@ -3017,7 +3017,7 @@
   "source": "USDA FDC 170918 (nutrient 321)"
  },
  "170919": {
-  "missing": "no member record publishes beta-carotene: US-FDC 170919 (no value)"
+  "missing": "no member record publishes beta-carotene: US-FDC 170919 (no value); PT-INSA 1900000044 (no value)"
  },
  "170920": {
   "betaCarotene_ug": 31,
@@ -3294,10 +3294,6 @@
  "171412": {
   "betaCarotene_ug": 0,
   "source": "USDA FDC 171412 (nutrient 321)"
- },
- "171413": {
-  "betaCarotene_ug": 0,
-  "source": "USDA FDC 171413 (nutrient 321)"
  },
  "171421": {
   "betaCarotene_ug": 0,
@@ -4524,7 +4520,7 @@
   "missing": "no member record publishes beta-carotene: US-FDC 174304 (no value)"
  },
  "174523": {
-  "betaCarotene_ug": 114.6,
+  "betaCarotene_ug": 116.5,
   "source": "USDA FDC 174523 (nutrient 321)"
  },
  "174524": {
@@ -4886,7 +4882,8 @@
   "missing": "no member record publishes beta-carotene: US-FDC 790018 (no value)"
  },
  "790085": {
-  "missing": "no member record publishes beta-carotene: US-FDC 790085 (no value)"
+  "betaCarotene_ug": 0,
+  "source": "Taiwan FDA A0320505 (β-胡蘿蔔素)"
  },
  "1104962": {
   "missing": "no member record publishes beta-carotene: US-FDC 1104962 (no value)"
@@ -4944,7 +4941,7 @@
   "borrowed": true
  },
  "2258589": {
-  "missing": "no member record publishes beta-carotene: US-FDC 2258589 (no value)"
+  "missing": "no member record publishes beta-carotene: US-FDC 2258589 (no value); IT-CREA 005620 (no value)"
  },
  "2258590": {
   "betaCarotene_ug": 1682,
@@ -4997,9 +4994,6 @@
  "2346403": {
   "missing": "no member record publishes beta-carotene: US-FDC 2346403 (no value)"
  },
- "2512380": {
-  "missing": "no member record publishes beta-carotene: US-FDC 2512380 (no value)"
- },
  "2515373": {
   "missing": "no member record publishes beta-carotene: US-FDC 2515373 (no value)"
  },
@@ -5048,14 +5042,12 @@
  "2647443": {
   "missing": "no member record publishes beta-carotene: US-FDC 2647443 (no value)"
  },
- "2685568": {
-  "missing": "no member record publishes beta-carotene: US-FDC 2685568 (no value)"
- },
  "2685569": {
   "missing": "no member record publishes beta-carotene: US-FDC 2685569 (no value)"
  },
  "2685572": {
-  "missing": "no member record publishes beta-carotene: US-FDC 2685572 (no value)"
+  "betaCarotene_ug": 1349,
+  "source": "median of AFCD R3 F001301 (Beta-carotene); BLS 4.0 G324100 (CARTB); Frida 6.1 643 (parameter 303); Livsmedelsverket 7192 (CARTBTOT)"
  },
  "2685578": {
   "missing": "no member record publishes beta-carotene: US-FDC 2685578 (no value)"
@@ -5317,7 +5309,7 @@
   "source": "Matvaretabellen 2026 01.345 (Beta-carotene)"
  },
  "9000129": {
-  "betaCarotene_ug": 4664,
+  "betaCarotene_ug": 4659,
   "source": "Swiss FCDB 13404 (Beta-carotene)"
  },
  "9000130": {
@@ -5492,6 +5484,9 @@
   "missing": "custom record: label data carry no beta-carotene"
  },
  "9000185": {
+  "missing": "custom record: label data carry no beta-carotene"
+ },
+ "9000186": {
   "missing": "custom record: label data carry no beta-carotene"
  },
  "81001002": {
@@ -6206,10 +6201,6 @@
   "betaCarotene_ug": 14,
   "source": "MEXT 2023 05041 (β-カロテン)"
  },
- "81005042": {
-  "betaCarotene_ug": 7,
-  "source": "MEXT 2023 05042 (β-カロテン)"
- },
  "81005044": {
   "missing": "no member record publishes beta-carotene: JP-MEXT 05044 (no value)"
  },
@@ -6324,10 +6315,6 @@
   "betaCarotene_ug": 3000,
   "source": "MEXT 2023 06053 (β-カロテン)"
  },
- "81006054": {
-  "betaCarotene_ug": 18,
-  "source": "MEXT 2023 06054 (β-カロテン)"
- },
  "81006056": {
   "betaCarotene_ug": 0,
   "source": "MEXT 2023 06056 (β-カロテン)"
@@ -6339,10 +6326,6 @@
  "81006060": {
   "betaCarotene_ug": 180,
   "source": "MEXT 2023 06060 (β-カロテン)"
- },
- "81006061": {
-  "betaCarotene_ug": 24,
-  "source": "MEXT 2023 06061 (β-カロテン)"
  },
  "81006063": {
   "betaCarotene_ug": 110,
@@ -6482,10 +6465,6 @@
  "81006117": {
   "betaCarotene_ug": 1900,
   "source": "MEXT 2023 06117 (β-カロテン)"
- },
- "81006119": {
-  "betaCarotene_ug": 44,
-  "source": "MEXT 2023 06119 (β-カロテン)"
  },
  "81006120": {
   "betaCarotene_ug": 500,
@@ -6747,10 +6726,6 @@
   "betaCarotene_ug": 800,
   "source": "MEXT 2023 06232 (β-カロテン)"
  },
- "81006233": {
-  "betaCarotene_ug": 92,
-  "source": "MEXT 2023 06233 (β-カロテン)"
- },
  "81006235": {
   "betaCarotene_ug": 14,
   "source": "MEXT 2023 06235 (β-カロテン)"
@@ -6949,6 +6924,10 @@
  "81006341": {
   "betaCarotene_ug": 350,
   "source": "MEXT 2023 06341 (β-カロテン)"
+ },
+ "81006347": {
+  "betaCarotene_ug": 6700,
+  "source": "MEXT 2023 06347 (β-カロテン)"
  },
  "81006353": {
   "missing": "no member record publishes beta-carotene: JP-MEXT 06353 (no value)"
@@ -7534,10 +7513,6 @@
  "81008030": {
   "betaCarotene_ug": 0,
   "source": "MEXT 2023 08030 (β-カロテン)"
- },
- "81008031": {
-  "betaCarotene_ug": 0,
-  "source": "MEXT 2023 08031 (β-カロテン)"
  },
  "81008033": {
   "betaCarotene_ug": 0,
@@ -8692,76 +8667,22 @@
   "betaCarotene_ug": 155000,
   "source": "Ciqual 2025 11086 (const 51330)"
  },
- "82011101": {
-  "betaCarotene_ug": 20,
-  "source": "Ciqual 2025 11101 (const 51330)"
- },
- "82011102": {
-  "betaCarotene_ug": 370,
-  "source": "Ciqual 2025 11102 (const 51330)"
- },
- "82011105": {
-  "betaCarotene_ug": 222.9,
-  "source": "Ciqual 2025 11105 (const 51330)"
- },
- "82011107": {
-  "betaCarotene_ug": 259,
-  "source": "Ciqual 2025 11107 (const 51330)"
- },
- "82011111": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11111 (no value)"
- },
  "82011112": {
   "betaCarotene_ug": 4000,
   "source": "Ciqual 2025 11112 (const 51330)"
  },
- "82011115": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11115 (no value)"
- },
- "82011120": {
-  "betaCarotene_ug": 1710,
-  "source": "Ciqual 2025 11120 (const 51330)"
- },
- "82011121": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11121 (no value)"
- },
- "82011122": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11122 (no value)"
- },
- "82011129": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11129 (no value)"
- },
  "82011132": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 11132 (no value)"
- },
- "82011140": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11140 (no value)"
- },
- "82011158": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11158 (no value)"
  },
  "82011159": {
   "betaCarotene_ug": 12,
   "source": "Ciqual 2025 11159 (const 51330)"
  },
- "82011164": {
-  "betaCarotene_ug": 134,
-  "source": "Ciqual 2025 11164 (const 51330)"
- },
  "82011166": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 11166 (no value)"
  },
- "82011167": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11167 (no value)"
- },
- "82011168": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11168 (no value)"
- },
  "82011169": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 11169 (no value)"
- },
- "82011170": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11170 (no value)"
  },
  "82011171": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 11171 (no value)"
@@ -8772,26 +8693,9 @@
  "82011174": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 11174 (no value)"
  },
- "82011177": {
-  "betaCarotene_ug": 1070,
-  "source": "Ciqual 2025 11177 (const 51330)"
- },
- "82011178": {
-  "betaCarotene_ug": 1720,
-  "source": "Ciqual 2025 11178 (const 51330)"
- },
  "82011179": {
   "betaCarotene_ug": 831,
   "source": "Ciqual 2025 11179 (const 51330)"
- },
- "82011182": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11182 (no value)"
- },
- "82011191": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11191 (no value)"
- },
- "82011192": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11192 (no value)"
  },
  "82011194": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 11194 (no value)"
@@ -8799,23 +8703,11 @@
  "82011196": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 11196 (no value)"
  },
- "82011202": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11202 (no value)"
- },
  "82011205": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 11205 (no value)"
  },
- "82011207": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11207 (no value)"
- },
- "82011208": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11208 (no value)"
- },
  "82011210": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 11210 (no value)"
- },
- "82011212": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11212 (no value)"
  },
  "82011214": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 11214 (no value)"
@@ -8828,26 +8720,11 @@
   "betaCarotene_ug": 8.94,
   "source": "Ciqual 2025 11220 (const 51330)"
  },
- "82011240": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11240 (no value)"
- },
- "82011243": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11243 (no value)"
- },
  "82011244": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 11244 (no value)"
  },
- "82011245": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11245 (no value)"
- },
- "82011246": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11246 (no value)"
- },
  "82011247": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 11247 (no value)"
- },
- "82011302": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 11302 (no value)"
  },
  "82011303": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 11303 (no value)"
@@ -9053,9 +8930,6 @@
   "betaCarotene_ug": 156,
   "source": "Ciqual 2025 15044 (const 51330)"
  },
- "82015052": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 15052 (no value)"
- },
  "82015054": {
   "betaCarotene_ug": 7.91,
   "source": "Ciqual 2025 15054 (const 51330)"
@@ -9212,10 +9086,6 @@
   "betaCarotene_ug": 245,
   "source": "Ciqual 2025 20048 (const 51330)"
  },
- "82020056": {
-  "betaCarotene_ug": 0,
-  "source": "Ciqual 2025 20056 (const 51330)"
- },
  "82020062": {
   "betaCarotene_ug": 122,
   "source": "Ciqual 2025 20062 (const 51330)"
@@ -9231,10 +9101,6 @@
  "82020078": {
   "betaCarotene_ug": 56,
   "source": "Ciqual 2025 20078 (const 51330)"
- },
- "82020079": {
-  "betaCarotene_ug": 10,
-  "source": "Ciqual 2025 20079 (const 51330)"
  },
  "82020081": {
   "betaCarotene_ug": 19,
@@ -9275,9 +9141,6 @@
  "82020170": {
   "betaCarotene_ug": 739.9,
   "source": "median of CNF 2026 2259 (nutrient 321); CNF 2026 6580 (nutrient 321); CoFID 2021 13-531 (BCAR); Matvaretabellen 2026 06.080 (Beta-carotene); Fineli R20 354 (CARTB); BLS 4.0 R161200 (CARTB); MEXT 2023 17034 (β-カロテン); AFCD R3 F009209 (Beta-carotene); Frida 6.1 1246 (parameter 303); USDA FDC 170460 (nutrient 321)"
- },
- "82020228": {
-  "missing": "no member record publishes beta-carotene: FR-CIQUAL 20228 (no value)"
  },
  "82020230": {
   "betaCarotene_ug": 119,
@@ -9532,10 +9395,6 @@
  "82032130": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 32130 (no value)"
  },
- "82032140": {
-  "betaCarotene_ug": 0,
-  "source": "Ciqual 2025 32140 (const 51330)"
- },
  "82039220": {
   "betaCarotene_ug": 41.5,
   "source": "Ciqual 2025 39220 (const 51330)"
@@ -9543,10 +9402,6 @@
  "82051500": {
   "betaCarotene_ug": 2360,
   "source": "Ciqual 2025 51500 (const 51330)"
- },
- "82051502": {
-  "betaCarotene_ug": 83,
-  "source": "Ciqual 2025 51502 (const 51330)"
  },
  "82051510": {
   "missing": "no member record publishes beta-carotene: FR-CIQUAL 51510 (no value)"
@@ -10199,10 +10054,6 @@
   "betaCarotene_ug": 135,
   "source": "CoFID 2021 14-237 (BCAR)"
  },
- "83140252": {
-  "betaCarotene_ug": 60,
-  "source": "CoFID 2021 14-252 (BCAR)"
- },
  "83140259": {
   "betaCarotene_ug": 245,
   "source": "CoFID 2021 14-259 (BCAR)"
@@ -10403,10 +10254,6 @@
  "83140846": {
   "betaCarotene_ug": 15,
   "source": "CoFID 2021 14-846 (BCAR)"
- },
- "83140847": {
-  "betaCarotene_ug": 6,
-  "source": "CoFID 2021 14-847 (BCAR)"
  },
  "83140848": {
   "betaCarotene_ug": 0,
@@ -10735,17 +10582,9 @@
   "betaCarotene_ug": 14,
   "source": "AFCD R3 F000141 (Beta-carotene)"
  },
- "84000144": {
-  "betaCarotene_ug": 40,
-  "source": "AFCD R3 F000144 (Beta-carotene)"
- },
  "84000149": {
   "betaCarotene_ug": 400,
   "source": "AFCD R3 F000149 (Beta-carotene)"
- },
- "84000155": {
-  "betaCarotene_ug": 140,
-  "source": "AFCD R3 F000155 (Beta-carotene)"
  },
  "84000162": {
   "betaCarotene_ug": 56,
@@ -10835,10 +10674,6 @@
   "betaCarotene_ug": 0,
   "source": "AFCD R3 F001152 (Beta-carotene)"
  },
- "84001301": {
-  "betaCarotene_ug": 545,
-  "source": "AFCD R3 F001301 (Beta-carotene)"
- },
  "84001537": {
   "betaCarotene_ug": 0,
   "source": "AFCD R3 F001537 (Beta-carotene)"
@@ -10870,10 +10705,6 @@
  "84001998": {
   "betaCarotene_ug": 1550,
   "source": "AFCD R3 F001998 (Beta-carotene)"
- },
- "84002015": {
-  "betaCarotene_ug": 4,
-  "source": "AFCD R3 F002015 (Beta-carotene)"
  },
  "84002239": {
   "betaCarotene_ug": 115,
@@ -11187,10 +11018,6 @@
   "betaCarotene_ug": 52,
   "source": "AFCD R3 F005702 (Beta-carotene)"
  },
- "84005946": {
-  "betaCarotene_ug": 0,
-  "source": "AFCD R3 F005946 (Beta-carotene)"
- },
  "84005972": {
   "betaCarotene_ug": 35,
   "source": "AFCD R3 F005972 (Beta-carotene)"
@@ -11222,10 +11049,6 @@
  "84006092": {
   "betaCarotene_ug": 0,
   "source": "AFCD R3 F006092 (Beta-carotene)"
- },
- "84006096": {
-  "betaCarotene_ug": 0,
-  "source": "AFCD R3 F006096 (Beta-carotene)"
  },
  "84006099": {
   "betaCarotene_ug": 0,
@@ -11615,6 +11438,10 @@
   "betaCarotene_ug": 24,
   "source": "AFCD R3 F008933 (Beta-carotene)"
  },
+ "84008952": {
+  "betaCarotene_ug": 0,
+  "source": "AFCD R3 F008952 (Beta-carotene)"
+ },
  "84008976": {
   "betaCarotene_ug": 0,
   "source": "AFCD R3 F008976 (Beta-carotene)"
@@ -11647,10 +11474,6 @@
   "betaCarotene_ug": 0,
   "source": "AFCD R3 F009073 (Beta-carotene)"
  },
- "84009076": {
-  "betaCarotene_ug": 7,
-  "source": "AFCD R3 F009076 (Beta-carotene)"
- },
  "84009080": {
   "betaCarotene_ug": 580,
   "source": "AFCD R3 F009080 (Beta-carotene)"
@@ -11670,10 +11493,6 @@
  "84009176": {
   "betaCarotene_ug": 0,
   "source": "AFCD R3 F009176 (Beta-carotene)"
- },
- "84009190": {
-  "betaCarotene_ug": 250,
-  "source": "AFCD R3 F009190 (Beta-carotene)"
  },
  "84009193": {
   "betaCarotene_ug": 204,
@@ -11722,10 +11541,6 @@
  "84009535": {
   "betaCarotene_ug": 5,
   "source": "AFCD R3 F009535 (Beta-carotene)"
- },
- "84009536": {
-  "betaCarotene_ug": 0,
-  "source": "AFCD R3 F009536 (Beta-carotene)"
  },
  "84009566": {
   "betaCarotene_ug": 0,
@@ -12484,10 +12299,6 @@
   "betaCarotene_ug": 30,
   "source": "Frida 6.1 477 (parameter 303)"
  },
- "86000480": {
-  "betaCarotene_ug": 0,
-  "source": "Frida 6.1 480 (parameter 303)"
- },
  "86000483": {
   "betaCarotene_ug": 59,
   "source": "Frida 6.1 483 (parameter 303)"
@@ -12998,10 +12809,6 @@
  "86001838": {
   "betaCarotene_ug": 114,
   "source": "Frida 6.1 1838 (parameter 303)"
- },
- "86001858": {
-  "betaCarotene_ug": 27.26,
-  "source": "Frida 6.1 1858 (parameter 303)"
  },
  "86001860": {
   "betaCarotene_ug": 0,
@@ -14949,10 +14756,6 @@
   "betaCarotene_ug": 40,
   "source": "Taiwan FDA P0100101 (β-胡蘿蔔素)"
  },
- "88714925": {
-  "betaCarotene_ug": 0,
-  "source": "Taiwan FDA A0320505 (β-胡蘿蔔素)"
- },
  "88715421": {
   "betaCarotene_ug": 0,
   "source": "Taiwan FDA E0400201 (β-胡蘿蔔素)"
@@ -15174,7 +14977,7 @@
   "source": "Taiwan FDA P0100801 (β-胡蘿蔔素)"
  },
  "88813271": {
-  "betaCarotene_ug": 60.3,
+  "betaCarotene_ug": 53,
   "source": "Taiwan FDA P1003701 (β-胡蘿蔔素)"
  },
  "88816439": {
@@ -15696,10 +15499,6 @@
   "betaCarotene_ug": 0,
   "source": "Fineli R20 152 (CARTB)"
  },
- "89000153": {
-  "betaCarotene_ug": 0,
-  "source": "Fineli R20 153 (CARTB)"
- },
  "89000154": {
   "betaCarotene_ug": 4.3,
   "source": "Fineli R20 154 (CARTB)"
@@ -15803,10 +15602,6 @@
  "89000344": {
   "betaCarotene_ug": 0,
   "source": "Fineli R20 344 (CARTB)"
- },
- "89000345": {
-  "betaCarotene_ug": 0,
-  "source": "Fineli R20 345 (CARTB)"
  },
  "89000347": {
   "betaCarotene_ug": 118.3,
@@ -16180,10 +15975,6 @@
   "betaCarotene_ug": 118.3,
   "source": "Fineli R20 11072 (CARTB)"
  },
- "89011087": {
-  "betaCarotene_ug": 5,
-  "source": "Fineli R20 11087 (CARTB)"
- },
  "89011090": {
   "betaCarotene_ug": 60,
   "source": "Fineli R20 11090 (CARTB)"
@@ -16307,10 +16098,6 @@
  "89028935": {
   "betaCarotene_ug": 30.24,
   "source": "Fineli R20 28935 (CARTB)"
- },
- "89028936": {
-  "betaCarotene_ug": 5.82,
-  "source": "Fineli R20 28936 (CARTB)"
  },
  "89028937": {
   "betaCarotene_ug": 669.4,
@@ -17063,10 +16850,6 @@
   "betaCarotene_ug": 6,
   "source": "Livsmedelsverket 330 (CARTBTOT)"
  },
- "91000333": {
-  "betaCarotene_ug": 0,
-  "source": "Livsmedelsverket 333 (CARTBTOT)"
- },
  "91000344": {
   "betaCarotene_ug": 2,
   "source": "Livsmedelsverket 344 (CARTBTOT)"
@@ -17671,10 +17454,6 @@
   "betaCarotene_ug": 0,
   "source": "Livsmedelsverket 3418 (CARTBTOT)"
  },
- "91003602": {
-  "betaCarotene_ug": 6,
-  "source": "Livsmedelsverket 3602 (CARTBTOT)"
- },
  "91003759": {
   "betaCarotene_ug": 0,
   "source": "Livsmedelsverket 3759 (CARTBTOT)"
@@ -18266,10 +18045,6 @@
   "betaCarotene_ug": 941,
   "source": "Matvaretabellen 2026 06.058 (Beta-carotene)"
  },
- "92006068": {
-  "betaCarotene_ug": 29,
-  "source": "Matvaretabellen 2026 06.068 (Beta-carotene)"
- },
  "92006072": {
   "betaCarotene_ug": 2948,
   "source": "Matvaretabellen 2026 06.072 (Beta-carotene)"
@@ -18486,10 +18261,6 @@
   "betaCarotene_ug": 338,
   "source": "Matvaretabellen 2026 06.741 (Beta-carotene)"
  },
- "92006752": {
-  "betaCarotene_ug": 613,
-  "source": "Matvaretabellen 2026 06.752 (Beta-carotene)"
- },
  "92006791": {
   "betaCarotene_ug": 25,
   "source": "Matvaretabellen 2026 06.791 (Beta-carotene)"
@@ -18571,7 +18342,7 @@
   "source": "Matvaretabellen 2026 08.112 (Beta-carotene)"
  },
  "92008124": {
-  "betaCarotene_ug": 116.8,
+  "betaCarotene_ug": 149,
   "source": "Matvaretabellen 2026 08.124 (Beta-carotene)"
  },
  "92008125": {
@@ -19246,10 +19017,6 @@
   "betaCarotene_ug": 116,
   "source": "BLS 4.0 G891102 (CARTB)"
  },
- "94018342": {
-  "betaCarotene_ug": 8,
-  "source": "BLS 4.0 X3A1000 (CARTB)"
- },
  "94019175": {
   "betaCarotene_ug": 330,
   "source": "BLS 4.0 Q656000 (CARTB)"
@@ -19263,10 +19030,6 @@
  "94026085": {
   "betaCarotene_ug": 116.6,
   "source": "BLS 4.0 H740902 (CARTB)"
- },
- "94028485": {
-  "betaCarotene_ug": 51,
-  "source": "BLS 4.0 X740612 (CARTB)"
  },
  "94034164": {
   "betaCarotene_ug": 0,
@@ -19292,10 +19055,6 @@
   "betaCarotene_ug": 495.6,
   "source": "BLS 4.0 G581802 (CARTB)"
  },
- "94041453": {
-  "betaCarotene_ug": 78,
-  "source": "BLS 4.0 X3A7050 (CARTB)"
- },
  "94041507": {
   "betaCarotene_ug": 5,
   "source": "BLS 4.0 E605000 (CARTB)"
@@ -19308,12 +19067,8 @@
   "betaCarotene_ug": 8,
   "source": "BLS 4.0 F605600 (CARTB)"
  },
- "94045065": {
-  "betaCarotene_ug": 8.9,
-  "source": "BLS 4.0 X431143 (CARTB)"
- },
  "94046154": {
-  "betaCarotene_ug": 10,
+  "betaCarotene_ug": 7.957,
   "source": "BLS 4.0 K701200 (CARTB)"
  },
  "94047257": {
@@ -19357,10 +19112,6 @@
   "betaCarotene_ug": 4407,
   "source": "BLS 4.0 G561500 (CARTB)"
  },
- "94068091": {
-  "betaCarotene_ug": 35,
-  "source": "BLS 4.0 X740162 (CARTB)"
- },
  "94070055": {
   "betaCarotene_ug": 39,
   "source": "BLS 4.0 F301400 (CARTB)"
@@ -19380,10 +19131,6 @@
  "94075665": {
   "betaCarotene_ug": 4790,
   "source": "BLS 4.0 G250200 (CARTB)"
- },
- "94075818": {
-  "betaCarotene_ug": 136,
-  "source": "BLS 4.0 X344060 (CARTB)"
  },
  "94078037": {
   "betaCarotene_ug": 0,
@@ -19431,10 +19178,6 @@
   "betaCarotene_ug": 0,
   "source": "median of USDA FDC 171427 (nutrient 321); Swiss FCDB 14108 (Beta-carotene); CNF 2026 443 (nutrient 321); Ciqual 2025 17210 (const 51330)"
  },
- "94118208": {
-  "betaCarotene_ug": 73,
-  "source": "BLS 4.0 Y715142 (CARTB)"
- },
  "94119124": {
   "betaCarotene_ug": 0,
   "source": "BLS 4.0 Q570000 (CARTB)"
@@ -19446,10 +19189,6 @@
  "94125651": {
   "betaCarotene_ug": 54,
   "source": "BLS 4.0 H720902 (CARTB)"
- },
- "94125777": {
-  "betaCarotene_ug": 201,
-  "source": "BLS 4.0 X744133 (CARTB)"
  },
  "94128345": {
   "betaCarotene_ug": 778,
@@ -19575,10 +19314,6 @@
   "betaCarotene_ug": 0,
   "source": "BLS 4.0 S111000 (CARTB)"
  },
- "94192529": {
-  "betaCarotene_ug": 1,
-  "source": "BLS 4.0 Y022322 (CARTB)"
- },
  "94192723": {
   "betaCarotene_ug": 375,
   "source": "BLS 4.0 G332902 (CARTB)"
@@ -19586,10 +19321,6 @@
  "94193259": {
   "betaCarotene_ug": 0,
   "source": "BLS 4.0 N630700 (CARTB)"
- },
- "94194847": {
-  "betaCarotene_ug": 97,
-  "source": "BLS 4.0 X341060 (CARTB)"
  },
  "94196707": {
   "betaCarotene_ug": 0,
@@ -19686,10 +19417,6 @@
  "94229148": {
   "betaCarotene_ug": 6,
   "source": "BLS 4.0 G331902 (CARTB)"
- },
- "94229457": {
-  "betaCarotene_ug": 3,
-  "source": "BLS 4.0 X497143 (CARTB)"
  },
  "94233731": {
   "betaCarotene_ug": 170,
@@ -19795,10 +19522,6 @@
   "betaCarotene_ug": 12,
   "source": "BLS 4.0 H430610 (CARTB)"
  },
- "94270931": {
-  "betaCarotene_ug": 72,
-  "source": "BLS 4.0 Y741353 (CARTB)"
- },
  "94272677": {
   "betaCarotene_ug": 324,
   "source": "BLS 4.0 F303400 (CARTB)"
@@ -19827,21 +19550,9 @@
   "betaCarotene_ug": 0,
   "source": "BLS 4.0 N4A1000 (CARTB)"
  },
- "94286982": {
-  "betaCarotene_ug": 50,
-  "source": "BLS 4.0 X742233 (CARTB)"
- },
  "94288078": {
   "betaCarotene_ug": 940,
   "source": "BLS 4.0 G312200 (CARTB)"
- },
- "94292196": {
-  "betaCarotene_ug": 12,
-  "source": "BLS 4.0 X379343 (CARTB)"
- },
- "94294990": {
-  "betaCarotene_ug": 3,
-  "source": "BLS 4.0 Y856243 (CARTB)"
  },
  "94295455": {
   "betaCarotene_ug": 5775,
@@ -19878,10 +19589,6 @@
  "94305387": {
   "betaCarotene_ug": 130,
   "source": "BLS 4.0 H930000 (CARTB)"
- },
- "94310583": {
-  "betaCarotene_ug": 65,
-  "source": "BLS 4.0 Y744123 (CARTB)"
  },
  "94311590": {
   "betaCarotene_ug": 0.7,
@@ -20023,10 +19730,6 @@
   "betaCarotene_ug": 45,
   "source": "BLS 4.0 K701400 (CARTB)"
  },
- "94391711": {
-  "betaCarotene_ug": 11,
-  "source": "BLS 4.0 Y856253 (CARTB)"
- },
  "94398114": {
   "betaCarotene_ug": 24,
   "source": "BLS 4.0 H882100 (CARTB)"
@@ -20058,14 +19761,6 @@
   "betaCarotene_ug": 12,
   "source": "BLS 4.0 H120400 (CARTB)"
  },
- "94414937": {
-  "betaCarotene_ug": 18,
-  "source": "BLS 4.0 Y869143 (CARTB)"
- },
- "94415706": {
-  "betaCarotene_ug": 22,
-  "source": "BLS 4.0 X4A2000 (CARTB)"
- },
  "94416866": {
   "betaCarotene_ug": 1001,
   "source": "BLS 4.0 G880602 (CARTB)"
@@ -20077,10 +19772,6 @@
  "94418941": {
   "betaCarotene_ug": 7,
   "source": "BLS 4.0 P3A2000 (CARTB)"
- },
- "94419034": {
-  "betaCarotene_ug": 75,
-  "source": "BLS 4.0 Y741952 (CARTB)"
  },
  "94419884": {
   "betaCarotene_ug": 5,
@@ -20108,10 +19799,6 @@
  "94427428": {
   "betaCarotene_ug": 5.5,
   "source": "BLS 4.0 C217000 (CARTB)"
- },
- "94429084": {
-  "betaCarotene_ug": 261,
-  "source": "BLS 4.0 X1A5000 (CARTB)"
  },
  "94430625": {
   "betaCarotene_ug": 251,
@@ -20251,10 +19938,6 @@
   "betaCarotene_ug": 0.7,
   "source": "BLS 4.0 E632300 (CARTB)"
  },
- "94495419": {
-  "betaCarotene_ug": 6,
-  "source": "BLS 4.0 X339243 (CARTB)"
- },
  "94499800": {
   "betaCarotene_ug": 84.57,
   "source": "BLS 4.0 H620100 (CARTB)"
@@ -20321,10 +20004,6 @@
  "94529720": {
   "betaCarotene_ug": 0,
   "source": "BLS 4.0 Q350000 (CARTB)"
- },
- "94533788": {
-  "betaCarotene_ug": 7,
-  "source": "BLS 4.0 X498163 (CARTB)"
  },
  "94538426": {
   "betaCarotene_ug": 7.187,
@@ -20416,10 +20095,6 @@
   "betaCarotene_ug": 0,
   "source": "BLS 4.0 C457000 (CARTB)"
  },
- "94579639": {
-  "betaCarotene_ug": 22,
-  "source": "BLS 4.0 X740733 (CARTB)"
- },
  "94582357": {
   "betaCarotene_ug": 0,
   "source": "BLS 4.0 P151120 (CARTB)"
@@ -20427,17 +20102,9 @@
  "94583638": {
   "missing": "no member record publishes beta-carotene: DE-BLS C213200 (no value)"
  },
- "94584157": {
-  "betaCarotene_ug": 8,
-  "source": "BLS 4.0 Y856453 (CARTB)"
- },
  "94584277": {
   "betaCarotene_ug": 120,
   "source": "BLS 4.0 H210100 (CARTB)"
- },
- "94592910": {
-  "betaCarotene_ug": 608,
-  "source": "BLS 4.0 X740433 (CARTB)"
  },
  "94594651": {
   "betaCarotene_ug": 0,
@@ -20634,10 +20301,6 @@
   "betaCarotene_ug": 44,
   "source": "BLS 4.0 G898200 (CARTB)"
  },
- "94686189": {
-  "betaCarotene_ug": 187,
-  "source": "BLS 4.0 X740933 (CARTB)"
- },
  "94686916": {
   "missing": "no member record publishes beta-carotene: DE-BLS C223300 (no value)"
  },
@@ -20679,10 +20342,6 @@
   "betaCarotene_ug": 0,
   "source": "BLS 4.0 H030400 (CARTB)"
  },
- "94708881": {
-  "betaCarotene_ug": 3882,
-  "source": "BLS 4.0 G560400 (CARTB)"
- },
  "94710221": {
   "missing": "no member record publishes beta-carotene: DE-BLS C530100 (no value); US-FDC 2779249 (no value)"
  },
@@ -20710,10 +20369,6 @@
   "betaCarotene_ug": 0,
   "source": "BLS 4.0 C219300 (CARTB)"
  },
- "94720981": {
-  "betaCarotene_ug": 50,
-  "source": "BLS 4.0 X346250 (CARTB)"
- },
  "94730030": {
   "betaCarotene_ug": 73,
   "source": "BLS 4.0 F640902 (CARTB)"
@@ -20733,10 +20388,6 @@
  "94741502": {
   "betaCarotene_ug": 8.69,
   "source": "BLS 4.0 R124000 (CARTB)"
- },
- "94743468": {
-  "betaCarotene_ug": 93,
-  "source": "BLS 4.0 X744163 (CARTB)"
  },
  "94743579": {
   "betaCarotene_ug": 0,
@@ -20802,10 +20453,6 @@
   "betaCarotene_ug": 36,
   "source": "BLS 4.0 G343902 (CARTB)"
  },
- "94775166": {
-  "betaCarotene_ug": 50,
-  "source": "BLS 4.0 X742123 (CARTB)"
- },
  "94775277": {
   "betaCarotene_ug": 22.57,
   "source": "BLS 4.0 F130400 (CARTB)"
@@ -20828,10 +20475,6 @@
  "94782659": {
   "betaCarotene_ug": 0,
   "source": "BLS 4.0 D771900 (CARTB)"
- },
- "94783263": {
-  "betaCarotene_ug": 120,
-  "source": "BLS 4.0 X3A7070 (CARTB)"
  },
  "94793608": {
   "missing": "no member record publishes beta-carotene: DE-BLS P2B1200 (no value)"
@@ -20953,10 +20596,6 @@
  "94853683": {
   "betaCarotene_ug": 3.002,
   "source": "BLS 4.0 M130100 (CARTB)"
- },
- "94857075": {
-  "betaCarotene_ug": 41,
-  "source": "BLS 4.0 X741033 (CARTB)"
  },
  "94860438": {
   "betaCarotene_ug": 0,
@@ -21110,10 +20749,6 @@
   "betaCarotene_ug": 22,
   "source": "BLS 4.0 H130100 (CARTB)"
  },
- "94970454": {
-  "betaCarotene_ug": 79,
-  "source": "BLS 4.0 X3A7060 (CARTB)"
- },
  "94974885": {
   "betaCarotene_ug": 585,
   "source": "BLS 4.0 G993200 (CARTB)"
@@ -21163,7 +20798,7 @@
   "source": "BLS 4.0 G490200 (CARTB)"
  },
  "94993741": {
-  "betaCarotene_ug": 11,
+  "betaCarotene_ug": 7.452,
   "source": "BLS 4.0 K701902 (CARTB)"
  },
  "94994274": {
@@ -21179,10 +20814,6 @@
  "94997861": {
   "betaCarotene_ug": 50,
   "source": "BLS 4.0 R963000 (CARTB)"
- },
- "94999175": {
-  "betaCarotene_ug": 40,
-  "source": "BLS 4.0 X498113 (CARTB)"
  },
  "95021788": {
   "missing": "no member record publishes beta-carotene: PT-INSA 1215 (no value)"
@@ -21443,10 +21074,6 @@
  "95577729": {
   "missing": "no member record publishes beta-carotene: PT-INSA 2120000001 (no value)"
  },
- "95579158": {
-  "betaCarotene_ug": 39.97,
-  "source": "Ciqual 2025 15203 (const 51330)"
- },
  "95582829": {
   "betaCarotene_ug": 30.26,
   "source": "CNF 2026 3282 (nutrient 321)"
@@ -21534,9 +21161,6 @@
  },
  "95710548": {
   "missing": "no member record publishes beta-carotene: PT-INSA 1920000010 (no value)"
- },
- "95723239": {
-  "missing": "no member record publishes beta-carotene: PT-INSA 1900000044 (no value)"
  },
  "95729662": {
   "missing": "no member record publishes beta-carotene: PT-INSA 1187 (no value)"
@@ -21768,15 +21392,6 @@
  "96005465": {
   "betaCarotene_ug": 1268,
   "source": "Ciqual 2025 20090 (const 51330)"
- },
- "96005620": {
-  "missing": "no member record publishes beta-carotene: IT-CREA 005620 (no value)"
- },
- "96005630": {
-  "missing": "no member record publishes beta-carotene: IT-CREA 005630 (no value)"
- },
- "96005640": {
-  "missing": "no member record publishes beta-carotene: IT-CREA 005640 (no value)"
  },
  "96006020": {
   "missing": "no member record publishes beta-carotene: IT-CREA 006020 (no value)"

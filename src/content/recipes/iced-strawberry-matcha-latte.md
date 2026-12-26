@@ -21,7 +21,7 @@ ingredients:
     unit: medium
     item: strawberries
     grams: 48
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp honey
@@ -74,13 +74,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 114
-    energyKj: 476
+    energyKj: 479
     protein_g: 2.7
     fat_g: 2.3
     satFat_g: 0.3
-    carbs_g: 21.8
-    fiber_g: 2.1
-    sugar_g: 11.6
+    carbs_g: 21.9
+    fiber_g: 2.2
+    sugar_g: 11.9
     sodium_mg: 68
     availableCarb_g: 19.7
   glycemic:
@@ -103,55 +103,55 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.9
-    nr: 73.5
-    lim: 8.6
+    nrf: 72.9
+    nr: 81.3
+    lim: 8.5
     penalties:
       satFat: 1.4
-      freeSugar: 4.6
+      freeSugar: 4.5
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 72
+        pct: 71
       - name: "strawberries"
-        pct: 14
+        pct: 13
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 74
-    vitC: 33
+    vitC: 43
     manganese: 19
     copper: 13
     folate: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 28.1
+    minimallyProcessedPct: 28.5
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.513
+    load: 1.393
     estimatedShare: 0
     ratios:
       oligos: 0.503
-      fructose: 2.513
+      fructose: 1.393
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.08
       gos_g: 0.063
-      excessFructose_g: 0.377
+      excessFructose_g: 0.209
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.519
+      total_g: 0.351
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -33,8 +33,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 962
+    energyKcal: 228
+    energyKj: 956
     protein_g: 9.3
     fat_g: 7.6
     satFat_g: 3.7
@@ -63,11 +63,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.7
-    nr: 34.4
-    lim: 13.6
+    nrf: 20.9
+    nr: 34.6
+    lim: 13.7
     penalties:
-      satFat: 8.1
+      satFat: 8.2
       freeSugar: 1.1
       sodium: 4.4
     coverage: 1
@@ -87,8 +87,8 @@ nutrition:
     phosphorus: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 45.9
-    ultraProcessedPct: 54.1
+    minimallyProcessedPct: 46.2
+    ultraProcessedPct: 53.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

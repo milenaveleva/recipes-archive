@@ -43,8 +43,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 685
+    energyKcal: 170
+    energyKj: 713
     protein_g: 3.5
     fat_g: 3.1
     satFat_g: 0.7
@@ -67,20 +67,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 7
     band: moderate
-    nrf: 63.7
-    nr: 68.2
-    lim: 4.4
+    nrf: 61.2
+    nr: 65.5
+    lim: 4.2
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "spaghetti squash"
@@ -131,7 +131,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

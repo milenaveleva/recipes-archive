@@ -120,7 +120,7 @@ ingredients:
     quantity: 6.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 91.3
+    grams: 87.8
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
@@ -141,15 +141,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2657
-    protein_g: 23.3
-    fat_g: 41
-    satFat_g: 6.9
+    energyKcal: 623
+    energyKj: 2606
+    protein_g: 22.5
+    fat_g: 40.1
+    satFat_g: 6.8
     carbs_g: 45.5
     fiber_g: 5.3
     sugar_g: 10.3
-    sodium_mg: 1161
+    sodium_mg: 1162
     availableCarb_g: 40.2
   glycemic:
     gi: 54
@@ -159,8 +159,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -172,48 +172,48 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.7
-    nr: 49.3
-    lim: 13.7
+    nrf: 37.4
+    nr: 51.3
+    lim: 13.8
     penalties:
       satFat: 5.5
       freeSugar: 0.2
-      sodium: 8
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 31
       - name: "catfish fillet"
-        pct: 19
+        pct: 18
       - name: "cornmeal"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 98
-    vitA: 73
-    vitE: 57
+    vitA: 77
+    vitE: 55
     niacin: 53
-    vitC: 47
+    vitC: 50
+    vitK: 37
     vitB6: 37
-    vitK: 36
+    pantothenicAcid: 32
+    phosphorus: 30
     riboflavin: 29
-    pantothenicAcid: 29
-    phosphorus: 29
-    copper: 28
+    copper: 29
+    manganese: 29
+    potassium: 27
     selenium: 26
-    manganese: 26
-    potassium: 25
-    thiamin: 24
-    magnesium: 23
-    folate: 16
+    thiamin: 25
+    magnesium: 24
+    folate: 19
     choline: 16
     zinc: 14
     iron: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 97.2
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 97
+    ultraProcessedPct: 3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -223,21 +223,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.072
+    load: 10.067
     estimatedShare: 0.352
     ratios:
-      oligos: 10.072
+      oligos: 10.067
       fructose: 2.611
       polyols: 8.047
-      lactose: 0.652
+      lactose: 1
     perServing:
-      fructan_g: 1.913
+      fructan_g: 1.912
       gos_g: 0.102
       excessFructose_g: 0.392
-      lactose_g: 0.652
+      lactose_g: 1
       sorbitol_g: 0
       mannitol_g: 1.609
-      total_g: 4.668
+      total_g: 5.015
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -245,7 +245,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

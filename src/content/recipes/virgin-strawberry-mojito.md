@@ -18,7 +18,7 @@ ingredients:
     quantity: 5
     item: fresh strawberries
     grams: 60
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp honey
@@ -66,15 +66,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 94
-    energyKj: 393
+    energyKcal: 103
+    energyKj: 430
     protein_g: 0.7
-    fat_g: 0.3
+    fat_g: 0.2
     satFat_g: 0
-    carbs_g: 25.6
-    fiber_g: 2.2
-    sugar_g: 20.9
-    sodium_mg: 8
+    carbs_g: 25.7
+    fiber_g: 2.3
+    sugar_g: 21.3
+    sodium_mg: 7
     availableCarb_g: 23.4
   glycemic:
     gi: 56
@@ -94,27 +94,27 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 43.3
-    nr: 80.8
-    lim: 37.5
+    nrf: 51.2
+    nr: 85.4
+    lim: 34.2
     penalties:
-      satFat: 0.1
-      freeSugar: 37
-      sodium: 0.4
+      satFat: 0
+      freeSugar: 33.9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 69
+        pct: 68
       - name: "fresh strawberries"
-        pct: 20
+        pct: 18
       - name: "lime"
-        pct: 11
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 50
+    vitC: 62
     manganese: 12
     copper: 10
   processing:
@@ -127,28 +127,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.135
+    load: 7.735
     estimatedShare: 0
     ratios:
       oligos: 0.088
-      fructose: 9.135
+      fructose: 7.735
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.018
       gos_g: 0
-      excessFructose_g: 1.37
+      excessFructose_g: 1.16
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.388
+      total_g: 1.178
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

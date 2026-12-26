@@ -117,7 +117,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 40 g pitted Kalamata olives, halved
@@ -150,23 +150,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1567
-    protein_g: 15.1
+    energyKcal: 362
+    energyKj: 1516
+    protein_g: 15
     fat_g: 22
     satFat_g: 3.6
-    carbs_g: 31.1
-    fiber_g: 7.5
-    sugar_g: 4.9
-    sodium_mg: 846
-    availableCarb_g: 23.6
+    carbs_g: 29.6
+    fiber_g: 7.2
+    sugar_g: 5
+    sodium_mg: 845
+    availableCarb_g: 22.4
   glycemic:
-    gi: 65
-    gl: 15
+    gi: 64
+    gl: 14
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 3
@@ -181,48 +181,48 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.5
-    nr: 68.1
-    lim: 14.6
+    nrf: 56.6
+    nr: 71.7
+    lim: 15.1
     penalties:
-      satFat: 4.8
+      satFat: 4.9
       freeSugar: 0
-      sodium: 9.8
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
       - name: "small waxy potatoes"
-        pct: 23
+        pct: 21
       - name: "smoked trout"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 199
-    vitC: 64
+    vitC: 66
     vitB12: 46
     vitB6: 43
     niacin: 42
-    vitE: 34
+    vitE: 36
     manganese: 33
+    vitA: 29
     copper: 29
     pantothenicAcid: 28
     selenium: 28
-    vitA: 27
     riboflavin: 27
     folate: 27
     potassium: 23
     thiamin: 21
-    iron: 20
     magnesium: 20
+    iron: 19
     phosphorus: 19
     choline: 16
     zinc: 12
-    calcium: 11
     vitD: 10
+    calcium: 10
   processing:
-    minimallyProcessedPct: 76.5
+    minimallyProcessedPct: 75.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -234,7 +234,7 @@ nutrition:
     load: 1.365
     estimatedShare: 0.37
     ratios:
-      oligos: 0.223
+      oligos: 0.225
       fructose: 0.807
       polyols: 0.558
       lactose: 0
@@ -250,12 +250,9 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

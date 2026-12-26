@@ -61,7 +61,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 130 g oyster mushrooms
@@ -121,23 +121,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 879
+    energyKcal: 213
+    energyKj: 892
     protein_g: 10.2
     fat_g: 10.5
-    satFat_g: 1.5
+    satFat_g: 1.6
     carbs_g: 23.2
     fiber_g: 5.7
     sugar_g: 4.7
-    sodium_mg: 409
-    availableCarb_g: 14.6
+    sodium_mg: 415
+    availableCarb_g: 15.3
   glycemic:
-    gi: 37
-    gl: 6
+    gi: 38
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 17
+    measuredGiPct: 18
   nutriScore:
     grade: A
     points: -1
@@ -151,11 +151,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54
+    nrf: 53.8
     nr: 66.1
-    lim: 12.1
+    lim: 12.3
     penalties:
-      satFat: 3.6
+      satFat: 3.8
       freeSugar: 0
       sodium: 8.5
     coverage: 1
@@ -163,32 +163,32 @@ nutrition:
       - name: "olive oil"
         pct: 28
       - name: "firm tofu"
-        pct: 22
+        pct: 23
       - name: "celeriac"
-        pct: 20
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 73
-    vitK: 48
+    copper: 76
+    vitK: 47
+    pantothenicAcid: 45
     niacin: 34
-    pantothenicAcid: 34
-    manganese: 33
+    manganese: 34
     riboflavin: 25
     calcium: 22
+    phosphorus: 21
     vitB6: 20
-    phosphorus: 20
-    selenium: 19
-    zinc: 16
+    selenium: 20
+    potassium: 17
+    zinc: 17
+    magnesium: 16
     thiamin: 15
-    magnesium: 15
-    potassium: 15
     vitA: 13
+    folate: 13
     iron: 13
-    folate: 12
-    vitE: 10
+    vitC: 10
   processing:
-    minimallyProcessedPct: 72.6
+    minimallyProcessedPct: 71.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -197,31 +197,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.467
-    estimatedShare: 0.155
+    load: 14.996
+    estimatedShare: 0.247
     ratios:
-      oligos: 0.838
-      fructose: 2.467
-      polyols: 14.467
+      oligos: 0.84
+      fructose: 3.133
+      polyols: 14.996
       lactose: 0
     perServing:
-      fructan_g: 0.114
+      fructan_g: 0.115
       gos_g: 0.08
-      excessFructose_g: 0.37
+      excessFructose_g: 0.47
       lactose_g: 0
-      sorbitol_g: 0.257
-      mannitol_g: 2.893
-      total_g: 3.715
+      sorbitol_g: 0.175
+      mannitol_g: 2.999
+      total_g: 3.838
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

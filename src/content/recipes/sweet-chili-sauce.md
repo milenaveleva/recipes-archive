@@ -64,8 +64,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 49
-    energyKj: 204
+    energyKcal: 50
+    energyKj: 210
     protein_g: 0
     fat_g: 0
     satFat_g: 0
@@ -94,22 +94,22 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -49.1
+    nrf: -47.6
     nr: 3
-    lim: 52.1
+    lim: 50.6
     penalties:
       satFat: 0
-      freeSugar: 50.9
+      freeSugar: 49.4
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 98
+        pct: 99
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 99.3
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 99.4
+    ultraProcessedPct: 0.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -138,7 +138,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

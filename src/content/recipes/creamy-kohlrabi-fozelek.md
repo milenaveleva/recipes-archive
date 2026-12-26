@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 838
-    protein_g: 7.8
+    energyKcal: 188
+    energyKj: 788
+    protein_g: 7.3
     fat_g: 8
     satFat_g: 1.1
-    carbs_g: 27.1
-    fiber_g: 7.2
-    sugar_g: 10.6
+    carbs_g: 25.3
+    fiber_g: 6.9
+    sugar_g: 9.7
     sodium_mg: 433
-    availableCarb_g: 19.5
+    availableCarb_g: 18.2
   glycemic:
     gi: 41
     gl: 7
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 117.8
-    nr: 130.3
-    lim: 12.5
+    nrf: 122.6
+    nr: 135.9
+    lim: 13.3
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0.3
-      sodium: 9.4
+      sodium: 10
     coverage: 1
     energySources:
-      - name: "kohlrabi"
-        pct: 30
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 32
+      - name: "kohlrabi"
+        pct: 28
       - name: "whole-wheat flour"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -169,13 +169,13 @@ nutrition:
     niacin: 19
     thiamin: 15
     magnesium: 15
-    vitE: 14
+    vitE: 12
     folate: 12
     phosphorus: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 88.7
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 88.4
+    ultraProcessedPct: 11.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -186,29 +186,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.247
+    load: 8.253
     estimatedShare: 0.108
     ratios:
-      oligos: 8.247
+      oligos: 8.253
       fructose: 0.02
-      polyols: 1.5
+      polyols: 2.593
       lactose: 0.068
     perServing:
-      fructan_g: 1.506
+      fructan_g: 1.507
       gos_g: 0.203
       excessFructose_g: 0.003
       lactose_g: 0.068
-      sorbitol_g: 0.3
-      mannitol_g: 0.1
-      total_g: 2.18
+      sorbitol_g: 0.354
+      mannitol_g: 0.519
+      total_g: 2.653
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -137,12 +137,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 512
-    energyKj: 2143
+    energyKcal: 509
+    energyKj: 2128
     protein_g: 13
     fat_g: 29.5
     satFat_g: 3.6
-    carbs_g: 50.6
+    carbs_g: 51.3
     fiber_g: 6.9
     sugar_g: 5.3
     sodium_mg: 877
@@ -168,25 +168,25 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.3
-    nr: 34.4
+    nrf: 23
+    nr: 34.3
     lim: 11.2
     penalties:
       satFat: 3.5
       freeSugar: 0.2
-      sodium: 7.4
+      sodium: 7.5
     coverage: 1
     energySources:
-      - name: "whole-wheat baguette"
-        pct: 29
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
+      - name: "whole-wheat baguette"
+        pct: 28
       - name: "plant-based cooking cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 59
+    vitE: 57
     copper: 50
     manganese: 49
     selenium: 47
@@ -203,8 +203,8 @@ nutrition:
     potassium: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 53.9
-    ultraProcessedPct: 16.9
+    minimallyProcessedPct: 54.4
+    ultraProcessedPct: 17.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

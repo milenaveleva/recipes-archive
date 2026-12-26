@@ -51,8 +51,8 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 87
-    energyKj: 364
+    energyKcal: 89
+    energyKj: 371
     protein_g: 0.8
     fat_g: 2.4
     satFat_g: 0.3
@@ -82,20 +82,20 @@ nutrition:
     score: 3
     band: low
     nrf: 2.5
-    nr: 28
-    lim: 25.5
+    nr: 27.5
+    lim: 25
     penalties:
-      satFat: 1.9
-      freeSugar: 23.6
+      satFat: 1.8
+      freeSugar: 23.1
       sodium: 0
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 44
+        pct: 47
       - name: "extra virgin olive oil"
         pct: 23
       - name: "mixed berries"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

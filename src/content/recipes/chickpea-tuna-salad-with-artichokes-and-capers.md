@@ -144,19 +144,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 670
-    protein_g: 9.2
+    energyKcal: 153
+    energyKj: 642
+    protein_g: 9.1
     fat_g: 4
     satFat_g: 0.7
-    carbs_g: 23.3
+    carbs_g: 22.7
     fiber_g: 5.1
-    sugar_g: 4.6
+    sugar_g: 4.5
     sodium_mg: 293
-    availableCarb_g: 18.2
+    availableCarb_g: 17.5
   glycemic:
     gi: 37
-    gl: 6
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -175,19 +175,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.6
-    nr: 47.8
-    lim: 10.2
+    nrf: 39.1
+    nr: 49.7
+    lim: 10.7
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0.2
-      sodium: 8
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 68
+        pct: 66
       - name: "marinated artichoke hearts"
-        pct: 10
+        pct: 11
       - name: "Greek yogurt"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -200,7 +200,7 @@ nutrition:
     niacin: 14
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 85.8
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -209,21 +209,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.626
-    estimatedShare: 0.514
+    load: 17.576
+    estimatedShare: 0.513
     ratios:
-      oligos: 17.626
+      oligos: 17.576
       fructose: 0.063
       polyols: 0.417
-      lactose: 0.391
+      lactose: 0.6
     perServing:
-      fructan_g: 2.91
+      fructan_g: 2.9
       gos_g: 0.772
       excessFructose_g: 0.009
-      lactose_g: 0.391
-      sorbitol_g: 0.001
+      lactose_g: 0.6
+      sorbitol_g: 0
       mannitol_g: 0.083
-      total_g: 4.166
+      total_g: 4.364
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -233,6 +233,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

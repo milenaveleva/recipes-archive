@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 661
+    energyKcal: 167
+    energyKj: 698
     protein_g: 2.7
     fat_g: 10.4
     satFat_g: 2.6
@@ -86,35 +86,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -3.9
-    nr: 19.8
-    lim: 23.8
+    nrf: -3.7
+    nr: 18.8
+    lim: 22.5
     penalties:
-      satFat: 8.2
-      freeSugar: 15.5
+      satFat: 7.7
+      freeSugar: 14.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
         pct: 39
       - name: "semisweet chocolate"
-        pct: 27
+        pct: 28
       - name: "powdered sugar"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     niacin: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 72.9
-    ultraProcessedPct: 27.1
+    minimallyProcessedPct: 71.5
+    ultraProcessedPct: 28.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

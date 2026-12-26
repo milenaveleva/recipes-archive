@@ -132,9 +132,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1475
-    protein_g: 8.2
+    energyKcal: 358
+    energyKj: 1498
+    protein_g: 8.1
     fat_g: 9.4
     satFat_g: 1.5
     carbs_g: 64.5
@@ -156,28 +156,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 6
     band: moderate
-    nrf: 33.3
-    nr: 40.3
-    lim: 7.1
+    nrf: 32.3
+    nr: 39.2
+    lim: 7
     penalties:
       satFat: 2.1
       freeSugar: 1.6
-      sodium: 3.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "whole-grain polenta"
-        pct: 61
+        pct: 60
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 15
       - name: "canned tomatoes"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -187,9 +187,9 @@ nutrition:
     thiamin: 25
     vitB6: 23
     magnesium: 23
-    vitE: 20
     iron: 20
     selenium: 20
+    vitE: 19
     phosphorus: 17
     riboflavin: 16
     zinc: 15
@@ -199,7 +199,7 @@ nutrition:
     potassium: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 83.8
+    minimallyProcessedPct: 82.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

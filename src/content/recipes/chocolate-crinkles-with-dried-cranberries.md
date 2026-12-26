@@ -84,26 +84,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 97
-    energyKj: 406
+    energyKcal: 94
+    energyKj: 394
     protein_g: 1.8
     fat_g: 5.4
     satFat_g: 2.3
-    carbs_g: 10.6
-    fiber_g: 1.4
-    sugar_g: 5.3
+    carbs_g: 10.5
+    fiber_g: 1.9
+    sugar_g: 4.7
     sodium_mg: 40
-    availableCarb_g: 9.1
+    availableCarb_g: 8.7
   glycemic:
-    gi: 51
-    gl: 5
+    gi: 52
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 85
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -114,13 +114,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.1
-    nr: 30.1
-    lim: 22
+    nrf: 9.9
+    nr: 32.6
+    lim: 22.7
     penalties:
-      satFat: 11.9
-      freeSugar: 8.3
-      sodium: 1.8
+      satFat: 12.3
+      freeSugar: 8.6
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -135,8 +135,8 @@ nutrition:
     copper: 19
     manganese: 15
   processing:
-    minimallyProcessedPct: 50.8
-    ultraProcessedPct: 49.2
+    minimallyProcessedPct: 51
+    ultraProcessedPct: 49
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -167,7 +167,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

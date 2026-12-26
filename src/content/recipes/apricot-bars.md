@@ -50,8 +50,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 529
-    energyKj: 2214
+    energyKcal: 538
+    energyKj: 2250
     protein_g: 11
     fat_g: 24.3
     satFat_g: 7.1
@@ -80,21 +80,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
-    nr: 48.7
-    lim: 6.8
+    nrf: 41.3
+    nr: 47.9
+    lim: 6.7
     penalties:
-      satFat: 6.7
+      satFat: 6.6
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "almonds"
-        pct: 38
+        pct: 39
       - name: "dried apricots"
-        pct: 30
+        pct: 28
       - name: "Medjool dates"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -142,7 +142,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

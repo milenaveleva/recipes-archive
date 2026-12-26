@@ -52,8 +52,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1410
+    energyKcal: 335
+    energyKj: 1401
     protein_g: 10.8
     fat_g: 17.3
     satFat_g: 6.3
@@ -83,16 +83,16 @@ nutrition:
     score: 1
     band: poor
     nrf: -7.5
-    nr: 14.7
-    lim: 22.2
+    nr: 14.8
+    lim: 22.4
     penalties:
       satFat: 9.4
-      freeSugar: 10.5
+      freeSugar: 10.6
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "poppy seed quark bars"
-        pct: 43
+        pct: 42
       - name: "filo pastry"
         pct: 25
       - name: "extra virgin olive oil"
@@ -104,8 +104,8 @@ nutrition:
     niacin: 13
     manganese: 12
   processing:
-    minimallyProcessedPct: 32
-    ultraProcessedPct: 68
+    minimallyProcessedPct: 33.1
+    ultraProcessedPct: 66.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

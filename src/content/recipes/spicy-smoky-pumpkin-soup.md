@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp garlic-infused olive oil
@@ -33,7 +33,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 48 g spring onion greens, chopped
@@ -153,11 +153,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 849
+    energyKcal: 206
+    energyKj: 861
     protein_g: 2.6
     fat_g: 11.8
-    satFat_g: 1.6
+    satFat_g: 1.7
     carbs_g: 23
     fiber_g: 1.1
     sugar_g: 19.5
@@ -184,17 +184,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 50.6
+    nrf: 35.7
+    nr: 49.4
     lim: 13.7
     penalties:
-      satFat: 4
+      satFat: 4.2
       freeSugar: 2.3
-      sodium: 7.4
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "canned pumpkin purée"
-        pct: 36
+        pct: 35
       - name: "plant-based cream"
         pct: 22
       - name: "olive oil"
@@ -203,13 +203,13 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 51
-    vitE: 18
+    vitE: 17
     vitK: 16
     copper: 13
     manganese: 12
   processing:
-    minimallyProcessedPct: 38.8
-    ultraProcessedPct: 25.2
+    minimallyProcessedPct: 39.2
+    ultraProcessedPct: 25.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

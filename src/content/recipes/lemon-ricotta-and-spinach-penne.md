@@ -105,19 +105,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2232
-    protein_g: 22.3
+    energyKcal: 528
+    energyKj: 2211
+    protein_g: 22.2
     fat_g: 22.1
     satFat_g: 7.7
-    carbs_g: 67.1
+    carbs_g: 64.5
     fiber_g: 8.9
-    sugar_g: 2.9
+    sugar_g: 2.8
     sodium_mg: 268
-    availableCarb_g: 58.2
+    availableCarb_g: 55.6
   glycemic:
     gi: 48
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -136,17 +136,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
-    nr: 49.6
-    lim: 9.4
+    nrf: 39.9
+    nr: 49.4
+    lim: 9.5
     penalties:
-      satFat: 7.2
+      satFat: 7.3
       freeSugar: 0.1
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 53
+        pct: 52
       - name: "ricotta"
         pct: 18
       - name: "extra virgin olive oil"
@@ -167,16 +167,16 @@ nutrition:
     zinc: 31
     vitB12: 28
     calcium: 28
-    vitE: 27
     vitB6: 24
+    vitE: 23
     thiamin: 23
     iron: 23
     pantothenicAcid: 21
     vitC: 20
     potassium: 13
   processing:
-    minimallyProcessedPct: 73.2
-    ultraProcessedPct: 17.6
+    minimallyProcessedPct: 73.1
+    ultraProcessedPct: 17.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -212,6 +212,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -150,19 +150,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2325
-    protein_g: 27.8
-    fat_g: 20.1
+    energyKcal: 549
+    energyKj: 2298
+    protein_g: 27.5
+    fat_g: 19.8
     satFat_g: 2.8
-    carbs_g: 73.6
-    fiber_g: 10.9
+    carbs_g: 70.6
+    fiber_g: 10.8
     sugar_g: 4.3
     sodium_mg: 359
-    availableCarb_g: 62.7
+    availableCarb_g: 59.8
   glycemic:
     gi: 66
-    gl: 41
+    gl: 39
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -179,11 +179,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 7
-    band: moderate
-    nrf: 74.4
-    nr: 79.9
-    lim: 5.5
+    score: 8
+    band: high
+    nrf: 75.1
+    nr: 80.7
+    lim: 5.6
     penalties:
       satFat: 2.5
       freeSugar: 0.2
@@ -191,9 +191,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 53
+        pct: 49
       - name: "extra firm tofu"
-        pct: 22
+        pct: 24
       - name: "avocado oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -201,7 +201,7 @@ nutrition:
   micronutrients:
     vitC: 150
     manganese: 144
-    niacin: 64
+    niacin: 63
     copper: 62
     selenium: 52
     calcium: 50
@@ -218,8 +218,8 @@ nutrition:
     vitA: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 73.6
-    ultraProcessedPct: 4.3
+    minimallyProcessedPct: 71.7
+    ultraProcessedPct: 4.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -230,30 +230,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.555
+    load: 6.552
     estimatedShare: 0.479
     ratios:
       oligos: 2.455
-      fructose: 3.878
+      fructose: 3.875
       polyols: 2.677
       lactose: 0
     perServing:
       fructan_g: 0.151
       gos_g: 0.419
-      excessFructose_g: 0.582
+      excessFructose_g: 0.581
       lactose_g: 0
       sorbitol_g: 0.535
       mannitol_g: 0
-      total_g: 1.687
+      total_g: 1.686
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

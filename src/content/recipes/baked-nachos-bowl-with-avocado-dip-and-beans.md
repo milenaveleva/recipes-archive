@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 599
-    energyKj: 2506
-    protein_g: 24.1
+    energyKcal: 578
+    energyKj: 2417
+    protein_g: 24
     fat_g: 29.5
     satFat_g: 13.3
-    carbs_g: 61.9
-    fiber_g: 15.3
+    carbs_g: 62.3
+    fiber_g: 16.2
     sugar_g: 4.4
     sodium_mg: 1403
-    availableCarb_g: 46.4
+    availableCarb_g: 46
   glycemic:
     gi: 47
     gl: 21
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.3
-    nr: 42.1
-    lim: 21.9
+    nrf: 21.5
+    nr: 44.2
+    lim: 22.7
     penalties:
-      satFat: 11.1
-      freeSugar: 0.5
-      sodium: 10.2
+      satFat: 11.5
+      freeSugar: 0.6
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 47
+        pct: 45
       - name: "avocado"
-        pct: 13
+        pct: 14
       - name: "cheddar"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,8 +182,8 @@ nutrition:
     vitA: 13
     vitC: 12
   processing:
-    minimallyProcessedPct: 27.7
-    ultraProcessedPct: 60.3
+    minimallyProcessedPct: 28
+    ultraProcessedPct: 59.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -216,6 +216,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

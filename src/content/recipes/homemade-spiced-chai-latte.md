@@ -101,8 +101,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 562
+    energyKcal: 140
+    energyKj: 586
     protein_g: 1.3
     fat_g: 1.7
     satFat_g: 0.3
@@ -131,27 +131,27 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -18.3
-    nr: 10.4
-    lim: 28.6
+    nrf: -17.5
+    nr: 9.9
+    lim: 27.4
     penalties:
       satFat: 1
-      freeSugar: 25.7
-      sodium: 1.9
+      freeSugar: 24.6
+      sodium: 1.8
     coverage: 1
     energySources:
-      - name: "oat milk"
-        pct: 51
       - name: "honey"
-        pct: 48
+        pct: 50
+      - name: "oat milk"
+        pct: 49
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 25
   processing:
-    minimallyProcessedPct: 49.2
+    minimallyProcessedPct: 51.4
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
@@ -180,6 +180,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -187,6 +188,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

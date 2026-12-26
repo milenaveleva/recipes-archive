@@ -100,9 +100,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1933
-    protein_g: 23.4
+    energyKcal: 454
+    energyKj: 1901
+    protein_g: 23
     fat_g: 29.5
     satFat_g: 7.9
     carbs_g: 26.2
@@ -132,10 +132,10 @@ nutrition:
     score: 6
     band: moderate
     nrf: 46.4
-    nr: 58.5
-    lim: 12.1
+    nr: 58.7
+    lim: 12.3
     penalties:
-      satFat: 8.5
+      satFat: 8.7
       freeSugar: 0
       sodium: 3.6
     coverage: 1
@@ -145,7 +145,7 @@ nutrition:
       - name: "rapeseed oil"
         pct: 18
       - name: "potatoes"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -155,15 +155,15 @@ nutrition:
     vitA: 48
     choline: 48
     vitB6: 39
-    vitE: 37
     vitB12: 37
     folate: 36
     copper: 35
     manganese: 35
     vitC: 34
-    niacin: 34
+    vitE: 34
     pantothenicAcid: 34
     phosphorus: 34
+    niacin: 33
     zinc: 26
     iron: 24
     calcium: 23
@@ -172,8 +172,8 @@ nutrition:
     thiamin: 14
     vitD: 10
   processing:
-    minimallyProcessedPct: 73.5
-    ultraProcessedPct: 26.5
+    minimallyProcessedPct: 73.4
+    ultraProcessedPct: 26.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -203,6 +203,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

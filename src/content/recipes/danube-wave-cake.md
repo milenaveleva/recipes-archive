@@ -165,8 +165,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 664
-    energyKj: 2777
+    energyKcal: 661
+    energyKj: 2764
     protein_g: 9.1
     fat_g: 44
     satFat_g: 9.7
@@ -184,7 +184,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -196,8 +196,8 @@ nutrition:
     score: 4
     band: low
     nrf: 8.8
-    nr: 24.3
-    lim: 15.5
+    nr: 24.4
+    lim: 15.6
     penalties:
       satFat: 7.3
       freeSugar: 7.4
@@ -207,7 +207,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 42
       - name: "whole-wheat flour"
-        pct: 16
+        pct: 15
       - name: "dark chocolate"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -228,8 +228,8 @@ nutrition:
     choline: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 82
-    ultraProcessedPct: 15
+    minimallyProcessedPct: 82.5
+    ultraProcessedPct: 14.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

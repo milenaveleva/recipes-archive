@@ -79,7 +79,7 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 189
+    energyKcal: 190
     energyKj: 793
     protein_g: 5
     fat_g: 6.6
@@ -121,9 +121,9 @@ nutrition:
       - name: "fine rolled oats"
         pct: 67
       - name: "dark chocolate"
-        pct: 21
+        pct: 20
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -136,8 +136,8 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 75
-    ultraProcessedPct: 21
+    minimallyProcessedPct: 75.7
+    ultraProcessedPct: 20.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -169,8 +169,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

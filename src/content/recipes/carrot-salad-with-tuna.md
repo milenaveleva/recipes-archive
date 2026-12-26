@@ -141,8 +141,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1481
+    energyKcal: 363
+    energyKj: 1519
     protein_g: 25.1
     fat_g: 12.7
     satFat_g: 2.2
@@ -170,19 +170,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
-    score: 9
+    score: 8
     band: high
-    nrf: 112.7
-    nr: 121.8
-    lim: 9.1
+    nrf: 109.9
+    nr: 118.8
+    lim: 8.9
     penalties:
       satFat: 3
       freeSugar: 1
-      sodium: 5.1
+      sodium: 5
     coverage: 1
     energySources:
       - name: "peanuts"
-        pct: 24
+        pct: 25
       - name: "canned tuna in its own juice"
         pct: 19
       - name: "raisins"
@@ -212,42 +212,40 @@ nutrition:
     choline: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 69.7
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 70.5
+    ultraProcessedPct: 10.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat bread roll"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.817
-    estimatedShare: 0.03
+    load: 6.354
+    estimatedShare: 0.136
     ratios:
-      oligos: 4.35
+      oligos: 4.362
       fructose: 5.684
-      polyols: 1
-      lactose: 0.522
+      polyols: 5.185
+      lactose: 0.8
     perServing:
-      fructan_g: 0.843
+      fructan_g: 0.846
       gos_g: 0.082
       excessFructose_g: 0.853
-      lactose_g: 0.522
-      sorbitol_g: 0.027
-      mannitol_g: 0.2
-      total_g: 2.527
+      lactose_g: 0.8
+      sorbitol_g: 0.134
+      mannitol_g: 1.037
+      total_g: 3.752
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -33,10 +33,10 @@ ingredients:
     cooking: raw
   - raw: 3 tbsp maple syrup
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: maple syrup
-    grams: 60
-    milliliters: 44.3604
+    grams: 81.2
+    milliliters: 60
     fdcId: 169661
     matchConfidence: high
     cooking: raw
@@ -59,26 +59,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 223
-    energyKj: 934
+    energyKcal: 235
+    energyKj: 982
     protein_g: 7.2
     fat_g: 17.8
     satFat_g: 3.4
-    carbs_g: 12
+    carbs_g: 13.2
     fiber_g: 2.7
-    sugar_g: 7.7
+    sugar_g: 8.7
     sodium_mg: 5
-    availableCarb_g: 7.7
+    availableCarb_g: 8.9
   glycemic:
-    gi: 31
-    gl: 2
+    gi: 34
+    gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: C
-    points: 5
+    points: 7
     category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
@@ -89,35 +89,35 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.1
-    nr: 41.4
-    lim: 12.4
+    nrf: 26.8
+    nr: 39.5
+    lim: 12.7
     penalties:
-      satFat: 7.6
-      freeSugar: 4.7
+      satFat: 7.2
+      freeSugar: 5.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "peanut butter"
         pct: 45
       - name: "almond flour"
-        pct: 39
+        pct: 37
       - name: "dark chocolate chips"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 34
-    manganese: 30
+    manganese: 32
     niacin: 25
     copper: 23
     magnesium: 18
-    riboflavin: 16
+    riboflavin: 17
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 89.6
-    ultraProcessedPct: 10.4
-    band: moderately-processed
+    minimallyProcessedPct: 90.1
+    ultraProcessedPct: 9.9
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "dark chocolate chips"

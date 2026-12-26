@@ -142,8 +142,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1437
+    energyKcal: 344
+    energyKj: 1438
     protein_g: 8.5
     fat_g: 8.4
     satFat_g: 1.5
@@ -173,17 +173,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.7
-    nr: 19.3
+    nrf: 4.4
+    nr: 19
     lim: 14.6
     penalties:
       satFat: 2.2
       freeSugar: 2.3
-      sodium: 10.2
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "brown-rice cakes"
-        pct: 63
+        pct: 64
       - name: "quail eggs"
         pct: 10
       - name: "rapeseed oil"
@@ -233,6 +233,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

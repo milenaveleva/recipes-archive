@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1195
+    energyKcal: 289
+    energyKj: 1210
     protein_g: 5.3
     fat_g: 10.1
     satFat_g: 1.1
@@ -101,19 +101,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.1
-    nr: 61
+    nrf: 54.4
+    nr: 60.3
     lim: 5.9
     penalties:
-      satFat: 2
-      freeSugar: 2.5
+      satFat: 1.9
+      freeSugar: 2.4
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 40
+        pct: 39
       - name: "walnuts"
-        pct: 25
+        pct: 24
       - name: "ripe bananas"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -133,7 +133,7 @@ nutrition:
     phosphorus: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 60.2
+    minimallyProcessedPct: 60.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -147,16 +147,16 @@ nutrition:
     ratios:
       oligos: 1.806
       fructose: 1.227
-      polyols: 0
+      polyols: 0.043
       lactose: 0
     perServing:
       fructan_g: 0.34
       gos_g: 0.096
       excessFructose_g: 0.184
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 0.62
+      total_g: 0.629
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

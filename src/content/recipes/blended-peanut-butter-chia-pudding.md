@@ -61,8 +61,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1062
+    energyKcal: 262
+    energyKj: 1096
     protein_g: 7.2
     fat_g: 16.2
     satFat_g: 2.8
@@ -91,17 +91,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16
-    nr: 32.2
-    lim: 16.1
+    nrf: 15.5
+    nr: 31.2
+    lim: 15.6
     penalties:
-      satFat: 5.5
-      freeSugar: 9.7
-      sodium: 1
+      satFat: 5.3
+      freeSugar: 9.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 51
+        pct: 52
       - name: "maple syrup"
         pct: 21
       - name: "chia seeds"
@@ -118,8 +118,8 @@ nutrition:
     zinc: 13
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 92
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 92.4
+    ultraProcessedPct: 7.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -63,11 +63,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1645
-    protein_g: 38.4
-    fat_g: 25.2
-    satFat_g: 5.7
+    energyKcal: 329
+    energyKj: 1377
+    protein_g: 36.4
+    fat_g: 20.2
+    satFat_g: 4.6
     carbs_g: 0.4
     fiber_g: 0.1
     sugar_g: 0.2
@@ -82,7 +82,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -93,13 +93,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34
-    nr: 42.5
+    nrf: 41.2
+    nr: 49.6
     lim: 8.5
     penalties:
-      satFat: 7.3
+      satFat: 7
       freeSugar: 0
-      sodium: 1.2
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -108,7 +108,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 214
-    niacin: 142
+    niacin: 140
     vitD: 83
     selenium: 82
     vitB6: 64
@@ -153,9 +153,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

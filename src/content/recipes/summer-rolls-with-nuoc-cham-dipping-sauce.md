@@ -104,7 +104,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic
@@ -130,87 +130,88 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1316
-    protein_g: 16.5
-    fat_g: 5
-    satFat_g: 1
-    carbs_g: 53.2
-    fiber_g: 2.3
-    sugar_g: 9.8
-    sodium_mg: 1001
-    availableCarb_g: 50.9
+    energyKcal: 270
+    energyKj: 1131
+    protein_g: 13.3
+    fat_g: 1.3
+    satFat_g: 0.4
+    carbs_g: 52.6
+    fiber_g: 2.4
+    sugar_g: 10
+    sodium_mg: 1002
+    availableCarb_g: 50.2
   glycemic:
     gi: 57
     gl: 28
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 54
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 24.3
-    nr: 44.3
-    lim: 20
+    nrf: 30.1
+    nr: 52.2
+    lim: 22.1
     penalties:
-      satFat: 1.5
-      freeSugar: 4.6
-      sodium: 13.8
+      satFat: 0.7
+      freeSugar: 5.3
+      sodium: 16.1
     coverage: 1
     energySources:
       - name: "thin brown rice noodles"
-        pct: 28
+        pct: 32
       - name: "rice paper sheets"
-        pct: 26
+        pct: 30
       - name: "peeled raw prawns"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     magnesium: 22
-    niacin: 21
     vitA: 20
+    niacin: 18
     iron: 16
-    vitE: 13
+    vitC: 14
+    vitE: 14
     vitK: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 62.4
+    minimallyProcessedPct: 68.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.492
-    estimatedShare: 0.044
+    load: 2.607
+    estimatedShare: 0.059
     ratios:
-      oligos: 1.672
-      fructose: 2.409
-      polyols: 0.575
+      oligos: 1.674
+      fructose: 2.49
+      polyols: 1.064
       lactose: 0
     perServing:
-      fructan_g: 0.316
+      fructan_g: 0.317
       gos_g: 0.024
-      excessFructose_g: 0.361
+      excessFructose_g: 0.373
       lactose_g: 0
-      sorbitol_g: 0.017
-      mannitol_g: 0.115
-      total_g: 0.833
+      sorbitol_g: 0.023
+      mannitol_g: 0.213
+      total_g: 0.95
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -218,11 +219,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

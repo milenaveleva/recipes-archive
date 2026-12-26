@@ -101,9 +101,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1345
-    protein_g: 12.7
+    energyKcal: 326
+    energyKj: 1364
+    protein_g: 12.3
     fat_g: 21.3
     satFat_g: 7
     carbs_g: 23.9
@@ -125,18 +125,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
     score: 8
     band: high
-    nrf: 112.1
-    nr: 125.6
-    lim: 13.5
+    nrf: 110.1
+    nr: 123.4
+    lim: 13.3
     penalties:
-      satFat: 10.8
+      satFat: 10.7
       freeSugar: 0
       sodium: 2.7
     coverage: 1
@@ -144,20 +144,20 @@ nutrition:
       - name: "ricotta"
         pct: 29
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 18
       - name: "pine nuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 220
+    vitC: 219
     manganese: 51
     copper: 41
     riboflavin: 39
     vitA: 38
     vitB6: 34
-    niacin: 33
     vitE: 32
+    niacin: 32
     vitK: 27
     phosphorus: 23
     calcium: 21
@@ -171,8 +171,8 @@ nutrition:
     iron: 13
     selenium: 13
   processing:
-    minimallyProcessedPct: 58.6
-    ultraProcessedPct: 29.2
+    minimallyProcessedPct: 59.9
+    ultraProcessedPct: 28.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -204,7 +204,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

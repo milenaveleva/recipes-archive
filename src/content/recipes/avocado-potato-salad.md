@@ -86,23 +86,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1459
-    protein_g: 8
+    energyKcal: 329
+    energyKj: 1378
+    protein_g: 7.8
     fat_g: 13.5
     satFat_g: 2.5
-    carbs_g: 52.4
-    fiber_g: 9.5
-    sugar_g: 4
+    carbs_g: 49.5
+    fiber_g: 10.5
+    sugar_g: 3.8
     sodium_mg: 26
-    availableCarb_g: 42.8
+    availableCarb_g: 39
   glycemic:
     gi: 69
-    gl: 29
+    gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 1
@@ -110,25 +110,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 50.8
-    nr: 54.9
-    lim: 4
+    nrf: 54.7
+    nr: 59
+    lim: 4.3
     penalties:
-      satFat: 3.5
+      satFat: 3.7
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "all-purpose potatoes"
-        pct: 55
+        pct: 52
       - name: "ripe avocados"
-        pct: 34
+        pct: 37
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -149,8 +149,8 @@ nutrition:
     zinc: 13
     vitE: 11
   processing:
-    minimallyProcessedPct: 97.4
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 2.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -179,7 +179,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

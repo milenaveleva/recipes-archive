@@ -89,8 +89,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 1000
+    energyKcal: 241
+    energyKj: 1008
     protein_g: 7.6
     fat_g: 9.7
     satFat_g: 4.7
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.4
-    nr: 33.1
-    lim: 24.7
+    nrf: 8.3
+    nr: 32.8
+    lim: 24.5
     penalties:
       satFat: 9.9
-      freeSugar: 12.6
+      freeSugar: 12.5
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 30
       - name: "honey"
-        pct: 23
+        pct: 25
       - name: "eggs"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,8 +150,8 @@ nutrition:
     iron: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 5.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -181,8 +181,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

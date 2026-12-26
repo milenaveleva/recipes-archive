@@ -134,9 +134,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 464
-    energyKj: 1943
-    protein_g: 16.1
+    energyKcal: 466
+    energyKj: 1950
+    protein_g: 15.9
     fat_g: 26.5
     satFat_g: 6.2
     carbs_g: 43.3
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.8
-    nr: 32.8
-    lim: 17.1
+    nrf: 15
+    nr: 32
+    lim: 17
     penalties:
-      satFat: 6.7
+      satFat: 6.6
       freeSugar: 0.2
-      sodium: 10.2
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 32
+        pct: 31
       - name: "blue cheese"
         pct: 15
       - name: "extra virgin olive oil"
@@ -193,7 +193,7 @@ nutrition:
     phosphorus: 31
     zinc: 30
     manganese: 30
-    vitE: 28
+    vitE: 25
     vitB6: 24
     potassium: 19
     magnesium: 18
@@ -202,8 +202,8 @@ nutrition:
     vitA: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 38.7
-    ultraProcessedPct: 14.4
+    minimallyProcessedPct: 39.8
+    ultraProcessedPct: 14.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -219,7 +219,7 @@ nutrition:
     ratios:
       oligos: 11.828
       fructose: 0.348
-      polyols: 10.496
+      polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 2.165
@@ -227,8 +227,8 @@ nutrition:
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
-      total_g: 4.811
+      mannitol_g: 2.242
+      total_g: 4.953
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

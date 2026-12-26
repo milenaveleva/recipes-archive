@@ -76,8 +76,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 126
-    energyKj: 527
+    energyKcal: 132
+    energyKj: 553
     protein_g: 4.5
     fat_g: 9.5
     satFat_g: 2
@@ -100,27 +100,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 25.9
-    nr: 38.1
-    lim: 12.2
+    nrf: 24.7
+    nr: 36.3
+    lim: 11.6
     penalties:
-      satFat: 7.9
-      freeSugar: 4.2
+      satFat: 7.5
+      freeSugar: 4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "natural peanut butter"
         pct: 51
       - name: "hulled hemp seeds"
-        pct: 18
+        pct: 19
       - name: "dark chocolate"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -130,8 +130,8 @@ nutrition:
     magnesium: 15
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 88.1
-    ultraProcessedPct: 11.9
+    minimallyProcessedPct: 89.1
+    ultraProcessedPct: 10.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -161,7 +161,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

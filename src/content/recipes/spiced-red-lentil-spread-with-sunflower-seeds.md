@@ -105,23 +105,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1400
-    protein_g: 15.7
+    energyKcal: 325
+    energyKj: 1358
+    protein_g: 15.4
     fat_g: 13.2
     satFat_g: 1.3
-    carbs_g: 41.8
+    carbs_g: 40.5
     fiber_g: 8.9
     sugar_g: 3.7
     sodium_mg: 8
-    availableCarb_g: 32.8
+    availableCarb_g: 31.5
   glycemic:
     gi: 18
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -7
@@ -134,23 +134,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.037
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.8
-    nr: 50.1
-    lim: 2.2
+    nrf: 49.2
+    nr: 51.5
+    lim: 2.3
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 54
+        pct: 51
       - name: "flaxseed oil"
-        pct: 18
+        pct: 19
       - name: "sunflower seeds"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -180,25 +180,23 @@ nutrition:
     estimatedShare: 0.265
     ratios:
       oligos: 13.243
-      fructose: 0.722
+      fructose: 0.689
       polyols: 0.044
       lactose: 0
     perServing:
       fructan_g: 2.346
       gos_g: 0.559
-      excessFructose_g: 0.108
+      excessFructose_g: 0.103
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 3.022
+      total_g: 3.017
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

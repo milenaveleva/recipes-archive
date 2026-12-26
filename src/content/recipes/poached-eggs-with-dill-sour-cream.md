@@ -49,7 +49,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -94,14 +94,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 532
-    energyKj: 2226
+    energyKcal: 502
+    energyKj: 2102
     protein_g: 24.3
-    fat_g: 27.7
-    satFat_g: 5.5
+    fat_g: 26.3
+    satFat_g: 5.3
     carbs_g: 44.7
     fiber_g: 4.9
-    sugar_g: 1.7
+    sugar_g: 1.5
     sodium_mg: 489
     availableCarb_g: 39.8
   glycemic:
@@ -125,21 +125,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28
-    nr: 37.2
-    lim: 9.2
+    nrf: 28.4
+    nr: 38
+    lim: 9.5
     penalties:
-      satFat: 5.2
+      satFat: 5.3
       freeSugar: 0
-      sodium: 4
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
-        pct: 36
+        pct: 37
       - name: "eggs"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,9 +150,9 @@ nutrition:
     folate: 43
     copper: 39
     thiamin: 38
-    vitE: 36
     vitB12: 32
     phosphorus: 31
+    vitE: 28
     pantothenicAcid: 27
     zinc: 24
     vitA: 23
@@ -162,11 +162,11 @@ nutrition:
     manganese: 19
     vitC: 16
     vitD: 14
-    vitK: 14
+    vitK: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 53.6
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 52.8
+    ultraProcessedPct: 10.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,7 +196,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

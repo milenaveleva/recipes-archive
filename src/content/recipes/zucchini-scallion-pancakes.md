@@ -181,19 +181,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 252
-    energyKj: 1054
-    protein_g: 15.3
+    energyKcal: 243
+    energyKj: 1015
+    protein_g: 14.9
     fat_g: 5.9
     satFat_g: 0.9
-    carbs_g: 37.4
+    carbs_g: 36.2
     fiber_g: 7.5
     sugar_g: 4
     sodium_mg: 559
-    availableCarb_g: 29.9
+    availableCarb_g: 28.7
   glycemic:
     gi: 16
-    gl: 5
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -212,19 +212,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.3
-    nr: 57.8
-    lim: 11.5
+    nrf: 47.8
+    nr: 59.7
+    lim: 11.9
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 9.6
+      sodium: 10
     coverage: 1
     energySources:
       - name: "split red lentils"
-        pct: 68
+        pct: 66
       - name: "sesame seeds"
-        pct: 12
+        pct: 13
       - name: "zucchini"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -240,12 +240,12 @@ nutrition:
     vitC: 21
     thiamin: 20
     vitB6: 20
-    folate: 20
+    folate: 19
     magnesium: 17
     potassium: 14
     riboflavin: 13
   processing:
-    minimallyProcessedPct: 96.1
+    minimallyProcessedPct: 96
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -254,26 +254,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.605
+    load: 9.601
     estimatedShare: 0.411
     ratios:
-      oligos: 9.605
-      fructose: 2.259
+      oligos: 9.601
+      fructose: 2.242
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 1.524
+      fructan_g: 1.523
       gos_g: 0.766
-      excessFructose_g: 0.339
+      excessFructose_g: 0.336
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 2.63
+      total_g: 2.626
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

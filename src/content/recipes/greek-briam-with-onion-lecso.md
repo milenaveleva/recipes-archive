@@ -147,7 +147,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 351
-    energyKj: 1469
+    energyKj: 1468
     protein_g: 9.1
     fat_g: 18.6
     satFat_g: 4.9
@@ -189,7 +189,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 34
       - name: "potatoes"
-        pct: 25
+        pct: 24
       - name: "feta cheese"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -214,7 +214,7 @@ nutrition:
     calcium: 14
     zinc: 14
   processing:
-    minimallyProcessedPct: 72
+    minimallyProcessedPct: 71
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -228,21 +228,20 @@ nutrition:
     ratios:
       oligos: 6.764
       fructose: 3.343
-      polyols: 0.413
+      polyols: 0
       lactose: 0.006
     perServing:
       fructan_g: 1.292
       gos_g: 0.061
       excessFructose_g: 0.502
       lactose_g: 0.006
-      sorbitol_g: 0.083
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.943
+      total_g: 1.86
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -250,6 +249,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

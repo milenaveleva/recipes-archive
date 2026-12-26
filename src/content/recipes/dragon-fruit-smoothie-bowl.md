@@ -88,8 +88,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1881
+    energyKcal: 463
+    energyKj: 1939
     protein_g: 8.5
     fat_g: 15.9
     satFat_g: 8.2
@@ -112,25 +112,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 56.5
-    nr: 65.8
-    lim: 9.2
+    nrf: 54.8
+    nr: 63.8
+    lim: 8.9
     penalties:
-      satFat: 9.2
+      satFat: 8.9
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 23
+        pct: 24
       - name: "mango"
-        pct: 20
+        pct: 21
       - name: "dragon fruit"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -153,8 +153,8 @@ nutrition:
     zinc: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 89.3
-    ultraProcessedPct: 10.7
+    minimallyProcessedPct: 88.9
+    ultraProcessedPct: 11.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -164,21 +164,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.004
+    load: 32.089
     estimatedShare: 0.129
     ratios:
       oligos: 2.945
       fructose: 32.004
-      polyols: 0
+      polyols: 0.084
       lactose: 0
     perServing:
       fructan_g: 0.6
       gos_g: 0.062
       excessFructose_g: 4.801
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
-      total_g: 5.462
+      total_g: 5.479
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

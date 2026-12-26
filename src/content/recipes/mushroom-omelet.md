@@ -70,18 +70,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1458
-    protein_g: 15.1
+    energyKcal: 347
+    energyKj: 1450
+    protein_g: 15
     fat_g: 29.8
     satFat_g: 6
     carbs_g: 5.6
     fiber_g: 1.9
     sugar_g: 1.2
     sodium_mg: 156
-    availableCarb_g: 3.4
+    availableCarb_g: 3.6
   glycemic:
-    gi: 30
+    gi: 31
     gl: 1
     giBand: low
     glBand: low
@@ -94,28 +94,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
     score: 5
     band: moderate
-    nrf: 26
-    nr: 36.5
-    lim: 10.5
+    nrf: 23.9
+    nr: 34.5
+    lim: 10.6
     penalties:
       satFat: 8.6
       freeSugar: 0
-      sodium: 1.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 52
       - name: "eggs"
-        pct: 41
+        pct: 40
       - name: "oyster mushrooms"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -124,8 +124,8 @@ nutrition:
     choline: 51
     pantothenicAcid: 42
     niacin: 37
-    vitE: 36
     vitB12: 32
+    vitE: 29
     copper: 29
     phosphorus: 23
     vitA: 18
@@ -144,15 +144,15 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.6
-    estimatedShare: 0.205
+    load: 0.75
+    estimatedShare: 0.171
     ratios:
       oligos: 0
       fructose: 0
-      polyols: 0.6
+      polyols: 0.75
       lactose: 0
     perServing:
       fructan_g: 0
@@ -160,8 +160,8 @@ nutrition:
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.031
-      mannitol_g: 0.12
-      total_g: 0.151
+      mannitol_g: 0.15
+      total_g: 0.181
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -169,6 +169,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

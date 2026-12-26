@@ -115,7 +115,7 @@ ingredients:
     group: Pantry and seasoning
     item: zest of ½ lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 20 ml lemon juice
@@ -153,23 +153,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 804
-    protein_g: 7.3
+    energyKcal: 184
+    energyKj: 771
+    protein_g: 7.2
     fat_g: 9.3
     satFat_g: 1.8
-    carbs_g: 21
-    fiber_g: 3.5
-    sugar_g: 2.4
+    carbs_g: 19.8
+    fiber_g: 3.4
+    sugar_g: 2.3
     sodium_mg: 98
-    availableCarb_g: 17.5
+    availableCarb_g: 16.4
   glycemic:
-    gi: 60
+    gi: 59
     gl: 10
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: 0
@@ -177,27 +177,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
     score: 7
     band: moderate
-    nrf: 57.4
-    nr: 64.5
-    lim: 7
+    nrf: 59.7
+    nr: 67
+    lim: 7.3
     penalties:
-      satFat: 4.7
+      satFat: 4.9
       freeSugar: 0.1
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 25
-      - name: "all-purpose potatoes"
-        pct: 24
+        pct: 26
       - name: "eggs"
+        pct: 23
+      - name: "all-purpose potatoes"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -208,9 +208,9 @@ nutrition:
     folate: 24
     copper: 20
     vitC: 19
+    vitB6: 18
     selenium: 18
     riboflavin: 17
-    vitB6: 17
     choline: 15
     niacin: 14
     pantothenicAcid: 14
@@ -221,7 +221,7 @@ nutrition:
     potassium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -230,12 +230,12 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.43
+    load: 1.432
     estimatedShare: 0
     ratios:
       oligos: 0.219
-      fructose: 1.43
-      polyols: 0.1
+      fructose: 1.431
+      polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 0.023
@@ -243,19 +243,16 @@ nutrition:
       excessFructose_g: 0.215
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.02
-      total_g: 0.287
+      mannitol_g: 0.001
+      total_g: 0.268
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

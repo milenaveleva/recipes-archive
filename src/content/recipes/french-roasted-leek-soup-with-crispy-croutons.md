@@ -92,7 +92,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
@@ -127,11 +127,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 529
-    energyKj: 2215
+    energyKcal: 518
+    energyKj: 2168
     protein_g: 11
-    fat_g: 24.4
-    satFat_g: 3.2
+    fat_g: 23.7
+    satFat_g: 3.1
     carbs_g: 68.9
     fiber_g: 7.1
     sugar_g: 8.3
@@ -158,27 +158,27 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.6
-    nr: 42.2
-    lim: 10.6
+    nrf: 32.1
+    nr: 42.9
+    lim: 10.7
     penalties:
-      satFat: 3.1
+      satFat: 3
       freeSugar: 0.2
-      sodium: 7.4
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 29
       - name: "whole-wheat baguette"
         pct: 28
       - name: "leeks"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 72
     copper: 51
-    vitE: 50
+    vitE: 49
     folate: 44
     thiamin: 43
     vitB6: 43
@@ -196,8 +196,8 @@ nutrition:
     pantothenicAcid: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 59
-    ultraProcessedPct: 12.8
+    minimallyProcessedPct: 58.9
+    ultraProcessedPct: 13.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

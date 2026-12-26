@@ -61,7 +61,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -115,19 +115,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 600
-    energyKj: 2512
+    energyKcal: 588
+    energyKj: 2460
     protein_g: 21
-    fat_g: 26.3
-    satFat_g: 5.8
-    carbs_g: 76.4
+    fat_g: 25.8
+    satFat_g: 5.7
+    carbs_g: 73.8
     fiber_g: 11.8
-    sugar_g: 7.6
+    sugar_g: 7.5
     sodium_mg: 367
-    availableCarb_g: 64.5
+    availableCarb_g: 62
   glycemic:
     gi: 52
-    gl: 33
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -146,12 +146,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.8
-    nr: 44.6
-    lim: 7.8
+    nrf: 36.3
+    nr: 44.3
+    lim: 7.9
     penalties:
-      satFat: 4.8
-      freeSugar: 0.3
+      satFat: 4.9
+      freeSugar: 0.4
       sodium: 2.7
     coverage: 1
     energySources:
@@ -170,11 +170,11 @@ nutrition:
     niacin: 58
     vitC: 56
     copper: 51
-    vitE: 37
     phosphorus: 34
     zinc: 32
     magnesium: 31
     thiamin: 30
+    vitE: 29
     folate: 28
     vitB6: 24
     calcium: 23
@@ -183,8 +183,8 @@ nutrition:
     iron: 20
     potassium: 11
   processing:
-    minimallyProcessedPct: 81.6
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 81.7
+    ultraProcessedPct: 7.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -200,15 +200,15 @@ nutrition:
       oligos: 3.611
       fructose: 0.526
       polyols: 0.336
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 0.721
       gos_g: 0.085
       excessFructose_g: 0.079
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0.067
       mannitol_g: 0
-      total_g: 0.975
+      total_g: 1.088
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -220,6 +220,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

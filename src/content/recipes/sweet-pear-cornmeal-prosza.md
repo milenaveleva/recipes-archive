@@ -94,7 +94,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 6
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 400 g pears
@@ -138,18 +138,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 592
-    energyKj: 2475
-    protein_g: 15.8
+    energyKcal: 587
+    energyKj: 2454
+    protein_g: 15.7
     fat_g: 18
     satFat_g: 4.4
-    carbs_g: 96.4
-    fiber_g: 10.5
+    carbs_g: 96.5
+    fiber_g: 10.6
     sugar_g: 35.2
-    sodium_mg: 168
-    availableCarb_g: 83.9
+    sodium_mg: 169
+    availableCarb_g: 82.8
   glycemic:
-    gi: 59
+    gi: 60
     gl: 49
     giBand: medium
     glBand: high
@@ -162,26 +162,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 18.7
-    nr: 30.6
-    lim: 12
+    nrf: 19.1
+    nr: 31.1
+    lim: 12.1
     penalties:
       satFat: 3.7
-      freeSugar: 7
+      freeSugar: 7.1
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
         pct: 29
       - name: "whole-wheat flour"
-        pct: 16
-      - name: "extra virgin olive oil"
+        pct: 15
+      - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -204,10 +204,11 @@ nutrition:
     calcium: 17
     potassium: 12
     vitK: 11
+    vitC: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 97.2
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 97.3
+    ultraProcessedPct: 2.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -217,21 +218,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 45.724
+    load: 45.421
     estimatedShare: 0
     ratios:
-      oligos: 1.499
-      fructose: 34.223
-      polyols: 11.5
+      oligos: 1.501
+      fructose: 34.233
+      polyols: 11.188
       lactose: 2.284
     perServing:
       fructan_g: 0.273
       gos_g: 0.176
-      excessFructose_g: 5.134
+      excessFructose_g: 5.135
       lactose_g: 2.284
-      sorbitol_g: 2.3
+      sorbitol_g: 2.238
       mannitol_g: 0
-      total_g: 10.167
+      total_g: 10.106
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -239,7 +240,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

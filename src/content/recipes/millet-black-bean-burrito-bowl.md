@@ -325,26 +325,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1085
-    energyKj: 4539
-    protein_g: 38.8
+    energyKcal: 1057
+    energyKj: 4424
+    protein_g: 38.3
     fat_g: 35
     satFat_g: 6.6
-    carbs_g: 165.1
-    fiber_g: 33.3
-    sugar_g: 14
+    carbs_g: 165.7
+    fiber_g: 36.7
+    sugar_g: 13.8
     sodium_mg: 51
-    availableCarb_g: 131.8
+    availableCarb_g: 129
   glycemic:
     gi: 52
-    gl: 63
+    gl: 62
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -356,21 +356,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.2
-    nr: 53.5
-    lim: 3.3
+    nrf: 52.6
+    nr: 56
+    lim: 3.4
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "black beans"
-        pct: 30
       - name: "avocados"
-        pct: 29
+        pct: 31
       - name: "millet"
-        pct: 26
+        pct: 27
+      - name: "black beans"
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -378,8 +378,8 @@ nutrition:
     manganese: 138
     folate: 116
     niacin: 111
+    pantothenicAcid: 90
     thiamin: 89
-    pantothenicAcid: 88
     vitB6: 87
     vitC: 86
     vitK: 74
@@ -404,21 +404,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.345
+    load: 27.346
     estimatedShare: 0.076
     ratios:
-      oligos: 27.345
+      oligos: 27.346
       fructose: 2.185
-      polyols: 0.16
+      polyols: 0.83
       lactose: 0
     perServing:
       fructan_g: 5.217
       gos_g: 0.903
       excessFructose_g: 0.328
       lactose_g: 0
-      sorbitol_g: 0.004
-      mannitol_g: 0.032
-      total_g: 6.484
+      sorbitol_g: 0.021
+      mannitol_g: 0.166
+      total_g: 6.635
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

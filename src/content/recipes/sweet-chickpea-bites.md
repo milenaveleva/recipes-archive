@@ -79,19 +79,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 536
-    protein_g: 5.6
+    energyKcal: 126
+    energyKj: 528
+    protein_g: 5.5
     fat_g: 5.3
     satFat_g: 1.4
-    carbs_g: 16.2
+    carbs_g: 15.8
     fiber_g: 3.2
-    sugar_g: 5
+    sugar_g: 4.9
     sodium_mg: 6
-    availableCarb_g: 13.1
+    availableCarb_g: 12.6
   glycemic:
     gi: 37
-    gl: 5
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -109,21 +109,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.7
-    nr: 35.1
-    lim: 6.5
+    nrf: 29
+    nr: 35.6
+    lim: 6.6
     penalties:
-      satFat: 5.4
+      satFat: 5.5
       freeSugar: 0.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 55
+        pct: 52
       - name: "peanut butter"
-        pct: 31
+        pct: 33
       - name: "dates"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

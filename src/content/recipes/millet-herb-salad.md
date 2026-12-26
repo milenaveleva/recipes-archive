@@ -135,8 +135,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1332
+    energyKcal: 328
+    energyKj: 1373
     protein_g: 9.4
     fat_g: 2.3
     satFat_g: 0.5
@@ -166,19 +166,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 56.5
-    lim: 12.5
+    nrf: 42.7
+    nr: 54.8
+    lim: 12.1
     penalties:
       satFat: 0.7
-      freeSugar: 11.2
+      freeSugar: 10.8
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 61
+        pct: 59
       - name: "raw honey"
-        pct: 20
+        pct: 21
       - name: "tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,9 +194,9 @@ nutrition:
     thiamin: 21
     iron: 21
     zinc: 20
+    pantothenicAcid: 19
     vitB6: 19
     vitA: 17
-    pantothenicAcid: 17
     phosphorus: 16
     potassium: 15
     selenium: 15
@@ -216,7 +216,7 @@ nutrition:
     ratios:
       oligos: 9.286
       fructose: 8.695
-      polyols: 1.575
+      polyols: 1.273
       lactose: 0
     perServing:
       fructan_g: 1.889
@@ -224,8 +224,8 @@ nutrition:
       excessFructose_g: 1.304
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 0.315
-      total_g: 3.586
+      mannitol_g: 0.255
+      total_g: 3.526
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -235,6 +235,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

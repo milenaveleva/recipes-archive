@@ -199,19 +199,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 603
-    energyKj: 2523
-    protein_g: 30.2
+    energyKcal: 585
+    energyKj: 2449
+    protein_g: 29.8
     fat_g: 14.8
     satFat_g: 1.8
-    carbs_g: 96.3
+    carbs_g: 93.8
     fiber_g: 21.2
-    sugar_g: 25.7
+    sugar_g: 25.1
     sodium_mg: 88
-    availableCarb_g: 75.1
+    availableCarb_g: 72.6
   glycemic:
     gi: 36
-    gl: 25
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -230,19 +230,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.6
-    nr: 71.9
-    lim: 2.3
+    nrf: 71.5
+    nr: 73.9
+    lim: 2.4
     penalties:
-      satFat: 1.5
+      satFat: 1.6
       freeSugar: 0.1
-      sodium: 0.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 63
+        pct: 60
       - name: "tahini"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -265,6 +265,7 @@ nutrition:
     choline: 25
     calcium: 22
     vitE: 13
+    selenium: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -275,26 +276,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.488
+    load: 34.489
     estimatedShare: 0.016
     ratios:
-      oligos: 34.488
+      oligos: 34.489
       fructose: 3.256
-      polyols: 0.65
+      polyols: 1.453
       lactose: 0
     perServing:
       fructan_g: 6.203
       gos_g: 1.578
       excessFructose_g: 0.488
       lactose_g: 0
-      sorbitol_g: 0.034
-      mannitol_g: 0.13
-      total_g: 8.434
+      sorbitol_g: 0.064
+      mannitol_g: 0.291
+      total_g: 8.624
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

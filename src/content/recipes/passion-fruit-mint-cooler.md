@@ -81,8 +81,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 784
+    energyKcal: 197
+    energyKj: 825
     protein_g: 1.1
     fat_g: 0.3
     satFat_g: 0
@@ -111,19 +111,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -12.6
-    nr: 30.3
-    lim: 42.9
+    nrf: -12
+    nr: 28.8
+    lim: 40.8
     penalties:
       satFat: 0.1
-      freeSugar: 42.3
+      freeSugar: 40.2
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 69
+        pct: 71
       - name: "passion fruit"
-        pct: 19
+        pct: 16
       - name: "purple grape juice"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,7 +161,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

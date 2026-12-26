@@ -149,19 +149,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1833
-    protein_g: 13.4
+    energyKcal: 416
+    energyKj: 1741
+    protein_g: 12.9
     fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 100
-    fiber_g: 13.7
+    carbs_g: 95.9
+    fiber_g: 13.1
     sugar_g: 16.2
     sodium_mg: 68
-    availableCarb_g: 86.1
+    availableCarb_g: 82.4
   glycemic:
     gi: 71
-    gl: 60
+    gl: 58
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -180,19 +180,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79
-    nr: 82.1
-    lim: 3.2
+    nrf: 82.4
+    nr: 85.7
+    lim: 3.3
     penalties:
       satFat: 0.3
-      freeSugar: 2.2
+      freeSugar: 2.4
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 79
+        pct: 77
       - name: "tomato paste"
-        pct: 12
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -229,7 +229,7 @@ nutrition:
     ratios:
       oligos: 9.585
       fructose: 2.028
-      polyols: 0.976
+      polyols: 0.824
       lactose: 0
     perServing:
       fructan_g: 1.836
@@ -237,15 +237,15 @@ nutrition:
       excessFructose_g: 0.304
       lactose_g: 0
       sorbitol_g: 0.017
-      mannitol_g: 0.195
-      total_g: 2.434
+      mannitol_g: 0.165
+      total_g: 2.403
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

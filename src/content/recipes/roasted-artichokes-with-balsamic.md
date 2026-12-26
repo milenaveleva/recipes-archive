@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -90,15 +90,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1158
+    energyKcal: 275
+    energyKj: 1153
     protein_g: 4.2
     fat_g: 20.5
-    satFat_g: 2.9
+    satFat_g: 3.2
     carbs_g: 22
     fiber_g: 7
     sugar_g: 7.7
-    sodium_mg: 114
+    sodium_mg: 113
     availableCarb_g: 15
   glycemic:
     gi: 50
@@ -109,7 +109,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -121,38 +121,38 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.2
-    nr: 41.8
-    lim: 11.6
+    nrf: 30.6
+    nr: 42.9
+    lim: 12.3
     penalties:
-      satFat: 5.2
+      satFat: 5.9
       freeSugar: 4.6
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 65
+        pct: 66
       - name: "artichokes"
         pct: 20
       - name: "balsamic glaze"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 33
     vitK: 25
-    vitE: 21
+    vitE: 24
     folate: 18
     magnesium: 18
     manganese: 18
     vitC: 16
     niacin: 12
     vitB6: 11
-    iron: 11
+    iron: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 87.5
-    ultraProcessedPct: 12.5
+    minimallyProcessedPct: 88.4
+    ultraProcessedPct: 11.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -162,21 +162,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 73.948
-    estimatedShare: 0.755
+    load: 73.651
+    estimatedShare: 0.754
     ratios:
-      oligos: 73.948
+      oligos: 73.651
       fructose: 0.04
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 11.695
+      fructan_g: 11.635
       gos_g: 3.095
       excessFructose_g: 0.006
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 14.796
+      total_g: 14.736
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

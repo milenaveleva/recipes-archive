@@ -199,8 +199,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1985
+    energyKcal: 488
+    energyKj: 2043
     protein_g: 8.4
     fat_g: 23.2
     satFat_g: 7.1
@@ -229,21 +229,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 1
-    nr: 23.8
-    lim: 22.8
+    nrf: 0.9
+    nr: 23
+    lim: 22.1
     penalties:
-      satFat: 7.5
-      freeSugar: 14.3
+      satFat: 7.3
+      freeSugar: 13.9
       sodium: 1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 26
+        pct: 27
       - name: "cashews"
-        pct: 23
+        pct: 24
       - name: "gluten-free oat flour"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -255,7 +255,7 @@ nutrition:
     zinc: 21
     thiamin: 18
     iron: 18
-    vitE: 16
+    vitE: 15
     niacin: 15
     vitK: 10
     vitB6: 10

@@ -104,52 +104,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2325
-    protein_g: 18.8
-    fat_g: 24.2
+    energyKcal: 546
+    energyKj: 2285
+    protein_g: 18.7
+    fat_g: 24.1
     satFat_g: 4.5
-    carbs_g: 72.1
-    fiber_g: 10
-    sugar_g: 4.2
+    carbs_g: 68.5
+    fiber_g: 9.9
+    sugar_g: 3.9
     sodium_mg: 155
-    availableCarb_g: 62.1
+    availableCarb_g: 58.6
   glycemic:
     gi: 52
-    gl: 32
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
     score: 6
     band: moderate
-    nrf: 31.9
-    nr: 37.1
-    lim: 5.2
+    nrf: 32.3
+    nr: 37.6
+    lim: 5.3
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 51
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 22
       - name: "pine nuts"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -172,7 +172,7 @@ nutrition:
     vitC: 15
     potassium: 10
   processing:
-    minimallyProcessedPct: 91.2
+    minimallyProcessedPct: 91.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -208,6 +208,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

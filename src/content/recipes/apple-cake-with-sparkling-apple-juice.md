@@ -95,8 +95,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 883
+    energyKcal: 209
+    energyKj: 872
     protein_g: 4.4
     fat_g: 9.3
     satFat_g: 1.5
@@ -125,21 +125,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.9
-    nr: 26.7
-    lim: 11.9
+    nrf: 15.1
+    nr: 27.1
+    lim: 12
     penalties:
-      satFat: 3.5
-      freeSugar: 7.7
+      satFat: 3.6
+      freeSugar: 7.8
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 33
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -158,30 +158,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.075
-    estimatedShare: 0.017
+    load: 16.373
+    estimatedShare: 0
     ratios:
       oligos: 0.947
       fructose: 15.27
-      polyols: 0.805
+      polyols: 1.103
       lactose: 0
     perServing:
       fructan_g: 0.214
       gos_g: 0.07
       excessFructose_g: 2.291
       lactose_g: 0
-      sorbitol_g: 0.161
+      sorbitol_g: 0.221
       mannitol_g: 0
-      total_g: 2.736
+      total_g: 2.795
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -57,7 +57,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 3 small sprigs fresh rosemary
@@ -105,10 +105,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 197
-    energyKj: 825
+    energyKj: 824
     protein_g: 3.4
     fat_g: 14.1
-    satFat_g: 2
+    satFat_g: 2.3
     carbs_g: 17.9
     fiber_g: 7
     sugar_g: 11.3
@@ -135,28 +135,28 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 101.9
-    nr: 107.4
-    lim: 5.5
+    nrf: 102.2
+    nr: 108.3
+    lim: 6.1
     penalties:
-      satFat: 5.2
+      satFat: 5.7
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 61
+        pct: 62
       - name: "eggplant"
-        pct: 14
-      - name: "red bell peppers"
+        pct: 13
+      - name: "zucchini"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 105
     vitK: 26
+    vitE: 24
     vitB6: 23
-    vitE: 22
     manganese: 22
     copper: 18
     vitA: 16
@@ -173,24 +173,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.779
-    estimatedShare: 0.027
+    load: 4.153
+    estimatedShare: 0.032
     ratios:
-      oligos: 0.742
+      oligos: 0.739
       fructose: 4.053
-      polyols: 0.726
+      polyols: 0.1
       lactose: 0
     perServing:
       fructan_g: 0.142
       gos_g: 0.006
       excessFructose_g: 0.608
       lactose_g: 0
-      sorbitol_g: 0.145
+      sorbitol_g: 0.02
       mannitol_g: 0
-      total_g: 0.902
+      total_g: 0.776
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

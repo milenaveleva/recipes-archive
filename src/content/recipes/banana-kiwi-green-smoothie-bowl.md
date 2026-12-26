@@ -111,8 +111,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1330
+    energyKcal: 329
+    energyKj: 1376
     protein_g: 5.4
     fat_g: 3.3
     satFat_g: 1.7
@@ -141,19 +141,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 111.5
-    nr: 114.9
-    lim: 3.4
+    nrf: 107.7
+    nr: 111
+    lim: 3.3
     penalties:
-      satFat: 2.7
+      satFat: 2.6
       freeSugar: 0.3
       sodium: 0.4
-    coverage: 0.98
+    coverage: 0.99
     energySources:
       - name: "bananas"
-        pct: 33
+        pct: 34
       - name: "kiwis"
-        pct: 27
+        pct: 26
       - name: "frozen banana"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -188,21 +188,22 @@ nutrition:
     ratios:
       oligos: 3.727
       fructose: 2.928
-      polyols: 0
+      polyols: 0.148
       lactose: 0
     perServing:
       fructan_g: 0.756
       gos_g: 0.004
       excessFructose_g: 0.439
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.03
       mannitol_g: 0
-      total_g: 1.199
+      total_g: 1.228
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

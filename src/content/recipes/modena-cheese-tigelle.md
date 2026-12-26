@@ -103,8 +103,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 765
-    energyKj: 3201
+    energyKcal: 745
+    energyKj: 3115
     protein_g: 30.4
     fat_g: 37.3
     satFat_g: 19.5
@@ -122,7 +122,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -133,19 +133,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.3
-    nr: 33.1
-    lim: 15.8
+    nrf: 17.4
+    nr: 33.7
+    lim: 16.3
     penalties:
-      satFat: 12.7
+      satFat: 13.1
       freeSugar: 0.2
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 47
       - name: "mascarpone"
-        pct: 18
+        pct: 19
       - name: "Gorgonzola"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -167,10 +167,10 @@ nutrition:
     iron: 24
     pantothenicAcid: 22
     vitB6: 20
-    vitE: 19
+    vitE: 16
     potassium: 11
   processing:
-    minimallyProcessedPct: 57.3
+    minimallyProcessedPct: 56.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -184,16 +184,16 @@ nutrition:
     ratios:
       oligos: 4.824
       fructose: 0.329
-      polyols: 0.005
-      lactose: 1.14
+      polyols: 0
+      lactose: 1.234
     perServing:
       fructan_g: 1.083
       gos_g: 0.365
       excessFructose_g: 0.049
-      lactose_g: 1.14
-      sorbitol_g: 0.001
+      lactose_g: 1.234
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.637
+      total_g: 2.73
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

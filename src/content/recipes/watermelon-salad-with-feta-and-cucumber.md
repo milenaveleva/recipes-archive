@@ -90,8 +90,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1194
+    energyKcal: 292
+    energyKj: 1220
     protein_g: 8.2
     fat_g: 22.6
     satFat_g: 7.8
@@ -99,14 +99,14 @@ nutrition:
     fiber_g: 1.2
     sugar_g: 10.6
     sodium_mg: 742
-    availableCarb_g: 13
+    availableCarb_g: 13.1
   glycemic:
     gi: 50
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 5
@@ -120,19 +120,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.3
-    nr: 37.4
-    lim: 27.1
+    nrf: 10
+    nr: 36.5
+    lim: 26.5
     penalties:
-      satFat: 13.6
+      satFat: 13.3
       freeSugar: 2.1
-      sodium: 11.3
-    coverage: 1
+      sodium: 11.1
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 41
       - name: "feta cheese"
-        pct: 38
+        pct: 37
       - name: "watermelon"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,7 +141,7 @@ nutrition:
     vitK: 35
     riboflavin: 30
     vitB12: 28
-    vitE: 22
+    vitE: 21
     pantothenicAcid: 17
     vitC: 16
     vitB6: 16
@@ -155,7 +155,7 @@ nutrition:
     thiamin: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 62.1
+    minimallyProcessedPct: 62.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -169,7 +169,7 @@ nutrition:
     ratios:
       oligos: 1.536
       fructose: 13.65
-      polyols: 1.575
+      polyols: 0.027
       lactose: 0.012
     perServing:
       fructan_g: 0.307
@@ -177,8 +177,8 @@ nutrition:
       excessFructose_g: 2.048
       lactose_g: 0.012
       sorbitol_g: 0
-      mannitol_g: 0.315
-      total_g: 2.682
+      mannitol_g: 0.005
+      total_g: 2.372
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -188,6 +188,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

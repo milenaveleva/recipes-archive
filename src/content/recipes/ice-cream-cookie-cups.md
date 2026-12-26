@@ -109,8 +109,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 493
-    energyKj: 2064
+    energyKcal: 486
+    energyKj: 2032
     protein_g: 10.5
     fat_g: 28.1
     satFat_g: 7.6
@@ -139,17 +139,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.3
-    nr: 28.2
-    lim: 12.8
+    nrf: 15.6
+    nr: 28.6
+    lim: 13
     penalties:
-      satFat: 7.7
-      freeSugar: 4
+      satFat: 7.9
+      freeSugar: 4.1
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 34
       - name: "vanilla ice cream"
@@ -173,8 +173,8 @@ nutrition:
     vitB6: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 1.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

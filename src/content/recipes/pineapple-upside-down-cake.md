@@ -138,8 +138,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 977
-    energyKj: 4087
+    energyKcal: 1002
+    energyKj: 4193
     protein_g: 12.6
     fat_g: 27.5
     satFat_g: 8.2
@@ -168,19 +168,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -1.7
-    nr: 25.1
-    lim: 26.7
+    nrf: -1.6
+    nr: 24.4
+    lim: 26.1
     penalties:
-      satFat: 4.2
-      freeSugar: 21.7
+      satFat: 4.1
+      freeSugar: 21.2
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 40
+        pct: 42
       - name: "gluten-free oat flour"
-        pct: 19
+        pct: 18
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -204,8 +204,8 @@ nutrition:
     riboflavin: 13
     vitK: 10
   processing:
-    minimallyProcessedPct: 96.8
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 3.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -223,7 +223,7 @@ nutrition:
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.29
+      fructan_g: 0.291
       gos_g: 0.183
       excessFructose_g: 9.249
       lactose_g: 0

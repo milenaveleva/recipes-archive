@@ -66,38 +66,38 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 263
-    energyKj: 1101
-    protein_g: 4
+    energyKcal: 268
+    energyKj: 1121
+    protein_g: 3.9
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 61.3
+    carbs_g: 63.3
     fiber_g: 4.9
     sugar_g: 4.2
     sodium_mg: 32
-    availableCarb_g: 56.4
+    availableCarb_g: 58.4
   glycemic:
     gi: 69
-    gl: 38
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 34.2
-    nr: 35
+    nrf: 33.5
+    nr: 34.3
     lim: 0.8
     penalties:
       satFat: 0.3
@@ -106,11 +106,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 59
+        pct: 61
       - name: "sweet potatoes"
         pct: 21
       - name: "chickpea flour"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -130,24 +130,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.868
-    estimatedShare: 0.038
+    load: 4.266
+    estimatedShare: 0.046
     ratios:
-      oligos: 4.868
+      oligos: 4.266
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.896
+      fructan_g: 0.715
       gos_g: 0.201
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.097
+      total_g: 0.916
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

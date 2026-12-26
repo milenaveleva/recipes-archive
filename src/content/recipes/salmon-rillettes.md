@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 64.1
     milliliters: 70.2373
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 22 ml lemon juice
@@ -90,11 +90,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 73
-    energyKj: 304
-    protein_g: 5.5
+    energyKcal: 70
+    energyKj: 293
+    protein_g: 4.7
     fat_g: 5.6
-    satFat_g: 0.8
+    satFat_g: 0.9
     carbs_g: 0.3
     fiber_g: 0
     sugar_g: 0.2
@@ -109,39 +109,39 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 13.3
-    nr: 31.6
-    lim: 18.3
+    nrf: 11.9
+    nr: 31.3
+    lim: 19.4
     penalties:
-      satFat: 5.7
+      satFat: 6.3
       freeSugar: 0.4
-      sodium: 12.2
+      sodium: 12.6
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 49
-      - name: "wild salmon fillet"
-        pct: 20
+        pct: 51
       - name: "smoked salmon"
         pct: 20
+      - name: "wild salmon fillet"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 27
-    niacin: 11
+    niacin: 10
   processing:
-    minimallyProcessedPct: 80.2
+    minimallyProcessedPct: 79.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -95,9 +95,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 917
-    protein_g: 8.8
+    energyKcal: 228
+    energyKj: 954
+    protein_g: 8.6
     fat_g: 13.3
     satFat_g: 5.1
     carbs_g: 20.1
@@ -119,33 +119,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
     score: 5
     band: moderate
-    nrf: 18.7
-    nr: 39.6
-    lim: 20.9
+    nrf: 17
+    nr: 37.1
+    lim: 20.1
     penalties:
-      satFat: 11.5
+      satFat: 11.1
       freeSugar: 0.1
-      sodium: 9.3
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "sweet corn kernels"
-        pct: 42
+        pct: 43
       - name: "feta"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     riboflavin: 31
-    niacin: 23
+    niacin: 22
     vitB12: 20
     vitB6: 18
     phosphorus: 16
@@ -154,11 +154,10 @@ nutrition:
     vitC: 11
     thiamin: 11
     copper: 11
-    vitE: 10
     vitK: 10
   processing:
-    minimallyProcessedPct: 67.7
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 68.9
+    ultraProcessedPct: 1.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,15 +173,15 @@ nutrition:
       oligos: 0.9
       fructose: 0.09
       polyols: 2.383
-      lactose: 0.217
+      lactose: 0.321
     perServing:
       fructan_g: 0.136
       gos_g: 0.05
       excessFructose_g: 0.013
-      lactose_g: 0.217
+      lactose_g: 0.321
       sorbitol_g: 0.477
       mannitol_g: 0
-      total_g: 0.893
+      total_g: 0.997
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

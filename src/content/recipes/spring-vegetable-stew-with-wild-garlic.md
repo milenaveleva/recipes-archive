@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: green asparagus
     grams: 100
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: high
     cooking: blanched
   - raw: 1 zucchini
@@ -126,23 +126,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1269
-    protein_g: 4.9
+    energyKcal: 295
+    energyKj: 1235
+    protein_g: 4.4
     fat_g: 26.5
     satFat_g: 3.8
-    carbs_g: 13
-    fiber_g: 5
-    sugar_g: 5.5
-    sodium_mg: 100
-    availableCarb_g: 7.9
+    carbs_g: 12.2
+    fiber_g: 4.7
+    sugar_g: 5
+    sodium_mg: 101
+    availableCarb_g: 7.4
   glycemic:
     gi: 23
-    gl: 2
+    gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 58
   nutriScore:
     grade: A
     points: 0
@@ -157,36 +157,37 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
-    nr: 53.2
-    lim: 7.7
+    nrf: 46.7
+    nr: 54.7
+    lim: 8
     penalties:
-      satFat: 6.2
+      satFat: 6.4
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 77
+        pct: 79
       - name: "green peas"
-        pct: 13
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 117
-    vitC: 44
-    vitE: 43
+    vitE: 44
+    vitC: 42
     manganese: 24
-    copper: 20
-    folate: 17
+    copper: 23
+    folate: 18
     thiamin: 16
+    riboflavin: 15
     niacin: 15
-    riboflavin: 14
     vitB6: 14
-    vitA: 11
-    iron: 11
+    vitA: 12
+    iron: 12
     magnesium: 11
     potassium: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 99.6
     ultraProcessedPct: 0.4
@@ -199,29 +200,27 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.083
-    estimatedShare: 0.47
+    load: 5.92
+    estimatedShare: 0.456
     ratios:
-      oligos: 6.083
-      fructose: 2.488
-      polyols: 0.273
+      oligos: 5.92
+      fructose: 2.572
+      polyols: 0.116
       lactose: 0
     perServing:
-      fructan_g: 1.181
+      fructan_g: 1.149
       gos_g: 0.035
-      excessFructose_g: 0.373
+      excessFructose_g: 0.386
       lactose_g: 0
-      sorbitol_g: 0.042
-      mannitol_g: 0.055
-      total_g: 1.686
+      sorbitol_g: 0.02
+      mannitol_g: 0.023
+      total_g: 1.613
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

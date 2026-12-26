@@ -96,8 +96,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 107
-    energyKj: 449
+    energyKcal: 109
+    energyKj: 457
     protein_g: 1.2
     fat_g: 5.7
     satFat_g: 1.1
@@ -127,27 +127,27 @@ nutrition:
     score: 3
     band: low
     nrf: 2.8
-    nr: 18
-    lim: 15.2
+    nr: 17.7
+    lim: 14.9
     penalties:
-      satFat: 5.1
-      freeSugar: 9.9
+      satFat: 5
+      freeSugar: 9.7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 34
       - name: "brown rice flour"
         pct: 33
       - name: "sugar"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 17
   processing:
-    minimallyProcessedPct: 87.8
-    ultraProcessedPct: 12.2
+    minimallyProcessedPct: 86.7
+    ultraProcessedPct: 13.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -179,7 +179,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

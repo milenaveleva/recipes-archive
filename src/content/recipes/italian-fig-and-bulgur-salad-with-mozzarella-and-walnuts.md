@@ -93,8 +93,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2598
+    energyKcal: 620
+    energyKj: 2595
     protein_g: 19
     fat_g: 31.1
     satFat_g: 8.1
@@ -111,8 +111,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -124,7 +124,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 21.1
-    nr: 28.7
+    nr: 28.8
     lim: 7.6
     penalties:
       satFat: 6.5
@@ -157,7 +157,7 @@ nutrition:
     iron: 15
     vitA: 14
     folate: 14
-    pantothenicAcid: 12
+    pantothenicAcid: 13
     selenium: 12
     potassium: 11
   processing:

@@ -129,12 +129,12 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 156
-    energyKj: 655
+    energyKcal: 163
+    energyKj: 684
     protein_g: 1.5
     fat_g: 3.3
     satFat_g: 0.6
-    carbs_g: 33.9
+    carbs_g: 33.8
     fiber_g: 3.6
     sugar_g: 28.6
     sodium_mg: 1
@@ -160,19 +160,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.7
-    nr: 25.7
-    lim: 10
+    nrf: 15
+    nr: 24.5
+    lim: 9.6
     penalties:
-      satFat: 1.9
-      freeSugar: 8.1
+      satFat: 1.8
+      freeSugar: 7.7
       sodium: 0
     coverage: 1
     energySources:
       - name: "pitted dates"
-        pct: 66
+        pct: 68
       - name: "walnuts"
-        pct: 19
+        pct: 18
       - name: "apple"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,21 +190,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.43
-    estimatedShare: 0.106
+    load: 8.642
+    estimatedShare: 0.103
     ratios:
       oligos: 0.432
       fructose: 7.257
-      polyols: 1.173
+      polyols: 1.385
       lactose: 0
     perServing:
       fructan_g: 0.07
       gos_g: 0.026
       excessFructose_g: 1.089
       lactose_g: 0
-      sorbitol_g: 0.235
+      sorbitol_g: 0.277
       mannitol_g: 0
-      total_g: 1.419
+      total_g: 1.462
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

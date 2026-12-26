@@ -60,8 +60,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 176
+    energyKcal: 41
+    energyKj: 172
     protein_g: 0.8
     fat_g: 0.2
     satFat_g: 0.1
@@ -90,21 +90,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.5
-    nr: 64.5
-    lim: 49
+    nrf: 15.9
+    nr: 65.9
+    lim: 50
     penalties:
       satFat: 1.7
-      freeSugar: 38.3
-      sodium: 9
-    coverage: 0.97
+      freeSugar: 39.1
+      sodium: 9.2
+    coverage: 0.98
     energySources:
       - name: "raw honey"
-        pct: 51
+        pct: 57
       - name: "coconut water"
-        pct: 36
+        pct: 32
       - name: "raspberries"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -139,6 +139,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

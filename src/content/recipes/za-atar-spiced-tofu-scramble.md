@@ -186,16 +186,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1316
+    energyKcal: 321
+    energyKj: 1345
     protein_g: 25.4
     fat_g: 14.5
     satFat_g: 2
-    carbs_g: 25.8
+    carbs_g: 25.9
     fiber_g: 7.4
     sugar_g: 5
     sodium_mg: 494
-    availableCarb_g: 18.4
+    availableCarb_g: 18.5
   glycemic:
     gi: 64
     gl: 11
@@ -210,26 +210,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.039
   balance:
     score: 7
     band: moderate
-    nrf: 63.7
-    nr: 74.6
-    lim: 10.8
+    nrf: 61.9
+    nr: 72.5
+    lim: 10.6
     penalties:
       satFat: 3.2
-      freeSugar: 0.8
-      sodium: 6.8
+      freeSugar: 0.7
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 46
+        pct: 48
       - name: "slices whole-wheat bread"
-        pct: 26
+        pct: 24
       - name: "nutritional yeast"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -249,37 +249,36 @@ nutrition:
     riboflavin: 23
     pantothenicAcid: 16
     vitB6: 16
-    vitE: 15
     vitK: 15
-    vitB12: 11
+    vitE: 14
     potassium: 11
   processing:
-    minimallyProcessedPct: 21.7
-    ultraProcessedPct: 25.6
+    minimallyProcessedPct: 21.5
+    ultraProcessedPct: 23.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.523
-    estimatedShare: 0.013
+    load: 2.503
+    estimatedShare: 0.003
     ratios:
       oligos: 2.197
       fructose: 2.498
-      polyols: 0.025
+      polyols: 0.005
       lactose: 0.003
     perServing:
       fructan_g: 0.311
       gos_g: 0.258
       excessFructose_g: 0.375
       lactose_g: 0.003
-      sorbitol_g: 0.005
+      sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.951
+      total_g: 0.947
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

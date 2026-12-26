@@ -61,7 +61,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 10
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp fish sauce
@@ -117,16 +117,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 739
-    energyKj: 3093
-    protein_g: 43.6
-    fat_g: 33.3
-    satFat_g: 12.4
-    carbs_g: 68.6
+    energyKcal: 692
+    energyKj: 2894
+    protein_g: 41.9
+    fat_g: 28.3
+    satFat_g: 11.6
+    carbs_g: 69
     fiber_g: 3.3
-    sugar_g: 4.1
+    sugar_g: 4.2
     sodium_mg: 1342
-    availableCarb_g: 65.3
+    availableCarb_g: 65.7
   glycemic:
     gi: 67
     gl: 43
@@ -141,46 +141,47 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: 0
+    band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 20.2
-    nr: 36.9
-    lim: 16.7
+    nrf: 21.2
+    nr: 38.5
+    lim: 17.3
     penalties:
       satFat: 8.4
-      freeSugar: 0.4
-      sodium: 7.9
+      freeSugar: 0.5
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 39
+        pct: 41
       - name: "cod fillet"
         pct: 21
       - name: "sunflower oil"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 149
-    niacin: 71
-    vitE: 57
-    magnesium: 50
-    copper: 38
-    vitB6: 27
+    niacin: 69
+    magnesium: 51
+    vitE: 45
+    copper: 39
+    vitB6: 28
+    pantothenicAcid: 26
+    thiamin: 24
     iron: 24
     potassium: 24
-    thiamin: 23
-    pantothenicAcid: 21
-    phosphorus: 20
+    phosphorus: 21
     zinc: 18
+    vitC: 16
     vitK: 15
   processing:
-    minimallyProcessedPct: 77.3
-    ultraProcessedPct: 13.5
+    minimallyProcessedPct: 81.2
+    ultraProcessedPct: 15.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -194,17 +195,17 @@ nutrition:
     estimatedShare: 0.869
     ratios:
       oligos: 2.586
-      fructose: 0.546
-      polyols: 0.11
+      fructose: 0.654
+      polyols: 0.013
       lactose: 0
     perServing:
       fructan_g: 0.489
       gos_g: 0.08
-      excessFructose_g: 0.082
+      excessFructose_g: 0.098
       lactose_g: 0
-      sorbitol_g: 0.022
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.673
+      total_g: 0.67
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -213,7 +214,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

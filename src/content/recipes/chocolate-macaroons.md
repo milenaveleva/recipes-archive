@@ -59,8 +59,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 748
+    energyKcal: 182
+    energyKj: 760
     protein_g: 2.5
     fat_g: 14.6
     satFat_g: 12.9
@@ -89,19 +89,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -25.2
-    nr: 18.3
-    lim: 43.6
+    nrf: -24.8
+    nr: 18
+    lim: 42.9
     penalties:
-      satFat: 36.1
-      freeSugar: 6.9
+      satFat: 35.6
+      freeSugar: 6.8
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "sweetened shredded coconut"
         pct: 83
       - name: "sugar"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

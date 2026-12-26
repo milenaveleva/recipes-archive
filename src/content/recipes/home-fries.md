@@ -40,7 +40,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 60.8
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: black pepper, to taste
@@ -61,11 +61,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1140
+    energyKcal: 275
+    energyKj: 1150
     protein_g: 3.8
     fat_g: 15.4
-    satFat_g: 2.2
+    satFat_g: 2.4
     carbs_g: 31.6
     fiber_g: 2.6
     sugar_g: 1.4
@@ -85,25 +85,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 5
     band: moderate
-    nrf: 25.1
-    nr: 29.2
-    lim: 4.1
+    nrf: 23.5
+    nr: 28.1
+    lim: 4.5
     penalties:
-      satFat: 3.9
+      satFat: 4.4
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "russet potatoes"
-        pct: 49
       - name: "garlic-infused olive oil"
+        pct: 50
+      - name: "russet potatoes"
         pct: 49
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -111,11 +111,11 @@ nutrition:
     vitB6: 34
     copper: 19
     potassium: 16
-    vitE: 15
     niacin: 15
+    vitE: 14
     manganese: 13
-    vitK: 11
     vitC: 10
+    vitK: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 100
@@ -146,6 +146,7 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

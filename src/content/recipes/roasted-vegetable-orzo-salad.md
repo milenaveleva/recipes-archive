@@ -59,7 +59,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 86 g chickpeas, dry
@@ -179,26 +179,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 817
-    energyKj: 3418
-    protein_g: 24
+    energyKcal: 801
+    energyKj: 3353
+    protein_g: 23.9
     fat_g: 34.1
-    satFat_g: 4.1
-    carbs_g: 113.2
-    fiber_g: 18.5
-    sugar_g: 22.1
+    satFat_g: 4.2
+    carbs_g: 109.9
+    fiber_g: 20.2
+    sugar_g: 19.6
     sodium_mg: 41
-    availableCarb_g: 94.7
+    availableCarb_g: 89.7
   glycemic:
     gi: 53
-    gl: 49
+    gl: 47
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -210,11 +210,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
-    nr: 49.2
-    lim: 3.8
+    nrf: 47.1
+    nr: 51
+    lim: 3.9
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 1.1
       sodium: 0.2
     coverage: 1
@@ -238,9 +238,9 @@ nutrition:
     folate: 43
     thiamin: 42
     magnesium: 40
+    vitE: 39
     pantothenicAcid: 39
     zinc: 39
-    vitE: 38
     phosphorus: 37
     vitA: 31
     iron: 28

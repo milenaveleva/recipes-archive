@@ -44,7 +44,7 @@ ingredients:
     quantity: 4
     item: slices whole-wheat sandwich bread
     grams: 112
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: grilled
   - raw: 10 g basil, fresh
@@ -58,20 +58,20 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1571
-    protein_g: 28.9
-    fat_g: 14.4
-    satFat_g: 9
-    carbs_g: 35.8
-    fiber_g: 5.1
-    sugar_g: 5.4
-    sodium_mg: 572
-    availableCarb_g: 30.8
+    energyKcal: 360
+    energyKj: 1507
+    protein_g: 29
+    fat_g: 15.4
+    satFat_g: 9.1
+    carbs_g: 28.8
+    fiber_g: 4.9
+    sugar_g: 5.7
+    sodium_mg: 632
+    availableCarb_g: 23.9
   glycemic:
-    gi: 53
+    gi: 69
     gl: 16
-    giBand: low
+    giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
@@ -82,83 +82,83 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 33.8
-    nr: 53.3
-    lim: 19.5
+    nrf: 36.9
+    nr: 58.4
+    lim: 21.5
     penalties:
-      satFat: 12
-      freeSugar: 0.9
-      sodium: 6.6
+      satFat: 12.7
+      freeSugar: 1.2
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 43
+        pct: 44
       - name: "slices whole-wheat sandwich bread"
-        pct: 40
+        pct: 37
       - name: "canned tuna in water"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    selenium: 116
-    niacin: 77
+    selenium: 97
+    niacin: 82
     vitB12: 77
-    manganese: 52
-    copper: 31
-    phosphorus: 30
-    riboflavin: 28
-    zinc: 28
-    vitB6: 27
+    manganese: 62
+    riboflavin: 32
+    phosphorus: 31
+    zinc: 30
+    vitK: 29
+    calcium: 27
+    copper: 27
     vitA: 26
-    vitK: 26
-    calcium: 23
-    thiamin: 22
+    thiamin: 25
+    vitB6: 25
     vitC: 19
-    magnesium: 18
-    iron: 17
-    pantothenicAcid: 15
-    folate: 12
+    magnesium: 19
+    vitE: 17
+    iron: 15
+    pantothenicAcid: 13
+    folate: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 6.2
-    ultraProcessedPct: 39.5
+    minimallyProcessedPct: 6.7
+    ultraProcessedPct: 37.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "slices whole-wheat sandwich bread"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 9
     band: high
     lowFodmap: false
-    load: 2.608
+    load: 5.24
     estimatedShare: 0
     ratios:
-      oligos: 0.993
-      fructose: 2.608
+      oligos: 0.869
+      fructose: 5.24
       polyols: 0
-      lactose: 0.229
+      lactose: 0.227
     perServing:
-      fructan_g: 0.174
-      gos_g: 0.121
-      excessFructose_g: 0.391
-      lactose_g: 0.229
+      fructan_g: 0.152
+      gos_g: 0.105
+      excessFructose_g: 0.786
+      lactose_g: 0.227
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.914
+      total_g: 1.27
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

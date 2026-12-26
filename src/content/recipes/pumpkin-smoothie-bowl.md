@@ -69,8 +69,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1570
+    energyKcal: 393
+    energyKj: 1646
     protein_g: 5.3
     fat_g: 11.6
     satFat_g: 9.7
@@ -99,21 +99,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.9
-    nr: 106.2
-    lim: 22.4
+    nrf: 80
+    nr: 101.4
+    lim: 21.3
     penalties:
-      satFat: 12.9
-      freeSugar: 9.2
-      sodium: 0.3
+      satFat: 12.3
+      freeSugar: 8.8
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "banana"
         pct: 32
       - name: "reduced-fat coconut milk"
-        pct: 25
+        pct: 26
       - name: "pumpkin purée"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -133,8 +133,8 @@ nutrition:
     folate: 16
     phosphorus: 13
   processing:
-    minimallyProcessedPct: 74.8
-    ultraProcessedPct: 25.2
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 25.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -145,7 +145,7 @@ nutrition:
     band: high
     lowFodmap: false
     load: 11.64
-    estimatedShare: 1
+    estimatedShare: 0.992
     ratios:
       oligos: 4.549
       fructose: 7.266
@@ -156,9 +156,9 @@ nutrition:
       gos_g: 0.058
       excessFructose_g: 1.09
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.02
       mannitol_g: 2.328
-      total_g: 4.361
+      total_g: 4.38
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -166,6 +166,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

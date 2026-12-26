@@ -29,7 +29,7 @@ ingredients:
     quantity: 4
     item: slices whole-wheat bread
     grams: 120
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: fried
   - raw: 3 eggs
@@ -109,23 +109,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 471
-    energyKj: 1969
-    protein_g: 21.8
-    fat_g: 22.3
-    satFat_g: 4.7
-    carbs_g: 51.9
-    fiber_g: 10.2
+    energyKcal: 448
+    energyKj: 1874
+    protein_g: 22
+    fat_g: 23.3
+    satFat_g: 4.8
+    carbs_g: 43.5
+    fiber_g: 9.7
     sugar_g: 9.2
-    sodium_mg: 337
-    availableCarb_g: 38.8
+    sodium_mg: 400
+    availableCarb_g: 31.2
   glycemic:
-    gi: 45
+    gi: 57
     gl: 17
-    giBand: low
+    giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: -1
@@ -133,55 +133,55 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
     score: 7
     band: moderate
-    nrf: 58.7
-    nr: 67.5
-    lim: 8.8
+    nrf: 61.8
+    nr: 72.1
+    lim: 10.3
     penalties:
-      satFat: 4.9
-      freeSugar: 0.8
-      sodium: 3.1
+      satFat: 5.4
+      freeSugar: 1
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
-        pct: 34
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "eggs"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 137
+    vitK: 141
     vitC: 102
-    selenium: 94
-    manganese: 74
+    manganese: 85
+    selenium: 74
     choline: 54
-    pantothenicAcid: 50
-    vitB6: 45
-    niacin: 42
-    copper: 42
-    riboflavin: 41
-    folate: 37
-    vitE: 31
-    thiamin: 30
-    phosphorus: 30
-    iron: 29
+    niacin: 48
+    pantothenicAcid: 48
+    riboflavin: 45
+    vitB6: 43
+    folate: 38
+    copper: 38
+    vitE: 34
+    thiamin: 32
+    phosphorus: 31
+    iron: 26
+    zinc: 26
     vitB12: 24
-    zinc: 24
-    magnesium: 21
+    magnesium: 23
+    potassium: 21
     vitA: 20
-    potassium: 20
-    calcium: 13
+    calcium: 17
   processing:
-    minimallyProcessedPct: 66.2
-    ultraProcessedPct: 33.8
+    minimallyProcessedPct: 67.8
+    ultraProcessedPct: 32.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -194,18 +194,18 @@ nutrition:
     load: 28.17
     estimatedShare: 0.001
     ratios:
-      oligos: 15.332
-      fructose: 3.3
+      oligos: 15.212
+      fructose: 6.12
       polyols: 28.17
-      lactose: 0.008
+      lactose: 0.006
     perServing:
-      fructan_g: 2.891
-      gos_g: 0.278
-      excessFructose_g: 0.495
-      lactose_g: 0.008
+      fructan_g: 2.871
+      gos_g: 0.261
+      excessFructose_g: 0.918
+      lactose_g: 0.006
       sorbitol_g: 0.005
       mannitol_g: 5.634
-      total_g: 9.31
+      total_g: 9.694
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -213,11 +213,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

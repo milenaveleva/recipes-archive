@@ -165,23 +165,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1307
-    protein_g: 18.4
-    fat_g: 11.3
+    energyKcal: 314
+    energyKj: 1316
+    protein_g: 18.1
+    fat_g: 11.2
     satFat_g: 1.2
-    carbs_g: 41.3
-    fiber_g: 9.5
-    sugar_g: 4.5
+    carbs_g: 39.9
+    fiber_g: 9.4
+    sugar_g: 4
     sodium_mg: 288
-    availableCarb_g: 31.8
+    availableCarb_g: 30.5
   glycemic:
     gi: 37
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -2
@@ -196,19 +196,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.2
-    nr: 68.2
-    lim: 6.1
+    nrf: 61.5
+    nr: 67.5
+    lim: 6
     penalties:
       satFat: 1.9
-      freeSugar: 0.2
+      freeSugar: 0.1
       sodium: 4
     coverage: 1
     energySources:
       - name: "large white beans"
-        pct: 41
+        pct: 39
       - name: "hemp seeds"
-        pct: 35
+        pct: 38
       - name: "leeks"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -219,8 +219,8 @@ nutrition:
     vitK: 69
     magnesium: 53
     phosphorus: 40
-    niacin: 35
     thiamin: 34
+    niacin: 34
     zinc: 34
     folate: 32
     iron: 29
@@ -266,7 +266,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

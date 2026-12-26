@@ -116,7 +116,7 @@ ingredients:
     unit: tbsp
     item: olive oil
     grams: 27.4
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -141,16 +141,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2050
+    energyKcal: 483
+    energyKj: 2022
     protein_g: 72
     fat_g: 13
-    satFat_g: 2.3
+    satFat_g: 2.4
     carbs_g: 21.3
     fiber_g: 3.3
-    sugar_g: 6.4
-    sodium_mg: 1396
-    availableCarb_g: 17.9
+    sugar_g: 5.9
+    sodium_mg: 1437
+    availableCarb_g: 18
   glycemic:
     gi: 44
     gl: 6
@@ -172,47 +172,47 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.4
-    nr: 75.1
-    lim: 14.8
+    nrf: 61.4
+    nr: 76.8
+    lim: 15.4
     penalties:
-      satFat: 2.3
+      satFat: 2.5
       freeSugar: 0
-      sodium: 12.4
+      sodium: 12.9
     coverage: 1
     energySources:
       - name: "mixed sea fish"
         pct: 39
       - name: "mixed seafood"
-        pct: 21
-      - name: "fish stock"
+        pct: 20
+      - name: "olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitB12: 166
-    niacin: 125
-    copper: 122
-    manganese: 100
-    selenium: 88
+    vitB12: 241
+    copper: 137
+    niacin: 128
+    manganese: 109
+    selenium: 97
     vitK: 71
-    vitE: 37
-    potassium: 37
+    vitE: 38
+    potassium: 38
     vitC: 35
+    riboflavin: 34
+    phosphorus: 34
     iron: 33
     magnesium: 31
-    riboflavin: 29
-    phosphorus: 29
     vitB6: 25
     choline: 25
     zinc: 23
-    calcium: 21
-    folate: 20
+    folate: 21
+    calcium: 20
     vitA: 19
-    thiamin: 14
-    pantothenicAcid: 12
+    thiamin: 15
+    pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 86.9
+    minimallyProcessedPct: 87.5
     ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
@@ -249,6 +249,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

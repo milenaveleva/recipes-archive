@@ -102,18 +102,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1975
-    protein_g: 11
+    energyKcal: 477
+    energyKj: 1996
+    protein_g: 10.9
     fat_g: 29
     satFat_g: 5.5
-    carbs_g: 46.7
+    carbs_g: 46.3
     fiber_g: 6.4
     sugar_g: 1.7
     sodium_mg: 378
-    availableCarb_g: 40.3
+    availableCarb_g: 39.9
   glycemic:
-    gi: 37
+    gi: 38
     gl: 14
     giBand: low
     glBand: medium
@@ -121,7 +121,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -133,29 +133,29 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.9
-    nr: 28.3
-    lim: 9.4
+    nrf: 17.7
+    nr: 27
+    lim: 9.3
     penalties:
       satFat: 5.8
       freeSugar: 0.1
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "tortilla chips"
-        pct: 51
+        pct: 52
       - name: "extra virgin olive oil"
         pct: 22
       - name: "black beans"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 33
+    vitE: 28
     riboflavin: 16
-    niacin: 15
     iron: 15
     copper: 15
+    niacin: 14
     vitB12: 14
     magnesium: 14
     thiamin: 12
@@ -165,7 +165,7 @@ nutrition:
     folate: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 37.9
+    minimallyProcessedPct: 36.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

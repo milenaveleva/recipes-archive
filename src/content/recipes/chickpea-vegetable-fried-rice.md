@@ -148,7 +148,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ white onion, diced
@@ -222,19 +222,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 505
-    energyKj: 2113
-    protein_g: 14.1
-    fat_g: 11.7
+    energyKcal: 487
+    energyKj: 2037
+    protein_g: 13.6
+    fat_g: 11.5
     satFat_g: 1.7
-    carbs_g: 89.4
-    fiber_g: 6.6
-    sugar_g: 10
+    carbs_g: 85.6
+    fiber_g: 6.5
+    sugar_g: 9.8
     sodium_mg: 929
-    availableCarb_g: 82.4
+    availableCarb_g: 78.7
   glycemic:
     gi: 65
-    gl: 52
+    gl: 50
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -253,17 +253,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34
-    nr: 45.5
-    lim: 11.5
+    nrf: 34.9
+    nr: 46.8
+    lim: 11.9
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 1.8
-      sodium: 8
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 57
+        pct: 56
       - name: "chickpeas"
         pct: 16
       - name: "sesame oil"
@@ -278,13 +278,13 @@ nutrition:
     niacin: 20
     folate: 19
     vitE: 17
-    iron: 17
+    iron: 16
     copper: 15
     vitB6: 14
     potassium: 13
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 97
+    minimallyProcessedPct: 96.8
     ultraProcessedPct: 0.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -299,7 +299,7 @@ nutrition:
     estimatedShare: 0.042
     ratios:
       oligos: 5.03
-      fructose: 3.23
+      fructose: 3.226
       polyols: 0.602
       lactose: 0
     perServing:
@@ -309,7 +309,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.12
       mannitol_g: 0
-      total_g: 1.767
+      total_g: 1.766
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

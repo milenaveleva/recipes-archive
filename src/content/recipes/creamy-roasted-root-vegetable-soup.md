@@ -118,7 +118,7 @@ ingredients:
     quantity: 0.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 7.5
+    grams: 6.8
     milliliters: 7.3934
     fdcId: 92008112
     matchConfidence: high
@@ -135,10 +135,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 213
-    energyKj: 889
+    energyKcal: 209
+    energyKj: 875
     protein_g: 4.2
-    fat_g: 13
+    fat_g: 12.9
     satFat_g: 1.5
     carbs_g: 21.7
     fiber_g: 3.9
@@ -166,17 +166,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.6
-    nr: 86.1
-    lim: 17.5
+    nrf: 69.6
+    nr: 87.4
+    lim: 17.7
     penalties:
       satFat: 3.6
       freeSugar: 0.5
-      sodium: 13.4
+      sodium: 13.6
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 28
+        pct: 29
       - name: "plant-based cooking cream"
         pct: 18
       - name: "parsley root"
@@ -185,7 +185,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 49
-    vitE: 41
+    vitE: 40
     vitC: 29
     vitK: 28
     potassium: 16
@@ -196,8 +196,8 @@ nutrition:
     magnesium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 77.7
-    ultraProcessedPct: 22.3
+    minimallyProcessedPct: 76.9
+    ultraProcessedPct: 23.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -208,29 +208,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.87
+    load: 8.876
     estimatedShare: 0.164
     ratios:
-      oligos: 8.87
-      fructose: 0.723
-      polyols: 8.05
+      oligos: 8.876
+      fructose: 1.074
+      polyols: 8.092
       lactose: 0
     perServing:
-      fructan_g: 1.6
+      fructan_g: 1.601
       gos_g: 0.221
-      excessFructose_g: 0.109
+      excessFructose_g: 0.161
       lactose_g: 0
-      sorbitol_g: 0.11
-      mannitol_g: 1.61
-      total_g: 3.65
+      sorbitol_g: 0.114
+      mannitol_g: 1.619
+      total_g: 3.716
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

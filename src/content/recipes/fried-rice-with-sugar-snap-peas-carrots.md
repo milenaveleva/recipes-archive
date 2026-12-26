@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, chopped
@@ -98,19 +98,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 475
-    energyKj: 1987
-    protein_g: 11.9
-    fat_g: 16.5
-    satFat_g: 3.1
-    carbs_g: 69.5
-    fiber_g: 4.8
+    energyKcal: 449
+    energyKj: 1880
+    protein_g: 11.6
+    fat_g: 16.3
+    satFat_g: 3.2
+    carbs_g: 66.5
+    fiber_g: 4.6
     sugar_g: 4
     sodium_mg: 624
-    availableCarb_g: 64.8
+    availableCarb_g: 61.9
   glycemic:
     gi: 67
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -122,27 +122,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 25.9
-    nr: 35
-    lim: 9.1
+    nrf: 26.8
+    nr: 36.5
+    lim: 9.7
     penalties:
-      satFat: 3.3
+      satFat: 3.5
       freeSugar: 0.1
-      sodium: 5.7
+      sodium: 6
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 62
+        pct: 60
       - name: "garlic-infused olive oil"
-        pct: 13
+        pct: 14
       - name: "eggs"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,8 +166,8 @@ nutrition:
     iron: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -175,30 +175,29 @@ nutrition:
       - "low-FODMAP hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.067
-    estimatedShare: 0.273
+    load: 2.372
+    estimatedShare: 1
     ratios:
-      oligos: 1.067
+      oligos: 1.072
       fructose: 0.417
-      polyols: 0.458
+      polyols: 2.372
       lactose: 0
     perServing:
-      fructan_g: 0.164
+      fructan_g: 0.165
       gos_g: 0.066
       excessFructose_g: 0.063
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.092
-      total_g: 0.384
+      sorbitol_g: 0.049
+      mannitol_g: 0.474
+      total_g: 0.818
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

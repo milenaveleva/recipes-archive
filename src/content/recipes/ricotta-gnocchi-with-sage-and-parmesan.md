@@ -56,7 +56,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1/4 tsp ground sage, divided
@@ -79,15 +79,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 307
-    energyKj: 1285
+    energyKj: 1286
     protein_g: 12.9
     fat_g: 23.4
-    satFat_g: 9.3
-    carbs_g: 11.9
+    satFat_g: 9.4
+    carbs_g: 11.5
     fiber_g: 0.4
     sugar_g: 0.2
     sodium_mg: 198
-    availableCarb_g: 11.5
+    availableCarb_g: 11.1
   glycemic:
     gi: 62
     gl: 7
@@ -102,18 +102,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 4
     band: low
-    nrf: 13.5
-    nr: 31.3
-    lim: 17.9
+    nrf: 12.7
+    nr: 30.8
+    lim: 18.1
     penalties:
-      satFat: 15.1
+      satFat: 15.3
       freeSugar: 0
       sodium: 2.8
     coverage: 1
@@ -121,7 +121,7 @@ nutrition:
       - name: "ricotta"
         pct: 30
       - name: "olive oil"
-        pct: 29
+        pct: 30
       - name: "Parmigiano-Reggiano"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,12 +134,12 @@ nutrition:
     vitB12: 16
     vitA: 15
     selenium: 14
-    vitE: 12
     phosphorus: 12
+    vitE: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 45.9
-    ultraProcessedPct: 29.9
+    minimallyProcessedPct: 45.7
+    ultraProcessedPct: 30.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -169,7 +169,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

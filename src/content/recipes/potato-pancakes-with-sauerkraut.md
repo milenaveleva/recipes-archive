@@ -86,8 +86,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 107
-    energyKj: 449
+    energyKcal: 104
+    energyKj: 436
     protein_g: 3
     fat_g: 5.5
     satFat_g: 0.9
@@ -117,17 +117,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.2
-    nr: 49.9
-    lim: 12.7
+    nrf: 36.7
+    nr: 49.8
+    lim: 13.1
     penalties:
-      satFat: 4.3
+      satFat: 4.5
       freeSugar: 0
-      sodium: 8.4
+      sodium: 8.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
       - name: "potatoes"
         pct: 27
       - name: "whole-wheat flour"
@@ -140,7 +140,7 @@ nutrition:
     vitC: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

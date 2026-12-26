@@ -55,7 +55,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 86
-    energyKj: 361
+    energyKj: 359
     protein_g: 1.8
     fat_g: 1.9
     satFat_g: 0.3
@@ -84,8 +84,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82
-    nr: 87.8
+    nrf: 82.3
+    nr: 88.2
     lim: 5.8
     penalties:
       satFat: 2
@@ -94,7 +94,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 79
+        pct: 80
       - name: "pumpkin purée"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -104,7 +104,7 @@ nutrition:
     manganese: 12
     copper: 11
   processing:
-    minimallyProcessedPct: 20.7
+    minimallyProcessedPct: 20.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -133,13 +133,14 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

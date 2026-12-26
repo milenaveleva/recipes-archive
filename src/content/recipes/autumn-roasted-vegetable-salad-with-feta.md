@@ -67,7 +67,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 100 g rocket
@@ -129,23 +129,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2041
-    protein_g: 24.9
-    fat_g: 20.8
+    energyKcal: 513
+    energyKj: 2148
+    protein_g: 25.2
+    fat_g: 20.9
     satFat_g: 8.9
-    carbs_g: 62
-    fiber_g: 15.3
-    sugar_g: 32.5
-    sodium_mg: 982
-    availableCarb_g: 44.5
+    carbs_g: 64.5
+    fiber_g: 15
+    sugar_g: 33.9
+    sodium_mg: 980
+    availableCarb_g: 47.4
   glycemic:
-    gi: 39
-    gl: 17
+    gi: 38
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 42
+    measuredGiPct: 46
   nutriScore:
     grade: A
     points: -5
@@ -160,48 +160,48 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 188.8
-    nr: 206.7
-    lim: 17.8
+    nrf: 186.7
+    nr: 203.6
+    lim: 16.9
     penalties:
-      satFat: 9.1
+      satFat: 8.6
       freeSugar: 0
-      sodium: 8.8
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "feta cheese"
-        pct: 28
+        pct: 26
       - name: "Hokkaido pumpkin"
-        pct: 13
-      - name: "Brussels sprouts"
+        pct: 15
+      - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 608
+    vitC: 616
     vitK: 253
-    vitA: 169
+    vitA: 177
     vitB6: 104
     riboflavin: 102
     copper: 87
     folate: 80
     manganese: 80
-    vitE: 71
+    vitE: 77
     niacin: 68
-    potassium: 64
+    potassium: 65
     pantothenicAcid: 59
     thiamin: 54
     phosphorus: 47
     magnesium: 41
     zinc: 41
-    iron: 37
     vitB12: 35
-    calcium: 34
+    iron: 35
+    calcium: 33
     selenium: 21
     choline: 16
   processing:
-    minimallyProcessedPct: 67.7
-    ultraProcessedPct: 4.6
+    minimallyProcessedPct: 69.6
+    ultraProcessedPct: 4.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -211,21 +211,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.164
-    estimatedShare: 0.057
+    load: 14.497
+    estimatedShare: 0.044
     ratios:
-      oligos: 8.336
-      fructose: 9.675
+      oligos: 8.337
+      fructose: 13.009
       polyols: 9.947
       lactose: 0.105
     perServing:
       fructan_g: 1.496
       gos_g: 0.212
-      excessFructose_g: 1.451
+      excessFructose_g: 1.951
       lactose_g: 0.105
       sorbitol_g: 0.298
       mannitol_g: 1.989
-      total_g: 5.551
+      total_g: 6.052
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -236,6 +236,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

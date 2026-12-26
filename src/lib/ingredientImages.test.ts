@@ -1,11 +1,10 @@
 import { describe, it, expect } from 'vitest';
 import { existsSync, readFileSync } from 'node:fs';
 import { ingredientImages, imageKey } from './ingredientImages';
-// @ts-expect-error plain ESM build script without types
 import { collect, keyFor } from '../../scripts/build-ingredient-images.mjs';
 import overridesJson from '../../scripts/ingredient-images.json';
 
-const overrides: Record<string, { sameAs?: string }> = overridesJson;
+const overrides = overridesJson as Record<string, { sameAs?: string }>;
 
 const FREE = /^(cc0|public domain|pd\b|cc[- ]by(-sa)?[- ]\d)/i;
 

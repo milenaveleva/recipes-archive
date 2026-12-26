@@ -109,8 +109,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2493
+    energyKcal: 592
+    energyKj: 2478
     protein_g: 20.1
     fat_g: 46.3
     satFat_g: 8.3
@@ -140,11 +140,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.2
-    nr: 51.9
-    lim: 16.7
+    nrf: 35.4
+    nr: 52.2
+    lim: 16.8
     penalties:
-      satFat: 6.9
+      satFat: 7
       freeSugar: 0.1
       sodium: 9.7
     coverage: 1
@@ -154,7 +154,7 @@ nutrition:
       - name: "Greek yogurt"
         pct: 16
       - name: "heads pointed cabbage"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -179,8 +179,8 @@ nutrition:
     iron: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 88.8
-    ultraProcessedPct: 8.8
+    minimallyProcessedPct: 89.1
+    ultraProcessedPct: 8.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -188,33 +188,33 @@ nutrition:
       - "whole-wheat panko breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.793
-    estimatedShare: 0
+    load: 4.185
+    estimatedShare: 0.956
     ratios:
       oligos: 1.734
       fructose: 0.018
       polyols: 0.82
-      lactose: 2.793
+      lactose: 4.185
     perServing:
       fructan_g: 0.119
       gos_g: 0.386
       excessFructose_g: 0.003
-      lactose_g: 2.793
+      lactose_g: 4.185
       sorbitol_g: 0.164
       mannitol_g: 0
-      total_g: 3.465
+      total_g: 4.857
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

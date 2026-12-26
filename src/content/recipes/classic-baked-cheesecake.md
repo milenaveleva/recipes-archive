@@ -83,8 +83,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 383
-    energyKj: 1602
-    protein_g: 9.4
+    energyKj: 1603
+    protein_g: 9.2
     fat_g: 28.9
     satFat_g: 14.7
     carbs_g: 22.3
@@ -112,8 +112,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.3
-    nr: 21.1
+    nrf: -6.4
+    nr: 21
     lim: 27.4
     penalties:
       satFat: 19.2
@@ -139,8 +139,8 @@ nutrition:
     niacin: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 26.8
-    ultraProcessedPct: 73.2
+    minimallyProcessedPct: 27.3
+    ultraProcessedPct: 72.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: frozen strawberries
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -103,18 +103,18 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1836
-    protein_g: 18.3
-    fat_g: 18.1
+    energyKcal: 443
+    energyKj: 1852
+    protein_g: 18.2
+    fat_g: 18
     satFat_g: 2.5
-    carbs_g: 57.5
-    fiber_g: 9.6
-    sugar_g: 23.4
+    carbs_g: 56.7
+    fiber_g: 9.7
+    sugar_g: 23.6
     sodium_mg: 58
-    availableCarb_g: 47.9
+    availableCarb_g: 47
   glycemic:
-    gi: 41
+    gi: 42
     gl: 19
     giBand: low
     glBand: medium
@@ -133,40 +133,40 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 48.8
-    lim: 5.3
+    nrf: 45.3
+    nr: 50.6
+    lim: 5.2
     penalties:
       satFat: 2.8
-      freeSugar: 1.8
+      freeSugar: 1.9
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "split red lentils"
-        pct: 26
+        pct: 24
       - name: "hemp hearts"
-        pct: 19
+        pct: 20
       - name: "peanut butter"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 112
     copper: 89
+    vitC: 47
     niacin: 46
     magnesium: 44
     phosphorus: 38
-    vitC: 37
     thiamin: 33
     zinc: 31
     iron: 24
     vitB6: 19
     folate: 19
     potassium: 16
-    vitE: 14
+    vitE: 13
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 85.2
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -179,17 +179,17 @@ nutrition:
     estimatedShare: 0.689
     ratios:
       oligos: 3.393
-      fructose: 1.991
+      fructose: 0.825
       polyols: 0.386
       lactose: 0.011
     perServing:
       fructan_g: 0.465
       gos_g: 0.537
-      excessFructose_g: 0.299
+      excessFructose_g: 0.124
       lactose_g: 0.011
       sorbitol_g: 0.077
       mannitol_g: 0
-      total_g: 1.388
+      total_g: 1.213
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

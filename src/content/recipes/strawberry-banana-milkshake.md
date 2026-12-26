@@ -20,7 +20,7 @@ ingredients:
     item: strawberries
     note: fresh or frozen
     grams: 300
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -62,16 +62,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1789
-    protein_g: 6.4
-    fat_g: 2.2
+    energyKcal: 435
+    energyKj: 1819
+    protein_g: 6.5
+    fat_g: 1.9
     satFat_g: 0.7
     carbs_g: 103.8
-    fiber_g: 14.9
-    sugar_g: 67.6
-    sodium_mg: 262
-    availableCarb_g: 87.2
+    fiber_g: 15.2
+    sugar_g: 69.5
+    sodium_mg: 259
+    availableCarb_g: 87
   glycemic:
     gi: 47
     gl: 42
@@ -90,31 +90,31 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
-    band: moderate
-    nrf: 74.8
-    nr: 94.4
-    lim: 19.7
+    score: 8
+    band: high
+    nrf: 87.1
+    nr: 106.6
+    lim: 19.5
     penalties:
-      satFat: 0.9
+      satFat: 0.8
       freeSugar: 16.1
-      sodium: 2.7
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "frozen bananas"
-        pct: 49
+        pct: 51
       - name: "strawberries"
         pct: 22
       - name: "raw honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 225
+    vitC: 283
     manganese: 95
     vitB6: 65
     copper: 50
-    potassium: 41
+    potassium: 43
     magnesium: 39
     folate: 32
     riboflavin: 30
@@ -124,6 +124,7 @@ nutrition:
     iron: 15
     phosphorus: 14
     selenium: 11
+    calcium: 10
     zinc: 10
   processing:
     minimallyProcessedPct: 100
@@ -135,21 +136,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.837
+    load: 13.006
     estimatedShare: 0
     ratios:
       oligos: 4.309
-      fructose: 19.837
-      polyols: 0
+      fructose: 12.837
+      polyols: 0.169
       lactose: 0
     perServing:
       fructan_g: 0.876
       gos_g: 0.016
-      excessFructose_g: 2.976
+      excessFructose_g: 1.926
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.034
       mannitol_g: 0
-      total_g: 3.868
+      total_g: 2.852
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -157,7 +158,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -84,19 +84,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 531
-    energyKj: 2222
-    protein_g: 8.8
-    fat_g: 9.9
-    satFat_g: 6.7
-    carbs_g: 108.7
-    fiber_g: 8.4
-    sugar_g: 36.2
+    energyKcal: 524
+    energyKj: 2194
+    protein_g: 8.4
+    fat_g: 9.6
+    satFat_g: 6.6
+    carbs_g: 105.1
+    fiber_g: 8
+    sugar_g: 36.1
     sodium_mg: 12
-    availableCarb_g: 100.3
+    availableCarb_g: 97
   glycemic:
-    gi: 65
-    gl: 65
+    gi: 64
+    gl: 62
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -114,21 +114,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.3
+    nrf: 18.2
     nr: 32.4
-    lim: 14.1
+    lim: 14.2
     penalties:
       satFat: 6.3
-      freeSugar: 7.7
+      freeSugar: 7.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "brown glutinous rice"
-        pct: 61
+        pct: 58
       - name: "honey"
-        pct: 14
+        pct: 16
       - name: "reduced-fat coconut milk"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -147,8 +147,8 @@ nutrition:
     vitE: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 88.1
-    ultraProcessedPct: 11.9
+    minimallyProcessedPct: 87.1
+    ultraProcessedPct: 12.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -178,7 +178,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -107,11 +107,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 879
-    energyKj: 3677
-    protein_g: 31.7
-    fat_g: 52.1
-    satFat_g: 33.3
+    energyKcal: 888
+    energyKj: 3716
+    protein_g: 30.6
+    fat_g: 52
+    satFat_g: 33.6
     carbs_g: 78
     fiber_g: 7.3
     sugar_g: 8.7
@@ -126,7 +126,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -138,19 +138,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.3
-    nr: 26.7
-    lim: 20.4
+    nrf: 5.2
+    nr: 25.5
+    lim: 20.3
     penalties:
-      satFat: 19
+      satFat: 18.9
       freeSugar: 0.1
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "coconut cream"
-        pct: 38
+        pct: 39
       - name: "brown rice"
-        pct: 33
+        pct: 32
       - name: "olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,23 +158,23 @@ nutrition:
   micronutrients:
     manganese: 173
     copper: 121
-    niacin: 72
+    niacin: 71
     phosphorus: 50
     magnesium: 41
     zinc: 39
     thiamin: 34
     vitB6: 32
-    vitE: 31
     iron: 27
     selenium: 27
+    vitE: 26
+    pantothenicAcid: 25
     potassium: 22
-    pantothenicAcid: 21
-    vitK: 14
     vitC: 13
+    vitK: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 61.4
-    ultraProcessedPct: 37.5
+    minimallyProcessedPct: 59.7
+    ultraProcessedPct: 39.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -188,22 +188,21 @@ nutrition:
     estimatedShare: 0.106
     ratios:
       oligos: 23.072
-      fructose: 0.77
+      fructose: 0.73
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 4.435
       gos_g: 0.313
-      excessFructose_g: 0.116
+      excessFructose_g: 0.11
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.864
+      total_g: 4.858
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

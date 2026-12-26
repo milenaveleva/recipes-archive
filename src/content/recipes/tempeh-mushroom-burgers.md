@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: white button mushrooms
     grams: 227
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: baked
   - raw: 60 g baby spinach
@@ -170,19 +170,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1040
-    protein_g: 19.1
-    fat_g: 8.1
+    energyKcal: 258
+    energyKj: 1079
+    protein_g: 18.8
+    fat_g: 8
     satFat_g: 1
-    carbs_g: 29.6
-    fiber_g: 10.8
-    sugar_g: 2.7
-    sodium_mg: 212
-    availableCarb_g: 18.8
+    carbs_g: 33.1
+    fiber_g: 10.2
+    sugar_g: 3.4
+    sodium_mg: 211
+    availableCarb_g: 22.1
   glycemic:
-    gi: 33
-    gl: 6
+    gi: 30
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -201,30 +201,30 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.7
-    nr: 74.3
-    lim: 6.6
+    nrf: 64.5
+    nr: 70.9
+    lim: 6.4
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 0.8
-      sodium: 3.7
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 40
+        pct: 44
       - name: "black beans"
-        pct: 23
+        pct: 19
       - name: "oat flour"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 90
+    copper: 86
     vitK: 73
     manganese: 68
-    niacin: 48
-    selenium: 43
-    riboflavin: 42
+    niacin: 47
+    riboflavin: 40
+    selenium: 32
     magnesium: 29
     phosphorus: 28
     iron: 25
@@ -254,27 +254,29 @@ nutrition:
     ratios:
       oligos: 4.368
       fructose: 0.718
-      polyols: 3.689
+      polyols: 3.743
       lactose: 0
     perServing:
       fructan_g: 0.809
       gos_g: 0.212
       excessFructose_g: 0.108
       lactose_g: 0
-      sorbitol_g: 0.044
-      mannitol_g: 0.738
-      total_g: 1.91
+      sorbitol_g: 0.051
+      mannitol_g: 0.749
+      total_g: 1.928
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

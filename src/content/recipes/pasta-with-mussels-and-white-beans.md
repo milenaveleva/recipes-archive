@@ -49,7 +49,7 @@ ingredients:
     quantity: 8
     item: cherry tomatoes
     grams: 120
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 1 bunch fresh parsley
@@ -96,19 +96,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 492
-    energyKj: 2060
-    protein_g: 21.5
+    energyKcal: 484
+    energyKj: 2024
+    protein_g: 21.2
     fat_g: 13.5
     satFat_g: 2
-    carbs_g: 77.8
+    carbs_g: 75.3
     fiber_g: 12
-    sugar_g: 4.2
-    sodium_mg: 116
-    availableCarb_g: 65.8
+    sugar_g: 4.1
+    sodium_mg: 115
+    availableCarb_g: 63.3
   glycemic:
     gi: 47
-    gl: 30
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -127,9 +127,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 43.7
-    lim: 3
+    nrf: 41.4
+    nr: 44.5
+    lim: 3.1
     penalties:
       satFat: 2
       freeSugar: 0
@@ -139,7 +139,7 @@ nutrition:
       - name: "whole-wheat pasta (preferably cavatelli or fusilli)"
         pct: 57
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "white beans"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -153,14 +153,14 @@ nutrition:
     niacin: 56
     zinc: 36
     magnesium: 33
-    iron: 31
     phosphorus: 31
+    iron: 30
     thiamin: 29
     folate: 27
-    vitC: 21
-    vitE: 20
+    vitC: 22
     riboflavin: 19
     pantothenicAcid: 19
+    vitE: 18
     vitB6: 17
     potassium: 13
   processing:
@@ -173,15 +173,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.294
+    load: 4.296
     estimatedShare: 0.127
     ratios:
-      oligos: 4.294
+      oligos: 4.296
       fructose: 0.947
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.798
+      fructan_g: 0.799
       gos_g: 0.309
       excessFructose_g: 0.142
       lactose_g: 0
@@ -192,7 +192,6 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

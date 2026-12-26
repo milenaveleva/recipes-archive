@@ -79,9 +79,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 702
-    energyKj: 2935
-    protein_g: 42.9
+    energyKcal: 669
+    energyKj: 2799
+    protein_g: 42
     fat_g: 13.8
     satFat_g: 5.3
     carbs_g: 101.5
@@ -110,17 +110,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.2
-    nr: 40.6
-    lim: 6.4
+    nrf: 35.6
+    nr: 42.3
+    lim: 6.7
     penalties:
-      satFat: 3.8
+      satFat: 4
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 66
+        pct: 65
       - name: "grated light cheese"
         pct: 11
       - name: "plain cottage cheese"
@@ -130,7 +130,7 @@ nutrition:
   micronutrients:
     manganese: 213
     selenium: 109
-    niacin: 86
+    niacin: 85
     copper: 77
     phosphorus: 68
     zinc: 56
@@ -147,8 +147,8 @@ nutrition:
     folate: 16
     vitA: 13
   processing:
-    minimallyProcessedPct: 80.8
-    ultraProcessedPct: 8.7
+    minimallyProcessedPct: 80.3
+    ultraProcessedPct: 8.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

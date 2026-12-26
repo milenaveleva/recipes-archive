@@ -168,16 +168,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 316
-    energyKj: 1323
-    protein_g: 16.6
+    energyKcal: 305
+    energyKj: 1276
+    protein_g: 16.3
     fat_g: 5.1
     satFat_g: 0.6
-    carbs_g: 55.6
-    fiber_g: 12
-    sugar_g: 12.9
+    carbs_g: 54.5
+    fiber_g: 12.1
+    sugar_g: 14.2
     sodium_mg: 60
-    availableCarb_g: 43.6
+    availableCarb_g: 42.5
   glycemic:
     gi: 36
     gl: 14
@@ -199,19 +199,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.7
-    nr: 69.8
-    lim: 2.1
+    nrf: 70
+    nr: 72.2
+    lim: 2.2
     penalties:
-      satFat: 0.9
+      satFat: 1
       freeSugar: 0.4
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 69
+        pct: 66
       - name: "plant-based yogurt"
-        pct: 10
+        pct: 11
       - name: "yellow onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -222,7 +222,7 @@ nutrition:
     vitC: 45
     folate: 44
     copper: 43
-    niacin: 27
+    niacin: 26
     iron: 26
     riboflavin: 22
     vitB6: 22
@@ -236,8 +236,8 @@ nutrition:
     vitA: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 89.8
-    ultraProcessedPct: 10.2
+    minimallyProcessedPct: 88.5
+    ultraProcessedPct: 11.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -253,7 +253,7 @@ nutrition:
     ratios:
       oligos: 14.829
       fructose: 0.584
-      polyols: 0.263
+      polyols: 0.193
       lactose: 0
     perServing:
       fructan_g: 2.726
@@ -261,8 +261,8 @@ nutrition:
       excessFructose_g: 0.088
       lactose_g: 0
       sorbitol_g: 0.039
-      mannitol_g: 0.053
-      total_g: 3.449
+      mannitol_g: 0.004
+      total_g: 3.4
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -272,7 +272,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

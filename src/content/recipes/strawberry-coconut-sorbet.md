@@ -20,7 +20,7 @@ ingredients:
     item: strawberries
     note: halved and frozen
     grams: 300
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 240 ml coconut cream, frozen in cubes
@@ -63,15 +63,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 786
+    energyKcal: 196
+    energyKj: 822
     protein_g: 1.8
     fat_g: 14
     satFat_g: 12.3
     carbs_g: 15.9
     fiber_g: 1.9
-    sugar_g: 12.8
-    sodium_mg: 4
+    sugar_g: 13.1
+    sodium_mg: 3
     availableCarb_g: 14
   glycemic:
     gi: 50
@@ -87,32 +87,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -6.1
-    nr: 35.6
-    lim: 41.6
+    nrf: -1.4
+    nr: 38.4
+    lim: 39.8
     penalties:
-      satFat: 32.8
-      freeSugar: 8.8
+      satFat: 31.3
+      freeSugar: 8.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "coconut cream"
-        pct: 70
+        pct: 71
       - name: "maple syrup"
         pct: 19
       - name: "strawberries"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 48
-    vitC: 35
+    vitC: 45
     copper: 20
     riboflavin: 14
   processing:
@@ -122,24 +122,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.519
-    estimatedShare: 0
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.471
+    estimatedShare: 0.82
     ratios:
       oligos: 0.471
-      fructose: 1.519
+      fructose: 0.352
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.117
       gos_g: 0.024
-      excessFructose_g: 0.228
+      excessFructose_g: 0.053
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.369
+      total_g: 0.194
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

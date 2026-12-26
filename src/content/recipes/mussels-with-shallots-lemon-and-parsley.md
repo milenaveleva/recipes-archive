@@ -95,9 +95,9 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 426
-    energyKj: 1784
-    protein_g: 22.1
+    energyKcal: 403
+    energyKj: 1687
+    protein_g: 18.4
     fat_g: 23
     satFat_g: 3.5
     carbs_g: 32.7
@@ -113,8 +113,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.8
-    nr: 50.4
-    lim: 13.6
+    nrf: 35.3
+    nr: 49.7
+    lim: 14.4
     penalties:
-      satFat: 4.1
-      freeSugar: 1.2
-      sodium: 8.3
+      satFat: 4.3
+      freeSugar: 1.3
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 41
       - name: "whole-wheat bread"
         pct: 30
       - name: "mussels"
-        pct: 25
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,8 +148,8 @@ nutrition:
     manganese: 219
     selenium: 116
     vitK: 68
-    niacin: 49
-    vitE: 41
+    niacin: 46
+    vitE: 35
     thiamin: 35
     iron: 35
     riboflavin: 28
@@ -165,8 +165,8 @@ nutrition:
     potassium: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 69.6
-    ultraProcessedPct: 30.4
+    minimallyProcessedPct: 69.2
+    ultraProcessedPct: 30.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,11 +196,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

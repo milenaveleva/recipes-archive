@@ -115,8 +115,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 75
-    energyKj: 314
+    energyKcal: 74
+    energyKj: 312
     protein_g: 0.8
     fat_g: 6.1
     satFat_g: 0.6
@@ -126,12 +126,12 @@ nutrition:
     sodium_mg: 21
     availableCarb_g: 3.7
   glycemic:
-    gi: 49
+    gi: 50
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: B
     points: 1
@@ -143,19 +143,19 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 48.2
-    nr: 56.9
-    lim: 8.7
+    nrf: 48.6
+    nr: 57.4
+    lim: 8.8
     penalties:
-      satFat: 3.8
+      satFat: 3.9
       freeSugar: 3.7
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 68
+        pct: 69
       - name: "sugar"
         pct: 7
       - name: "lactose-free plain whole-milk yogurt"
@@ -176,21 +176,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.369
-    estimatedShare: 0
+    load: 0.474
+    estimatedShare: 0.886
     ratios:
-      oligos: 0.13
+      oligos: 0.132
       fructose: 0.302
-      polyols: 0.092
+      polyols: 0.474
       lactose: 0
     perServing:
       fructan_g: 0.023
       gos_g: 0.003
       excessFructose_g: 0.045
       lactose_g: 0
-      sorbitol_g: 0.014
-      mannitol_g: 0.018
-      total_g: 0.103
+      sorbitol_g: 0.023
+      mannitol_g: 0.095
+      total_g: 0.19
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -198,9 +198,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -140,7 +140,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 18
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -168,16 +168,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1724
-    protein_g: 16.9
-    fat_g: 19.5
-    satFat_g: 3.5
+    energyKcal: 417
+    energyKj: 1744
+    protein_g: 16.7
+    fat_g: 20
+    satFat_g: 3.6
     carbs_g: 44.7
-    fiber_g: 4.7
-    sugar_g: 6.1
+    fiber_g: 4.6
+    sugar_g: 5.9
     sodium_mg: 979
-    availableCarb_g: 40
+    availableCarb_g: 40.1
   glycemic:
     gi: 63
     gl: 23
@@ -199,19 +199,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.8
-    nr: 39.7
-    lim: 14.9
+    nrf: 22.7
+    nr: 37.5
+    lim: 14.8
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 0.3
-      sodium: 10.3
+      sodium: 10.2
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "eggs"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -225,19 +225,19 @@ nutrition:
     thiamin: 43
     folate: 33
     phosphorus: 31
-    vitE: 29
     choline: 28
     zinc: 28
+    vitE: 26
     vitB6: 26
     vitB12: 21
     manganese: 21
     potassium: 20
-    iron: 19
+    iron: 16
     magnesium: 16
     vitA: 14
   processing:
-    minimallyProcessedPct: 51.8
-    ultraProcessedPct: 11.9
+    minimallyProcessedPct: 53.4
+    ultraProcessedPct: 12
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -253,7 +253,7 @@ nutrition:
     ratios:
       oligos: 15.842
       fructose: 0.52
-      polyols: 10.496
+      polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 2.988
@@ -261,8 +261,8 @@ nutrition:
       excessFructose_g: 0.078
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
-      total_g: 5.6
+      mannitol_g: 2.242
+      total_g: 5.742
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -274,7 +274,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

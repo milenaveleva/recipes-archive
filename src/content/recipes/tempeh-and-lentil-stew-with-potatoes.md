@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp low-sodium soy sauce
@@ -165,76 +165,76 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2268
+    energyKcal: 553
+    energyKj: 2312
     protein_g: 29.1
     fat_g: 17.4
-    satFat_g: 2.5
-    carbs_g: 74.2
-    fiber_g: 37.8
-    sugar_g: 13.5
-    sodium_mg: 1288
-    availableCarb_g: 36.1
+    satFat_g: 2.6
+    carbs_g: 78.6
+    fiber_g: 17.2
+    sugar_g: 13
+    sodium_mg: 1290
+    availableCarb_g: 61.1
   glycemic:
-    gi: 19
-    gl: 7
+    gi: 42
+    gl: 25
     giBand: low
-    glBand: low
+    glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -3
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
     score: 7
     band: moderate
-    nrf: 68.9
-    nr: 82
-    lim: 13.1
+    nrf: 55
+    nr: 68
+    lim: 13
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 0.5
-      sodium: 10.3
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 25
+        pct: 27
       - name: "Yukon Gold potatoes"
         pct: 22
       - name: "green lentils"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 108
-    manganese: 95
+    copper: 110
+    manganese: 97
     niacin: 68
-    vitC: 62
+    vitC: 65
     vitA: 41
-    vitB6: 39
-    potassium: 39
-    phosphorus: 37
-    magnesium: 35
+    potassium: 41
+    vitB6: 40
+    phosphorus: 38
+    magnesium: 36
+    iron: 35
     riboflavin: 34
-    iron: 34
+    thiamin: 33
     vitK: 32
-    thiamin: 32
-    zinc: 27
-    folate: 26
-    vitE: 25
-    pantothenicAcid: 19
-    calcium: 15
+    folate: 28
+    zinc: 28
+    vitE: 24
+    pantothenicAcid: 22
+    calcium: 16
   processing:
-    minimallyProcessedPct: 91.3
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 91.5
+    ultraProcessedPct: 3.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -245,21 +245,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.332
+    load: 16.336
     estimatedShare: 0.281
     ratios:
-      oligos: 16.332
+      oligos: 16.336
       fructose: 1.943
-      polyols: 1.74
+      polyols: 3.442
       lactose: 0
     perServing:
-      fructan_g: 2.965
+      fructan_g: 2.966
       gos_g: 0.528
       excessFructose_g: 0.292
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.348
-      total_g: 4.132
+      sorbitol_g: 0.044
+      mannitol_g: 0.688
+      total_g: 4.517
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -19,7 +19,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -71,16 +71,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 702
+    energyKcal: 173
+    energyKj: 724
     protein_g: 4.6
-    fat_g: 4.1
+    fat_g: 4
     satFat_g: 2.3
     carbs_g: 30.7
-    fiber_g: 2.1
-    sugar_g: 26.7
-    sodium_mg: 56
-    availableCarb_g: 28.6
+    fiber_g: 2.2
+    sugar_g: 27.3
+    sodium_mg: 55
+    availableCarb_g: 28.5
   glycemic:
     gi: 50
     gl: 14
@@ -99,27 +99,27 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 41.6
-    nr: 72.2
-    lim: 30.5
+    nrf: 51.7
+    nr: 81.5
+    lim: 29.7
     penalties:
-      satFat: 6.8
-      freeSugar: 22.4
+      satFat: 6.5
+      freeSugar: 21.9
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "plain yogurt"
-        pct: 42
+        pct: 41
       - name: "honey"
-        pct: 38
+        pct: 40
       - name: "strawberries"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 68
+    vitC: 88
     manganese: 18
     vitB12: 15
     riboflavin: 13
@@ -137,21 +137,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.373
+    load: 8.04
     estimatedShare: 0
     ratios:
       oligos: 0.009
-      fructose: 10.373
+      fructose: 8.04
       polyols: 0
       lactose: 2.955
     perServing:
       fructan_g: 0.002
       gos_g: 0
-      excessFructose_g: 1.556
+      excessFructose_g: 1.206
       lactose_g: 2.955
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.513
+      total_g: 4.163
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

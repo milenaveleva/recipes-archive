@@ -117,19 +117,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 376
-    energyKj: 1575
-    protein_g: 8
+    energyKcal: 361
+    energyKj: 1510
+    protein_g: 7.9
     fat_g: 3
-    satFat_g: 0.1
-    carbs_g: 81.6
-    fiber_g: 4.2
-    sugar_g: 1.7
+    satFat_g: 0
+    carbs_g: 77.6
+    fiber_g: 4.1
+    sugar_g: 1.6
     sodium_mg: 21
-    availableCarb_g: 77.4
+    availableCarb_g: 73.5
   glycemic:
     gi: 52
-    gl: 40
+    gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -148,17 +148,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30
-    nr: 30.4
+    nrf: 31.2
+    nr: 31.5
     lim: 0.4
     penalties:
       satFat: 0.1
-      freeSugar: 0.1
+      freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "gluten-free elbow pasta"
-        pct: 78
+        pct: 79
       - name: "potatoes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,29 +183,27 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.941
+    load: 3.943
     estimatedShare: 0
     ratios:
-      oligos: 3.941
+      oligos: 3.943
       fructose: 0.19
-      polyols: 0.15
+      polyols: 0.778
       lactose: 0
     perServing:
-      fructan_g: 0.726
+      fructan_g: 0.727
       gos_g: 0.079
       excessFructose_g: 0.028
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.03
-      total_g: 0.865
+      sorbitol_g: 0.017
+      mannitol_g: 0.156
+      total_g: 1.007
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

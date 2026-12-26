@@ -128,16 +128,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1058
-    protein_g: 12.3
+    energyKcal: 252
+    energyKj: 1053
+    protein_g: 11.9
     fat_g: 11
     satFat_g: 4.3
-    carbs_g: 28.5
-    fiber_g: 3.8
+    carbs_g: 28.2
+    fiber_g: 3.7
     sugar_g: 10.5
     sodium_mg: 41
-    availableCarb_g: 24.7
+    availableCarb_g: 24.5
   glycemic:
     gi: 59
     gl: 14
@@ -159,21 +159,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
-    nr: 34.9
+    nrf: 20.4
+    nr: 34.7
     lim: 14.3
     penalties:
       satFat: 8.4
-      freeSugar: 5.1
+      freeSugar: 5.2
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "quark"
         pct: 25
       - name: "peanut butter"
-        pct: 20
+        pct: 21
       - name: "whole-wheat flour"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -194,21 +194,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.751
+    load: 2.74
     estimatedShare: 0
     ratios:
       oligos: 1.316
-      fructose: 2.751
+      fructose: 2.74
       polyols: 1.835
       lactose: 1.25
     perServing:
       fructan_g: 0.281
       gos_g: 0.087
-      excessFructose_g: 0.413
+      excessFructose_g: 0.411
       lactose_g: 1.25
       sorbitol_g: 0
       mannitol_g: 0.367
-      total_g: 2.397
+      total_g: 2.395
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -216,10 +216,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

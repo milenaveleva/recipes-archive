@@ -5,85 +5,43 @@
   "aromatics": {
     "turmeric": {
       "effect": -0.785,
-      "foods": {
-        "172231": {
-          "form": "ground",
-          "doseG": 1
-        }
-      }
+      "foods": { "172231": { "form": "ground", "doseG": 1 } }
     },
     "ginger": {
       "effect": -0.453,
       "foods": {
-        "169231": {
-          "form": "fresh root",
-          "doseG": 5
-        },
-        "170926": {
-          "form": "ground",
-          "doseG": 1.2
-        }
+        "169231": { "form": "fresh root", "doseG": 5 },
+        "170926": { "form": "ground", "doseG": 1.2 }
       }
     },
     "garlic": {
       "effect": -0.412,
       "foods": {
-        "169230": {
-          "form": "fresh",
-          "doseG": 3
-        },
-        "171325": {
-          "form": "powder",
-          "doseG": 1.4
-        }
+        "169230": { "form": "fresh", "doseG": 3 },
+        "171325": { "form": "powder", "doseG": 1.4 }
       }
     },
     "saffron": {
       "effect": -0.14,
-      "foods": {
-        "170934": {
-          "form": "threads",
-          "doseG": 0.05
-        }
-      }
+      "foods": { "170934": { "form": "threads", "doseG": 0.05 } }
     },
     "pepper": {
       "effect": -0.131,
-      "foods": {
-        "170931": {
-          "form": "black, ground",
-          "doseG": 0.5
-        }
-      }
+      "foods": { "170931": { "form": "black, ground", "doseG": 0.5 } }
     },
     "thyme/oregano": {
       "effect": -0.102,
       "foods": {
-        "170938": {
-          "form": "thyme, dried",
-          "doseG": 0.5
-        },
-        "171328": {
-          "form": "oregano, dried",
-          "doseG": 0.5
-        },
-        "173470": {
-          "form": "thyme, fresh",
-          "doseG": 1.4
-        }
+        "170938": { "form": "thyme, dried", "doseG": 0.5 },
+        "171328": { "form": "oregano, dried", "doseG": 0.5 },
+        "173470": { "form": "thyme, fresh", "doseG": 1.4 }
       }
     },
     "rosemary": {
       "effect": -0.013,
       "foods": {
-        "171333": {
-          "form": "dried",
-          "doseG": 0.5
-        },
-        "173473": {
-          "form": "fresh",
-          "doseG": 1.3
-        }
+        "171333": { "form": "dried", "doseG": 0.5 },
+        "173473": { "form": "fresh", "doseG": 1.3 }
       }
     }
   }

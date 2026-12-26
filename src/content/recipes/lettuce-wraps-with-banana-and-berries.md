@@ -60,8 +60,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 593
-    energyKj: 2483
+    energyKcal: 604
+    energyKj: 2529
     protein_g: 11.1
     fat_g: 3.6
     satFat_g: 0.7
@@ -69,7 +69,7 @@ nutrition:
     fiber_g: 30.3
     sugar_g: 72.9
     sodium_mg: 38
-    availableCarb_g: 116.5
+    availableCarb_g: 116.6
   glycemic:
     gi: 50
     gl: 57
@@ -90,8 +90,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.7
-    nr: 81
+    nrf: 78.3
+    nr: 79.5
     lim: 1.3
     penalties:
       satFat: 0.6
@@ -100,9 +100,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 67
+        pct: 70
       - name: "raspberries"
-        pct: 21
+        pct: 18
       - name: "cucumber"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -138,30 +138,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.042
+    load: 11.363
     estimatedShare: 0
     ratios:
       oligos: 7.924
       fructose: 11.042
-      polyols: 2.725
+      polyols: 1.332
       lactose: 0
     perServing:
       fructan_g: 1.534
       gos_g: 0.051
       excessFructose_g: 1.656
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.545
-      total_g: 3.786
+      sorbitol_g: 0.064
+      mannitol_g: 0.266
+      total_g: 3.572
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

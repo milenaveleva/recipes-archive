@@ -90,10 +90,10 @@ ingredients:
   - raw: 1 tbsp sesame seeds
     group: Toppings
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: sesame seeds
-    grams: 9.4
-    milliliters: 14.7868
+    grams: 12.7
+    milliliters: 20
     fdcId: 169412
     matchConfidence: high
     cooking: raw
@@ -129,19 +129,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 514
-    energyKj: 2149
-    protein_g: 24.1
-    fat_g: 13.9
-    satFat_g: 3.2
-    carbs_g: 73.2
-    fiber_g: 4.3
-    sugar_g: 7.2
+    energyKcal: 496
+    energyKj: 2073
+    protein_g: 24
+    fat_g: 14.2
+    satFat_g: 3.3
+    carbs_g: 70.2
+    fiber_g: 4.2
+    sugar_g: 7
     sodium_mg: 597
-    availableCarb_g: 68.9
+    availableCarb_g: 65.9
   glycemic:
     gi: 68
-    gl: 47
+    gl: 45
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -159,67 +159,66 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.5
-    nr: 36.4
-    lim: 9.9
+    nrf: 27.6
+    nr: 37.9
+    lim: 10.3
     penalties:
-      satFat: 3.1
+      satFat: 3.3
       freeSugar: 1.7
-      sodium: 5.1
+      sodium: 5.2
     coverage: 0.99
     energySources:
       - name: "brown rice"
-        pct: 57
+        pct: 55
       - name: "sashimi-grade salmon"
-        pct: 30
+        pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 148
-    niacin: 50
-    magnesium: 39
-    copper: 32
+    manganese: 149
+    niacin: 51
+    magnesium: 40
+    copper: 33
     vitB6: 30
     thiamin: 27
     vitE: 25
     pantothenicAcid: 23
-    phosphorus: 21
+    phosphorus: 22
     vitC: 20
     zinc: 20
+    iron: 16
     vitK: 15
-    iron: 15
     potassium: 15
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.541
-    estimatedShare: 0
+    load: 0.513
+    estimatedShare: 0.165
     ratios:
-      oligos: 0.465
+      oligos: 0.513
       fructose: 0.321
-      polyols: 0.319
+      polyols: 0.146
       lactose: 0
     perServing:
-      fructan_g: 0.058
-      gos_g: 0.08
+      fructan_g: 0.064
+      gos_g: 0.088
       excessFructose_g: 0.048
       lactose_g: 0
-      sorbitol_g: 0.044
-      mannitol_g: 0.064
-      total_g: 0.293
+      sorbitol_g: 0.029
+      mannitol_g: 0.003
+      total_g: 0.232
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

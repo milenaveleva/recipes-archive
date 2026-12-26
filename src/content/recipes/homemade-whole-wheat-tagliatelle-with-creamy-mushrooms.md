@@ -123,23 +123,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 785
-    energyKj: 3285
-    protein_g: 35.3
+    energyKcal: 751
+    energyKj: 3142
+    protein_g: 35.2
     fat_g: 34.4
     satFat_g: 8.8
-    carbs_g: 85.5
+    carbs_g: 82.5
     fiber_g: 14.9
     sugar_g: 4.8
     sodium_mg: 437
-    availableCarb_g: 70.6
+    availableCarb_g: 67.6
   glycemic:
     gi: 47
-    gl: 32
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -154,17 +154,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.1
-    nr: 42.2
-    lim: 8.1
+    nrf: 35.2
+    nr: 43.6
+    lim: 8.4
     penalties:
-      satFat: 5.6
+      satFat: 5.9
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 47
+        pct: 45
       - name: "plant-based cooking cream"
         pct: 13
       - name: "Grana Padano cheese"
@@ -180,9 +180,9 @@ nutrition:
     selenium: 78
     thiamin: 52
     riboflavin: 51
-    vitE: 48
     phosphorus: 48
     zinc: 48
+    vitE: 44
     magnesium: 44
     choline: 38
     iron: 35
@@ -195,8 +195,8 @@ nutrition:
     vitB12: 16
     vitC: 11
   processing:
-    minimallyProcessedPct: 74.3
-    ultraProcessedPct: 13
+    minimallyProcessedPct: 73
+    ultraProcessedPct: 13.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -212,7 +212,7 @@ nutrition:
     ratios:
       oligos: 11.891
       fructose: 0.08
-      polyols: 1.572
+      polyols: 1.227
       lactose: 0.429
     perServing:
       fructan_g: 2.248
@@ -220,8 +220,8 @@ nutrition:
       excessFructose_g: 0.012
       lactose_g: 0.429
       sorbitol_g: 0.048
-      mannitol_g: 0.314
-      total_g: 3.778
+      mannitol_g: 0.245
+      total_g: 3.709
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -233,6 +233,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

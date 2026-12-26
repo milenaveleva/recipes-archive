@@ -83,7 +83,7 @@ ingredients:
     quantity: 0.5
     item: zest of lemon
     grams: 1
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: fried
   - raw: 113 g honey
@@ -138,8 +138,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2373
+    energyKcal: 565
+    energyKj: 2362
     protein_g: 13.6
     fat_g: 22.7
     satFat_g: 3.3
@@ -147,9 +147,9 @@ nutrition:
     fiber_g: 8.3
     sugar_g: 45.2
     sodium_mg: 294
-    availableCarb_g: 70.2
+    availableCarb_g: 68.8
   glycemic:
-    gi: 59
+    gi: 60
     gl: 41
     giBand: medium
     glBand: high
@@ -157,7 +157,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -168,21 +168,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11
+    nrf: 10.9
     nr: 26.1
-    lim: 15.1
+    lim: 15.2
     penalties:
-      satFat: 2.9
-      freeSugar: 9.9
+      satFat: 3
+      freeSugar: 10
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "walnuts"
         pct: 21
       - name: "whole-wheat crescent rolls"
-        pct: 20
+        pct: 19
       - name: "pears"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -190,12 +190,12 @@ nutrition:
     copper: 61
     selenium: 43
     niacin: 30
-    vitE: 23
     thiamin: 23
     riboflavin: 23
+    vitE: 22
     phosphorus: 20
-    pantothenicAcid: 19
     choline: 19
+    pantothenicAcid: 18
     magnesium: 18
     zinc: 18
     vitB6: 17
@@ -205,7 +205,7 @@ nutrition:
     vitB12: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 62.7
+    minimallyProcessedPct: 62.6
     ultraProcessedPct: 30.7
     band: highly-processed
     containsUltraProcessed: true
@@ -217,21 +217,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 59.257
+    load: 58.841
     estimatedShare: 0
     ratios:
-      oligos: 1.912
-      fructose: 43.923
-      polyols: 15.333
+      oligos: 1.913
+      fructose: 43.924
+      polyols: 14.917
       lactose: 0.005
     perServing:
       fructan_g: 0.315
       gos_g: 0.182
-      excessFructose_g: 6.588
+      excessFructose_g: 6.589
       lactose_g: 0.005
-      sorbitol_g: 3.067
+      sorbitol_g: 2.983
       mannitol_g: 0
-      total_g: 10.157
+      total_g: 10.073
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -239,7 +239,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

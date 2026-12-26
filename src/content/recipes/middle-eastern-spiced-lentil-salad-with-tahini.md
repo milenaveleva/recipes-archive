@@ -153,9 +153,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 557
-    energyKj: 2330
-    protein_g: 21
+    energyKcal: 552
+    energyKj: 2311
+    protein_g: 20.9
     fat_g: 28.5
     satFat_g: 3.6
     carbs_g: 58.9
@@ -172,7 +172,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -5
+    points: -7
     category: general
     version: "2023"
     coverage: 1
@@ -184,17 +184,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.2
-    nr: 36.7
+    nrf: 32.9
+    nr: 36.5
     lim: 3.5
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 40
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 22
       - name: "walnuts"
@@ -202,19 +202,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 89
-    vitK: 83
+    copper: 92
+    vitK: 84
     manganese: 77
-    thiamin: 48
-    folate: 48
-    niacin: 35
-    iron: 29
-    zinc: 27
-    vitE: 25
-    vitB6: 25
+    folate: 52
+    thiamin: 50
+    niacin: 36
+    iron: 30
+    pantothenicAcid: 28
+    zinc: 28
+    vitB6: 26
     phosphorus: 25
     vitC: 23
-    pantothenicAcid: 23
+    vitE: 20
     riboflavin: 17
     magnesium: 17
     potassium: 14

@@ -135,22 +135,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 259
-    energyKj: 1084
+    energyKj: 1085
     protein_g: 3.1
     fat_g: 9.1
     satFat_g: 1.3
-    carbs_g: 42.5
-    fiber_g: 1.9
-    sugar_g: 18.7
+    carbs_g: 42.4
+    fiber_g: 2.6
+    sugar_g: 17.8
     sodium_mg: 85
-    availableCarb_g: 40.6
+    availableCarb_g: 39.9
   glycemic:
     gi: 70
     gl: 28
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 92
   nutriScore:
     grade: D
     points: 11
@@ -164,8 +164,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.3
-    nr: 20.2
+    nrf: 5.2
+    nr: 21.1
     lim: 15.9
     penalties:
       satFat: 2.6
@@ -176,7 +176,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 36
       - name: "sugar"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -188,7 +188,6 @@ nutrition:
     niacin: 13
     phosphorus: 13
     vitB6: 12
-    thiamin: 10
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 96.9
@@ -200,17 +199,17 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.184
+    load: 0.183
     estimatedShare: 0
     ratios:
       oligos: 0.159
-      fructose: 0.184
+      fructose: 0.183
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.02
       gos_g: 0.025
-      excessFructose_g: 0.028
+      excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

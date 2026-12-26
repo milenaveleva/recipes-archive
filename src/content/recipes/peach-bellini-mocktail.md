@@ -46,8 +46,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 52
-    energyKj: 219
+    energyKcal: 55
+    energyKj: 231
     protein_g: 1.2
     fat_g: 0.3
     satFat_g: 0
@@ -70,23 +70,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 73.9
-    nr: 85.7
-    lim: 11.8
+    nrf: 70.2
+    nr: 81.5
+    lim: 11.2
     penalties:
       satFat: 0.3
-      freeSugar: 11.1
+      freeSugar: 10.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "peaches"
-        pct: 97
+        pct: 96
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground turmeric
@@ -174,13 +174,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 767
+    energyKcal: 188
+    energyKj: 788
     protein_g: 8.2
     fat_g: 13.8
-    satFat_g: 1.5
+    satFat_g: 1.6
     carbs_g: 9.4
-    fiber_g: 2.8
+    fiber_g: 2.7
     sugar_g: 3.2
     sodium_mg: 110
     availableCarb_g: 6.6
@@ -205,17 +205,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.1
-    nr: 59.9
-    lim: 8.8
+    nrf: 49.7
+    nr: 58.4
+    lim: 8.6
     penalties:
       satFat: 4.1
       freeSugar: 2
-      sodium: 2.6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "hemp hearts"
-        pct: 45
+        pct: 47
       - name: "pistachios"
         pct: 24
       - name: "olive oil"
@@ -233,10 +233,10 @@ nutrition:
     zinc: 18
     vitC: 17
     vitB6: 17
-    iron: 15
+    iron: 14
     folate: 13
   processing:
-    minimallyProcessedPct: 95.2
+    minimallyProcessedPct: 95.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -246,7 +246,7 @@ nutrition:
     band: high
     lowFodmap: false
     load: 4.507
-    estimatedShare: 0.749
+    estimatedShare: 0.748
     ratios:
       oligos: 4.507
       fructose: 1.185
@@ -257,9 +257,9 @@ nutrition:
       gos_g: 0.466
       excessFructose_g: 0.178
       lactose_g: 0.011
-      sorbitol_g: 0.005
+      sorbitol_g: 0.004
       mannitol_g: 0.092
-      total_g: 1.393
+      total_g: 1.392
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

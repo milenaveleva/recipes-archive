@@ -145,19 +145,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1878
-    protein_g: 15.9
+    energyKcal: 430
+    energyKj: 1800
+    protein_g: 15.7
     fat_g: 16.6
     satFat_g: 2.4
-    carbs_g: 60.7
-    fiber_g: 10.9
-    sugar_g: 11.5
+    carbs_g: 59.8
+    fiber_g: 10.7
+    sugar_g: 11
     sodium_mg: 157
-    availableCarb_g: 49.8
+    availableCarb_g: 49.1
   glycemic:
     gi: 63
-    gl: 30
+    gl: 29
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -176,21 +176,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70
-    nr: 74.2
-    lim: 4.2
+    nrf: 71.1
+    nr: 75.5
+    lim: 4.4
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 41
       - name: "sunflower oil"
-        pct: 20
-      - name: "mixed soup vegetables"
-        pct: 9
+        pct: 21
+      - name: "eggs"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -199,9 +199,9 @@ nutrition:
     vitK: 70
     vitC: 49
     copper: 47
-    vitE: 44
     niacin: 41
     selenium: 38
+    vitE: 37
     thiamin: 27
     phosphorus: 27
     magnesium: 26
@@ -214,8 +214,8 @@ nutrition:
     choline: 17
     folate: 16
   processing:
-    minimallyProcessedPct: 86.2
-    ultraProcessedPct: 6.2
+    minimallyProcessedPct: 86
+    ultraProcessedPct: 6.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -225,26 +225,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.969
+    load: 11.981
     estimatedShare: 0
     ratios:
-      oligos: 11.969
+      oligos: 11.981
       fructose: 0.736
-      polyols: 1
+      polyols: 5.185
       lactose: 0.112
     perServing:
-      fructan_g: 2.267
+      fructan_g: 2.269
       gos_g: 0.432
       excessFructose_g: 0.11
       lactose_g: 0.112
-      sorbitol_g: 0.014
-      mannitol_g: 0.2
-      total_g: 3.136
+      sorbitol_g: 0.121
+      mannitol_g: 1.037
+      total_g: 4.082
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

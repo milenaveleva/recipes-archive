@@ -140,16 +140,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1331
-    protein_g: 19.6
+    energyKcal: 319
+    energyKj: 1334
+    protein_g: 19.5
     fat_g: 6.7
     satFat_g: 1
-    carbs_g: 52.3
+    carbs_g: 50.8
     fiber_g: 11.3
-    sugar_g: 9.1
+    sugar_g: 9
     sodium_mg: 135
-    availableCarb_g: 41
+    availableCarb_g: 39.5
   glycemic:
     gi: 32
     gl: 12
@@ -171,9 +171,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.1
-    nr: 65.6
-    lim: 3.5
+    nrf: 61.8
+    nr: 65.3
+    lim: 3.4
     penalties:
       satFat: 1.6
       freeSugar: 0
@@ -181,15 +181,15 @@ nutrition:
     coverage: 1
     energySources:
       - name: "dry lentil pasta"
-        pct: 60
+        pct: 59
       - name: "cashews"
-        pct: 20
+        pct: 21
       - name: "diced tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    thiamin: 63
+    thiamin: 62
     copper: 53
     iron: 32
     vitC: 31
@@ -206,7 +206,7 @@ nutrition:
     pantothenicAcid: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 94.7
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -215,21 +215,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.438
+    load: 16.415
     estimatedShare: 0.474
     ratios:
-      oligos: 16.438
+      oligos: 16.415
       fructose: 4.321
-      polyols: 0.146
+      polyols: 0.151
       lactose: 0
     perServing:
-      fructan_g: 2.781
+      fructan_g: 2.776
       gos_g: 0.883
       excessFructose_g: 0.648
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.029
-      total_g: 4.342
+      mannitol_g: 0.03
+      total_g: 4.338
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:

@@ -154,15 +154,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 713
-    energyKj: 2984
-    protein_g: 20.3
+    energyKcal: 704
+    energyKj: 2945
+    protein_g: 20.2
     fat_g: 22.3
     satFat_g: 3
     carbs_g: 117.2
     fiber_g: 22.4
     sugar_g: 24.6
-    sodium_mg: 284
+    sodium_mg: 288
     availableCarb_g: 93.6
   glycemic:
     gi: 41
@@ -185,46 +185,46 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.1
-    nr: 82.3
+    nrf: 81
+    nr: 85.3
     lim: 4.3
     penalties:
       satFat: 2.1
       freeSugar: 0.4
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
-      - name: "chickpeas"
-        pct: 32
       - name: "white sweet potato"
+        pct: 31
+      - name: "chickpeas"
         pct: 31
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 223
-    manganese: 204
-    vitK: 154
-    folate: 85
-    copper: 85
-    vitA: 71
-    vitE: 53
-    vitB6: 44
+    vitC: 235
+    manganese: 209
+    vitK: 155
+    folate: 91
+    copper: 89
+    vitA: 72
+    vitE: 48
+    vitB6: 45
+    pantothenicAcid: 43
+    potassium: 40
     niacin: 38
-    potassium: 37
-    pantothenicAcid: 35
-    magnesium: 35
-    iron: 34
-    thiamin: 29
+    magnesium: 36
+    iron: 35
+    thiamin: 30
     riboflavin: 29
-    zinc: 25
-    phosphorus: 24
+    zinc: 26
+    phosphorus: 25
     choline: 16
     calcium: 14
   processing:
-    minimallyProcessedPct: 93.5
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 93.7
+    ultraProcessedPct: 5.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -238,28 +238,28 @@ nutrition:
     estimatedShare: 0.055
     ratios:
       oligos: 14.011
-      fructose: 5.612
+      fructose: 5.572
       polyols: 0.24
       lactose: 0
     perServing:
       fructan_g: 2.491
       gos_g: 1.026
-      excessFructose_g: 0.842
+      excessFructose_g: 0.836
       lactose_g: 0
       sorbitol_g: 0.048
       mannitol_g: 0
-      total_g: 4.407
+      total_g: 4.401
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -120,26 +120,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 908
+    energyKcal: 215
+    energyKj: 900
     protein_g: 4
     fat_g: 3.4
     satFat_g: 0.4
-    carbs_g: 45.3
-    fiber_g: 3.7
-    sugar_g: 25.4
+    carbs_g: 43.7
+    fiber_g: 3.4
+    sugar_g: 24
     sodium_mg: 101
-    availableCarb_g: 41.6
+    availableCarb_g: 40
   glycemic:
     gi: 66
     gl: 27
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -150,26 +150,26 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 3.4
-    nr: 22.9
-    lim: 19.4
+    nrf: 3.1
+    nr: 22.7
+    lim: 19.6
     penalties:
       satFat: 0.9
-      freeSugar: 16.5
+      freeSugar: 16.7
       sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat sponge base"
         pct: 30
       - name: "honey"
-        pct: 26
+        pct: 28
       - name: "flaked almonds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 64.6
-    ultraProcessedPct: 35.4
+    minimallyProcessedPct: 64.1
+    ultraProcessedPct: 35.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -180,21 +180,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.342
+    load: 18.624
     estimatedShare: 0
     ratios:
       oligos: 0.688
       fructose: 17.717
-      polyols: 0.625
+      polyols: 0.908
       lactose: 0.006
     perServing:
       fructan_g: 0.121
       gos_g: 0.066
       excessFructose_g: 2.658
       lactose_g: 0.006
-      sorbitol_g: 0.125
+      sorbitol_g: 0.182
       mannitol_g: 0
-      total_g: 2.975
+      total_g: 3.032
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

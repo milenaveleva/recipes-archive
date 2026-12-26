@@ -153,23 +153,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 490
+    energyKcal: 120
+    energyKj: 501
     protein_g: 3.8
     fat_g: 2.3
     satFat_g: 1.2
     carbs_g: 23.7
-    fiber_g: 9.7
+    fiber_g: 5.2
     sugar_g: 10.9
-    sodium_mg: 393
-    availableCarb_g: 13.5
+    sodium_mg: 394
+    availableCarb_g: 18
   glycemic:
-    gi: 32
-    gl: 4
+    gi: 46
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: 0
@@ -177,48 +177,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 9
     band: high
-    nrf: 160.7
-    nr: 185.8
-    lim: 25
+    nrf: 149.3
+    nr: 173.8
+    lim: 24.5
     penalties:
-      satFat: 5.2
-      freeSugar: 5.3
-      sodium: 14.6
+      satFat: 5.1
+      freeSugar: 5.2
+      sodium: 14.3
     coverage: 1
     energySources:
       - name: "gold potatoes"
-        pct: 23
+        pct: 22
       - name: "red bell pepper"
-        pct: 12
-      - name: "onion"
-        pct: 9
+        pct: 11
+      - name: "raw honey"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 84
-    vitA: 37
-    copper: 28
+    vitC: 89
+    vitA: 38
+    copper: 29
     vitK: 26
     vitB6: 24
-    niacin: 22
-    manganese: 17
+    niacin: 23
+    manganese: 18
     vitE: 16
+    potassium: 16
     riboflavin: 15
-    potassium: 15
-    pantothenicAcid: 11
+    pantothenicAcid: 14
     iron: 11
+    selenium: 11
     thiamin: 10
-    selenium: 10
+    folate: 10
   processing:
-    minimallyProcessedPct: 77.6
-    ultraProcessedPct: 13.2
+    minimallyProcessedPct: 77.5
+    ultraProcessedPct: 13.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -229,21 +230,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.407
+    load: 8.409
     estimatedShare: 0.099
     ratios:
-      oligos: 8.407
+      oligos: 8.409
       fructose: 3.19
-      polyols: 2.368
+      polyols: 3.352
       lactose: 0
     perServing:
       fructan_g: 1.607
       gos_g: 0.078
       excessFructose_g: 0.479
       lactose_g: 0
-      sorbitol_g: 0.055
-      mannitol_g: 0.474
-      total_g: 2.692
+      sorbitol_g: 0.077
+      mannitol_g: 0.67
+      total_g: 2.911
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -251,10 +252,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

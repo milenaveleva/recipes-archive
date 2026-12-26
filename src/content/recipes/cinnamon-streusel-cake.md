@@ -180,8 +180,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 489
-    energyKj: 2047
+    energyKcal: 501
+    energyKj: 2097
     protein_g: 5.5
     fat_g: 16.2
     satFat_g: 2.4
@@ -210,21 +210,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2.2
-    nr: 20.4
-    lim: 18.3
+    nrf: 2.1
+    nr: 20
+    lim: 17.8
     penalties:
       satFat: 2.4
-      freeSugar: 14.4
+      freeSugar: 14.1
       sodium: 1.4
     coverage: 1
     energySources:
+      - name: "raw honey"
+        pct: 28
       - name: "brown rice flour"
         pct: 26
-      - name: "raw honey"
-        pct: 26
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -276,6 +276,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

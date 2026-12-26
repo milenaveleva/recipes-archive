@@ -82,16 +82,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 596
+    energyKcal: 148
+    energyKj: 619
     protein_g: 2.9
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 34.8
+    carbs_g: 34.7
     fiber_g: 5.7
     sugar_g: 24.7
     sodium_mg: 25
-    availableCarb_g: 29.1
+    availableCarb_g: 29
   glycemic:
     gi: 61
     gl: 18
@@ -113,21 +113,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 158.5
-    nr: 168.4
-    lim: 9.9
+    nrf: 156.4
+    nr: 165.9
+    lim: 9.6
     penalties:
       satFat: 0.5
-      freeSugar: 8.7
-      sodium: 0.8
+      freeSugar: 8.4
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "mango"
         pct: 32
       - name: "kiwis"
-        pct: 32
+        pct: 31
       - name: "pineapple"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -155,29 +155,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.652
+    load: 16.602
     estimatedShare: 0
     ratios:
       oligos: 0.072
-      fructose: 16.59
+      fructose: 16.54
       polyols: 0.062
       lactose: 0
     perServing:
       fructan_g: 0.012
       gos_g: 0.003
-      excessFructose_g: 2.488
+      excessFructose_g: 2.481
       lactose_g: 0
       sorbitol_g: 0.012
       mannitol_g: 0
-      total_g: 2.515
+      total_g: 2.508
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

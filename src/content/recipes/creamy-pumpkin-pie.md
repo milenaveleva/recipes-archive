@@ -94,8 +94,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 332
-    energyKj: 1389
+    energyKcal: 341
+    energyKj: 1429
     protein_g: 5.7
     fat_g: 17
     satFat_g: 3.9
@@ -125,19 +125,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.6
-    nr: 35.3
-    lim: 19.7
+    nrf: 15.2
+    nr: 34.3
+    lim: 19.1
     penalties:
-      satFat: 5.9
-      freeSugar: 12.4
-      sodium: 1.4
+      satFat: 5.8
+      freeSugar: 12
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
-        pct: 52
+        pct: 50
       - name: "honey"
-        pct: 23
+        pct: 24
       - name: "plant-based cooking cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,8 +154,8 @@ nutrition:
     folate: 15
     iron: 12
   processing:
-    minimallyProcessedPct: 36.7
-    ultraProcessedPct: 63.3
+    minimallyProcessedPct: 38.5
+    ultraProcessedPct: 61.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,21 +166,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.66
+    load: 9.91
     estimatedShare: 0
     ratios:
       oligos: 1.784
-      fructose: 8.66
+      fructose: 9.91
       polyols: 3.73
       lactose: 0
     perServing:
       fructan_g: 0.239
       gos_g: 0.235
-      excessFructose_g: 1.299
+      excessFructose_g: 1.487
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.746
-      total_g: 2.519
+      total_g: 2.706
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -188,6 +188,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

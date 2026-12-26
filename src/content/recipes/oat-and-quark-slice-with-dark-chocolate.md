@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: fine rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cinnamon
@@ -141,16 +141,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 416
-    energyKj: 1742
-    protein_g: 15.9
-    fat_g: 25.3
+    energyKcal: 412
+    energyKj: 1725
+    protein_g: 15.8
+    fat_g: 25.1
     satFat_g: 8.7
-    carbs_g: 31.6
+    carbs_g: 31.1
     fiber_g: 3.9
     sugar_g: 8.7
     sodium_mg: 76
-    availableCarb_g: 27.7
+    availableCarb_g: 27.3
   glycemic:
     gi: 51
     gl: 14
@@ -171,17 +171,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.3
+    nrf: 14.1
     nr: 27.9
-    lim: 13.6
+    lim: 13.7
     penalties:
-      satFat: 10.4
+      satFat: 10.5
       freeSugar: 2.4
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "semi-fat quark"
-        pct: 27
+        pct: 28
       - name: "oat flour"
         pct: 17
       - name: "extra virgin olive oil"
@@ -189,19 +189,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 36
-    copper: 26
-    magnesium: 20
-    niacin: 19
-    iron: 18
-    selenium: 16
+    manganese: 47
+    copper: 30
+    niacin: 20
+    magnesium: 19
+    selenium: 18
+    iron: 17
+    phosphorus: 14
     vitE: 13
-    phosphorus: 12
     calcium: 11
+    zinc: 10
   processing:
-    minimallyProcessedPct: 88
-    ultraProcessedPct: 10.1
-    band: moderately-processed
+    minimallyProcessedPct: 88.2
+    ultraProcessedPct: 9.8
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "dark chocolate"
@@ -213,18 +214,18 @@ nutrition:
     load: 2.25
     estimatedShare: 1
     ratios:
-      oligos: 0.783
+      oligos: 0.798
       fructose: 1.385
       polyols: 0
       lactose: 2.25
     perServing:
-      fructan_g: 0.132
-      gos_g: 0.103
+      fructan_g: 0.138
+      gos_g: 0.102
       excessFructose_g: 0.208
       lactose_g: 2.25
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.693
+      total_g: 2.697
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -232,7 +233,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -243,6 +243,7 @@ nutrition:
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

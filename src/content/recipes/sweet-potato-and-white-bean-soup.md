@@ -166,16 +166,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 582
-    energyKj: 2434
-    protein_g: 18.1
+    energyKcal: 584
+    energyKj: 2442
+    protein_g: 17.9
     fat_g: 18.7
     satFat_g: 8.6
-    carbs_g: 94.5
+    carbs_g: 93.5
     fiber_g: 15.3
-    sugar_g: 21.1
-    sodium_mg: 329
-    availableCarb_g: 79.2
+    sugar_g: 20.7
+    sodium_mg: 335
+    availableCarb_g: 78.2
   glycemic:
     gi: 39
     gl: 29
@@ -197,8 +197,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.2
-    nr: 75.1
+    nrf: 66.7
+    nr: 77.6
     lim: 10.9
     penalties:
       satFat: 7.4
@@ -209,35 +209,35 @@ nutrition:
       - name: "sweet potatoes"
         pct: 38
       - name: "cannellini beans"
-        pct: 21
+        pct: 20
       - name: "almond butter"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 126
+    vitA: 137
     vitK: 113
-    copper: 104
-    manganese: 96
-    vitC: 57
+    copper: 106
+    manganese: 100
+    vitC: 60
+    pantothenicAcid: 46
     vitB6: 46
-    magnesium: 41
-    pantothenicAcid: 38
+    magnesium: 42
     niacin: 37
+    potassium: 37
     vitE: 36
-    potassium: 35
-    iron: 34
-    folate: 32
+    iron: 35
+    folate: 33
+    phosphorus: 31
+    thiamin: 30
     riboflavin: 30
-    phosphorus: 30
-    thiamin: 29
-    zinc: 28
+    zinc: 29
     calcium: 17
+    selenium: 15
     choline: 14
-    selenium: 14
   processing:
-    minimallyProcessedPct: 83.7
-    ultraProcessedPct: 16.3
+    minimallyProcessedPct: 83.2
+    ultraProcessedPct: 16.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -249,21 +249,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.512
+    load: 18.509
     estimatedShare: 0.255
     ratios:
-      oligos: 18.512
-      fructose: 0.308
-      polyols: 0.36
+      oligos: 18.509
+      fructose: 0.298
+      polyols: 1.867
       lactose: 0
     perServing:
-      fructan_g: 3.463
+      fructan_g: 3.462
       gos_g: 0.517
-      excessFructose_g: 0.046
+      excessFructose_g: 0.045
       lactose_g: 0
-      sorbitol_g: 0.004
-      mannitol_g: 0.072
-      total_g: 4.102
+      sorbitol_g: 0.042
+      mannitol_g: 0.373
+      total_g: 4.439
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

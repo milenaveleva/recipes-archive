@@ -71,16 +71,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1017
-    protein_g: 11.1
+    energyKcal: 240
+    energyKj: 1004
+    protein_g: 10.9
     fat_g: 18.2
     satFat_g: 6.6
-    carbs_g: 8.6
+    carbs_g: 8.2
     fiber_g: 0.3
     sugar_g: 0.4
     sodium_mg: 572
-    availableCarb_g: 8.3
+    availableCarb_g: 7.9
   glycemic:
     gi: 56
     gl: 4
@@ -101,13 +101,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.6
-    nr: 36.4
-    lim: 23.8
+    nrf: 10.6
+    nr: 34.7
+    lim: 24.1
     penalties:
-      satFat: 13.6
+      satFat: 13.8
       freeSugar: 0
-      sodium: 10.2
+      sodium: 10.4
     coverage: 1
     energySources:
       - name: "grated cheese"
@@ -115,15 +115,15 @@ nutrition:
       - name: "eggs"
         pct: 29
       - name: "sunflower oil"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 33
     vitB12: 24
     choline: 23
-    vitE: 22
     riboflavin: 22
+    vitE: 18
     phosphorus: 17
     vitA: 14
     vitK: 14
@@ -132,8 +132,8 @@ nutrition:
     zinc: 13
     niacin: 12
   processing:
-    minimallyProcessedPct: 55.1
-    ultraProcessedPct: 32.3
+    minimallyProcessedPct: 55.4
+    ultraProcessedPct: 32.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -143,10 +143,10 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.213
+    load: 1.212
     estimatedShare: 0.021
     ratios:
-      oligos: 1.213
+      oligos: 1.212
       fructose: 0.059
       polyols: 0
       lactose: 0
@@ -162,7 +162,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

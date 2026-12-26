@@ -51,19 +51,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 957
-    protein_g: 3.8
-    fat_g: 6.6
+    energyKcal: 214
+    energyKj: 895
+    protein_g: 3.6
+    fat_g: 6.5
     satFat_g: 1
-    carbs_g: 38.1
-    fiber_g: 1.8
+    carbs_g: 36.2
+    fiber_g: 1.7
     sugar_g: 0.3
     sodium_mg: 3
-    availableCarb_g: 36.3
+    availableCarb_g: 34.5
   glycemic:
     gi: 70
-    gl: 25
+    gl: 24
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -81,19 +81,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 16.8
-    nr: 19.1
-    lim: 2.2
+    nrf: 16.9
+    nr: 19.2
+    lim: 2.3
     penalties:
-      satFat: 2.2
+      satFat: 2.3
       freeSugar: 0
-      sodium: 0
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 80
+        pct: 79
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -105,7 +105,6 @@ nutrition:
     magnesium: 14
     vitB6: 13
     phosphorus: 12
-    vitE: 10
     zinc: 10
   processing:
     minimallyProcessedPct: 100

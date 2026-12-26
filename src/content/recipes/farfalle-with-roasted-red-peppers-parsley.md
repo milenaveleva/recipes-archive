@@ -41,7 +41,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 24 g flat-leaf parsley, roughly chopped
@@ -71,19 +71,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 418
-    energyKj: 1750
+    energyKcal: 415
+    energyKj: 1737
     protein_g: 12.1
     fat_g: 16.1
-    satFat_g: 2.3
-    carbs_g: 62.4
+    satFat_g: 2.5
+    carbs_g: 59.9
     fiber_g: 8.9
-    sugar_g: 3.8
-    sodium_mg: 214
-    availableCarb_g: 53.5
+    sugar_g: 3.7
+    sodium_mg: 213
+    availableCarb_g: 50.9
   glycemic:
     gi: 49
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -102,17 +102,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
-    nr: 47.8
-    lim: 4.9
+    nrf: 43.3
+    nr: 48.5
+    lim: 5.2
     penalties:
-      satFat: 2.7
+      satFat: 3
       freeSugar: 0
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat farfalle pasta"
-        pct: 67
+        pct: 66
       - name: "garlic-infused olive oil"
         pct: 29
     version: NRF9.3 (vitamin E, free sugars)
@@ -120,15 +120,15 @@ nutrition:
   micronutrients:
     selenium: 113
     manganese: 107
-    vitK: 96
+    vitK: 95
     vitC: 62
     copper: 48
     niacin: 44
     magnesium: 23
     zinc: 23
-    iron: 21
+    vitE: 21
+    iron: 20
     phosphorus: 20
-    vitE: 19
     thiamin: 19
     vitB6: 18
     riboflavin: 14
@@ -136,7 +136,7 @@ nutrition:
     folate: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 99.5
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -164,10 +164,11 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

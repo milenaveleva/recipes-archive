@@ -84,8 +84,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 850
-    energyKj: 3558
+    energyKcal: 905
+    energyKj: 3785
     protein_g: 9.1
     fat_g: 1.9
     satFat_g: 0.5
@@ -112,14 +112,14 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.5
-    nr: 36.6
-    lim: 6.1
+    nrf: 28.7
+    nr: 34.4
+    lim: 5.7
     penalties:
       satFat: 0.3
-      freeSugar: 5.7
+      freeSugar: 5.3
       sodium: 0.1
     coverage: 1
     energySources:
@@ -160,27 +160,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.52
-    estimatedShare: 0.235
+    load: 14.773
+    estimatedShare: 0.23
     ratios:
       oligos: 7.877
       fructose: 11.798
-      polyols: 2.722
+      polyols: 2.975
       lactose: 0
     perServing:
       fructan_g: 1.436
       gos_g: 0.139
       excessFructose_g: 1.77
       lactose_g: 0
-      sorbitol_g: 0.544
+      sorbitol_g: 0.595
       mannitol_g: 0
-      total_g: 3.889
+      total_g: 3.94
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

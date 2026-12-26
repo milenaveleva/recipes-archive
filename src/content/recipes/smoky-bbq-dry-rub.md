@@ -107,8 +107,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 9
-    energyKj: 39
+    energyKcal: 10
+    energyKj: 40
     protein_g: 0.2
     fat_g: 0.2
     satFat_g: 0
@@ -138,21 +138,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52
-    nr: 90.2
-    lim: 38.2
+    nrf: 49.7
+    nr: 86.2
+    lim: 36.5
     penalties:
       satFat: 1.3
-      freeSugar: 31.6
-      sodium: 5.3
+      freeSugar: 30.2
+      sodium: 5
     coverage: 1
     energySources:
       - name: "dark brown sugar"
-        pct: 62
+        pct: 61
       - name: "smoked paprika"
-        pct: 12
+        pct: 13
       - name: "ground ancho chilli powder"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -188,7 +188,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

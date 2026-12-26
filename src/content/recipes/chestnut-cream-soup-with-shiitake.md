@@ -90,7 +90,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 31.5
+    grams: 27
     milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
@@ -127,11 +127,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1461
-    protein_g: 5.8
-    fat_g: 18.8
-    satFat_g: 2.6
+    energyKcal: 339
+    energyKj: 1420
+    protein_g: 5.7
+    fat_g: 17.7
+    satFat_g: 2.4
     carbs_g: 42.5
     fiber_g: 6.2
     sugar_g: 8
@@ -139,7 +139,7 @@ nutrition:
     availableCarb_g: 36.3
   glycemic:
     gi: 43
-    gl: 14
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -158,26 +158,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 49.2
+    nrf: 40.6
+    nr: 49.3
     lim: 8.7
     penalties:
-      satFat: 3.7
+      satFat: 3.6
       freeSugar: 0.1
-      sodium: 4.8
+      sodium: 5
     coverage: 1
     energySources:
       - name: "cooked chestnuts"
         pct: 42
       - name: "plant-based cooking cream"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 41
-    vitE: 39
+    vitE: 34
     vitB6: 28
     niacin: 26
     pantothenicAcid: 24
@@ -191,8 +191,8 @@ nutrition:
     phosphorus: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 29.8
-    ultraProcessedPct: 28.7
+    minimallyProcessedPct: 27.8
+    ultraProcessedPct: 29.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -203,21 +203,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.503
-    estimatedShare: 0.178
+    load: 15.615
+    estimatedShare: 0.186
     ratios:
-      oligos: 15.503
+      oligos: 15.615
       fructose: 1.02
-      polyols: 0.321
+      polyols: 0.251
       lactose: 0
     perServing:
       fructan_g: 2.754
-      gos_g: 0.608
+      gos_g: 0.641
       excessFructose_g: 0.153
       lactose_g: 0
       sorbitol_g: 0.013
-      mannitol_g: 0.064
-      total_g: 3.592
+      mannitol_g: 0.05
+      total_g: 3.612
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

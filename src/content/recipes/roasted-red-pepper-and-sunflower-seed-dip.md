@@ -48,7 +48,7 @@ ingredients:
     item: olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp crushed red pepper
@@ -131,16 +131,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1249
+    energyKcal: 301
+    energyKj: 1261
     protein_g: 8.1
     fat_g: 26.3
-    satFat_g: 3
-    carbs_g: 10.6
+    satFat_g: 3.2
+    carbs_g: 10.7
     fiber_g: 4.9
     sugar_g: 3.1
     sodium_mg: 67
-    availableCarb_g: 5.4
+    availableCarb_g: 5.5
   glycemic:
     gi: 31
     gl: 1
@@ -162,23 +162,23 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71.6
-    nr: 78
-    lim: 6.4
+    nrf: 71.1
+    nr: 77.7
+    lim: 6.7
     penalties:
-      satFat: 5
+      satFat: 5.3
       freeSugar: 0.4
       sodium: 1
     coverage: 1
     energySources:
       - name: "sunflower seeds"
-        pct: 54
+        pct: 53
       - name: "olive oil"
         pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 94
+    vitE: 96
     copper: 62
     vitC: 50
     thiamin: 37

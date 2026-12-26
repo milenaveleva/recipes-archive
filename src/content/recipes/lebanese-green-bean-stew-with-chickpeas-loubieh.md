@@ -144,16 +144,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 419
-    energyKj: 1753
-    protein_g: 13.2
+    energyKcal: 421
+    energyKj: 1763
+    protein_g: 13.1
     fat_g: 21
     satFat_g: 2.6
-    carbs_g: 50.7
+    carbs_g: 50.1
     fiber_g: 10.3
-    sugar_g: 12.9
+    sugar_g: 12.8
     sodium_mg: 313
-    availableCarb_g: 40.3
+    availableCarb_g: 39.8
   glycemic:
     gi: 44
     gl: 16
@@ -175,8 +175,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 52.7
+    nrf: 44.7
+    nr: 51.6
     lim: 6.9
     penalties:
       satFat: 3.1
@@ -185,27 +185,27 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 28
       - name: "whole-wheat pitas"
         pct: 20
       - name: "chickpeas"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 113
-    vitK: 100
-    copper: 62
-    vitE: 39
+    manganese: 114
+    vitK: 103
+    copper: 63
     niacin: 35
+    vitE: 34
     vitC: 33
-    thiamin: 30
+    thiamin: 31
     vitB6: 30
-    folate: 29
+    folate: 30
+    iron: 29
     selenium: 29
-    iron: 28
     magnesium: 25
-    pantothenicAcid: 20
+    pantothenicAcid: 21
     zinc: 19
     riboflavin: 18
     phosphorus: 18
@@ -213,8 +213,8 @@ nutrition:
     choline: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 72.1
-    ultraProcessedPct: 20.2
+    minimallyProcessedPct: 71.4
+    ultraProcessedPct: 20.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

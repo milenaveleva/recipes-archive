@@ -137,23 +137,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 585
+    energyKcal: 145
+    energyKj: 605
     protein_g: 11.1
     fat_g: 9.6
     satFat_g: 1.8
-    carbs_g: 3.9
+    carbs_g: 4.1
     fiber_g: 1.9
     sugar_g: 1.7
     sodium_mg: 367
-    availableCarb_g: 2
+    availableCarb_g: 2.2
   glycemic:
-    gi: 20
+    gi: 16
     gl: 0
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 45
   nutriScore:
     grade: B
     points: 2
@@ -168,21 +168,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.5
-    nr: 69.7
-    lim: 18.2
+    nrf: 49.8
+    nr: 67.3
+    lim: 17.6
     penalties:
-      satFat: 6.6
+      satFat: 6.4
       freeSugar: 0.2
-      sodium: 11.4
+      sodium: 11
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 44
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 21
       - name: "egg"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -197,7 +197,7 @@ nutrition:
     iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 48.3
+    minimallyProcessedPct: 46.7
     ultraProcessedPct: 1.7
     band: moderately-processed
     containsUltraProcessed: true
@@ -214,26 +214,26 @@ nutrition:
       oligos: 2.172
       fructose: 0.14
       polyols: 0.007
-      lactose: 0.391
+      lactose: 0.6
     perServing:
       fructan_g: 0.376
       gos_g: 0.089
       excessFructose_g: 0.021
-      lactose_g: 0.391
+      lactose_g: 0.6
       sorbitol_g: 0
       mannitol_g: 0.001
-      total_g: 0.878
+      total_g: 1.087
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

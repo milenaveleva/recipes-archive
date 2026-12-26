@@ -99,7 +99,7 @@ ingredients:
     group: For the dressing
     item: zest of ½ organic lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 20 ml lemon juice
@@ -155,16 +155,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1586
-    protein_g: 11.5
+    energyKcal: 383
+    energyKj: 1603
+    protein_g: 11.4
     fat_g: 19.9
     satFat_g: 3.1
-    carbs_g: 43.2
+    carbs_g: 42.9
     fiber_g: 6.8
-    sugar_g: 8.7
+    sugar_g: 8.6
     sodium_mg: 165
-    availableCarb_g: 36.4
+    availableCarb_g: 36.1
   glycemic:
     gi: 62
     gl: 21
@@ -186,9 +186,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.9
-    nr: 59
-    lim: 6.1
+    nrf: 52.4
+    nr: 58.5
+    lim: 6
     penalties:
       satFat: 4.1
       freeSugar: 0.1
@@ -196,11 +196,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 36
+        pct: 38
       - name: "sweet potato"
-        pct: 23
+        pct: 22
       - name: "chickpeas"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -211,8 +211,8 @@ nutrition:
     thiamin: 33
     magnesium: 30
     folate: 28
+    vitC: 27
     vitB6: 27
-    vitC: 26
     pantothenicAcid: 25
     zinc: 23
     vitE: 22
@@ -232,19 +232,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.499
+    load: 4.498
     estimatedShare: 0.683
     ratios:
-      oligos: 4.499
-      fructose: 0.567
-      polyols: 0.038
+      oligos: 4.498
+      fructose: 0.569
+      polyols: 0.035
       lactose: 0
     perServing:
       fructan_g: 0.439
       gos_g: 0.844
       excessFructose_g: 0.085
       lactose_g: 0
-      sorbitol_g: 0.008
+      sorbitol_g: 0.007
       mannitol_g: 0
       total_g: 1.375
     method: FODMAP v2 (Varney 2017 cut-offs)
@@ -259,6 +259,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

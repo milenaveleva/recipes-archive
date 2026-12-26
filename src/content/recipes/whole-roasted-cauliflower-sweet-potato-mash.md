@@ -156,19 +156,19 @@ ingredients:
     cooking: blanched
 nutrition:
   perServing:
-    energyKcal: 696
-    energyKj: 2910
-    protein_g: 22.4
-    fat_g: 16.2
+    energyKcal: 676
+    energyKj: 2829
+    protein_g: 21.8
+    fat_g: 16.1
     satFat_g: 2.5
-    carbs_g: 131.7
-    fiber_g: 26.5
-    sugar_g: 34.8
+    carbs_g: 126.2
+    fiber_g: 25.7
+    sugar_g: 33.3
     sodium_mg: 338
-    availableCarb_g: 99.2
+    availableCarb_g: 94.5
   glycemic:
-    gi: 39
-    gl: 39
+    gi: 38
+    gl: 37
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -185,23 +185,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
-    score: 8
+    score: 9
     band: high
-    nrf: 111.3
-    nr: 115.2
-    lim: 3.9
+    nrf: 113.8
+    nr: 117.9
+    lim: 4
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "head cauliflower"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -214,7 +214,7 @@ nutrition:
     copper: 110
     thiamin: 103
     folate: 84
-    niacin: 67
+    niacin: 66
     potassium: 65
     riboflavin: 60
     choline: 50
@@ -227,7 +227,7 @@ nutrition:
     selenium: 15
   processing:
     minimallyProcessedPct: 99.3
-    ultraProcessedPct: 0.3
+    ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -238,20 +238,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 60.176
-    estimatedShare: 0.043
+    estimatedShare: 0.042
     ratios:
-      oligos: 25.218
+      oligos: 25.247
       fructose: 3.361
       polyols: 60.176
       lactose: 0
     perServing:
-      fructan_g: 4.86
+      fructan_g: 4.866
       gos_g: 0.186
       excessFructose_g: 0.504
       lactose_g: 0
-      sorbitol_g: 0.322
+      sorbitol_g: 0.319
       mannitol_g: 12.035
-      total_g: 17.907
+      total_g: 17.91
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

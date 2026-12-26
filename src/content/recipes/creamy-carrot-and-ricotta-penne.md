@@ -126,19 +126,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 607
-    energyKj: 2540
-    protein_g: 21.5
+    energyKcal: 597
+    energyKj: 2499
+    protein_g: 21.4
     fat_g: 27.6
     satFat_g: 7.6
-    carbs_g: 73.9
+    carbs_g: 71.3
     fiber_g: 10.8
-    sugar_g: 7.3
+    sugar_g: 7.2
     sodium_mg: 274
-    availableCarb_g: 63.1
+    availableCarb_g: 60.5
   glycemic:
     gi: 47
-    gl: 29
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -157,11 +157,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.9
-    nr: 47
-    lim: 8.2
+    nrf: 38.7
+    nr: 47.1
+    lim: 8.3
     penalties:
-      satFat: 6.2
+      satFat: 6.3
       freeSugar: 0
       sodium: 2
     coverage: 1
@@ -169,9 +169,9 @@ nutrition:
       - name: "whole-wheat penne"
         pct: 46
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "ricotta"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -184,43 +184,43 @@ nutrition:
     zinc: 32
     riboflavin: 30
     magnesium: 30
-    vitE: 26
     thiamin: 26
     vitB6: 25
     pantothenicAcid: 24
     vitB12: 24
     calcium: 24
     vitK: 22
+    vitE: 21
     iron: 18
     folate: 15
     potassium: 12
   processing:
-    minimallyProcessedPct: 79.6
-    ultraProcessedPct: 12.4
+    minimallyProcessedPct: 79.4
+    ultraProcessedPct: 12.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 9
     band: high
     lowFodmap: false
-    load: 3.235
-    estimatedShare: 0.248
+    load: 5.185
+    estimatedShare: 1
     ratios:
-      oligos: 3.235
+      oligos: 3.247
       fructose: 0.34
-      polyols: 1
+      polyols: 5.185
       lactose: 2.159
     perServing:
-      fructan_g: 0.664
+      fructan_g: 0.667
       gos_g: 0.051
       excessFructose_g: 0.051
       lactose_g: 2.159
-      sorbitol_g: 0
-      mannitol_g: 0.2
-      total_g: 3.125
+      sorbitol_g: 0.107
+      mannitol_g: 1.037
+      total_g: 4.072
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

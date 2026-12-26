@@ -44,8 +44,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 58
-    energyKj: 241
+    energyKcal: 59
+    energyKj: 248
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
@@ -74,21 +74,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.2
-    nr: 54.6
-    lim: 43.4
+    nrf: 10.9
+    nr: 53.2
+    lim: 42.3
     penalties:
       satFat: 0.1
-      freeSugar: 43.1
+      freeSugar: 42.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 37
-      - name: "wild blueberry juice"
-        pct: 32
+        pct: 39
       - name: "orange juice"
         pct: 31
+      - name: "wild blueberry juice"
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -101,8 +101,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 677
+    energyKcal: 177
+    energyKj: 741
     protein_g: 5.1
     fat_g: 1.1
     satFat_g: 0.2
@@ -110,14 +110,14 @@ nutrition:
     fiber_g: 5
     sugar_g: 27
     sodium_mg: 33
-    availableCarb_g: 33.6
+    availableCarb_g: 33.7
   glycemic:
     gi: 45
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -4
@@ -130,21 +130,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
-    score: 9
+    score: 8
     band: high
-    nrf: 122.7
-    nr: 124.8
-    lim: 2.1
+    nrf: 112.1
+    nr: 114
+    lim: 1.9
     penalties:
       satFat: 0.5
       freeSugar: 0.6
-      sodium: 0.9
-    coverage: 1
+      sodium: 0.8
+    coverage: 0.99
     energySources:
       - name: "seedless watermelon"
         pct: 56
       - name: "tomatoes"
-        pct: 21
+        pct: 19
       - name: "English cucumber"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,7 +181,7 @@ nutrition:
     ratios:
       oligos: 6.027
       fructose: 38.298
-      polyols: 5.35
+      polyols: 1.053
       lactose: 0
     perServing:
       fructan_g: 1.199
@@ -189,18 +189,18 @@ nutrition:
       excessFructose_g: 5.745
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 1.07
-      total_g: 8.022
+      mannitol_g: 0.211
+      total_g: 7.163
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

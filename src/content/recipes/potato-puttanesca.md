@@ -100,19 +100,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1062
-    protein_g: 7.1
+    energyKcal: 236
+    energyKj: 986
+    protein_g: 6.8
     fat_g: 1.2
-    satFat_g: 0.3
-    carbs_g: 55.3
-    fiber_g: 7.7
-    sugar_g: 6.8
+    satFat_g: 0.2
+    carbs_g: 53
+    fiber_g: 7.4
+    sugar_g: 6.7
     sodium_mg: 271
-    availableCarb_g: 47.6
+    availableCarb_g: 45.6
   glycemic:
     gi: 54
-    gl: 25
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -124,26 +124,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 8
     band: high
-    nrf: 78.9
-    nr: 84.8
-    lim: 5.9
+    nrf: 84.2
+    nr: 90.6
+    lim: 6.4
     penalties:
       satFat: 0.5
-      freeSugar: 0.8
-      sodium: 4.6
+      freeSugar: 0.9
+      sodium: 5
     coverage: 1
     energySources:
       - name: "potatoes"
         pct: 68
       - name: "tomato passata"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -152,7 +152,7 @@ nutrition:
     vitB6: 55
     copper: 51
     potassium: 41
-    niacin: 33
+    niacin: 32
     manganese: 26
     thiamin: 24
     vitE: 22
@@ -163,7 +163,7 @@ nutrition:
     folate: 13
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 73.9
+    minimallyProcessedPct: 73.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -191,13 +191,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

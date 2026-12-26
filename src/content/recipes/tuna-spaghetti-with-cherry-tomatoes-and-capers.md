@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 240
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 60 g anchovy fillets in oil
@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 687
-    energyKj: 2874
-    protein_g: 39.2
-    fat_g: 30.1
+    energyKcal: 690
+    energyKj: 2887
+    protein_g: 39.4
+    fat_g: 30.2
     satFat_g: 6.6
-    carbs_g: 70.3
-    fiber_g: 10.7
-    sugar_g: 8.1
-    sodium_mg: 1867
-    availableCarb_g: 59.6
+    carbs_g: 70.2
+    fiber_g: 10.4
+    sugar_g: 9.3
+    sodium_mg: 1865
+    availableCarb_g: 59.8
   glycemic:
-    gi: 48
-    gl: 28
+    gi: 47
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -143,8 +143,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.1
-    nr: 46.8
+    nrf: 31.7
+    nr: 48.3
     lim: 16.6
     penalties:
       satFat: 4.8
@@ -153,7 +153,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 41
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 26
       - name: "anchovy fillets in oil"
@@ -166,22 +166,23 @@ nutrition:
     manganese: 118
     vitB12: 84
     copper: 72
+    vitC: 48
     phosphorus: 45
-    vitE: 44
-    vitC: 40
+    vitE: 42
     zinc: 40
     vitB6: 37
     magnesium: 37
-    iron: 34
+    iron: 32
     riboflavin: 31
     thiamin: 28
     pantothenicAcid: 27
     calcium: 25
     folate: 21
+    potassium: 18
     vitK: 17
-    potassium: 17
+    vitA: 16
   processing:
-    minimallyProcessedPct: 73.8
+    minimallyProcessedPct: 74.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -190,21 +191,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.597
+    load: 11.605
     estimatedShare: 0.059
     ratios:
-      oligos: 11.597
+      oligos: 11.605
       fructose: 3.129
       polyols: 0.001
-      lactose: 0.023
+      lactose: 0.135
     perServing:
-      fructan_g: 2.302
+      fructan_g: 2.304
       gos_g: 0.073
       excessFructose_g: 0.469
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.867
+      total_g: 2.981
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -217,6 +218,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -81,8 +81,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 700
+    energyKcal: 165
+    energyKj: 691
     protein_g: 11.1
     fat_g: 5.1
     satFat_g: 1.3
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 106.4
-    nr: 112.9
-    lim: 6.5
+    nrf: 107.7
+    nr: 114.3
+    lim: 6.6
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 2.5
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
         pct: 35
       - name: "eggs"
-        pct: 29
+        pct: 28
       - name: "broccoli"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -147,8 +147,8 @@ nutrition:
     potassium: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 86.6
-    ultraProcessedPct: 13.4
+    minimallyProcessedPct: 87.3
+    ultraProcessedPct: 12.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -163,21 +163,20 @@ nutrition:
     ratios:
       oligos: 4.638
       fructose: 1.307
-      polyols: 2
+      polyols: 1.845
       lactose: 0.3
     perServing:
       fructan_g: 0.7
       gos_g: 0.344
       excessFructose_g: 0.196
       lactose_g: 0.3
-      sorbitol_g: 0.4
+      sorbitol_g: 0.369
       mannitol_g: 0
-      total_g: 1.94
+      total_g: 1.909
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

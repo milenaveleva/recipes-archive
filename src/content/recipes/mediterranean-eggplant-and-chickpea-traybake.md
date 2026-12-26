@@ -62,7 +62,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: baked
   - raw: 4 tbsp extra virgin olive oil
@@ -117,16 +117,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1254
+    energyKcal: 298
+    energyKj: 1246
     protein_g: 8.9
     fat_g: 15.5
     satFat_g: 2.1
-    carbs_g: 35.4
-    fiber_g: 10.4
-    sugar_g: 14.1
-    sodium_mg: 200
-    availableCarb_g: 24.9
+    carbs_g: 35.8
+    fiber_g: 10.2
+    sugar_g: 14.5
+    sodium_mg: 199
+    availableCarb_g: 25.5
   glycemic:
     gi: 35
     gl: 8
@@ -141,15 +141,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
     score: 7
     band: moderate
-    nrf: 55.9
-    nr: 62.4
+    nrf: 58.8
+    nr: 65.3
     lim: 6.5
     penalties:
       satFat: 3.6
@@ -160,30 +160,30 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 40
       - name: "chickpeas"
-        pct: 29
+        pct: 27
       - name: "chopped tomatoes"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 73
     vitK: 52
     copper: 50
-    vitE: 33
-    vitC: 32
+    vitC: 36
+    vitE: 36
     folate: 28
     niacin: 25
     vitB6: 24
-    iron: 20
     potassium: 20
     thiamin: 19
     pantothenicAcid: 19
+    iron: 19
     magnesium: 16
     riboflavin: 12
     phosphorus: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -192,26 +192,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.163
+    load: 10.166
     estimatedShare: 0.001
     ratios:
-      oligos: 10.163
+      oligos: 10.166
       fructose: 3.097
-      polyols: 0.688
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.86
+      fructan_g: 1.861
       gos_g: 0.419
       excessFructose_g: 0.465
       lactose_g: 0
-      sorbitol_g: 0.138
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.881
+      total_g: 2.744
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

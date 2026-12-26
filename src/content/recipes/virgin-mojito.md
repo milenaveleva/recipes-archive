@@ -72,8 +72,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 285
+    energyKcal: 75
+    energyKj: 315
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
@@ -102,19 +102,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -35.3
-    nr: 17
-    lim: 52.2
+    nrf: -31.9
+    nr: 15.4
+    lim: 47.3
     penalties:
       satFat: 0
-      freeSugar: 51.8
-      sodium: 0.5
+      freeSugar: 46.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 94
+        pct: 93
       - name: "lime juice"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

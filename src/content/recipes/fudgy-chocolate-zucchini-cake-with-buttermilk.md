@@ -101,8 +101,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 596
+    energyKcal: 142
+    energyKj: 595
     protein_g: 3.9
     fat_g: 5.9
     satFat_g: 1.9
@@ -143,7 +143,7 @@ nutrition:
       - name: "whole spelt flour"
         pct: 37
       - name: "dark chocolate"
-        pct: 21
+        pct: 20
       - name: "rapeseed oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -153,8 +153,8 @@ nutrition:
     magnesium: 11
     manganese: 10
   processing:
-    minimallyProcessedPct: 74.2
-    ultraProcessedPct: 25.8
+    minimallyProcessedPct: 74.8
+    ultraProcessedPct: 25.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -165,21 +165,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.13
+    load: 1.129
     estimatedShare: 0.21
     ratios:
-      oligos: 1.13
+      oligos: 1.129
       fructose: 0.345
-      polyols: 0
+      polyols: 0.014
       lactose: 0.92
     perServing:
       fructan_g: 0.232
       gos_g: 0.062
       excessFructose_g: 0.052
       lactose_g: 0.92
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 1.266
+      total_g: 1.268
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

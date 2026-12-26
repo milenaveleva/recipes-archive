@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 509
-    energyKj: 2129
-    protein_g: 10.3
-    fat_g: 33.4
-    satFat_g: 7.2
-    carbs_g: 46.6
-    fiber_g: 10.7
+    energyKcal: 490
+    energyKj: 2048
+    protein_g: 10.2
+    fat_g: 32.2
+    satFat_g: 6.7
+    carbs_g: 45.9
+    fiber_g: 10.6
     sugar_g: 16.4
     sodium_mg: 58
-    availableCarb_g: 33.8
+    availableCarb_g: 33.1
   glycemic:
     gi: 50
     gl: 18
@@ -123,7 +123,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -134,21 +134,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.1
-    nr: 43.7
+    nrf: 32.7
+    nr: 45.3
     lim: 12.6
     penalties:
-      satFat: 7.1
-      freeSugar: 5
+      satFat: 6.9
+      freeSugar: 5.2
       sodium: 0.5
     coverage: 1
     energySources:
-      - name: "sheet whole-wheat puff pastry"
-        pct: 36
       - name: "ground poppy seeds"
+        pct: 35
+      - name: "sheet whole-wheat puff pastry"
         pct: 34
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -168,8 +168,8 @@ nutrition:
     vitC: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 59.1
-    ultraProcessedPct: 40.9
+    minimallyProcessedPct: 60.8
+    ultraProcessedPct: 39.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -180,21 +180,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.488
-    estimatedShare: 0.005
+    load: 14.643
+    estimatedShare: 0.688
     ratios:
       oligos: 2.231
       fructose: 5.511
-      polyols: 11.977
+      polyols: 9.133
       lactose: 0
     perServing:
       fructan_g: 0.405
       gos_g: 0.264
       excessFructose_g: 0.827
       lactose_g: 0
-      sorbitol_g: 2.395
+      sorbitol_g: 1.827
       mannitol_g: 0
-      total_g: 3.891
+      total_g: 3.322
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

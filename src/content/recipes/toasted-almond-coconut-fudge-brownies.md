@@ -39,7 +39,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 170 g dark chocolate (70 % cocoa), finely chopped
@@ -97,15 +97,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1046
+    energyKcal: 251
+    energyKj: 1049
     protein_g: 4
     fat_g: 17.6
-    satFat_g: 7.1
+    satFat_g: 7.2
     carbs_g: 20.2
     fiber_g: 2.9
-    sugar_g: 15.7
-    sodium_mg: 19
+    sugar_g: 15.6
+    sodium_mg: 18
     availableCarb_g: 17.3
   glycemic:
     gi: 55
@@ -127,32 +127,32 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 0.3
-    nr: 26.7
-    lim: 26.4
+    nrf: 0.4
+    nr: 26.9
+    lim: 26.5
     penalties:
-      satFat: 14.2
+      satFat: 14.3
       freeSugar: 11.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate (70 % cocoa)"
-        pct: 25
-      - name: "olive oil"
-        pct: 19
+        pct: 24
       - name: "sugar"
+        pct: 20
+      - name: "olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 39
     manganese: 22
-    vitE: 16
+    vitE: 17
     magnesium: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 74.6
-    ultraProcessedPct: 25.4
+    minimallyProcessedPct: 75.6
+    ultraProcessedPct: 24.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -181,7 +181,8 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

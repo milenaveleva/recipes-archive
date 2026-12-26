@@ -105,12 +105,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2257
+    energyKcal: 535
+    energyKj: 2239
     protein_g: 24.6
     fat_g: 42.1
     satFat_g: 7.5
-    carbs_g: 15.6
+    carbs_g: 15.5
     fiber_g: 2.4
     sugar_g: 2.5
     sodium_mg: 1504
@@ -135,25 +135,25 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.2
+    nrf: 14
     nr: 34
-    lim: 19.8
+    lim: 20
     penalties:
       satFat: 7
       freeSugar: 0.7
-      sodium: 12.1
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 53
-      - name: "slices whole-wheat sandwich bread"
-        pct: 14
       - name: "smoked salmon"
         pct: 14
+      - name: "slices whole-wheat sandwich bread"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 64
+    vitE: 62
     selenium: 51
     niacin: 35
     choline: 33
@@ -172,8 +172,8 @@ nutrition:
     vitB6: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 71.7
-    ultraProcessedPct: 14
+    minimallyProcessedPct: 72
+    ultraProcessedPct: 13.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

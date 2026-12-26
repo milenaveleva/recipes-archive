@@ -105,19 +105,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 632
-    energyKj: 2643
+    energyKcal: 628
+    energyKj: 2628
     protein_g: 17.2
     fat_g: 30.8
     satFat_g: 6.1
-    carbs_g: 77.8
+    carbs_g: 75.2
     fiber_g: 9.2
-    sugar_g: 16.9
+    sugar_g: 16.8
     sodium_mg: 336
-    availableCarb_g: 68.6
+    availableCarb_g: 66
   glycemic:
     gi: 51
-    gl: 34
+    gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -136,8 +136,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19
-    nr: 26.2
+    nrf: 18.2
+    nr: 25.4
     lim: 7.2
     penalties:
       satFat: 4.9
@@ -146,9 +146,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "walnuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,11 +159,11 @@ nutrition:
     copper: 75
     niacin: 48
     magnesium: 28
-    vitE: 27
     thiamin: 26
     zinc: 26
     vitB6: 24
     phosphorus: 24
+    vitE: 22
     vitK: 19
     riboflavin: 16
     iron: 16
@@ -171,7 +171,7 @@ nutrition:
     calcium: 14
     folate: 13
   processing:
-    minimallyProcessedPct: 90.7
+    minimallyProcessedPct: 90.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -73,8 +73,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 805
+    energyKcal: 200
+    energyKj: 837
     protein_g: 3.1
     fat_g: 2
     satFat_g: 0.4
@@ -97,27 +97,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 88
-    nr: 97.8
-    lim: 9.8
+    nrf: 84.7
+    nr: 94.1
+    lim: 9.5
     penalties:
       satFat: 1.1
-      freeSugar: 6.6
-      sodium: 2.1
+      freeSugar: 6.4
+      sodium: 2
     coverage: 1
     energySources:
       - name: "bananas"
         pct: 55
       - name: "Medjool date, pitted"
-        pct: 17
+        pct: 18
       - name: "pumpkin purée"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -135,7 +135,7 @@ nutrition:
     vitE: 11
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 90.6
+    minimallyProcessedPct: 90.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -145,7 +145,7 @@ nutrition:
     band: high
     lowFodmap: false
     load: 4.371
-    estimatedShare: 1
+    estimatedShare: 0.982
     ratios:
       oligos: 2.972
       fructose: 0.003
@@ -156,9 +156,9 @@ nutrition:
       gos_g: 0.04
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.045
+      sorbitol_g: 0.062
       mannitol_g: 0.874
-      total_g: 1.529
+      total_g: 1.546
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -167,6 +167,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

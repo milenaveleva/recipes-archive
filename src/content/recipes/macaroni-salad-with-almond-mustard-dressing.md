@@ -141,26 +141,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 458
-    energyKj: 1918
-    protein_g: 18.8
+    energyKcal: 449
+    energyKj: 1879
+    protein_g: 18.6
     fat_g: 13.1
     satFat_g: 1.2
-    carbs_g: 74
-    fiber_g: 14.2
-    sugar_g: 8
+    carbs_g: 71.5
+    fiber_g: 14
+    sugar_g: 7.6
     sodium_mg: 393
-    availableCarb_g: 59.3
+    availableCarb_g: 56.9
   glycemic:
     gi: 47
-    gl: 28
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -171,28 +171,28 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.5
-    nr: 60.5
-    lim: 5.1
+    nrf: 56.4
+    nr: 61.6
+    lim: 5.2
     penalties:
-      satFat: 1.3
+      satFat: 1.4
       freeSugar: 0
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat elbow macaroni"
         pct: 61
       - name: "almonds"
-        pct: 23
+        pct: 24
       - name: "frozen green peas"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 136
     selenium: 123
     copper: 75
-    niacin: 60
+    niacin: 59
     vitC: 58
     magnesium: 41
     vitE: 39
@@ -208,8 +208,8 @@ nutrition:
     potassium: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 94.7
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 94.5
+    ultraProcessedPct: 0.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

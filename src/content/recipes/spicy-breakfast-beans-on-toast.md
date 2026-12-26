@@ -46,7 +46,7 @@ ingredients:
     quantity: 0.5
     item: red chilli
     grams: 8
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 300 g canned peeled tomatoes
@@ -118,18 +118,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1596
-    protein_g: 19.5
-    fat_g: 12.1
-    satFat_g: 4.7
-    carbs_g: 53
+    energyKcal: 356
+    energyKj: 1491
+    protein_g: 19.4
+    fat_g: 10.1
+    satFat_g: 4.4
+    carbs_g: 52.3
     fiber_g: 10.9
-    sugar_g: 9.7
+    sugar_g: 9.4
     sodium_mg: 873
-    availableCarb_g: 42.1
+    availableCarb_g: 41.4
   glycemic:
-    gi: 47
+    gi: 48
     gl: 19
     giBand: low
     glBand: medium
@@ -142,54 +142,54 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 59.7
-    lim: 17.2
+    nrf: 46.2
+    nr: 64.2
+    lim: 18
     penalties:
       satFat: 6.2
       freeSugar: 1.1
-      sodium: 10
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 28
+        pct: 29
       - name: "slices whole-grain bread"
-        pct: 26
+        pct: 27
       - name: "feta cheese"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 79
+    manganese: 80
     copper: 64
     niacin: 45
     selenium: 36
     thiamin: 35
-    vitB6: 32
+    vitB6: 33
     riboflavin: 30
-    vitE: 28
     folate: 28
     magnesium: 27
     zinc: 27
+    vitE: 26
     phosphorus: 26
     potassium: 26
     iron: 25
     pantothenicAcid: 21
+    vitC: 20
     vitK: 20
     calcium: 20
     vitB12: 18
-    vitC: 17
     choline: 11
   processing:
-    minimallyProcessedPct: 38.4
-    ultraProcessedPct: 26.4
+    minimallyProcessedPct: 40.3
+    ultraProcessedPct: 27
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -203,17 +203,17 @@ nutrition:
     estimatedShare: 0.109
     ratios:
       oligos: 11.946
-      fructose: 4.978
-      polyols: 0.044
+      fructose: 5.022
+      polyols: 0.005
       lactose: 0.012
     perServing:
       fructan_g: 2.263
       gos_g: 0.369
-      excessFructose_g: 0.747
+      excessFructose_g: 0.753
       lactose_g: 0.012
-      sorbitol_g: 0.009
+      sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 3.399
+      total_g: 3.398
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

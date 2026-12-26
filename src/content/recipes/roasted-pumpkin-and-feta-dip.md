@@ -101,8 +101,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1808
+    energyKcal: 439
+    energyKj: 1836
     protein_g: 17.1
     fat_g: 24.6
     satFat_g: 9.1
@@ -132,21 +132,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.5
-    nr: 71.9
-    lim: 24.4
+    nrf: 46.8
+    nr: 70.8
+    lim: 24
     penalties:
-      satFat: 10.5
-      freeSugar: 2.7
-      sodium: 11.1
+      satFat: 10.4
+      freeSugar: 2.6
+      sodium: 11
     coverage: 1
     energySources:
       - name: "feta"
         pct: 31
       - name: "slices whole-grain sourdough bread"
-        pct: 23
+        pct: 22
       - name: "pumpkin"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -170,7 +170,7 @@ nutrition:
     folate: 18
     magnesium: 18
   processing:
-    minimallyProcessedPct: 45.4
+    minimallyProcessedPct: 47.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -183,17 +183,17 @@ nutrition:
     estimatedShare: 1
     ratios:
       oligos: 4
-      fructose: 1.843
+      fructose: 5.177
       polyols: 9.947
       lactose: 0.019
     perServing:
       fructan_g: 0.73
       gos_g: 0.127
-      excessFructose_g: 0.276
+      excessFructose_g: 0.776
       lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 1.989
-      total_g: 3.142
+      total_g: 3.642
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

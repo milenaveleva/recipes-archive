@@ -58,16 +58,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 119
-    energyKj: 496
+    energyKcal: 122
+    energyKj: 509
     protein_g: 3.1
     fat_g: 7.4
     satFat_g: 4.1
-    carbs_g: 10.9
+    carbs_g: 10.8
     fiber_g: 0.1
     sugar_g: 7.3
     sodium_mg: 10
-    availableCarb_g: 10.9
+    availableCarb_g: 10.7
   glycemic:
     gi: 63
     gl: 7
@@ -88,21 +88,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.4
-    nr: 23
-    lim: 29.4
+    nrf: -6.2
+    nr: 22.4
+    lim: 28.7
     penalties:
-      satFat: 17.5
-      freeSugar: 11.5
+      satFat: 17
+      freeSugar: 11.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "egg yolks"
-        pct: 46
+        pct: 44
       - name: "reduced-fat coconut milk"
-        pct: 22
+        pct: 23
       - name: "honey"
-        pct: 21
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -110,8 +110,8 @@ nutrition:
     selenium: 17
     vitB12: 12
   processing:
-    minimallyProcessedPct: 77.8
-    ultraProcessedPct: 22.2
+    minimallyProcessedPct: 76.9
+    ultraProcessedPct: 23.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

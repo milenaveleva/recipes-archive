@@ -197,16 +197,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1217
-    protein_g: 16.2
+    energyKcal: 275
+    energyKj: 1152
+    protein_g: 15.9
     fat_g: 1.6
     satFat_g: 0.3
-    carbs_g: 56
+    carbs_g: 54.2
     fiber_g: 9.1
-    sugar_g: 11.3
+    sugar_g: 11.8
     sodium_mg: 32
-    availableCarb_g: 46.9
+    availableCarb_g: 44.6
   glycemic:
     gi: 31
     gl: 13
@@ -228,21 +228,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.9
-    nr: 57.3
-    lim: 5.4
+    nrf: 54.6
+    nr: 60.2
+    lim: 5.7
     penalties:
       satFat: 0.5
-      freeSugar: 4.4
+      freeSugar: 4.6
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "brown lentils"
         pct: 58
       - name: "gluten-free rolled oats"
-        pct: 17
+        pct: 16
       - name: "raw honey"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -259,7 +259,7 @@ nutrition:
     vitB6: 21
     zinc: 20
     phosphorus: 19
-    potassium: 16
+    potassium: 15
     selenium: 15
     vitC: 14
     magnesium: 13
@@ -274,21 +274,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.97
+    load: 9.973
     estimatedShare: 0.294
     ratios:
-      oligos: 9.97
+      oligos: 9.973
       fructose: 3.588
-      polyols: 3.144
+      polyols: 3.597
       lactose: 0
     perServing:
       fructan_g: 1.715
       gos_g: 0.528
       excessFructose_g: 0.538
       lactose_g: 0
-      sorbitol_g: 0.034
-      mannitol_g: 0.629
-      total_g: 3.443
+      sorbitol_g: 0.056
+      mannitol_g: 0.719
+      total_g: 3.557
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -296,7 +296,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

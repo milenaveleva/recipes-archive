@@ -65,7 +65,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp red wine vinegar
@@ -111,11 +111,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 695
+    energyKcal: 169
+    energyKj: 706
     protein_g: 4.5
     fat_g: 7.6
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 22.6
     fiber_g: 4.1
     sugar_g: 8.7
@@ -142,11 +142,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 100.5
-    nr: 105.7
-    lim: 5.2
+    nrf: 99.1
+    nr: 104.6
+    lim: 5.5
     penalties:
-      satFat: 3.3
+      satFat: 3.6
       freeSugar: 0
       sodium: 1.9
     coverage: 1
@@ -164,8 +164,8 @@ nutrition:
     vitK: 49
     copper: 20
     vitA: 18
+    vitE: 18
     vitB6: 18
-    vitE: 17
     manganese: 17
     niacin: 15
     potassium: 15
@@ -173,7 +173,7 @@ nutrition:
     thiamin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 72.3
+    minimallyProcessedPct: 72.8
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -189,7 +189,7 @@ nutrition:
     ratios:
       oligos: 0.603
       fructose: 3.032
-      polyols: 0.188
+      polyols: 0.046
       lactose: 0
     perServing:
       fructan_g: 0.093
@@ -197,15 +197,14 @@ nutrition:
       excessFructose_g: 0.455
       lactose_g: 0
       sorbitol_g: 0.009
-      mannitol_g: 0.038
-      total_g: 0.643
+      mannitol_g: 0.003
+      total_g: 0.608
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

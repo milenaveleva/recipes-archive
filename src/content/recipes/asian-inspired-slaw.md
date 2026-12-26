@@ -84,7 +84,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp toasted sesame oil
@@ -138,7 +138,7 @@ nutrition:
     energyKj: 430
     protein_g: 1.1
     fat_g: 7.7
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 8
     fiber_g: 1.5
     sugar_g: 5.5
@@ -164,19 +164,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.2
-    nr: 73.9
-    lim: 14.7
+    nrf: 59.3
+    nr: 74.3
+    lim: 14.9
     penalties:
-      satFat: 5.4
+      satFat: 5.7
       freeSugar: 6.1
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 29
+        pct: 30
       - name: "toasted sesame oil"
-        pct: 29
+        pct: 30
       - name: "light brown sugar"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,7 +186,7 @@ nutrition:
     vitK: 32
     vitA: 13
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -195,26 +195,26 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.464
-    estimatedShare: 0.078
+    load: 0.519
+    estimatedShare: 0.871
     ratios:
-      oligos: 0.3
+      oligos: 0.301
       fructose: 0.346
-      polyols: 0.118
+      polyols: 0.519
       lactose: 0
     perServing:
       fructan_g: 0.049
       gos_g: 0.019
       excessFructose_g: 0.052
       lactose_g: 0
-      sorbitol_g: 0.024
-      mannitol_g: 0.02
-      total_g: 0.164
+      sorbitol_g: 0.034
+      mannitol_g: 0.104
+      total_g: 0.259
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

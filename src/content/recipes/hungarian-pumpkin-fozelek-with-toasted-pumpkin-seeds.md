@@ -149,23 +149,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1219
-    protein_g: 11.5
-    fat_g: 14.4
-    satFat_g: 2.1
-    carbs_g: 31.9
-    fiber_g: 6.8
-    sugar_g: 13.4
+    energyKcal: 280
+    energyKj: 1172
+    protein_g: 11.1
+    fat_g: 14.3
+    satFat_g: 2
+    carbs_g: 30.1
+    fiber_g: 6.6
+    sugar_g: 12.4
     sodium_mg: 440
-    availableCarb_g: 25.1
+    availableCarb_g: 23.5
   glycemic:
-    gi: 54
-    gl: 12
+    gi: 53
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -1
@@ -180,21 +180,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.5
-    nr: 78.8
-    lim: 10.3
+    nrf: 69
+    nr: 79.7
+    lim: 10.7
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0.2
-      sodium: 6.6
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "pumpkin flesh"
-        pct: 32
+        pct: 29
       - name: "sunflower oil"
-        pct: 21
+        pct: 22
       - name: "pumpkin seeds"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -203,8 +203,8 @@ nutrition:
     vitA: 52
     copper: 47
     vitC: 29
-    vitE: 29
     magnesium: 29
+    vitE: 25
     niacin: 25
     phosphorus: 22
     potassium: 21
@@ -246,13 +246,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -131,23 +131,23 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1457
-    protein_g: 14.3
+    energyKcal: 340
+    energyKj: 1423
+    protein_g: 14
     fat_g: 9.4
     satFat_g: 4.5
-    carbs_g: 58
+    carbs_g: 56.7
     fiber_g: 9.4
     sugar_g: 21.1
     sodium_mg: 261
-    availableCarb_g: 42.8
+    availableCarb_g: 41.6
   glycemic:
-    gi: 31
+    gi: 32
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: A
     points: -1
@@ -161,21 +161,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.5
-    nr: 40.3
-    lim: 17.9
+    nrf: 22.9
+    nr: 41.2
+    lim: 18.3
     penalties:
-      satFat: 6.4
-      freeSugar: 8.2
+      satFat: 6.6
+      freeSugar: 8.4
       sodium: 3.3
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 49
+        pct: 47
       - name: "dark chocolate chips"
         pct: 24
       - name: "banana"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -183,7 +183,7 @@ nutrition:
     manganese: 49
     iron: 32
     phosphorus: 23
-    niacin: 21
+    niacin: 20
     magnesium: 20
     zinc: 18
     thiamin: 15
@@ -193,8 +193,8 @@ nutrition:
     calcium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 23.6
+    minimallyProcessedPct: 73.8
+    ultraProcessedPct: 24.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -209,16 +209,16 @@ nutrition:
     ratios:
       oligos: 3.629
       fructose: 1.85
-      polyols: 0.113
+      polyols: 0.133
       lactose: 0
     perServing:
       fructan_g: 0.45
       gos_g: 0.585
       excessFructose_g: 0.278
       lactose_g: 0
-      sorbitol_g: 0.023
+      sorbitol_g: 0.027
       mannitol_g: 0
-      total_g: 1.336
+      total_g: 1.34
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

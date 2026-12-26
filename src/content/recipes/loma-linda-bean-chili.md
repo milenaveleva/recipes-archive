@@ -190,23 +190,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 328
-    energyKj: 1371
-    protein_g: 13.1
+    energyKcal: 319
+    energyKj: 1335
+    protein_g: 12.8
     fat_g: 11.8
     satFat_g: 1.7
-    carbs_g: 47.1
+    carbs_g: 46.1
     fiber_g: 11.6
-    sugar_g: 11.4
+    sugar_g: 11.1
     sodium_mg: 350
-    availableCarb_g: 35.5
+    availableCarb_g: 34.5
   glycemic:
     gi: 38
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -3
@@ -221,19 +221,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.6
-    nr: 68.3
-    lim: 8.7
+    nrf: 59.9
+    nr: 68.8
+    lim: 8.9
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 1.4
-      sodium: 4.6
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "red kidney beans"
-        pct: 23
+        pct: 21
       - name: "white beans"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -243,10 +243,10 @@ nutrition:
     copper: 44
     manganese: 43
     folate: 26
-    vitE: 24
-    niacin: 23
     iron: 23
+    niacin: 22
     vitB6: 21
+    vitE: 20
     magnesium: 19
     potassium: 19
     thiamin: 18
@@ -255,8 +255,8 @@ nutrition:
     vitK: 15
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 85.3
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 84.1
+    ultraProcessedPct: 0.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

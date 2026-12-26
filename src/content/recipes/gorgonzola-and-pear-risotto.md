@@ -125,8 +125,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 758
-    energyKj: 3171
+    energyKcal: 756
+    energyKj: 3161
     protein_g: 19.7
     fat_g: 40.4
     satFat_g: 11.5
@@ -134,7 +134,7 @@ nutrition:
     fiber_g: 5.7
     sugar_g: 10.9
     sodium_mg: 1137
-    availableCarb_g: 74.7
+    availableCarb_g: 73.9
   glycemic:
     gi: 63
     gl: 46
@@ -144,7 +144,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -155,8 +155,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12
-    nr: 26.2
+    nrf: 11.2
+    nr: 25.5
     lim: 14.3
     penalties:
       satFat: 7.6
@@ -177,7 +177,7 @@ nutrition:
     magnesium: 37
     copper: 34
     niacin: 31
-    vitE: 30
+    vitE: 24
     calcium: 24
     manganese: 24
     riboflavin: 19
@@ -191,7 +191,7 @@ nutrition:
     thiamin: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 77.2
+    minimallyProcessedPct: 77
     ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true
@@ -202,21 +202,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.901
+    load: 29.651
     estimatedShare: 0
     ratios:
       oligos: 9.359
       fructose: 20.701
-      polyols: 9.2
-      lactose: 0.015
+      polyols: 8.95
+      lactose: 0.09
     perServing:
       fructan_g: 1.794
       gos_g: 0.116
       excessFructose_g: 3.105
-      lactose_g: 0.015
-      sorbitol_g: 1.84
+      lactose_g: 0.09
+      sorbitol_g: 1.79
       mannitol_g: 0
-      total_g: 6.87
+      total_g: 6.895
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -224,7 +224,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

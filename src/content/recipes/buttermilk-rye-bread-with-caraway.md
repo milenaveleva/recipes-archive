@@ -70,8 +70,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 675
+    energyKcal: 156
+    energyKj: 652
     protein_g: 6.6
     fat_g: 1.4
     satFat_g: 0.4
@@ -100,9 +100,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.6
-    nr: 41.3
-    lim: 2.7
+    nrf: 39.8
+    nr: 42.6
+    lim: 2.8
     penalties:
       satFat: 1.2
       freeSugar: 0
@@ -110,11 +110,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 57
+        pct: 56
       - name: "whole-grain rye flour"
-        pct: 32
+        pct: 33
       - name: "buttermilk"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -127,8 +127,8 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 91
-    ultraProcessedPct: 9
+    minimallyProcessedPct: 90.3
+    ultraProcessedPct: 9.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -143,7 +143,7 @@ nutrition:
     ratios:
       oligos: 3.592
       fructose: 0.014
-      polyols: 0.001
+      polyols: 0
       lactose: 1.954
     perServing:
       fructan_g: 0.937
@@ -152,7 +152,7 @@ nutrition:
       lactose_g: 1.954
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.034
+      total_g: 3.033
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

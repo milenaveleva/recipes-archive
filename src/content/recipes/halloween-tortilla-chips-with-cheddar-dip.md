@@ -71,7 +71,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -117,10 +117,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1556
+    energyKcal: 359
+    energyKj: 1503
     protein_g: 13.3
-    fat_g: 22.5
+    fat_g: 22.1
     satFat_g: 9.6
     carbs_g: 29.4
     fiber_g: 5.3
@@ -148,19 +148,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.3
-    nr: 35.1
-    lim: 19.8
+    nrf: 15.4
+    nr: 35.8
+    lim: 20.4
     penalties:
-      satFat: 13
+      satFat: 13.4
       freeSugar: 0.5
-      sodium: 6.3
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 42
+        pct: 40
       - name: "cheddar cheese"
-        pct: 36
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,13 +175,13 @@ nutrition:
     zinc: 21
     folate: 19
     copper: 19
-    vitE: 15
     magnesium: 14
     vitA: 13
+    vitE: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 17.3
-    ultraProcessedPct: 77.8
+    minimallyProcessedPct: 16.8
+    ultraProcessedPct: 78.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -213,7 +213,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

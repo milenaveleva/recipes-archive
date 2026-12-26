@@ -45,8 +45,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 90
-    energyKj: 377
+    energyKcal: 91
+    energyKj: 379
     protein_g: 1.3
     fat_g: 1.8
     satFat_g: 0.3
@@ -76,24 +76,24 @@ nutrition:
     score: 2
     band: poor
     nrf: -0.5
-    nr: 12.7
-    lim: 13.2
+    nr: 12.6
+    lim: 13.1
     penalties:
-      satFat: 1.5
-      freeSugar: 9
+      satFat: 1.4
+      freeSugar: 8.9
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 81
+        pct: 80
       - name: "maple syrup"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 18
   processing:
-    minimallyProcessedPct: 19.3
+    minimallyProcessedPct: 19.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -128,6 +128,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

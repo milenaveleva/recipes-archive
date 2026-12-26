@@ -51,8 +51,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1408
+    energyKcal: 334
+    energyKj: 1396
     protein_g: 11.5
     fat_g: 24.3
     satFat_g: 11.1
@@ -81,19 +81,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.3
-    nr: 31.5
-    lim: 23.1
+    nrf: 8.4
+    nr: 31.7
+    lim: 23.3
     penalties:
-      satFat: 16.4
-      freeSugar: 6.1
+      satFat: 16.6
+      freeSugar: 6.2
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 44
+        pct: 43
       - name: "quark"
-        pct: 28
+        pct: 29
       - name: "plant-based whipping cream"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -106,8 +106,8 @@ nutrition:
     magnesium: 17
     niacin: 14
   processing:
-    minimallyProcessedPct: 33
-    ultraProcessedPct: 67
+    minimallyProcessedPct: 33.8
+    ultraProcessedPct: 66.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

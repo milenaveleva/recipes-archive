@@ -33,7 +33,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 340 g asparagus
@@ -82,23 +82,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1861
-    protein_g: 17.6
+    energyKcal: 435
+    energyKj: 1818
+    protein_g: 17.4
     fat_g: 10.6
-    satFat_g: 1.5
-    carbs_g: 76.6
+    satFat_g: 1.6
+    carbs_g: 73.5
     fiber_g: 12
-    sugar_g: 6.2
+    sugar_g: 6
     sodium_mg: 9
-    availableCarb_g: 64.5
+    availableCarb_g: 61.4
   glycemic:
     gi: 47
-    gl: 29
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: A
     points: -2
@@ -113,11 +113,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 38.7
-    lim: 1.7
+    nrf: 37.3
+    nr: 39.2
+    lim: 1.9
     penalties:
-      satFat: 1.6
+      satFat: 1.8
       freeSugar: 0
       sodium: 0.1
     coverage: 1
@@ -125,9 +125,9 @@ nutrition:
       - name: "whole-wheat pasta"
         pct: 63
       - name: "chickpeas"
-        pct: 18
+        pct: 17
       - name: "olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -135,7 +135,7 @@ nutrition:
     selenium: 117
     copper: 69
     niacin: 53
-    vitK: 36
+    vitK: 35
     thiamin: 32
     folate: 31
     zinc: 31
@@ -145,7 +145,7 @@ nutrition:
     riboflavin: 22
     vitB6: 22
     pantothenicAcid: 21
-    vitE: 17
+    vitE: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -156,21 +156,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.334
-    estimatedShare: 0.656
+    load: 12.279
+    estimatedShare: 0.655
     ratios:
-      oligos: 12.334
+      oligos: 12.279
       fructose: 2.418
-      polyols: 0.382
+      polyols: 0.395
       lactose: 0
     perServing:
-      fructan_g: 2.44
+      fructan_g: 2.429
       gos_g: 0.197
       excessFructose_g: 0.363
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 0.077
-      total_g: 3.077
+      mannitol_g: 0.079
+      total_g: 3.069
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -181,6 +181,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

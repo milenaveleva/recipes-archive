@@ -108,8 +108,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 99
-    energyKj: 413
+    energyKcal: 103
+    energyKj: 429
     protein_g: 5.1
     fat_g: 6.1
     satFat_g: 0.6
@@ -139,19 +139,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.1
-    nr: 65.3
-    lim: 14.2
+    nrf: 49
+    nr: 62.7
+    lim: 13.7
     penalties:
-      satFat: 3
-      freeSugar: 7.4
-      sodium: 3.8
+      satFat: 2.9
+      freeSugar: 7.1
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 67
+        pct: 69
       - name: "honey"
-        pct: 13
+        pct: 14
       - name: "white miso"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,7 +166,7 @@ nutrition:
     niacin: 15
     zinc: 13
   processing:
-    minimallyProcessedPct: 92.9
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -180,16 +180,16 @@ nutrition:
     ratios:
       oligos: 2.589
       fructose: 1.655
-      polyols: 0.005
+      polyols: 0
       lactose: 0.008
     perServing:
       fructan_g: 0.473
       gos_g: 0.111
       excessFructose_g: 0.248
       lactose_g: 0.008
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.842
+      total_g: 0.841
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -197,7 +197,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -115,9 +115,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1254
-    energyKj: 5248
-    protein_g: 56.5
+    energyKcal: 1195
+    energyKj: 4999
+    protein_g: 55.4
     fat_g: 41.3
     satFat_g: 16.5
     carbs_g: 162.9
@@ -139,33 +139,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 30.5
-    nr: 43.6
-    lim: 13.1
+    nrf: 31.9
+    nr: 45.6
+    lim: 13.7
     penalties:
-      satFat: 6.6
-      freeSugar: 0.5
-      sodium: 5.9
+      satFat: 6.9
+      freeSugar: 0.6
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 59
+        pct: 58
       - name: "aged pecorino"
         pct: 16
-      - name: "Parmesan"
+      - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 327
-    niacin: 139
+    niacin: 138
     copper: 131
     thiamin: 106
     selenium: 100
@@ -185,7 +185,7 @@ nutrition:
     vitC: 17
     choline: 17
   processing:
-    minimallyProcessedPct: 69.3
+    minimallyProcessedPct: 69.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -199,16 +199,16 @@ nutrition:
     ratios:
       oligos: 12.252
       fructose: 0.905
-      polyols: 0.009
+      polyols: 0
       lactose: 0.033
     perServing:
       fructan_g: 2.683
       gos_g: 0.715
       excessFructose_g: 0.136
       lactose_g: 0.033
-      sorbitol_g: 0.002
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.568
+      total_g: 3.566
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -216,7 +216,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

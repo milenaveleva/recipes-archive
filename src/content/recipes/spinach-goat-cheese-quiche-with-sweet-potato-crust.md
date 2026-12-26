@@ -20,7 +20,7 @@ ingredients:
     unit: tsp
     item: extra virgin olive oil
     note: for greasing
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
     fdcId: 92008112
     matchConfidence: high
@@ -104,9 +104,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 704
-    protein_g: 9.7
+    energyKcal: 166
+    energyKj: 696
+    protein_g: 9.6
     fat_g: 8.6
     satFat_g: 3.3
     carbs_g: 13.5
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.6
-    nr: 77.7
-    lim: 14.1
+    nrf: 64
+    nr: 78.3
+    lim: 14.2
     penalties:
-      satFat: 9.9
+      satFat: 10
       freeSugar: 0
-      sodium: 4.1
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "eggs"
@@ -164,13 +164,13 @@ nutrition:
     manganese: 17
     folate: 16
     vitB12: 15
-    niacin: 14
     vitB6: 14
+    niacin: 13
     phosphorus: 13
-    vitE: 11
+    vitE: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 81.6
+    minimallyProcessedPct: 81.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

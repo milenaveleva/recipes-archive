@@ -85,8 +85,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 760
+    energyKcal: 175
+    energyKj: 732
     protein_g: 7.4
     fat_g: 4.8
     satFat_g: 0.7
@@ -115,9 +115,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.9
-    nr: 41
-    lim: 2
+    nrf: 40.4
+    nr: 42.5
+    lim: 2.1
     penalties:
       satFat: 2
       freeSugar: 0
@@ -125,7 +125,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 68
+        pct: 66
       - name: "sesame seeds"
         pct: 9
       - name: "pumpkin seeds"

@@ -150,19 +150,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 713
-    energyKj: 2983
-    protein_g: 31.8
-    fat_g: 33.8
-    satFat_g: 9.7
-    carbs_g: 71.4
-    fiber_g: 5.3
+    energyKcal: 665
+    energyKj: 2781
+    protein_g: 30.3
+    fat_g: 31
+    satFat_g: 9.1
+    carbs_g: 69.1
+    fiber_g: 5.8
     sugar_g: 6.2
     sodium_mg: 375
-    availableCarb_g: 66.1
+    availableCarb_g: 63.2
   glycemic:
     gi: 67
-    gl: 44
+    gl: 42
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -180,26 +180,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.7
-    nr: 33.6
-    lim: 10
+    nrf: 25.8
+    nr: 36
+    lim: 10.2
     penalties:
       satFat: 6.8
-      freeSugar: 0.8
-      sodium: 2.3
+      freeSugar: 0.9
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 38
+        pct: 39
       - name: "salmon fillet"
-        pct: 29
+        pct: 26
       - name: "cream cheese"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 162
-    niacin: 95
+    niacin: 93
     selenium: 55
     vitB6: 46
     phosphorus: 46
@@ -220,8 +220,8 @@ nutrition:
     zinc: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 89.1
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 88.4
+    ultraProcessedPct: 11.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -237,16 +237,16 @@ nutrition:
     ratios:
       oligos: 1.845
       fructose: 2.041
-      polyols: 0.188
-      lactose: 1.3
+      polyols: 0.013
+      lactose: 1.613
     perServing:
       fructan_g: 0.31
       gos_g: 0.089
       excessFructose_g: 0.306
-      lactose_g: 1.3
+      lactose_g: 1.613
       sorbitol_g: 0
-      mannitol_g: 0.038
-      total_g: 2.042
+      mannitol_g: 0.003
+      total_g: 2.321
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

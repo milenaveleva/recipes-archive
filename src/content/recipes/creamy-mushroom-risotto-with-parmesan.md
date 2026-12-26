@@ -120,8 +120,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 882
-    energyKj: 3688
-    protein_g: 27.2
+    energyKj: 3689
+    protein_g: 27
     fat_g: 52.8
     satFat_g: 11.9
     carbs_g: 76.2
@@ -138,20 +138,20 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 4
     band: low
-    nrf: 15.1
-    nr: 29.6
+    nrf: 13.7
+    nr: 28.2
     lim: 14.5
     penalties:
       satFat: 6.7
@@ -172,9 +172,9 @@ nutrition:
     copper: 63
     phosphorus: 58
     riboflavin: 55
-    vitE: 54
     niacin: 53
     calcium: 49
+    vitE: 41
     magnesium: 37
     pantothenicAcid: 36
     vitB12: 29
@@ -187,8 +187,8 @@ nutrition:
     vitB6: 13
     manganese: 11
   processing:
-    minimallyProcessedPct: 76
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 76.5
+    ultraProcessedPct: 1.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -204,7 +204,7 @@ nutrition:
     ratios:
       oligos: 9.47
       fructose: 0.056
-      polyols: 8.397
+      polyols: 8.966
       lactose: 0.055
     perServing:
       fructan_g: 1.758
@@ -212,8 +212,8 @@ nutrition:
       excessFructose_g: 0.008
       lactose_g: 0.055
       sorbitol_g: 0.092
-      mannitol_g: 1.679
-      total_g: 3.746
+      mannitol_g: 1.793
+      total_g: 3.859
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -221,7 +221,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

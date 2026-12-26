@@ -106,8 +106,8 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 26
-    energyKj: 109
+    energyKcal: 20
+    energyKj: 82
     protein_g: 0.7
     fat_g: 0.1
     satFat_g: 0
@@ -130,28 +130,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 7
-    band: moderate
-    nrf: 57.4
-    nr: 67.1
-    lim: 9.6
+    score: 8
+    band: high
+    nrf: 76
+    nr: 88.8
+    lim: 12.7
     penalties:
-      satFat: 0.3
-      freeSugar: 8.9
-      sodium: 0.4
+      satFat: 0.4
+      freeSugar: 11.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "small-medium red onions"
-        pct: 51
-      - name: "white vinegar"
-        pct: 25
+        pct: 66
       - name: "honey"
-        pct: 16
+        pct: 24
+      - name: "red chilli pepper"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -169,7 +169,7 @@ nutrition:
     ratios:
       oligos: 8.019
       fructose: 0.543
-      polyols: 0.006
+      polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 1.511
@@ -178,7 +178,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.686
+      total_g: 1.687
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -186,7 +186,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

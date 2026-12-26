@@ -83,8 +83,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 56
-    energyKj: 236
+    energyKcal: 52
+    energyKj: 219
     protein_g: 1.6
     fat_g: 0.4
     satFat_g: 0.1
@@ -107,32 +107,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 97.5
-    nr: 130.9
-    lim: 33.4
+    nrf: 98.1
+    nr: 134.1
+    lim: 36
     penalties:
-      satFat: 0.6
-      freeSugar: 29.6
-      sodium: 3.2
-    coverage: 1
+      satFat: 0.7
+      freeSugar: 31.9
+      sodium: 3.4
+    coverage: 0.38
     energySources:
       - name: "wild blueberries"
-        pct: 43
+        pct: 38
       - name: "orange, peeled"
-        pct: 34
+        pct: 38
       - name: "cabbage"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 68
-    vitK: 51
     vitC: 38
     copper: 12
     folate: 11
@@ -168,7 +167,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -72,8 +72,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 109
-    energyKj: 454
+    energyKcal: 114
+    energyKj: 479
     protein_g: 3.9
     fat_g: 8.3
     satFat_g: 1.7
@@ -103,13 +103,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.2
-    nr: 31.7
-    lim: 16.5
+    nrf: 14.4
+    nr: 30.1
+    lim: 15.6
     penalties:
-      satFat: 7.7
-      freeSugar: 3.8
-      sodium: 5
+      satFat: 7.3
+      freeSugar: 3.6
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "natural peanut butter"
@@ -136,23 +136,24 @@ nutrition:
     estimatedShare: 0.913
     ratios:
       oligos: 0.424
-      fructose: 0.007
+      fructose: 0.002
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.111
       gos_g: 0.016
-      excessFructose_g: 0.001
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.128
+      total_g: 0.127
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

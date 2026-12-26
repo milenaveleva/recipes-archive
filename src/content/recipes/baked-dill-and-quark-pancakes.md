@@ -130,14 +130,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2597
-    protein_g: 32.3
+    energyKcal: 605
+    energyKj: 2530
+    protein_g: 31.4
     fat_g: 33.8
     satFat_g: 14.1
     carbs_g: 46.6
     fiber_g: 5.9
-    sugar_g: 6.4
+    sugar_g: 6.2
     sodium_mg: 331
     availableCarb_g: 40.7
   glycemic:
@@ -160,31 +160,31 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.6
-    nr: 35.2
-    lim: 13.6
+    nrf: 21.3
+    nr: 35.3
+    lim: 14
     penalties:
-      satFat: 11.3
+      satFat: 11.6
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 29
       - name: "quark"
-        pct: 21
+        pct: 22
       - name: "trappista cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 91
-    niacin: 50
     selenium: 50
+    niacin: 49
     copper: 39
     phosphorus: 35
     zinc: 31
-    vitE: 29
+    vitE: 26
     calcium: 26
     riboflavin: 25
     magnesium: 25
@@ -198,8 +198,8 @@ nutrition:
     folate: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 74.2
-    ultraProcessedPct: 20.3
+    minimallyProcessedPct: 74
+    ultraProcessedPct: 20.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

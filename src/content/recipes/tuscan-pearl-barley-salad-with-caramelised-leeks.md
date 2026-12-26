@@ -80,7 +80,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -122,23 +122,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2595
-    protein_g: 16.8
-    fat_g: 30
-    satFat_g: 5.5
-    carbs_g: 75.1
-    fiber_g: 8.9
-    sugar_g: 6.4
+    energyKcal: 609
+    energyKj: 2548
+    protein_g: 16.4
+    fat_g: 30.2
+    satFat_g: 5.6
+    carbs_g: 74.2
+    fiber_g: 12.7
+    sugar_g: 6.3
     sodium_mg: 582
-    availableCarb_g: 66.2
+    availableCarb_g: 61.5
   glycemic:
     gi: 31
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 2
@@ -146,24 +146,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 5
     band: moderate
-    nrf: 24.4
-    nr: 33
-    lim: 8.6
+    nrf: 26.1
+    nr: 34.9
+    lim: 8.8
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0.1
-      sodium: 4.1
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 43
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 22
       - name: "walnuts"
@@ -174,12 +174,12 @@ nutrition:
     manganese: 81
     copper: 75
     vitK: 56
-    niacin: 55
+    niacin: 54
     selenium: 33
     vitB6: 32
-    vitE: 30
     magnesium: 27
     phosphorus: 26
+    vitE: 25
     iron: 23
     calcium: 20
     thiamin: 19
@@ -191,8 +191,8 @@ nutrition:
     riboflavin: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 90.7
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 90.5
+    ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -208,15 +208,15 @@ nutrition:
       oligos: 30.351
       fructose: 2.366
       polyols: 0
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 6.492
       gos_g: 0.235
       excessFructose_g: 0.355
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 7.101
+      total_g: 7.195
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -224,7 +224,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

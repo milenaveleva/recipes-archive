@@ -102,19 +102,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 857
-    protein_g: 3.9
+    energyKcal: 195
+    energyKj: 814
+    protein_g: 3.7
     fat_g: 7.3
     satFat_g: 0.8
-    carbs_g: 33.1
-    fiber_g: 3.6
-    sugar_g: 6.5
+    carbs_g: 30.2
+    fiber_g: 3.4
+    sugar_g: 6.1
     sodium_mg: 13
-    availableCarb_g: 29.5
+    availableCarb_g: 26.8
   glycemic:
     gi: 65
-    gl: 19
+    gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -126,28 +126,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 38.7
-    nr: 42.9
-    lim: 4.1
+    nrf: 40.2
+    nr: 44.5
+    lim: 4.3
     penalties:
-      satFat: 1.9
-      freeSugar: 1.9
+      satFat: 2
+      freeSugar: 2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 44
+        pct: 42
       - name: "pecan halves"
-        pct: 21
+        pct: 23
       - name: "sweet potatoes"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -161,7 +161,7 @@ nutrition:
     thiamin: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

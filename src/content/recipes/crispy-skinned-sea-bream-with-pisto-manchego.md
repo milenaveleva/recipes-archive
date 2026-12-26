@@ -107,9 +107,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 610
-    energyKj: 2551
-    protein_g: 47.3
+    energyKcal: 609
+    energyKj: 2549
+    protein_g: 45.1
     fat_g: 34.6
     satFat_g: 5.6
     carbs_g: 33.5
@@ -131,15 +131,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.033
   balance:
     score: 7
     band: moderate
-    nrf: 69.8
-    nr: 78.2
+    nrf: 68
+    nr: 76.3
     lim: 8.3
     penalties:
       satFat: 4.6
@@ -148,19 +148,19 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sea bream fillets"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 30
       - name: "canned chopped tomatoes"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 198
-    niacin: 165
+    niacin: 163
     vitC: 153
     vitB6: 93
-    vitE: 67
+    vitE: 59
     copper: 56
     phosphorus: 52
     potassium: 46
@@ -178,7 +178,7 @@ nutrition:
     vitA: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 88.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -187,21 +187,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.557
+    load: 17.553
     estimatedShare: 0
     ratios:
-      oligos: 17.557
+      oligos: 17.553
       fructose: 7.523
       polyols: 0.133
       lactose: 0
     perServing:
-      fructan_g: 3.35
+      fructan_g: 3.349
       gos_g: 0.161
       excessFructose_g: 1.128
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0
-      total_g: 4.667
+      total_g: 4.666
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

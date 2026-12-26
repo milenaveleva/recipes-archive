@@ -27,10 +27,10 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
+    grams: 36.5
+    milliliters: 40
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -91,9 +91,9 @@ ingredients:
     quantity: 2
     unit: tsp
     item: lemon zest
-    grams: 2
+    grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -125,14 +125,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1381
-    protein_g: 15.3
-    fat_g: 19.8
-    satFat_g: 7.3
+    energyKcal: 342
+    energyKj: 1430
+    protein_g: 15
+    fat_g: 20.9
+    satFat_g: 7.5
     carbs_g: 25.6
     fiber_g: 4.6
-    sugar_g: 2.4
+    sugar_g: 2.3
     sodium_mg: 994
     availableCarb_g: 21
   glycemic:
@@ -155,25 +155,25 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.7
-    nr: 87
-    lim: 24.3
+    nrf: 60.3
+    nr: 83.9
+    lim: 23.7
     penalties:
-      satFat: 11.1
+      satFat: 10.9
       freeSugar: 0.1
-      sodium: 13.1
+      sodium: 12.6
     coverage: 1
     energySources:
       - name: "feta"
-        pct: 31
-      - name: "filo pastry"
         pct: 29
+      - name: "filo pastry"
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 516
+    vitK: 517
     vitA: 73
     manganese: 67
     folate: 52
@@ -195,8 +195,8 @@ nutrition:
     pantothenicAcid: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 40.6
-    ultraProcessedPct: 28.7
+    minimallyProcessedPct: 42.9
+    ultraProcessedPct: 27.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -216,7 +216,7 @@ nutrition:
     perServing:
       fructan_g: 0.931
       gos_g: 0.101
-      excessFructose_g: 0.176
+      excessFructose_g: 0.175
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0

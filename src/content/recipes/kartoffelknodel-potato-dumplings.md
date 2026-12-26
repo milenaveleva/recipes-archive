@@ -87,19 +87,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 371
-    energyKj: 1552
-    protein_g: 9.5
+    energyKcal: 348
+    energyKj: 1457
+    protein_g: 9.3
     fat_g: 13.1
     satFat_g: 2.3
-    carbs_g: 54.8
-    fiber_g: 5.7
-    sugar_g: 2.3
+    carbs_g: 51
+    fiber_g: 5.4
+    sugar_g: 2.2
     sodium_mg: 111
-    availableCarb_g: 49.2
+    availableCarb_g: 45.6
   glycemic:
     gi: 78
-    gl: 38
+    gl: 36
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -117,19 +117,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.3
-    nr: 40
-    lim: 4.7
+    nrf: 36.2
+    nr: 41.2
+    lim: 5
     penalties:
-      satFat: 3.1
+      satFat: 3.3
       freeSugar: 0.3
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 39
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 26
       - name: "brown rice flour"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -140,20 +140,20 @@ nutrition:
     niacin: 33
     copper: 32
     vitC: 31
-    vitE: 21
     thiamin: 21
     pantothenicAcid: 20
     phosphorus: 19
     selenium: 19
     magnesium: 18
     potassium: 18
+    vitE: 17
     riboflavin: 14
     iron: 14
     zinc: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 89.2
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 89
+    ultraProcessedPct: 11
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -183,7 +183,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

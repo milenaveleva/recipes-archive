@@ -129,15 +129,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 679
+    energyKcal: 166
+    energyKj: 696
     protein_g: 6
     fat_g: 10.8
     satFat_g: 4
-    carbs_g: 13.7
-    fiber_g: 4.4
-    sugar_g: 5.3
-    sodium_mg: 591
+    carbs_g: 13.6
+    fiber_g: 4.5
+    sugar_g: 5.2
+    sodium_mg: 593
     availableCarb_g: 8.9
   glycemic:
     gi: 17
@@ -160,44 +160,44 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.4
-    nr: 111.2
-    lim: 28.8
+    nrf: 83.3
+    nr: 111.4
+    lim: 28.1
     penalties:
-      satFat: 12.5
+      satFat: 12.1
       freeSugar: 0.5
-      sodium: 15.8
+      sodium: 15.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 36
       - name: "reduced-fat coconut milk"
-        pct: 18
+        pct: 19
       - name: "broccoli florets"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 151
-    vitC: 74
+    vitK: 157
+    vitC: 80
     thiamin: 48
-    manganese: 29
-    folate: 24
+    manganese: 31
+    folate: 27
     riboflavin: 21
     vitB6: 20
+    copper: 19
     niacin: 18
-    copper: 18
-    vitE: 17
+    pantothenicAcid: 17
     vitA: 16
-    pantothenicAcid: 15
-    magnesium: 13
-    potassium: 13
+    vitE: 15
+    magnesium: 14
+    potassium: 14
     iron: 12
-    phosphorus: 11
+    phosphorus: 12
     zinc: 10
   processing:
-    minimallyProcessedPct: 75.9
-    ultraProcessedPct: 24.1
+    minimallyProcessedPct: 75
+    ultraProcessedPct: 25
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -208,30 +208,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.295
+    load: 7.292
     estimatedShare: 0.29
     ratios:
-      oligos: 7.295
+      oligos: 7.292
       fructose: 2.207
-      polyols: 1.401
+      polyols: 1.287
       lactose: 0.142
     perServing:
-      fructan_g: 1.304
+      fructan_g: 1.303
       gos_g: 0.165
       excessFructose_g: 0.331
       lactose_g: 0.142
-      sorbitol_g: 0.28
+      sorbitol_g: 0.257
       mannitol_g: 0
-      total_g: 2.222
+      total_g: 2.199
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

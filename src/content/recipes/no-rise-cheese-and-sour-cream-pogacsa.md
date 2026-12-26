@@ -95,9 +95,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 152
-    energyKj: 635
-    protein_g: 5
+    energyKcal: 148
+    energyKj: 618
+    protein_g: 4.9
     fat_g: 9.3
     satFat_g: 2.7
     carbs_g: 12.1
@@ -119,27 +119,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 20.8
-    nr: 31.5
-    lim: 10.7
+    nrf: 21.2
+    nr: 32.2
+    lim: 11
     penalties:
-      satFat: 8.7
+      satFat: 9
       freeSugar: 0
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "grated trappista cheese"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,8 +148,8 @@ nutrition:
     vitE: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 76.5
-    ultraProcessedPct: 14.8
+    minimallyProcessedPct: 76.3
+    ultraProcessedPct: 14.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -165,7 +165,7 @@ nutrition:
     ratios:
       oligos: 0.823
       fructose: 0.014
-      polyols: 0.001
+      polyols: 0
       lactose: 0.015
     perServing:
       fructan_g: 0.172

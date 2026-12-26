@@ -92,26 +92,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 131
-    energyKj: 548
+    energyKcal: 134
+    energyKj: 559
     protein_g: 1.6
     fat_g: 10.3
     satFat_g: 1.9
-    carbs_g: 9.6
-    fiber_g: 3.3
+    carbs_g: 10.8
+    fiber_g: 4.4
     sugar_g: 3.8
     sodium_mg: 73
     availableCarb_g: 6.3
   glycemic:
-    gi: 59
+    gi: 58
     gl: 4
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 48
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -123,21 +123,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.4
-    nr: 39.9
-    lim: 14.5
+    nrf: 28
+    nr: 42.3
+    lim: 14.2
     penalties:
-      satFat: 7.4
-      freeSugar: 4.7
+      satFat: 7.2
+      freeSugar: 4.6
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "avocados"
         pct: 82
       - name: "honey"
-        pct: 8
-      - name: "white miso"
-        pct: 5
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -149,7 +147,7 @@ nutrition:
     vitB6: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 95.5
+    minimallyProcessedPct: 95.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -158,17 +156,17 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.284
+    load: 1.279
     estimatedShare: 0
     ratios:
       oligos: 0.017
-      fructose: 1.284
+      fructose: 1.279
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.003
       gos_g: 0.001
-      excessFructose_g: 0.193
+      excessFructose_g: 0.192
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -182,6 +180,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

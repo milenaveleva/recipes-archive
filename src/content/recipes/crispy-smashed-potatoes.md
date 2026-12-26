@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: black pepper, to taste
@@ -43,11 +43,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 221
-    energyKj: 923
+    energyKcal: 219
+    energyKj: 914
     protein_g: 3.5
     fat_g: 10.3
-    satFat_g: 1.4
+    satFat_g: 1.6
     carbs_g: 29.8
     fiber_g: 3.6
     sugar_g: 1.4
@@ -62,7 +62,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -74,19 +74,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.1
-    nr: 42.5
-    lim: 3.5
+    nrf: 39.6
+    nr: 43.5
+    lim: 3.9
     penalties:
-      satFat: 3.3
+      satFat: 3.7
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "small yellow potatoes (4 to 5 cm across)"
-        pct: 59
+        pct: 58
       - name: "garlic-infused olive oil"
-        pct: 41
+        pct: 42
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -96,7 +96,7 @@ nutrition:
     potassium: 15
     niacin: 14
     manganese: 12
-    vitE: 10
+    vitE: 11
     thiamin: 10
   processing:
     minimallyProcessedPct: 100
@@ -128,8 +128,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

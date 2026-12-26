@@ -111,8 +111,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 416
-    energyKj: 1740
+    energyKcal: 431
+    energyKj: 1804
     protein_g: 13.6
     fat_g: 28.8
     satFat_g: 4.6
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.9
-    nr: 31.1
-    lim: 11.2
+    nrf: 19.1
+    nr: 30
+    lim: 10.8
     penalties:
-      satFat: 5.6
-      freeSugar: 5.2
-      sodium: 0.5
+      satFat: 5.4
+      freeSugar: 5
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 37
+        pct: 38
       - name: "tahini"
         pct: 33
       - name: "honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,17 +166,17 @@ nutrition:
     magnesium: 33
     zinc: 30
     niacin: 27
+    selenium: 23
     iron: 19
     vitB6: 18
     riboflavin: 16
-    selenium: 14
     vitK: 12
     calcium: 12
     folate: 11
     potassium: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 94.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

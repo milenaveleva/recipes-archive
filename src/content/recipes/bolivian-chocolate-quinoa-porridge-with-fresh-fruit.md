@@ -107,8 +107,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1233
+    energyKcal: 294
+    energyKj: 1230
     protein_g: 6.1
     fat_g: 7.3
     satFat_g: 2.9
@@ -125,8 +125,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -137,9 +137,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.8
-    nr: 46.2
-    lim: 20.3
+    nrf: 25.9
+    nr: 46.3
+    lim: 20.4
     penalties:
       satFat: 5
       freeSugar: 15.3
@@ -149,7 +149,7 @@ nutrition:
       - name: "white quinoa"
         pct: 37
       - name: "honey"
-        pct: 25
+        pct: 28
       - name: "dark chocolate"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,13 +163,13 @@ nutrition:
     folate: 17
     zinc: 16
     phosphorus: 15
+    pantothenicAcid: 13
     riboflavin: 12
     niacin: 12
-    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 79.7
-    ultraProcessedPct: 20.3
-    band: highly-processed
+    minimallyProcessedPct: 80.4
+    ultraProcessedPct: 19.6
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "dark chocolate"

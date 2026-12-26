@@ -40,7 +40,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 114.8
     milliliters: 125.6878
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 72 g leek greens, finely chopped
@@ -142,16 +142,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1273
-    protein_g: 9.2
+    energyKcal: 298
+    energyKj: 1247
+    protein_g: 9.1
     fat_g: 12.2
-    satFat_g: 1.9
-    carbs_g: 41.6
-    fiber_g: 6.5
-    sugar_g: 8.4
+    satFat_g: 2
+    carbs_g: 41.3
+    fiber_g: 6.4
+    sugar_g: 8.3
     sodium_mg: 414
-    availableCarb_g: 35
+    availableCarb_g: 34.7
   glycemic:
     gi: 70
     gl: 24
@@ -174,18 +174,18 @@ nutrition:
     score: 6
     band: moderate
     nrf: 39.5
-    nr: 49.9
-    lim: 10.5
+    nr: 50.4
+    lim: 10.9
     penalties:
-      satFat: 3
+      satFat: 3.4
       freeSugar: 1.5
-      sodium: 5.9
+      sodium: 6
     coverage: 1
     energySources:
       - name: "whole-wheat bread"
-        pct: 48
+        pct: 47
       - name: "garlic-infused olive oil"
-        pct: 28
+        pct: 29
       - name: "cooked peeled chestnuts"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -195,9 +195,9 @@ nutrition:
     niacin: 30
     selenium: 28
     copper: 28
-    vitE: 27
     vitK: 26
     vitC: 25
+    vitE: 25
     thiamin: 24
     magnesium: 15
     riboflavin: 14
@@ -211,8 +211,8 @@ nutrition:
     folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 51.1
-    ultraProcessedPct: 48.9
+    minimallyProcessedPct: 52.4
+    ultraProcessedPct: 47.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -223,31 +223,31 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.385
-    estimatedShare: 0.178
+    load: 2.41
+    estimatedShare: 0.189
     ratios:
-      oligos: 2.385
+      oligos: 2.41
       fructose: 1.18
-      polyols: 2.098
+      polyols: 2.117
       lactose: 0
     perServing:
       fructan_g: 0.428
-      gos_g: 0.168
+      gos_g: 0.175
       excessFructose_g: 0.177
       lactose_g: 0
       sorbitol_g: 0.024
-      mannitol_g: 0.42
-      total_g: 1.217
+      mannitol_g: 0.423
+      total_g: 1.228
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

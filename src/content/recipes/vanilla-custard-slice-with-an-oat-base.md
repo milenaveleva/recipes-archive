@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 90
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 25 g almond flour
@@ -109,26 +109,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1035
-    protein_g: 6.5
-    fat_g: 13.2
+    energyKcal: 245
+    energyKj: 1026
+    protein_g: 6.4
+    fat_g: 13.1
     satFat_g: 5.9
-    carbs_g: 26.6
+    carbs_g: 26.1
     fiber_g: 1.2
     sugar_g: 10.2
     sodium_mg: 91
-    availableCarb_g: 25.3
+    availableCarb_g: 24.9
   glycemic:
     gi: 70
-    gl: 18
+    gl: 17
     giBand: high
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 72
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -139,28 +139,29 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2
-    nr: 20.8
-    lim: 18.8
+    nrf: 1.5
+    nr: 20.5
+    lim: 18.9
     penalties:
-      satFat: 11.9
-      freeSugar: 5.3
+      satFat: 12
+      freeSugar: 5.4
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "plain cream cheese"
         pct: 28
       - name: "rolled oats"
-        pct: 14
-      - name: "vanilla pudding powder"
+        pct: 13
+      - name: "semi-fat quark"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    manganese: 16
     vitE: 11
   processing:
-    minimallyProcessedPct: 61.2
-    ultraProcessedPct: 28.1
+    minimallyProcessedPct: 60.9
+    ultraProcessedPct: 28.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -173,18 +174,18 @@ nutrition:
     load: 2.768
     estimatedShare: 0
     ratios:
-      oligos: 0.393
+      oligos: 0.407
       fructose: 2.768
       polyols: 0
       lactose: 1.313
     perServing:
-      fructan_g: 0.068
-      gos_g: 0.05
+      fructan_g: 0.073
+      gos_g: 0.049
       excessFructose_g: 0.415
       lactose_g: 1.313
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.846
+      total_g: 1.85
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -200,8 +201,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

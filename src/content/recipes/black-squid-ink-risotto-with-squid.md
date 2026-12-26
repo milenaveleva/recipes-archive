@@ -143,7 +143,7 @@ ingredients:
     quantity: 1.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 23.6
     milliliters: 25.8769
     fdcId: 92008112
     matchConfidence: high
@@ -190,14 +190,14 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 850
-    energyKj: 3556
-    protein_g: 37.1
-    fat_g: 42.4
+    energyKcal: 834
+    energyKj: 3489
+    protein_g: 36.2
+    fat_g: 42.7
     satFat_g: 9.8
     carbs_g: 78.8
     fiber_g: 5.3
-    sugar_g: 6.4
+    sugar_g: 6.3
     sodium_mg: 1783
     availableCarb_g: 73.6
   glycemic:
@@ -221,13 +221,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.7
-    nr: 36.9
-    lim: 15.1
+    nrf: 21.4
+    nr: 36.8
+    lim: 15.4
     penalties:
-      satFat: 5.7
+      satFat: 5.9
       freeSugar: 0.2
-      sodium: 9.1
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -243,15 +243,15 @@ nutrition:
     manganese: 144
     selenium: 106
     vitK: 90
-    niacin: 80
+    niacin: 79
     vitB12: 67
-    vitE: 64
+    vitE: 60
     phosphorus: 57
     riboflavin: 52
     magnesium: 44
+    pantothenicAcid: 43
     zinc: 42
     vitB6: 41
-    pantothenicAcid: 38
     calcium: 35
     thiamin: 34
     vitC: 23
@@ -261,8 +261,8 @@ nutrition:
     choline: 16
     folate: 12
   processing:
-    minimallyProcessedPct: 83
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 82.9
+    ultraProcessedPct: 2.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -272,26 +272,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.823
-    estimatedShare: 0.309
+    load: 33.784
+    estimatedShare: 0.308
     ratios:
-      oligos: 33.823
+      oligos: 33.784
       fructose: 0.855
       polyols: 0
       lactose: 0.033
     perServing:
-      fructan_g: 6.208
+      fructan_g: 6.2
       gos_g: 0.574
       excessFructose_g: 0.128
       lactose_g: 0.033
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.943
+      total_g: 6.935
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -299,6 +298,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

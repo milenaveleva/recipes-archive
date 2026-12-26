@@ -365,7 +365,7 @@ describe('dog treats', () => {
 
 describe('Nutri-Score basis gates', () => {
   // Real fdcIds so the Nutri-Score food table (src/data/nutriscore-foods.json) knows them.
-  const OIL = 171413; // Oil, olive, salad or cooking
+  const OIL = 84006177; // Oil, olive (merged; folds USDA 171413 salad or cooking)
   const RICE = 173756; // Chickpeas, mature seeds, raw
   const real = new Map(foodById);
   real.set(OIL, { fdcId: OIL, description: 'Oil, olive, salad or cooking', n: { energyKcal: 884, fat_g: 100, satFat_g: 13.8 } });

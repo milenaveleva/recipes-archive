@@ -51,7 +51,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 34
-    energyKj: 144
+    energyKj: 143
     protein_g: 0.6
     fat_g: 0.3
     satFat_g: 0.1
@@ -74,27 +74,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 18.8
-    nr: 62.4
-    lim: 43.6
+    score: 4
+    band: low
+    nrf: 15.4
+    nr: 59.1
+    lim: 43.7
     penalties:
       satFat: 1.2
-      freeSugar: 39.2
+      freeSugar: 39.3
       sodium: 3.1
-    coverage: 1
+    coverage: 0.08
     energySources:
       - name: "apple"
         pct: 84
-      - name: "celery"
-        pct: 9
       - name: "sage"
-        pct: 5
+        pct: 8
+      - name: "celery"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -107,29 +107,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.896
+    load: 15.283
     estimatedShare: 0
     ratios:
       oligos: 0.011
       fructose: 13.949
-      polyols: 1.35
+      polyols: 1.333
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.002
       excessFructose_g: 2.092
       lactose_g: 0
-      sorbitol_g: 0.189
-      mannitol_g: 0.27
-      total_g: 2.554
+      sorbitol_g: 0.267
+      mannitol_g: 0.264
+      total_g: 2.625
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

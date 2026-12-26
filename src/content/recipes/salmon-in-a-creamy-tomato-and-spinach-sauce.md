@@ -54,7 +54,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 100 ml plant-based cooking cream
@@ -119,23 +119,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2719
-    protein_g: 44.9
-    fat_g: 46.3
+    energyKcal: 636
+    energyKj: 2662
+    protein_g: 42.9
+    fat_g: 46.4
     satFat_g: 8.2
-    carbs_g: 12.1
-    fiber_g: 2.5
-    sugar_g: 6
-    sodium_mg: 595
-    availableCarb_g: 9.6
+    carbs_g: 13
+    fiber_g: 2.3
+    sugar_g: 6.5
+    sodium_mg: 594
+    availableCarb_g: 10.7
   glycemic:
-    gi: 23
-    gl: 1
+    gi: 24
+    gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 53
   nutriScore:
     grade: A
     points: 0
@@ -150,17 +150,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35
-    nr: 45.4
-    lim: 10.5
+    nrf: 35.6
+    nr: 46.3
+    lim: 10.7
     penalties:
-      satFat: 6.3
+      satFat: 6.5
       freeSugar: 0.2
-      sodium: 4
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 64
+        pct: 62
       - name: "plant-based cooking cream"
         pct: 12
       - name: "rapeseed oil"
@@ -169,29 +169,29 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 202
-    niacin: 160
+    niacin: 158
     selenium: 90
     vitD: 88
     vitK: 81
     vitB6: 81
-    vitE: 76
+    vitE: 75
     pantothenicAcid: 56
     phosphorus: 45
     thiamin: 38
+    vitC: 32
     riboflavin: 32
     copper: 32
     choline: 30
-    vitC: 29
-    vitA: 26
-    potassium: 25
+    vitA: 29
+    potassium: 26
     manganese: 23
     folate: 22
     magnesium: 22
-    iron: 12
     zinc: 12
+    iron: 11
   processing:
-    minimallyProcessedPct: 87.2
-    ultraProcessedPct: 12.8
+    minimallyProcessedPct: 86.7
+    ultraProcessedPct: 13.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -202,26 +202,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.515
+    load: 13.518
     estimatedShare: 0.089
     ratios:
-      oligos: 13.515
+      oligos: 13.518
       fructose: 1.174
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.43
+      fructan_g: 2.431
       gos_g: 0.367
       excessFructose_g: 0.176
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.973
+      total_g: 2.974
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

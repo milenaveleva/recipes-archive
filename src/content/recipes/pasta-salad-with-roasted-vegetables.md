@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 heads garlic
@@ -120,19 +120,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2159
-    protein_g: 22.8
-    fat_g: 15
+    energyKcal: 511
+    energyKj: 2138
+    protein_g: 22.9
+    fat_g: 15.1
     satFat_g: 3.1
-    carbs_g: 78.8
-    fiber_g: 11.6
-    sugar_g: 10.2
-    sodium_mg: 100
-    availableCarb_g: 66.7
+    carbs_g: 77
+    fiber_g: 11.5
+    sugar_g: 10.5
+    sodium_mg: 99
+    availableCarb_g: 65
   glycemic:
     gi: 46
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -144,16 +144,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
     score: 7
     band: moderate
-    nrf: 63.9
-    nr: 67.7
-    lim: 3.8
+    nrf: 65.6
+    nr: 69.5
+    lim: 3.9
     penalties:
       satFat: 3
       freeSugar: 0
@@ -161,7 +161,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 55
+        pct: 54
       - name: "eggs"
         pct: 14
       - name: "extra virgin olive oil"
@@ -171,7 +171,7 @@ nutrition:
   micronutrients:
     selenium: 149
     manganese: 141
-    vitC: 133
+    vitC: 136
     copper: 67
     niacin: 61
     vitB6: 54
@@ -181,17 +181,17 @@ nutrition:
     zinc: 35
     magnesium: 32
     thiamin: 31
+    vitE: 29
     folate: 29
-    vitE: 27
-    iron: 25
+    vitA: 24
     choline: 24
+    iron: 24
     vitK: 22
-    vitA: 21
     potassium: 17
     vitB12: 16
   processing:
-    minimallyProcessedPct: 96.2
-    ultraProcessedPct: 3.8
+    minimallyProcessedPct: 96.4
+    ultraProcessedPct: 3.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,12 +215,11 @@ nutrition:
       lactose_g: 0.079
       sorbitol_g: 0.028
       mannitol_g: 0
-      total_g: 6.413
+      total_g: 6.414
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -228,6 +227,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

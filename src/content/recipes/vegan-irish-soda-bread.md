@@ -114,16 +114,16 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 719
+    energyKcal: 175
+    energyKj: 733
     protein_g: 2.2
     fat_g: 5
-    satFat_g: 0.7
+    satFat_g: 0.8
     carbs_g: 31.2
     fiber_g: 1.6
     sugar_g: 9.7
@@ -149,21 +149,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.6
-    nr: 20.5
+    nrf: 10.5
+    nr: 20.4
     lim: 9.9
     penalties:
-      satFat: 2.1
-      freeSugar: 4.8
+      satFat: 2.3
+      freeSugar: 4.7
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 52
+        pct: 51
       - name: "olive oil"
         pct: 21
       - name: "raisins"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -205,6 +205,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -52,16 +52,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 360
-    energyKj: 1507
+    energyKcal: 354
+    energyKj: 1481
     protein_g: 19.6
     fat_g: 29.9
     satFat_g: 6.8
     carbs_g: 1.8
-    fiber_g: 0.3
+    fiber_g: 0.2
     sugar_g: 1
     sodium_mg: 217
-    availableCarb_g: 1.5
+    availableCarb_g: 1.6
   glycemic:
     gi: 0
     gl: 0
@@ -70,33 +70,33 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 27.7
-    nr: 39.8
-    lim: 12.1
+    nrf: 26.7
+    nr: 39
+    lim: 12.3
     penalties:
-      satFat: 9.5
+      satFat: 9.6
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 60
+        pct: 59
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
       - name: "plant-based cooking cream"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -105,8 +105,8 @@ nutrition:
     riboflavin: 51
     vitB12: 47
     pantothenicAcid: 38
-    vitE: 35
     vitA: 30
+    vitE: 30
     vitK: 25
     phosphorus: 25
     niacin: 22
@@ -117,8 +117,8 @@ nutrition:
     copper: 15
     vitD: 14
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 93.5
+    ultraProcessedPct: 6.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

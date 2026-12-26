@@ -122,8 +122,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1528
+    energyKcal: 354
+    energyKj: 1482
     protein_g: 10.5
     fat_g: 10.4
     satFat_g: 1.7
@@ -150,22 +150,22 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.1
-    nr: 35.1
-    lim: 6
+    nrf: 30
+    nr: 36.2
+    lim: 6.2
     penalties:
-      satFat: 2.3
-      freeSugar: 1.9
+      satFat: 2.4
+      freeSugar: 2
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
-      - name: "apples"
-        pct: 18
+        pct: 41
       - name: "extra virgin olive oil"
+        pct: 19
+      - name: "apples"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -184,8 +184,8 @@ nutrition:
     vitB6: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 85
-    ultraProcessedPct: 14.7
+    minimallyProcessedPct: 85.2
+    ultraProcessedPct: 14.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,21 +196,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.467
+    load: 34.315
     estimatedShare: 0
     ratios:
       oligos: 2.339
       fructose: 31.592
-      polyols: 1.875
+      polyols: 2.723
       lactose: 0.016
     perServing:
       fructan_g: 0.499
       gos_g: 0.203
       excessFructose_g: 4.739
       lactose_g: 0.016
-      sorbitol_g: 0.375
+      sorbitol_g: 0.545
       mannitol_g: 0
-      total_g: 5.831
+      total_g: 6.001
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -218,7 +218,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

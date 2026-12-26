@@ -69,8 +69,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 310
+    energyKcal: 77
+    energyKj: 321
     protein_g: 0.6
     fat_g: 0.3
     satFat_g: 0
@@ -99,21 +99,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.8
-    nr: 67.5
-    lim: 33.7
+    nrf: 32.6
+    nr: 65.2
+    lim: 32.6
     penalties:
       satFat: 0.2
-      freeSugar: 33.2
+      freeSugar: 32.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 58
+        pct: 61
       - name: "raspberries"
-        pct: 29
+        pct: 25
       - name: "lemon juice"
-        pct: 8
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

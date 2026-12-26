@@ -53,23 +53,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 61
-    energyKj: 255
+    energyKcal: 58
+    energyKj: 241
     protein_g: 0.8
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 14.8
-    fiber_g: 1.3
-    sugar_g: 11.6
+    carbs_g: 13.7
+    fiber_g: 1
+    sugar_g: 11
     sodium_mg: 6
-    availableCarb_g: 13.5
+    availableCarb_g: 12.7
   glycemic:
-    gi: 59
+    gi: 60
     gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -2
@@ -84,21 +84,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.5
-    nr: 63.6
-    lim: 36.2
+    nrf: 28.7
+    nr: 65.7
+    lim: 37
     penalties:
       satFat: 0.4
-      freeSugar: 35.4
+      freeSugar: 36.2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "brown sugar"
-        pct: 57
+        pct: 63
       - name: "rhubarb"
-        pct: 23
+        pct: 20
       - name: "orange juice"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -111,32 +111,32 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
-    band: low
-    lowFodmap: true
-    load: 0.622
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.05
     estimatedShare: 0
     ratios:
       oligos: 0.095
-      fructose: 0.622
+      fructose: 1.05
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.019
       gos_g: 0
-      excessFructose_g: 0.093
+      excessFructose_g: 0.158
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.112
+      total_g: 0.177
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

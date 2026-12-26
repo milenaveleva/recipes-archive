@@ -68,8 +68,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 58
-    energyKj: 243
+    energyKcal: 59
+    energyKj: 245
     protein_g: 9.5
     fat_g: 1.6
     satFat_g: 0.7
@@ -92,18 +92,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 7
     band: moderate
-    nrf: 56.8
-    nr: 70.3
-    lim: 13.5
+    nrf: 56.4
+    nr: 69.8
+    lim: 13.4
     penalties:
-      satFat: 5.9
+      satFat: 5.8
       freeSugar: 0.1
       sodium: 7.5
     coverage: 1
@@ -111,45 +111,44 @@ nutrition:
       - name: "canned tuna in water"
         pct: 54
       - name: "Greek yogurt"
-        pct: 42
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 51
     vitB12: 47
     niacin: 33
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 45.8
+    minimallyProcessedPct: 45.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.652
-    estimatedShare: 0
+    load: 1
+    estimatedShare: 1
     ratios:
       oligos: 0.006
       fructose: 0.009
       polyols: 0.019
-      lactose: 0.652
+      lactose: 1
     perServing:
       fructan_g: 0
       gos_g: 0.001
       excessFructose_g: 0.001
-      lactose_g: 0.652
+      lactose_g: 1
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.658
+      total_g: 1.006
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

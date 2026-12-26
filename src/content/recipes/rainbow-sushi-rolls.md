@@ -127,13 +127,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 422
-    energyKj: 1765
+    energyKcal: 421
+    energyKj: 1759
     protein_g: 27.5
     fat_g: 12.3
     satFat_g: 2.8
-    carbs_g: 51.1
-    fiber_g: 2.9
+    carbs_g: 51.5
+    fiber_g: 3.3
     sugar_g: 23.1
     sodium_mg: 92
     availableCarb_g: 48.2
@@ -143,10 +143,10 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -157,11 +157,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.9
-    nr: 39.4
-    lim: 12.5
+    nrf: 27.2
+    nr: 39.8
+    lim: 12.6
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 8.3
       sodium: 1
     coverage: 1
@@ -169,9 +169,9 @@ nutrition:
       - name: "short-grain brown rice"
         pct: 26
       - name: "sushi-grade salmon fillet"
-        pct: 25
+        pct: 24
       - name: "honey"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -207,16 +207,16 @@ nutrition:
     ratios:
       oligos: 0.164
       fructose: 12.95
-      polyols: 0.188
-      lactose: 0.391
+      polyols: 0.013
+      lactose: 0.6
     perServing:
       fructan_g: 0.012
       gos_g: 0.037
       excessFructose_g: 1.943
-      lactose_g: 0.391
+      lactose_g: 0.6
       sorbitol_g: 0
-      mannitol_g: 0.038
-      total_g: 2.42
+      mannitol_g: 0.003
+      total_g: 2.594
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

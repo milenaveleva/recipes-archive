@@ -178,23 +178,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2049
-    protein_g: 30.9
+    energyKcal: 478
+    energyKj: 1999
+    protein_g: 30.6
     fat_g: 11.6
     satFat_g: 1.7
-    carbs_g: 74.1
-    fiber_g: 14.1
-    sugar_g: 13
+    carbs_g: 69.8
+    fiber_g: 13.7
+    sugar_g: 12.6
     sodium_mg: 455
-    availableCarb_g: 60
+    availableCarb_g: 56
   glycemic:
-    gi: 61
-    gl: 35
+    gi: 60
+    gl: 33
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: 0
@@ -209,19 +209,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 92.8
-    nr: 99.6
-    lim: 6.7
+    nrf: 94.8
+    nr: 101.7
+    lim: 6.9
     penalties:
       satFat: 1.8
-      freeSugar: 0.9
-      sodium: 4
+      freeSugar: 1
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "baby potatoes"
-        pct: 35
+        pct: 32
       - name: "extra-firm tofu"
-        pct: 29
+        pct: 32
       - name: "white beans"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -233,10 +233,10 @@ nutrition:
     thiamin: 77
     vitB6: 62
     calcium: 62
-    niacin: 60
+    niacin: 59
     vitK: 43
+    selenium: 41
     folate: 39
-    selenium: 39
     magnesium: 38
     phosphorus: 38
     iron: 36
@@ -247,7 +247,7 @@ nutrition:
     vitA: 14
     vitE: 10
   processing:
-    minimallyProcessedPct: 61.4
+    minimallyProcessedPct: 58.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -261,16 +261,16 @@ nutrition:
     ratios:
       oligos: 5.418
       fructose: 1.5
-      polyols: 0.297
+      polyols: 0.287
       lactose: 0
     perServing:
       fructan_g: 0.906
       gos_g: 0.389
       excessFructose_g: 0.225
       lactose_g: 0
-      sorbitol_g: 0.059
+      sorbitol_g: 0.057
       mannitol_g: 0
-      total_g: 1.58
+      total_g: 1.578
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -279,7 +279,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -85,7 +85,7 @@ nutrition:
   perServing:
     energyKcal: 143
     energyKj: 599
-    protein_g: 7.7
+    protein_g: 7.5
     fat_g: 7
     satFat_g: 2.9
     carbs_g: 14.5
@@ -113,8 +113,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.1
-    nr: 41.8
+    nrf: 28.9
+    nr: 41.6
     lim: 12.7
     penalties:
       satFat: 10
@@ -127,11 +127,9 @@ nutrition:
       - name: "quark"
         pct: 35
       - name: "sesame seeds"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
-  micronutrients:
-    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

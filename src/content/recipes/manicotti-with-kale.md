@@ -34,7 +34,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 16 g spring onion greens, chopped
@@ -144,16 +144,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2255
-    protein_g: 28.7
+    energyKcal: 528
+    energyKj: 2208
+    protein_g: 27.7
     fat_g: 29.8
-    satFat_g: 15.1
-    carbs_g: 41.3
+    satFat_g: 15.2
+    carbs_g: 40.2
     fiber_g: 6.1
     sugar_g: 8.5
     sodium_mg: 586
-    availableCarb_g: 35.2
+    availableCarb_g: 34.1
   glycemic:
     gi: 42
     gl: 14
@@ -162,8 +162,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -175,13 +175,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.7
-    nr: 48.3
-    lim: 20.5
+    nrf: 27.8
+    nr: 48.8
+    lim: 21
     penalties:
-      satFat: 14
+      satFat: 14.4
       freeSugar: 1.8
-      sodium: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat manicotti shells"
@@ -195,7 +195,7 @@ nutrition:
   micronutrients:
     vitK: 86
     selenium: 78
-    niacin: 75
+    niacin: 74
     manganese: 58
     riboflavin: 54
     calcium: 45
@@ -215,9 +215,9 @@ nutrition:
     thiamin: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 34.5
-    ultraProcessedPct: 19.7
-    band: moderately-processed
+    minimallyProcessedPct: 34.6
+    ultraProcessedPct: 20.1
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "ricotta"
@@ -226,21 +226,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.226
-    estimatedShare: 0.993
+    load: 3.339
+    estimatedShare: 1
     ratios:
       oligos: 0.399
       fructose: 0.217
       polyols: 0.058
-      lactose: 3.226
+      lactose: 3.339
     perServing:
       fructan_g: 0.082
       gos_g: 0.021
       excessFructose_g: 0.033
-      lactose_g: 3.226
+      lactose_g: 3.339
       sorbitol_g: 0.012
       mannitol_g: 0
-      total_g: 3.374
+      total_g: 3.486
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -250,7 +250,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

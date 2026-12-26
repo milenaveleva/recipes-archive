@@ -99,8 +99,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1326
+    energyKcal: 315
+    energyKj: 1318
     protein_g: 5.5
     fat_g: 15.5
     satFat_g: 2.3
@@ -130,8 +130,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 113.7
-    nr: 117.5
+    nrf: 114.4
+    nr: 118.2
     lim: 3.7
     penalties:
       satFat: 3.6
@@ -144,7 +144,7 @@ nutrition:
       - name: "potatoes"
         pct: 36
       - name: "red bell peppers"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

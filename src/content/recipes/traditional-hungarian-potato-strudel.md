@@ -81,19 +81,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 501
-    energyKj: 2097
-    protein_g: 12.4
+    energyKcal: 477
+    energyKj: 1995
+    protein_g: 12.1
     fat_g: 18.5
     satFat_g: 2.9
-    carbs_g: 73.4
-    fiber_g: 7.5
-    sugar_g: 5.1
+    carbs_g: 69.1
+    fiber_g: 7.2
+    sugar_g: 4.9
     sodium_mg: 275
-    availableCarb_g: 65.8
+    availableCarb_g: 62
   glycemic:
-    gi: 67
-    gl: 43
+    gi: 66
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.3
-    nr: 37.6
-    lim: 5.3
+    nrf: 32.4
+    nr: 37.9
+    lim: 5.6
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0.1
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "sheets whole-wheat filo pastry"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -134,10 +134,10 @@ nutrition:
     vitC: 47
     copper: 44
     manganese: 41
-    niacin: 32
-    vitE: 25
+    niacin: 31
     potassium: 24
     thiamin: 21
+    vitE: 19
     phosphorus: 19
     magnesium: 18
     iron: 16
@@ -149,8 +149,8 @@ nutrition:
     choline: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 73.6
-    ultraProcessedPct: 26.4
+    minimallyProcessedPct: 72.4
+    ultraProcessedPct: 27.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,7 +184,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

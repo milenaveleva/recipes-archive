@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 20
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -47,16 +47,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 283
+    energyKcal: 81
+    energyKj: 338
     protein_g: 3.4
-    fat_g: 1.6
+    fat_g: 1.5
     satFat_g: 0.3
-    carbs_g: 14.9
+    carbs_g: 14.8
     fiber_g: 2.8
     sugar_g: 0.3
     sodium_mg: 1
-    availableCarb_g: 12.1
+    availableCarb_g: 12
   glycemic:
     gi: 56
     gl: 7
@@ -71,31 +71,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 53.6
-    nr: 55.8
-    lim: 2.1
+    nrf: 43.5
+    nr: 45.3
+    lim: 1.8
     penalties:
-      satFat: 2.1
+      satFat: 1.8
       freeSugar: 0
       sodium: 0
     coverage: 1
     energySources:
-      - name: "rolled oats"
-        pct: 56
       - name: "oat bran"
-        pct: 44
+        pct: 54
+      - name: "rolled oats"
+        pct: 46
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 29
+    manganese: 41
+    thiamin: 12
+    selenium: 11
     magnesium: 10
-    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -106,28 +107,36 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.487
+    load: 0.501
     estimatedShare: 0
     ratios:
-      oligos: 0.487
+      oligos: 0.501
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.077
-      gos_g: 0.069
+      fructan_g: 0.082
+      gos_g: 0.068
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.146
+      total_g: 0.15
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

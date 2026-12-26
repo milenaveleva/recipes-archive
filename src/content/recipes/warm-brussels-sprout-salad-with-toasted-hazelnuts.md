@@ -69,9 +69,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1052
-    protein_g: 6.1
+    energyKcal: 254
+    energyKj: 1064
+    protein_g: 5.9
     fat_g: 19.6
     satFat_g: 2.1
     carbs_g: 16.6
@@ -93,28 +93,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 8
-    band: high
-    nrf: 75.4
-    nr: 83.8
-    lim: 8.4
+    score: 7
+    band: moderate
+    nrf: 72.9
+    nr: 81.2
+    lim: 8.3
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "blanched hazelnuts"
-        pct: 37
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 35
       - name: "Brussels sprouts"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -122,7 +122,7 @@ nutrition:
     vitC: 103
     manganese: 56
     copper: 36
-    vitE: 35
+    vitE: 32
     thiamin: 17
     vitB6: 16
     folate: 13
@@ -139,21 +139,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.228
-    estimatedShare: 0.072
+    load: 12.315
+    estimatedShare: 0
     ratios:
       oligos: 1.309
       fructose: 10.829
-      polyols: 1.399
+      polyols: 1.486
       lactose: 0
     perServing:
       fructan_g: 0.286
       gos_g: 0.019
       excessFructose_g: 1.624
       lactose_g: 0
-      sorbitol_g: 0.28
+      sorbitol_g: 0.297
       mannitol_g: 0
-      total_g: 2.209
+      total_g: 2.226
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

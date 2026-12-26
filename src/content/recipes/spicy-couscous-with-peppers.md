@@ -110,19 +110,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 456
-    energyKj: 1907
-    protein_g: 12
+    energyKcal: 463
+    energyKj: 1937
+    protein_g: 11.9
     fat_g: 14.9
     satFat_g: 1.6
-    carbs_g: 72.9
-    fiber_g: 6.1
+    carbs_g: 74.2
+    fiber_g: 6.5
     sugar_g: 8.2
     sodium_mg: 10
-    availableCarb_g: 65.5
+    availableCarb_g: 66.4
   glycemic:
     gi: 61
-    gl: 39
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -141,11 +141,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71.1
-    nr: 73
-    lim: 1.9
+    nrf: 68.3
+    nr: 70.1
+    lim: 1.8
     penalties:
-      satFat: 1.8
+      satFat: 1.7
       freeSugar: 0
       sodium: 0.1
     coverage: 1
@@ -160,12 +160,12 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 169
-    vitE: 54
+    vitE: 45
     manganese: 39
     niacin: 38
     vitB6: 30
     copper: 30
-    pantothenicAcid: 23
+    pantothenicAcid: 27
     vitA: 22
     riboflavin: 19
     thiamin: 15

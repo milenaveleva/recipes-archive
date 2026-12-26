@@ -127,18 +127,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 648
-    protein_g: 8.8
+    energyKcal: 147
+    energyKj: 616
+    protein_g: 8.6
     fat_g: 1.7
     satFat_g: 0.3
-    carbs_g: 27.1
+    carbs_g: 26.3
     fiber_g: 4
-    sugar_g: 3.2
+    sugar_g: 3.1
     sodium_mg: 214
-    availableCarb_g: 23.1
+    availableCarb_g: 22.3
   glycemic:
-    gi: 31
+    gi: 32
     gl: 7
     giBand: low
     glBand: low
@@ -158,17 +158,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.4
-    nr: 45.3
-    lim: 6.8
+    nrf: 40.2
+    nr: 47.5
+    lim: 7.2
     penalties:
-      satFat: 0.8
+      satFat: 0.9
       freeSugar: 0
-      sodium: 6
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 67
+        pct: 65
       - name: "oat milk"
         pct: 18
       - name: "chickpea flour"
@@ -181,40 +181,39 @@ nutrition:
     phosphorus: 18
     thiamin: 16
     iron: 14
-    niacin: 13
     folate: 13
+    niacin: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 81.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.471
-    estimatedShare: 0.565
+    load: 3.23
+    estimatedShare: 0.612
     ratios:
-      oligos: 3.471
+      oligos: 3.23
       fructose: 0.099
-      polyols: 0.008
+      polyols: 0.006
       lactose: 0
     perServing:
-      fructan_g: 0.503
+      fructan_g: 0.43
       gos_g: 0.429
       excessFructose_g: 0.015
       lactose_g: 0
-      sorbitol_g: 0.002
+      sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.948
+      total_g: 0.876
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

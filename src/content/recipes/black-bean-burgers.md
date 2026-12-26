@@ -186,23 +186,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 677
-    energyKj: 2833
-    protein_g: 28
+    energyKcal: 656
+    energyKj: 2747
+    protein_g: 27.7
     fat_g: 33.3
     satFat_g: 3.9
-    carbs_g: 76.3
-    fiber_g: 26.8
-    sugar_g: 9.8
+    carbs_g: 75.2
+    fiber_g: 27.4
+    sugar_g: 9.7
     sodium_mg: 103
-    availableCarb_g: 49.5
+    availableCarb_g: 47.9
   glycemic:
     gi: 22
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -8
@@ -210,26 +210,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
     score: 7
     band: moderate
-    nrf: 56
-    nr: 59.5
-    lim: 3.5
+    nrf: 58
+    nr: 61.7
+    lim: 3.6
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 35
+        pct: 32
       - name: "walnuts"
-        pct: 26
+        pct: 27
       - name: "chia seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -255,7 +255,7 @@ nutrition:
     vitA: 17
     vitE: 15
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 94
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -264,21 +264,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.084
+    load: 29.082
     estimatedShare: 0.088
     ratios:
-      oligos: 29.084
+      oligos: 29.082
       fructose: 2.544
-      polyols: 0.15
+      polyols: 0.023
       lactose: 0
     perServing:
-      fructan_g: 5.359
+      fructan_g: 5.358
       gos_g: 1.069
       excessFructose_g: 0.382
       lactose_g: 0
       sorbitol_g: 0.005
-      mannitol_g: 0.03
-      total_g: 6.844
+      mannitol_g: 0.002
+      total_g: 6.816
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:
@@ -286,7 +286,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -145,8 +145,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 467
-    energyKj: 1955
+    energyKcal: 458
+    energyKj: 1914
     protein_g: 18.3
     fat_g: 20
     satFat_g: 3.9
@@ -176,21 +176,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.2
-    nr: 67
-    lim: 10.8
+    nrf: 57.4
+    nr: 68.4
+    lim: 11
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 2.3
-      sodium: 4.3
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 29
       - name: "Greek yogurt"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -216,8 +216,8 @@ nutrition:
     calcium: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 96
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 3.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -230,18 +230,18 @@ nutrition:
     load: 28.17
     estimatedShare: 0.001
     ratios:
-      oligos: 9.682
+      oligos: 9.696
       fructose: 4.769
       polyols: 28.17
-      lactose: 1.565
+      lactose: 2.4
     perServing:
-      fructan_g: 1.944
+      fructan_g: 1.947
       gos_g: 0.229
       excessFructose_g: 0.715
-      lactose_g: 1.565
+      lactose_g: 2.4
       sorbitol_g: 0.004
       mannitol_g: 5.634
-      total_g: 10.092
+      total_g: 10.93
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -253,6 +253,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

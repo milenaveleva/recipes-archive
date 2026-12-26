@@ -41,7 +41,7 @@ ingredients:
     item: strawberries
     note: hulled and sliced
     grams: 48
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 240 ml sparkling water
@@ -64,16 +64,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 212
-    energyKj: 886
+    energyKcal: 211
+    energyKj: 884
     protein_g: 3.5
-    fat_g: 14
+    fat_g: 13.9
     satFat_g: 8.6
-    carbs_g: 18.2
+    carbs_g: 18.4
     fiber_g: 0.7
-    sugar_g: 13.9
-    sodium_mg: 247
-    availableCarb_g: 17.5
+    sugar_g: 14.3
+    sodium_mg: 267
+    availableCarb_g: 17.7
   glycemic:
     gi: 57
     gl: 10
@@ -92,19 +92,19 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: -0.7
-    nr: 31.3
-    lim: 31.9
+    score: 3
+    band: low
+    nrf: 0.9
+    nr: 33.5
+    lim: 32.6
     penalties:
       satFat: 20.4
-      freeSugar: 6.5
-      sodium: 5.1
+      freeSugar: 6.7
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "vanilla ice cream"
-        pct: 71
+        pct: 70
       - name: "chocolate sauce"
         pct: 18
       - name: "oat milk"
@@ -112,14 +112,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 17
+    vitC: 22
     riboflavin: 16
     vitB12: 15
     vitA: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 74.1
-    ultraProcessedPct: 17.8
+    minimallyProcessedPct: 74
+    ultraProcessedPct: 18
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -132,22 +132,23 @@ nutrition:
     load: 3.911
     estimatedShare: 0
     ratios:
-      oligos: 0.524
-      fructose: 1.616
+      oligos: 0.525
+      fructose: 1.071
       polyols: 0
       lactose: 3.911
     perServing:
       fructan_g: 0.095
       gos_g: 0.019
-      excessFructose_g: 0.242
+      excessFructose_g: 0.161
       lactose_g: 3.911
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.266
+      total_g: 4.185
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

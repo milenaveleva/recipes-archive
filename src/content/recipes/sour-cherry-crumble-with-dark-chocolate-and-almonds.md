@@ -103,8 +103,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2274
+    energyKcal: 548
+    energyKj: 2294
     protein_g: 9.1
     fat_g: 26.3
     satFat_g: 5.7
@@ -133,21 +133,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.2
-    nr: 27.6
-    lim: 19.4
+    nrf: 8.1
+    nr: 27.3
+    lim: 19.2
     penalties:
       satFat: 5.2
-      freeSugar: 13.4
+      freeSugar: 13.3
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "honey"
-        pct: 22
+        pct: 24
       - name: "whole-wheat flour"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,8 +166,8 @@ nutrition:
     pantothenicAcid: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 77.7
-    ultraProcessedPct: 22.3
+    minimallyProcessedPct: 78.8
+    ultraProcessedPct: 21.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,7 +201,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

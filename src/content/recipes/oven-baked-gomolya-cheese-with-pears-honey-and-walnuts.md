@@ -103,19 +103,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1080
-    energyKj: 4518
-    protein_g: 45.9
+    energyKcal: 1062
+    energyKj: 4444
+    protein_g: 44.3
     fat_g: 63.1
     satFat_g: 26.5
     carbs_g: 87.8
     fiber_g: 12.4
     sugar_g: 43
     sodium_mg: 1433
-    availableCarb_g: 71.8
+    availableCarb_g: 69.9
   glycemic:
-    gi: 56
-    gl: 40
+    gi: 57
+    gl: 39
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.1
-    nr: 35.9
-    lim: 21.8
+    nrf: 14
+    nr: 36.2
+    lim: 22.2
     penalties:
-      satFat: 12.3
+      satFat: 12.5
       freeSugar: 3.8
-      sodium: 5.8
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "gomolya cheese"
         pct: 47
       - name: "slices whole-grain sourdough bread"
-        pct: 19
+        pct: 18
       - name: "walnuts"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,9 +154,9 @@ nutrition:
   micronutrients:
     manganese: 113
     calcium: 92
-    niacin: 74
     phosphorus: 73
     copper: 73
+    niacin: 72
     zinc: 66
     vitA: 46
     selenium: 40
@@ -171,7 +171,7 @@ nutrition:
     pantothenicAcid: 15
     folate: 15
   processing:
-    minimallyProcessedPct: 34.5
+    minimallyProcessedPct: 34.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -180,21 +180,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 74.211
+    load: 73.648
     estimatedShare: 0
     ratios:
       oligos: 1.229
       fructose: 53.488
-      polyols: 20.723
+      polyols: 20.16
       lactose: 5.035
     perServing:
       fructan_g: 0.192
       gos_g: 0.177
       excessFructose_g: 8.023
       lactose_g: 5.035
-      sorbitol_g: 4.145
+      sorbitol_g: 4.032
       mannitol_g: 0
-      total_g: 17.571
+      total_g: 17.459
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -202,7 +202,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

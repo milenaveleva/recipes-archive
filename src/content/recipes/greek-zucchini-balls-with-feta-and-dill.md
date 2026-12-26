@@ -106,7 +106,7 @@ ingredients:
     milliliters: 51.7538
     fdcId: 92008112
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.969
     cooking: fried
   - raw: 1 pinch salt
     group: Zucchini balls
@@ -130,14 +130,14 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1358
-    protein_g: 15.4
-    fat_g: 17.2
-    satFat_g: 7
+    energyKcal: 367
+    energyKj: 1536
+    protein_g: 15
+    fat_g: 22.7
+    satFat_g: 7.8
     carbs_g: 28.4
     fiber_g: 5.2
-    sugar_g: 4.7
+    sugar_g: 4.5
     sodium_mg: 851
     availableCarb_g: 23.2
   glycemic:
@@ -149,33 +149,33 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.6
-    nr: 53.3
-    lim: 22.7
+    nrf: 26.8
+    nr: 47.9
+    lim: 21.1
     penalties:
-      satFat: 10.8
+      satFat: 10.6
       freeSugar: 0.4
-      sodium: 11.4
+      sodium: 10.1
     coverage: 1
     energySources:
-      - name: "feta cheese"
-        pct: 31
-      - name: "whole-wheat flour"
-        pct: 23
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 28
+      - name: "feta cheese"
+        pct: 27
+      - name: "whole-wheat flour"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -183,26 +183,26 @@ nutrition:
     riboflavin: 43
     selenium: 36
     niacin: 34
-    vitK: 29
+    vitK: 32
     vitC: 28
     copper: 27
     vitB6: 26
     phosphorus: 26
     zinc: 25
     thiamin: 22
+    vitE: 20
     calcium: 19
     pantothenicAcid: 18
     vitB12: 18
     magnesium: 18
-    vitE: 17
     iron: 17
     folate: 16
     vitA: 12
     potassium: 12
     choline: 11
   processing:
-    minimallyProcessedPct: 53.9
-    ultraProcessedPct: 14.9
+    minimallyProcessedPct: 60.2
+    ultraProcessedPct: 12.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -212,21 +212,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.195
+    load: 5.19
     estimatedShare: 0
     ratios:
-      oligos: 5.195
+      oligos: 5.19
       fructose: 2.692
       polyols: 0
       lactose: 0.011
     perServing:
-      fructan_g: 1.03
+      fructan_g: 1.029
       gos_g: 0.132
       excessFructose_g: 0.404
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.577
+      total_g: 1.576
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

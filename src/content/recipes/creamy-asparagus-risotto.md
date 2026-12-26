@@ -122,14 +122,14 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 780
-    energyKj: 3265
+    energyKcal: 772
+    energyKj: 3231
     protein_g: 13.5
     fat_g: 52
     satFat_g: 9.8
     carbs_g: 64.3
     fiber_g: 3.6
-    sugar_g: 2.2
+    sugar_g: 2
     sodium_mg: 357
     availableCarb_g: 60.7
   glycemic:
@@ -140,23 +140,23 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 16.6
-    nr: 24.9
-    lim: 8.3
+    nrf: 15.6
+    nr: 24
+    lim: 8.4
     penalties:
-      satFat: 6.3
+      satFat: 6.4
       freeSugar: 0
       sodium: 2
     coverage: 1
@@ -164,25 +164,25 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 52
       - name: "brown risotto rice"
-        pct: 37
+        pct: 36
       - name: "Parmesan"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 133
-    vitE: 76
+    manganese: 134
+    vitE: 66
     niacin: 38
-    vitK: 33
+    vitK: 34
+    copper: 32
     magnesium: 31
-    copper: 31
     phosphorus: 28
+    pantothenicAcid: 27
     vitB6: 27
     thiamin: 26
-    pantothenicAcid: 22
     zinc: 22
     calcium: 20
-    iron: 12
+    iron: 13
     riboflavin: 10
     vitB12: 10
   processing:
@@ -197,21 +197,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.683
-    estimatedShare: 0.436
+    load: 6.664
+    estimatedShare: 0.435
     ratios:
-      oligos: 6.683
+      oligos: 6.664
       fructose: 0.869
-      polyols: 0.135
-      lactose: 0.026
+      polyols: 0.139
+      lactose: 0.158
     perServing:
-      fructan_g: 1.287
+      fructan_g: 1.283
       gos_g: 0.067
       excessFructose_g: 0.13
-      lactose_g: 0.026
+      lactose_g: 0.158
       sorbitol_g: 0
-      mannitol_g: 0.027
-      total_g: 1.537
+      mannitol_g: 0.028
+      total_g: 1.665
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

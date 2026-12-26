@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 382
-    energyKj: 1599
+    energyKcal: 393
+    energyKj: 1646
     protein_g: 15.5
     fat_g: 15
     satFat_g: 3.9
@@ -102,19 +102,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.2
-    nr: 35
-    lim: 5.8
+    nrf: 28.4
+    nr: 34
+    lim: 5.6
     penalties:
-      satFat: 5.1
+      satFat: 5
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 35
+        pct: 36
       - name: "plain Greek yogurt"
-        pct: 27
+        pct: 26
       - name: "chia seeds"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,30 +134,30 @@ nutrition:
     vitB6: 14
     potassium: 14
   processing:
-    minimallyProcessedPct: 93.7
+    minimallyProcessedPct: 93.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.782
-    estimatedShare: 0
+    load: 4.267
+    estimatedShare: 1
     ratios:
       oligos: 1.511
       fructose: 0
       polyols: 0.901
-      lactose: 2.782
+      lactose: 4.267
     perServing:
       fructan_g: 0.235
       gos_g: 0.177
       excessFructose_g: 0
-      lactose_g: 2.782
+      lactose_g: 4.267
       sorbitol_g: 0.18
       mannitol_g: 0
-      total_g: 3.373
+      total_g: 4.858
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -90,7 +90,7 @@ ingredients:
     milliliters: 100
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.575
     cooking: fried
   - raw: 200 g plant-based sour cream
     group: Dip
@@ -113,14 +113,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 363
-    energyKj: 1519
-    protein_g: 17.8
-    fat_g: 22
-    satFat_g: 6.4
+    energyKcal: 372
+    energyKj: 1557
+    protein_g: 17.4
+    fat_g: 23.8
+    satFat_g: 6.5
     carbs_g: 24.1
     fiber_g: 3.9
-    sugar_g: 4.4
+    sugar_g: 4.3
     sodium_mg: 123
     availableCarb_g: 20.2
   glycemic:
@@ -131,8 +131,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -144,27 +144,27 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
-    nr: 43.9
+    nrf: 31.3
+    nr: 41.5
     lim: 10.2
     penalties:
-      satFat: 8.7
+      satFat: 8.8
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 28
+        pct: 32
       - name: "quark"
-        pct: 26
-      - name: "whole-wheat flour"
         pct: 25
+      - name: "whole-wheat flour"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 52
-    vitE: 36
-    niacin: 29
+    vitE: 32
+    niacin: 28
     selenium: 26
     copper: 25
     vitC: 20
@@ -180,8 +180,8 @@ nutrition:
     potassium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 93.8
-    ultraProcessedPct: 6.2
+    minimallyProcessedPct: 94.4
+    ultraProcessedPct: 5.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -191,15 +191,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.438
+    load: 3.435
     estimatedShare: 0
     ratios:
-      oligos: 3.438
+      oligos: 3.435
       fructose: 1.57
       polyols: 0
       lactose: 1.965
     perServing:
-      fructan_g: 0.638
+      fructan_g: 0.637
       gos_g: 0.209
       excessFructose_g: 0.236
       lactose_g: 1.965
@@ -212,7 +212,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

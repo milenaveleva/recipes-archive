@@ -156,50 +156,50 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 214
-    energyKj: 894
-    protein_g: 5.8
+    energyKcal: 200
+    energyKj: 838
+    protein_g: 5.5
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 48.6
-    fiber_g: 6.4
-    sugar_g: 3
+    carbs_g: 46.6
+    fiber_g: 6.1
+    sugar_g: 2.9
     sodium_mg: 16
-    availableCarb_g: 41.8
+    availableCarb_g: 40.2
   glycemic:
     gi: 76
-    gl: 32
+    gl: 31
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
     score: 7
     band: moderate
-    nrf: 65.8
-    nr: 66.4
+    nrf: 69.4
+    nr: 70
     lim: 0.6
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 0.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 77
+        pct: 75
       - name: "tapioca flour"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -229,7 +229,7 @@ nutrition:
     load: 3.697
     estimatedShare: 0
     ratios:
-      oligos: 0.56
+      oligos: 0.562
       fructose: 0.37
       polyols: 3.697
       lactose: 0
@@ -256,7 +256,6 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

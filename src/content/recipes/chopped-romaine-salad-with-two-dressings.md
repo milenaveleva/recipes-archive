@@ -49,7 +49,7 @@ ingredients:
     item: cherry tomatoes
     note: chopped
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 60 g eggplant, thinly sliced
@@ -181,23 +181,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1411
+    energyKcal: 348
+    energyKj: 1455
     protein_g: 14.3
-    fat_g: 9
-    satFat_g: 1.4
-    carbs_g: 57.1
-    fiber_g: 11.5
-    sugar_g: 26.9
-    sodium_mg: 38
-    availableCarb_g: 45.6
+    fat_g: 9.1
+    satFat_g: 1.5
+    carbs_g: 57.8
+    fiber_g: 11.2
+    sugar_g: 27.5
+    sodium_mg: 36
+    availableCarb_g: 46.5
   glycemic:
     gi: 40
     gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -5
@@ -212,41 +212,42 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.2
-    nr: 92
-    lim: 10.8
+    nrf: 82.2
+    nr: 92.6
+    lim: 10.5
     penalties:
       satFat: 2.1
-      freeSugar: 8.1
+      freeSugar: 7.9
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "chickpeas, dry, soaked and cooked"
-        pct: 36
+        pct: 33
       - name: "cashews"
-        pct: 22
+        pct: 23
       - name: "raw honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 168
     manganese: 98
     folate: 85
+    vitA: 77
     copper: 76
-    vitA: 72
-    vitC: 67
+    vitC: 72
     vitB6: 33
     thiamin: 32
     magnesium: 30
     niacin: 28
-    iron: 28
-    potassium: 27
+    potassium: 28
+    iron: 27
     pantothenicAcid: 26
     zinc: 25
     riboflavin: 24
     phosphorus: 24
     choline: 12
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -257,21 +258,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.661
+    load: 13.496
     estimatedShare: 0
     ratios:
-      oligos: 9.842
+      oligos: 9.843
       fructose: 13.496
-      polyols: 0.325
+      polyols: 0.023
       lactose: 0
     perServing:
       fructan_g: 1.528
       gos_g: 0.852
       excessFructose_g: 2.024
       lactose_g: 0
-      sorbitol_g: 0.033
-      mannitol_g: 0.065
-      total_g: 4.503
+      sorbitol_g: 0
+      mannitol_g: 0.005
+      total_g: 4.41
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -281,9 +282,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

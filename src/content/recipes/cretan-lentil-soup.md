@@ -117,21 +117,21 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 616
-    energyKj: 2579
-    protein_g: 26.4
+    energyKcal: 592
+    energyKj: 2477
+    protein_g: 25.9
     fat_g: 26
     satFat_g: 3.7
-    carbs_g: 72.9
+    carbs_g: 70.2
     fiber_g: 12.9
-    sugar_g: 6.8
+    sugar_g: 6.7
     sodium_mg: 161
-    availableCarb_g: 60
+    availableCarb_g: 57.2
   glycemic:
     gi: 19
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
@@ -148,24 +148,24 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.6
-    nr: 40.2
-    lim: 4.6
+    nrf: 37
+    nr: 41.8
+    lim: 4.8
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0.5
-      sodium: 1.1
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 57
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 69
-    manganese: 69
+    copper: 70
+    manganese: 70
     folate: 58
     thiamin: 49
     vitE: 43
@@ -174,15 +174,15 @@ nutrition:
     vitB6: 28
     zinc: 28
     vitC: 27
-    pantothenicAcid: 26
-    vitK: 24
+    pantothenicAcid: 27
+    vitK: 25
     phosphorus: 22
     choline: 19
     potassium: 17
     riboflavin: 13
     magnesium: 12
   processing:
-    minimallyProcessedPct: 96.4
+    minimallyProcessedPct: 96.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

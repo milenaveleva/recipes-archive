@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 83
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 12 g almonds
@@ -106,23 +106,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 385
-    energyKj: 1609
-    protein_g: 12.7
-    fat_g: 13.6
+    energyKcal: 382
+    energyKj: 1598
+    protein_g: 12.6
+    fat_g: 13.4
     satFat_g: 2.3
-    carbs_g: 58.8
-    fiber_g: 9.7
-    sugar_g: 16.7
+    carbs_g: 58.1
+    fiber_g: 10.9
+    sugar_g: 14.9
     sodium_mg: 37
-    availableCarb_g: 49.2
+    availableCarb_g: 47.2
   glycemic:
     gi: 56
-    gl: 27
+    gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -136,37 +136,39 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.9
-    nr: 64.4
+    nrf: 60.3
+    nr: 64.8
     lim: 4.5
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 1.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 41
+        pct: 40
       - name: "pumpkin seeds"
-        pct: 17
+        pct: 18
       - name: "kiwi fruit"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    manganese: 114
     vitC: 78
-    manganese: 65
-    copper: 42
-    magnesium: 39
+    copper: 58
+    magnesium: 37
     vitK: 29
+    phosphorus: 29
     vitE: 26
-    niacin: 21
-    iron: 21
-    phosphorus: 19
+    niacin: 24
+    zinc: 23
+    thiamin: 22
+    pantothenicAcid: 20
+    iron: 19
     riboflavin: 15
-    zinc: 14
     potassium: 13
-    pantothenicAcid: 10
+    vitB6: 11
     calcium: 10
   processing:
     minimallyProcessedPct: 92.6
@@ -175,24 +177,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.834
-    estimatedShare: 0.235
+    load: 1.895
+    estimatedShare: 0.227
     ratios:
-      oligos: 1.834
+      oligos: 1.895
       fructose: 1.227
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.29
-      gos_g: 0.26
+      fructan_g: 0.311
+      gos_g: 0.257
       excessFructose_g: 0.184
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.734
+      total_g: 0.753
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -210,6 +212,7 @@ nutrition:
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

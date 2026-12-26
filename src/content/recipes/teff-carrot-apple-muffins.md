@@ -143,16 +143,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 519
-    protein_g: 2.9
-    fat_g: 4.1
+    energyKcal: 121
+    energyKj: 508
+    protein_g: 2.8
+    fat_g: 4
     satFat_g: 0.4
-    carbs_g: 20.3
+    carbs_g: 19.9
     fiber_g: 2.8
     sugar_g: 8.6
     sodium_mg: 122
-    availableCarb_g: 17.4
+    availableCarb_g: 17
   glycemic:
     gi: 51
     gl: 9
@@ -173,21 +173,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.9
-    nr: 49
-    lim: 10.1
+    nrf: 39.5
+    nr: 49.8
+    lim: 10.3
     penalties:
       satFat: 1.6
-      freeSugar: 4.2
-      sodium: 4.3
+      freeSugar: 4.3
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole teff"
-        pct: 36
+        pct: 33
       - name: "walnuts"
-        pct: 27
+        pct: 28
       - name: "Medjool dates"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -205,21 +205,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.096
-    estimatedShare: 0.022
+    load: 7.23
+    estimatedShare: 0.03
     ratios:
-      oligos: 0.643
+      oligos: 0.644
       fructose: 6.793
-      polyols: 0.304
+      polyols: 0.475
       lactose: 0
     perServing:
       fructan_g: 0.139
       gos_g: 0.033
       excessFructose_g: 1.019
       lactose_g: 0
-      sorbitol_g: 0.061
-      mannitol_g: 0.018
-      total_g: 1.27
+      sorbitol_g: 0.087
+      mannitol_g: 0.095
+      total_g: 1.374
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

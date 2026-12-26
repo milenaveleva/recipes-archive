@@ -49,7 +49,7 @@ ingredients:
     item: olive oil
     grams: 64.1
     milliliters: 70.2373
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 71 g light brown sugar
@@ -105,11 +105,11 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 626
+    energyKcal: 149
+    energyKj: 624
     protein_g: 1.6
     fat_g: 8
-    satFat_g: 2.8
+    satFat_g: 2.9
     carbs_g: 18.4
     fiber_g: 1.4
     sugar_g: 10.7
@@ -135,17 +135,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 19.2
-    lim: 25
+    nrf: -5.7
+    nr: 19.6
+    lim: 25.3
     penalties:
-      satFat: 9.5
+      satFat: 9.7
       freeSugar: 14.2
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "dark chocolate (about 60 %)"
-        pct: 34
+        pct: 33
       - name: "olive oil"
         pct: 19
       - name: "brown rice flour"
@@ -156,8 +156,8 @@ nutrition:
     copper: 18
     manganese: 17
   processing:
-    minimallyProcessedPct: 55.3
-    ultraProcessedPct: 44.7
+    minimallyProcessedPct: 56.4
+    ultraProcessedPct: 43.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -188,8 +188,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

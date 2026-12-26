@@ -149,15 +149,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 856
+    energyKcal: 202
+    energyKj: 847
     protein_g: 7.1
     fat_g: 0.8
     satFat_g: 0.1
     carbs_g: 45.5
     fiber_g: 7.4
     sugar_g: 7.6
-    sodium_mg: 59
+    sodium_mg: 62
     availableCarb_g: 37.9
   glycemic:
     gi: 65
@@ -180,8 +180,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.4
-    nr: 82.1
+    nrf: 84.3
+    nr: 86.1
     lim: 1.7
     penalties:
       satFat: 0.3
@@ -190,30 +190,30 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 64
+        pct: 63
       - name: "portobello mushrooms"
-        pct: 12
+        pct: 14
       - name: "carrots"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 62
-    niacin: 50
+    copper: 65
+    niacin: 52
     vitB6: 45
+    selenium: 41
+    vitC: 40
     vitK: 39
-    vitC: 38
-    selenium: 37
-    pantothenicAcid: 28
+    pantothenicAcid: 36
+    potassium: 30
     vitA: 27
-    potassium: 27
-    manganese: 21
+    manganese: 24
+    phosphorus: 20
     riboflavin: 19
-    phosphorus: 19
-    thiamin: 17
-    folate: 15
-    magnesium: 14
-    iron: 13
+    thiamin: 18
+    folate: 17
+    magnesium: 15
+    iron: 14
     zinc: 12
     choline: 10
   processing:
@@ -226,21 +226,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.907
-    estimatedShare: 0.045
+    load: 11.746
+    estimatedShare: 0.177
     ratios:
-      oligos: 7.774
+      oligos: 7.777
       fructose: 0.067
-      polyols: 9.907
+      polyols: 11.746
       lactose: 0
     perServing:
       fructan_g: 1.49
       gos_g: 0.07
       excessFructose_g: 0.01
       lactose_g: 0
-      sorbitol_g: 0.094
-      mannitol_g: 1.981
-      total_g: 3.646
+      sorbitol_g: 0.126
+      mannitol_g: 2.349
+      total_g: 4.046
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -253,6 +253,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

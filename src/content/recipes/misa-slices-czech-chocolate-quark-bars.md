@@ -84,7 +84,7 @@ ingredients:
     quantity: 8
     unit: tbsp
     item: extra virgin olive oil
-    grams: 112.5
+    grams: 108
     milliliters: 118.2944
     fdcId: 92008112
     matchConfidence: high
@@ -111,10 +111,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 914
+    energyKcal: 215
+    energyKj: 899
     protein_g: 7.5
-    fat_g: 15.8
+    fat_g: 15.6
     satFat_g: 5.7
     carbs_g: 11.8
     fiber_g: 1.5
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.7
-    nr: 27.5
-    lim: 18.8
+    nrf: 8.8
+    nr: 27.8
+    lim: 19.1
     penalties:
-      satFat: 13.1
+      satFat: 13.2
       freeSugar: 4.7
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 26
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "dark chocolate"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -164,8 +164,8 @@ nutrition:
     vitE: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 78.8
-    ultraProcessedPct: 20.5
+    minimallyProcessedPct: 79.2
+    ultraProcessedPct: 20.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

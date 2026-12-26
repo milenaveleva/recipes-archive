@@ -38,7 +38,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -77,10 +77,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 677
+    energyKcal: 153
+    energyKj: 639
     protein_g: 5.8
-    fat_g: 2.9
+    fat_g: 2.7
     satFat_g: 0.4
     carbs_g: 28.3
     fiber_g: 4.1
@@ -107,12 +107,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.3
-    nr: 34.3
-    lim: 3
+    nrf: 33.1
+    nr: 36.2
+    lim: 3.1
     penalties:
       satFat: 1.3
-      freeSugar: 1.7
+      freeSugar: 1.8
       sodium: 0
     coverage: 1
     energySources:
@@ -146,7 +146,7 @@ nutrition:
     ratios:
       oligos: 1.776
       fructose: 0.577
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.401
@@ -155,7 +155,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.62
+      total_g: 0.619
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

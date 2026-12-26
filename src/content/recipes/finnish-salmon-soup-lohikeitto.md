@@ -101,15 +101,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 422
-    energyKj: 1768
+    energyKcal: 414
+    energyKj: 1732
     protein_g: 24.4
     fat_g: 25.9
     satFat_g: 4.6
     carbs_g: 22.6
     fiber_g: 3.4
-    sugar_g: 5.6
-    sodium_mg: 684
+    sugar_g: 5.4
+    sodium_mg: 691
     availableCarb_g: 19.1
   glycemic:
     gi: 51
@@ -125,54 +125,54 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 45
-    nr: 57.4
-    lim: 12.4
+    nrf: 47.4
+    nr: 60.2
+    lim: 12.8
     penalties:
-      satFat: 5.4
+      satFat: 5.5
       freeSugar: 0
-      sodium: 7
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "salmon fillet"
         pct: 37
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "fish stock"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitB12: 98
-    niacin: 93
+    vitB12: 108
+    niacin: 97
     vitA: 54
-    vitE: 45
-    vitB6: 44
-    copper: 39
-    selenium: 35
+    vitE: 47
+    vitB6: 47
+    copper: 40
+    selenium: 38
+    vitD: 37
     vitK: 33
-    vitD: 29
-    phosphorus: 26
-    pantothenicAcid: 22
-    vitC: 21
-    riboflavin: 20
-    potassium: 20
-    manganese: 20
-    thiamin: 18
-    folate: 18
+    phosphorus: 28
+    pantothenicAcid: 27
+    vitC: 22
+    potassium: 22
+    riboflavin: 21
+    manganese: 21
+    thiamin: 20
+    folate: 20
     choline: 18
-    iron: 15
-    magnesium: 14
+    iron: 16
+    magnesium: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 79.8
-    ultraProcessedPct: 9
+    minimallyProcessedPct: 80
+    ultraProcessedPct: 9.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -182,21 +182,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.731
+    load: 17.737
     estimatedShare: 0.132
     ratios:
-      oligos: 17.731
+      oligos: 17.737
       fructose: 1.333
-      polyols: 0.5
+      polyols: 2.593
       lactose: 0
     perServing:
-      fructan_g: 3.346
+      fructan_g: 3.348
       gos_g: 0.247
       excessFructose_g: 0.2
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.1
-      total_g: 3.893
+      sorbitol_g: 0.054
+      mannitol_g: 0.519
+      total_g: 4.367
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -207,8 +207,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

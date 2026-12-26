@@ -48,7 +48,7 @@ ingredients:
     group: Ingredients
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp extra virgin olive oil
@@ -102,23 +102,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2174
+    energyKcal: 513
+    energyKj: 2148
     protein_g: 19.6
     fat_g: 21.7
     satFat_g: 5.1
-    carbs_g: 68.3
-    fiber_g: 11.7
-    sugar_g: 5.3
+    carbs_g: 65.9
+    fiber_g: 11.8
+    sugar_g: 5.2
     sodium_mg: 292
-    availableCarb_g: 56.4
+    availableCarb_g: 54
   glycemic:
     gi: 49
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: 0
@@ -133,13 +133,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.7
-    nr: 45.1
+    nrf: 37.9
+    nr: 45.3
     lim: 7.4
     penalties:
-      satFat: 4.9
+      satFat: 5
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -156,14 +156,14 @@ nutrition:
     vitK: 81
     niacin: 52
     copper: 51
-    vitC: 38
+    vitC: 39
     phosphorus: 32
     folate: 31
     magnesium: 31
-    zinc: 29
-    vitE: 28
+    zinc: 30
     vitB6: 28
-    thiamin: 25
+    thiamin: 26
+    vitE: 24
     calcium: 20
     pantothenicAcid: 19
     riboflavin: 18
@@ -179,26 +179,25 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.253
+    load: 3.251
     estimatedShare: 0.198
     ratios:
-      oligos: 3.253
-      fructose: 0.435
-      polyols: 0.822
-      lactose: 0.023
+      oligos: 3.251
+      fructose: 0.444
+      polyols: 0.565
+      lactose: 0.135
     perServing:
-      fructan_g: 0.669
+      fructan_g: 0.668
       gos_g: 0.038
-      excessFructose_g: 0.065
-      lactose_g: 0.023
-      sorbitol_g: 0.164
+      excessFructose_g: 0.067
+      lactose_g: 0.135
+      sorbitol_g: 0.113
       mannitol_g: 0
-      total_g: 0.958
+      total_g: 1.021
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -206,6 +205,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

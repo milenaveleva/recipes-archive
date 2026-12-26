@@ -135,19 +135,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2758
-    protein_g: 26
+    energyKcal: 657
+    energyKj: 2750
+    protein_g: 25.7
     fat_g: 27.1
     satFat_g: 3.2
-    carbs_g: 89.5
-    fiber_g: 17.1
-    sugar_g: 7
+    carbs_g: 86.3
+    fiber_g: 16.9
+    sugar_g: 6.5
     sodium_mg: 192
-    availableCarb_g: 72
+    availableCarb_g: 69
   glycemic:
     gi: 44
-    gl: 31
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -166,8 +166,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.4
-    nr: 52.1
+    nrf: 47.7
+    nr: 51.5
     lim: 3.8
     penalties:
       satFat: 2.4
@@ -176,11 +176,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (e.g. shells or fusilli)"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 18
       - name: "pine nuts"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -188,18 +188,18 @@ nutrition:
     thiamin: 155
     selenium: 123
     vitK: 92
-    copper: 90
+    copper: 91
     vitC: 84
-    niacin: 79
-    folate: 54
-    zinc: 50
+    niacin: 78
+    folate: 55
+    zinc: 51
     phosphorus: 47
     magnesium: 46
-    vitE: 38
-    pantothenicAcid: 37
-    riboflavin: 34
+    pantothenicAcid: 38
+    riboflavin: 35
+    vitE: 33
     vitB6: 33
-    iron: 29
+    iron: 30
     potassium: 21
     calcium: 10
   processing:
@@ -219,16 +219,16 @@ nutrition:
     ratios:
       oligos: 9.565
       fructose: 1.676
-      polyols: 2.033
+      polyols: 1.845
       lactose: 0.21
     perServing:
       fructan_g: 1.695
       gos_g: 0.418
       excessFructose_g: 0.251
       lactose_g: 0.21
-      sorbitol_g: 0.407
+      sorbitol_g: 0.369
       mannitol_g: 0
-      total_g: 2.981
+      total_g: 2.943
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

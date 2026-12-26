@@ -127,19 +127,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2138
-    protein_g: 18.9
+    energyKcal: 503
+    energyKj: 2105
+    protein_g: 18.8
     fat_g: 21.8
     satFat_g: 4.8
-    carbs_g: 66.2
+    carbs_g: 63.6
     fiber_g: 11.3
-    sugar_g: 3
+    sugar_g: 2.8
     sodium_mg: 224
-    availableCarb_g: 54.8
+    availableCarb_g: 52.3
   glycemic:
     gi: 48
-    gl: 26
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -158,11 +158,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.9
-    nr: 40.6
-    lim: 6.6
+    nrf: 33.3
+    nr: 40
+    lim: 6.7
     penalties:
-      satFat: 4.7
+      satFat: 4.8
       freeSugar: 0
       sodium: 1.9
     coverage: 1
@@ -170,9 +170,9 @@ nutrition:
       - name: "whole-wheat tagliatelle"
         pct: 55
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "Parmesan"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -186,10 +186,10 @@ nutrition:
     phosphorus: 32
     riboflavin: 31
     vitD: 27
-    vitE: 26
     magnesium: 26
     thiamin: 21
     iron: 21
+    vitE: 20
     calcium: 17
     vitB6: 16
     vitA: 15
@@ -197,7 +197,7 @@ nutrition:
     folate: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -213,7 +213,7 @@ nutrition:
     ratios:
       oligos: 2.689
       fructose: 0.369
-      polyols: 1.123
+      polyols: 0.877
       lactose: 0.017
     perServing:
       fructan_g: 0.557
@@ -221,8 +221,8 @@ nutrition:
       excessFructose_g: 0.055
       lactose_g: 0.017
       sorbitol_g: 0.034
-      mannitol_g: 0.225
-      total_g: 0.924
+      mannitol_g: 0.175
+      total_g: 0.875
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

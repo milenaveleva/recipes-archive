@@ -147,15 +147,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1247
+    energyKcal: 290
+    energyKj: 1215
     protein_g: 7.2
     fat_g: 9.9
     satFat_g: 1.5
     carbs_g: 46.8
     fiber_g: 6.7
     sugar_g: 9.7
-    sodium_mg: 979
+    sodium_mg: 982
     availableCarb_g: 39.2
   glycemic:
     gi: 47
@@ -178,13 +178,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.4
-    nr: 78.3
-    lim: 17.8
+    nrf: 61.4
+    nr: 79.8
+    lim: 18.4
     penalties:
-      satFat: 2.5
-      freeSugar: 1
-      sodium: 14.3
+      satFat: 2.6
+      freeSugar: 1.1
+      sodium: 14.7
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
@@ -192,22 +192,22 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "tomato passata"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 97
-    manganese: 54
+    manganese: 55
     vitA: 49
     copper: 44
-    vitE: 40
+    vitE: 37
     niacin: 36
     vitB6: 34
     potassium: 32
-    vitC: 29
+    vitC: 30
     thiamin: 29
     magnesium: 23
-    pantothenicAcid: 19
+    pantothenicAcid: 21
     phosphorus: 18
     riboflavin: 17
     iron: 15
@@ -215,8 +215,8 @@ nutrition:
     folate: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 72.4
-    ultraProcessedPct: 7.7
+    minimallyProcessedPct: 72.9
+    ultraProcessedPct: 7.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -227,26 +227,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.713
+    load: 8.718
     estimatedShare: 0.21
     ratios:
-      oligos: 8.713
-      fructose: 0.95
-      polyols: 4.525
+      oligos: 8.718
+      fructose: 1.2
+      polyols: 6.199
       lactose: 0.045
     perServing:
-      fructan_g: 1.605
+      fructan_g: 1.606
       gos_g: 0.163
-      excessFructose_g: 0.143
+      excessFructose_g: 0.18
       lactose_g: 0.045
-      sorbitol_g: 0.092
-      mannitol_g: 0.905
-      total_g: 2.953
+      sorbitol_g: 0.098
+      mannitol_g: 1.24
+      total_g: 3.332
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -254,6 +253,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

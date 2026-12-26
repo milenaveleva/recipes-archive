@@ -51,8 +51,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1369
+    energyKcal: 342
+    energyKj: 1429
     protein_g: 6
     fat_g: 1.4
     satFat_g: 0.4
@@ -81,19 +81,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.8
-    nr: 74.9
-    lim: 9.1
+    nrf: 63.1
+    nr: 71.8
+    lim: 8.7
     penalties:
-      satFat: 0.6
-      freeSugar: 7.9
-      sodium: 0.7
+      satFat: 0.5
+      freeSugar: 7.6
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 64
+        pct: 65
       - name: "pitted sweet cherries"
-        pct: 30
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -122,27 +122,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.624
-    estimatedShare: 0
+    load: 12.55
+    estimatedShare: 0.965
     ratios:
       oligos: 6.49
       fructose: 0.349
-      polyols: 16.275
+      polyols: 12.2
       lactose: 0
     perServing:
       fructan_g: 1.298
       gos_g: 0
       excessFructose_g: 0.052
       lactose_g: 0
-      sorbitol_g: 3.255
+      sorbitol_g: 2.44
       mannitol_g: 0
-      total_g: 4.605
+      total_g: 3.791
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

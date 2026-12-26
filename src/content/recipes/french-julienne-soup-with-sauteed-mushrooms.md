@@ -101,7 +101,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -142,14 +142,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 158
-    energyKj: 660
-    protein_g: 4.5
-    fat_g: 9.4
-    satFat_g: 1.4
+    energyKj: 662
+    protein_g: 4.3
+    fat_g: 9
+    satFat_g: 1.3
     carbs_g: 16.5
     fiber_g: 2.8
     sugar_g: 6.4
-    sodium_mg: 813
+    sodium_mg: 815
     availableCarb_g: 13.5
   glycemic:
     gi: 29
@@ -172,21 +172,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.2
-    nr: 82.6
-    lim: 27.5
+    nrf: 55.5
+    nr: 82.7
+    lim: 27.2
     penalties:
-      satFat: 4.4
+      satFat: 4.2
       freeSugar: 0.7
       sodium: 22.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 50
+        pct: 48
+      - name: "cremini mushrooms"
+        pct: 17
       - name: "leek"
         pct: 15
-      - name: "cremini mushrooms"
-        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -195,21 +195,21 @@ nutrition:
     selenium: 49
     riboflavin: 44
     vitA: 36
-    pantothenicAcid: 33
-    niacin: 32
-    manganese: 19
+    pantothenicAcid: 34
+    niacin: 31
+    manganese: 20
     vitC: 18
-    vitE: 18
+    vitE: 17
     vitB6: 17
     thiamin: 16
     potassium: 16
-    folate: 14
+    folate: 15
     phosphorus: 13
     zinc: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 91.9
-    ultraProcessedPct: 8.1
+    minimallyProcessedPct: 91.4
+    ultraProcessedPct: 8.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -219,21 +219,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.903
+    load: 14.907
     estimatedShare: 0.136
     ratios:
-      oligos: 14.903
+      oligos: 14.907
       fructose: 1.027
-      polyols: 9.697
+      polyols: 11.522
       lactose: 0
     perServing:
       fructan_g: 2.887
       gos_g: 0.094
       excessFructose_g: 0.154
       lactose_g: 0
-      sorbitol_g: 0.092
-      mannitol_g: 1.939
-      total_g: 5.166
+      sorbitol_g: 0.124
+      mannitol_g: 2.304
+      total_g: 5.564
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -241,11 +241,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

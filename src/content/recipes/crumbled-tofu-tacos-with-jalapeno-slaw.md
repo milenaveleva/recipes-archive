@@ -193,8 +193,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1450
+    energyKcal: 357
+    energyKj: 1493
     protein_g: 21.1
     fat_g: 16.9
     satFat_g: 2.6
@@ -224,19 +224,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.3
-    nr: 70.9
-    lim: 10.6
+    nrf: 58.6
+    nr: 68.8
+    lim: 10.3
     penalties:
-      satFat: 3.7
+      satFat: 3.6
       freeSugar: 0.2
-      sodium: 6.7
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 35
+        pct: 37
       - name: "corn tortillas"
-        pct: 33
+        pct: 32
       - name: "avocado oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -262,8 +262,8 @@ nutrition:
     potassium: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 29.8
-    ultraProcessedPct: 33.3
+    minimallyProcessedPct: 29.5
+    ultraProcessedPct: 32.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -274,30 +274,30 @@ nutrition:
     band: low
     lowFodmap: true
     load: 0.827
-    estimatedShare: 0.647
+    estimatedShare: 0.646
     ratios:
       oligos: 0.827
       fructose: 0.618
-      polyols: 0.151
-      lactose: 0.489
+      polyols: 0.389
+      lactose: 0.75
     perServing:
       fructan_g: 0.079
       gos_g: 0.154
       excessFructose_g: 0.093
-      lactose_g: 0.489
-      sorbitol_g: 0.03
-      mannitol_g: 0.015
-      total_g: 0.86
+      lactose_g: 0.75
+      sorbitol_g: 0.038
+      mannitol_g: 0.078
+      total_g: 1.192
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

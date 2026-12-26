@@ -174,5 +174,9 @@
   "CH-SWISS:14297": {
     "keep": false,
     "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "CH-SWISS:666": {
+    "keep": false,
+    "reason": "finished sauce (hollandaise)"
   }
 }

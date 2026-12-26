@@ -185,23 +185,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1588
-    protein_g: 15.3
+    energyKcal: 369
+    energyKj: 1544
+    protein_g: 15
     fat_g: 9.4
     satFat_g: 1.7
-    carbs_g: 65.4
-    fiber_g: 17.5
-    sugar_g: 12
-    sodium_mg: 184
-    availableCarb_g: 47.9
+    carbs_g: 65.2
+    fiber_g: 18.4
+    sugar_g: 11.9
+    sodium_mg: 185
+    availableCarb_g: 46.8
   glycemic:
     gi: 33
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -7
@@ -216,44 +216,44 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 97.6
-    nr: 102.1
-    lim: 4.5
+    nrf: 103.5
+    nr: 108.2
+    lim: 4.7
     penalties:
       satFat: 2.3
       freeSugar: 0.1
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 42
+        pct: 39
       - name: "avocado, sliced, to serve"
-        pct: 21
+        pct: 22
       - name: "butternut squash"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 83
-    copper: 73
-    vitC: 55
-    manganese: 48
-    folate: 45
-    thiamin: 39
+    vitA: 87
+    copper: 74
+    vitC: 57
+    manganese: 50
+    folate: 47
+    thiamin: 40
     niacin: 39
     iron: 37
+    potassium: 37
     vitB6: 36
-    magnesium: 35
-    potassium: 35
+    magnesium: 36
     vitE: 33
+    pantothenicAcid: 32
     vitK: 30
-    pantothenicAcid: 29
     phosphorus: 25
     riboflavin: 18
-    zinc: 17
-    calcium: 16
+    zinc: 18
+    calcium: 17
   processing:
-    minimallyProcessedPct: 95.7
+    minimallyProcessedPct: 95.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -281,7 +281,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -58,7 +58,7 @@ ingredients:
     item: olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 149 g sugar
@@ -111,8 +111,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 756
+    energyKcal: 190
+    energyKj: 795
     protein_g: 2.1
     fat_g: 10.8
     satFat_g: 4.7
@@ -141,28 +141,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -15
-    nr: 17.5
-    lim: 32.5
+    nrf: -14.2
+    nr: 16.8
+    lim: 31
     penalties:
-      satFat: 12.9
-      freeSugar: 19.2
+      satFat: 12.4
+      freeSugar: 18.2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "semisweet chocolate chunks"
-        pct: 30
+        pct: 32
       - name: "semisweet chocolate"
-        pct: 15
-      - name: "sugar"
+        pct: 16
+      - name: "milk chocolate chunks"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 10
   processing:
-    minimallyProcessedPct: 32.5
-    ultraProcessedPct: 67.5
+    minimallyProcessedPct: 31
+    ultraProcessedPct: 69
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -194,8 +194,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

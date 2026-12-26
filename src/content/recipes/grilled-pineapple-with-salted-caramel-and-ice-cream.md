@@ -67,8 +67,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 518
-    energyKj: 2167
+    energyKcal: 536
+    energyKj: 2241
     protein_g: 3.7
     fat_g: 29.8
     satFat_g: 8.3
@@ -97,19 +97,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.5
-    nr: 29.7
-    lim: 24.1
+    nrf: 5.3
+    nr: 28.7
+    lim: 23.3
     penalties:
-      satFat: 8
-      freeSugar: 15.9
+      satFat: 7.7
+      freeSugar: 15.3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 29
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 28
       - name: "vanilla ice cream"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -126,8 +126,8 @@ nutrition:
     thiamin: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 91.2
-    ultraProcessedPct: 8.8
+    minimallyProcessedPct: 91.4
+    ultraProcessedPct: 8.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -80,7 +80,7 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 49
+    grams: 47.3
     milliliters: 51.7538
     fdcId: 92008112
     matchConfidence: high
@@ -162,10 +162,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 698
-    energyKj: 2918
+    energyKcal: 706
+    energyKj: 2955
     protein_g: 10.5
-    fat_g: 39.6
+    fat_g: 39.4
     satFat_g: 11.9
     carbs_g: 78.8
     fiber_g: 3.9
@@ -193,25 +193,25 @@ nutrition:
     score: 2
     band: poor
     nrf: -2.2
-    nr: 21.8
-    lim: 24
+    nr: 21.4
+    lim: 23.7
     penalties:
-      satFat: 8.5
-      freeSugar: 14.7
+      satFat: 8.4
+      freeSugar: 14.5
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 19
       - name: "whole-wheat flour"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 64
-    vitE: 54
+    vitE: 53
     copper: 32
     niacin: 22
     phosphorus: 21
@@ -225,7 +225,7 @@ nutrition:
     riboflavin: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 67.1
+    minimallyProcessedPct: 67.4
     ultraProcessedPct: 16.3
     band: moderately-processed
     containsUltraProcessed: true

@@ -119,19 +119,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2256
-    protein_g: 26.9
+    energyKcal: 523
+    energyKj: 2190
+    protein_g: 26.4
     fat_g: 13.8
     satFat_g: 1.7
-    carbs_g: 84.7
+    carbs_g: 82.1
     fiber_g: 17.6
-    sugar_g: 19.7
+    sugar_g: 19.2
     sodium_mg: 74
-    availableCarb_g: 67.1
+    availableCarb_g: 64.6
   glycemic:
     gi: 36
-    gl: 22
+    gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -150,21 +150,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.1
-    nr: 54.3
-    lim: 3.2
+    nrf: 52.5
+    nr: 55.8
+    lim: 3.3
     penalties:
-      satFat: 1.6
-      freeSugar: 1
+      satFat: 1.7
+      freeSugar: 1.1
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 70
+        pct: 67
       - name: "tahini"
-        pct: 16
+        pct: 17
       - name: "tomato paste"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -186,6 +186,7 @@ nutrition:
     pantothenicAcid: 23
     choline: 23
     calcium: 14
+    selenium: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -221,6 +222,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

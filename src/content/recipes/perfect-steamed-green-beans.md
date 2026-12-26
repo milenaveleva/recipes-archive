@@ -27,16 +27,16 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 18
-    energyKj: 74
+    energyKcal: 17
+    energyKj: 72
     protein_g: 1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 4
-    fiber_g: 1.5
-    sugar_g: 1.9
+    carbs_g: 3.8
+    fiber_g: 1.4
+    sugar_g: 1.8
     sodium_mg: 3
-    availableCarb_g: 2.4
+    availableCarb_g: 2.3
   glycemic:
     gi: 39
     gl: 1
@@ -57,13 +57,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 160.5
-    nr: 162.1
-    lim: 1.6
+    nrf: 162.5
+    nr: 164.1
+    lim: 1.7
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "slender green beans"

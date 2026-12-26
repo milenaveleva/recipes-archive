@@ -122,16 +122,16 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1956
+    energyKcal: 472
+    energyKj: 1974
     protein_g: 7.8
     fat_g: 25.9
-    satFat_g: 9.1
+    satFat_g: 9.3
     carbs_g: 52.8
     fiber_g: 2
     sugar_g: 19.4
@@ -158,16 +158,16 @@ nutrition:
     score: 3
     band: low
     nrf: 1.6
-    nr: 21.6
+    nr: 21.7
     lim: 20
     penalties:
-      satFat: 9.7
-      freeSugar: 7.1
+      satFat: 9.8
+      freeSugar: 7
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 29
+        pct: 28
       - name: "lactose-free cream cheese"
         pct: 24
       - name: "olive oil"
@@ -179,7 +179,7 @@ nutrition:
     phosphorus: 38
     copper: 23
     niacin: 22
-    vitE: 19
+    vitE: 20
     calcium: 18
     vitB6: 17
     pantothenicAcid: 16
@@ -190,8 +190,8 @@ nutrition:
     riboflavin: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 72
-    ultraProcessedPct: 23.9
+    minimallyProcessedPct: 72.2
+    ultraProcessedPct: 23.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

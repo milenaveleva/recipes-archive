@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 84 g whole-wheat panko breadcrumbs
@@ -137,19 +137,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 732
-    energyKj: 3064
-    protein_g: 35.3
+    energyKcal: 714
+    energyKj: 2986
+    protein_g: 32.7
     fat_g: 32.6
     satFat_g: 12.1
-    carbs_g: 79.2
+    carbs_g: 76.4
     fiber_g: 8.1
-    sugar_g: 7
+    sugar_g: 6.9
     sodium_mg: 606
-    availableCarb_g: 71
+    availableCarb_g: 68.3
   glycemic:
     gi: 56
-    gl: 39
+    gl: 38
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -168,28 +168,28 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.3
+    nrf: 20.1
     nr: 32.2
-    lim: 11.8
+    lim: 12.2
     penalties:
-      satFat: 8.2
+      satFat: 8.5
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat elbow pasta"
-        pct: 38
+        pct: 39
+      - name: "white cheddar cheese"
+        pct: 13
       - name: "Gruyère"
         pct: 13
-      - name: "white cheddar cheese"
-        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 179
     manganese: 122
     copper: 103
-    niacin: 71
+    niacin: 69
     zinc: 54
     phosphorus: 46
     calcium: 41
@@ -204,8 +204,8 @@ nutrition:
     iron: 15
     folate: 12
   processing:
-    minimallyProcessedPct: 60
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 59.2
+    ultraProcessedPct: 16.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -237,6 +237,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

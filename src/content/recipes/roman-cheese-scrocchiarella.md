@@ -94,9 +94,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 665
-    energyKj: 2784
-    protein_g: 32.4
+    energyKcal: 639
+    energyKj: 2673
+    protein_g: 31.6
     fat_g: 27.3
     satFat_g: 12.9
     carbs_g: 72.4
@@ -124,26 +124,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.8
-    nr: 37.1
-    lim: 14.2
+    nrf: 23.5
+    nr: 38.4
+    lim: 14.8
     penalties:
-      satFat: 9.7
+      satFat: 10.1
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 56
+        pct: 55
       - name: "mozzarella"
-        pct: 19
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 156
-    niacin: 70
+    niacin: 69
     selenium: 53
     thiamin: 51
     copper: 51
@@ -160,7 +160,7 @@ nutrition:
     pantothenicAcid: 17
     vitE: 16
   processing:
-    minimallyProcessedPct: 65.6
+    minimallyProcessedPct: 65
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -174,16 +174,16 @@ nutrition:
     ratios:
       oligos: 4.736
       fructose: 0
-      polyols: 0.005
-      lactose: 0.192
+      polyols: 0
+      lactose: 0.267
     perServing:
       fructan_g: 1.069
       gos_g: 0.352
       excessFructose_g: 0
-      lactose_g: 0.192
-      sorbitol_g: 0.001
+      lactose_g: 0.267
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.614
+      total_g: 1.688
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

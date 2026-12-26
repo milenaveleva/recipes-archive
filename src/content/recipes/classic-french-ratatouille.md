@@ -107,26 +107,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 292
-    energyKj: 1222
-    protein_g: 3.8
+    energyKcal: 288
+    energyKj: 1204
+    protein_g: 3.5
     fat_g: 23.4
     satFat_g: 3.4
-    carbs_g: 19.9
-    fiber_g: 6.1
-    sugar_g: 12
+    carbs_g: 19
+    fiber_g: 5.9
+    sugar_g: 11.3
     sodium_mg: 14
-    availableCarb_g: 13.4
+    availableCarb_g: 12.6
   glycemic:
     gi: 31
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 25
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -138,8 +138,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 86.2
-    nr: 92.2
+    nrf: 84.1
+    nr: 90.2
     lim: 6
     penalties:
       satFat: 5.8
@@ -148,7 +148,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 70
+        pct: 71
       - name: "tomatoes"
         pct: 7
       - name: "aubergine"
@@ -157,7 +157,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 135
-    vitE: 50
+    vitE: 41
     vitB6: 30
     manganese: 26
     vitK: 25
@@ -180,21 +180,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.456
+    load: 6.453
     estimatedShare: 0
     ratios:
-      oligos: 6.456
+      oligos: 6.453
       fructose: 3.424
-      polyols: 0.554
+      polyols: 0.141
       lactose: 0
     perServing:
-      fructan_g: 1.233
+      fructan_g: 1.232
       gos_g: 0.059
       excessFructose_g: 0.514
       lactose_g: 0
-      sorbitol_g: 0.111
+      sorbitol_g: 0.028
       mannitol_g: 0
-      total_g: 1.915
+      total_g: 1.832
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -123,16 +123,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1003
-    energyKj: 4197
-    protein_g: 54.2
-    fat_g: 59.5
+    energyKcal: 995
+    energyKj: 4164
+    protein_g: 52.5
+    fat_g: 59.4
     satFat_g: 12.5
-    carbs_g: 67.1
-    fiber_g: 8.9
-    sugar_g: 5.7
-    sodium_mg: 1046
-    availableCarb_g: 58.2
+    carbs_g: 66.9
+    fiber_g: 8.8
+    sugar_g: 5.4
+    sodium_mg: 1048
+    availableCarb_g: 58.1
   glycemic:
     gi: 46
     gl: 26
@@ -141,8 +141,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: A
-    points: 0
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -154,19 +154,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
-    nr: 44.6
-    lim: 10.9
+    nrf: 34.1
+    nr: 45.2
+    lim: 11
     penalties:
       satFat: 6.3
       freeSugar: 0.2
-      sodium: 4.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 31
+        pct: 30
       - name: "whole-wheat orzo"
-        pct: 28
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,29 +174,29 @@ nutrition:
   micronutrients:
     vitK: 218
     selenium: 189
-    niacin: 171
+    niacin: 180
     vitB12: 163
     manganese: 137
-    vitE: 96
-    vitB6: 75
-    copper: 70
+    vitE: 88
+    vitB6: 76
+    copper: 75
+    phosphorus: 69
     vitD: 66
-    phosphorus: 66
     pantothenicAcid: 58
+    thiamin: 53
+    magnesium: 51
     vitA: 50
-    thiamin: 49
-    riboflavin: 47
-    magnesium: 47
+    riboflavin: 49
     folate: 42
     zinc: 39
+    iron: 34
     vitC: 32
-    iron: 30
+    potassium: 30
     calcium: 29
-    potassium: 25
     choline: 24
   processing:
-    minimallyProcessedPct: 79.4
-    ultraProcessedPct: 12.3
+    minimallyProcessedPct: 79.2
+    ultraProcessedPct: 12.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -213,15 +213,15 @@ nutrition:
       oligos: 6.912
       fructose: 0.611
       polyols: 0
-      lactose: 0.03
+      lactose: 0.18
     perServing:
       fructan_g: 1.155
       gos_g: 0.48
       excessFructose_g: 0.092
-      lactose_g: 0.03
+      lactose_g: 0.18
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.757
+      total_g: 1.907
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

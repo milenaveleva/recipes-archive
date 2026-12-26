@@ -58,7 +58,7 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 10.5
+    grams: 10.1
     milliliters: 11.0901
     fdcId: 92008112
     matchConfidence: high
@@ -124,57 +124,57 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 728
-    energyKj: 3046
-    protein_g: 52
-    fat_g: 35.3
+    energyKcal: 667
+    energyKj: 2792
+    protein_g: 42.5
+    fat_g: 35
     satFat_g: 7.5
-    carbs_g: 53
-    fiber_g: 7.5
-    sugar_g: 8.3
+    carbs_g: 49.2
+    fiber_g: 7.2
+    sugar_g: 7.5
     sodium_mg: 388
-    availableCarb_g: 45.5
+    availableCarb_g: 42
   glycemic:
-    gi: 64
-    gl: 27
+    gi: 63
+    gl: 24
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
-    nr: 52.9
-    lim: 7.5
+    nrf: 45.9
+    nr: 54.1
+    lim: 8.1
     penalties:
-      satFat: 5.2
+      satFat: 5.6
       freeSugar: 0
-      sodium: 2.3
-    coverage: 1
+      sodium: 2.5
+    coverage: 0.99
     energySources:
       - name: "potatoes"
-        pct: 24
-      - name: "cod fillet"
-        pct: 21
+        pct: 23
       - name: "plant-based cooking cream"
-        pct: 21
+        pct: 23
+      - name: "cod fillet"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 70
-    vitE: 62
+    niacin: 60
+    vitE: 58
     vitB6: 50
     copper: 47
     vitC: 45
@@ -192,8 +192,8 @@ nutrition:
     pantothenicAcid: 15
     vitA: 14
   processing:
-    minimallyProcessedPct: 66.8
-    ultraProcessedPct: 33.2
+    minimallyProcessedPct: 63.9
+    ultraProcessedPct: 36.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -223,15 +223,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

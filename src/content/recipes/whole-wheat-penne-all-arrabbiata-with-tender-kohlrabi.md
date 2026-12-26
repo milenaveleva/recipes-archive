@@ -96,19 +96,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2017
+    energyKcal: 478
+    energyKj: 1999
     protein_g: 19.2
     fat_g: 16.3
     satFat_g: 4
-    carbs_g: 71.9
+    carbs_g: 69.3
     fiber_g: 11.1
-    sugar_g: 8.7
+    sugar_g: 8.6
     sodium_mg: 417
-    availableCarb_g: 60.7
+    availableCarb_g: 58.1
   glycemic:
     gi: 47
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -127,11 +127,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.6
-    nr: 52.5
-    lim: 7.9
+    nrf: 44.2
+    nr: 52.2
+    lim: 8
     penalties:
-      satFat: 4.1
+      satFat: 4.2
       freeSugar: 0
       sodium: 3.8
     coverage: 1
@@ -149,14 +149,14 @@ nutrition:
     manganese: 120
     vitK: 97
     copper: 72
-    niacin: 59
+    niacin: 58
     vitC: 51
     phosphorus: 32
     magnesium: 31
     vitB6: 29
     zinc: 29
-    vitE: 28
     thiamin: 28
+    vitE: 24
     iron: 24
     pantothenicAcid: 22
     riboflavin: 19
@@ -164,7 +164,7 @@ nutrition:
     folate: 17
     potassium: 15
   processing:
-    minimallyProcessedPct: 82.6
+    minimallyProcessedPct: 82
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -179,20 +179,19 @@ nutrition:
       oligos: 3.334
       fructose: 2.501
       polyols: 0.478
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 0.678
       gos_g: 0.045
       excessFructose_g: 0.375
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0.096
       mannitol_g: 0
-      total_g: 1.212
+      total_g: 1.306
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

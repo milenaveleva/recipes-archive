@@ -28,7 +28,7 @@ ingredients:
     item: strawberries
     note: fresh or frozen
     grams: 300
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 120 ml orange juice
@@ -43,14 +43,14 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 60
-    energyKj: 253
+    energyKcal: 62
+    energyKj: 259
     protein_g: 0.9
     fat_g: 0.3
-    satFat_g: 0.1
+    satFat_g: 0
     carbs_g: 15
     fiber_g: 2.1
-    sugar_g: 9
+    sugar_g: 9.3
     sodium_mg: 1
     availableCarb_g: 12.9
   glycemic:
@@ -71,27 +71,27 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 8
+    score: 9
     band: high
-    nrf: 108.8
-    nr: 119.2
-    lim: 10.4
+    nrf: 122.2
+    nr: 132.2
+    lim: 10
     penalties:
-      satFat: 0.5
-      freeSugar: 9.8
-      sodium: 0.1
+      satFat: 0.4
+      freeSugar: 9.6
+      sodium: 0
     coverage: 1
     energySources:
       - name: "ripe bananas"
-        pct: 58
+        pct: 59
       - name: "strawberries"
-        pct: 26
+        pct: 25
       - name: "orange juice"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 48
+    vitC: 58
     manganese: 13
     vitB6: 11
   processing:
@@ -101,24 +101,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.059
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.921
     estimatedShare: 0
     ratios:
       oligos: 0.723
-      fructose: 2.059
-      polyols: 0
+      fructose: 0.892
+      polyols: 0.028
       lactose: 0
     perServing:
       fructan_g: 0.145
       gos_g: 0
-      excessFructose_g: 0.309
+      excessFructose_g: 0.134
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 0.453
+      total_g: 0.284
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -126,6 +126,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

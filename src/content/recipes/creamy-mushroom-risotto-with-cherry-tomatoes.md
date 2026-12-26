@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: mixed fresh mushrooms
     grams: 300
-    fdcId: 84005946
+    fdcId: 169251
     matchConfidence: medium
     cooking: fried
   - raw: 100 g cherry tomatoes
@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -78,77 +78,76 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2372
-    protein_g: 19.2
-    fat_g: 23.1
-    satFat_g: 6.3
-    carbs_g: 71.5
-    fiber_g: 5.7
-    sugar_g: 4.8
-    sodium_mg: 902
-    availableCarb_g: 63.8
+    energyKcal: 552
+    energyKj: 2308
+    protein_g: 19.5
+    fat_g: 22.2
+    satFat_g: 6.1
+    carbs_g: 71.7
+    fiber_g: 4.8
+    sugar_g: 6.7
+    sodium_mg: 898
+    availableCarb_g: 64.7
   glycemic:
-    gi: 64
+    gi: 63
     gl: 42
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 23.7
-    nr: 36.3
-    lim: 12.6
+    nrf: 24.8
+    nr: 37.6
+    lim: 12.8
     penalties:
       satFat: 5.6
       freeSugar: 0.2
-      sodium: 6.9
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "brown risotto rice"
         pct: 51
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "parmesan shavings"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 138
-    copper: 84
-    niacin: 74
-    pantothenicAcid: 62
-    selenium: 58
-    phosphorus: 44
-    magnesium: 36
-    thiamin: 34
-    vitB6: 28
-    vitE: 27
+    manganese: 137
+    copper: 83
+    niacin: 75
+    pantothenicAcid: 70
+    riboflavin: 56
+    phosphorus: 42
+    thiamin: 37
+    selenium: 36
+    vitB6: 35
+    magnesium: 35
+    zinc: 29
     calcium: 26
-    zinc: 26
-    potassium: 21
-    vitD: 18
-    vitC: 15
-    iron: 14
-    folate: 13
-    vitB12: 13
-    riboflavin: 12
-    vitA: 10
+    vitE: 24
+    potassium: 20
+    vitC: 19
+    vitB12: 15
+    vitA: 13
+    iron: 13
+    folate: 10
   processing:
-    minimallyProcessedPct: 81
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 80.8
+    ultraProcessedPct: 1.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -158,21 +157,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.75
-    estimatedShare: 0.058
+    load: 9.892
+    estimatedShare: 0
     ratios:
-      oligos: 1.766
+      oligos: 1.769
       fructose: 1
-      polyols: 9.75
+      polyols: 9.892
       lactose: 0.028
     perServing:
       fructan_g: 0.305
       gos_g: 0.065
       excessFructose_g: 0.15
       lactose_g: 0.028
-      sorbitol_g: 0.121
-      mannitol_g: 1.95
-      total_g: 2.618
+      sorbitol_g: 0.126
+      mannitol_g: 1.979
+      total_g: 2.653
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -181,7 +180,12 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

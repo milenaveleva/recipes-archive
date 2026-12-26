@@ -61,7 +61,7 @@ ingredients:
     quantity: 4.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 64
+    grams: 60.8
     milliliters: 66.5406
     fdcId: 92008112
     matchConfidence: high
@@ -114,10 +114,10 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1299
+    energyKcal: 303
+    energyKj: 1267
     protein_g: 9.4
-    fat_g: 15.8
+    fat_g: 15.5
     satFat_g: 2.2
     carbs_g: 34
     fiber_g: 5.4
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.7
-    nr: 29.6
-    lim: 8.9
+    nrf: 21.2
+    nr: 30.2
+    lim: 9
     penalties:
       satFat: 3.6
-      freeSugar: 5
+      freeSugar: 5.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 35
       - name: "pistachio paste"
         pct: 29
       - name: "extra virgin olive oil"
@@ -166,12 +166,12 @@ nutrition:
     copper: 39
     thiamin: 25
     niacin: 22
-    vitB6: 21
     selenium: 21
+    vitB6: 20
     phosphorus: 16
     magnesium: 15
-    vitE: 14
     zinc: 14
+    vitE: 13
     folate: 12
     iron: 11
     riboflavin: 10
@@ -197,7 +197,7 @@ nutrition:
       gos_g: 0.762
       excessFructose_g: 0.572
       lactose_g: 0
-      sorbitol_g: 0.004
+      sorbitol_g: 0.003
       mannitol_g: 0.01
       total_g: 1.761
     method: FODMAP v2 (Varney 2017 cut-offs)

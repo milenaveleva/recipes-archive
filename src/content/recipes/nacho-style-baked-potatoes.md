@@ -143,8 +143,8 @@ nutrition:
     protein_g: 17.2
     fat_g: 26.5
     satFat_g: 4.6
-    carbs_g: 115.7
-    fiber_g: 17.7
+    carbs_g: 117.1
+    fiber_g: 19.1
     sugar_g: 12.4
     sodium_mg: 46
     availableCarb_g: 98
@@ -169,8 +169,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.7
-    nr: 58.3
+    nrf: 55.3
+    nr: 58.9
     lim: 3.6
     penalties:
       satFat: 3.1
@@ -179,11 +179,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 54
+        pct: 53
       - name: "avocado"
-        pct: 16
+        pct: 17
       - name: "raw cashews"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -236,6 +236,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

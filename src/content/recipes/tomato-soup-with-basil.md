@@ -100,9 +100,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1230
-    protein_g: 5.4
+    energyKcal: 289
+    energyKj: 1209
+    protein_g: 5.3
     fat_g: 16.3
     satFat_g: 4
     carbs_g: 35.5
@@ -131,36 +131,36 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.5
-    nr: 65
-    lim: 10.5
+    nrf: 53.7
+    nr: 64.3
+    lim: 10.7
     penalties:
-      satFat: 6.7
+      satFat: 6.9
       freeSugar: 0.8
       sodium: 3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 42
       - name: "beefsteak tomatoes"
-        pct: 28
+        pct: 27
       - name: "vegan parmesan"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 57
     vitK: 28
     vitA: 22
-    vitE: 21
+    vitE: 16
     potassium: 16
     magnesium: 13
     manganese: 11
     vitB6: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 78.1
-    ultraProcessedPct: 12.1
+    minimallyProcessedPct: 77.7
+    ultraProcessedPct: 12.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

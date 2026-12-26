@@ -91,16 +91,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 171
-    energyKj: 717
+    energyKcal: 168
+    energyKj: 704
     protein_g: 3.8
     fat_g: 9.3
     satFat_g: 3.3
-    carbs_g: 19
+    carbs_g: 18.5
     fiber_g: 2.5
-    sugar_g: 7.4
+    sugar_g: 7.2
     sodium_mg: 55
-    availableCarb_g: 16.5
+    availableCarb_g: 16
   glycemic:
     gi: 49
     gl: 8
@@ -121,19 +121,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.5
-    nr: 39.6
-    lim: 18.1
+    nrf: 21.8
+    nr: 40.2
+    lim: 18.4
     penalties:
-      satFat: 9.6
-      freeSugar: 7.1
+      satFat: 9.7
+      freeSugar: 7.3
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "dark chocolate"
         pct: 29
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "fine whole spelt flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -145,8 +145,8 @@ nutrition:
     iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 70.9
-    ultraProcessedPct: 29.1
+    minimallyProcessedPct: 71.4
+    ultraProcessedPct: 28.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

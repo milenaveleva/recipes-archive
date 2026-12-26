@@ -129,8 +129,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 994
+    energyKcal: 240
+    energyKj: 1002
     protein_g: 4.8
     fat_g: 10.8
     satFat_g: 1.6
@@ -153,27 +153,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 11.6
-    nr: 28.1
-    lim: 16.5
+    nrf: 11.5
+    nr: 27.9
+    lim: 16.4
     penalties:
       satFat: 3.4
-      freeSugar: 13
+      freeSugar: 12.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 24
-      - name: "whole-wheat flour"
-        pct: 23
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 23
+      - name: "whole-wheat flour"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -183,8 +183,8 @@ nutrition:
     niacin: 12
     selenium: 11
   processing:
-    minimallyProcessedPct: 95
-    ultraProcessedPct: 5
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 4.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -220,6 +220,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

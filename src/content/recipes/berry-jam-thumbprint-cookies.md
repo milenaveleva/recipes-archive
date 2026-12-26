@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: quick-cooking oats
     grams: 22
-    fdcId: 82032140
+    fdcId: 84006143
     matchConfidence: medium
     cooking: baked
     starchForm: biscuit
@@ -92,9 +92,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 339
-    protein_g: 1.3
+    energyKcal: 82
+    energyKj: 344
+    protein_g: 1.4
     fat_g: 0.8
     satFat_g: 0.1
     carbs_g: 17.8
@@ -122,19 +122,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.1
-    nr: 45.7
-    lim: 22.7
+    nrf: 22.9
+    nr: 45.1
+    lim: 22.3
     penalties:
       satFat: 0.9
-      freeSugar: 21.2
+      freeSugar: 20.9
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "oat flour"
-        pct: 37
+        pct: 36
       - name: "raw honey"
-        pct: 26
+        pct: 28
       - name: "fruit-only berry jam"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -143,8 +143,8 @@ nutrition:
     vitC: 24
     manganese: 16
   processing:
-    minimallyProcessedPct: 85.3
-    ultraProcessedPct: 14.7
+    minimallyProcessedPct: 85.1
+    ultraProcessedPct: 14.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -157,18 +157,18 @@ nutrition:
     load: 3.636
     estimatedShare: 0
     ratios:
-      oligos: 0.207
+      oligos: 0.211
       fructose: 3.635
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.033
+      fructan_g: 0.034
       gos_g: 0.029
       excessFructose_g: 0.545
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.607
+      total_g: 0.608
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -179,8 +179,12 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

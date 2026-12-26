@@ -137,16 +137,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 687
-    energyKj: 2874
+    energyKcal: 699
+    energyKj: 2925
     protein_g: 12.4
     fat_g: 26.9
     satFat_g: 4.3
-    carbs_g: 110.2
-    fiber_g: 17
-    sugar_g: 28.8
+    carbs_g: 111.1
+    fiber_g: 18.3
+    sugar_g: 28.7
     sodium_mg: 218
-    availableCarb_g: 93.1
+    availableCarb_g: 92.8
   glycemic:
     gi: 77
     gl: 65
@@ -167,9 +167,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.6
-    nr: 85.9
-    lim: 5.3
+    nrf: 79.8
+    nr: 85.1
+    lim: 5.2
     penalties:
       satFat: 3.1
       freeSugar: 0.8
@@ -177,7 +177,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 17
       - name: "avocado"
@@ -214,21 +214,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.929
+    load: 4.855
     estimatedShare: 0.024
     ratios:
       oligos: 4.031
       fructose: 4.699
-      polyols: 0.23
+      polyols: 0.155
       lactose: 0
     perServing:
       fructan_g: 0.735
       gos_g: 0.199
       excessFructose_g: 0.705
       lactose_g: 0
-      sorbitol_g: 0.046
-      mannitol_g: 0.02
-      total_g: 1.704
+      sorbitol_g: 0.031
+      mannitol_g: 0
+      total_g: 1.669
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -236,7 +236,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

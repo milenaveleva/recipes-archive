@@ -69,12 +69,12 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1149
+    energyKcal: 276
+    energyKj: 1156
     protein_g: 0.1
     fat_g: 23.4
     satFat_g: 3.3
-    carbs_g: 16.3
+    carbs_g: 16.4
     fiber_g: 0.1
     sugar_g: 16.3
     sodium_mg: 19
@@ -100,20 +100,20 @@ nutrition:
     score: 2
     band: poor
     nrf: -2
-    nr: 13.8
-    lim: 15.8
+    nr: 13.7
+    lim: 15.7
     penalties:
       satFat: 6
-      freeSugar: 9.5
+      freeSugar: 9.4
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 77
+        pct: 76
       - name: "honey"
-        pct: 18
+        pct: 19
       - name: "balsamic vinegar"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -121,7 +121,7 @@ nutrition:
     vitB6: 16
     vitK: 11
   processing:
-    minimallyProcessedPct: 99.7
+    minimallyProcessedPct: 99.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -153,7 +153,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

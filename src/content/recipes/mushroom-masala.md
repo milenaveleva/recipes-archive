@@ -173,23 +173,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 764
-    protein_g: 4.4
+    energyKcal: 180
+    energyKj: 751
+    protein_g: 4
     fat_g: 12.4
     satFat_g: 2.9
-    carbs_g: 16.2
+    carbs_g: 15.5
     fiber_g: 4.1
-    sugar_g: 5.9
-    sodium_mg: 159
-    availableCarb_g: 12
+    sugar_g: 6.6
+    sodium_mg: 158
+    availableCarb_g: 10.4
   glycemic:
-    gi: 26
+    gi: 27
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 18
   nutriScore:
     grade: A
     points: -4
@@ -204,21 +204,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.8
-    nr: 77.5
-    lim: 11.7
+    nrf: 65.9
+    nr: 77.7
+    lim: 11.9
     penalties:
-      satFat: 7.9
+      satFat: 8
       freeSugar: 0
       sodium: 3.8
     coverage: 1
     energySources:
       - name: "vegetable oil"
-        pct: 49
+        pct: 51
       - name: "onions"
         pct: 12
       - name: "white mushrooms"
-        pct: 9
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -230,16 +230,16 @@ nutrition:
     vitK: 21
     vitB6: 21
     pantothenicAcid: 19
-    vitE: 15
+    vitE: 14
     potassium: 14
     selenium: 14
     vitA: 11
     thiamin: 11
-    iron: 10
+    iron: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.9
-    ultraProcessedPct: 8.1
+    minimallyProcessedPct: 91.2
+    ultraProcessedPct: 8.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -254,17 +254,17 @@ nutrition:
     estimatedShare: 0.118
     ratios:
       oligos: 14.393
-      fructose: 1.264
-      polyols: 5.854
+      fructose: 1.259
+      polyols: 4.946
       lactose: 0
     perServing:
       fructan_g: 2.749
       gos_g: 0.133
-      excessFructose_g: 0.19
+      excessFructose_g: 0.189
       lactose_g: 0
-      sorbitol_g: 0.083
-      mannitol_g: 1.171
-      total_g: 4.326
+      sorbitol_g: 0.082
+      mannitol_g: 0.989
+      total_g: 4.143
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

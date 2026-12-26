@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 541
+    energyKcal: 132
+    energyKj: 551
     protein_g: 4.2
     fat_g: 9.9
     satFat_g: 1.4
@@ -128,17 +128,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.5
-    nr: 55.9
-    lim: 8.4
+    nrf: 46.6
+    nr: 54.9
+    lim: 8.2
     penalties:
-      satFat: 5.3
+      satFat: 5.2
       freeSugar: 1.5
-      sodium: 1.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 88
+        pct: 90
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -114,26 +114,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2011
-    protein_g: 18.1
-    fat_g: 20.7
+    energyKcal: 470
+    energyKj: 1968
+    protein_g: 17.5
+    fat_g: 20.3
     satFat_g: 6.4
-    carbs_g: 60.2
-    fiber_g: 7.1
+    carbs_g: 59
+    fiber_g: 6.9
     sugar_g: 26.8
     sodium_mg: 164
-    availableCarb_g: 51.3
+    availableCarb_g: 49.3
   glycemic:
     gi: 50
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -145,16 +145,16 @@ nutrition:
     score: 4
     band: low
     nrf: 14.3
-    nr: 27.9
-    lim: 13.6
+    nr: 28.1
+    lim: 13.8
     penalties:
-      satFat: 6.7
-      freeSugar: 5.4
+      satFat: 6.8
+      freeSugar: 5.6
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "fine rolled oats"
-        pct: 30
+        pct: 28
       - name: "quark"
         pct: 20
       - name: "walnuts"
@@ -166,18 +166,18 @@ nutrition:
     copper: 55
     selenium: 27
     phosphorus: 25
-    niacin: 24
+    niacin: 23
     magnesium: 19
-    pantothenicAcid: 17
+    pantothenicAcid: 16
     calcium: 15
     zinc: 15
-    thiamin: 14
     iron: 14
+    thiamin: 13
     riboflavin: 13
     choline: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 94.1
+    minimallyProcessedPct: 94
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -186,21 +186,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.775
+    load: 38.493
     estimatedShare: 0
     ratios:
       oligos: 1.325
       fructose: 28.424
-      polyols: 10.35
+      polyols: 10.069
       lactose: 1.875
     perServing:
       fructan_g: 0.247
       gos_g: 0.15
       excessFructose_g: 4.264
       lactose_g: 1.875
-      sorbitol_g: 2.07
+      sorbitol_g: 2.014
       mannitol_g: 0
-      total_g: 8.606
+      total_g: 8.55
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -208,7 +208,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

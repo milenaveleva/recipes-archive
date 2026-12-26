@@ -118,8 +118,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 463
-    energyKj: 1936
+    energyKcal: 467
+    energyKj: 1955
     protein_g: 25.3
     fat_g: 25.6
     satFat_g: 4.4
@@ -137,7 +137,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -149,40 +149,40 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 47.6
-    lim: 6.2
+    nrf: 41.3
+    nr: 47.4
+    lim: 6.1
     penalties:
       satFat: 4.7
       freeSugar: 0.2
       sodium: 1.2
     coverage: 1
     energySources:
-      - name: "red lentils"
-        pct: 25
       - name: "tahini"
         pct: 25
+      - name: "red lentils"
+        pct: 24
       - name: "chia seeds"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 127
+    copper: 129
     manganese: 106
-    niacin: 52
+    niacin: 53
     phosphorus: 52
-    thiamin: 43
+    thiamin: 44
     magnesium: 40
-    zinc: 39
+    zinc: 40
     riboflavin: 29
-    iron: 27
+    iron: 28
+    selenium: 27
     calcium: 25
     vitB12: 24
     folate: 21
-    selenium: 19
     vitB6: 15
-    potassium: 13
-    pantothenicAcid: 11
+    potassium: 14
+    pantothenicAcid: 12
     vitC: 10
   processing:
     minimallyProcessedPct: 98.4
@@ -200,15 +200,15 @@ nutrition:
       oligos: 5.734
       fructose: 0.214
       polyols: 0
-      lactose: 1.978
+      lactose: 3.031
     perServing:
       fructan_g: 0.775
       gos_g: 0.852
       excessFructose_g: 0.032
-      lactose_g: 1.978
+      lactose_g: 3.031
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.637
+      total_g: 4.69
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

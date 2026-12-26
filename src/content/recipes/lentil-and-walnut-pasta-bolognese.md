@@ -154,19 +154,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2396
-    protein_g: 17.3
+    energyKcal: 557
+    energyKj: 2329
+    protein_g: 17.1
     fat_g: 16.6
     satFat_g: 1.3
-    carbs_g: 92.9
+    carbs_g: 89.2
     fiber_g: 8.7
-    sugar_g: 7.1
+    sugar_g: 7.2
     sodium_mg: 443
-    availableCarb_g: 84
+    availableCarb_g: 80.2
   glycemic:
     gi: 43
-    gl: 35
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -185,13 +185,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.9
-    nr: 33.6
-    lim: 4.7
+    nrf: 29.8
+    nr: 34.6
+    lim: 4.8
     penalties:
-      satFat: 1.1
+      satFat: 1.2
       freeSugar: 0.2
-      sodium: 3.4
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "brown rice penne"
@@ -203,26 +203,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 69
+    copper: 70
     manganese: 54
-    magnesium: 33
+    magnesium: 34
     niacin: 31
+    thiamin: 22
     iron: 22
-    thiamin: 21
+    folate: 21
     vitA: 20
-    folate: 20
     vitK: 19
     vitB6: 19
+    pantothenicAcid: 18
     riboflavin: 17
     vitC: 16
-    pantothenicAcid: 16
+    phosphorus: 16
     potassium: 16
     zinc: 16
-    phosphorus: 15
     vitE: 13
   processing:
     minimallyProcessedPct: 97.1
-    ultraProcessedPct: 1
+    ultraProcessedPct: 1.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -232,21 +232,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.964
+    load: 11.966
     estimatedShare: 0.275
     ratios:
-      oligos: 11.964
+      oligos: 11.966
       fructose: 0.551
-      polyols: 2.63
+      polyols: 3.114
       lactose: 0
     perServing:
       fructan_g: 2.152
       gos_g: 0.437
       excessFructose_g: 0.083
       lactose_g: 0
-      sorbitol_g: 0.02
-      mannitol_g: 0.526
-      total_g: 3.217
+      sorbitol_g: 0.039
+      mannitol_g: 0.623
+      total_g: 3.333
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -254,7 +254,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

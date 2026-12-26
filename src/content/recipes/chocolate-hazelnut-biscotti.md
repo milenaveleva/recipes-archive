@@ -95,14 +95,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 310
+    energyKcal: 75
+    energyKj: 312
     protein_g: 1.6
     fat_g: 3.3
     satFat_g: 1
     carbs_g: 10.2
     fiber_g: 1.1
-    sugar_g: 4.7
+    sugar_g: 4.6
     sodium_mg: 31
     availableCarb_g: 9.1
   glycemic:
@@ -125,20 +125,20 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.6
-    nr: 30.2
-    lim: 20.7
+    nrf: 9.5
+    nr: 30
+    lim: 20.5
     penalties:
       satFat: 6.7
-      freeSugar: 12.2
+      freeSugar: 12.1
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 25
-      - name: "sugar"
-        pct: 21
       - name: "hazelnuts"
+        pct: 22
+      - name: "sugar"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -146,8 +146,8 @@ nutrition:
     manganese: 20
     copper: 17
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 18.6
+    minimallyProcessedPct: 82.2
+    ultraProcessedPct: 17.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -176,7 +176,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

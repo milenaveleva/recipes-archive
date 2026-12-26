@@ -34,7 +34,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 500
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: raw
   - raw: 60 g almonds
@@ -95,18 +95,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2397
-    protein_g: 20.3
-    fat_g: 26.6
+    energyKcal: 579
+    energyKj: 2422
+    protein_g: 20.5
+    fat_g: 26.7
     satFat_g: 4.7
-    carbs_g: 69.9
-    fiber_g: 11.7
-    sugar_g: 7.3
-    sodium_mg: 157
-    availableCarb_g: 58.2
+    carbs_g: 69.8
+    fiber_g: 11.3
+    sugar_g: 8.6
+    sodium_mg: 155
+    availableCarb_g: 58.5
   glycemic:
-    gi: 48
+    gi: 47
     gl: 27
     giBand: low
     glBand: high
@@ -119,16 +119,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 41.7
-    nr: 47
-    lim: 5.3
+    nrf: 44.8
+    nr: 50
+    lim: 5.2
     penalties:
       satFat: 4.1
       freeSugar: 0
@@ -136,7 +136,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (busiate or fusilli)"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 21
       - name: "almonds"
@@ -147,23 +147,24 @@ nutrition:
     manganese: 132
     selenium: 120
     copper: 69
-    niacin: 56
-    vitE: 51
-    vitC: 38
+    vitE: 57
+    niacin: 57
+    vitC: 46
     magnesium: 37
     vitK: 34
     phosphorus: 34
     zinc: 32
     riboflavin: 28
     thiamin: 26
-    iron: 22
     pantothenicAcid: 21
     folate: 20
+    iron: 20
     vitB6: 19
     calcium: 19
+    vitA: 16
     potassium: 13
   processing:
-    minimallyProcessedPct: 91.4
+    minimallyProcessedPct: 91.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -175,23 +176,22 @@ nutrition:
     load: 2.847
     estimatedShare: 0
     ratios:
-      oligos: 2.757
+      oligos: 2.764
       fructose: 2.847
       polyols: 0
       lactose: 0.014
     perServing:
-      fructan_g: 0.591
+      fructan_g: 0.592
       gos_g: 0.052
       excessFructose_g: 0.427
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.084
+      total_g: 1.085
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -199,6 +199,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

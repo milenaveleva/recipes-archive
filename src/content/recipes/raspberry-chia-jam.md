@@ -47,9 +47,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: lemon zest
-    grams: 4.4
+    grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp water
@@ -65,23 +65,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 30
-    energyKj: 125
+    energyKcal: 25
+    energyKj: 106
     protein_g: 0.9
     fat_g: 1.1
     satFat_g: 0.1
-    carbs_g: 5.1
-    fiber_g: 3.1
-    sugar_g: 1.6
+    carbs_g: 4.3
+    fiber_g: 2.6
+    sugar_g: 1.2
     sodium_mg: 0
-    availableCarb_g: 2
+    availableCarb_g: 1.6
   glycemic:
     gi: 47
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 4
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -10
@@ -89,25 +89,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
+    score: 9
     band: high
-    nrf: 108.3
-    nr: 110.5
-    lim: 2.2
+    nrf: 118.5
+    nr: 121.1
+    lim: 2.6
     penalties:
-      satFat: 1.5
-      freeSugar: 0.7
+      satFat: 1.8
+      freeSugar: 0.8
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "frozen raspberries"
-        pct: 54
       - name: "chia seeds"
-        pct: 41
+        pct: 48
+      - name: "frozen raspberries"
+        pct: 47
+      - name: "lemon juice"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -122,21 +124,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.056
+    load: 1.051
     estimatedShare: 0
     ratios:
-      oligos: 0.155
-      fructose: 1.056
+      oligos: 0.153
+      fructose: 1.051
       polyols: 0.156
       lactose: 0
     perServing:
-      fructan_g: 0.022
+      fructan_g: 0.021
       gos_g: 0.024
       excessFructose_g: 0.158
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.031
-      total_g: 0.235
+      total_g: 0.234
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

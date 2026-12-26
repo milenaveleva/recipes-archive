@@ -167,8 +167,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1263
+    energyKcal: 308
+    energyKj: 1289
     protein_g: 3.5
     fat_g: 16.2
     satFat_g: 4
@@ -186,7 +186,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: D
-    points: 16
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -198,13 +198,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.2
-    nr: 24.5
-    lim: 18.2
+    nrf: 6.1
+    nr: 24
+    lim: 17.8
     penalties:
-      satFat: 6.6
-      freeSugar: 10
-      sodium: 1.6
+      satFat: 6.5
+      freeSugar: 9.8
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -212,7 +212,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 19
       - name: "pecans"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -232,21 +232,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.733
-    estimatedShare: 0.002
+    load: 1.779
+    estimatedShare: 0.028
     ratios:
-      oligos: 0.72
+      oligos: 0.721
       fructose: 1.73
-      polyols: 0.064
+      polyols: 0.333
       lactose: 0
     perServing:
-      fructan_g: 0.144
+      fructan_g: 0.145
       gos_g: 0.031
       excessFructose_g: 0.259
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.013
-      total_g: 0.449
+      sorbitol_g: 0.01
+      mannitol_g: 0.067
+      total_g: 0.512
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -257,6 +257,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

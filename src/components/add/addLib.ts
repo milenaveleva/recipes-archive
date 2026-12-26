@@ -6,7 +6,7 @@
  * validates against the content schema on rebuild.
  */
 import { parseIngredientLine, estimateMetric } from '../../core/parse';
-import { canonicalUnit, classifyUnit, volumeToMilliliters } from '../../core/units';
+import { AU_TABLESPOON, AU_TABLESPOON_ML, TABLESPOON_ML, canonicalUnit, classifyUnit, volumeToMilliliters } from '../../core/units';
 import { searchFoods, type FoodRecord, type FoodMatch, type MatchConfidence } from '../../core/match';
 import { computeMacros, type MacroComputation } from '../../core/nutrition';
 import { computeScores, type ScoredIngredient, type ScoreResult, type ScoreOptions } from '../../core/score';
@@ -163,14 +163,16 @@ export function buildRow(raw: string): IngredientRow {
   const top0 = found[0];
   const asGood = (m: FoodMatch) => m.score >= top0.score && (m.rank ?? 0) >= (top0.rank ?? 0) - 0.06;
   const tableLed = (f: FoodRecord) => f.source != null && f.source in NATIONAL_TABLE_CREDITS;
+  // The weighable stand-in is never another form of the food than the best match ("Chili oil,
+  // red" for a red chilli a national table names without a portion).
   const altOf = (list: FoodMatch[]) =>
-    list.find((m) => m.food !== top0.food && weighable(m) && m.confidence !== 'low' && (tableLed(top0.food) || asGood(m)));
+    list.find((m) => m.food !== top0.food && weighable(m) && m.confidence !== 'low' && (!m.otherForm || !!top0.otherForm) && (tableLed(top0.food) || asGood(m)));
   // A note that narrowed the list to an unweighable record ("flour (all-purpose)", "lemon juice,
   // freshly squeezed") takes the first confident, weighable match that still names every word of
   // the note (the same food, recorded with a density), else looks among the item's own matches.
   const noteWords = (parsed.note ?? '').toLowerCase().split(/[^a-z]+/).filter((w) => w.length > 2);
   const noteAlt = () =>
-    found.find((m) => m.food !== top0.food && weighable(m) && m.confidence !== 'low' && noteWords.every((w) => m.food.description.toLowerCase().includes(w)));
+    found.find((m) => m.food !== top0.food && weighable(m) && m.confidence !== 'low' && (!m.otherForm || !!top0.otherForm) && noteWords.every((w) => m.food.description.toLowerCase().includes(w)));
   const alt = top0 && parsed.quantity != null && est.grams == null && !weighable(top0)
     ? altOf(found) ?? (parsed.note ? noteAlt() ?? altOf(searchFoods(parsed.item, FOODS, 6, CURATED_IDS)) : undefined)
     : undefined;
@@ -272,9 +274,12 @@ export function initialGrams(
 
   const want = canonicalUnit(parsed.unitId ?? parsed.unit);
   if (want && food?.portions?.length) {
+    // An Australian tablespoon weighs as the food's own tablespoon portion scaled to 20 ml.
+    const portionUnit = want === AU_TABLESPOON ? 'tablespoon' : want;
+    const scale = want === AU_TABLESPOON ? AU_TABLESPOON_ML / TABLESPOON_ML : 1;
     for (const p of food.portions) {
       const lp = parsePortion(p);
-      if (lp && canonicalUnit(lp.unit) === want) return round1((p.grams / lp.amount) * qty);
+      if (lp && canonicalUnit(lp.unit) === portionUnit) return round1((p.grams / lp.amount) * qty * scale);
     }
   }
   // Volume unit with no exact-unit portion: weigh via the food's burnt-in
@@ -344,7 +349,7 @@ export function rowsToResolved(rows: IngredientRow[]): ResolvedIngredient[] {
     .filter((r) => !r.parsed.isGroupHeader)
     .map((r) => {
       const food = r.selectedFdcId != null ? FOOD_BY_ID.get(r.selectedFdcId) : undefined;
-      const cooked = cookIngredient(eatenGrams(r), food?.n ?? null, food, r.cooking, r.excludeFromNutrition, r.prep, rowRaw(r));
+      const cooked = cookIngredient(eatenGrams(r), food?.n ?? null, food, r.cooking, r.excludeFromNutrition, r.prep, rowRaw(r), { liquid: r.liquid, starchForm: r.starchForm });
       return {
         grams: cooked.grams,
         excludeFromNutrition: r.excludeFromNutrition,
@@ -475,7 +480,7 @@ export function rowsToScored(rows: IngredientRow[]): ScoredIngredient[] {
       const food = r.selectedFdcId != null ? FOOD_BY_ID.get(r.selectedFdcId) : undefined;
       const s = scoringFor(r.selectedFdcId);
       // Same cooked view as the rescorer (recipeScore.toScored), so the authored block reproduces.
-      const cooked = cookIngredient(eatenGrams(r), nutrientsFor(food), food, r.cooking, r.excludeFromNutrition, r.prep, rowRaw(r));
+      const cooked = cookIngredient(eatenGrams(r), nutrientsFor(food), food, r.cooking, r.excludeFromNutrition, r.prep, rowRaw(r), { liquid: r.liquid, starchForm: r.starchForm });
       return {
         grams: cooked.grams,
         rawGrams: eatenGrams(r),

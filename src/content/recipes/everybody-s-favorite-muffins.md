@@ -85,8 +85,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 836
+    energyKcal: 201
+    energyKj: 841
     protein_g: 3.5
     fat_g: 6.8
     satFat_g: 1.2
@@ -116,8 +116,8 @@ nutrition:
     score: 3
     band: low
     nrf: 5.1
-    nr: 22.8
-    lim: 17.7
+    nr: 22.7
+    lim: 17.6
     penalties:
       satFat: 2.9
       freeSugar: 11.2
@@ -127,7 +127,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 44
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "sugar"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -139,8 +139,8 @@ nutrition:
     vitE: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 95.8
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 3.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

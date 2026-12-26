@@ -111,8 +111,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 849
+    energyKcal: 202
+    energyKj: 844
     protein_g: 3.4
     fat_g: 15
     satFat_g: 5.6
@@ -142,28 +142,28 @@ nutrition:
     score: 3
     band: low
     nrf: 6.6
-    nr: 24.4
-    lim: 17.8
+    nr: 24.5
+    lim: 17.9
     penalties:
-      satFat: 13.7
-      freeSugar: 3.8
+      satFat: 13.8
+      freeSugar: 3.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "mascarpone"
-        pct: 30
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 28
       - name: "whole-wheat flour"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 20
     vitE: 16
   processing:
-    minimallyProcessedPct: 59.7
-    ultraProcessedPct: 10
+    minimallyProcessedPct: 59.4
+    ultraProcessedPct: 10.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -197,6 +197,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

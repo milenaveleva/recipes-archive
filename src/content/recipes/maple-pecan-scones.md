@@ -83,7 +83,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 ml maple syrup
@@ -115,11 +115,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 981
+    energyKcal: 239
+    energyKj: 998
     protein_g: 3
     fat_g: 12.9
-    satFat_g: 1.7
+    satFat_g: 1.8
     carbs_g: 28.4
     fiber_g: 1.6
     sugar_g: 6.9
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 7.7
-    nr: 18.3
+    nrf: 7.6
+    nr: 18.4
     lim: 10.7
     penalties:
-      satFat: 3.5
-      freeSugar: 5.2
+      satFat: 3.7
+      freeSugar: 5.1
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 38
+        pct: 37
       - name: "olive oil"
         pct: 25
       - name: "pecans"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -168,12 +168,12 @@ nutrition:
     riboflavin: 13
     niacin: 12
     phosphorus: 12
+    vitE: 11
     thiamin: 11
     vitB6: 11
-    vitE: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 97.3
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -203,6 +203,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

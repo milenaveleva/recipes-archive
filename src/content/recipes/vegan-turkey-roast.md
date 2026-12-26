@@ -52,7 +52,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: steamed
   - raw: 2 tsp coconut aminos
@@ -167,16 +167,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1166
-    protein_g: 28.7
+    energyKcal: 269
+    energyKj: 1126
+    protein_g: 27.4
     fat_g: 6
-    satFat_g: 0.8
-    carbs_g: 28.7
+    satFat_g: 0.9
+    carbs_g: 27.9
     fiber_g: 3
-    sugar_g: 9.8
+    sugar_g: 9.7
     sodium_mg: 424
-    availableCarb_g: 25.7
+    availableCarb_g: 24.9
   glycemic:
     gi: 47
     gl: 11
@@ -199,25 +199,25 @@ nutrition:
     score: 5
     band: moderate
     nrf: 25.7
-    nr: 39.2
-    lim: 13.5
+    nr: 39.8
+    lim: 14.1
     penalties:
-      satFat: 1.5
-      freeSugar: 5.4
-      sodium: 6.6
+      satFat: 1.6
+      freeSugar: 5.6
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "vital wheat gluten"
         pct: 42
       - name: "chickpeas"
-        pct: 24
+        pct: 23
       - name: "olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 36
-    niacin: 34
+    niacin: 32
     selenium: 24
     thiamin: 21
     copper: 17
@@ -225,8 +225,8 @@ nutrition:
     folate: 14
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 46.9
-    ultraProcessedPct: 44
+    minimallyProcessedPct: 47.8
+    ultraProcessedPct: 43.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -243,16 +243,16 @@ nutrition:
     ratios:
       oligos: 3.262
       fructose: 2.457
-      polyols: 0.009
+      polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 0.661
-      gos_g: 0.22
+      gos_g: 0.219
       excessFructose_g: 0.369
       lactose_g: 0
-      sorbitol_g: 0.002
+      sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.251
+      total_g: 1.25
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -260,8 +260,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

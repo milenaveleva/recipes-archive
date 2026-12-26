@@ -103,7 +103,7 @@ ingredients:
     item: dried lemon peel
     grams: 0.5
     milliliters: 1.23223
-    fdcId: 169103
+    fdcId: 9000186
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -119,7 +119,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 3
-    energyKj: 13
+    energyKj: 14
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
@@ -140,7 +140,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.99
   inflammation:
     score: -0.1
     band: neutral
@@ -148,26 +148,26 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.8
-    nr: 77.5
-    lim: 23.7
+    nrf: 50.7
+    nr: 73.2
+    lim: 22.5
     penalties:
-      satFat: 6.7
+      satFat: 6.3
       freeSugar: 4
-      sodium: 13
-    coverage: 1
+      sodium: 12.2
+    coverage: 0.94
     energySources:
       - name: "buttermilk powder"
-        pct: 79
+        pct: 78
       - name: "sugar"
-        pct: 8
+        pct: 7
       - name: "dried dill weed"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 20.8
-    ultraProcessedPct: 79.2
+    minimallyProcessedPct: 21.8
+    ultraProcessedPct: 78.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,7 +201,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -130,23 +130,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 480
-    energyKj: 2009
-    protein_g: 29.1
+    energyKcal: 484
+    energyKj: 2026
+    protein_g: 29
     fat_g: 31.9
     satFat_g: 4.5
-    carbs_g: 23.9
+    carbs_g: 23.7
     fiber_g: 6.9
     sugar_g: 9.7
     sodium_mg: 1049
-    availableCarb_g: 17
+    availableCarb_g: 16.8
   glycemic:
     gi: 48
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 20
   nutriScore:
     grade: A
     points: 0
@@ -154,24 +154,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: moderate
-    nrf: 54.2
-    nr: 69.6
-    lim: 15.4
+    nrf: 52.7
+    nr: 67.9
+    lim: 15.2
     penalties:
       satFat: 4.6
       freeSugar: 1.2
-      sodium: 9.5
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "smoked tofu"
-        pct: 47
+        pct: 46
       - name: "sunflower oil"
         pct: 13
       - name: "sesame oil"
@@ -182,6 +182,7 @@ nutrition:
     manganese: 112
     copper: 77
     magnesium: 67
+    vitB6: 61
     niacin: 57
     vitK: 56
     vitC: 49
@@ -190,16 +191,15 @@ nutrition:
     zinc: 38
     pantothenicAcid: 36
     folate: 36
-    vitE: 29
-    vitB6: 28
+    riboflavin: 35
     iron: 28
+    vitE: 24
+    thiamin: 22
     potassium: 22
-    riboflavin: 21
     selenium: 19
     calcium: 16
-    thiamin: 10
   processing:
-    minimallyProcessedPct: 51.6
+    minimallyProcessedPct: 52
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -212,17 +212,17 @@ nutrition:
     estimatedShare: 0.114
     ratios:
       oligos: 10.326
-      fructose: 1.536
-      polyols: 0.804
+      fructose: 1.486
+      polyols: 0.628
       lactose: 0
     perServing:
       fructan_g: 1.865
       gos_g: 0.334
-      excessFructose_g: 0.23
+      excessFructose_g: 0.223
       lactose_g: 0
       sorbitol_g: 0.082
-      mannitol_g: 0.161
-      total_g: 2.671
+      mannitol_g: 0.126
+      total_g: 2.629
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

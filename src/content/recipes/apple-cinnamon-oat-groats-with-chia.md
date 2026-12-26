@@ -115,26 +115,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1630
+    energyKcal: 376
+    energyKj: 1575
     protein_g: 16.3
     fat_g: 13
     satFat_g: 1.6
-    carbs_g: 59.2
-    fiber_g: 11.7
-    sugar_g: 20.8
+    carbs_g: 54.3
+    fiber_g: 11
+    sugar_g: 16.8
     sodium_mg: 44
-    availableCarb_g: 46.6
+    availableCarb_g: 42.6
   glycemic:
     gi: 49
-    gl: 22
+    gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 43.7
-    lim: 2.6
+    nrf: 41.9
+    nr: 44.5
+    lim: 2.7
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "oat groats"
-        pct: 41
-      - name: "apples"
-        pct: 15
+        pct: 42
       - name: "hemp hearts"
-        pct: 14
+        pct: 16
+      - name: "apples"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -169,16 +169,16 @@ nutrition:
     niacin: 29
     phosphorus: 26
     iron: 22
-    thiamin: 21
+    thiamin: 20
     zinc: 17
     potassium: 14
     selenium: 14
-    vitB6: 13
     riboflavin: 12
+    vitB6: 12
     folate: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 89
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -187,21 +187,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.768
-    estimatedShare: 0.011
+    load: 28.525
+    estimatedShare: 0.01
     ratios:
-      oligos: 3.823
+      oligos: 3.824
       fructose: 25.87
-      polyols: 1.898
+      polyols: 2.655
       lactose: 0.007
     perServing:
       fructan_g: 0.416
       gos_g: 0.72
       excessFructose_g: 3.881
       lactose_g: 0.007
-      sorbitol_g: 0.38
+      sorbitol_g: 0.531
       mannitol_g: 0
-      total_g: 5.404
+      total_g: 5.555
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

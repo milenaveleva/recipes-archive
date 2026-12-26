@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 227 g shiitake mushrooms, sliced
@@ -123,15 +123,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 878
-    protein_g: 15
+    energyKcal: 214
+    energyKj: 896
+    protein_g: 14.9
     fat_g: 10.7
-    satFat_g: 1.6
+    satFat_g: 1.7
     carbs_g: 18.2
     fiber_g: 7
     sugar_g: 10.1
-    sodium_mg: 751
+    sodium_mg: 752
     availableCarb_g: 11.2
   glycemic:
     gi: 30
@@ -154,20 +154,20 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.8
+    nrf: 53.1
     nr: 76.1
-    lim: 23.3
+    lim: 22.9
     penalties:
       satFat: 3.9
       freeSugar: 3.8
-      sodium: 15.6
+      sodium: 15.3
     coverage: 1
     energySources:
       - name: "super-firm tofu"
-        pct: 40
-      - name: "chili crisp"
-        pct: 11
+        pct: 42
       - name: "shiitake mushrooms"
+        pct: 10
+      - name: "chili crisp"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -175,21 +175,22 @@ nutrition:
     manganese: 50
     pantothenicAcid: 49
     vitK: 47
-    copper: 46
+    copper: 47
     niacin: 44
     selenium: 37
     vitB6: 28
     riboflavin: 26
     calcium: 25
+    vitC: 24
     zinc: 23
     phosphorus: 22
-    vitC: 21
     magnesium: 19
     iron: 18
     potassium: 15
+    folate: 10
   processing:
-    minimallyProcessedPct: 33.4
-    ultraProcessedPct: 9.3
+    minimallyProcessedPct: 32.8
+    ultraProcessedPct: 7.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,29 +200,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.979
+    load: 13.969
     estimatedShare: 0.418
     ratios:
-      oligos: 13.979
-      fructose: 0.291
-      polyols: 0.912
+      oligos: 13.969
+      fructose: 0.257
+      polyols: 0.712
       lactose: 0
     perServing:
-      fructan_g: 2.56
+      fructan_g: 2.559
       gos_g: 0.287
-      excessFructose_g: 0.044
+      excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0.053
-      mannitol_g: 0.182
-      total_g: 3.126
+      mannitol_g: 0.142
+      total_g: 3.08
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

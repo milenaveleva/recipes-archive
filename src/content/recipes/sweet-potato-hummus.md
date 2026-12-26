@@ -84,9 +84,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: lemon zest
-    grams: 4.4
+    grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -144,7 +144,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: pinch of garlic powder
@@ -179,16 +179,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1286
-    protein_g: 9.5
+    energyKcal: 303
+    energyKj: 1268
+    protein_g: 9.4
     fat_g: 13.3
     satFat_g: 1.8
-    carbs_g: 40.5
+    carbs_g: 39.6
     fiber_g: 6.3
-    sugar_g: 6.6
+    sugar_g: 6.4
     sodium_mg: 45
-    availableCarb_g: 34.1
+    availableCarb_g: 33.3
   glycemic:
     gi: 60
     gl: 19
@@ -210,8 +210,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 48
+    nrf: 44.4
+    nr: 48.3
     lim: 3.8
     penalties:
       satFat: 3
@@ -220,11 +220,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 25
+        pct: 26
       - name: "tahini"
-        pct: 22
+        pct: 23
       - name: "chickpeas"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -232,8 +232,8 @@ nutrition:
     copper: 51
     vitA: 34
     thiamin: 27
-    vitC: 22
     folate: 22
+    vitC: 21
     niacin: 20
     pantothenicAcid: 20
     vitB6: 18
@@ -242,8 +242,8 @@ nutrition:
     vitE: 12
     riboflavin: 12
     iron: 11
-    potassium: 11
     magnesium: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -254,21 +254,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.585
+    load: 3.581
     estimatedShare: 0.244
     ratios:
-      oligos: 3.585
-      fructose: 0.3
+      oligos: 3.581
+      fructose: 0.291
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.584
+      fructan_g: 0.583
       gos_g: 0.339
-      excessFructose_g: 0.045
+      excessFructose_g: 0.044
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.969
+      total_g: 0.967
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -282,6 +282,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

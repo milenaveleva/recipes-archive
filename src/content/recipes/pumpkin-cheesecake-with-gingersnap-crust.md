@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 908 g lactose-free cream cheese, at room temperature
@@ -136,16 +136,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 306
-    energyKj: 1279
-    protein_g: 7.1
-    fat_g: 20.9
-    satFat_g: 11.7
-    carbs_g: 22.7
-    fiber_g: 0.7
-    sugar_g: 17
+    energyKcal: 302
+    energyKj: 1265
+    protein_g: 6.9
+    fat_g: 20.7
+    satFat_g: 11.6
+    carbs_g: 22.3
+    fiber_g: 0.6
+    sugar_g: 16.8
     sodium_mg: 213
-    availableCarb_g: 22
+    availableCarb_g: 21.6
   glycemic:
     gi: 60
     gl: 13
@@ -168,20 +168,20 @@ nutrition:
     score: 1
     band: poor
     nrf: -4.9
-    nr: 22.6
-    lim: 27.5
+    nr: 22.7
+    lim: 27.7
     penalties:
       satFat: 19.1
-      freeSugar: 5.4
-      sodium: 3
+      freeSugar: 5.5
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "lactose-free cream cheese"
-        pct: 57
+        pct: 58
       - name: "gingersnap cookies"
-        pct: 15
+        pct: 14
       - name: "sugar"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -189,8 +189,8 @@ nutrition:
     selenium: 16
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 20.6
-    ultraProcessedPct: 74.4
+    minimallyProcessedPct: 21
+    ultraProcessedPct: 73.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -224,6 +224,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

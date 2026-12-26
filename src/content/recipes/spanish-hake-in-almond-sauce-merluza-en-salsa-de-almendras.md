@@ -122,9 +122,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1332
-    protein_g: 29.3
+    energyKcal: 293
+    energyKj: 1225
+    protein_g: 23.1
     fat_g: 18.3
     satFat_g: 2.2
     carbs_g: 10.5
@@ -141,7 +141,7 @@ nutrition:
     measuredGiPct: 44
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -151,29 +151,29 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 48.8
-    nr: 57.1
-    lim: 8.3
+    nrf: 47.6
+    nr: 56.6
+    lim: 9
     penalties:
-      satFat: 3.4
+      satFat: 3.7
       freeSugar: 0.2
-      sodium: 4.7
+      sodium: 5.1
     coverage: 1
     energySources:
-      - name: "hake fillet"
-        pct: 33
-      - name: "extra virgin olive oil"
-        pct: 28
       - name: "flaked almonds"
+        pct: 31
+      - name: "extra virgin olive oil"
+        pct: 31
+      - name: "hake fillet"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 57
-    vitE: 45
-    niacin: 36
+    vitE: 41
+    niacin: 30
     manganese: 24
     copper: 23
     magnesium: 20
@@ -181,8 +181,8 @@ nutrition:
     potassium: 14
     iron: 10
   processing:
-    minimallyProcessedPct: 98.7
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 1.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -211,7 +211,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

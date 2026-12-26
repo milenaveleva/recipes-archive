@@ -96,7 +96,7 @@ ingredients:
     quantity: 4.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 64
+    grams: 60.8
     milliliters: 66.5406
     fdcId: 92008112
     matchConfidence: high
@@ -113,19 +113,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 610
-    energyKj: 2552
-    protein_g: 19.7
-    fat_g: 29.4
-    satFat_g: 5.1
-    carbs_g: 73
+    energyKcal: 597
+    energyKj: 2496
+    protein_g: 19.6
+    fat_g: 28.7
+    satFat_g: 5
+    carbs_g: 70.5
     fiber_g: 10.3
-    sugar_g: 6.1
+    sugar_g: 6
     sodium_mg: 167
-    availableCarb_g: 62
+    availableCarb_g: 59.5
   glycemic:
     gi: 50
-    gl: 30
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -144,8 +144,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.1
-    nr: 43.5
+    nrf: 37.8
+    nr: 43.2
     lim: 5.4
     penalties:
       satFat: 4.2
@@ -158,17 +158,17 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "hazelnuts"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 140
     selenium: 119
     copper: 66
-    vitK: 62
+    vitK: 61
     niacin: 51
-    vitE: 49
     vitC: 42
+    vitE: 42
     magnesium: 35
     phosphorus: 28
     zinc: 28
@@ -187,24 +187,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.587
-    estimatedShare: 0
+    load: 2.961
+    estimatedShare: 0.347
     ratios:
       oligos: 2.961
-      fructose: 0.946
-      polyols: 3.587
+      fructose: 0.977
+      polyols: 0
       lactose: 0.014
     perServing:
       fructan_g: 0.627
       gos_g: 0.056
-      excessFructose_g: 0.142
+      excessFructose_g: 0.146
       lactose_g: 0.014
       sorbitol_g: 0
-      mannitol_g: 0.717
-      total_g: 1.557
+      mannitol_g: 0
+      total_g: 0.844
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -217,6 +217,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -92,28 +92,28 @@ ingredients:
     item: asparagus spears
     note: ends trimmed
     grams: 256
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: medium
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 515
-    energyKj: 2153
-    protein_g: 29.1
-    fat_g: 16.4
-    satFat_g: 2.3
-    carbs_g: 74.1
-    fiber_g: 5.7
-    sugar_g: 66.8
+    energyKcal: 549
+    energyKj: 2296
+    protein_g: 28.7
+    fat_g: 16.5
+    satFat_g: 2.4
+    carbs_g: 74.3
+    fiber_g: 5.6
+    sugar_g: 67.2
     sodium_mg: 1476
-    availableCarb_g: 68.4
+    availableCarb_g: 68.6
   glycemic:
     gi: 59
     gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: D
     points: 13
@@ -128,44 +128,44 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9
-    nr: 48.4
-    lim: 39.5
+    nrf: 8.5
+    nr: 45.6
+    lim: 37
     penalties:
-      satFat: 2.3
-      freeSugar: 24.7
-      sodium: 12.5
+      satFat: 2.2
+      freeSugar: 23.2
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 45
+        pct: 46
       - name: "extra-firm tofu"
         pct: 37
       - name: "sesame oil"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 97
-    calcium: 72
-    copper: 70
-    selenium: 44
+    manganese: 96
+    copper: 81
+    calcium: 73
+    selenium: 48
     niacin: 42
+    iron: 35
     vitK: 31
-    iron: 30
-    thiamin: 29
-    phosphorus: 29
-    riboflavin: 28
+    phosphorus: 30
+    riboflavin: 29
+    thiamin: 28
     magnesium: 28
-    zinc: 25
+    zinc: 28
     folate: 22
-    vitB6: 20
-    potassium: 17
-    vitC: 15
-    pantothenicAcid: 11
+    vitB6: 19
+    potassium: 15
+    pantothenicAcid: 13
+    vitE: 10
   processing:
     minimallyProcessedPct: 57.5
-    ultraProcessedPct: 1.2
+    ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -175,21 +175,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.834
+    load: 29.118
     estimatedShare: 0
     ratios:
-      oligos: 13.091
-      fructose: 28.834
-      polyols: 0.421
+      oligos: 12.542
+      fructose: 29.118
+      polyols: 0.396
       lactose: 0
     perServing:
-      fructan_g: 2.508
+      fructan_g: 2.398
       gos_g: 0.241
-      excessFructose_g: 4.325
+      excessFructose_g: 4.368
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.084
-      total_g: 7.158
+      mannitol_g: 0.079
+      total_g: 7.086
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

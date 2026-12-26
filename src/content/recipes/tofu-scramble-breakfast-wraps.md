@@ -114,7 +114,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: black pepper to taste
@@ -163,26 +163,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2287
+    energyKcal: 549
+    energyKj: 2298
     protein_g: 19
     fat_g: 37.2
     satFat_g: 14.2
-    carbs_g: 39.4
-    fiber_g: 11.5
+    carbs_g: 41.2
+    fiber_g: 13.3
     sugar_g: 3.4
     sodium_mg: 743
     availableCarb_g: 27.9
   glycemic:
-    gi: 52
+    gi: 53
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -194,9 +194,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.3
-    nr: 43.5
-    lim: 19.2
+    nrf: 25.2
+    nr: 44.3
+    lim: 19.1
     penalties:
       satFat: 13
       freeSugar: 0.3
@@ -204,9 +204,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 29
+        pct: 30
       - name: "whole-wheat tortillas"
-        pct: 23
+        pct: 22
       - name: "slices plant-based cheese"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -228,11 +228,11 @@ nutrition:
     zinc: 25
     iron: 22
     vitC: 20
-    vitE: 20
+    vitE: 19
     potassium: 19
   processing:
-    minimallyProcessedPct: 35.7
-    ultraProcessedPct: 44.7
+    minimallyProcessedPct: 36.2
+    ultraProcessedPct: 43.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -248,16 +248,16 @@ nutrition:
     ratios:
       oligos: 2.134
       fructose: 0.067
-      polyols: 0.067
+      polyols: 0.062
       lactose: 0
     perServing:
       fructan_g: 0.333
       gos_g: 0.216
       excessFructose_g: 0.01
       lactose_g: 0
-      sorbitol_g: 0.013
+      sorbitol_g: 0.012
       mannitol_g: 0
-      total_g: 0.573
+      total_g: 0.571
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

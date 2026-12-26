@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 500
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 250 g full-fat quark (túró)
@@ -89,16 +89,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1171
-    protein_g: 7.5
-    fat_g: 19
+    energyKcal: 282
+    energyKj: 1178
+    protein_g: 7.6
+    fat_g: 18.9
     satFat_g: 6.9
     carbs_g: 21.8
-    fiber_g: 2.8
-    sugar_g: 16.2
-    sodium_mg: 41
-    availableCarb_g: 19
+    fiber_g: 2.9
+    sugar_g: 17
+    sodium_mg: 40
+    availableCarb_g: 18.9
   glycemic:
     gi: 47
     gl: 9
@@ -117,13 +117,13 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 44.7
-    nr: 62.1
-    lim: 17.4
+    nrf: 53.3
+    nr: 70.5
+    lim: 17.2
     penalties:
-      satFat: 12.3
+      satFat: 12.2
       freeSugar: 4.4
       sodium: 0.6
     coverage: 1
@@ -137,14 +137,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 83
+    vitC: 107
     manganese: 28
-    vitE: 23
+    vitE: 22
     copper: 18
     riboflavin: 17
     vitA: 15
+    niacin: 13
     folate: 13
-    niacin: 12
     phosphorus: 12
     vitB12: 10
   processing:
@@ -156,24 +156,24 @@ nutrition:
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 6.383
+    load: 3.466
     estimatedShare: 0
     ratios:
       oligos: 1.419
-      fructose: 6.38
+      fructose: 3.464
       polyols: 0.003
       lactose: 2
     perServing:
       fructan_g: 0.041
       gos_g: 0.385
-      excessFructose_g: 0.957
+      excessFructose_g: 0.52
       lactose_g: 2
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 3.383
+      total_g: 2.945
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

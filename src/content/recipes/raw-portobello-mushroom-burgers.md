@@ -174,8 +174,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1462
+    energyKcal: 382
+    energyKj: 1600
     protein_g: 17.8
     fat_g: 3.5
     satFat_g: 0.4
@@ -198,26 +198,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
     score: 8
     band: high
-    nrf: 93.2
-    nr: 106
-    lim: 12.8
+    nrf: 85.2
+    nr: 96.9
+    lim: 11.7
     penalties:
-      satFat: 0.6
-      freeSugar: 10.6
-      sodium: 1.6
+      satFat: 0.5
+      freeSugar: 9.7
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "sun-dried tomatoes"
         pct: 40
       - name: "portobello mushrooms"
-        pct: 21
+        pct: 22
       - name: "raw honey"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -253,21 +253,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.228
+    load: 37.227
     estimatedShare: 0.051
     ratios:
       oligos: 13.261
       fructose: 35.785
-      polyols: 26.188
+      polyols: 27.789
       lactose: 0
     perServing:
       fructan_g: 2.525
       gos_g: 0.127
       excessFructose_g: 5.368
       lactose_g: 0
-      sorbitol_g: 0.289
-      mannitol_g: 5.238
-      total_g: 13.546
+      sorbitol_g: 0.288
+      mannitol_g: 5.558
+      total_g: 13.866
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -71,15 +71,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 45
-    energyKj: 187
+    energyKj: 189
     protein_g: 0.2
     fat_g: 0
     satFat_g: 0
-    carbs_g: 11.5
-    fiber_g: 0.3
-    sugar_g: 10.8
+    carbs_g: 11.2
+    fiber_g: 0.2
+    sugar_g: 10.5
     sodium_mg: 8
-    availableCarb_g: 11.2
+    availableCarb_g: 10.9
   glycemic:
     gi: 64
     gl: 7
@@ -100,19 +100,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -22.4
-    nr: 20
-    lim: 42.5
+    nrf: -22.6
+    nr: 19.3
+    lim: 41.9
     penalties:
       satFat: 0.1
-      freeSugar: 41.6
-      sodium: 0.8
+      freeSugar: 41.1
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 81
+        pct: 82
       - name: "peaches"
-        pct: 15
+        pct: 13
+      - name: "black tea"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -180,26 +180,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 705
-    energyKj: 2949
-    protein_g: 26.7
-    fat_g: 29.7
-    satFat_g: 4.6
-    carbs_g: 92.9
-    fiber_g: 14.2
-    sugar_g: 15.9
+    energyKcal: 698
+    energyKj: 2923
+    protein_g: 26
+    fat_g: 29.5
+    satFat_g: 4.5
+    carbs_g: 89.3
+    fiber_g: 13.9
+    sugar_g: 15.5
     sodium_mg: 528
-    availableCarb_g: 78.7
+    availableCarb_g: 75.4
   glycemic:
     gi: 54
-    gl: 41
+    gl: 39
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -212,7 +212,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 42.4
-    nr: 48.9
+    nr: 49
     lim: 6.5
     penalties:
       satFat: 3.3
@@ -221,10 +221,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 39
-      - name: "chickpeas"
-        pct: 15
+        pct: 38
       - name: "smooth peanut butter"
+        pct: 15
+      - name: "chickpeas"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -249,7 +249,7 @@ nutrition:
     vitK: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -258,21 +258,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.487
+    load: 9.49
     estimatedShare: 0.221
     ratios:
-      oligos: 9.487
-      fructose: 0.589
-      polyols: 0.32
+      oligos: 9.49
+      fructose: 0.58
+      polyols: 1.659
       lactose: 0
     perServing:
-      fructan_g: 1.907
+      fructan_g: 1.908
       gos_g: 0.592
-      excessFructose_g: 0.088
+      excessFructose_g: 0.087
       lactose_g: 0
-      sorbitol_g: 0.041
-      mannitol_g: 0.064
-      total_g: 2.693
+      sorbitol_g: 0.075
+      mannitol_g: 0.332
+      total_g: 2.994
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -280,10 +280,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

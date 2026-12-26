@@ -117,19 +117,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1760
+    energyKcal: 414
+    energyKj: 1734
     protein_g: 13.1
     fat_g: 12.7
     satFat_g: 1.8
-    carbs_g: 69.9
+    carbs_g: 67
     fiber_g: 9.6
-    sugar_g: 8.3
+    sugar_g: 8
     sodium_mg: 382
-    availableCarb_g: 59.8
+    availableCarb_g: 57
   glycemic:
     gi: 47
-    gl: 28
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -148,9 +148,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.2
-    nr: 54.4
-    lim: 6.2
+    nrf: 47.9
+    nr: 54.2
+    lim: 6.3
     penalties:
       satFat: 2.2
       freeSugar: 0.1
@@ -158,9 +158,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 67
+        pct: 66
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
+      - name: "canned chopped tomatoes"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -169,11 +171,11 @@ nutrition:
     vitC: 71
     copper: 57
     niacin: 50
-    vitE: 28
     vitB6: 27
     thiamin: 26
     magnesium: 26
     zinc: 25
+    vitE: 24
     phosphorus: 22
     vitK: 21
     riboflavin: 20
@@ -182,8 +184,8 @@ nutrition:
     folate: 17
     vitA: 11
   processing:
-    minimallyProcessedPct: 94.7
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 94.2
+    ultraProcessedPct: 1.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -219,6 +221,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

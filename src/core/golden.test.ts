@@ -38,7 +38,7 @@ const polyphenols = bioactiveTable(polyphenolData, betaCaroteneData);
 
 /** Bundled foods the set is built from (fdcId → USDA description). */
 const F = {
-  strawberries: 167762, // Strawberries, raw
+  strawberries: 84008952, // Strawberries, raw
   honey: 169640, // Honey
   lemonJuice: 167747, // Lemon juice, raw
   water: 174158, // Water, bottled, generic
@@ -47,7 +47,7 @@ const F = {
   potatoes: 170028, // Potatoes, white, flesh and skin, raw
   celery: 169988, // Celery, raw
   butter: 84001971, // Butter, without salt
-  oliveOil: 171413, // Oil, olive, salad or cooking
+  oliveOil: 84006177, // Oil, olive (merged; USDA 171413 salad or cooking)
   extraVirginOliveOil: 92008112, // Oil, olive, Extra Virgin
   salt: 94402918, // Salt, table
   wwPasta: 169738, // Pasta, whole-wheat, dry
@@ -201,7 +201,7 @@ const CASES: GoldenCase[] = [
     options: { servings: 4, course: 'Main Course' },
     expected: {
       kcal: [350, 430], giBand: ['low', 'medium'], glBand: ['medium'],
-      nutri: ['A', 'C'], inflammation: ['mildly-anti-inflammatory', 'neutral'], balance: [4, 6],
+      nutri: ['A', 'C'], inflammation: ['anti-inflammatory', 'neutral'], balance: [4, 6],
     },
   },
   {
@@ -527,14 +527,17 @@ describe('golden reference pairs', () => {
     expect(canned.scores.processing!.band).toBe('moderately-processed');
   });
 
-  it('boiling broccoli gains water mass and loses a little vitamin C (slightly lower NRF)', () => {
-    // Boiled: yield > 1 (mass up, energy unchanged); vitamin C retention < 1 trims NRF a little.
+  it('boiling broccoli gains water mass and loses a little of its nutrients and energy (NRF within 10 %)', () => {
+    // Boiled: yield > 1 (mass up); Bognár's boil-A macronutrient retention (0.90) leaches about a
+    // tenth of the energy into the drained water and vitamin C and folate leach more, so NRF,
+    // read per energy, stays close to the raw value.
     const raw = score([ing(F.broccoli, 400, '400 g broccoli')], { servings: 4, course: 'Side Dish' });
     const boiled = score([ing(F.broccoli, 400, '400 g broccoli', 'boiled')], { servings: 4, course: 'Side Dish' });
     expect(boiled.macro.totalGrams).toBeGreaterThan(raw.macro.totalGrams);
     expect(boiled.macro.totalGrams).toBeLessThan(raw.macro.totalGrams * 1.3);
-    expect(boiled.macro.perServing.energyKcal).toBe(raw.macro.perServing.energyKcal);
-    expect(boiled.scores.balance!.nrf).toBeLessThan(raw.scores.balance!.nrf);
+    expect(boiled.macro.perServing.energyKcal).toBeLessThan(raw.macro.perServing.energyKcal!);
+    expect(boiled.macro.perServing.energyKcal).toBeGreaterThan(raw.macro.perServing.energyKcal! * 0.88);
+    expect(boiled.scores.balance!.nrf).toBeLessThan(raw.scores.balance!.nrf * 1.1);
     expect(boiled.scores.balance!.nrf).toBeGreaterThan(raw.scores.balance!.nrf * 0.9);
     expect(boiled.scores.inflammation!.band).toBe(raw.scores.inflammation!.band);
   });

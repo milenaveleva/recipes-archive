@@ -61,7 +61,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -77,11 +77,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1578
-    protein_g: 14.7
-    fat_g: 11.3
-    satFat_g: 2.7
+    energyKcal: 360
+    energyKj: 1505
+    protein_g: 14.6
+    fat_g: 10.9
+    satFat_g: 2.6
     carbs_g: 54
     fiber_g: 6.6
     sugar_g: 5.2
@@ -107,13 +107,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.7
-    nr: 36.6
-    lim: 5.9
+    nrf: 31.4
+    nr: 37.6
+    lim: 6.1
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -121,7 +121,7 @@ nutrition:
       - name: "oat milk"
         pct: 11
       - name: "eggs"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -136,13 +136,13 @@ nutrition:
     riboflavin: 19
     iron: 17
     choline: 16
-    vitE: 15
     pantothenicAcid: 15
     calcium: 15
+    vitE: 13
     vitB12: 13
     vitB6: 12
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 89
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

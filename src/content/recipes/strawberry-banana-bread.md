@@ -94,7 +94,7 @@ ingredients:
     item: strawberries
     note: roughly chopped
     grams: 125
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 2 strawberries, thinly sliced, to top (optional)
@@ -102,19 +102,19 @@ ingredients:
     item: strawberries, thinly sliced, to top
     note: optional
     grams: 24
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 507
-    energyKj: 2123
+    energyKcal: 516
+    energyKj: 2159
     protein_g: 10.9
     fat_g: 6.3
     satFat_g: 1.1
     carbs_g: 107
     fiber_g: 7.4
-    sugar_g: 53.9
+    sugar_g: 54.2
     sodium_mg: 106
     availableCarb_g: 99.6
   glycemic:
@@ -137,19 +137,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.6
-    nr: 29.6
-    lim: 18.1
+    nrf: 12.5
+    nr: 30.3
+    lim: 17.8
     penalties:
       satFat: 1.1
-      freeSugar: 16
+      freeSugar: 15.8
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 52
+        pct: 49
       - name: "raw honey"
-        pct: 30
+        pct: 32
       - name: "ripe bananas"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,13 +159,13 @@ nutrition:
     selenium: 43
     copper: 43
     phosphorus: 35
+    vitC: 32
     thiamin: 32
     magnesium: 30
-    vitC: 27
     vitB6: 24
     zinc: 22
     niacin: 21
-    iron: 18
+    iron: 19
     riboflavin: 13
     potassium: 13
     calcium: 10
@@ -179,21 +179,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.244
+    load: 17.439
     estimatedShare: 0
     ratios:
       oligos: 2.916
-      fructose: 18.244
-      polyols: 0
+      fructose: 17.375
+      polyols: 0.063
       lactose: 0
     perServing:
       fructan_g: 0.525
       gos_g: 0.2
-      excessFructose_g: 2.737
+      excessFructose_g: 2.606
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.013
       mannitol_g: 0
-      total_g: 3.461
+      total_g: 3.344
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -202,6 +202,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

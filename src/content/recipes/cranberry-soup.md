@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 655
-    energyKj: 2741
+    energyKcal: 694
+    energyKj: 2904
     protein_g: 4.6
     fat_g: 35
     satFat_g: 30.8
@@ -106,7 +106,7 @@ nutrition:
     fiber_g: 5.9
     sugar_g: 75.3
     sodium_mg: 9
-    availableCarb_g: 87.1
+    availableCarb_g: 87.2
   glycemic:
     gi: 62
     gl: 54
@@ -127,21 +127,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -27.4
-    nr: 14.8
-    lim: 42.2
+    nrf: -26.3
+    nr: 13.5
+    lim: 39.8
     penalties:
-      satFat: 23.5
-      freeSugar: 18.6
+      satFat: 22.2
+      freeSugar: 17.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "coconut cream"
         pct: 50
       - name: "raw honey"
-        pct: 34
+        pct: 35
       - name: "fresh blueberries"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -151,14 +151,13 @@ nutrition:
     iron: 16
     vitK: 14
     niacin: 13
-    vitE: 12
     zinc: 12
+    pantothenicAcid: 11
     phosphorus: 11
-    pantothenicAcid: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 49.6
-    ultraProcessedPct: 50.4
+    minimallyProcessedPct: 49.7
+    ultraProcessedPct: 50.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -189,11 +188,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

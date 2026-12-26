@@ -102,7 +102,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 30 g parsley, fresh
@@ -125,16 +125,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 515
-    energyKj: 2157
-    protein_g: 17.3
+    energyKcal: 522
+    energyKj: 2182
+    protein_g: 17.2
     fat_g: 25.3
     satFat_g: 3.2
     carbs_g: 61.1
-    fiber_g: 10
-    sugar_g: 7.3
-    sodium_mg: 248
-    availableCarb_g: 51.1
+    fiber_g: 9.9
+    sugar_g: 7.6
+    sodium_mg: 247
+    availableCarb_g: 51.2
   glycemic:
     gi: 48
     gl: 23
@@ -156,9 +156,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.2
-    nr: 39.3
-    lim: 6.1
+    nrf: 33.9
+    nr: 39.9
+    lim: 6
     penalties:
       satFat: 3.1
       freeSugar: 0.9
@@ -168,7 +168,7 @@ nutrition:
       - name: "whole-wheat pitas"
         pct: 33
       - name: "chickpeas"
-        pct: 20
+        pct: 18
       - name: "tahini"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,15 +177,15 @@ nutrition:
     manganese: 140
     vitK: 113
     copper: 76
-    selenium: 52
+    selenium: 57
     thiamin: 45
     niacin: 40
     folate: 32
-    vitC: 28
-    iron: 27
+    vitC: 30
+    vitE: 27
     phosphorus: 27
     zinc: 27
-    vitE: 25
+    iron: 26
     magnesium: 24
     vitB6: 21
     pantothenicAcid: 20
@@ -193,8 +193,8 @@ nutrition:
     calcium: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 67.1
-    ultraProcessedPct: 32.9
+    minimallyProcessedPct: 67
+    ultraProcessedPct: 33
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -204,15 +204,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.989
+    load: 4.991
     estimatedShare: 0.12
     ratios:
-      oligos: 4.989
+      oligos: 4.991
       fructose: 2.711
       polyols: 0
       lactose: 0.008
     perServing:
-      fructan_g: 0.851
+      fructan_g: 0.852
       gos_g: 0.506
       excessFructose_g: 0.407
       lactose_g: 0.008

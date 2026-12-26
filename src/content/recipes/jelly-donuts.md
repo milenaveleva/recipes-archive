@@ -112,7 +112,7 @@ ingredients:
     unit: g
     item: strawberry or raspberry jam
     grams: 140
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: fried
   - raw: 1 l canola oil, for deep-frying and greasing
@@ -124,19 +124,19 @@ ingredients:
     milliliters: 1000
     fdcId: 84006159
     matchConfidence: high
-    eatenFraction: 0.05
+    eatenFraction: 0.064
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 120
-    energyKj: 502
+    energyKcal: 127
+    energyKj: 531
     protein_g: 1.7
-    fat_g: 3.8
+    fat_g: 4.5
     satFat_g: 0.4
     carbs_g: 20.5
     fiber_g: 1
     sugar_g: 7.8
-    sodium_mg: 42
+    sodium_mg: 41
     availableCarb_g: 19.5
   glycemic:
     gi: 72
@@ -147,7 +147,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -158,20 +158,20 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.7
-    nr: 22.3
-    lim: 15.6
+    nrf: 7
+    nr: 21.9
+    lim: 14.9
     penalties:
-      satFat: 1.7
-      freeSugar: 12.4
-      sodium: 1.5
+      satFat: 1.8
+      freeSugar: 11.7
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 46
-      - name: "sugar"
-        pct: 24
+        pct: 43
       - name: "canola oil"
+        pct: 26
+      - name: "sugar"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -179,8 +179,8 @@ nutrition:
     manganese: 28
     thiamin: 10
   processing:
-    minimallyProcessedPct: 99.6
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 99.8
+    ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,21 +190,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.212
-    estimatedShare: 0.01
+    load: 0.047
+    estimatedShare: 0
     ratios:
       oligos: 0.032
-      fructose: 0.21
-      polyols: 0.002
+      fructose: 0.047
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.009
-      excessFructose_g: 0.032
+      excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.041
+      total_g: 0.016
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -212,7 +212,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

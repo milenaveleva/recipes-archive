@@ -63,7 +63,7 @@ ingredients:
     item: olive oil
     grams: 74.3
     milliliters: 81.3274
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 30 g shallots
@@ -168,23 +168,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1874
-    protein_g: 17.4
+    energyKcal: 442
+    energyKj: 1850
+    protein_g: 16.8
     fat_g: 28.3
-    satFat_g: 5.7
-    carbs_g: 35.7
-    fiber_g: 9.4
-    sugar_g: 5.8
-    sodium_mg: 348
-    availableCarb_g: 26
+    satFat_g: 6
+    carbs_g: 34.9
+    fiber_g: 9.3
+    sugar_g: 5.3
+    sodium_mg: 347
+    availableCarb_g: 25.4
   glycemic:
-    gi: 43
+    gi: 44
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -1
@@ -199,46 +199,46 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.8
-    nr: 45.9
-    lim: 10.1
+    nrf: 35.1
+    nr: 45.7
+    lim: 10.6
     penalties:
-      satFat: 6.4
+      satFat: 6.8
       freeSugar: 0.4
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 37
+        pct: 38
       - name: "white beans"
         pct: 17
       - name: "grated Parmesan"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    copper: 57
     vitK: 56
-    copper: 56
-    manganese: 53
+    manganese: 54
     niacin: 42
-    vitE: 35
+    vitE: 33
     thiamin: 29
     riboflavin: 28
+    folate: 27
     selenium: 27
-    folate: 26
-    iron: 25
     phosphorus: 25
+    iron: 24
     zinc: 24
     pantothenicAcid: 19
     vitB6: 19
     calcium: 19
     magnesium: 19
     vitC: 16
-    potassium: 15
+    potassium: 16
     choline: 11
   processing:
-    minimallyProcessedPct: 77.5
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 78.1
+    ultraProcessedPct: 10.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -249,29 +249,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.697
-    estimatedShare: 0.388
+    load: 17.649
+    estimatedShare: 0.387
     ratios:
-      oligos: 17.697
+      oligos: 17.649
       fructose: 2.431
-      polyols: 0.638
-      lactose: 0.019
+      polyols: 0.723
+      lactose: 0.113
     perServing:
-      fructan_g: 3.429
+      fructan_g: 3.42
       gos_g: 0.27
       excessFructose_g: 0.365
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0.015
-      mannitol_g: 0.128
-      total_g: 4.226
+      mannitol_g: 0.145
+      total_g: 4.327
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

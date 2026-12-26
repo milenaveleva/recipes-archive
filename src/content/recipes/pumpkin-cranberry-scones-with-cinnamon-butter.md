@@ -195,8 +195,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1731
+    energyKcal: 416
+    energyKj: 1739
     protein_g: 3.6
     fat_g: 22.7
     satFat_g: 3.4
@@ -226,9 +226,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.9
-    nr: 21.8
-    lim: 13
+    nrf: 8.8
+    nr: 21.7
+    lim: 12.9
     penalties:
       satFat: 4.1
       freeSugar: 7.3
@@ -290,7 +290,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

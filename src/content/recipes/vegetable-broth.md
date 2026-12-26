@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 72 g leek greens, chopped, divided
@@ -150,7 +150,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 41
-    energyKj: 169
+    energyKj: 170
     protein_g: 0.3
     fat_g: 3.4
     satFat_g: 0.5
@@ -158,9 +158,9 @@ nutrition:
     fiber_g: 0.6
     sugar_g: 0.7
     sodium_mg: 5
-    availableCarb_g: 1.8
+    availableCarb_g: 1.9
   glycemic:
-    gi: 61
+    gi: 60
     gl: 1
     giBand: medium
     glBand: low
@@ -173,17 +173,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.5
-    nr: 36.9
-    lim: 6.4
+    nrf: 29.4
+    nr: 36.5
+    lim: 7.1
     penalties:
-      satFat: 5.8
+      satFat: 6.5
       freeSugar: 0
       sodium: 0.6
     coverage: 1
@@ -206,31 +206,31 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.34
+    load: 0.341
     estimatedShare: 0.245
     ratios:
-      oligos: 0.34
+      oligos: 0.341
       fructose: 0.074
-      polyols: 0.082
+      polyols: 0.223
       lactose: 0
     perServing:
       fructan_g: 0.063
       gos_g: 0.005
       excessFructose_g: 0.011
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.016
-      total_g: 0.096
+      sorbitol_g: 0.004
+      mannitol_g: 0.045
+      total_g: 0.128
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

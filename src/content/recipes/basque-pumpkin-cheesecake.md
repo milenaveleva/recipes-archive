@@ -101,9 +101,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2493
-    protein_g: 13.2
+    energyKcal: 598
+    energyKj: 2503
+    protein_g: 12.7
     fat_g: 47.4
     satFat_g: 28.2
     carbs_g: 29.1
@@ -129,23 +129,23 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -3.6
-    nr: 27.8
-    lim: 31.4
+    nrf: -3.8
+    nr: 27.5
+    lim: 31.3
     penalties:
-      satFat: 23.7
+      satFat: 23.6
       freeSugar: 5.5
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 49
+        pct: 48
       - name: "mascarpone"
         pct: 26
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -153,9 +153,9 @@ nutrition:
     riboflavin: 28
     selenium: 25
     vitE: 19
-    niacin: 17
     pantothenicAcid: 17
     phosphorus: 17
+    niacin: 16
     vitB12: 14
     manganese: 14
     copper: 13
@@ -163,8 +163,8 @@ nutrition:
     choline: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 20.5
-    ultraProcessedPct: 53.7
+    minimallyProcessedPct: 21
+    ultraProcessedPct: 53.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

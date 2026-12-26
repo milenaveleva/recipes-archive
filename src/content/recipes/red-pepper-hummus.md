@@ -95,26 +95,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 316
-    energyKj: 1321
-    protein_g: 16.2
+    energyKcal: 300
+    energyKj: 1254
+    protein_g: 15.9
     fat_g: 4.7
     satFat_g: 0.5
-    carbs_g: 56
+    carbs_g: 54.2
     fiber_g: 10.6
-    sugar_g: 13.4
+    sugar_g: 13
     sodium_mg: 18
-    availableCarb_g: 44.2
+    availableCarb_g: 42.3
   glycemic:
     gi: 37
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -126,19 +126,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 104.9
-    nr: 106.4
+    nrf: 110.3
+    nr: 111.9
     lim: 1.5
     penalties:
-      satFat: 0.8
+      satFat: 0.9
       freeSugar: 0.4
-      sodium: 0.2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 86
+        pct: 84
       - name: "red peppers"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

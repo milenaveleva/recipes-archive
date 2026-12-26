@@ -172,19 +172,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 568
-    energyKj: 2377
-    protein_g: 24.4
-    fat_g: 18.8
+    energyKcal: 535
+    energyKj: 2238
+    protein_g: 23.8
+    fat_g: 18.7
     satFat_g: 2.9
-    carbs_g: 80.5
-    fiber_g: 18.8
-    sugar_g: 8.6
+    carbs_g: 77
+    fiber_g: 18.4
+    sugar_g: 8.1
     sodium_mg: 72
-    availableCarb_g: 61.6
+    availableCarb_g: 58.6
   glycemic:
     gi: 66
-    gl: 39
+    gl: 37
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -203,17 +203,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.7
-    nr: 85.8
-    lim: 3.1
+    nrf: 86.4
+    nr: 89.7
+    lim: 3.2
     penalties:
-      satFat: 2.5
+      satFat: 2.7
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 50
       - name: "sunflower oil"
         pct: 11
       - name: "Brussels sprouts"
@@ -225,9 +225,9 @@ nutrition:
     vitC: 179
     manganese: 161
     copper: 68
-    niacin: 61
+    niacin: 60
     selenium: 54
-    vitE: 52
+    vitE: 47
     thiamin: 44
     vitB6: 41
     magnesium: 41
@@ -272,7 +272,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

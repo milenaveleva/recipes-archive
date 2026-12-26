@@ -38,10 +38,10 @@ ingredients:
     liquid: kept
   - raw: 1 tbsp sugar
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: sugar
-    grams: 13.8
-    milliliters: 14.7868
+    grams: 16.9
+    milliliters: 20
     fdcId: 169655
     matchConfidence: high
     cooking: boiled
@@ -67,19 +67,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 973
+    energyKcal: 234
+    energyKj: 979
     protein_g: 4.1
     fat_g: 3.5
     satFat_g: 0.6
-    carbs_g: 46.4
+    carbs_g: 47.2
     fiber_g: 1.6
-    sugar_g: 15.4
+    sugar_g: 16.1
     sodium_mg: 90
-    availableCarb_g: 44.8
+    availableCarb_g: 45.6
   glycemic:
     gi: 68
-    gl: 30
+    gl: 31
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -97,32 +97,33 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.1
-    nr: 19.9
-    lim: 5.8
+    nrf: 13.3
+    nr: 19.8
+    lim: 6.5
     penalties:
       satFat: 1.2
-      freeSugar: 3
+      freeSugar: 3.6
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "oat milk"
         pct: 49
       - name: "brown rice"
-        pct: 39
+        pct: 38
       - name: "sugar"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 61
     copper: 18
-    thiamin: 16
+    thiamin: 15
     niacin: 13
     magnesium: 12
+    pantothenicAcid: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 51.2
+    minimallyProcessedPct: 51.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

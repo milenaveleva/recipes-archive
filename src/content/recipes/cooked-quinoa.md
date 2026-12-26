@@ -39,16 +39,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 202
-    energyKj: 845
+    energyKcal: 200
+    energyKj: 837
     protein_g: 7.8
     fat_g: 3.5
     satFat_g: 0.4
-    carbs_g: 36.8
-    fiber_g: 3.9
+    carbs_g: 36.4
+    fiber_g: 4
     sugar_g: 1.8
     sodium_mg: 1
-    availableCarb_g: 32.9
+    availableCarb_g: 32.4
   glycemic:
     gi: 53
     gl: 17
@@ -69,8 +69,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 42.5
+    nrf: 42
+    nr: 43
     lim: 1
     penalties:
       satFat: 1
@@ -125,7 +125,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

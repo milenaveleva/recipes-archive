@@ -92,50 +92,50 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 86
-    energyKj: 358
+    energyKcal: 72
+    energyKj: 302
     protein_g: 0.9
     fat_g: 0.5
     satFat_g: 0
-    carbs_g: 21.7
-    fiber_g: 3.3
-    sugar_g: 15.8
+    carbs_g: 17.5
+    fiber_g: 2.7
+    sugar_g: 12.7
     sodium_mg: 1
-    availableCarb_g: 18.4
+    availableCarb_g: 14.7
   glycemic:
     gi: 52
-    gl: 10
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 7
     band: moderate
-    nrf: 51.4
-    nr: 56.3
-    lim: 5
+    nrf: 59.1
+    nr: 63.9
+    lim: 4.8
     penalties:
       satFat: 0.3
-      freeSugar: 4.6
+      freeSugar: 4.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 58
+        pct: 59
       - name: "cranberries"
-        pct: 23
+        pct: 21
       - name: "orange juice"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,17 +154,17 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.975
-    estimatedShare: 0.414
+    load: 0.974
+    estimatedShare: 0.415
     ratios:
       oligos: 0.277
-      fructose: 0.637
+      fructose: 0.636
       polyols: 0.338
       lactose: 0
     perServing:
       fructan_g: 0.043
       gos_g: 0.018
-      excessFructose_g: 0.096
+      excessFructose_g: 0.095
       lactose_g: 0
       sorbitol_g: 0.068
       mannitol_g: 0

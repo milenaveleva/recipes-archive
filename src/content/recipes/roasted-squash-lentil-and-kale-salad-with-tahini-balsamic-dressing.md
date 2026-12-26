@@ -170,39 +170,39 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1447
-    protein_g: 15.3
+    energyKcal: 349
+    energyKj: 1458
+    protein_g: 15.1
     fat_g: 14.6
     satFat_g: 1.9
-    carbs_g: 47.1
-    fiber_g: 13.1
-    sugar_g: 8.8
+    carbs_g: 46.3
+    fiber_g: 14.2
+    sugar_g: 7.4
     sodium_mg: 66
-    availableCarb_g: 34
+    availableCarb_g: 32.1
   glycemic:
     gi: 42
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -5
+    points: -9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 8
     band: high
-    nrf: 81.1
-    nr: 85.5
+    nrf: 81.5
+    nr: 85.9
     lim: 4.4
     penalties:
       satFat: 2.8
@@ -211,7 +211,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "black lentils"
-        pct: 23
+        pct: 22
       - name: "tahini"
         pct: 20
       - name: "quinoa"
@@ -225,16 +225,16 @@ nutrition:
     vitA: 59
     vitC: 53
     riboflavin: 44
+    selenium: 39
     thiamin: 37
     niacin: 35
-    selenium: 34
     magnesium: 33
     phosphorus: 30
     vitB6: 26
     zinc: 26
     folate: 24
     iron: 22
-    pantothenicAcid: 20
+    pantothenicAcid: 21
     vitE: 18
     potassium: 18
     calcium: 15
@@ -272,7 +272,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -141,8 +141,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2429
+    energyKcal: 573
+    energyKj: 2399
     protein_g: 22.2
     fat_g: 28.8
     satFat_g: 3.6
@@ -160,7 +160,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -7
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -172,17 +172,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 40.3
+    nrf: 37.8
+    nr: 41.2
     lim: 3.4
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 21
       - name: "walnuts"
@@ -190,22 +190,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 101
+    copper: 104
     manganese: 88
     vitK: 71
-    folate: 53
-    thiamin: 51
-    niacin: 42
-    pantothenicAcid: 30
-    iron: 30
-    vitB6: 29
-    zinc: 29
+    folate: 57
+    thiamin: 53
+    niacin: 43
+    pantothenicAcid: 35
+    iron: 31
+    vitB6: 30
+    zinc: 30
     vitE: 28
-    phosphorus: 27
+    phosphorus: 28
     vitC: 22
     magnesium: 21
+    potassium: 21
     riboflavin: 20
-    potassium: 20
     choline: 15
   processing:
     minimallyProcessedPct: 100
@@ -222,16 +222,16 @@ nutrition:
     ratios:
       oligos: 11.698
       fructose: 3.48
-      polyols: 0.825
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.878
       gos_g: 0.927
       excessFructose_g: 0.522
       lactose_g: 0
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.493
+      total_g: 3.328
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

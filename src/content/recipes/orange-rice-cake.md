@@ -87,17 +87,17 @@ ingredients:
     quantity: 1
     item: grated zest of lemon
     grams: 4
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 966
+    energyKcal: 234
+    energyKj: 980
     protein_g: 5.6
     fat_g: 4.1
     satFat_g: 1
-    carbs_g: 43.9
+    carbs_g: 44
     fiber_g: 0.9
     sugar_g: 18.1
     sodium_mg: 76
@@ -110,8 +110,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -123,20 +123,20 @@ nutrition:
     score: 4
     band: low
     nrf: 9.5
-    nr: 22.6
-    lim: 13.1
+    nr: 22.5
+    lim: 12.9
     penalties:
-      satFat: 2.2
-      freeSugar: 9.5
+      satFat: 2.1
+      freeSugar: 9.4
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "brown short-grain rice"
         pct: 39
       - name: "oat milk"
-        pct: 25
+        pct: 24
       - name: "honey"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -144,7 +144,7 @@ nutrition:
     selenium: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 75.4
+    minimallyProcessedPct: 75.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -153,15 +153,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.493
+    load: 5.492
     estimatedShare: 0
     ratios:
-      oligos: 0.405
-      fructose: 5.493
+      oligos: 0.406
+      fructose: 5.492
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.056
+      fructan_g: 0.057
       gos_g: 0.059
       excessFructose_g: 0.824
       lactose_g: 0
@@ -174,7 +174,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

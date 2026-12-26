@@ -97,19 +97,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2908
-    protein_g: 26.3
+    energyKcal: 690
+    energyKj: 2886
+    protein_g: 26.2
     fat_g: 37.4
     satFat_g: 7.8
-    carbs_g: 69.5
+    carbs_g: 67
     fiber_g: 9.8
-    sugar_g: 9.4
+    sugar_g: 8.9
     sodium_mg: 344
-    availableCarb_g: 59.8
+    availableCarb_g: 57.2
   glycemic:
     gi: 44
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -128,17 +128,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.4
-    nr: 46.1
-    lim: 7.7
+    nrf: 37.9
+    nr: 45.7
+    lim: 7.8
     penalties:
       satFat: 5.6
       freeSugar: 0
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 41
+        pct: 40
       - name: "plant-based cooking cream"
         pct: 22
       - name: "extra virgin olive oil"
@@ -150,7 +150,7 @@ nutrition:
     selenium: 125
     copper: 67
     niacin: 62
-    vitE: 61
+    vitE: 56
     phosphorus: 45
     vitC: 44
     magnesium: 38
@@ -168,7 +168,7 @@ nutrition:
     vitB12: 13
   processing:
     minimallyProcessedPct: 64
-    ultraProcessedPct: 21.9
+    ultraProcessedPct: 22.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -178,21 +178,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.368
-    estimatedShare: 0.081
+    load: 7.36
+    estimatedShare: 0.082
     ratios:
-      oligos: 7.368
+      oligos: 7.36
       fructose: 4.507
       polyols: 0
       lactose: 0.028
     perServing:
-      fructan_g: 1.142
+      fructan_g: 1.14
       gos_g: 0.576
       excessFructose_g: 0.676
       lactose_g: 0.028
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.421
+      total_g: 2.42
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

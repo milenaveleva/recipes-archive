@@ -117,16 +117,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2039
-    protein_g: 15.4
+    energyKcal: 483
+    energyKj: 2022
+    protein_g: 15
     fat_g: 20.8
     satFat_g: 8.2
     carbs_g: 62.5
     fiber_g: 6.6
     sugar_g: 13.9
-    sodium_mg: 1060
-    availableCarb_g: 55.2
+    sodium_mg: 1061
+    availableCarb_g: 55.3
   glycemic:
     gi: 59
     gl: 28
@@ -148,9 +148,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.7
-    nr: 38.7
-    lim: 18.1
+    nrf: 20.8
+    nr: 39.1
+    lim: 18.3
     penalties:
       satFat: 8.5
       freeSugar: 0.2
@@ -158,7 +158,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 31
+        pct: 30
       - name: "brie"
         pct: 28
       - name: "leeks"
@@ -168,27 +168,27 @@ nutrition:
   micronutrients:
     vitK: 55
     selenium: 48
+    folate: 41
     thiamin: 39
-    folate: 39
-    niacin: 37
     copper: 37
+    niacin: 36
     riboflavin: 34
+    manganese: 30
     vitB6: 29
-    manganese: 28
-    vitE: 26
-    calcium: 23
+    vitE: 24
+    calcium: 24
     vitA: 21
-    iron: 20
-    magnesium: 19
+    iron: 21
+    magnesium: 20
     phosphorus: 19
     zinc: 18
-    vitC: 14
+    vitC: 15
     vitB12: 14
-    pantothenicAcid: 10
+    pantothenicAcid: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 31.9
-    ultraProcessedPct: 9.8
+    minimallyProcessedPct: 32.3
+    ultraProcessedPct: 10.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -204,16 +204,16 @@ nutrition:
     ratios:
       oligos: 36.45
       fructose: 20.37
-      polyols: 1.125
+      polyols: 1.634
       lactose: 0
     perServing:
       fructan_g: 6.968
       gos_g: 0.461
       excessFructose_g: 3.056
       lactose_g: 0
-      sorbitol_g: 0.225
+      sorbitol_g: 0.327
       mannitol_g: 0
-      total_g: 10.71
+      total_g: 10.811
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -226,6 +226,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

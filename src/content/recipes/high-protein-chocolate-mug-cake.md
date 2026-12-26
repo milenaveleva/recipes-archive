@@ -82,14 +82,14 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1589
+    energyKcal: 395
+    energyKj: 1654
     protein_g: 20.3
     fat_g: 20.2
     satFat_g: 4.9
     carbs_g: 35.8
     fiber_g: 5.4
-    sugar_g: 25.5
+    sugar_g: 25.4
     sodium_mg: 266
     availableCarb_g: 30.4
   glycemic:
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.8
-    nr: 47.9
-    lim: 22.1
+    nrf: 24.8
+    nr: 46
+    lim: 21.2
     penalties:
-      satFat: 6.5
-      freeSugar: 12.5
-      sodium: 3
+      satFat: 6.2
+      freeSugar: 12.1
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 34
+        pct: 33
       - name: "semisweet chocolate chips"
-        pct: 26
+        pct: 28
       - name: "whey protein powder"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -141,8 +141,8 @@ nutrition:
     riboflavin: 14
     zinc: 11
   processing:
-    minimallyProcessedPct: 56.5
-    ultraProcessedPct: 40.9
+    minimallyProcessedPct: 55.4
+    ultraProcessedPct: 42.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

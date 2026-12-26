@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2188
+    energyKcal: 495
+    energyKj: 2070
     protein_g: 24.9
     fat_g: 21
     satFat_g: 4.8
-    carbs_g: 58.3
+    carbs_g: 56
     fiber_g: 8.7
     sugar_g: 3.9
     sodium_mg: 148
-    availableCarb_g: 49.5
+    availableCarb_g: 47.3
   glycemic:
     gi: 72
-    gl: 35
+    gl: 33
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -136,27 +136,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 35.4
-    nr: 42.1
-    lim: 6.8
+    nrf: 36.7
+    nr: 43.8
+    lim: 7.2
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 1
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 53
+        pct: 51
       - name: "eggs"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -176,8 +176,8 @@ nutrition:
     iron: 30
     magnesium: 29
     folate: 27
-    vitE: 25
     vitB6: 24
+    vitE: 21
     potassium: 12
   processing:
     minimallyProcessedPct: 100
@@ -211,7 +211,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

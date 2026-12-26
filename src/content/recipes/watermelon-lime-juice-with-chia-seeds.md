@@ -74,8 +74,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 98
-    energyKj: 411
+    energyKcal: 103
+    energyKj: 433
     protein_g: 3
     fat_g: 3.7
     satFat_g: 0.3
@@ -104,19 +104,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.6
-    nr: 77
-    lim: 7.4
+    nrf: 66.1
+    nr: 73.1
+    lim: 7.1
     penalties:
-      satFat: 1.7
-      freeSugar: 5.5
+      satFat: 1.6
+      freeSugar: 5.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "seedless watermelon"
-        pct: 52
+        pct: 54
       - name: "chia seeds"
-        pct: 47
+        pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -140,7 +140,7 @@ nutrition:
     ratios:
       oligos: 3.152
       fructose: 20.295
-      polyols: 2.052
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.596
@@ -148,14 +148,13 @@ nutrition:
       excessFructose_g: 3.044
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.41
-      total_g: 4.14
+      mannitol_g: 0
+      total_g: 3.729
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

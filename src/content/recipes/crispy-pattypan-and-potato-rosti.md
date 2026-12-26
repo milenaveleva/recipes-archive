@@ -77,7 +77,7 @@ ingredients:
     milliliters: 100
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.659
     cooking: fried
   - raw: 200 g plant-based sour cream
     group: Dill and garlic dip
@@ -109,14 +109,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1161
+    energyKcal: 308
+    energyKj: 1287
     protein_g: 10
-    fat_g: 15.6
-    satFat_g: 2.2
+    fat_g: 19.2
+    satFat_g: 2.6
     carbs_g: 26
     fiber_g: 4.6
-    sugar_g: 3.8
+    sugar_g: 3.7
     sodium_mg: 632
     availableCarb_g: 21.4
   glycemic:
@@ -127,34 +127,34 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
-    nr: 58.8
-    lim: 13.9
+    nrf: 39.8
+    nr: 52.9
+    lim: 13.1
     penalties:
-      satFat: 4
+      satFat: 4.2
       freeSugar: 0
-      sodium: 9.9
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 37
+        pct: 44
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 17
       - name: "potatoes"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -176,8 +176,8 @@ nutrition:
     thiamin: 13
     iron: 13
   processing:
-    minimallyProcessedPct: 91.9
-    ultraProcessedPct: 8.1
+    minimallyProcessedPct: 93.2
+    ultraProcessedPct: 6.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -187,28 +187,27 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.325
+    load: 3.319
     estimatedShare: 0
     ratios:
-      oligos: 3.325
+      oligos: 3.319
       fructose: 1.687
       polyols: 0
       lactose: 0.09
     perServing:
-      fructan_g: 0.603
+      fructan_g: 0.602
       gos_g: 0.174
       excessFructose_g: 0.253
       lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.12
+      total_g: 1.119
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

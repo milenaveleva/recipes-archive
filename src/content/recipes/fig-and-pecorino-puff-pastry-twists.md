@@ -80,16 +80,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 802
-    protein_g: 3.6
-    fat_g: 12
-    satFat_g: 4.9
-    carbs_g: 17.7
+    energyKcal: 179
+    energyKj: 750
+    protein_g: 3.4
+    fat_g: 11.1
+    satFat_g: 4.6
+    carbs_g: 16.8
     fiber_g: 0.7
-    sugar_g: 5.8
+    sugar_g: 5.5
     sodium_mg: 140
-    availableCarb_g: 17
+    availableCarb_g: 16.1
   glycemic:
     gi: 55
     gl: 9
@@ -110,28 +110,28 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2.1
-    nr: 23
-    lim: 21
+    nrf: 3
+    nr: 24.3
+    lim: 21.3
     penalties:
-      satFat: 12.9
-      freeSugar: 4.9
-      sodium: 3.2
+      satFat: 12.8
+      freeSugar: 5.2
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
-        pct: 71
+        pct: 70
       - name: "pecorino"
         pct: 13
       - name: "honey"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 12
   processing:
-    minimallyProcessedPct: 15.8
-    ultraProcessedPct: 71.4
+    minimallyProcessedPct: 16.8
+    ultraProcessedPct: 70
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,6 +166,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

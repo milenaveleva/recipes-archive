@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -78,23 +78,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1594
-    protein_g: 14.8
-    fat_g: 31
+    energyKcal: 390
+    energyKj: 1630
+    protein_g: 14.9
+    fat_g: 31.1
     satFat_g: 11.7
-    carbs_g: 13.6
-    fiber_g: 6.1
-    sugar_g: 6.1
-    sodium_mg: 258
-    availableCarb_g: 7.4
+    carbs_g: 16.2
+    fiber_g: 7.2
+    sugar_g: 6.8
+    sodium_mg: 257
+    availableCarb_g: 8.9
   glycemic:
-    gi: 27
+    gi: 28
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 69
   nutriScore:
     grade: B
     points: 1
@@ -108,44 +108,44 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.6
-    nr: 52.9
-    lim: 18.3
+    nrf: 37.6
+    nr: 55.5
+    lim: 17.9
     penalties:
-      satFat: 15.4
+      satFat: 15
       freeSugar: 0
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 42
+        pct: 41
       - name: "ripe avocados"
-        pct: 31
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitC: 46
     vitB12: 44
-    vitC: 42
+    vitA: 30
     riboflavin: 29
     niacin: 29
     pantothenicAcid: 29
+    vitE: 28
     copper: 28
     vitK: 27
     folate: 26
-    vitA: 25
-    vitE: 25
     vitB6: 23
     zinc: 23
     phosphorus: 21
     calcium: 20
-    potassium: 18
+    potassium: 19
     manganese: 15
     thiamin: 12
     magnesium: 12
   processing:
-    minimallyProcessedPct: 57.8
+    minimallyProcessedPct: 58.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -154,15 +154,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.645
+    load: 5.649
     estimatedShare: 0
     ratios:
-      oligos: 5.645
+      oligos: 5.649
       fructose: 1.988
       polyols: 0
       lactose: 0.221
     perServing:
-      fructan_g: 1.065
+      fructan_g: 1.066
       gos_g: 0.064
       excessFructose_g: 0.298
       lactose_g: 0.221
@@ -175,7 +175,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

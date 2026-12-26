@@ -120,17 +120,17 @@ nutrition:
   perServing:
     energyKcal: 829
     energyKj: 3470
-    protein_g: 27.1
-    fat_g: 49.4
+    protein_g: 26.7
+    fat_g: 49.2
     satFat_g: 20.1
-    carbs_g: 76.7
-    fiber_g: 7.5
-    sugar_g: 8.3
+    carbs_g: 73.6
+    fiber_g: 7.3
+    sugar_g: 8.2
     sodium_mg: 37
-    availableCarb_g: 69.2
+    availableCarb_g: 66.3
   glycemic:
     gi: 64
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -149,8 +149,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.6
-    nr: 36.1
+    nrf: 22.6
+    nr: 35
     lim: 12.4
     penalties:
       satFat: 12.1
@@ -159,36 +159,36 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 35
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 22
       - name: "reduced-fat coconut milk"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 200
     copper: 98
-    niacin: 71
+    niacin: 70
     selenium: 70
     iron: 53
     magnesium: 51
     pantothenicAcid: 47
     phosphorus: 44
     calcium: 43
-    vitE: 42
     thiamin: 41
     zinc: 40
     vitB6: 38
+    vitE: 34
     potassium: 19
     vitK: 18
     choline: 17
     riboflavin: 16
     folate: 13
   processing:
-    minimallyProcessedPct: 63.5
-    ultraProcessedPct: 19
-    band: moderately-processed
+    minimallyProcessedPct: 60.7
+    ultraProcessedPct: 20.4
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
@@ -220,7 +220,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

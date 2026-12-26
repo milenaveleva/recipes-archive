@@ -119,8 +119,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 154
-    energyKj: 643
+    energyKcal: 160
+    energyKj: 671
     protein_g: 5.6
     fat_g: 5.9
     satFat_g: 1
@@ -143,28 +143,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 9
     band: high
-    nrf: 120.4
-    nr: 137.3
-    lim: 16.9
+    nrf: 115.3
+    nr: 131.6
+    lim: 16.2
     penalties:
-      satFat: 3.4
-      freeSugar: 11.7
+      satFat: 3.3
+      freeSugar: 11.2
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 41
+        pct: 42
       - name: "raw honey"
-        pct: 21
+        pct: 22
       - name: "carrots"
-        pct: 15
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -190,24 +190,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.552
-    estimatedShare: 0.002
+    load: 4.847
+    estimatedShare: 0.08
     ratios:
-      oligos: 1.854
+      oligos: 1.86
       fructose: 4.226
-      polyols: 0.55
+      polyols: 2.852
       lactose: 0
     perServing:
-      fructan_g: 0.307
+      fructan_g: 0.308
       gos_g: 0.125
       excessFructose_g: 0.634
       lactose_g: 0
-      sorbitol_g: 0.065
-      mannitol_g: 0.11
-      total_g: 1.242
+      sorbitol_g: 0.124
+      mannitol_g: 0.57
+      total_g: 1.762
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

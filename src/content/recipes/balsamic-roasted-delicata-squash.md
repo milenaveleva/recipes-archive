@@ -98,16 +98,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 80
-    energyKj: 335
+    energyKcal: 84
+    energyKj: 352
     protein_g: 1.5
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 19.6
+    carbs_g: 19.7
     fiber_g: 2.6
-    sugar_g: 4.7
+    sugar_g: 7.2
     sodium_mg: 64
-    availableCarb_g: 17.1
+    availableCarb_g: 17.2
   glycemic:
     gi: 59
     gl: 10
@@ -117,31 +117,31 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.008
   balance:
     score: 8
     band: high
-    nrf: 80.5
-    nr: 88.3
-    lim: 7.8
+    nrf: 76.2
+    nr: 83.6
+    lim: 7.4
     penalties:
       satFat: 0.4
-      freeSugar: 3.9
-      sodium: 3.5
+      freeSugar: 3.7
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "delicata squash"
-        pct: 75
+        pct: 76
       - name: "balsamic vinegar"
-        pct: 9
+        pct: 8
       - name: "honey"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,7 +156,7 @@ nutrition:
     potassium: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 95.3
+    minimallyProcessedPct: 95.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -169,26 +169,24 @@ nutrition:
     estimatedShare: 1
     ratios:
       oligos: 2.381
-      fructose: 4.209
+      fructose: 4.214
       polyols: 8.683
       lactose: 0
     perServing:
       fructan_g: 0.442
       gos_g: 0.034
-      excessFructose_g: 0.631
+      excessFructose_g: 0.632
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 1.737
-      total_g: 2.845
+      total_g: 2.846
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

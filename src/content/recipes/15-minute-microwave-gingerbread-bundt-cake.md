@@ -97,16 +97,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 518
+    energyKcal: 122
+    energyKj: 510
     protein_g: 5.2
     fat_g: 5
     satFat_g: 2.5
-    carbs_g: 15.6
+    carbs_g: 15.4
     fiber_g: 2.7
     sugar_g: 5.3
     sodium_mg: 62
-    availableCarb_g: 12.9
+    availableCarb_g: 12.6
   glycemic:
     gi: 50
     gl: 6
@@ -121,27 +121,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 21.4
-    nr: 40.5
-    lim: 19.1
+    nrf: 21.6
+    nr: 41.1
+    lim: 19.4
     penalties:
-      satFat: 10.2
-      freeSugar: 6.7
+      satFat: 10.4
+      freeSugar: 6.8
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 48
+        pct: 47
       - name: "gluten-free flour"
-        pct: 17
+        pct: 16
       - name: "vegan protein powder"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -149,8 +149,8 @@ nutrition:
     iron: 16
     manganese: 16
   processing:
-    minimallyProcessedPct: 10.6
-    ultraProcessedPct: 80.2
+    minimallyProcessedPct: 11.2
+    ultraProcessedPct: 79.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -162,11 +162,11 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.814
+    load: 0.811
     estimatedShare: 0
     ratios:
       oligos: 0.292
-      fructose: 0.814
+      fructose: 0.811
       polyols: 0
       lactose: 0
     perServing:
@@ -176,7 +176,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.21
+      total_g: 0.209
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

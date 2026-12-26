@@ -120,16 +120,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1310
-    protein_g: 29.9
+    energyKcal: 288
+    energyKj: 1204
+    protein_g: 23.2
     fat_g: 14.6
-    satFat_g: 2.2
-    carbs_g: 18.3
+    satFat_g: 2.1
+    carbs_g: 18.2
     fiber_g: 4
     sugar_g: 9.6
     sodium_mg: 353
-    availableCarb_g: 13.7
+    availableCarb_g: 13.6
   glycemic:
     gi: 33
     gl: 4
@@ -139,40 +139,40 @@ nutrition:
     measuredGiPct: 48
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 8
     band: high
-    nrf: 84.5
-    nr: 93
-    lim: 8.4
+    nrf: 85.6
+    nr: 94.7
+    lim: 9.1
     penalties:
-      satFat: 3.4
+      satFat: 3.7
       freeSugar: 0.1
-      sodium: 4.9
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 42
       - name: "cod fillet"
-        pct: 36
+        pct: 30
       - name: "canned chopped tomatoes"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 101
     vitK: 65
-    niacin: 44
-    vitE: 42
+    vitE: 37
+    niacin: 37
     copper: 28
     vitB6: 25
     potassium: 22
@@ -185,8 +185,8 @@ nutrition:
     pantothenicAcid: 12
     folate: 12
   processing:
-    minimallyProcessedPct: 89.4
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 87.6
+    ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,13 +215,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

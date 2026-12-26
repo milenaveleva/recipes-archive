@@ -114,9 +114,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1648
-    protein_g: 13.3
+    energyKcal: 389
+    energyKj: 1628
+    protein_g: 13.1
     fat_g: 28.3
     satFat_g: 6.3
     carbs_g: 22
@@ -125,7 +125,7 @@ nutrition:
     sodium_mg: 136
     availableCarb_g: 19
   glycemic:
-    gi: 66
+    gi: 65
     gl: 12
     giBand: medium
     glBand: medium
@@ -145,11 +145,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.2
+    nrf: 24.1
     nr: 33.9
-    lim: 9.7
+    lim: 9.8
     penalties:
-      satFat: 8
+      satFat: 8.1
       freeSugar: 0.2
       sodium: 1.5
     coverage: 1
@@ -157,7 +157,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "whole-wheat flour"
-        pct: 23
+        pct: 22
       - name: "plant-based cooking cream"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,7 +166,7 @@ nutrition:
     selenium: 53
     manganese: 46
     copper: 43
-    vitE: 40
+    vitE: 39
     riboflavin: 34
     niacin: 30
     pantothenicAcid: 24
@@ -182,8 +182,8 @@ nutrition:
     iron: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 71.7
-    ultraProcessedPct: 16.9
+    minimallyProcessedPct: 71.3
+    ultraProcessedPct: 17.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -193,21 +193,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.149
-    estimatedShare: 0.052
+    load: 3.362
+    estimatedShare: 0.049
     ratios:
       oligos: 3.086
       fructose: 0.166
-      polyols: 3.149
+      polyols: 3.362
       lactose: 0
     perServing:
       fructan_g: 0.496
       gos_g: 0.322
       excessFructose_g: 0.025
       lactose_g: 0
-      sorbitol_g: 0.035
-      mannitol_g: 0.63
-      total_g: 1.507
+      sorbitol_g: 0.034
+      mannitol_g: 0.672
+      total_g: 1.55
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

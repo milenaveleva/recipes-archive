@@ -72,16 +72,16 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 33
-    energyKj: 137
+    energyKcal: 34
+    energyKj: 142
     protein_g: 1.9
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 5.7
+    carbs_g: 5.6
     fiber_g: 0.4
     sugar_g: 2
     sodium_mg: 29
-    availableCarb_g: 5.3
+    availableCarb_g: 5.2
   glycemic:
     gi: 32
     gl: 1
@@ -96,32 +96,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.037
   balance:
     score: 10
     band: excellent
-    nrf: 285.2
-    nr: 303
-    lim: 17.8
+    nrf: 269
+    nr: 286.1
+    lim: 17.1
     penalties:
-      satFat: 1.5
-      freeSugar: 12.4
-      sodium: 3.9
-    coverage: 1
+      satFat: 1.4
+      freeSugar: 11.9
+      sodium: 3.7
+    coverage: 0.21
     energySources:
       - name: "parsley"
         pct: 37
-      - name: "wild blueberries"
-        pct: 18
+      - name: "lemon"
+        pct: 21
       - name: "fresh ginger"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 584
     vitC: 79
     manganese: 25
     vitA: 22
@@ -142,27 +141,25 @@ nutrition:
     estimatedShare: 0.009
     ratios:
       oligos: 1.244
-      fructose: 0.531
+      fructose: 0.487
       polyols: 0.054
       lactose: 0
     perServing:
       fructan_g: 0.24
       gos_g: 0.009
-      excessFructose_g: 0.08
+      excessFructose_g: 0.073
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
-      total_g: 0.339
+      total_g: 0.333
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

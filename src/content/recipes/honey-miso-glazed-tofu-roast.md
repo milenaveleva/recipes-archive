@@ -70,8 +70,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 410
-    energyKj: 1714
+    energyKcal: 432
+    energyKj: 1808
     protein_g: 36.2
     fat_g: 21.4
     satFat_g: 3
@@ -100,17 +100,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.5
-    nr: 69.4
-    lim: 17.9
+    nrf: 48.8
+    nr: 65.8
+    lim: 17
     penalties:
-      satFat: 3.7
-      freeSugar: 8
-      sodium: 6.3
+      satFat: 3.5
+      freeSugar: 7.6
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 70
+        pct: 71
       - name: "maple syrup"
         pct: 17
       - name: "avocado oil"
@@ -134,7 +134,7 @@ nutrition:
     potassium: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 24.6
+    minimallyProcessedPct: 23.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -163,8 +163,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
+    - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

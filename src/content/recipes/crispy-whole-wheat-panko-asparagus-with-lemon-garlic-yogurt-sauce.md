@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: green asparagus
     grams: 500
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -96,7 +96,7 @@ ingredients:
   - raw: grated zest of ½ lemon
     item: grated zest of ½ lemon
     grams: 3
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 15 g fresh parsley
@@ -119,23 +119,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 435
-    energyKj: 1821
-    protein_g: 25.2
-    fat_g: 25
-    satFat_g: 7
-    carbs_g: 29.8
-    fiber_g: 8.5
-    sugar_g: 6.7
+    energyKcal: 427
+    energyKj: 1787
+    protein_g: 24.2
+    fat_g: 25.1
+    satFat_g: 7.1
+    carbs_g: 30.4
+    fiber_g: 8.2
+    sugar_g: 7.7
     sodium_mg: 518
-    availableCarb_g: 21.3
+    availableCarb_g: 21.9
   glycemic:
-    gi: 57
+    gi: 55
     gl: 11
-    giBand: medium
+    giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -1
@@ -150,17 +150,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50
-    nr: 63.9
-    lim: 13.9
+    nrf: 51.6
+    nr: 65.9
+    lim: 14.3
     penalties:
-      satFat: 8
-      freeSugar: 0.7
-      sodium: 5.2
+      satFat: 8.3
+      freeSugar: 0.8
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "vegetable oil"
-        pct: 28
+        pct: 29
       - name: "whole-wheat panko breadcrumbs"
         pct: 22
       - name: "eggs"
@@ -169,29 +169,29 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 213
-    manganese: 61
-    selenium: 56
-    vitC: 53
-    niacin: 53
-    riboflavin: 52
-    thiamin: 44
+    copper: 71
+    selenium: 67
+    manganese: 58
+    riboflavin: 56
+    niacin: 52
+    iron: 44
+    thiamin: 42
     folate: 40
-    copper: 38
-    phosphorus: 35
+    vitE: 37
+    phosphorus: 37
+    pantothenicAcid: 33
     choline: 32
-    vitB6: 29
-    pantothenicAcid: 28
-    iron: 28
-    vitE: 27
-    calcium: 26
+    vitC: 31
+    zinc: 31
+    calcium: 28
+    vitB6: 27
+    vitA: 26
     vitB12: 24
-    potassium: 23
-    zinc: 23
-    magnesium: 21
-    vitA: 20
+    magnesium: 20
+    potassium: 17
   processing:
-    minimallyProcessedPct: 62.7
-    ultraProcessedPct: 23
+    minimallyProcessedPct: 63.6
+    ultraProcessedPct: 22.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -202,33 +202,31 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.064
-    estimatedShare: 0.817
+    load: 28.453
+    estimatedShare: 0.807
     ratios:
-      oligos: 30.064
-      fructose: 5.129
-      polyols: 1.233
-      lactose: 0.427
+      oligos: 28.453
+      fructose: 5.952
+      polyols: 1.161
+      lactose: 0.749
     perServing:
-      fructan_g: 5.968
+      fructan_g: 5.646
       gos_g: 0.108
-      excessFructose_g: 0.769
-      lactose_g: 0.427
+      excessFructose_g: 0.893
+      lactose_g: 0.749
       sorbitol_g: 0
-      mannitol_g: 0.247
-      total_g: 7.519
+      mannitol_g: 0.232
+      total_g: 7.628
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

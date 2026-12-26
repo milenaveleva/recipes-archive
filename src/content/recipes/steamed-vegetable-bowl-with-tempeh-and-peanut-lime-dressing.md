@@ -173,59 +173,59 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 430
-    energyKj: 1800
-    protein_g: 32.4
-    fat_g: 22
+    energyKcal: 445
+    energyKj: 1863
+    protein_g: 31.3
+    fat_g: 21.6
     satFat_g: 3.6
-    carbs_g: 35.2
-    fiber_g: 14.8
-    sugar_g: 14
+    carbs_g: 38.6
+    fiber_g: 14.3
+    sugar_g: 13.1
     sodium_mg: 383
-    availableCarb_g: 20.5
+    availableCarb_g: 24.3
   glycemic:
-    gi: 32
-    gl: 6
+    gi: 30
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: moderate
-    nrf: 69.7
-    nr: 79.7
-    lim: 10
+    nrf: 66.6
+    nr: 76.1
+    lim: 9.6
     penalties:
-      satFat: 4.2
-      freeSugar: 1.9
-      sodium: 3.9
+      satFat: 4
+      freeSugar: 1.8
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 31
-      - name: "frozen shelled edamame"
-        pct: 23
+        pct: 34
       - name: "peanut butter"
-        pct: 22
+        pct: 23
+      - name: "frozen shelled edamame"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 121
     manganese: 111
     copper: 99
-    niacin: 71
+    niacin: 70
     folate: 64
     riboflavin: 49
     magnesium: 48
@@ -251,21 +251,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.419
+    load: 7.424
     estimatedShare: 0.108
     ratios:
-      oligos: 7.419
-      fructose: 3.124
-      polyols: 0.597
+      oligos: 7.424
+      fructose: 3.119
+      polyols: 2.382
       lactose: 0
     perServing:
-      fructan_g: 1.266
+      fructan_g: 1.267
       gos_g: 0.415
-      excessFructose_g: 0.469
+      excessFructose_g: 0.468
       lactose_g: 0
-      sorbitol_g: 0.077
-      mannitol_g: 0.119
-      total_g: 2.345
+      sorbitol_g: 0.122
+      mannitol_g: 0.476
+      total_g: 2.749
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

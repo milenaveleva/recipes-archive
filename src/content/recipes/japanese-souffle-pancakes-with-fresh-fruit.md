@@ -135,8 +135,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1865
+    energyKcal: 451
+    energyKj: 1888
     protein_g: 11.3
     fat_g: 19.5
     satFat_g: 3.5
@@ -159,34 +159,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 16.9
-    nr: 35.1
-    lim: 18.2
+    score: 4
+    band: low
+    nrf: 16.2
+    nr: 34.2
+    lim: 18
     penalties:
-      satFat: 4
-      freeSugar: 11.1
+      satFat: 3.9
+      freeSugar: 11
       sodium: 3.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 21
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 20
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 48
     phosphorus: 40
     selenium: 39
-    vitE: 32
+    vitE: 30
     choline: 23
     riboflavin: 21
     niacin: 21
@@ -202,7 +202,7 @@ nutrition:
     vitK: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 97.7
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

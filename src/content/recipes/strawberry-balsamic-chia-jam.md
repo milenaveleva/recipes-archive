@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 300
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp balsamic vinegar
@@ -61,18 +61,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 23
-    energyKj: 97
+    energyKcal: 22
+    energyKj: 91
     protein_g: 0.6
-    fat_g: 0.8
+    fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 4.1
-    fiber_g: 1.2
-    sugar_g: 2.5
+    carbs_g: 3.7
+    fiber_g: 1.1
+    sugar_g: 2.4
     sodium_mg: 1
-    availableCarb_g: 2.8
+    availableCarb_g: 2.5
   glycemic:
-    gi: 47
+    gi: 48
     gl: 1
     giBand: low
     glBand: low
@@ -89,27 +89,27 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
+    score: 9
     band: high
-    nrf: 92.1
-    nr: 102.3
-    lim: 10.2
+    nrf: 113.4
+    nr: 124.3
+    lim: 10.8
     penalties:
       satFat: 1.4
-      freeSugar: 8.7
+      freeSugar: 9.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 39
+        pct: 42
       - name: "strawberries"
-        pct: 34
+        pct: 30
       - name: "maple syrup"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 11
+    vitC: 15
     manganese: 10
   processing:
     minimallyProcessedPct: 100
@@ -118,29 +118,28 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.835
+    load: 0.252
     estimatedShare: 0
     ratios:
       oligos: 0.109
-      fructose: 0.835
+      fructose: 0.252
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.015
       gos_g: 0.018
-      excessFructose_g: 0.125
+      excessFructose_g: 0.038
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.158
+      total_g: 0.071
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

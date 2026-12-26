@@ -38,7 +38,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -140,16 +140,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1983
-    protein_g: 18.2
-    fat_g: 23.3
+    energyKcal: 464
+    energyKj: 1942
+    protein_g: 17.8
+    fat_g: 23.2
     satFat_g: 6.7
     carbs_g: 50.1
     fiber_g: 6.9
     sugar_g: 19
     sodium_mg: 516
-    availableCarb_g: 42.3
+    availableCarb_g: 41.8
   glycemic:
     gi: 64
     gl: 27
@@ -171,17 +171,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.2
-    nr: 39.4
-    lim: 17.2
+    nrf: 22.3
+    nr: 39.8
+    lim: 17.6
     penalties:
-      satFat: 7.1
-      freeSugar: 5.4
-      sodium: 4.7
+      satFat: 7.2
+      freeSugar: 5.5
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough toast bread"
-        pct: 37
+        pct: 36
       - name: "raclette cheese"
         pct: 20
       - name: "extra virgin olive oil"
@@ -206,8 +206,8 @@ nutrition:
     pantothenicAcid: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 36.9
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 37.6
+    ultraProcessedPct: 2.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -217,21 +217,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.468
+    load: 21.328
     estimatedShare: 0
     ratios:
       oligos: 1.063
       fructose: 16.293
-      polyols: 5.175
+      polyols: 5.035
       lactose: 0.007
     perServing:
       fructan_g: 0.135
       gos_g: 0.182
       excessFructose_g: 2.444
       lactose_g: 0.007
-      sorbitol_g: 1.035
+      sorbitol_g: 1.007
       mannitol_g: 0
-      total_g: 3.804
+      total_g: 3.775
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -239,7 +239,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

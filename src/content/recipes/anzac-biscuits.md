@@ -122,16 +122,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 577
+    energyKcal: 140
+    energyKj: 585
     protein_g: 1.8
-    fat_g: 7.6
+    fat_g: 7.5
     satFat_g: 2.4
-    carbs_g: 17
-    fiber_g: 1.5
+    carbs_g: 16.9
+    fiber_g: 1.4
     sugar_g: 11.4
     sodium_mg: 3
-    availableCarb_g: 15.5
+    availableCarb_g: 15.4
   glycemic:
     gi: 56
     gl: 9
@@ -153,16 +153,16 @@ nutrition:
     score: 2
     band: poor
     nrf: -3.5
-    nr: 21.4
-    lim: 24.9
+    nr: 21
+    lim: 24.5
     penalties:
-      satFat: 8.9
-      freeSugar: 15.9
+      satFat: 8.7
+      freeSugar: 15.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 29
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 24
       - name: "desiccated coconut"

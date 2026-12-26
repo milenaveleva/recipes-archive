@@ -95,8 +95,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 641
-    energyKj: 2684
+    energyKcal: 640
+    energyKj: 2676
     protein_g: 19.5
     fat_g: 37.3
     satFat_g: 15.5
@@ -114,7 +114,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -125,19 +125,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2.6
-    nr: 26.4
+    nrf: 2.1
+    nr: 25.9
     lim: 23.8
     penalties:
       satFat: 12.1
-      freeSugar: 7.9
-      sodium: 3.7
+      freeSugar: 8
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "plain cream cheese"
-        pct: 32
+        pct: 33
       - name: "slices whole-wheat sandwich bread"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,7 +147,7 @@ nutrition:
     manganese: 64
     niacin: 40
     riboflavin: 37
-    vitE: 35
+    vitE: 31
     choline: 29
     vitA: 28
     copper: 28
@@ -163,8 +163,8 @@ nutrition:
     folate: 12
     vitK: 10
   processing:
-    minimallyProcessedPct: 39.7
-    ultraProcessedPct: 56.1
+    minimallyProcessedPct: 40.6
+    ultraProcessedPct: 55.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

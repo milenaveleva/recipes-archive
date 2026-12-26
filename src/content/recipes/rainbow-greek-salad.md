@@ -21,7 +21,7 @@ ingredients:
     note: halved
     grams: 75
     milliliters: 118.294
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: ½ cup red cherry tomatoes, halved
@@ -31,7 +31,7 @@ ingredients:
     note: halved
     grams: 75
     milliliters: 118.294
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: raw
   - raw: 1 cup cucumber, diced
@@ -123,23 +123,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 558
+    energyKcal: 141
+    energyKj: 592
     protein_g: 2.2
     fat_g: 10.2
     satFat_g: 1.6
-    carbs_g: 11.5
-    fiber_g: 4.9
-    sugar_g: 4.1
-    sodium_mg: 181
-    availableCarb_g: 6.5
+    carbs_g: 13
+    fiber_g: 5.5
+    sugar_g: 4.5
+    sodium_mg: 180
+    availableCarb_g: 7.4
   glycemic:
     gi: 30
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 31
   nutriScore:
     grade: A
     points: -4
@@ -154,25 +154,25 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 103.8
-    nr: 116.3
-    lim: 12.5
+    nrf: 103.9
+    nr: 115.7
+    lim: 11.8
     penalties:
-      satFat: 6.1
+      satFat: 5.8
       freeSugar: 0.4
-      sodium: 5.9
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 45
+        pct: 43
       - name: "olives"
         pct: 32
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 71
+    vitC: 73
+    vitE: 21
     copper: 20
-    vitE: 19
     iron: 17
     pantothenicAcid: 16
     vitB6: 14
@@ -182,7 +182,7 @@ nutrition:
     niacin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 67.6
+    minimallyProcessedPct: 68.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -191,21 +191,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.628
+    load: 2.63
     estimatedShare: 0.019
     ratios:
-      oligos: 2.628
+      oligos: 2.63
       fructose: 1.511
-      polyols: 0.166
+      polyols: 0.053
       lactose: 0
     perServing:
-      fructan_g: 0.496
+      fructan_g: 0.497
       gos_g: 0.029
       excessFructose_g: 0.227
       lactose_g: 0
       sorbitol_g: 0.011
-      mannitol_g: 0.033
-      total_g: 0.796
+      mannitol_g: 0.002
+      total_g: 0.766
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -213,7 +213,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

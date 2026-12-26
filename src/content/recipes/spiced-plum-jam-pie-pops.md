@@ -108,8 +108,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 814
+    energyKcal: 193
+    energyKj: 807
     protein_g: 2.1
     fat_g: 6
     satFat_g: 0.8
@@ -139,11 +139,11 @@ nutrition:
     score: 1
     band: poor
     nrf: -5
-    nr: 16.8
-    lim: 21.7
+    nr: 16.9
+    lim: 21.9
     penalties:
       satFat: 2.2
-      freeSugar: 19.3
+      freeSugar: 19.4
       sodium: 0.2
     coverage: 1
     energySources:
@@ -152,14 +152,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "whole-wheat flour"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 21
     copper: 10
   processing:
-    minimallyProcessedPct: 60.7
+    minimallyProcessedPct: 60.8
     ultraProcessedPct: 38.1
     band: highly-processed
     containsUltraProcessed: true

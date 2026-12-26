@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -93,19 +93,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 832
-    energyKj: 3482
-    protein_g: 22.7
-    fat_g: 33.2
+    energyKcal: 830
+    energyKj: 3471
+    protein_g: 22.9
+    fat_g: 33.4
     satFat_g: 7.3
-    carbs_g: 116.2
-    fiber_g: 10
-    sugar_g: 17.1
-    sodium_mg: 1043
-    availableCarb_g: 106.2
+    carbs_g: 114.3
+    fiber_g: 9.6
+    sugar_g: 18
+    sodium_mg: 1041
+    availableCarb_g: 104.7
   glycemic:
-    gi: 64
-    gl: 68
+    gi: 63
+    gl: 66
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -117,16 +117,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 5
     band: moderate
-    nrf: 18.9
-    nr: 28.8
-    lim: 9.8
+    nrf: 20.2
+    nr: 30.1
+    lim: 9.9
     penalties:
       satFat: 4.4
       freeSugar: 0
@@ -134,35 +134,35 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 53
+        pct: 51
       - name: "extra virgin olive oil"
         pct: 25
-      - name: "Parmesan"
+      - name: "canned sweetcorn"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 43
-    vitE: 39
+    vitC: 50
+    vitE: 36
     niacin: 34
     vitK: 29
-    calcium: 22
+    calcium: 21
     magnesium: 19
     phosphorus: 19
     folate: 17
     potassium: 17
+    vitA: 16
     riboflavin: 15
     manganese: 15
     copper: 14
     pantothenicAcid: 11
-    iron: 11
     zinc: 11
     thiamin: 10
     vitB6: 10
     vitB12: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 29.3
+    minimallyProcessedPct: 30.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -171,29 +171,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.355
-    estimatedShare: 0.736
+    load: 10.363
+    estimatedShare: 0.735
     ratios:
-      oligos: 10.355
+      oligos: 10.363
       fructose: 2.54
       polyols: 1.877
       lactose: 0.022
     perServing:
-      fructan_g: 2.037
+      fructan_g: 2.038
       gos_g: 0.034
       excessFructose_g: 0.381
       lactose_g: 0.022
       sorbitol_g: 0.375
       mannitol_g: 0
-      total_g: 2.85
+      total_g: 2.851
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

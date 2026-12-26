@@ -33,7 +33,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 50 g Parmesan or Grana Padano cheese, grated
@@ -79,15 +79,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1274
-    protein_g: 17.3
+    energyKcal: 297
+    energyKj: 1242
+    protein_g: 16.9
     fat_g: 17
-    satFat_g: 6.4
+    satFat_g: 6.5
     carbs_g: 21.8
     fiber_g: 5.3
     sugar_g: 11.2
-    sodium_mg: 444
+    sodium_mg: 443
     availableCarb_g: 16.4
   glycemic:
     gi: 31
@@ -110,21 +110,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 88.1
-    nr: 104.9
-    lim: 16.8
+    nrf: 90.1
+    nr: 107.6
+    lim: 17.5
     penalties:
-      satFat: 10.5
+      satFat: 11
       freeSugar: 0
-      sodium: 6.3
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "Parmesan or Grana Padano cheese"
-        pct: 32
+        pct: 31
       - name: "carrots"
-        pct: 24
+        pct: 23
       - name: "plain creamy or Greek yogurt"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -138,9 +138,9 @@ nutrition:
     selenium: 24
     vitC: 20
     vitB6: 20
+    vitE: 16
     pantothenicAcid: 16
     potassium: 16
-    vitE: 15
     copper: 15
     manganese: 15
     zinc: 14
@@ -148,41 +148,40 @@ nutrition:
     folate: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 67.8
+    minimallyProcessedPct: 68.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 4.805
-    estimatedShare: 0
+    load: 9.074
+    estimatedShare: 1
     ratios:
-      oligos: 4.805
+      oligos: 4.825
       fructose: 0.04
-      polyols: 1.75
-      lactose: 1.853
+      polyols: 9.074
+      lactose: 2.827
     perServing:
-      fructan_g: 0.936
+      fructan_g: 0.94
       gos_g: 0.025
       excessFructose_g: 0.006
-      lactose_g: 1.853
-      sorbitol_g: 0
-      mannitol_g: 0.35
-      total_g: 3.17
+      lactose_g: 2.827
+      sorbitol_g: 0.188
+      mannitol_g: 1.815
+      total_g: 5.801
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

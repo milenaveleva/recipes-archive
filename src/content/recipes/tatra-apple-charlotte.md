@@ -117,8 +117,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1724
+    energyKcal: 408
+    energyKj: 1709
     protein_g: 7.1
     fat_g: 13.9
     satFat_g: 2.1
@@ -147,19 +147,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.7
-    nr: 30.4
-    lim: 10.7
+    nrf: 19.9
+    nr: 30.7
+    lim: 10.8
     penalties:
       satFat: 2.6
-      freeSugar: 7.1
+      freeSugar: 7.2
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "apples"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,8 +179,8 @@ nutrition:
     vitB6: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 93.5
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 93.7
+    ultraProcessedPct: 6.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -191,21 +191,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 52.255
+    load: 53.527
     estimatedShare: 0
     ratios:
       oligos: 1.674
       fructose: 49.442
-      polyols: 2.813
+      polyols: 4.085
       lactose: 0.013
     perServing:
       fructan_g: 0.36
       gos_g: 0.143
       excessFructose_g: 7.416
       lactose_g: 0.013
-      sorbitol_g: 0.563
+      sorbitol_g: 0.817
       mannitol_g: 0
-      total_g: 8.494
+      total_g: 8.748
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -213,9 +213,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

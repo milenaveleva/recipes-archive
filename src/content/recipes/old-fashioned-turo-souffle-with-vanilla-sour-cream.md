@@ -65,7 +65,7 @@ ingredients:
     group: For the soufflé
     item: zest of 1 organic lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 50 g raisins
@@ -117,11 +117,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 547
-    energyKj: 2289
-    protein_g: 27.7
+    energyKj: 2290
+    protein_g: 26.9
     fat_g: 28.9
     satFat_g: 11.4
-    carbs_g: 44.5
+    carbs_g: 44.6
     fiber_g: 2.4
     sugar_g: 28.7
     sodium_mg: 180
@@ -146,8 +146,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.1
-    nr: 27.8
+    nrf: 10
+    nr: 27.6
     lim: 17.6
     penalties:
       satFat: 10.5
@@ -156,7 +156,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 16
       - name: "eggs"
@@ -165,7 +165,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 33
-    niacin: 32
+    niacin: 31
     choline: 22
     vitE: 21
     riboflavin: 20
@@ -181,8 +181,8 @@ nutrition:
     potassium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 91.4
-    ultraProcessedPct: 8.6
+    minimallyProcessedPct: 91.9
+    ultraProcessedPct: 8.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -193,21 +193,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.954
+    load: 9.957
     estimatedShare: 0
     ratios:
-      oligos: 1.356
-      fructose: 9.954
+      oligos: 1.355
+      fructose: 9.957
       polyols: 0
       lactose: 3.863
     perServing:
       fructan_g: 0.183
       gos_g: 0.211
-      excessFructose_g: 1.493
+      excessFructose_g: 1.494
       lactose_g: 3.863
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.75
+      total_g: 5.751
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -72,47 +72,47 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 76
-    energyKj: 316
+    energyKcal: 80
+    energyKj: 334
     protein_g: 2.6
     fat_g: 4.8
     satFat_g: 0.7
-    carbs_g: 6.8
+    carbs_g: 7.1
     fiber_g: 1.3
-    sugar_g: 1.7
+    sugar_g: 2.5
     sodium_mg: 11
-    availableCarb_g: 5.5
+    availableCarb_g: 5.8
   glycemic:
     gi: 33
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 54
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 51.2
-    nr: 56.9
-    lim: 5.7
+    nrf: 48.5
+    nr: 53.9
+    lim: 5.4
     penalties:
-      satFat: 4.5
+      satFat: 4.2
       freeSugar: 0.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 68
+        pct: 66
       - name: "soy yogurt"
         pct: 22
       - name: "red chili pepper"
@@ -124,8 +124,8 @@ nutrition:
     vitC: 17
     thiamin: 11
   processing:
-    minimallyProcessedPct: 78.5
-    ultraProcessedPct: 21.5
+    minimallyProcessedPct: 78
+    ultraProcessedPct: 22
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -157,7 +157,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

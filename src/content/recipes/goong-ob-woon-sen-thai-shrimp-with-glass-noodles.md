@@ -145,72 +145,72 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 563
-    energyKj: 2356
-    protein_g: 23.3
+    energyKcal: 528
+    energyKj: 2209
+    protein_g: 18.2
     fat_g: 14.9
     satFat_g: 2.2
-    carbs_g: 85
+    carbs_g: 81.5
     fiber_g: 2.2
     sugar_g: 8.2
-    sodium_mg: 1215
-    availableCarb_g: 82.8
+    sodium_mg: 1211
+    availableCarb_g: 79.3
   glycemic:
     gi: 39
-    gl: 31
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 5
     band: moderate
-    nrf: 19.3
-    nr: 33.2
-    lim: 13.9
+    nrf: 18.3
+    nr: 33.1
+    lim: 14.8
     penalties:
-      satFat: 2
-      freeSugar: 2.6
-      sodium: 9.4
+      satFat: 2.1
+      freeSugar: 2.8
+      sodium: 10
     coverage: 1
     energySources:
       - name: "mung bean glass noodles"
         pct: 50
       - name: "shrimp"
-        pct: 19
+        pct: 16
       - name: "toasted sesame oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 67
-    vitE: 38
-    niacin: 30
-    iron: 29
+    vitE: 39
+    iron: 26
     manganese: 25
-    copper: 22
+    niacin: 24
+    copper: 21
     magnesium: 20
     calcium: 17
-    choline: 16
+    choline: 15
     selenium: 15
-    thiamin: 13
     potassium: 13
-    vitB6: 11
     vitC: 10
+    thiamin: 10
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 97
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 96.7
+    ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -224,17 +224,17 @@ nutrition:
     estimatedShare: 0.002
     ratios:
       oligos: 13.018
-      fructose: 1.553
+      fructose: 1.486
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.844
       gos_g: 1.165
-      excessFructose_g: 0.233
+      excessFructose_g: 0.223
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.242
+      total_g: 3.232
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -243,9 +243,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

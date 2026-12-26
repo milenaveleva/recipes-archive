@@ -124,19 +124,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 624
-    energyKj: 2609
+    energyKcal: 622
+    energyKj: 2603
     protein_g: 24.8
     fat_g: 26.9
     satFat_g: 4.8
-    carbs_g: 80.4
+    carbs_g: 78.6
     fiber_g: 15
-    sugar_g: 14
+    sugar_g: 13.9
     sodium_mg: 188
-    availableCarb_g: 64
+    availableCarb_g: 61.5
   glycemic:
     gi: 44
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -155,8 +155,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.1
-    nr: 59.3
+    nrf: 54.2
+    nr: 59.5
     lim: 5.3
     penalties:
       satFat: 3.9
@@ -165,7 +165,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 19
       - name: "flaked almonds"
@@ -193,7 +193,7 @@ nutrition:
     calcium: 22
     choline: 17
   processing:
-    minimallyProcessedPct: 92.1
+    minimallyProcessedPct: 92.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -205,18 +205,18 @@ nutrition:
     load: 21.128
     estimatedShare: 0
     ratios:
-      oligos: 3.113
+      oligos: 3.124
       fructose: 11.319
       polyols: 21.128
       lactose: 0.014
     perServing:
-      fructan_g: 0.623
+      fructan_g: 0.625
       gos_g: 0.085
       excessFructose_g: 1.698
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 4.226
-      total_g: 6.646
+      total_g: 6.648
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -229,6 +229,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

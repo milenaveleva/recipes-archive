@@ -51,7 +51,7 @@ ingredients:
     group: Main ingredients
     item: zest of ½ organic lemon
     grams: 1.5
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: fried
   - raw: 2 eggs
@@ -99,16 +99,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1218
-    energyKj: 5095
-    protein_g: 31
+    energyKcal: 1201
+    energyKj: 5025
+    protein_g: 30.9
     fat_g: 59.2
     satFat_g: 10.2
-    carbs_g: 142.2
+    carbs_g: 142.1
     fiber_g: 11.9
-    sugar_g: 53.5
+    sugar_g: 53.3
     sodium_mg: 218
-    availableCarb_g: 130.3
+    availableCarb_g: 130.2
   glycemic:
     gi: 65
     gl: 84
@@ -118,7 +118,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -129,19 +129,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.5
-    nr: 33.8
-    lim: 12.4
+    nrf: 20.3
+    nr: 32.9
+    lim: 12.5
     penalties:
       satFat: 4.2
-      freeSugar: 7.4
+      freeSugar: 7.5
       sodium: 0.8
     coverage: 1
     energySources:
-      - name: "whole-wheat semolina"
-        pct: 33
       - name: "extra virgin olive oil"
         pct: 33
+      - name: "whole-wheat semolina"
+        pct: 32
       - name: "eggs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -150,16 +150,16 @@ nutrition:
     manganese: 185
     vitC: 108
     selenium: 104
-    vitE: 83
     copper: 72
     niacin: 69
+    vitE: 67
     choline: 52
     phosphorus: 51
     zinc: 47
     riboflavin: 46
-    thiamin: 44
+    thiamin: 43
     magnesium: 41
-    pantothenicAcid: 38
+    pantothenicAcid: 37
     iron: 35
     vitB12: 32
     vitB6: 27
@@ -168,8 +168,8 @@ nutrition:
     folate: 17
     potassium: 14
   processing:
-    minimallyProcessedPct: 88.1
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 87.9
+    ultraProcessedPct: 4.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -179,21 +179,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.86
+    load: 13.85
     estimatedShare: 0
     ratios:
-      oligos: 5.685
-      fructose: 13.86
+      oligos: 5.682
+      fructose: 13.85
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.251
       gos_g: 0.453
-      excessFructose_g: 2.079
+      excessFructose_g: 2.077
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.784
+      total_g: 3.781
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

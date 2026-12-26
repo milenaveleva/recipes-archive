@@ -127,23 +127,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 595
-    energyKj: 2490
-    protein_g: 28.7
-    fat_g: 17.2
+    energyKcal: 584
+    energyKj: 2445
+    protein_g: 28.2
+    fat_g: 16.9
     satFat_g: 2.6
-    carbs_g: 89.1
-    fiber_g: 12.7
+    carbs_g: 86
+    fiber_g: 11.4
     sugar_g: 11.9
     sodium_mg: 729
-    availableCarb_g: 74.9
+    availableCarb_g: 73.2
   glycemic:
     gi: 66
-    gl: 50
+    gl: 48
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: 0
@@ -158,21 +158,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
+    nrf: 44.6
     nr: 53.3
-    lim: 8.6
+    lim: 8.7
     penalties:
       satFat: 2.2
       freeSugar: 1.1
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 49
+        pct: 46
       - name: "extra-firm tofu"
-        pct: 24
+        pct: 26
       - name: "frozen mixed vegetables"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -196,8 +196,8 @@ nutrition:
     vitE: 15
     vitC: 14
   processing:
-    minimallyProcessedPct: 69.5
-    ultraProcessedPct: 5.1
+    minimallyProcessedPct: 67.3
+    ultraProcessedPct: 5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -207,26 +207,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.235
+    load: 15.25
     estimatedShare: 0.073
     ratios:
-      oligos: 15.235
-      fructose: 0.791
+      oligos: 15.25
+      fructose: 0.776
       polyols: 6.745
       lactose: 0
     perServing:
-      fructan_g: 2.774
+      fructan_g: 2.777
       gos_g: 0.378
-      excessFructose_g: 0.119
+      excessFructose_g: 0.116
       lactose_g: 0
       sorbitol_g: 0.16
       mannitol_g: 1.349
-      total_g: 4.78
+      total_g: 4.781
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

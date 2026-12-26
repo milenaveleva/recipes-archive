@@ -96,8 +96,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 980
+    energyKcal: 235
+    energyKj: 985
     protein_g: 3.8
     fat_g: 10.3
     satFat_g: 1.4
@@ -126,8 +126,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.5
-    nr: 24.8
+    nrf: 14.4
+    nr: 24.7
     lim: 10.3
     penalties:
       satFat: 2.9
@@ -136,7 +136,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "fine yellow cornmeal"
-        pct: 30
+        pct: 29
       - name: "brown rice flour"
         pct: 19
       - name: "canola oil"

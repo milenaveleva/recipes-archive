@@ -114,9 +114,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1997
-    protein_g: 26.5
+    energyKcal: 464
+    energyKj: 1941
+    protein_g: 26.1
     fat_g: 23.9
     satFat_g: 10.8
     carbs_g: 38.9
@@ -138,24 +138,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
     score: 5
     band: moderate
-    nrf: 22.8
-    nr: 42
-    lim: 19.2
+    nrf: 23.2
+    nr: 43
+    lim: 19.8
     penalties:
-      satFat: 11.3
+      satFat: 11.7
       freeSugar: 1.2
-      sodium: 6.7
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-grain sourdough bread"
-        pct: 40
+        pct: 39
       - name: "trappista cheese"
         pct: 31
       - name: "eggs"
@@ -165,7 +165,7 @@ nutrition:
   micronutrients:
     manganese: 80
     selenium: 74
-    niacin: 50
+    niacin: 49
     phosphorus: 40
     riboflavin: 38
     calcium: 34
@@ -183,8 +183,8 @@ nutrition:
     vitB6: 18
     folate: 17
   processing:
-    minimallyProcessedPct: 21.3
-    ultraProcessedPct: 34.4
+    minimallyProcessedPct: 21.5
+    ultraProcessedPct: 34.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

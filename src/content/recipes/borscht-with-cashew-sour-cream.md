@@ -164,15 +164,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1689
+    energyKcal: 411
+    energyKj: 1719
     protein_g: 13.2
     fat_g: 16.2
     satFat_g: 2.9
     carbs_g: 58.3
     fiber_g: 10.6
     sugar_g: 23.6
-    sodium_mg: 1170
+    sodium_mg: 1176
     availableCarb_g: 47.8
   glycemic:
     gi: 50
@@ -195,44 +195,44 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.8
-    nr: 64.7
-    lim: 18.9
+    nrf: 47.4
+    nr: 66
+    lim: 18.6
     penalties:
-      satFat: 3.7
-      freeSugar: 2.7
-      sodium: 12.6
+      satFat: 3.6
+      freeSugar: 2.6
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 48
+        pct: 50
       - name: "potatoes"
-        pct: 16
+        pct: 15
       - name: "beetroot"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 116
+    copper: 117
     vitK: 88
-    manganese: 60
-    vitC: 57
+    vitC: 63
+    manganese: 63
     vitB6: 44
+    folate: 42
     magnesium: 41
-    folate: 37
-    thiamin: 33
+    thiamin: 34
     vitA: 31
     niacin: 30
-    phosphorus: 29
-    potassium: 28
-    zinc: 28
-    iron: 27
-    pantothenicAcid: 21
+    phosphorus: 30
+    potassium: 30
+    zinc: 29
+    iron: 28
+    pantothenicAcid: 25
     riboflavin: 18
     selenium: 17
   processing:
-    minimallyProcessedPct: 95.7
-    ultraProcessedPct: 4.3
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 4.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -242,21 +242,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.488
+    load: 19.492
     estimatedShare: 0.407
     ratios:
-      oligos: 19.488
+      oligos: 19.492
       fructose: 3.457
-      polyols: 0.308
+      polyols: 1.555
       lactose: 0
     perServing:
-      fructan_g: 3.106
+      fructan_g: 3.107
       gos_g: 1.19
       excessFructose_g: 0.519
       lactose_g: 0
-      sorbitol_g: 0.062
-      mannitol_g: 0.06
-      total_g: 4.936
+      sorbitol_g: 0.094
+      mannitol_g: 0.311
+      total_g: 5.22
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

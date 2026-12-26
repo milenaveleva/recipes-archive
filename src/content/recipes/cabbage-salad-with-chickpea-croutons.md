@@ -36,7 +36,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: Pinch of paprika
@@ -73,7 +73,7 @@ ingredients:
     quantity: 1
     item: Zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 90 ml lemon juice
@@ -204,23 +204,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1704
-    protein_g: 15.5
+    energyKcal: 401
+    energyKj: 1680
+    protein_g: 15.4
     fat_g: 21.6
-    satFat_g: 2.8
-    carbs_g: 42.8
-    fiber_g: 10.8
-    sugar_g: 10.6
+    satFat_g: 2.9
+    carbs_g: 41.8
+    fiber_g: 10.9
+    sugar_g: 10.4
     sodium_mg: 323
-    availableCarb_g: 32
+    availableCarb_g: 30.9
   glycemic:
     gi: 36
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -5
@@ -228,35 +228,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
     score: 6
     band: moderate
-    nrf: 47.3
-    nr: 55.2
-    lim: 7.9
+    nrf: 48.1
+    nr: 56.2
+    lim: 8.1
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 1
-      sodium: 3.4
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 40
+        pct: 38
       - name: "extra-virgin olive oil"
         pct: 22
       - name: "hummus"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 136
     manganese: 114
     thiamin: 73
-    vitC: 63
+    vitC: 64
     folate: 54
     copper: 45
     niacin: 31
@@ -271,7 +271,7 @@ nutrition:
     potassium: 14
     choline: 12
   processing:
-    minimallyProcessedPct: 90.7
+    minimallyProcessedPct: 90.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -280,21 +280,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.969
+    load: 4.97
     estimatedShare: 0.22
     ratios:
-      oligos: 4.969
-      fructose: 0.999
-      polyols: 0.322
+      oligos: 4.97
+      fructose: 1.002
+      polyols: 0.309
       lactose: 0.004
     perServing:
       fructan_g: 0.853
       gos_g: 0.481
       excessFructose_g: 0.15
       lactose_g: 0.004
-      sorbitol_g: 0.064
+      sorbitol_g: 0.062
       mannitol_g: 0
-      total_g: 1.552
+      total_g: 1.55
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -302,11 +302,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

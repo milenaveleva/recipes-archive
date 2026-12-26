@@ -228,29 +228,29 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 814
-    energyKj: 3404
-    protein_g: 37.7
-    fat_g: 37.1
-    satFat_g: 5.6
-    carbs_g: 96.7
-    fiber_g: 21.4
-    sugar_g: 17.2
+    energyKcal: 819
+    energyKj: 3426
+    protein_g: 36.7
+    fat_g: 36.7
+    satFat_g: 5.5
+    carbs_g: 96.4
+    fiber_g: 22.1
+    sugar_g: 17
     sodium_mg: 598
-    availableCarb_g: 75.2
+    availableCarb_g: 74.4
   glycemic:
     gi: 48
     gl: 35
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 0.97
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -259,9 +259,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.7
-    nr: 63.4
-    lim: 7.6
+    nrf: 55.5
+    nr: 63
+    lim: 7.5
     penalties:
       satFat: 3.4
       freeSugar: 1
@@ -269,11 +269,11 @@ nutrition:
     coverage: 0.99
     energySources:
       - name: "quinoa"
-        pct: 35
+        pct: 34
       - name: "tahini"
-        pct: 21
+        pct: 22
       - name: "frozen shelled edamame"
-        pct: 12
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -283,24 +283,24 @@ nutrition:
     folate: 99
     thiamin: 92
     magnesium: 80
-    niacin: 79
+    niacin: 78
     vitC: 74
     phosphorus: 73
     riboflavin: 68
     zinc: 63
     vitB6: 62
-    pantothenicAcid: 56
+    pantothenicAcid: 59
     iron: 54
     vitA: 46
     potassium: 43
+    selenium: 43
     vitB12: 41
     calcium: 36
-    selenium: 32
     vitE: 31
     choline: 27
   processing:
-    minimallyProcessedPct: 92.2
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 91.9
+    ultraProcessedPct: 1.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -311,21 +311,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.067
+    load: 10.071
     estimatedShare: 0.2
     ratios:
-      oligos: 10.067
+      oligos: 10.071
       fructose: 4.493
-      polyols: 1.485
+      polyols: 2.295
       lactose: 0
     perServing:
-      fructan_g: 1.515
+      fructan_g: 1.516
       gos_g: 0.929
       excessFructose_g: 0.674
       lactose_g: 0
-      sorbitol_g: 0.076
-      mannitol_g: 0.297
-      total_g: 3.492
+      sorbitol_g: 0.114
+      mannitol_g: 0.459
+      total_g: 3.693
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

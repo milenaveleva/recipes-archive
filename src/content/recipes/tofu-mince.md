@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 60 ml low-sodium soy sauce
@@ -189,23 +189,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 577
-    energyKj: 2415
-    protein_g: 28.7
-    fat_g: 17.1
+    energyKcal: 562
+    energyKj: 2351
+    protein_g: 28.4
+    fat_g: 16.9
     satFat_g: 2.7
-    carbs_g: 81.9
-    fiber_g: 9.7
+    carbs_g: 78.8
+    fiber_g: 9.6
     sugar_g: 10.1
     sodium_mg: 605
-    availableCarb_g: 72.2
+    availableCarb_g: 69.3
   glycemic:
     gi: 67
-    gl: 48
+    gl: 46
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: 0
@@ -220,27 +220,27 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.5
-    nr: 45.1
-    lim: 8.6
+    nrf: 37.3
+    nr: 46.1
+    lim: 8.8
     penalties:
       satFat: 2.4
-      freeSugar: 1.6
-      sodium: 4.6
+      freeSugar: 1.7
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 51
+        pct: 48
       - name: "shelled edamame"
         pct: 17
       - name: "super firm tofu"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 175
     copper: 84
-    niacin: 72
+    niacin: 71
     folate: 69
     vitK: 55
     magnesium: 51
@@ -257,9 +257,9 @@ nutrition:
     potassium: 21
     choline: 19
     vitC: 17
-    vitE: 12
+    vitE: 11
   processing:
-    minimallyProcessedPct: 82.2
+    minimallyProcessedPct: 80.4
     ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
@@ -274,28 +274,28 @@ nutrition:
     estimatedShare: 0.127
     ratios:
       oligos: 4.169
-      fructose: 4.039
-      polyols: 0.35
+      fructose: 4.029
+      polyols: 0.025
       lactose: 0
     perServing:
       fructan_g: 0.501
       gos_g: 0.538
-      excessFructose_g: 0.606
+      excessFructose_g: 0.604
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.07
-      total_g: 1.716
+      mannitol_g: 0.005
+      total_g: 1.649
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

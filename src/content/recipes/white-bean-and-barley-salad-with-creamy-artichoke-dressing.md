@@ -182,19 +182,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 563
-    energyKj: 2354
-    protein_g: 25.9
-    fat_g: 13.3
+    energyKcal: 547
+    energyKj: 2287
+    protein_g: 25.5
+    fat_g: 13.2
     satFat_g: 2.4
-    carbs_g: 93.8
-    fiber_g: 18.2
-    sugar_g: 10.9
-    sodium_mg: 168
-    availableCarb_g: 75.6
+    carbs_g: 90.4
+    fiber_g: 17.9
+    sugar_g: 10.6
+    sodium_mg: 173
+    availableCarb_g: 72.6
   glycemic:
     gi: 32
-    gl: 23
+    gl: 22
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -213,19 +213,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.3
-    nr: 54.8
-    lim: 3.5
+    nrf: 52.4
+    nr: 56
+    lim: 3.6
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0.1
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "hulless barley"
-        pct: 46
+        pct: 45
       - name: "pumpkin seeds"
-        pct: 16
+        pct: 17
       - name: "white beans"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -249,7 +249,7 @@ nutrition:
     pantothenicAcid: 19
     vitE: 13
   processing:
-    minimallyProcessedPct: 88.3
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -258,29 +258,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.937
-    estimatedShare: 0.336
+    load: 18.902
+    estimatedShare: 0.335
     ratios:
-      oligos: 18.937
+      oligos: 18.902
       fructose: 3.213
-      polyols: 0.036
+      polyols: 0.03
       lactose: 0
     perServing:
-      fructan_g: 3.512
+      fructan_g: 3.505
       gos_g: 1.003
       excessFructose_g: 0.482
       lactose_g: 0
-      sorbitol_g: 0.007
+      sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 5.004
+      total_g: 4.996
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

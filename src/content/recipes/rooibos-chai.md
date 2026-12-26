@@ -90,8 +90,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 70
-    energyKj: 293
+    energyKcal: 74
+    energyKj: 311
     protein_g: 0.8
     fat_g: 7
     satFat_g: 6.2
@@ -121,25 +121,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -17.1
-    nr: 27.6
-    lim: 44.7
+    nrf: -16.2
+    nr: 26
+    lim: 42.2
     penalties:
-      satFat: 44.4
+      satFat: 41.8
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 91
+        pct: 92
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 26
     copper: 12
   processing:
-    minimallyProcessedPct: 8.7
-    ultraProcessedPct: 91.3
+    minimallyProcessedPct: 7.8
+    ultraProcessedPct: 92.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -169,6 +169,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

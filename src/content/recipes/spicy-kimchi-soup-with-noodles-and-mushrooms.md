@@ -72,7 +72,7 @@ ingredients:
     quantity: 1
     item: red chili
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 4 tbsp gochujang (Korean chili paste)
@@ -160,23 +160,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 577
-    energyKj: 2413
-    protein_g: 16.8
-    fat_g: 24.6
-    satFat_g: 3.7
-    carbs_g: 75.5
+    energyKcal: 530
+    energyKj: 2219
+    protein_g: 16.9
+    fat_g: 20.9
+    satFat_g: 3.1
+    carbs_g: 73.1
     fiber_g: 8.7
-    sugar_g: 8.9
-    sodium_mg: 1199
-    availableCarb_g: 66.6
+    sugar_g: 9
+    sodium_mg: 1237
+    availableCarb_g: 64.2
   glycemic:
     gi: 55
-    gl: 36
+    gl: 35
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: B
     points: 2
@@ -191,45 +191,46 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.5
-    nr: 32.2
-    lim: 13.7
+    nrf: 20.6
+    nr: 35.2
+    lim: 14.6
     penalties:
-      satFat: 3.2
-      freeSugar: 1.4
-      sodium: 9
+      satFat: 3
+      freeSugar: 1.5
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "whole-wheat egg noodles"
-        pct: 53
+        pct: 55
       - name: "sunflower oil"
-        pct: 10
+        pct: 11
       - name: "sesame oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 122
-    vitK: 113
-    niacin: 54
-    copper: 49
+    vitK: 114
+    niacin: 56
+    copper: 50
     riboflavin: 46
-    manganese: 40
-    vitB6: 35
-    iron: 35
-    vitE: 30
-    pantothenicAcid: 30
+    manganese: 41
+    vitB6: 37
+    iron: 37
+    pantothenicAcid: 32
+    folate: 27
     zinc: 25
-    folate: 24
     phosphorus: 24
+    vitE: 22
     magnesium: 21
     choline: 20
     thiamin: 15
-    potassium: 14
+    potassium: 15
+    vitC: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 83.7
-    ultraProcessedPct: 6.6
+    minimallyProcessedPct: 88.7
+    ultraProcessedPct: 7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -243,17 +244,17 @@ nutrition:
     estimatedShare: 0.122
     ratios:
       oligos: 7.508
-      fructose: 0.237
-      polyols: 0.601
+      fructose: 0.318
+      polyols: 0.657
       lactose: 0
     perServing:
       fructan_g: 1.459
       gos_g: 0.098
-      excessFructose_g: 0.036
+      excessFructose_g: 0.048
       lactose_g: 0
-      sorbitol_g: 0.103
-      mannitol_g: 0.12
-      total_g: 1.816
+      sorbitol_g: 0.088
+      mannitol_g: 0.131
+      total_g: 1.824
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

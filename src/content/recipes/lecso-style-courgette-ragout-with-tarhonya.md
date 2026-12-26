@@ -141,15 +141,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 500
-    energyKj: 2090
-    protein_g: 15.5
+    energyKcal: 505
+    energyKj: 2113
+    protein_g: 15.4
     fat_g: 17.1
     satFat_g: 2
     carbs_g: 79.1
     fiber_g: 13.3
     sugar_g: 13.3
-    sodium_mg: 24
+    sodium_mg: 27
     availableCarb_g: 65.7
   glycemic:
     gi: 46
@@ -172,17 +172,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.8
-    nr: 69
+    nrf: 67.3
+    nr: 69.5
     lim: 2.2
     penalties:
-      satFat: 2
+      satFat: 1.9
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat tarhonya (egg barley pasta)"
-        pct: 56
+        pct: 57
       - name: "sunflower oil"
         pct: 24
       - name: "onions"
@@ -190,23 +190,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 128
-    vitC: 125
+    manganese: 129
+    vitC: 126
     selenium: 115
-    vitK: 64
-    copper: 60
-    niacin: 53
-    vitE: 47
-    vitB6: 35
-    magnesium: 34
-    thiamin: 29
-    zinc: 29
-    phosphorus: 27
-    riboflavin: 25
-    folate: 22
-    pantothenicAcid: 21
-    iron: 21
-    potassium: 20
+    vitK: 65
+    copper: 65
+    niacin: 64
+    vitE: 38
+    magnesium: 38
+    vitB6: 36
+    thiamin: 34
+    phosphorus: 31
+    zinc: 30
+    riboflavin: 27
+    potassium: 26
+    iron: 25
+    folate: 23
+    pantothenicAcid: 22
     vitA: 12
   processing:
     minimallyProcessedPct: 100
@@ -218,32 +218,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.877
+    load: 16.871
     estimatedShare: 0.081
     ratios:
-      oligos: 16.877
+      oligos: 16.871
       fructose: 4.356
       polyols: 0.124
       lactose: 0
     perServing:
-      fructan_g: 3.276
+      fructan_g: 3.275
       gos_g: 0.21
       excessFructose_g: 0.653
       lactose_g: 0
       sorbitol_g: 0.025
       mannitol_g: 0
-      total_g: 4.165
+      total_g: 4.164
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

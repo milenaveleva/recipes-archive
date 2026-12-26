@@ -93,9 +93,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 972
-    protein_g: 9.2
+    energyKcal: 229
+    energyKj: 960
+    protein_g: 9.1
     fat_g: 17.4
     satFat_g: 4.5
     carbs_g: 9.8
@@ -123,19 +123,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.8
-    nr: 52.5
-    lim: 14.8
+    nrf: 36.5
+    nr: 51.5
+    lim: 15
     penalties:
-      satFat: 9.7
+      satFat: 9.8
       freeSugar: 0
-      sodium: 5.1
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 39
       - name: "eggs"
-        pct: 31
+        pct: 30
       - name: "feta-style white cheese"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -146,8 +146,8 @@ nutrition:
     selenium: 31
     riboflavin: 27
     choline: 23
-    vitE: 22
     vitB12: 19
+    vitE: 18
     vitA: 17
     pantothenicAcid: 17
     vitB6: 16
@@ -157,7 +157,7 @@ nutrition:
     copper: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 83.5
+    minimallyProcessedPct: 83.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -192,7 +192,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

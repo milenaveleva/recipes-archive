@@ -168,23 +168,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 486
-    energyKj: 2035
+    energyKcal: 479
+    energyKj: 2004
     protein_g: 16
     fat_g: 16
     satFat_g: 2.1
-    carbs_g: 76.9
+    carbs_g: 74.1
     fiber_g: 12.5
-    sugar_g: 7
+    sugar_g: 6.8
     sodium_mg: 657
-    availableCarb_g: 64.2
+    availableCarb_g: 61.4
   glycemic:
     gi: 48
-    gl: 30
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: 0
@@ -199,20 +199,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.2
-    nr: 47.6
-    lim: 8.4
+    nrf: 39.8
+    nr: 48.3
+    lim: 8.6
     penalties:
       satFat: 2.2
       freeSugar: 0.4
-      sodium: 5.9
+      sodium: 6
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
-        pct: 58
-      - name: "kalamata olives"
-        pct: 12
+        pct: 57
       - name: "extra virgin olive oil"
+        pct: 13
+      - name: "kalamata olives"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -236,7 +236,7 @@ nutrition:
     vitA: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 87.2
+    minimallyProcessedPct: 86.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -250,7 +250,7 @@ nutrition:
     ratios:
       oligos: 1.507
       fructose: 1.234
-      polyols: 0.169
+      polyols: 0.034
       lactose: 0
     perServing:
       fructan_g: 0.299
@@ -258,18 +258,18 @@ nutrition:
       excessFructose_g: 0.185
       lactose_g: 0
       sorbitol_g: 0.007
-      mannitol_g: 0.034
-      total_g: 0.661
+      mannitol_g: 0.002
+      total_g: 0.63
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

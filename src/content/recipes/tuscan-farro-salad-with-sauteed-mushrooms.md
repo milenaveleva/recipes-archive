@@ -77,7 +77,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -134,26 +134,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 885
-    energyKj: 3702
-    protein_g: 28.6
-    fat_g: 54.1
-    satFat_g: 10.4
-    carbs_g: 79.1
-    fiber_g: 9.9
-    sugar_g: 15.5
+    energyKcal: 874
+    energyKj: 3655
+    protein_g: 27.8
+    fat_g: 53
+    satFat_g: 10.2
+    carbs_g: 76.2
+    fiber_g: 9.6
+    sugar_g: 15.2
     sodium_mg: 451
-    availableCarb_g: 69.2
+    availableCarb_g: 66.6
   glycemic:
     gi: 58
-    gl: 38
+    gl: 36
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -165,8 +165,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.7
-    nr: 33.8
+    nrf: 24.4
+    nr: 32.5
     lim: 8.1
     penalties:
       satFat: 5.9
@@ -186,14 +186,14 @@ nutrition:
     copper: 181
     manganese: 143
     selenium: 114
-    niacin: 99
+    niacin: 98
     riboflavin: 81
     pantothenicAcid: 70
     phosphorus: 62
     zinc: 62
-    vitE: 55
     vitB6: 54
     vitK: 46
+    vitE: 42
     magnesium: 42
     thiamin: 41
     calcium: 34
@@ -204,7 +204,7 @@ nutrition:
     vitA: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 88.3
+    minimallyProcessedPct: 88.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -218,16 +218,16 @@ nutrition:
     ratios:
       oligos: 21.014
       fructose: 1.665
-      polyols: 14.694
-      lactose: 0.038
+      polyols: 15.69
+      lactose: 0.225
     perServing:
       fructan_g: 4.144
       gos_g: 0.455
       excessFructose_g: 0.25
-      lactose_g: 0.038
+      lactose_g: 0.225
       sorbitol_g: 0.161
-      mannitol_g: 2.939
-      total_g: 7.986
+      mannitol_g: 3.138
+      total_g: 8.372
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -235,7 +235,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -61,8 +61,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 52
-    energyKj: 218
+    energyKcal: 58
+    energyKj: 241
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
@@ -91,21 +91,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -12.1
-    nr: 35.6
-    lim: 47.7
+    nrf: -11
+    nr: 32.2
+    lim: 43.2
     penalties:
       satFat: 0.2
-      freeSugar: 47.1
+      freeSugar: 42.7
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 82
+        pct: 81
       - name: "lemon juice"
-        pct: 12
-      - name: "lemon balm tea"
-        pct: 6
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

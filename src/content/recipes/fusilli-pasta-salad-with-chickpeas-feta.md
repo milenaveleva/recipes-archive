@@ -94,7 +94,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 16 g spring onion greens, finely chopped
@@ -156,26 +156,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1469
+    energyKcal: 346
+    energyKj: 1447
     protein_g: 13.9
     fat_g: 15.3
     satFat_g: 5.3
-    carbs_g: 42.6
-    fiber_g: 6.3
+    carbs_g: 41.4
+    fiber_g: 6.2
     sugar_g: 4.7
     sodium_mg: 569
-    availableCarb_g: 36.1
+    availableCarb_g: 35
   glycemic:
     gi: 46
-    gl: 17
+    gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -187,17 +187,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
-    nr: 45.9
-    lim: 14.7
+    nrf: 32.5
+    nr: 47.4
+    lim: 14.9
     penalties:
-      satFat: 7.6
+      satFat: 7.7
       freeSugar: 0
-      sodium: 7.1
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
-        pct: 43
+        pct: 42
       - name: "feta"
         pct: 22
       - name: "extra virgin olive oil"
@@ -207,7 +207,7 @@ nutrition:
   micronutrients:
     manganese: 83
     selenium: 68
-    vitC: 39
+    vitC: 40
     niacin: 34
     copper: 32
     riboflavin: 29
@@ -218,13 +218,14 @@ nutrition:
     vitB12: 20
     thiamin: 19
     pantothenicAcid: 18
-    magnesium: 17
-    vitE: 15
+    vitE: 16
+    magnesium: 16
     vitK: 13
     iron: 13
     calcium: 12
+    vitA: 11
   processing:
-    minimallyProcessedPct: 77.6
+    minimallyProcessedPct: 77.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -236,9 +237,9 @@ nutrition:
     load: 1.149
     estimatedShare: 0.039
     ratios:
-      oligos: 0.971
+      oligos: 0.972
       fructose: 1.115
-      polyols: 0.159
+      polyols: 0.034
       lactose: 0.008
     perServing:
       fructan_g: 0.183
@@ -246,19 +247,20 @@ nutrition:
       excessFructose_g: 0.167
       lactose_g: 0.008
       sorbitol_g: 0.007
-      mannitol_g: 0.032
-      total_g: 0.501
+      mannitol_g: 0.002
+      total_g: 0.472
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

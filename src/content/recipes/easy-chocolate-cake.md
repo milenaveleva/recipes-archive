@@ -89,8 +89,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 814
+    energyKcal: 196
+    energyKj: 822
     protein_g: 1.6
     fat_g: 7.5
     satFat_g: 0.9
@@ -119,17 +119,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.7
-    nr: 14.9
-    lim: 21.6
+    nrf: -6.6
+    nr: 14.8
+    lim: 21.4
     penalties:
-      satFat: 2.3
-      freeSugar: 16.9
+      satFat: 2.2
+      freeSugar: 16.8
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 33
+        pct: 34
       - name: "brown rice flour"
         pct: 31
       - name: "canola oil"
@@ -171,7 +171,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

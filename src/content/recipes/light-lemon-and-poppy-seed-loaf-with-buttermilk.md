@@ -46,7 +46,7 @@ ingredients:
     item: grated lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 60 g sunflower oil
@@ -118,16 +118,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1275
-    protein_g: 6.9
+    energyKcal: 310
+    energyKj: 1296
+    protein_g: 6.8
     fat_g: 14
     satFat_g: 1.9
-    carbs_g: 40.6
+    carbs_g: 40.5
     fiber_g: 3.6
-    sugar_g: 15.4
+    sugar_g: 15.3
     sodium_mg: 344
-    availableCarb_g: 37
+    availableCarb_g: 36.9
   glycemic:
     gi: 60
     gl: 22
@@ -148,21 +148,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16.5
-    nr: 33.7
-    lim: 17.2
+    nrf: 16.2
+    nr: 33.1
+    lim: 16.9
     penalties:
-      satFat: 3.2
-      freeSugar: 9.1
-      sodium: 4.9
+      satFat: 3.1
+      freeSugar: 9
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "sunflower oil"
         pct: 29
       - name: "whole spelt flour"
-        pct: 29
+        pct: 28
       - name: "honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -186,31 +186,29 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.843
+    load: 5.836
     estimatedShare: 0.001
     ratios:
-      oligos: 1.251
-      fructose: 5.837
+      oligos: 1.249
+      fructose: 5.83
       polyols: 0.006
       lactose: 0.893
     perServing:
       fructan_g: 0.259
       gos_g: 0.114
-      excessFructose_g: 0.876
+      excessFructose_g: 0.875
       lactose_g: 0.893
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 2.143
+      total_g: 2.142
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

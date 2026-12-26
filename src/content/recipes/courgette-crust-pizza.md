@@ -132,7 +132,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 pinches salt
@@ -147,23 +147,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1115
-    energyKj: 4665
-    protein_g: 79.7
-    fat_g: 62
+    energyKcal: 1128
+    energyKj: 4718
+    protein_g: 77.5
+    fat_g: 62.2
     satFat_g: 34
-    carbs_g: 70.4
-    fiber_g: 18.4
-    sugar_g: 44.8
-    sodium_mg: 2579
-    availableCarb_g: 52
+    carbs_g: 73.4
+    fiber_g: 18
+    sugar_g: 46.5
+    sodium_mg: 2576
+    availableCarb_g: 55.5
   glycemic:
     gi: 22
-    gl: 10
+    gl: 11
     giBand: low
-    glBand: low
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 43
   nutriScore:
     grade: A
     points: -3
@@ -178,48 +178,48 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71.6
-    nr: 96.9
-    lim: 25.3
+    nrf: 72.2
+    nr: 97.2
+    lim: 25
     penalties:
-      satFat: 15.2
+      satFat: 15.1
       freeSugar: 0
-      sodium: 10.1
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 29
+        pct: 28
       - name: "parmesan"
-        pct: 26
-      - name: "eggs"
+        pct: 25
+      - name: "courgettes"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 359
+    vitC: 368
     riboflavin: 166
     vitB6: 143
-    niacin: 134
+    niacin: 132
     calcium: 130
     copper: 126
     phosphorus: 123
     manganese: 118
     vitK: 117
     selenium: 107
+    vitA: 104
     vitB12: 101
     zinc: 99
-    vitA: 95
     pantothenicAcid: 87
     folate: 83
-    potassium: 81
+    potassium: 82
     magnesium: 74
     thiamin: 65
     choline: 65
-    iron: 59
-    vitE: 58
+    vitE: 63
+    iron: 57
     vitD: 11
   processing:
-    minimallyProcessedPct: 39.4
+    minimallyProcessedPct: 40.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -228,21 +228,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.855
+    load: 26.832
     estimatedShare: 0
     ratios:
-      oligos: 26.855
+      oligos: 26.832
       fructose: 25.348
       polyols: 0.201
-      lactose: 0.548
+      lactose: 1.073
     perServing:
-      fructan_g: 5.147
+      fructan_g: 5.142
       gos_g: 0.224
       excessFructose_g: 3.802
-      lactose_g: 0.548
+      lactose_g: 1.073
       sorbitol_g: 0.04
       mannitol_g: 0
-      total_g: 9.761
+      total_g: 10.281
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -250,7 +250,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

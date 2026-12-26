@@ -72,14 +72,14 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 828
+    energyKcal: 199
+    energyKj: 832
     protein_g: 4.7
     fat_g: 1.2
     satFat_g: 0.6
     carbs_g: 46.6
     fiber_g: 7.4
-    sugar_g: 37.8
+    sugar_g: 37.9
     sodium_mg: 277
     availableCarb_g: 37.6
   glycemic:
@@ -102,21 +102,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 87.8
-    nr: 110.4
-    lim: 22.6
+    nrf: 87.1
+    nr: 109.7
+    lim: 22.5
     penalties:
       satFat: 1.5
       freeSugar: 15
       sodium: 6.1
-    coverage: 0.95
+    coverage: 0.96
     energySources:
       - name: "frozen mango"
-        pct: 50
+        pct: 53
       - name: "coconut water"
-        pct: 23
+        pct: 20
       - name: "Medjool date"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -133,7 +133,7 @@ nutrition:
     vitA: 12
     thiamin: 12
     pantothenicAcid: 12
-    vitE: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -139,15 +139,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1098
+    energyKcal: 265
+    energyKj: 1108
     protein_g: 14
     fat_g: 10.2
     satFat_g: 4
     carbs_g: 31.6
     fiber_g: 4.6
     sugar_g: 5.6
-    sodium_mg: 1047
+    sodium_mg: 1048
     availableCarb_g: 27
   glycemic:
     gi: 43
@@ -158,7 +158,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -168,47 +168,48 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.8
-    nr: 55.3
-    lim: 25.4
+    nrf: 31.6
+    nr: 56.9
+    lim: 25.2
     penalties:
-      satFat: 7.6
+      satFat: 7.5
       freeSugar: 0.5
-      sodium: 17.3
+      sodium: 17.2
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 40
       - name: "grated Parmesan cheese"
-        pct: 32
+        pct: 31
       - name: "rapeseed or cooking oil"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 58
+    manganese: 53
     selenium: 52
-    manganese: 52
-    niacin: 30
-    copper: 27
+    niacin: 34
+    copper: 29
+    phosphorus: 24
     calcium: 23
-    phosphorus: 23
-    vitC: 18
-    riboflavin: 18
+    vitC: 19
+    riboflavin: 19
+    magnesium: 18
+    thiamin: 17
     zinc: 17
     vitA: 16
-    thiamin: 16
     vitB6: 16
-    magnesium: 16
-    pantothenicAcid: 12
-    folate: 12
+    pantothenicAcid: 13
+    folate: 13
     vitB12: 12
-    iron: 10
+    iron: 12
+    potassium: 11
   processing:
-    minimallyProcessedPct: 63.9
-    ultraProcessedPct: 4.5
+    minimallyProcessedPct: 64.3
+    ultraProcessedPct: 4.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -218,21 +219,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.897
+    load: 10.895
     estimatedShare: 0.218
     ratios:
-      oligos: 10.897
+      oligos: 10.895
       fructose: 1.241
       polyols: 0
-      lactose: 0.03
+      lactose: 0.18
     perServing:
-      fructan_g: 2.102
+      fructan_g: 2.101
       gos_g: 0.12
       excessFructose_g: 0.186
-      lactose_g: 0.03
+      lactose_g: 0.18
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.437
+      total_g: 2.587
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
@@ -243,6 +244,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

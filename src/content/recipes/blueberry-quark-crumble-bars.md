@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: quick rolled oats
     grams: 20
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 100 g honey
@@ -85,21 +85,21 @@ ingredients:
     item: grated lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1444
-    protein_g: 12.3
-    fat_g: 14.5
+    energyKcal: 344
+    energyKj: 1441
+    protein_g: 12
+    fat_g: 14.4
     satFat_g: 2.4
-    carbs_g: 44
+    carbs_g: 43.9
     fiber_g: 4.4
     sugar_g: 12.6
     sodium_mg: 98
-    availableCarb_g: 39.6
+    availableCarb_g: 39.5
   glycemic:
     gi: 59
     gl: 23
@@ -120,8 +120,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.9
-    nr: 31.3
+    nrf: 21.7
+    nr: 31.1
     lim: 9.4
     penalties:
       satFat: 3.4
@@ -133,8 +133,8 @@ nutrition:
         pct: 41
       - name: "extra virgin olive oil"
         pct: 30
-      - name: "low-fat quark"
-        pct: 9
+      - name: "honey"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -153,15 +153,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.589
+    load: 3.584
     estimatedShare: 0
     ratios:
-      oligos: 1.858
-      fructose: 3.589
+      oligos: 1.859
+      fructose: 3.584
       polyols: 0
       lactose: 2
     perServing:
-      fructan_g: 0.386
+      fructan_g: 0.387
       gos_g: 0.171
       excessFructose_g: 0.538
       lactose_g: 2
@@ -174,11 +174,16 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

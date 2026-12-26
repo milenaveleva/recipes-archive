@@ -82,7 +82,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
@@ -96,6 +96,7 @@ ingredients:
     milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
+    eatenFraction: 0.044
     cooking: fried
   - raw: 50 g Parmesan, grated
     quantity: 50
@@ -135,14 +136,14 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2444
-    protein_g: 17.5
-    fat_g: 24.2
-    satFat_g: 7.8
+    energyKcal: 527
+    energyKj: 2207
+    protein_g: 17.4
+    fat_g: 18.5
+    satFat_g: 7
     carbs_g: 75.7
     fiber_g: 4.8
-    sugar_g: 8.3
+    sugar_g: 8.2
     sodium_mg: 882
     availableCarb_g: 69.7
   glycemic:
@@ -153,8 +154,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -166,21 +167,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50
-    nr: 63.4
-    lim: 13.4
+    nrf: 54.1
+    nr: 68.2
+    lim: 14.1
     penalties:
-      satFat: 6.7
+      satFat: 6.6
       freeSugar: 0.2
-      sodium: 6.6
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 50
-      - name: "extra virgin olive oil"
-        pct: 17
+        pct: 53
       - name: "mozzarella"
-        pct: 11
+        pct: 12
+      - name: "extra virgin olive oil"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -190,23 +191,23 @@ nutrition:
     niacin: 49
     copper: 48
     magnesium: 38
-    vitE: 37
+    pantothenicAcid: 36
     thiamin: 34
     vitA: 33
     phosphorus: 33
-    pantothenicAcid: 31
     zinc: 30
     riboflavin: 29
+    vitE: 26
     vitB12: 21
     calcium: 20
     folate: 17
-    vitK: 15
     iron: 14
     potassium: 13
+    vitK: 12
     selenium: 10
   processing:
-    minimallyProcessedPct: 80.1
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 78
+    ultraProcessedPct: 2.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -222,15 +223,15 @@ nutrition:
       oligos: 7.639
       fructose: 1.789
       polyols: 0.213
-      lactose: 0.104
+      lactose: 0.179
     perServing:
       fructan_g: 1.33
       gos_g: 0.283
       excessFructose_g: 0.268
-      lactose_g: 0.104
+      lactose_g: 0.179
       sorbitol_g: 0.043
       mannitol_g: 0
-      total_g: 2.027
+      total_g: 2.102
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

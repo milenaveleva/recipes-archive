@@ -79,8 +79,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 213
+    energyKcal: 52
+    energyKj: 217
     protein_g: 1.1
     fat_g: 2.5
     satFat_g: 0.2
@@ -110,23 +110,23 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19
-    nr: 48.3
-    lim: 29.3
+    nrf: 18.6
+    nr: 47.3
+    lim: 28.7
     penalties:
-      satFat: 2.1
-      freeSugar: 11.5
-      sodium: 15.7
+      satFat: 2
+      freeSugar: 11.2
+      sodium: 15.4
     coverage: 1
     energySources:
       - name: "almond milk"
-        pct: 75
+        pct: 74
       - name: "honey"
-        pct: 21
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 24.7
+    minimallyProcessedPct: 25.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -160,6 +160,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

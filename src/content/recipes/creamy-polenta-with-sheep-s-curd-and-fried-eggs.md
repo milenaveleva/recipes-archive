@@ -99,6 +99,7 @@ ingredients:
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
+    eatenFraction: 0.37
     cooking: fried
   - raw: 1 pinch ground black pepper
     group: Seasoning
@@ -130,11 +131,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 762
-    energyKj: 3188
+    energyKcal: 722
+    energyKj: 3019
     protein_g: 27.9
-    fat_g: 43.5
-    satFat_g: 15.8
+    fat_g: 39.3
+    satFat_g: 15.2
     carbs_g: 67.5
     fiber_g: 6.7
     sugar_g: 6.7
@@ -162,20 +163,20 @@ nutrition:
     score: 4
     band: low
     nrf: 11
-    nr: 30
-    lim: 19
+    nr: 30.6
+    lim: 19.6
     penalties:
-      satFat: 10.3
+      satFat: 10.5
       freeSugar: 0
-      sodium: 8.6
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
-        pct: 34
+        pct: 36
       - name: "sheep's curd cheese"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -185,13 +186,13 @@ nutrition:
     niacin: 51
     phosphorus: 47
     zinc: 41
-    vitK: 38
-    vitB6: 37
-    vitE: 36
+    vitK: 36
+    vitB6: 36
     thiamin: 35
     pantothenicAcid: 34
     copper: 32
     manganese: 30
+    vitE: 28
     choline: 28
     calcium: 27
     magnesium: 26
@@ -200,7 +201,7 @@ nutrition:
     folate: 18
     potassium: 10
   processing:
-    minimallyProcessedPct: 63.6
+    minimallyProcessedPct: 61.7
     ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true

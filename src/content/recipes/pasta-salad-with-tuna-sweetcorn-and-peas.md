@@ -104,19 +104,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1581
-    protein_g: 20.5
+    energyKcal: 370
+    energyKj: 1548
+    protein_g: 20.3
     fat_g: 4.5
     satFat_g: 1.3
-    carbs_g: 69.8
-    fiber_g: 9.8
-    sugar_g: 7
+    carbs_g: 66.9
+    fiber_g: 9.7
+    sugar_g: 6.7
     sodium_mg: 147
-    availableCarb_g: 59.9
+    availableCarb_g: 57.2
   glycemic:
     gi: 49
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -134,8 +134,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 43.4
+    nrf: 40.5
+    nr: 44.1
     lim: 3.6
     penalties:
       satFat: 1.8
@@ -144,7 +144,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 75
+        pct: 74
       - name: "canned tuna in water, drained"
         pct: 7
       - name: "plain yogurt"
@@ -169,7 +169,7 @@ nutrition:
     vitC: 18
     pantothenicAcid: 18
   processing:
-    minimallyProcessedPct: 89
+    minimallyProcessedPct: 88.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

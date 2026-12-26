@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 297
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 110 g quinoa flakes
@@ -87,26 +87,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1135
-    protein_g: 5.2
-    fat_g: 15.1
+    energyKcal: 264
+    energyKj: 1105
+    protein_g: 4.9
+    fat_g: 14.8
     satFat_g: 1.3
-    carbs_g: 30.8
-    fiber_g: 3.4
-    sugar_g: 10
+    carbs_g: 29.4
+    fiber_g: 3.3
+    sugar_g: 9.9
     sodium_mg: 2
-    availableCarb_g: 27.4
+    availableCarb_g: 26.1
   glycemic:
     gi: 58
-    gl: 16
+    gl: 15
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -115,30 +115,34 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 16.9
-    nr: 26.2
-    lim: 9.4
+    score: 4
+    band: low
+    nrf: 16.2
+    nr: 25.7
+    lim: 9.6
     penalties:
       satFat: 2.4
-      freeSugar: 6.9
+      freeSugar: 7.1
       sodium: 0
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 37
+        pct: 38
       - name: "rolled oats"
-        pct: 30
+        pct: 28
       - name: "quinoa flakes"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 30
-    magnesium: 17
+    manganese: 55
+    copper: 21
     vitE: 16
-    copper: 13
+    magnesium: 16
+    phosphorus: 12
+    thiamin: 11
+    zinc: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -149,21 +153,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.816
-    estimatedShare: 0.178
+    load: 0.847
+    estimatedShare: 0.171
     ratios:
-      oligos: 0.816
+      oligos: 0.847
       fructose: 0.022
       polyols: 0.037
       lactose: 0.002
     perServing:
-      fructan_g: 0.117
-      gos_g: 0.127
+      fructan_g: 0.128
+      gos_g: 0.126
       excessFructose_g: 0.003
       lactose_g: 0.002
       sorbitol_g: 0.003
       mannitol_g: 0.007
-      total_g: 0.26
+      total_g: 0.27
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -171,7 +175,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -182,6 +185,7 @@ nutrition:
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

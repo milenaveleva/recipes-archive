@@ -44,7 +44,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: extra virgin olive oil
-    grams: 10
+    grams: 9
     milliliters: 9.85784
     fdcId: 92008112
     matchConfidence: high
@@ -137,26 +137,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 692
-    energyKj: 2896
-    protein_g: 25.2
-    fat_g: 35.9
+    energyKcal: 683
+    energyKj: 2859
+    protein_g: 25.1
+    fat_g: 35.6
     satFat_g: 7.8
-    carbs_g: 73.3
+    carbs_g: 70.8
     fiber_g: 10.1
-    sugar_g: 9.6
+    sugar_g: 9.5
     sodium_mg: 355
-    availableCarb_g: 63.3
+    availableCarb_g: 60.7
   glycemic:
     gi: 46
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -168,19 +168,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.8
-    nr: 39.9
-    lim: 8.2
+    nrf: 31.2
+    nr: 39.5
+    lim: 8.3
     penalties:
       satFat: 5.7
       freeSugar: 0.3
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 41
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
       - name: "plant-based cooking cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,8 +189,8 @@ nutrition:
     selenium: 128
     manganese: 120
     copper: 67
-    vitE: 64
     niacin: 63
+    vitE: 57
     phosphorus: 41
     zinc: 34
     magnesium: 32
@@ -207,8 +207,8 @@ nutrition:
     vitC: 13
     vitB12: 13
   processing:
-    minimallyProcessedPct: 70.3
-    ultraProcessedPct: 14.6
+    minimallyProcessedPct: 70.2
+    ultraProcessedPct: 15
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -244,6 +244,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

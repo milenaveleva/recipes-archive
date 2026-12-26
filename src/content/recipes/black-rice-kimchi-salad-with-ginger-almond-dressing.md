@@ -164,23 +164,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 611
-    energyKj: 2558
-    protein_g: 25.9
-    fat_g: 21.3
-    satFat_g: 3.1
-    carbs_g: 88.3
-    fiber_g: 14.9
+    energyKcal: 604
+    energyKj: 2527
+    protein_g: 25.6
+    fat_g: 21
+    satFat_g: 3
+    carbs_g: 85.9
+    fiber_g: 15.4
     sugar_g: 11
     sodium_mg: 231
-    availableCarb_g: 73.3
+    availableCarb_g: 70.5
   glycemic:
     gi: 41
-    gl: 30
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -1
@@ -195,19 +195,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.8
-    nr: 56.7
+    nrf: 52.6
+    nr: 57.6
     lim: 4.9
     penalties:
       satFat: 2.5
       freeSugar: 0.7
-      sodium: 1.6
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "black rice"
-        pct: 47
+        pct: 45
       - name: "frozen shelled edamame"
-        pct: 23
+        pct: 24
       - name: "avocado, diced"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -245,24 +245,22 @@ nutrition:
     estimatedShare: 0.084
     ratios:
       oligos: 3.696
-      fructose: 3.369
-      polyols: 0.375
+      fructose: 3.359
+      polyols: 0.265
       lactose: 0
     perServing:
       fructan_g: 0.354
       gos_g: 0.63
-      excessFructose_g: 0.505
+      excessFructose_g: 0.504
       lactose_g: 0
       sorbitol_g: 0.053
-      mannitol_g: 0.075
-      total_g: 1.618
+      mannitol_g: 0.005
+      total_g: 1.546
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

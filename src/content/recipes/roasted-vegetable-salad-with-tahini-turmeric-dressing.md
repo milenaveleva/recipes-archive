@@ -60,7 +60,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 1/2 tsp curry powder
@@ -175,19 +175,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1892
-    protein_g: 13.3
-    fat_g: 22.6
+    energyKcal: 460
+    energyKj: 1926
+    protein_g: 13.1
+    fat_g: 22.5
     satFat_g: 3.5
-    carbs_g: 57.2
+    carbs_g: 56.3
     fiber_g: 9.8
     sugar_g: 19.3
     sodium_mg: 59
-    availableCarb_g: 47.4
+    availableCarb_g: 46.5
   glycemic:
     gi: 56
-    gl: 25
+    gl: 24
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -206,21 +206,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47
-    nr: 54.6
-    lim: 7.6
+    nrf: 46.1
+    nr: 53.7
+    lim: 7.5
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 3.2
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 26
+        pct: 27
       - name: "tahini"
         pct: 23
       - name: "quinoa"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -239,10 +239,10 @@ nutrition:
     riboflavin: 25
     pantothenicAcid: 24
     iron: 23
+    selenium: 21
     potassium: 18
     calcium: 15
-    selenium: 14
-    vitE: 13
+    vitE: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -257,17 +257,17 @@ nutrition:
     estimatedShare: 0.294
     ratios:
       oligos: 13.088
-      fructose: 5.351
+      fructose: 5.344
       polyols: 0.286
       lactose: 0
     perServing:
       fructan_g: 2.119
       gos_g: 0.869
-      excessFructose_g: 0.803
+      excessFructose_g: 0.802
       lactose_g: 0
       sorbitol_g: 0.057
       mannitol_g: 0.017
-      total_g: 3.865
+      total_g: 3.864
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

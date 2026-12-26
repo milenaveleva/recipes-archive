@@ -79,8 +79,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 45
-    energyKj: 187
+    energyKcal: 47
+    energyKj: 195
     protein_g: 1.3
     fat_g: 0.3
     satFat_g: 0
@@ -103,31 +103,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
-    nrf: 77.5
-    nr: 114.4
-    lim: 36.9
+    score: 7
+    band: moderate
+    nrf: 64.4
+    nr: 99.8
+    lim: 35.4
     penalties:
       satFat: 0.5
-      freeSugar: 34.5
-      sodium: 1.9
-    coverage: 1
+      freeSugar: 33.2
+      sodium: 1.8
+    coverage: 0.15
     energySources:
       - name: "apple"
-        pct: 64
+        pct: 62
       - name: "spring onions"
         pct: 10
-      - name: "asparagus spears"
-        pct: 7
+      - name: "lime"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 65
     vitC: 19
     copper: 11
   processing:
@@ -140,28 +139,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.533
+    load: 15.942
     estimatedShare: 0
     ratios:
-      oligos: 4.509
+      oligos: 4.497
       fructose: 14.629
-      polyols: 0.905
+      polyols: 1.314
       lactose: 0
     perServing:
-      fructan_g: 0.871
+      fructan_g: 0.868
       gos_g: 0.031
       excessFructose_g: 2.194
       lactose_g: 0
-      sorbitol_g: 0.181
+      sorbitol_g: 0.263
       mannitol_g: 0.15
-      total_g: 3.427
+      total_g: 3.507
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

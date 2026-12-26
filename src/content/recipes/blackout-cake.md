@@ -179,14 +179,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1583
+    energyKcal: 379
+    energyKj: 1588
     protein_g: 3.9
     fat_g: 15.5
     satFat_g: 4
     carbs_g: 56.9
     fiber_g: 3
-    sugar_g: 33.5
+    sugar_g: 33.4
     sodium_mg: 142
     availableCarb_g: 54
   glycemic:
@@ -211,15 +211,15 @@ nutrition:
     band: poor
     nrf: -5.4
     nr: 18.5
-    lim: 24
+    lim: 23.9
     penalties:
       satFat: 5.3
-      freeSugar: 17
+      freeSugar: 16.9
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 33
+        pct: 34
       - name: "brown rice flour"
         pct: 21
       - name: "canola oil"
@@ -237,7 +237,7 @@ nutrition:
     phosphorus: 11
   processing:
     minimallyProcessedPct: 92.3
-    ultraProcessedPct: 4.8
+    ultraProcessedPct: 4.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

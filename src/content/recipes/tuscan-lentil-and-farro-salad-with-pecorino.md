@@ -87,7 +87,7 @@ ingredients:
     group: Main ingredients
     item: zest of 1 organic lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice (from the same lemon)
@@ -123,26 +123,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1094
-    energyKj: 4577
-    protein_g: 41.4
-    fat_g: 53.9
+    energyKcal: 1081
+    energyKj: 4525
+    protein_g: 40.6
+    fat_g: 53.7
     satFat_g: 11.2
-    carbs_g: 122.7
-    fiber_g: 18.2
-    sugar_g: 19.2
+    carbs_g: 118
+    fiber_g: 18
+    sugar_g: 18.8
     sodium_mg: 809
-    availableCarb_g: 104.5
+    availableCarb_g: 100
   glycemic:
     gi: 41
-    gl: 41
+    gl: 40
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -154,19 +154,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.8
-    nr: 43.2
+    nrf: 35.1
+    nr: 43.6
     lim: 8.5
     penalties:
-      satFat: 5.1
+      satFat: 5.2
       freeSugar: 0.1
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "farro"
         pct: 25
       - name: "brown lentils"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,7 +175,7 @@ nutrition:
     manganese: 211
     copper: 134
     niacin: 96
-    vitC: 76
+    vitC: 77
     thiamin: 67
     folate: 62
     zinc: 62
@@ -193,7 +193,7 @@ nutrition:
     choline: 16
     vitA: 12
   processing:
-    minimallyProcessedPct: 79.5
+    minimallyProcessedPct: 78.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -202,21 +202,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.438
+    load: 10.436
     estimatedShare: 0.511
     ratios:
-      oligos: 10.438
-      fructose: 7.074
+      oligos: 10.436
+      fructose: 7.08
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.778
+      fructan_g: 1.777
       gos_g: 1.05
-      excessFructose_g: 1.061
+      excessFructose_g: 1.062
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.889
+      total_g: 3.89
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -224,7 +224,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

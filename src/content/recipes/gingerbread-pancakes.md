@@ -107,7 +107,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 114
-    energyKj: 475
+    energyKj: 478
     protein_g: 1.8
     fat_g: 3.4
     satFat_g: 0.4
@@ -137,19 +137,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.9
-    nr: 28
-    lim: 14.1
+    nrf: 13.2
+    nr: 27.3
+    lim: 14
     penalties:
       satFat: 1.9
-      freeSugar: 9.4
+      freeSugar: 9.3
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 49
+        pct: 48
       - name: "molasses"
-        pct: 18
+        pct: 19
       - name: "canola oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,7 +157,7 @@ nutrition:
   micronutrients:
     manganese: 36
   processing:
-    minimallyProcessedPct: 92
+    minimallyProcessedPct: 92.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -185,7 +185,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -106,16 +106,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 793
-    protein_g: 6
+    energyKcal: 181
+    energyKj: 756
+    protein_g: 5.9
     fat_g: 10.7
     satFat_g: 1.5
-    carbs_g: 18
+    carbs_g: 17.5
     fiber_g: 4.6
     sugar_g: 2.6
     sodium_mg: 52
-    availableCarb_g: 13.4
+    availableCarb_g: 12.9
   glycemic:
     gi: 38
     gl: 4
@@ -135,21 +135,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.4
-    nr: 53.3
-    lim: 5.9
+    nrf: 49.6
+    nr: 55.7
+    lim: 6.2
     penalties:
-      satFat: 3.9
+      satFat: 4.1
       freeSugar: 0.8
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 48
+        pct: 50
       - name: "red kidney beans"
-        pct: 39
+        pct: 37
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -192,9 +192,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

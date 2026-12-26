@@ -45,26 +45,26 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1776
+    energyKcal: 428
+    energyKj: 1792
     protein_g: 28.2
     fat_g: 11
     satFat_g: 1.6
-    carbs_g: 61.5
+    carbs_g: 58.9
     fiber_g: 9.6
-    sugar_g: 3.4
+    sugar_g: 3.3
     sodium_mg: 16
-    availableCarb_g: 51.8
+    availableCarb_g: 49.2
   glycemic:
     gi: 50
-    gl: 26
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -73,10 +73,10 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 48.8
-    nr: 50.9
+    nrf: 48.4
+    nr: 50.4
     lim: 2
     penalties:
       satFat: 1.9
@@ -85,9 +85,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 66
+        pct: 64
       - name: "extra-firm tofu"
-        pct: 34
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -106,7 +106,7 @@ nutrition:
     vitB6: 16
     pantothenicAcid: 15
   processing:
-    minimallyProcessedPct: 66.3
+    minimallyProcessedPct: 64.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -136,6 +136,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

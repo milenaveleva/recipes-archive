@@ -108,8 +108,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 53
-    energyKj: 220
+    energyKcal: 54
+    energyKj: 225
     protein_g: 1.2
     fat_g: 2.2
     satFat_g: 0.3
@@ -139,17 +139,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.6
-    nr: 64.6
-    lim: 26.1
+    nrf: 37.7
+    nr: 63.1
+    lim: 25.5
     penalties:
-      satFat: 3
-      freeSugar: 7.3
-      sodium: 15.7
+      satFat: 2.9
+      freeSugar: 7.2
+      sodium: 15.4
     coverage: 1
     energySources:
       - name: "mirin"
-        pct: 31
+        pct: 30
       - name: "toasted sesame oil"
         pct: 19
       - name: "sesame seeds"
@@ -159,7 +159,7 @@ nutrition:
   micronutrients:
     vitC: 21
   processing:
-    minimallyProcessedPct: 54.6
+    minimallyProcessedPct: 55.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -172,7 +172,7 @@ nutrition:
     estimatedShare: 0.065
     ratios:
       oligos: 0.818
-      fructose: 0.26
+      fructose: 0.258
       polyols: 0.03
       lactose: 0
     perServing:
@@ -182,12 +182,11 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 0.222
+      total_g: 0.221
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

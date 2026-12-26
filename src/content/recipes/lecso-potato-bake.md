@@ -112,9 +112,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 431
-    energyKj: 1805
-    protein_g: 16.1
+    energyKcal: 422
+    energyKj: 1766
+    protein_g: 15.6
     fat_g: 16.6
     satFat_g: 8.8
     carbs_g: 57.2
@@ -131,7 +131,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.7
-    nr: 79
-    lim: 13.4
+    nrf: 66.6
+    nr: 80.2
+    lim: 13.6
     penalties:
-      satFat: 10.2
+      satFat: 10.4
       freeSugar: 0
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "waxy potatoes"
-        pct: 45
+        pct: 44
       - name: "trappista cheese"
-        pct: 34
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,12 +178,12 @@ nutrition:
     pantothenicAcid: 19
     iron: 19
     folate: 15
-    vitE: 13
     vitB12: 13
     selenium: 13
+    vitE: 12
   processing:
-    minimallyProcessedPct: 65.8
-    ultraProcessedPct: 34.2
+    minimallyProcessedPct: 65.4
+    ultraProcessedPct: 34.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -212,7 +212,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -220,6 +219,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

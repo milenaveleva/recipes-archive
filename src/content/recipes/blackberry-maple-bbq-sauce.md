@@ -109,13 +109,13 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 46
-    energyKj: 192
+    energyKcal: 44
+    energyKj: 185
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
     carbs_g: 10.8
-    fiber_g: 0.4
+    fiber_g: 0.3
     sugar_g: 9.1
     sodium_mg: 101
     availableCarb_g: 10.3
@@ -133,34 +133,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 1
     band: poor
-    nrf: -17.5
-    nr: 27.3
-    lim: 44.7
+    nrf: -15.7
+    nr: 33.4
+    lim: 49.1
     penalties:
       satFat: 0.1
-      freeSugar: 35.1
-      sodium: 9.5
+      freeSugar: 39.1
+      sodium: 9.9
     coverage: 1
     energySources:
-      - name: "light brown sugar"
-        pct: 35
       - name: "pure maple syrup"
-        pct: 35
+        pct: 38
+      - name: "light brown sugar"
+        pct: 37
       - name: "ketchup"
-        pct: 19
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 11
   processing:
-    minimallyProcessedPct: 79.4
+    minimallyProcessedPct: 82.6
     ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true
@@ -168,24 +168,24 @@ nutrition:
       - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.255
-    estimatedShare: 0.003
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.976
+    estimatedShare: 0.934
     ratios:
-      oligos: 0.147
+      oligos: 0.163
       fructose: 0.084
-      polyols: 1.171
+      polyols: 0.892
       lactose: 0
     perServing:
-      fructan_g: 0.027
+      fructan_g: 0.029
       gos_g: 0.003
       excessFructose_g: 0.013
       lactose_g: 0
-      sorbitol_g: 0.234
+      sorbitol_g: 0.178
       mannitol_g: 0
-      total_g: 0.276
+      total_g: 0.224
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 4 egg yolks
@@ -97,15 +97,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 996
+    energyKcal: 249
+    energyKj: 1040
     protein_g: 3.1
     fat_g: 9.1
-    satFat_g: 1.5
+    satFat_g: 1.6
     carbs_g: 39.4
     fiber_g: 1.6
     sugar_g: 28.4
-    sodium_mg: 122
+    sodium_mg: 121
     availableCarb_g: 37.8
   glycemic:
     gi: 54
@@ -127,21 +127,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.1
-    nr: 18.9
-    lim: 29
+    nrf: -9.6
+    nr: 18.2
+    lim: 27.8
     penalties:
-      satFat: 3.3
-      freeSugar: 23.5
-      sodium: 2.2
+      satFat: 3.2
+      freeSugar: 22.5
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 42
+        pct: 44
       - name: "honey graham crackers"
-        pct: 25
+        pct: 24
       - name: "olive oil"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -149,8 +149,8 @@ nutrition:
     vitE: 11
     copper: 11
   processing:
-    minimallyProcessedPct: 64.9
-    ultraProcessedPct: 9.6
+    minimallyProcessedPct: 66.3
+    ultraProcessedPct: 9.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -160,11 +160,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.461
+    load: 11.459
     estimatedShare: 0
     ratios:
       oligos: 0.652
-      fructose: 11.461
+      fructose: 11.459
       polyols: 0
       lactose: 0.004
     perServing:
@@ -174,13 +174,14 @@ nutrition:
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.916
+      total_g: 1.915
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

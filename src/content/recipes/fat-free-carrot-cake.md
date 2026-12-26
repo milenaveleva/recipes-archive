@@ -124,8 +124,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 455
-    energyKj: 1902
+    energyKcal: 475
+    energyKj: 1986
     protein_g: 5.3
     fat_g: 2.5
     satFat_g: 0.5
@@ -154,21 +154,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -2.2
-    nr: 25.3
-    lim: 27.5
+    nrf: -2.1
+    nr: 24.3
+    lim: 26.3
     penalties:
       satFat: 0.5
-      freeSugar: 25.7
-      sodium: 1.3
+      freeSugar: 24.6
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 47
+        pct: 49
       - name: "gluten-free oat flour"
-        pct: 17
-      - name: "brown rice flour"
         pct: 16
+      - name: "brown rice flour"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -194,21 +194,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.589
-    estimatedShare: 0
+    load: 31.811
+    estimatedShare: 0.009
     ratios:
-      oligos: 1.097
+      oligos: 1.102
       fructose: 31.589
-      polyols: 0.413
+      polyols: 2.139
       lactose: 0
     perServing:
-      fructan_g: 0.183
+      fructan_g: 0.184
       gos_g: 0.083
       excessFructose_g: 4.738
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.083
-      total_g: 5.087
+      sorbitol_g: 0.044
+      mannitol_g: 0.428
+      total_g: 5.477
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

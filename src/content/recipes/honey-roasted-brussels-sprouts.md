@@ -78,8 +78,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 660
+    energyKcal: 163
+    energyKj: 681
     protein_g: 9.6
     fat_g: 1
     satFat_g: 0.1
@@ -107,21 +107,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 10
-    band: excellent
-    nrf: 166.6
-    nr: 184.2
-    lim: 17.6
+    score: 9
+    band: high
+    nrf: 164.6
+    nr: 181.6
+    lim: 17.1
     penalties:
       satFat: 0.4
-      freeSugar: 16.8
+      freeSugar: 16.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "Brussels sprouts"
-        pct: 67
+        pct: 65
       - name: "raw honey"
-        pct: 31
+        pct: 32
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

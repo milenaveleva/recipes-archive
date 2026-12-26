@@ -100,55 +100,55 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 530
-    energyKj: 2217
-    protein_g: 52.9
-    fat_g: 3.6
-    satFat_g: 0.7
-    carbs_g: 72.7
-    fiber_g: 3.6
-    sugar_g: 7.2
+    energyKcal: 467
+    energyKj: 1953
+    protein_g: 41.5
+    fat_g: 3.2
+    satFat_g: 0.6
+    carbs_g: 69.7
+    fiber_g: 3.5
+    sugar_g: 7
     sodium_mg: 2276
-    availableCarb_g: 69.1
+    availableCarb_g: 66.2
   glycemic:
     gi: 68
-    gl: 45
+    gl: 43
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 33.2
-    nr: 54.3
-    lim: 21.1
+    nrf: 32.8
+    nr: 56.6
+    lim: 23.9
     penalties:
       satFat: 0.7
-      freeSugar: 1.7
-      sodium: 18.7
+      freeSugar: 2
+      sodium: 21.2
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 55
+        pct: 57
       - name: "cod fillet"
-        pct: 36
+        pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 140
-    niacin: 83
+    niacin: 71
     magnesium: 55
     vitC: 42
     vitB6: 40
@@ -162,7 +162,7 @@ nutrition:
     zinc: 17
     iron: 15
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

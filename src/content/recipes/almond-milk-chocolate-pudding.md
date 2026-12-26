@@ -81,8 +81,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 109
-    energyKj: 455
+    energyKcal: 110
+    energyKj: 460
     protein_g: 1.8
     fat_g: 5
     satFat_g: 2.7
@@ -100,7 +100,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -112,18 +112,18 @@ nutrition:
     score: 3
     band: low
     nrf: 1.3
-    nr: 32.8
-    lim: 31.6
+    nr: 32.5
+    lim: 31.2
     penalties:
-      satFat: 12.5
-      freeSugar: 17.1
+      satFat: 12.4
+      freeSugar: 16.9
       sodium: 2
     coverage: 1
     energySources:
       - name: "dark chocolate (55–60 % cocoa)"
         pct: 37
       - name: "sugar"
-        pct: 29
+        pct: 30
       - name: "cocoa powder"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -132,8 +132,8 @@ nutrition:
     copper: 18
     iron: 10
   processing:
-    minimallyProcessedPct: 50
-    ultraProcessedPct: 40.8
+    minimallyProcessedPct: 50.2
+    ultraProcessedPct: 40.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

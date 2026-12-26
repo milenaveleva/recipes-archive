@@ -21,7 +21,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 120 ml low-sodium soy sauce
@@ -97,15 +97,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 306
-    energyKj: 1282
+    energyKcal: 314
+    energyKj: 1312
     protein_g: 5
     fat_g: 29
-    satFat_g: 4.6
+    satFat_g: 4.8
     carbs_g: 8.7
     fiber_g: 1
     sugar_g: 5.2
-    sodium_mg: 498
+    sodium_mg: 497
     availableCarb_g: 7.7
   glycemic:
     gi: 43
@@ -116,12 +116,12 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.007
@@ -129,28 +129,29 @@ nutrition:
     score: 3
     band: low
     nrf: 2.6
-    nr: 19.2
+    nr: 19.3
     lim: 16.6
     penalties:
-      satFat: 7.5
+      satFat: 7.7
       freeSugar: 2.1
-      sodium: 7.1
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 39
       - name: "smooth peanut butter"
-        pct: 33
+        pct: 34
       - name: "toasted sesame oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 24
+    vitE: 26
     niacin: 20
     manganese: 20
+    copper: 10
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -163,26 +164,27 @@ nutrition:
     estimatedShare: 0.736
     ratios:
       oligos: 0.573
-      fructose: 0.258
+      fructose: 0.248
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.151
       gos_g: 0.017
-      excessFructose_g: 0.039
+      excessFructose_g: 0.037
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.207
+      total_g: 0.205
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

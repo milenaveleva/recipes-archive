@@ -228,8 +228,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 710
-    energyKj: 2969
+    energyKcal: 688
+    energyKj: 2879
     protein_g: 35.8
     fat_g: 21.9
     satFat_g: 2.9
@@ -247,7 +247,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -7
+    points: -11
     category: general
     version: "2023"
     coverage: 1
@@ -257,13 +257,13 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.4
-    nr: 49.7
-    lim: 2.3
+    nrf: 49.3
+    nr: 51.7
+    lim: 2.4
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0
       sodium: 0.2
     coverage: 1
@@ -271,33 +271,33 @@ nutrition:
       - name: "black lentils"
         pct: 37
       - name: "red kidney beans"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 102
-    copper: 95
-    folate: 72
-    iron: 60
-    thiamin: 59
-    niacin: 56
-    vitE: 42
-    phosphorus: 38
-    zinc: 38
-    vitB6: 36
-    magnesium: 33
-    potassium: 30
-    pantothenicAcid: 27
-    vitK: 25
+    copper: 100
+    folate: 80
+    thiamin: 63
+    iron: 63
+    niacin: 57
+    vitE: 40
+    phosphorus: 40
+    zinc: 40
+    vitB6: 38
+    pantothenicAcid: 36
+    magnesium: 34
+    potassium: 32
+    vitK: 26
     vitC: 22
     choline: 22
-    riboflavin: 20
+    riboflavin: 21
     calcium: 11
   processing:
-    minimallyProcessedPct: 92
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 91.6
+    ultraProcessedPct: 8.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -311,17 +311,17 @@ nutrition:
     estimatedShare: 0.274
     ratios:
       oligos: 19.622
-      fructose: 2.191
+      fructose: 2.158
       polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 3.025
       gos_g: 2.044
-      excessFructose_g: 0.329
+      excessFructose_g: 0.324
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 5.398
+      total_g: 5.393
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -62,14 +62,14 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 27
-    energyKj: 115
+    energyKcal: 29
+    energyKj: 121
     protein_g: 1.1
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 5.8
+    carbs_g: 5.7
     fiber_g: 0.6
-    sugar_g: 4
+    sugar_g: 3.9
     sodium_mg: 1
     availableCarb_g: 5.2
   glycemic:
@@ -86,27 +86,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
     score: 9
     band: high
-    nrf: 158.2
-    nr: 188.8
-    lim: 30.7
+    nrf: 149.4
+    nr: 177.9
+    lim: 28.5
     penalties:
       satFat: 1.5
-      freeSugar: 28.9
+      freeSugar: 26.8
       sodium: 0.2
-    coverage: 1
+    coverage: 0.84
     energySources:
       - name: "orange"
-        pct: 76
-      - name: "sunflower sprouts"
-        pct: 9
+        pct: 73
       - name: "sage"
+        pct: 11
+      - name: "sunflower sprouts"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

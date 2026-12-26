@@ -158,23 +158,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1400
-    protein_g: 22.7
+    energyKcal: 324
+    energyKj: 1356
+    protein_g: 22.4
     fat_g: 7.7
     satFat_g: 1.1
-    carbs_g: 48.4
+    carbs_g: 47.2
     fiber_g: 11.5
-    sugar_g: 8.9
+    sugar_g: 8.6
     sodium_mg: 454
-    availableCarb_g: 36.5
+    availableCarb_g: 35.2
   glycemic:
-    gi: 34
+    gi: 33
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -3
@@ -182,26 +182,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
     score: 7
     band: moderate
-    nrf: 49.2
-    nr: 57.1
-    lim: 7.8
+    nrf: 50.7
+    nr: 58.8
+    lim: 8.1
     penalties:
       satFat: 1.6
       freeSugar: 0.3
-      sodium: 5.9
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 67
+        pct: 64
       - name: "firm tofu"
-        pct: 16
+        pct: 17
       - name: "nutritional yeast"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -211,7 +211,7 @@ nutrition:
     thiamin: 85
     folate: 58
     copper: 55
-    niacin: 38
+    niacin: 37
     phosphorus: 26
     zinc: 25
     iron: 24
@@ -227,7 +227,7 @@ nutrition:
     choline: 15
     selenium: 15
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 78.8
     ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -250,16 +250,15 @@ nutrition:
       gos_g: 0.559
       excessFructose_g: 0.025
       lactose_g: 0
-      sorbitol_g: 0.004
+      sorbitol_g: 0
       mannitol_g: 0.427
-      total_g: 2.716
+      total_g: 2.712
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -67,7 +67,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 304
-    energyKj: 1274
+    energyKj: 1270
     protein_g: 8.8
     fat_g: 9.3
     satFat_g: 1.8
@@ -96,8 +96,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.3
-    nr: 49.8
+    nrf: 46.4
+    nr: 50
     lim: 3.6
     penalties:
       satFat: 2.9
@@ -150,9 +150,9 @@ nutrition:
       gos_g: 0.222
       excessFructose_g: 0.245
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.007
       mannitol_g: 0.05
-      total_g: 0.955
+      total_g: 0.962
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -110,8 +110,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 23
-    energyKj: 96
+    energyKcal: 24
+    energyKj: 102
     protein_g: 0
     fat_g: 0
     satFat_g: 0
@@ -140,19 +140,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -27.7
-    nr: 22.6
-    lim: 50.3
+    nrf: -26.2
+    nr: 21.4
+    lim: 47.6
     penalties:
       satFat: 0.1
-      freeSugar: 49.7
+      freeSugar: 47
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 93
+        pct: 91
       - name: "lemon juice"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

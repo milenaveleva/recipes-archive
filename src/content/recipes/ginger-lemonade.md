@@ -40,7 +40,7 @@ ingredients:
     quantity: 0.5
     item: zest of lemon
     grams: 3
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
@@ -91,8 +91,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 664
+    energyKcal: 175
+    energyKj: 731
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -121,17 +121,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -38.9
-    nr: 14
-    lim: 53
+    nrf: -35.4
+    nr: 12.8
+    lim: 48.1
     penalties:
       satFat: 0
-      freeSugar: 52.7
+      freeSugar: 47.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 96
+        pct: 95
+      - name: "lemon juice"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

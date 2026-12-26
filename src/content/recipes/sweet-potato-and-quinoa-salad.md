@@ -90,7 +90,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
@@ -144,19 +144,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2136
-    protein_g: 14.2
-    fat_g: 27.1
-    satFat_g: 4.1
-    carbs_g: 57.6
-    fiber_g: 10
-    sugar_g: 10.3
+    energyKcal: 515
+    energyKj: 2155
+    protein_g: 13.9
+    fat_g: 28.1
+    satFat_g: 4.2
+    carbs_g: 57.1
+    fiber_g: 10.9
+    sugar_g: 10.2
     sodium_mg: 102
-    availableCarb_g: 47.6
+    availableCarb_g: 46.3
   glycemic:
-    gi: 62
-    gl: 29
+    gi: 63
+    gl: 28
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -168,38 +168,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 50.2
-    lim: 6.6
+    nrf: 43.9
+    nr: 50.6
+    lim: 6.7
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 1.8
       sodium: 0.9
     coverage: 1
     energySources:
-      - name: "quinoa"
-        pct: 17
-      - name: "avocado"
-        pct: 16
       - name: "extra virgin olive oil"
+        pct: 17
+      - name: "quinoa"
+        pct: 16
+      - name: "avocado"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 72
+    vitK: 69
     copper: 69
-    vitK: 68
     vitA: 40
     magnesium: 40
     folate: 38
-    vitE: 33
+    vitE: 35
     pantothenicAcid: 33
     niacin: 31
     vitB6: 31
@@ -212,7 +212,7 @@ nutrition:
     riboflavin: 20
     choline: 11
   processing:
-    minimallyProcessedPct: 99.3
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -243,7 +243,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

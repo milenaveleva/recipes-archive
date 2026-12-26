@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 570 g curly kale, stemmed and torn into bite-sized pieces
@@ -62,11 +62,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 479
+    energyKcal: 113
+    energyKj: 473
     protein_g: 2.4
     fat_g: 6.1
-    satFat_g: 0.9
+    satFat_g: 1
     carbs_g: 14.6
     fiber_g: 4.6
     sugar_g: 3.2
@@ -93,19 +93,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 110.4
-    nr: 115.1
-    lim: 4.7
+    nrf: 110.6
+    nr: 115.7
+    lim: 5.1
     penalties:
-      satFat: 3.8
+      satFat: 4.2
       freeSugar: 0.5
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 42
+        pct: 43
       - name: "roasted chestnuts"
-        pct: 36
+        pct: 35
       - name: "curly kale"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -129,23 +129,24 @@ nutrition:
     load: 1.169
     estimatedShare: 0
     ratios:
-      oligos: 0.442
+      oligos: 0.473
       fructose: 0.75
       polyols: 0.419
       lactose: 0
     perServing:
       fructan_g: 0.065
-      gos_g: 0.062
+      gos_g: 0.071
       excessFructose_g: 0.112
       lactose_g: 0
       sorbitol_g: 0.084
       mannitol_g: 0
-      total_g: 0.324
+      total_g: 0.333
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 medium carrots, julienned
@@ -162,11 +162,11 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 528
-    energyKj: 2210
+    energyKcal: 552
+    energyKj: 2311
     protein_g: 30.3
     fat_g: 30.3
-    satFat_g: 5.3
+    satFat_g: 5.4
     carbs_g: 45
     fiber_g: 10.1
     sugar_g: 26.7
@@ -186,28 +186,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 8
     band: high
-    nrf: 91
-    nr: 97.6
-    lim: 6.6
+    nrf: 86.8
+    nr: 93.2
+    lim: 6.4
     penalties:
-      satFat: 5
+      satFat: 4.9
       freeSugar: 0.1
-      sodium: 1.5
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "peanut butter"
         pct: 37
       - name: "extra-firm tofu"
-        pct: 31
+        pct: 32
       - name: "Medjool dates"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -218,20 +218,20 @@ nutrition:
     calcium: 67
     vitA: 54
     vitB6: 49
-    vitK: 43
+    vitK: 42
     selenium: 41
     magnesium: 40
-    vitE: 35
+    vitE: 34
     phosphorus: 33
     thiamin: 31
     riboflavin: 31
     zinc: 30
-    iron: 29
     folate: 28
+    iron: 28
     potassium: 26
     pantothenicAcid: 24
   processing:
-    minimallyProcessedPct: 68.7
+    minimallyProcessedPct: 68
     ultraProcessedPct: 0.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -242,26 +242,25 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.777
-    estimatedShare: 0.335
+    load: 5.782
+    estimatedShare: 0.334
     ratios:
-      oligos: 5.777
-      fructose: 1.383
-      polyols: 0.82
+      oligos: 5.782
+      fructose: 1.333
+      polyols: 2.372
       lactose: 0
     perServing:
-      fructan_g: 1.051
+      fructan_g: 1.052
       gos_g: 0.265
-      excessFructose_g: 0.208
+      excessFructose_g: 0.2
       lactose_g: 0
-      sorbitol_g: 0.164
-      mannitol_g: 0.092
-      total_g: 1.779
+      sorbitol_g: 0.213
+      mannitol_g: 0.474
+      total_g: 2.205
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

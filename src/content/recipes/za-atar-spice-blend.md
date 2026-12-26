@@ -71,14 +71,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 111
-    energyKj: 463
+    energyKcal: 113
+    energyKj: 474
     protein_g: 3.9
     fat_g: 8.1
     satFat_g: 1.1
     carbs_g: 8.7
     fiber_g: 5
-    sugar_g: 0.3
+    sugar_g: 0.4
     sodium_mg: 18
     availableCarb_g: 3.7
   glycemic:
@@ -102,21 +102,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 106.6
-    nr: 112.1
-    lim: 5.5
+    nrf: 104
+    nr: 109.4
+    lim: 5.4
     penalties:
-      satFat: 4.8
+      satFat: 4.7
       freeSugar: 0
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "toasted sesame seeds"
-        pct: 51
+        pct: 52
       - name: "ground cumin"
         pct: 24
       - name: "ground coriander"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -163,7 +163,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

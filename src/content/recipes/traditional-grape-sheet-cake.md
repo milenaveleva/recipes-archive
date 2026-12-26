@@ -89,7 +89,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cinnamon
@@ -115,7 +115,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 319
-    energyKj: 1336
+    energyKj: 1335
     protein_g: 8.2
     fat_g: 12.3
     satFat_g: 2.1
@@ -142,10 +142,10 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 16.7
-    nr: 30.1
+    score: 5
+    band: moderate
+    nrf: 16.8
+    nr: 30.2
     lim: 13.4
     penalties:
       satFat: 3.3
@@ -154,11 +154,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 26
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -177,8 +177,8 @@ nutrition:
     iron: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 97.4
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 2.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -188,11 +188,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.499
+    load: 8.501
     estimatedShare: 0
     ratios:
-      oligos: 1.71
-      fructose: 8.499
+      oligos: 1.711
+      fructose: 8.501
       polyols: 0
       lactose: 0.034
     perServing:
@@ -210,7 +210,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

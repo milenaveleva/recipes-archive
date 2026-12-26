@@ -97,26 +97,26 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 813
+    energyKcal: 197
+    energyKj: 826
     protein_g: 5.1
     fat_g: 8.1
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 26.8
-    fiber_g: 2
-    sugar_g: 19.4
+    fiber_g: 1.7
+    sugar_g: 19.3
     sodium_mg: 40
-    availableCarb_g: 24.8
+    availableCarb_g: 25.1
   glycemic:
-    gi: 61
+    gi: 60
     gl: 15
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -127,33 +127,33 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.3
-    nr: 31.7
-    lim: 20.5
+    nrf: 10.9
+    nr: 31.2
+    lim: 20.2
     penalties:
       satFat: 3.7
-      freeSugar: 15.8
+      freeSugar: 15.6
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 29
+        pct: 31
       - name: "plant-based cooking cream"
         pct: 24
       - name: "whole-wheat flour"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 16
+    vitE: 15
     manganese: 15
     selenium: 14
     niacin: 13
     choline: 11
     copper: 10
   processing:
-    minimallyProcessedPct: 68.3
-    ultraProcessedPct: 24.4
+    minimallyProcessedPct: 68.5
+    ultraProcessedPct: 24.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -163,28 +163,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.196
+    load: 7.168
     estimatedShare: 0
     ratios:
       oligos: 0.958
-      fructose: 7.196
+      fructose: 7.168
       polyols: 0
       lactose: 0.003
     perServing:
       fructan_g: 0.088
       gos_g: 0.199
-      excessFructose_g: 1.079
+      excessFructose_g: 1.075
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.37
+      total_g: 1.366
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

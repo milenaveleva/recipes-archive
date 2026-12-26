@@ -163,18 +163,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1063
+    energyKcal: 264
+    energyKj: 1104
     protein_g: 16.8
     fat_g: 12.4
     satFat_g: 1.8
-    carbs_g: 23.3
+    carbs_g: 23.2
     fiber_g: 4
     sugar_g: 3.4
     sodium_mg: 269
-    availableCarb_g: 19.3
+    availableCarb_g: 19.1
   glycemic:
-    gi: 57
+    gi: 58
     gl: 11
     giBand: medium
     glBand: medium
@@ -193,21 +193,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.5
-    nr: 74.7
-    lim: 9.2
+    nrf: 63
+    nr: 71.8
+    lim: 8.8
     penalties:
-      satFat: 3.6
+      satFat: 3.4
       freeSugar: 1
-      sodium: 4.6
-    coverage: 1
+      sodium: 4.4
+    coverage: 0.99
     energySources:
       - name: "extra firm tofu"
-        pct: 50
+        pct: 51
       - name: "rice paper wrappers"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -227,7 +227,7 @@ nutrition:
     folate: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 25.7
+    minimallyProcessedPct: 24.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -241,7 +241,7 @@ nutrition:
     ratios:
       oligos: 0.697
       fructose: 0.285
-      polyols: 0.188
+      polyols: 0.104
       lactose: 0
     perServing:
       fructan_g: 0.052
@@ -249,8 +249,8 @@ nutrition:
       excessFructose_g: 0.043
       lactose_g: 0
       sorbitol_g: 0.021
-      mannitol_g: 0.038
-      total_g: 0.306
+      mannitol_g: 0.003
+      total_g: 0.271
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -259,7 +259,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

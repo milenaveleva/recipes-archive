@@ -43,8 +43,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1152
+    energyKcal: 273
+    energyKj: 1140
     protein_g: 4.1
     fat_g: 1.6
     satFat_g: 0.3
@@ -67,37 +67,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: 0
+    band: neutral
     method: fii v7
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 37.1
-    nr: 78.6
-    lim: 41.5
+    nrf: 28.4
+    nr: 70.4
+    lim: 41.9
     penalties:
       satFat: 0.6
-      freeSugar: 38.4
-      sodium: 2.5
-    coverage: 1
+      freeSugar: 38.8
+      sodium: 2.6
+    coverage: 0
     energySources:
       - name: "apples"
         pct: 85
       - name: "dandelion greens"
-        pct: 10
-      - name: "celery stalks"
-        pct: 5
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 510
     vitC: 57
     vitA: 46
     copper: 36
     riboflavin: 32
     vitB6: 27
-    vitE: 25
     manganese: 25
     potassium: 24
     thiamin: 22
@@ -118,27 +114,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 120.152
+    load: 123.461
     estimatedShare: 0
     ratios:
       oligos: 0.046
       fructose: 112.835
-      polyols: 7.316
+      polyols: 10.626
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.009
       excessFructose_g: 16.925
       lactose_g: 0
-      sorbitol_g: 1.463
+      sorbitol_g: 2.125
       mannitol_g: 1.254
-      total_g: 19.652
+      total_g: 20.314
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

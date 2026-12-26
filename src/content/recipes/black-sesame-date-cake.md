@@ -128,8 +128,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 956
+    energyKcal: 232
+    energyKj: 971
     protein_g: 5.4
     fat_g: 10.4
     satFat_g: 1.1
@@ -158,21 +158,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23
-    nr: 31
-    lim: 7.9
+    nrf: 22.7
+    nr: 30.5
+    lim: 7.8
     penalties:
       satFat: 2.4
-      freeSugar: 2.7
+      freeSugar: 2.6
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 31
+        pct: 30
       - name: "buckwheat flour"
-        pct: 26
+        pct: 25
       - name: "Medjool dates"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -183,7 +183,7 @@ nutrition:
     niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 95.2
+    minimallyProcessedPct: 95.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

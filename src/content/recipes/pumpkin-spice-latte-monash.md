@@ -92,8 +92,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 599
+    energyKcal: 144
+    energyKj: 602
     protein_g: 2.8
     fat_g: 3.2
     satFat_g: 0.6
@@ -123,9 +123,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.6
-    nr: 26.3
-    lim: 10.8
+    nrf: 15.5
+    nr: 26.2
+    lim: 10.7
     penalties:
       satFat: 2.2
       freeSugar: 5.7
@@ -135,7 +135,7 @@ nutrition:
       - name: "oat milk"
         pct: 79
       - name: "pure maple syrup"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -143,7 +143,7 @@ nutrition:
     niacin: 15
     copper: 12
   processing:
-    minimallyProcessedPct: 20.7
+    minimallyProcessedPct: 21.1
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -173,6 +173,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -180,6 +181,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

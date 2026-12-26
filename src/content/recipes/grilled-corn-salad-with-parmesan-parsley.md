@@ -32,7 +32,7 @@ ingredients:
     note: divided
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 25 g Parmesan cheese, grated
@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 70
-    energyKj: 294
+    energyKcal: 73
+    energyKj: 304
     protein_g: 2.2
     fat_g: 5.3
     satFat_g: 1.3
@@ -93,27 +93,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.6
-    nr: 35.4
+    nrf: 22
+    nr: 34.8
     lim: 12.8
     penalties:
-      satFat: 9
+      satFat: 9.2
       freeSugar: 0
-      sodium: 3.8
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 48
       - name: "sweet corn kernels"
-        pct: 30
+        pct: 31
       - name: "Parmesan cheese"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 18
   processing:
-    minimallyProcessedPct: 78.9
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -128,23 +128,23 @@ nutrition:
       oligos: 0.035
       fructose: 0
       polyols: 0.543
-      lactose: 0.005
+      lactose: 0.032
     perServing:
       fructan_g: 0
       gos_g: 0.007
       excessFructose_g: 0
-      lactose_g: 0.005
+      lactose_g: 0.032
       sorbitol_g: 0.109
       mannitol_g: 0
-      total_g: 0.121
+      total_g: 0.148
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

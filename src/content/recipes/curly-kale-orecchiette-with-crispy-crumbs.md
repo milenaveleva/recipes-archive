@@ -105,26 +105,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2269
-    protein_g: 21.8
-    fat_g: 21.1
+    energyKcal: 540
+    energyKj: 2260
+    protein_g: 21.6
+    fat_g: 21
     satFat_g: 5.1
-    carbs_g: 72.9
-    fiber_g: 12.2
-    sugar_g: 4.2
-    sodium_mg: 374
-    availableCarb_g: 60.7
+    carbs_g: 72.2
+    fiber_g: 12
+    sugar_g: 4.1
+    sodium_mg: 376
+    availableCarb_g: 60.2
   glycemic:
-    gi: 52
+    gi: 53
     gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -136,8 +136,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 49.8
+    nrf: 43.2
+    nr: 51.2
     lim: 8
     penalties:
       satFat: 4.7
@@ -146,7 +146,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette"
-        pct: 52
+        pct: 53
       - name: "extra virgin olive oil"
         pct: 22
       - name: "Parmesan cheese"
@@ -157,25 +157,25 @@ nutrition:
     vitK: 253
     manganese: 152
     selenium: 130
-    niacin: 62
-    copper: 51
+    niacin: 73
+    copper: 55
+    riboflavin: 39
     vitC: 37
-    riboflavin: 37
-    phosphorus: 34
-    vitE: 32
+    phosphorus: 37
+    thiamin: 35
+    magnesium: 34
     zinc: 32
-    thiamin: 31
-    magnesium: 30
     calcium: 29
+    vitE: 27
     vitA: 25
-    vitB6: 23
+    vitB6: 24
+    iron: 24
     pantothenicAcid: 21
     folate: 20
-    iron: 20
-    potassium: 10
+    potassium: 15
   processing:
-    minimallyProcessedPct: 79.6
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 80.1
+    ultraProcessedPct: 8.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -191,15 +191,15 @@ nutrition:
       oligos: 4.15
       fructose: 0.462
       polyols: 0.318
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 0.858
       gos_g: 0.112
       excessFructose_g: 0.069
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0.064
       mannitol_g: 0
-      total_g: 1.125
+      total_g: 1.238
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -208,7 +208,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

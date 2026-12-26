@@ -63,7 +63,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: black pepper, to taste
@@ -91,7 +91,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 72 g leek greens, finely chopped
@@ -195,16 +195,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1489
-    protein_g: 18.2
+    energyKcal: 351
+    energyKj: 1470
+    protein_g: 17.5
     fat_g: 19.5
-    satFat_g: 8.2
-    carbs_g: 29.2
+    satFat_g: 8.3
+    carbs_g: 28.4
     fiber_g: 4
     sugar_g: 7
     sodium_mg: 415
-    availableCarb_g: 25.1
+    availableCarb_g: 24.3
   glycemic:
     gi: 53
     gl: 13
@@ -227,10 +227,10 @@ nutrition:
     score: 5
     band: moderate
     nrf: 24.4
-    nr: 40.9
-    lim: 16.6
+    nr: 41.3
+    lim: 16.9
     penalties:
-      satFat: 11.5
+      satFat: 11.8
       freeSugar: 0
       sodium: 5.1
     coverage: 1
@@ -256,15 +256,15 @@ nutrition:
     vitB12: 20
     vitA: 18
     vitC: 14
+    vitE: 14
     magnesium: 14
-    vitE: 13
     pantothenicAcid: 13
     vitB6: 13
     thiamin: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 47.3
-    ultraProcessedPct: 10.4
+    minimallyProcessedPct: 47.7
+    ultraProcessedPct: 10.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -274,27 +274,28 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.627
+    load: 1.626
     estimatedShare: 0.208
     ratios:
-      oligos: 1.627
+      oligos: 1.626
       fructose: 1.302
-      polyols: 0.156
-      lactose: 0.14
+      polyols: 0
+      lactose: 0.172
     perServing:
       fructan_g: 0.328
       gos_g: 0.042
       excessFructose_g: 0.195
-      lactose_g: 0.14
-      sorbitol_g: 0.031
+      lactose_g: 0.172
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.737
+      total_g: 0.736
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

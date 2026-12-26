@@ -111,19 +111,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 514
-    energyKj: 2151
+    energyKcal: 501
+    energyKj: 2094
     protein_g: 28.9
     fat_g: 27.7
     satFat_g: 10.9
-    carbs_g: 37.3
+    carbs_g: 36.6
     fiber_g: 5.4
-    sugar_g: 6.1
+    sugar_g: 5.9
     sodium_mg: 245
-    availableCarb_g: 31.9
+    availableCarb_g: 31.2
   glycemic:
-    gi: 67
-    gl: 21
+    gi: 66
+    gl: 20
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24
-    nr: 37.1
-    lim: 13.1
+    nrf: 23.9
+    nr: 37.3
+    lim: 13.5
     penalties:
-      satFat: 10.6
-      freeSugar: 0.4
+      satFat: 10.9
+      freeSugar: 0.5
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 37
-      - name: "whole-wheat semolina"
-        pct: 18
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 18
+      - name: "whole-wheat semolina"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -163,8 +163,8 @@ nutrition:
     niacin: 48
     selenium: 40
     copper: 29
-    vitE: 26
     vitK: 23
+    vitE: 22
     magnesium: 21
     thiamin: 20
     phosphorus: 19
@@ -180,8 +180,8 @@ nutrition:
     potassium: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 80.6
-    ultraProcessedPct: 19.4
+    minimallyProcessedPct: 81.1
+    ultraProcessedPct: 18.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -212,7 +212,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

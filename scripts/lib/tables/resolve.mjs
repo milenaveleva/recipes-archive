@@ -1,6 +1,11 @@
 /**
  * One best value per nutrient for a food that several tables publish under the same name with
- * different values (Schakel 1997's procedure for combining food-composition sources):
+ * different values. The aggregation follows the compilers' practice for combining values of one
+ * food in one state from several sources, weighted by data quality (Greenfield & Southgate 2003);
+ * the per-nutrient median across national tables is the procedure of the Stance4Health unified
+ * European database (Hinojosa-Nogueira 2021). A spread that comes from a definition rather than
+ * from the food (fibre method, carbohydrate published another way) is not averaged: those values
+ * come from one reference table (step 4b).
  *
  *   0. One vote per table: a table that publishes several records of the food (cultivars, two
  *      releases) shares one vote among them, so its records weigh as much as another table's one.
@@ -14,6 +19,13 @@
  *      dropped (median and MAD by table vote; MAD floored at 10 % of the median, so identical
  *      values do not reject every other).
  *   4. The weighted median of the remaining values.
+ *   4b. Definition-driven fields: dietary fibre by AOAC 2011.25 (which counts resistant starch and
+ *      low-molecular-weight fibre) is left out when another member publishes fibre by the classic
+ *      AOAC 985.29/991.43 methods (Westenbrink 2013: keep the two apart). When carbohydrate,
+ *      fibre or sugars still spread by a coefficient of variation above 30 %, the three come
+ *      together from one reference member, the first in `referenceRank` order that publishes
+ *      carbohydrate and fibre, so total carbohydrate and the fibre inside it stay one table's
+ *      definition.
  *   5. Coherence: water is the members' table-weighted median; energy is recomputed from the chosen protein, fat,
  *      available carbohydrate, fibre and polyols with the general factors of scripts/lib/eu-energy.mjs
  *      (4/9/4/2, polyols 2.4); sugar is clamped to carbohydrate and sat + mono + poly to fat; the
@@ -98,10 +110,14 @@ const round = (x, dp = 3) => Math.round(x * 10 ** dp) / 10 ** dp;
 /**
  * Resolve records ({ source, code, per100g, quality }) of one food into one per-100 g vector.
  * `defaultQuality(record)` is the provenance assumed for a value whose table states none.
- * Returns { per100g, sources, quality, resolved: { field: { n, lo, hi } }, contested: { field: cv },
+ * `referenceRank(record)` orders the members for the definition-driven fields (step 4b; lower first).
+ * Returns { per100g, sources, quality, resolved: { field: { n, lo, hi, reference? } }, contested: { field: cv },
  * proximates } where sources names the member whose value lies nearest the result.
  */
-export function resolveFood(records, { defaultQuality = () => 'calculated' } = {}) {
+const DEFINITION_FIELDS = ['carbs_g', 'fiber_g', 'sugar_g'];
+export const FIBRE_2011_25 = 'AOAC 2011.25';
+
+export function resolveFood(records, { defaultQuality = () => 'calculated', referenceRank = () => 0 } = {}) {
   const tag = (r) => `${r.source}:${r.code}`;
   // How many of the records from each table publish a field: each takes that share of the table's vote.
   const share = (f, r) => 1 / records.filter((o) => o.source === r.source && o.per100g?.[f] != null).length;
@@ -123,6 +139,8 @@ export function resolveFood(records, { defaultQuality = () => 'calculated' } = {
       items.push({ r, raw, v: f === 'water_g' ? raw : scaled[i][f], q, vote, w: (QUALITY_WEIGHT[q] ?? QUALITY_WEIGHT.calculated) * vote });
     });
     if (!items.length) continue;
+    // Fibre by AOAC 2011.25 is another definition: left out beside a classic-method value.
+    if (f === 'fiber_g' && items.some((it) => it.r.fiberMethod !== FIBRE_2011_25)) items = items.filter((it) => it.r.fiberMethod !== FIBRE_2011_25);
     // A borrowed value that repeats another member's value is that member's measurement again.
     items = items.filter((it) => it.q !== 'borrowed' || !items.some((o) => o !== it && sameValue(o.raw, it.raw) && (o.q !== 'borrowed' || items.indexOf(o) < items.indexOf(it))));
     const kept = f === 'water_g' ? items : dropOutliers(items);
@@ -139,6 +157,25 @@ export function resolveFood(records, { defaultQuality = () => 'calculated' } = {
       if (mean >= CORE_FLOORS[f] && cv > CONTESTED_CV) contested[f] = round(cv, 2);
     }
   }
+  // A definition-driven spread: carbohydrate, fibre and sugars from one reference member.
+  if (DEFINITION_FIELDS.some((f) => contested[f] != null)) {
+    const ref = records
+      .map((r, i) => ({ r, i }))
+      .filter(({ r }) => r.per100g?.carbs_g != null && r.per100g?.fiber_g != null && r.fiberMethod !== FIBRE_2011_25
+        && !['borrowed', 'estimated'].includes(r.quality?.carbs_g) && !['borrowed', 'estimated'].includes(r.quality?.fiber_g))
+      .sort((a, b) => referenceRank(a.r) - referenceRank(b.r) || a.i - b.i)[0];
+    if (ref) {
+      for (const f of DEFINITION_FIELDS) {
+        const v = scaled[ref.i][f];
+        if (v == null) continue;
+        per100g[f] = round(v);
+        sources[f] = tag(ref.r);
+        delete quality[f];
+        resolved[f] = { ...resolved[f], reference: tag(ref.r) };
+      }
+    }
+  }
+  if (per100g.fiber_g != null && per100g.carbs_g != null && per100g.fiber_g > per100g.carbs_g) per100g.fiber_g = per100g.carbs_g;
   if (per100g.sugar_g != null && per100g.carbs_g != null && per100g.sugar_g > per100g.carbs_g) per100g.sugar_g = per100g.carbs_g;
   const fats = ['satFat_g', 'monoFat_g', 'polyFat_g'].filter((k) => per100g[k] != null);
   const fatSum = fats.reduce((s, k) => s + per100g[k], 0);

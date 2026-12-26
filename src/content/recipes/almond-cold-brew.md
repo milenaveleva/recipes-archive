@@ -47,7 +47,7 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 7
+    energyKcal: 6
     energyKj: 27
     protein_g: 0.2
     fat_g: 0.4
@@ -70,23 +70,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.4
-    nr: 77.9
-    lim: 23.5
+    nrf: 55.1
+    nr: 78.8
+    lim: 23.8
     penalties:
       satFat: 2.6
       freeSugar: 0
-      sodium: 20.9
+      sodium: 21.2
     coverage: 1
     energySources:
       - name: "almond milk"
-        pct: 94
-      - name: "cold brew coffee"
-        pct: 6
+        pct: 96
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 6.1
+    minimallyProcessedPct: 4.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

@@ -133,9 +133,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1262
-    energyKj: 5278
-    protein_g: 63.5
+    energyKcal: 1221
+    energyKj: 5108
+    protein_g: 61.6
     fat_g: 57.7
     satFat_g: 28.9
     carbs_g: 123
@@ -164,26 +164,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.9
-    nr: 40.5
-    lim: 15.6
+    nrf: 25.4
+    nr: 41.6
+    lim: 16.1
     penalties:
-      satFat: 11.5
+      satFat: 11.9
       freeSugar: 0.3
-      sodium: 3.8
+      sodium: 4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 44
+        pct: 43
       - name: "mozzarella"
-        pct: 25
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 245
-    niacin: 130
+    niacin: 128
     phosphorus: 98
     selenium: 98
     copper: 92
@@ -203,8 +203,8 @@ nutrition:
     potassium: 29
     choline: 13
   processing:
-    minimallyProcessedPct: 55.1
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 54.4
+    ultraProcessedPct: 9.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -219,23 +219,22 @@ nutrition:
     ratios:
       oligos: 7.141
       fructose: 0.657
-      polyols: 0.009
-      lactose: 3.698
+      polyols: 0
+      lactose: 3.885
     perServing:
       fructan_g: 1.61
       gos_g: 0.528
       excessFructose_g: 0.099
-      lactose_g: 3.698
-      sorbitol_g: 0.002
+      lactose_g: 3.885
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.937
+      total_g: 6.122
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

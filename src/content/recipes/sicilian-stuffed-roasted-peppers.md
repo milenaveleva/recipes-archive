@@ -109,12 +109,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1666
-    protein_g: 13.6
+    energyKcal: 395
+    energyKj: 1654
+    protein_g: 13.3
     fat_g: 24.9
     satFat_g: 5
-    carbs_g: 33.4
+    carbs_g: 33.6
     fiber_g: 6.4
     sugar_g: 10.4
     sodium_mg: 606
@@ -140,21 +140,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 110.6
-    nr: 124.2
-    lim: 13.6
+    nrf: 111.2
+    nr: 124.9
+    lim: 13.7
     penalties:
-      satFat: 6.2
+      satFat: 6.3
       freeSugar: 0.7
-      sodium: 6.6
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "whole-wheat breadcrumbs"
-        pct: 24
-      - name: "parmesan"
-        pct: 15
+        pct: 23
+      - name: "red bell peppers"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -178,8 +178,8 @@ nutrition:
     zinc: 19
     potassium: 13
   processing:
-    minimallyProcessedPct: 54.2
-    ultraProcessedPct: 24.3
+    minimallyProcessedPct: 55.6
+    ultraProcessedPct: 23.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -211,7 +211,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

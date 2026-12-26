@@ -85,18 +85,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1726
+    energyKcal: 391
+    energyKj: 1635
     protein_g: 13.9
     fat_g: 8.5
     satFat_g: 1.2
-    carbs_g: 70.7
-    fiber_g: 10.3
-    sugar_g: 2.7
+    carbs_g: 69.7
+    fiber_g: 10.2
+    sugar_g: 2.4
     sodium_mg: 21
-    availableCarb_g: 60.5
+    availableCarb_g: 59.5
   glycemic:
-    gi: 70
+    gi: 71
     gl: 41
     giBand: high
     glBand: high
@@ -116,19 +116,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
-    nr: 41.8
-    lim: 1.7
+    nrf: 42.2
+    nr: 44
+    lim: 1.8
     penalties:
-      satFat: 1.5
+      satFat: 1.6
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat bread flour"
-        pct: 75
+        pct: 74
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
       - name: "sweet potato"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -167,14 +167,14 @@ nutrition:
     ratios:
       oligos: 5.427
       fructose: 0.018
-      polyols: 0.003
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.182
       gos_g: 0.298
       excessFructose_g: 0.003
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
       total_g: 1.483
     method: FODMAP v2 (Varney 2017 cut-offs)
@@ -190,6 +190,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

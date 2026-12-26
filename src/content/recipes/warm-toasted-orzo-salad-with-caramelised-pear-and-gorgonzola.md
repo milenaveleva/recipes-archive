@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 656
-    energyKj: 2745
+    energyKcal: 658
+    energyKj: 2752
     protein_g: 19.9
     fat_g: 30.9
     satFat_g: 7.7
     carbs_g: 81.9
     fiber_g: 11.3
     sugar_g: 18.3
-    sodium_mg: 569
-    availableCarb_g: 68.8
+    sodium_mg: 572
+    availableCarb_g: 67.8
   glycemic:
     gi: 47
     gl: 32
@@ -143,8 +143,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.7
-    nr: 29.7
+    nrf: 19.9
+    nr: 31
     lim: 11.1
     penalties:
       satFat: 5.9
@@ -163,23 +163,24 @@ nutrition:
   micronutrients:
     manganese: 129
     selenium: 114
-    copper: 74
-    niacin: 57
+    copper: 78
+    niacin: 68
+    magnesium: 34
+    phosphorus: 34
     zinc: 33
-    magnesium: 31
-    phosphorus: 31
+    thiamin: 30
     vitK: 29
-    vitB6: 28
-    thiamin: 26
-    riboflavin: 24
-    vitE: 23
+    vitB6: 29
+    riboflavin: 26
     pantothenicAcid: 23
     folate: 21
-    iron: 17
+    iron: 21
+    vitE: 18
     calcium: 15
     vitA: 14
+    potassium: 13
   processing:
-    minimallyProcessedPct: 84.6
+    minimallyProcessedPct: 84.5
     ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true
@@ -190,21 +191,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.936
+    load: 35.655
     estimatedShare: 0
     ratios:
       oligos: 2.338
       fructose: 25.586
-      polyols: 10.35
+      polyols: 10.069
       lactose: 0
     perServing:
       fructan_g: 0.501
       gos_g: 0.098
       excessFructose_g: 3.838
       lactose_g: 0
-      sorbitol_g: 2.07
+      sorbitol_g: 2.014
       mannitol_g: 0
-      total_g: 6.508
+      total_g: 6.452
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -219,7 +220,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -57,7 +57,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -116,15 +116,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 153
-    energyKj: 639
+    energyKj: 641
     protein_g: 1.8
     fat_g: 6.6
     satFat_g: 1.4
     carbs_g: 22.4
-    fiber_g: 1.5
+    fiber_g: 1.6
     sugar_g: 12.1
     sodium_mg: 31
-    availableCarb_g: 20.9
+    availableCarb_g: 20.8
   glycemic:
     gi: 59
     gl: 12
@@ -134,7 +134,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -143,13 +143,13 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 7.2
-    nr: 22.5
-    lim: 15.3
+    nrf: 7.5
+    nr: 22.9
+    lim: 15.4
     penalties:
-      satFat: 4.4
+      satFat: 4.6
       freeSugar: 9.9
       sodium: 0.9
     coverage: 1
@@ -165,7 +165,7 @@ nutrition:
   micronutrients:
     manganese: 24
   processing:
-    minimallyProcessedPct: 96.2
+    minimallyProcessedPct: 96.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -194,12 +194,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

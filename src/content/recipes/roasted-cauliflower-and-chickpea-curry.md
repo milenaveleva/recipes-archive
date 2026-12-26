@@ -156,22 +156,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 591
-    energyKj: 2474
-    protein_g: 17.2
+    energyKj: 2473
+    protein_g: 17.1
     fat_g: 19.6
     satFat_g: 5.4
-    carbs_g: 93.6
+    carbs_g: 93.1
     fiber_g: 11.5
-    sugar_g: 11.9
+    sugar_g: 11.8
     sodium_mg: 209
-    availableCarb_g: 80.4
+    availableCarb_g: 79.8
   glycemic:
     gi: 61
-    gl: 49
+    gl: 48
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -1
@@ -186,8 +186,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 49.8
+    nrf: 43.1
+    nr: 49.3
     lim: 6.1
     penalties:
       satFat: 4.5
@@ -200,7 +200,7 @@ nutrition:
       - name: "rapeseed oil"
         pct: 16
       - name: "chickpeas"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -208,7 +208,7 @@ nutrition:
     copper: 82
     vitC: 75
     niacin: 67
-    pantothenicAcid: 41
+    pantothenicAcid: 45
     magnesium: 41
     vitK: 40
     iron: 40
@@ -217,14 +217,14 @@ nutrition:
     vitB6: 36
     phosphorus: 33
     selenium: 29
-    vitE: 27
     zinc: 27
+    vitE: 24
     potassium: 24
     choline: 18
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 87.8
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 86.9
+    ultraProcessedPct: 7.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -237,18 +237,18 @@ nutrition:
     load: 17.606
     estimatedShare: 0
     ratios:
-      oligos: 8.802
-      fructose: 2.88
+      oligos: 8.811
+      fructose: 2.847
       polyols: 17.606
       lactose: 0
     perServing:
-      fructan_g: 1.608
+      fructan_g: 1.61
       gos_g: 0.298
-      excessFructose_g: 0.432
+      excessFructose_g: 0.427
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 3.521
-      total_g: 5.859
+      total_g: 5.855
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

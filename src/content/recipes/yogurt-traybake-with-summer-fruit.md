@@ -122,11 +122,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 315
-    energyKj: 1316
-    protein_g: 8.7
+    energyKj: 1317
+    protein_g: 8.6
     fat_g: 14.6
     satFat_g: 3
-    carbs_g: 39
+    carbs_g: 39.2
     fiber_g: 3.5
     sugar_g: 19.8
     sodium_mg: 91
@@ -151,8 +151,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.1
-    nr: 32.6
+    nrf: 17
+    nr: 32.5
     lim: 15.5
     penalties:
       satFat: 4.7
@@ -161,11 +161,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 29
+        pct: 28
       - name: "sunflower oil"
         pct: 25
       - name: "honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -210,7 +210,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database

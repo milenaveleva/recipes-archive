@@ -170,23 +170,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2319
+    energyKcal: 548
+    energyKj: 2292
     protein_g: 21.2
     fat_g: 22.9
     satFat_g: 2.9
-    carbs_g: 69.8
+    carbs_g: 70.3
     fiber_g: 12.1
-    sugar_g: 28.6
+    sugar_g: 28.5
     sodium_mg: 1028
-    availableCarb_g: 57.9
+    availableCarb_g: 58.2
   glycemic:
     gi: 59
     gl: 33
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 4
@@ -200,26 +200,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.7
-    nr: 50.9
-    lim: 15.2
+    nrf: 35.6
+    nr: 51
+    lim: 15.4
     penalties:
       satFat: 2.7
       freeSugar: 4.5
-      sodium: 8.1
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "whole-wheat hamburger buns"
         pct: 32
       - name: "vegan burger patties"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 66
-    vitE: 55
+    vitE: 52
     manganese: 52
     magnesium: 38
     niacin: 33
@@ -234,8 +234,8 @@ nutrition:
     vitK: 13
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 32.9
-    ultraProcessedPct: 61.2
+    minimallyProcessedPct: 33.9
+    ultraProcessedPct: 60.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -268,11 +268,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

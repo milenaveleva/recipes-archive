@@ -74,8 +74,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 41
-    energyKj: 171
+    energyKcal: 36
+    energyKj: 152
     protein_g: 2.2
     fat_g: 0.3
     satFat_g: 0.1
@@ -98,31 +98,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 9
     band: high
-    nrf: 123
-    nr: 151.8
-    lim: 28.8
+    nrf: 117.3
+    nr: 149.7
+    lim: 32.4
     penalties:
-      satFat: 0.7
-      freeSugar: 23.1
-      sodium: 4.9
-    coverage: 0.92
+      satFat: 0.8
+      freeSugar: 26.1
+      sodium: 5.5
+    coverage: 0.07
     energySources:
       - name: "wild blueberries"
-        pct: 56
+        pct: 51
       - name: "asparagus spears"
-        pct: 16
+        pct: 19
       - name: "cilantro"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 71
     manganese: 66
     copper: 19
     folate: 11
@@ -140,21 +139,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.771
-    estimatedShare: 0.977
+    load: 3.746
+    estimatedShare: 0.976
     ratios:
-      oligos: 3.771
+      oligos: 3.746
       fructose: 2.094
-      polyols: 1.498
+      polyols: 1.504
       lactose: 0
     perServing:
-      fructan_g: 0.756
+      fructan_g: 0.751
       gos_g: 0.003
       excessFructose_g: 0.314
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.3
-      total_g: 1.373
+      mannitol_g: 0.301
+      total_g: 1.37
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

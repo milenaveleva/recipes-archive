@@ -147,19 +147,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 962
-    protein_g: 8.2
-    fat_g: 2
+    energyKcal: 217
+    energyKj: 906
+    protein_g: 7.8
+    fat_g: 1.8
     satFat_g: 0.4
-    carbs_g: 46.6
-    fiber_g: 4.4
-    sugar_g: 4.9
+    carbs_g: 44.4
+    fiber_g: 4.2
+    sugar_g: 4.7
     sodium_mg: 469
-    availableCarb_g: 42.1
+    availableCarb_g: 40
   glycemic:
-    gi: 74
-    gl: 29
+    gi: 73
+    gl: 27
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -178,13 +178,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36
-    nr: 46.1
-    lim: 10.1
+    nrf: 37.5
+    nr: 48.2
+    lim: 10.7
     penalties:
       satFat: 0.9
       freeSugar: 0.4
-      sodium: 8.9
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "millet"
@@ -192,14 +192,14 @@ nutrition:
       - name: "diced onion"
         pct: 7
       - name: "frozen peas"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 50
     manganese: 49
     vitK: 37
-    niacin: 30
+    niacin: 29
     thiamin: 19
     vitA: 17
     magnesium: 16
@@ -212,8 +212,8 @@ nutrition:
     phosphorus: 13
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 96.7
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 96.3
+    ultraProcessedPct: 3.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -223,26 +223,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.835
+    load: 11.837
     estimatedShare: 0.217
     ratios:
-      oligos: 11.835
+      oligos: 11.837
       fructose: 0.392
-      polyols: 0.785
+      polyols: 1.455
       lactose: 0
     perServing:
-      fructan_g: 2.346
+      fructan_g: 2.347
       gos_g: 0.118
       excessFructose_g: 0.059
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.157
-      total_g: 2.681
+      sorbitol_g: 0.018
+      mannitol_g: 0.291
+      total_g: 2.833
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

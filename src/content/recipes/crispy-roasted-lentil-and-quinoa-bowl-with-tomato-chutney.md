@@ -243,19 +243,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 679
-    energyKj: 2842
-    protein_g: 29.1
-    fat_g: 19.5
+    energyKcal: 655
+    energyKj: 2741
+    protein_g: 28.1
+    fat_g: 19
     satFat_g: 2.6
-    carbs_g: 104.7
-    fiber_g: 15.2
-    sugar_g: 13.5
+    carbs_g: 100.3
+    fiber_g: 14.9
+    sugar_g: 14.2
     sodium_mg: 37
-    availableCarb_g: 89.5
+    availableCarb_g: 85.4
   glycemic:
     gi: 40
-    gl: 34
+    gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -274,19 +274,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.7
-    nr: 54.9
+    nrf: 53.1
+    nr: 56.4
     lim: 3.2
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 42
+        pct: 41
       - name: "green lentils"
-        pct: 25
+        pct: 24
       - name: "tahini"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -297,23 +297,23 @@ nutrition:
     vitC: 83
     thiamin: 64
     folate: 62
-    niacin: 56
+    niacin: 55
     magnesium: 53
     phosphorus: 51
     vitB6: 47
     zinc: 46
     iron: 43
     riboflavin: 34
-    vitE: 31
+    vitE: 30
     potassium: 29
     pantothenicAcid: 26
     choline: 21
+    selenium: 20
     vitK: 17
-    selenium: 14
     calcium: 12
   processing:
-    minimallyProcessedPct: 96.3
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 95.8
+    ultraProcessedPct: 4.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -327,17 +327,17 @@ nutrition:
     estimatedShare: 0.54
     ratios:
       oligos: 7.859
-      fructose: 4.007
+      fructose: 3.999
       polyols: 0.375
       lactose: 0
     perServing:
       fructan_g: 1.117
       gos_g: 0.948
-      excessFructose_g: 0.601
+      excessFructose_g: 0.6
       lactose_g: 0
       sorbitol_g: 0.042
       mannitol_g: 0.075
-      total_g: 2.783
+      total_g: 2.782
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

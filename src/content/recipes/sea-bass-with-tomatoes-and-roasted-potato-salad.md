@@ -31,14 +31,14 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tbsp extra virgin olive oil
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 80
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 10 g fresh basil
@@ -127,26 +127,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2171
-    protein_g: 32.6
-    fat_g: 27.7
-    satFat_g: 4.2
-    carbs_g: 35.3
-    fiber_g: 5.3
-    sugar_g: 5.3
-    sodium_mg: 258
-    availableCarb_g: 30
+    energyKcal: 490
+    energyKj: 2052
+    protein_g: 31.1
+    fat_g: 26.9
+    satFat_g: 4.4
+    carbs_g: 33.6
+    fiber_g: 5
+    sugar_g: 5.6
+    sodium_mg: 257
+    availableCarb_g: 28.6
   glycemic:
-    gi: 67
-    gl: 18
+    gi: 65
+    gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -158,31 +158,31 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 50
-    lim: 6.4
+    nrf: 45.1
+    nr: 51.9
+    lim: 6.8
     penalties:
-      satFat: 4.1
+      satFat: 4.4
       freeSugar: 0.1
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "sea bass fillets"
-        pct: 28
+        pct: 27
       - name: "olive oil"
-        pct: 23
+        pct: 25
       - name: "new potatoes"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 102
-    vitK: 101
+    vitK: 100
     vitB6: 66
-    niacin: 61
-    vitC: 50
-    vitE: 39
+    niacin: 59
+    vitC: 53
     vitD: 38
+    vitE: 34
     phosphorus: 33
     copper: 32
     pantothenicAcid: 29
@@ -193,13 +193,13 @@ nutrition:
     choline: 21
     riboflavin: 19
     vitB12: 17
-    iron: 16
-    vitA: 12
+    iron: 15
+    vitA: 14
     folate: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 99.6
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 99.5
+    ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -209,10 +209,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.185
+    load: 16.187
     estimatedShare: 0.023
     ratios:
-      oligos: 16.185
+      oligos: 16.187
       fructose: 1.21
       polyols: 0
       lactose: 0
@@ -223,12 +223,11 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.418
+      total_g: 3.419
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -236,6 +235,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

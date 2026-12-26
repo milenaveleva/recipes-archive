@@ -97,7 +97,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 180
-    energyKj: 753
+    energyKj: 752
     protein_g: 2
     fat_g: 9.5
     satFat_g: 3
@@ -128,7 +128,7 @@ nutrition:
     band: poor
     nrf: -7.5
     nr: 18.3
-    lim: 25.8
+    lim: 25.9
     penalties:
       satFat: 8.2
       freeSugar: 17.3
@@ -140,15 +140,15 @@ nutrition:
       - name: "dark chocolate"
         pct: 19
       - name: "light brown sugar"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 17
     manganese: 17
   processing:
-    minimallyProcessedPct: 73.7
-    ultraProcessedPct: 26.3
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 25.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

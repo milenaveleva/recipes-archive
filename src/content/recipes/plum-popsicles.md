@@ -51,20 +51,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 6.2
-    nr: 51.9
-    lim: 45.8
+    nrf: 2.2
+    nr: 47.8
+    lim: 45.6
     penalties:
       satFat: 0.2
-      freeSugar: 45.6
+      freeSugar: 45.5
       sodium: 0
-    coverage: 1
+    coverage: 0
     energySources:
       - name: "pure plum juice"
         pct: 100

@@ -133,23 +133,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2550
-    protein_g: 37.1
+    energyKcal: 637
+    energyKj: 2665
+    protein_g: 37
     fat_g: 38.3
     satFat_g: 5.9
-    carbs_g: 41
+    carbs_g: 40.9
     fiber_g: 9.6
     sugar_g: 15.8
     sodium_mg: 934
-    availableCarb_g: 31.4
+    availableCarb_g: 31.2
   glycemic:
     gi: 39
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 63
   nutriScore:
     grade: B
     points: 1
@@ -164,17 +164,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.2
-    nr: 60.1
-    lim: 12.9
+    nrf: 44.9
+    nr: 57.3
+    lim: 12.4
     penalties:
-      satFat: 4.8
+      satFat: 4.6
       freeSugar: 1.4
-      sodium: 6.7
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 42
+        pct: 43
       - name: "extra-firm tofu"
         pct: 32
       - name: "canola oil"
@@ -199,11 +199,11 @@ nutrition:
     potassium: 26
     pantothenicAcid: 19
     vitC: 17
-    vitE: 15
+    vitE: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 62.6
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 62.1
+    ultraProcessedPct: 3.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -218,17 +218,17 @@ nutrition:
     estimatedShare: 0.485
     ratios:
       oligos: 16.247
-      fructose: 2.965
+      fructose: 2.951
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.126
       gos_g: 1.774
-      excessFructose_g: 0.445
+      excessFructose_g: 0.443
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.344
+      total_g: 4.342
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

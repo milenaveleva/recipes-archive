@@ -58,8 +58,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 23
-    energyKj: 97
+    energyKcal: 27
+    energyKj: 114
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
@@ -86,21 +86,21 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.3
-    nr: 72.9
-    lim: 42.6
+    nrf: 25.9
+    nr: 62.3
+    lim: 36.4
     penalties:
       satFat: 0.3
-      freeSugar: 40.8
-      sodium: 1.5
+      freeSugar: 34.9
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 66
+        pct: 61
       - name: "lemon juice (from ½ lemon)"
-        pct: 24
+        pct: 28
       - name: "black tea"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)

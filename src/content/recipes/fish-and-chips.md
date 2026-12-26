@@ -93,9 +93,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 721
-    energyKj: 3015
-    protein_g: 40.7
+    energyKcal: 698
+    energyKj: 2919
+    protein_g: 39.6
     fat_g: 20
     satFat_g: 2.8
     carbs_g: 96.1
@@ -117,37 +117,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 47.8
-    lim: 3.3
+    nrf: 44.1
+    nr: 47.5
+    lim: 3.4
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 0
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 34
       - name: "potatoes"
         pct: 27
       - name: "sunflower oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 124
-    niacin: 80
+    niacin: 79
     copper: 67
     vitB6: 54
-    vitE: 51
     vitC: 44
     magnesium: 44
+    vitE: 41
     selenium: 40
     potassium: 39
     thiamin: 37
@@ -159,7 +159,7 @@ nutrition:
     choline: 15
     folate: 13
   processing:
-    minimallyProcessedPct: 97.1
+    minimallyProcessedPct: 97
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -176,15 +176,15 @@ nutrition:
       oligos: 3.533
       fructose: 0
       polyols: 0
-      lactose: 0.326
+      lactose: 0.5
     perServing:
       fructan_g: 0.782
       gos_g: 0.254
       excessFructose_g: 0
-      lactose_g: 0.326
+      lactose_g: 0.5
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.362
+      total_g: 1.536
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -195,7 +195,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -42,9 +42,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1636
-    protein_g: 21.2
+    energyKcal: 379
+    energyKj: 1584
+    protein_g: 20.5
     fat_g: 22.4
     satFat_g: 10
     carbs_g: 25.6
@@ -72,33 +72,33 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.8
-    nr: 39.8
-    lim: 21.9
+    nrf: 17.4
+    nr: 40.1
+    lim: 22.7
     penalties:
-      satFat: 12.8
-      freeSugar: 1.1
-      sodium: 8
+      satFat: 13.2
+      freeSugar: 1.2
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "sliced Edam"
         pct: 46
       - name: "slices whole-wheat bread"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 57
     selenium: 41
-    niacin: 39
     calcium: 39
+    niacin: 38
     phosphorus: 32
     zinc: 27
     riboflavin: 23
-    vitE: 22
     thiamin: 21
+    vitE: 19
     vitB12: 18
     copper: 18
     magnesium: 15
@@ -106,8 +106,8 @@ nutrition:
     pantothenicAcid: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 15.3
-    ultraProcessedPct: 84.7
+    minimallyProcessedPct: 15.9
+    ultraProcessedPct: 84.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -137,6 +137,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

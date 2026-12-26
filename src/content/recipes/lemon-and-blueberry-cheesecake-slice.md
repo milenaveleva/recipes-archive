@@ -29,10 +29,10 @@ ingredients:
   - raw: 2 tbsp extra virgin olive oil
     group: Base
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
+    grams: 36.5
+    milliliters: 40
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -80,7 +80,7 @@ ingredients:
     item: lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -122,11 +122,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 813
-    protein_g: 4
-    fat_g: 9.9
-    satFat_g: 4.1
+    energyKcal: 201
+    energyKj: 841
+    protein_g: 3.9
+    fat_g: 10.7
+    satFat_g: 4.2
     carbs_g: 22.5
     fiber_g: 1
     sugar_g: 12.3
@@ -152,26 +152,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.8
-    nr: 19.3
-    lim: 24.1
+    nrf: -4.1
+    nr: 19.4
+    lim: 23.5
     penalties:
-      satFat: 10.5
-      freeSugar: 9.7
-      sodium: 4
+      satFat: 10.4
+      freeSugar: 9.3
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "plain sweet biscuits"
-        pct: 40
+        pct: 39
       - name: "lactose-free reduced-fat cream cheese"
-        pct: 22
-      - name: "caster sugar"
-        pct: 14
+        pct: 21
+      - name: "extra virgin olive oil"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 37.7
-    ultraProcessedPct: 62.3
+    minimallyProcessedPct: 39.9
+    ultraProcessedPct: 60.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -182,21 +182,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.402
-    estimatedShare: 0.99
+    load: 0.403
+    estimatedShare: 0.989
     ratios:
-      oligos: 0.402
-      fructose: 0.094
+      oligos: 0.403
+      fructose: 0.097
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.07
       gos_g: 0.05
-      excessFructose_g: 0.014
+      excessFructose_g: 0.015
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.138
+      total_g: 0.139
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

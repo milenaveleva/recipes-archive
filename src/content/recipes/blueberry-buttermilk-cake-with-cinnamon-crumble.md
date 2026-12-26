@@ -96,8 +96,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1618
+    energyKcal: 385
+    energyKj: 1612
     protein_g: 9
     fat_g: 13.3
     satFat_g: 1.8
@@ -127,7 +127,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 17.7
-    nr: 31.6
+    nr: 31.7
     lim: 14
     penalties:
       satFat: 2.4
@@ -136,9 +136,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 39
       - name: "honey"
-        pct: 17
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,8 +159,8 @@ nutrition:
     riboflavin: 12
     vitB6: 10
   processing:
-    minimallyProcessedPct: 97.3
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 97.2
+    ultraProcessedPct: 2.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

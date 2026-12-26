@@ -52,7 +52,7 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: extra virgin olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
     fdcId: 92008112
     matchConfidence: high
@@ -87,10 +87,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2327
+    energyKcal: 560
+    energyKj: 2343
     protein_g: 4.9
-    fat_g: 26.5
+    fat_g: 26.6
     satFat_g: 4.1
     carbs_g: 80.9
     fiber_g: 11.3
@@ -118,9 +118,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.9
-    nr: 25.9
-    lim: 8
+    nrf: 17.8
+    nr: 25.7
+    lim: 7.9
     penalties:
       satFat: 3.7
       freeSugar: 4.2

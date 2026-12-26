@@ -191,8 +191,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 423
-    energyKj: 1771
+    energyKcal: 437
+    energyKj: 1829
     protein_g: 17.5
     fat_g: 19.2
     satFat_g: 3.3
@@ -222,17 +222,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.3
-    nr: 70.2
-    lim: 6.9
+    nrf: 61.6
+    nr: 68.3
+    lim: 6.7
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 0.2
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 36
+        pct: 37
       - name: "Medjool dates"
         pct: 16
       - name: "brown rice vermicelli noodles"
@@ -246,21 +246,21 @@ nutrition:
     vitK: 52
     niacin: 52
     folate: 48
-    magnesium: 38
+    magnesium: 39
     vitB6: 32
     vitE: 26
     riboflavin: 25
     phosphorus: 24
     pantothenicAcid: 23
     thiamin: 22
-    iron: 20
+    iron: 21
     potassium: 20
     zinc: 19
     vitA: 12
     choline: 11
   processing:
     minimallyProcessedPct: 98.7
-    ultraProcessedPct: 0.6
+    ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -274,22 +274,21 @@ nutrition:
     estimatedShare: 0.27
     ratios:
       oligos: 4.948
-      fructose: 1.608
+      fructose: 1.588
       polyols: 0.643
       lactose: 0.003
     perServing:
       fructan_g: 0.831
       gos_g: 0.326
-      excessFructose_g: 0.241
+      excessFructose_g: 0.238
       lactose_g: 0.003
       sorbitol_g: 0.129
       mannitol_g: 0
-      total_g: 1.53
+      total_g: 1.527
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

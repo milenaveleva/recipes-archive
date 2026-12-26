@@ -125,7 +125,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -194,23 +194,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 835
+    energyKcal: 208
+    energyKj: 870
     protein_g: 11.7
     fat_g: 9.7
     satFat_g: 5.9
-    carbs_g: 20.6
-    fiber_g: 4.4
-    sugar_g: 9.4
+    carbs_g: 20.9
+    fiber_g: 4.3
+    sugar_g: 9.6
     sodium_mg: 1102
-    availableCarb_g: 15.4
+    availableCarb_g: 15.8
   glycemic:
     gi: 36
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 42
+    measuredGiPct: 43
   nutriScore:
     grade: B
     points: 2
@@ -225,17 +225,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71.8
-    nr: 112.5
-    lim: 40.6
+    nrf: 73.7
+    nr: 112.8
+    lim: 39
     penalties:
-      satFat: 14.9
-      freeSugar: 1.8
-      sodium: 24
+      satFat: 14.3
+      freeSugar: 1.7
+      sodium: 23.1
     coverage: 1
     energySources:
       - name: "marinated tofu"
-        pct: 31
+        pct: 32
       - name: "reduced-fat coconut milk"
         pct: 27
       - name: "parsley roots"
@@ -243,28 +243,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 94
-    manganese: 41
-    copper: 38
-    vitK: 23
-    niacin: 23
+    vitC: 100
+    manganese: 42
+    copper: 39
+    vitK: 24
+    niacin: 24
     iron: 20
     magnesium: 20
     vitB6: 19
+    selenium: 18
     calcium: 17
-    selenium: 17
-    potassium: 16
+    potassium: 17
+    phosphorus: 16
     riboflavin: 15
-    phosphorus: 15
-    folate: 13
-    thiamin: 12
-    pantothenicAcid: 12
-    zinc: 12
-    vitA: 10
-    vitE: 10
+    pantothenicAcid: 15
+    folate: 15
+    thiamin: 13
+    zinc: 13
+    vitA: 11
+    vitE: 11
   processing:
-    minimallyProcessedPct: 36.3
-    ultraProcessedPct: 32.4
+    minimallyProcessedPct: 35.7
+    ultraProcessedPct: 32.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -276,21 +276,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.278
+    load: 9.279
     estimatedShare: 0.158
     ratios:
-      oligos: 9.278
-      fructose: 1.988
-      polyols: 1.501
+      oligos: 9.279
+      fructose: 1.98
+      polyols: 0.405
       lactose: 0.035
     perServing:
-      fructan_g: 1.679
+      fructan_g: 1.68
       gos_g: 0.236
-      excessFructose_g: 0.298
+      excessFructose_g: 0.297
       lactose_g: 0.035
-      sorbitol_g: 0.086
-      mannitol_g: 0.3
-      total_g: 2.635
+      sorbitol_g: 0.081
+      mannitol_g: 0.021
+      total_g: 2.349
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -300,9 +300,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 87
-    energyKj: 363
+    energyKcal: 84
+    energyKj: 352
     protein_g: 1.4
     fat_g: 5.5
     satFat_g: 2.6
@@ -86,35 +86,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 20.7
-    nr: 44.9
-    lim: 24.2
+    nrf: 21.3
+    nr: 46.3
+    lim: 25
     penalties:
-      satFat: 14.8
-      freeSugar: 9.3
+      satFat: 15.3
+      freeSugar: 9.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 69
+        pct: 68
       - name: "chia seeds"
         pct: 11
       - name: "frozen raspberries"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 25
     manganese: 17
   processing:
-    minimallyProcessedPct: 31.2
-    ultraProcessedPct: 68.8
+    minimallyProcessedPct: 31.6
+    ultraProcessedPct: 68.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

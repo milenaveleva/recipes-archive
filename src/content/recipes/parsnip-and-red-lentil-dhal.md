@@ -166,18 +166,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3237
-    protein_g: 29.7
+    energyKcal: 762
+    energyKj: 3187
+    protein_g: 29.3
     fat_g: 17.2
     satFat_g: 6.6
-    carbs_g: 133.1
+    carbs_g: 131.1
     fiber_g: 17.3
     sugar_g: 13.1
     sodium_mg: 628
-    availableCarb_g: 115.2
+    availableCarb_g: 113.8
   glycemic:
-    gi: 49
+    gi: 50
     gl: 55
     giBand: low
     glBand: high
@@ -185,7 +185,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -197,45 +197,45 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.4
-    nr: 41.3
-    lim: 7.9
+    nrf: 33.7
+    nr: 41.7
+    lim: 8
     penalties:
       satFat: 4.3
       freeSugar: 0.1
-      sodium: 3.5
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 36
+        pct: 37
       - name: "red lentils"
-        pct: 35
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 147
+    manganese: 148
     copper: 145
-    niacin: 88
+    niacin: 87
     iron: 58
     thiamin: 55
     magnesium: 46
     phosphorus: 44
     zinc: 43
     vitK: 42
+    folate: 38
     vitB6: 36
-    folate: 36
-    pantothenicAcid: 30
-    potassium: 29
+    pantothenicAcid: 35
+    potassium: 30
     selenium: 27
-    vitC: 25
-    vitE: 25
+    vitC: 26
+    vitE: 23
     riboflavin: 16
     calcium: 10
   processing:
-    minimallyProcessedPct: 88.5
-    ultraProcessedPct: 7.4
+    minimallyProcessedPct: 87.5
+    ultraProcessedPct: 8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -250,17 +250,17 @@ nutrition:
     estimatedShare: 0.512
     ratios:
       oligos: 12.666
-      fructose: 2.134
+      fructose: 2.1
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.11
       gos_g: 0.801
-      excessFructose_g: 0.32
+      excessFructose_g: 0.315
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.23
+      total_g: 3.225
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

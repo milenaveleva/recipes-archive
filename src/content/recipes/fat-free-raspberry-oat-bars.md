@@ -105,26 +105,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 657
-    energyKj: 2748
-    protein_g: 12.9
-    fat_g: 6.8
+    energyKcal: 655
+    energyKj: 2739
+    protein_g: 12.8
+    fat_g: 6.7
     satFat_g: 1.2
-    carbs_g: 143.1
-    fiber_g: 13.2
+    carbs_g: 142.4
+    fiber_g: 13.1
     sugar_g: 61.3
     sodium_mg: 15
-    availableCarb_g: 129.8
+    availableCarb_g: 129.2
   glycemic:
     gi: 63
-    gl: 81
+    gl: 80
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -135,7 +135,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.5
+    nrf: 10.4
     nr: 27.7
     lim: 17.3
     penalties:
@@ -145,9 +145,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 30
+        pct: 32
       - name: "gluten-free oat flour"
-        pct: 28
+        pct: 27
       - name: "brown rice flour"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,7 +182,7 @@ nutrition:
     load: 36.001
     estimatedShare: 0
     ratios:
-      oligos: 1.523
+      oligos: 1.524
       fructose: 36.001
       polyols: 0.463
       lactose: 0
@@ -193,7 +193,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.093
-      total_g: 5.945
+      total_g: 5.946
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -204,6 +204,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

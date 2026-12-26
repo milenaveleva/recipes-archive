@@ -84,8 +84,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 942
-    energyKj: 3941
+    energyKcal: 949
+    energyKj: 3971
     protein_g: 16.5
     fat_g: 73.2
     satFat_g: 22.2
@@ -115,16 +115,16 @@ nutrition:
     score: 3
     band: low
     nrf: 1.4
-    nr: 22.8
-    lim: 21.4
+    nr: 22.7
+    lim: 21.2
     penalties:
-      satFat: 11.8
+      satFat: 11.7
       freeSugar: 8
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "oat biscuits"
-        pct: 27
+        pct: 26
       - name: "cream cheese"
         pct: 23
       - name: "extra virgin olive oil"
@@ -145,8 +145,8 @@ nutrition:
     phosphorus: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 31.2
-    ultraProcessedPct: 38.4
+    minimallyProcessedPct: 32
+    ultraProcessedPct: 38.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

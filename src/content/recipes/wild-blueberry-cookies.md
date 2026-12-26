@@ -71,8 +71,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 67
-    energyKj: 282
+    energyKcal: 69
+    energyKj: 288
     protein_g: 1.1
     fat_g: 0.7
     satFat_g: 0.1
@@ -101,19 +101,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.5
-    nr: 16.7
-    lim: 22.2
+    nrf: -5.4
+    nr: 16.4
+    lim: 21.8
     penalties:
       satFat: 0.9
-      freeSugar: 20.7
+      freeSugar: 20.3
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 45
+        pct: 43
       - name: "raw honey"
-        pct: 38
+        pct: 41
       - name: "tapioca starch"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

@@ -146,19 +146,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 645
-    energyKj: 2701
-    protein_g: 20
+    energyKcal: 639
+    energyKj: 2674
+    protein_g: 19.7
     fat_g: 28.2
     satFat_g: 2.9
-    carbs_g: 87.3
+    carbs_g: 85.9
     fiber_g: 18.5
-    sugar_g: 23
+    sugar_g: 22.9
     sodium_mg: 74
-    availableCarb_g: 68.8
+    availableCarb_g: 67.4
   glycemic:
-    gi: 46
-    gl: 31
+    gi: 47
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -176,19 +176,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.9
-    nr: 87.5
+    nrf: 83.6
+    nr: 88.3
     lim: 4.6
     penalties:
-      satFat: 2.2
-      freeSugar: 1.8
+      satFat: 2.3
+      freeSugar: 1.9
       sodium: 0.5
     coverage: 1
     energySources:
-      - name: "black beans"
-        pct: 31
       - name: "pecans"
-        pct: 29
+        pct: 31
+      - name: "black beans"
+        pct: 28
       - name: "sweet potato"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)

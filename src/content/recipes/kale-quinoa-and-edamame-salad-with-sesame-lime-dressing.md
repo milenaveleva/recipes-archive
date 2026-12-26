@@ -116,23 +116,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 416
-    energyKj: 1741
-    protein_g: 19.8
-    fat_g: 24.6
+    energyKcal: 414
+    energyKj: 1731
+    protein_g: 18.8
+    fat_g: 24.2
     satFat_g: 3.2
-    carbs_g: 36.5
-    fiber_g: 10.3
-    sugar_g: 10.5
+    carbs_g: 35.3
+    fiber_g: 10.1
+    sugar_g: 10.3
     sodium_mg: 409
-    availableCarb_g: 26.2
+    availableCarb_g: 25.2
   glycemic:
-    gi: 48
+    gi: 49
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -1
@@ -147,19 +147,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.4
-    nr: 75.7
+    nrf: 64.3
+    nr: 75.5
     lim: 11.2
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 3.1
       sodium: 4.3
     coverage: 1
     energySources:
       - name: "toasted sesame oil"
-        pct: 29
+        pct: 30
       - name: "shelled edamame"
-        pct: 23
+        pct: 21
       - name: "quinoa"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,9 +172,9 @@ nutrition:
     copper: 65
     riboflavin: 57
     magnesium: 46
-    niacin: 40
+    niacin: 39
     phosphorus: 35
-    thiamin: 33
+    thiamin: 34
     zinc: 29
     vitA: 26
     vitB6: 25
@@ -185,7 +185,7 @@ nutrition:
     vitE: 16
     choline: 12
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -198,17 +198,17 @@ nutrition:
     estimatedShare: 0.178
     ratios:
       oligos: 1.998
-      fructose: 1.342
+      fructose: 1.309
       polyols: 0.389
       lactose: 0.007
     perServing:
       fructan_g: 0.167
       gos_g: 0.421
-      excessFructose_g: 0.201
+      excessFructose_g: 0.196
       lactose_g: 0.007
       sorbitol_g: 0.078
       mannitol_g: 0.02
-      total_g: 0.894
+      total_g: 0.889
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -216,9 +216,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

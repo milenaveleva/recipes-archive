@@ -55,7 +55,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp garlic-infused olive oil
@@ -64,7 +64,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 1 lemon, cut into wedges
@@ -78,11 +78,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1880
-    protein_g: 37.6
-    fat_g: 26.8
-    satFat_g: 6.4
+    energyKcal: 430
+    energyKj: 1799
+    protein_g: 35.9
+    fat_g: 26.5
+    satFat_g: 6.6
     carbs_g: 12.7
     fiber_g: 1.8
     sugar_g: 1.8
@@ -97,7 +97,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -109,19 +109,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.9
-    nr: 41.7
-    lim: 17.8
+    nrf: 24.3
+    nr: 43.2
+    lim: 18.9
     penalties:
-      satFat: 7.1
-      freeSugar: 0.4
-      sodium: 10.3
+      satFat: 7.7
+      freeSugar: 0.5
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "flounder fillets"
-        pct: 35
+        pct: 34
       - name: "olive oil"
-        pct: 20
+        pct: 21
       - name: "whole-wheat bread"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -129,9 +129,9 @@ nutrition:
   micronutrients:
     selenium: 129
     vitB12: 102
-    niacin: 61
     phosphorus: 60
-    vitE: 32
+    niacin: 59
+    vitE: 34
     vitD: 29
     choline: 29
     manganese: 27
@@ -147,8 +147,8 @@ nutrition:
     vitC: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 70.6
-    ultraProcessedPct: 14.6
+    minimallyProcessedPct: 70.5
+    ultraProcessedPct: 14.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -164,21 +164,20 @@ nutrition:
       oligos: 0.437
       fructose: 1.976
       polyols: 0
-      lactose: 0.027
+      lactose: 0.147
     perServing:
       fructan_g: 0.077
       gos_g: 0.049
       excessFructose_g: 0.296
-      lactose_g: 0.027
+      lactose_g: 0.147
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.449
+      total_g: 0.569
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -109,8 +109,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2268
+    energyKcal: 530
+    energyKj: 2218
     protein_g: 10.6
     fat_g: 21.4
     satFat_g: 3.3
@@ -118,9 +118,9 @@ nutrition:
     fiber_g: 10.8
     sugar_g: 33.6
     sodium_mg: 123
-    availableCarb_g: 67.3
+    availableCarb_g: 65.7
   glycemic:
-    gi: 59
+    gi: 60
     gl: 39
     giBand: medium
     glBand: high
@@ -139,21 +139,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.6
-    nr: 29.5
-    lim: 10.9
+    nrf: 19.1
+    nr: 30.2
+    lim: 11.1
     penalties:
-      satFat: 3
-      freeSugar: 6.9
+      satFat: 3.1
+      freeSugar: 7
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "pears"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -185,21 +185,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 63.281
+    load: 62.812
     estimatedShare: 0
     ratios:
       oligos: 2.607
       fructose: 46.031
-      polyols: 17.25
+      polyols: 16.781
       lactose: 0.011
     perServing:
       fructan_g: 0.577
       gos_g: 0.204
       excessFructose_g: 6.905
       lactose_g: 0.011
-      sorbitol_g: 3.45
+      sorbitol_g: 3.356
       mannitol_g: 0
-      total_g: 11.147
+      total_g: 11.053
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -207,9 +207,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

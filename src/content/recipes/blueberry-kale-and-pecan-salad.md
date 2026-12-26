@@ -93,22 +93,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 320
-    energyKj: 1337
+    energyKj: 1340
     protein_g: 5.3
     fat_g: 24.5
     satFat_g: 2.9
-    carbs_g: 23.2
-    fiber_g: 6.3
+    carbs_g: 22.8
+    fiber_g: 6.4
     sugar_g: 11.1
     sodium_mg: 50
-    availableCarb_g: 16.9
+    availableCarb_g: 16.4
   glycemic:
-    gi: 46
+    gi: 47
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 96
   nutriScore:
     grade: A
     points: 0
@@ -122,8 +122,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 44.8
+    nrf: 39.5
+    nr: 44.7
     lim: 5.2
     penalties:
       satFat: 4.5
@@ -132,11 +132,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 37
       - name: "pecans"
-        pct: 30
+        pct: 31
       - name: "blueberries"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -185,14 +185,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

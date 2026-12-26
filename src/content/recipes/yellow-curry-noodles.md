@@ -169,8 +169,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1202
+    energyKcal: 308
+    energyKj: 1288
     protein_g: 7.2
     fat_g: 1.7
     satFat_g: 0.4
@@ -200,13 +200,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 139.7
-    nr: 152.7
-    lim: 13.1
+    nrf: 131.9
+    nr: 144.1
+    lim: 12.2
     penalties:
-      satFat: 0.7
-      freeSugar: 3.7
-      sodium: 8.7
+      satFat: 0.6
+      freeSugar: 3.4
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "medjool dates"
@@ -214,7 +214,7 @@ nutrition:
       - name: "zucchini"
         pct: 23
       - name: "coconut aminos"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -225,10 +225,10 @@ nutrition:
     manganese: 48
     vitA: 47
     riboflavin: 39
+    magnesium: 38
     folate: 37
     potassium: 37
     calcium: 35
-    magnesium: 34
     pantothenicAcid: 32
     niacin: 30
     thiamin: 25
@@ -238,8 +238,8 @@ nutrition:
     vitE: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 86.9
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 86.5
+    ultraProcessedPct: 4.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -249,26 +249,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.076
-    estimatedShare: 0.13
+    load: 10.239
+    estimatedShare: 0.147
     ratios:
-      oligos: 7.304
+      oligos: 7.292
       fructose: 9.064
-      polyols: 1.012
+      polyols: 1.581
       lactose: 0
     perServing:
-      fructan_g: 1.407
+      fructan_g: 1.404
       gos_g: 0.065
       excessFructose_g: 1.36
       lactose_g: 0
-      sorbitol_g: 0.202
-      mannitol_g: 0.061
-      total_g: 3.095
+      sorbitol_g: 0.235
+      mannitol_g: 0.316
+      total_g: 3.38
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

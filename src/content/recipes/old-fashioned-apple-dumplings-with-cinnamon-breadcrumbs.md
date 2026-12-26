@@ -98,19 +98,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 669
-    energyKj: 2798
-    protein_g: 18.6
+    energyKcal: 639
+    energyKj: 2673
+    protein_g: 18.4
     fat_g: 16.5
     satFat_g: 2.7
-    carbs_g: 115.7
-    fiber_g: 15.4
-    sugar_g: 34.4
+    carbs_g: 112.2
+    fiber_g: 15.2
+    sugar_g: 34.3
     sodium_mg: 290
-    availableCarb_g: 99.1
+    availableCarb_g: 95.8
   glycemic:
     gi: 67
-    gl: 66
+    gl: 63
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -128,17 +128,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.2
-    nr: 37
-    lim: 8.7
+    nrf: 28.7
+    nr: 37.8
+    lim: 9.1
     penalties:
-      satFat: 2
-      freeSugar: 4.8
-      sodium: 1.9
+      satFat: 2.1
+      freeSugar: 5
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 25
+        pct: 24
       - name: "whole-wheat breadcrumbs"
         pct: 22
       - name: "extra virgin olive oil"
@@ -153,8 +153,8 @@ nutrition:
     thiamin: 43
     vitB6: 40
     magnesium: 34
-    vitE: 33
     phosphorus: 31
+    vitE: 29
     zinc: 28
     vitC: 26
     iron: 26
@@ -166,8 +166,8 @@ nutrition:
     choline: 14
     calcium: 12
   processing:
-    minimallyProcessedPct: 78.3
-    ultraProcessedPct: 21.7
+    minimallyProcessedPct: 78.4
+    ultraProcessedPct: 21.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -177,21 +177,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 45.302
+    load: 46.387
     estimatedShare: 0
     ratios:
       oligos: 2.988
       fructose: 42.901
-      polyols: 2.4
+      polyols: 3.486
       lactose: 0
     perServing:
       fructan_g: 0.63
       gos_g: 0.267
       excessFructose_g: 6.435
       lactose_g: 0
-      sorbitol_g: 0.48
+      sorbitol_g: 0.697
       mannitol_g: 0
-      total_g: 7.812
+      total_g: 8.029
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -199,9 +199,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

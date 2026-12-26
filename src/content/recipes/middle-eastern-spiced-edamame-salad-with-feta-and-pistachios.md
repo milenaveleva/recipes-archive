@@ -135,26 +135,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 914
-    energyKj: 3826
-    protein_g: 46.9
-    fat_g: 63.1
-    satFat_g: 17.2
-    carbs_g: 50.8
-    fiber_g: 19
-    sugar_g: 23
+    energyKcal: 895
+    energyKj: 3747
+    protein_g: 44.2
+    fat_g: 62
+    satFat_g: 17
+    carbs_g: 49.3
+    fiber_g: 18.2
+    sugar_g: 22.5
     sodium_mg: 1417
-    availableCarb_g: 31.7
+    availableCarb_g: 31.1
   glycemic:
     gi: 37
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 63
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -166,21 +166,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.1
-    nr: 54.3
-    lim: 16.2
+    nrf: 38
+    nr: 54.5
+    lim: 16.5
     penalties:
-      satFat: 9.4
+      satFat: 9.5
       freeSugar: 0.1
-      sodium: 6.7
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "frozen shelled edamame"
-        pct: 28
+        pct: 26
+      - name: "feta"
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 23
-      - name: "feta"
-        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -189,14 +189,14 @@ nutrition:
     copper: 129
     manganese: 113
     riboflavin: 101
-    niacin: 71
     vitC: 68
+    niacin: 68
     vitB6: 67
+    thiamin: 58
     phosphorus: 58
-    thiamin: 56
     zinc: 56
-    vitE: 55
     iron: 55
+    vitE: 54
     vitB12: 53
     magnesium: 52
     pantothenicAcid: 49
@@ -206,7 +206,7 @@ nutrition:
     selenium: 26
     vitA: 22
   processing:
-    minimallyProcessedPct: 77.9
+    minimallyProcessedPct: 77.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -220,7 +220,7 @@ nutrition:
     ratios:
       oligos: 15.846
       fructose: 9.307
-      polyols: 0.75
+      polyols: 0.053
       lactose: 0.023
     perServing:
       fructan_g: 2.078
@@ -228,13 +228,12 @@ nutrition:
       excessFructose_g: 1.396
       lactose_g: 0.023
       sorbitol_g: 0.005
-      mannitol_g: 0.15
-      total_g: 5.323
+      mannitol_g: 0.011
+      total_g: 5.184
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

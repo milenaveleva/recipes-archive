@@ -87,26 +87,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1037
-    protein_g: 2.4
+    energyKcal: 233
+    energyKj: 975
+    protein_g: 2.3
     fat_g: 1.8
     satFat_g: 0.3
-    carbs_g: 57.4
-    fiber_g: 3.3
-    sugar_g: 27.8
+    carbs_g: 51.9
+    fiber_g: 2.7
+    sugar_g: 24.8
     sodium_mg: 47
-    availableCarb_g: 54.1
+    availableCarb_g: 49.3
   glycemic:
-    gi: 66
-    gl: 35
+    gi: 67
+    gl: 33
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 76
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -118,21 +118,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.6
-    nr: 20.7
-    lim: 11.1
+    nrf: 9.8
+    nr: 21
+    lim: 11.2
     penalties:
       satFat: 0.7
       freeSugar: 9.6
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "ripe bananas"
-        pct: 43
+        pct: 39
       - name: "oat milk"
-        pct: 23
+        pct: 24
       - name: "cornstarch"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -140,7 +140,7 @@ nutrition:
     manganese: 23
     copper: 15
   processing:
-    minimallyProcessedPct: 77.1
+    minimallyProcessedPct: 75.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -149,21 +149,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.46
+    load: 3.546
     estimatedShare: 0
     ratios:
       oligos: 2.325
       fructose: 3.46
-      polyols: 0
+      polyols: 0.086
       lactose: 0
     perServing:
       fructan_g: 0.453
       gos_g: 0.041
       excessFructose_g: 0.519
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
-      total_g: 1.013
+      total_g: 1.03
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

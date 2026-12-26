@@ -120,23 +120,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 729
-    energyKj: 3049
-    protein_g: 50.6
-    fat_g: 17.5
-    satFat_g: 2.3
-    carbs_g: 95.8
-    fiber_g: 6.4
+    energyKcal: 706
+    energyKj: 2954
+    protein_g: 48.2
+    fat_g: 17.3
+    satFat_g: 2.2
+    carbs_g: 92.7
+    fiber_g: 6.2
     sugar_g: 26.2
     sodium_mg: 2452
-    availableCarb_g: 88.8
+    availableCarb_g: 86
   glycemic:
     gi: 63
-    gl: 55
+    gl: 53
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 4
@@ -151,31 +151,31 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.6
-    nr: 44.1
-    lim: 21.5
+    nrf: 21.3
+    nr: 43.4
+    lim: 22.2
     penalties:
       satFat: 1.6
-      freeSugar: 5.3
-      sodium: 14.6
+      freeSugar: 5.5
+      sodium: 15.1
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 40
+        pct: 38
       - name: "peeled shrimp"
         pct: 23
       - name: "sunflower oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 132
     manganese: 130
-    niacin: 92
+    niacin: 89
     magnesium: 62
     phosphorus: 60
-    vitE: 55
     vitK: 49
+    vitE: 46
     zinc: 46
     vitB6: 43
     thiamin: 37
@@ -202,7 +202,7 @@ nutrition:
     ratios:
       oligos: 20.955
       fructose: 10.33
-      polyols: 0.75
+      polyols: 0.053
       lactose: 0
     perServing:
       fructan_g: 4.056
@@ -210,8 +210,8 @@ nutrition:
       excessFructose_g: 1.549
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.15
-      total_g: 5.917
+      mannitol_g: 0.011
+      total_g: 5.778
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

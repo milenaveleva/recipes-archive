@@ -89,7 +89,7 @@ ingredients:
   - raw: grated zest of 1 organic lemon
     item: grated zest of 1 organic lemon
     grams: 2
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: fried
   - raw: 80 g plum jam, to serve
@@ -122,12 +122,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 499
-    energyKj: 2087
-    protein_g: 18.4
+    energyKcal: 482
+    energyKj: 2017
+    protein_g: 18.3
     fat_g: 10.2
     satFat_g: 3
-    carbs_g: 83.7
+    carbs_g: 83.6
     fiber_g: 8.6
     sugar_g: 20
     sodium_mg: 90
@@ -140,8 +140,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -152,19 +152,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
-    nr: 30
-    lim: 9.4
+    nrf: 21
+    nr: 30.8
+    lim: 9.7
     penalties:
-      satFat: 3
-      freeSugar: 5.6
+      satFat: 3.1
+      freeSugar: 5.8
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 56
+        pct: 54
       - name: "oat milk"
-        pct: 11
+        pct: 12
       - name: "plum jam"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,11 +183,11 @@ nutrition:
     pantothenicAcid: 14
     vitB6: 14
     folate: 13
-    vitE: 12
+    vitE: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 75.2
-    ultraProcessedPct: 13.4
+    minimallyProcessedPct: 74.7
+    ultraProcessedPct: 13.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -198,28 +198,27 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.05
+    load: 4.049
     estimatedShare: 0
     ratios:
-      oligos: 4.05
-      fructose: 1.84
-      polyols: 0.002
+      oligos: 4.049
+      fructose: 1.837
+      polyols: 0
       lactose: 0.795
     perServing:
-      fructan_g: 0.852
+      fructan_g: 0.851
       gos_g: 0.363
       excessFructose_g: 0.276
       lactose_g: 0.795
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.286
+      total_g: 2.285
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

@@ -115,19 +115,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1136
-    protein_g: 11
-    fat_g: 8.4
-    satFat_g: 1
-    carbs_g: 42.9
-    fiber_g: 8
-    sugar_g: 9.5
+    energyKcal: 261
+    energyKj: 1091
+    protein_g: 10.3
+    fat_g: 8.3
+    satFat_g: 0.9
+    carbs_g: 40.9
+    fiber_g: 9.2
+    sugar_g: 8.6
     sodium_mg: 337
-    availableCarb_g: 34.6
+    availableCarb_g: 31.5
   glycemic:
     gi: 31
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -139,35 +139,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.02
   balance:
     score: 8
     band: high
-    nrf: 84.5
-    nr: 91.8
-    lim: 7.3
+    nrf: 88.9
+    nr: 96.5
+    lim: 7.6
     penalties:
       satFat: 1.8
-      freeSugar: 0.1
-      sodium: 5.4
+      freeSugar: 0.2
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 37
-      - name: "kohlrabi"
-        pct: 22
+        pct: 36
       - name: "sunflower oil"
-        pct: 22
+        pct: 23
+      - name: "kohlrabi"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 110
     vitK: 106
     copper: 82
-    niacin: 44
+    niacin: 43
     selenium: 40
     manganese: 38
     riboflavin: 29
@@ -199,16 +199,16 @@ nutrition:
     ratios:
       oligos: 10.204
       fructose: 0.03
-      polyols: 5.248
+      polyols: 5.604
       lactose: 0.068
     perServing:
       fructan_g: 2.109
       gos_g: 0.199
       excessFructose_g: 0.005
       lactose_g: 0.068
-      sorbitol_g: 0.358
-      mannitol_g: 1.05
-      total_g: 3.787
+      sorbitol_g: 0.357
+      mannitol_g: 1.121
+      total_g: 3.858
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

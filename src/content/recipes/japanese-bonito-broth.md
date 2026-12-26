@@ -56,7 +56,7 @@ nutrition:
     carbs_g: 0
     fiber_g: 0
     sugar_g: 0
-    sodium_mg: 10
+    sodium_mg: 11
     availableCarb_g: 0
   nutriScore:
     grade: A
@@ -65,19 +65,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 10
     band: excellent
-    nrf: 166.4
-    nr: 181.7
-    lim: 15.3
+    nrf: 173.6
+    nr: 189.9
+    lim: 16.3
     penalties:
-      satFat: 3.6
+      satFat: 3.8
       freeSugar: 0
-      sodium: 11.7
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "dried bonito flakes"

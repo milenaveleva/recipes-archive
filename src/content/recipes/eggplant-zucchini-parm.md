@@ -138,7 +138,7 @@ ingredients:
     item: cherry tomatoes
     note: roughly chopped
     grams: 225
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
   - raw: ¼ cup tomato paste
@@ -173,23 +173,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1062
-    protein_g: 10.1
-    fat_g: 1.2
+    energyKcal: 253
+    energyKj: 1059
+    protein_g: 10
+    fat_g: 1.3
     satFat_g: 0.3
     carbs_g: 57.8
-    fiber_g: 14.3
-    sugar_g: 23.7
-    sodium_mg: 52
-    availableCarb_g: 42.2
+    fiber_g: 13.6
+    sugar_g: 24.2
+    sodium_mg: 50
+    availableCarb_g: 42.9
   glycemic:
-    gi: 45
+    gi: 44
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -4
@@ -197,15 +197,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
     score: 9
     band: high
-    nrf: 120.6
-    nr: 126.1
+    nrf: 127.1
+    nr: 132.6
     lim: 5.5
     penalties:
       satFat: 0.6
@@ -214,31 +214,32 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 34
+        pct: 32
       - name: "eggplant"
-        pct: 15
+        pct: 14
       - name: "cherry tomatoes"
-        pct: 10
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 117
+    vitC: 124
     copper: 61
     vitB6: 56
     manganese: 54
     vitK: 45
-    potassium: 42
+    potassium: 43
     niacin: 38
     folate: 34
     pantothenicAcid: 31
-    iron: 27
     magnesium: 27
     thiamin: 26
+    iron: 26
     riboflavin: 24
+    vitE: 22
     phosphorus: 20
-    vitE: 17
     choline: 16
     zinc: 16
+    vitA: 15
     calcium: 10
   processing:
     minimallyProcessedPct: 100
@@ -250,21 +251,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.594
+    load: 12.602
     estimatedShare: 0
     ratios:
-      oligos: 12.594
+      oligos: 12.602
       fructose: 6.856
       polyols: 11.268
       lactose: 0
     perServing:
-      fructan_g: 2.416
+      fructan_g: 2.417
       gos_g: 0.103
       excessFructose_g: 1.028
       lactose_g: 0
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 2.254
-      total_g: 5.966
+      total_g: 5.803
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

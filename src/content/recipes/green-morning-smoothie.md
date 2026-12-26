@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1274
+    energyKcal: 313
+    energyKj: 1309
     protein_g: 6.4
     fat_g: 13.9
     satFat_g: 2.5
-    carbs_g: 46.4
-    fiber_g: 12.2
+    carbs_g: 47.7
+    fiber_g: 13.5
     sugar_g: 24.7
     sodium_mg: 89
-    availableCarb_g: 33.1
+    availableCarb_g: 33.2
   glycemic:
     gi: 48
     gl: 16
@@ -138,19 +138,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.9
-    nr: 93.4
-    lim: 9.5
+    nrf: 83.1
+    nr: 92.4
+    lim: 9.2
     penalties:
-      satFat: 4.1
-      freeSugar: 4.2
-      sodium: 1.3
+      satFat: 4
+      freeSugar: 4
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "avocado"
         pct: 39
       - name: "banana"
-        pct: 17
+        pct: 18
       - name: "kiwis"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,27 +184,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.507
+    load: 24.16
     estimatedShare: 0
     ratios:
       oligos: 1.362
       fructose: 22.157
-      polyols: 2
+      polyols: 2.003
       lactose: 0
     perServing:
       fructan_g: 0.256
       gos_g: 0.039
       excessFructose_g: 3.324
       lactose_g: 0
-      sorbitol_g: 0.27
+      sorbitol_g: 0.401
       mannitol_g: 0.4
-      total_g: 4.288
+      total_g: 4.418
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

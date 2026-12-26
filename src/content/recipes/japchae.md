@@ -119,26 +119,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1566
-    protein_g: 2.2
+    energyKcal: 353
+    energyKj: 1478
+    protein_g: 2.1
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 89.9
+    carbs_g: 86.5
     fiber_g: 4.9
     sugar_g: 13.8
     sodium_mg: 344
-    availableCarb_g: 85
+    availableCarb_g: 81.6
   glycemic:
     gi: 36
-    gl: 29
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -150,19 +150,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.6
-    nr: 26.7
-    lim: 9.1
+    nrf: 18.6
+    nr: 28.2
+    lim: 9.7
     penalties:
       satFat: 0.2
-      freeSugar: 4.9
-      sodium: 4
+      freeSugar: 5.2
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "sweet potato noodles"
-        pct: 75
+        pct: 74
       - name: "raw honey"
-        pct: 6
+        pct: 7
       - name: "coconut aminos"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,7 +179,7 @@ nutrition:
     riboflavin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 95
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -188,21 +188,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.441
+    load: 10.444
     estimatedShare: 0.012
     ratios:
-      oligos: 10.441
+      oligos: 10.444
       fructose: 3.391
-      polyols: 0.554
+      polyols: 2.048
       lactose: 0
     perServing:
       fructan_g: 2.002
       gos_g: 0.1
       excessFructose_g: 0.509
       lactose_g: 0
-      sorbitol_g: 0.006
-      mannitol_g: 0.111
-      total_g: 2.727
+      sorbitol_g: 0.045
+      mannitol_g: 0.41
+      total_g: 3.065
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -210,7 +210,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

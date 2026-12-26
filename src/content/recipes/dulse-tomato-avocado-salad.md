@@ -88,23 +88,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 768
+    energyKcal: 190
+    energyKj: 795
     protein_g: 4.5
     fat_g: 12
-    satFat_g: 2.2
-    carbs_g: 19.1
-    fiber_g: 7.6
+    satFat_g: 2.3
+    carbs_g: 20.4
+    fiber_g: 8.9
     sugar_g: 7.6
     sodium_mg: 107
-    availableCarb_g: 11.4
+    availableCarb_g: 11.5
   glycemic:
     gi: 31
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 46
   nutriScore:
     grade: A
     points: -5
@@ -118,11 +118,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 90
-    nr: 99.1
-    lim: 9.1
+    nrf: 89.4
+    nr: 98.2
+    lim: 8.8
     penalties:
-      satFat: 6.1
+      satFat: 5.9
       freeSugar: 0.4
       sodium: 2.5
     coverage: 1
@@ -169,7 +169,7 @@ nutrition:
     ratios:
       oligos: 2.811
       fructose: 2.026
-      polyols: 0.3
+      polyols: 0.021
       lactose: 0.004
     perServing:
       fructan_g: 0.529
@@ -177,8 +177,8 @@ nutrition:
       excessFructose_g: 0.304
       lactose_g: 0.004
       sorbitol_g: 0.001
-      mannitol_g: 0.06
-      total_g: 0.931
+      mannitol_g: 0.004
+      total_g: 0.875
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -190,7 +190,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

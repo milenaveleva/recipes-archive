@@ -93,8 +93,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1307
+    energyKcal: 311
+    energyKj: 1299
     protein_g: 7.8
     fat_g: 17.4
     satFat_g: 6.3
@@ -124,16 +124,16 @@ nutrition:
     score: 4
     band: low
     nrf: 9.3
-    nr: 29.8
-    lim: 20.5
+    nr: 29.9
+    lim: 20.6
     penalties:
-      satFat: 10
-      freeSugar: 9.7
+      satFat: 10.1
+      freeSugar: 9.8
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 32
+        pct: 31
       - name: "whole spelt flour"
         pct: 19
       - name: "extra virgin olive oil"
@@ -155,8 +155,8 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 68.1
-    ultraProcessedPct: 31.9
+    minimallyProcessedPct: 69.1
+    ultraProcessedPct: 30.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

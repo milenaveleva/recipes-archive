@@ -133,26 +133,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2190
-    protein_g: 10.9
-    fat_g: 31
+    energyKcal: 519
+    energyKj: 2170
+    protein_g: 10.7
+    fat_g: 30.9
     satFat_g: 3.9
-    carbs_g: 58.9
-    fiber_g: 13.5
-    sugar_g: 22.9
+    carbs_g: 55.9
+    fiber_g: 13.1
+    sugar_g: 21.8
     sodium_mg: 169
-    availableCarb_g: 45.4
+    availableCarb_g: 42.8
   glycemic:
     gi: 41
-    gl: 17
+    gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 61
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -163,19 +163,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.5
-    nr: 82
-    lim: 5.5
+    nrf: 76.9
+    nr: 82.5
+    lim: 5.6
     penalties:
       satFat: 3.7
-      freeSugar: 0.4
+      freeSugar: 0.5
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "walnuts"
         pct: 27
       - name: "orange sweet potato"
-        pct: 25
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -232,6 +232,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 60.7
     milliliters: 66.5406
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 220 g leek greens, diced
@@ -168,16 +168,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 918
+    energyKcal: 223
+    energyKj: 932
     protein_g: 6.6
     fat_g: 7.3
-    satFat_g: 1
-    carbs_g: 37.3
+    satFat_g: 1.1
+    carbs_g: 37
     fiber_g: 8.4
-    sugar_g: 13.5
-    sodium_mg: 195
-    availableCarb_g: 28.5
+    sugar_g: 13.4
+    sodium_mg: 197
+    availableCarb_g: 28.3
   glycemic:
     gi: 48
     gl: 14
@@ -199,41 +199,41 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 115.1
-    nr: 121.3
-    lim: 6.2
+    nrf: 116.9
+    nr: 123.3
+    lim: 6.3
     penalties:
-      satFat: 2.3
+      satFat: 2.5
       freeSugar: 0
-      sodium: 3.9
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 24
+        pct: 25
       - name: "kabocha squash"
-        pct: 20
+        pct: 21
       - name: "chickpeas"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 129
-    vitC: 94
-    manganese: 38
-    vitA: 36
+    vitK: 142
+    vitC: 99
+    manganese: 40
+    vitA: 37
     vitE: 33
-    copper: 32
-    vitB6: 26
+    copper: 33
+    vitB6: 27
+    folate: 22
+    potassium: 22
     niacin: 20
-    folate: 20
-    potassium: 20
     iron: 17
-    magnesium: 15
+    magnesium: 16
     thiamin: 14
+    pantothenicAcid: 13
     riboflavin: 12
-    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 88.3
+    minimallyProcessedPct: 87.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -242,32 +242,30 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.1
-    estimatedShare: 0.916
+    load: 5.728
+    estimatedShare: 0.995
     ratios:
-      oligos: 4.666
+      oligos: 4.667
       fructose: 2.676
-      polyols: 5.1
+      polyols: 5.728
       lactose: 0
     perServing:
-      fructan_g: 0.88
+      fructan_g: 0.881
       gos_g: 0.098
       excessFructose_g: 0.401
       lactose_g: 0
-      sorbitol_g: 0.072
-      mannitol_g: 1.02
-      total_g: 2.472
+      sorbitol_g: 0.033
+      mannitol_g: 1.146
+      total_g: 2.559
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

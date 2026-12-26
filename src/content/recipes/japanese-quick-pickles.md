@@ -119,8 +119,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 28
-    energyKj: 117
+    energyKcal: 26
+    energyKj: 108
     protein_g: 0.4
     fat_g: 0.2
     satFat_g: 0
@@ -143,27 +143,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -17.3
-    nr: 59.4
-    lim: 76.7
+    nrf: -18.7
+    nr: 64.3
+    lim: 83
     penalties:
       satFat: 0.4
-      freeSugar: 15.6
-      sodium: 60.7
+      freeSugar: 16.9
+      sodium: 65.7
     coverage: 1
     energySources:
-      - name: "rice vinegar"
-        pct: 33
       - name: "caster sugar"
-        pct: 30
+        pct: 32
+      - name: "rice vinegar"
+        pct: 24
       - name: "cucumber"
-        pct: 13
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -176,21 +176,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.285
+    load: 0.251
     estimatedShare: 0.001
     ratios:
       oligos: 0.036
       fructose: 0.187
-      polyols: 0.171
+      polyols: 0.065
       lactose: 0
     perServing:
       fructan_g: 0.002
       gos_g: 0.006
       excessFructose_g: 0.028
       lactose_g: 0
-      sorbitol_g: 0.02
-      mannitol_g: 0.034
-      total_g: 0.09
+      sorbitol_g: 0.013
+      mannitol_g: 0.002
+      total_g: 0.05
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

@@ -54,8 +54,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 79
-    energyKj: 329
+    energyKcal: 80
+    energyKj: 334
     protein_g: 1.5
     fat_g: 0.2
     satFat_g: 0
@@ -78,25 +78,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 9
     band: high
-    nrf: 161
-    nr: 188.1
-    lim: 27.1
+    nrf: 151.5
+    nr: 178.2
+    lim: 26.7
     penalties:
       satFat: 0.3
-      freeSugar: 25.4
+      freeSugar: 25
       sodium: 1.4
-    coverage: 1
+    coverage: 0
     energySources:
       - name: "sweet potato"
-        pct: 45
+        pct: 44
       - name: "pineapple"
-        pct: 32
+        pct: 33
       - name: "red bell pepper"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -120,28 +120,27 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.18
-    estimatedShare: 0.053
+    load: 2.264
+    estimatedShare: 0.099
     ratios:
-      oligos: 0.434
+      oligos: 0.435
       fructose: 2.093
-      polyols: 0.156
+      polyols: 0.809
       lactose: 0
     perServing:
-      fructan_g: 0.085
+      fructan_g: 0.086
       gos_g: 0.001
       excessFructose_g: 0.314
       lactose_g: 0
-      sorbitol_g: 0.018
-      mannitol_g: 0.031
-      total_g: 0.449
+      sorbitol_g: 0.034
+      mannitol_g: 0.162
+      total_g: 0.597
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

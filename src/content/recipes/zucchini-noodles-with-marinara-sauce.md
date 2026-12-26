@@ -88,23 +88,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 621
-    protein_g: 7.9
-    fat_g: 1.8
-    satFat_g: 0.4
-    carbs_g: 31.2
-    fiber_g: 9.3
-    sugar_g: 19.8
+    energyKcal: 144
+    energyKj: 604
+    protein_g: 7.3
+    fat_g: 1.7
+    satFat_g: 0.3
+    carbs_g: 29.3
+    fiber_g: 8.8
+    sugar_g: 18.5
     sodium_mg: 50
-    availableCarb_g: 21.9
+    availableCarb_g: 20.5
   glycemic:
     gi: 24
-    gl: 5
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: -5
@@ -119,9 +119,9 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 193.7
-    nr: 197
-    lim: 3.3
+    nrf: 197.3
+    nr: 200.7
+    lim: 3.4
     penalties:
       satFat: 1.2
       freeSugar: 0.7
@@ -129,11 +129,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plum tomatoes"
-        pct: 55
+        pct: 52
       - name: "zucchini"
-        pct: 23
+        pct: 25
       - name: "tomato paste"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -165,21 +165,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.239
+    load: 10.231
     estimatedShare: 0
     ratios:
-      oligos: 10.239
+      oligos: 10.231
       fructose: 7.995
       polyols: 0.009
       lactose: 0
     perServing:
-      fructan_g: 1.988
+      fructan_g: 1.987
       gos_g: 0.06
       excessFructose_g: 1.199
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 3.249
+      total_g: 3.247
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

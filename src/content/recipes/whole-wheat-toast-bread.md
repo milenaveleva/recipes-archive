@@ -53,7 +53,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -75,11 +75,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 147
-    energyKj: 616
+    energyKcal: 140
+    energyKj: 585
     protein_g: 5.2
-    fat_g: 3.3
-    satFat_g: 0.6
+    fat_g: 3.1
+    satFat_g: 0.5
     carbs_g: 24.3
     fiber_g: 3.2
     sugar_g: 2.6
@@ -94,7 +94,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -105,13 +105,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28
-    nr: 32.6
-    lim: 4.6
+    nrf: 29.3
+    nr: 34.1
+    lim: 4.8
     penalties:
       satFat: 1.9
-      freeSugar: 2.3
-      sodium: 0.4
+      freeSugar: 2.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -119,7 +119,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 11
       - name: "oat milk"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -132,7 +132,7 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 93.6
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -146,7 +146,7 @@ nutrition:
     ratios:
       oligos: 1.43
       fructose: 0.721
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.319

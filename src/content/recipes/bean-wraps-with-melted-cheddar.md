@@ -135,23 +135,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 648
-    energyKj: 2709
-    protein_g: 25.4
+    energyKcal: 626
+    energyKj: 2617
+    protein_g: 24.9
     fat_g: 35.1
     satFat_g: 12.1
-    carbs_g: 60.6
+    carbs_g: 60.1
     fiber_g: 14.9
     sugar_g: 8.1
     sodium_mg: 1068
-    availableCarb_g: 45.3
+    availableCarb_g: 44.8
   glycemic:
     gi: 43
-    gl: 19
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 1
@@ -166,32 +166,32 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
-    nr: 57.2
-    lim: 17
+    nrf: 40.6
+    nr: 58.2
+    lim: 17.6
     penalties:
-      satFat: 9.4
+      satFat: 9.7
       freeSugar: 0.5
-      sodium: 7.2
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 29
+        pct: 28
       - name: "cheddar"
-        pct: 23
+        pct: 24
       - name: "guacamole"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 75
+    vitC: 74
     selenium: 63
     thiamin: 54
     niacin: 53
     copper: 45
-    vitE: 43
     folate: 43
     phosphorus: 42
+    vitE: 39
     calcium: 38
     riboflavin: 36
     magnesium: 34
@@ -204,8 +204,8 @@ nutrition:
     vitK: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 26.9
-    ultraProcessedPct: 55.8
+    minimallyProcessedPct: 26.8
+    ultraProcessedPct: 55.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

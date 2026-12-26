@@ -130,8 +130,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 360
-    energyKj: 1505
+    energyKcal: 361
+    energyKj: 1512
     protein_g: 12
     fat_g: 3
     satFat_g: 0.6
@@ -139,7 +139,7 @@ nutrition:
     fiber_g: 6.6
     sugar_g: 9.9
     sodium_mg: 101
-    availableCarb_g: 68.3
+    availableCarb_g: 68.4
   glycemic:
     gi: 73
     gl: 50
@@ -152,7 +152,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.99
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -161,19 +161,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.7
-    nr: 61.1
+    nrf: 56.5
+    nr: 60.8
     lim: 4.4
     penalties:
       satFat: 0.8
       freeSugar: 2.4
       sodium: 1.2
-    coverage: 0.98
+    coverage: 0.99
     energySources:
       - name: "millet"
         pct: 78
       - name: "carrots"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -188,9 +188,9 @@ nutrition:
     thiamin: 26
     zinc: 24
     selenium: 22
+    pantothenicAcid: 21
     vitB6: 21
     iron: 21
-    pantothenicAcid: 19
     folate: 19
     phosphorus: 19
     potassium: 13
@@ -202,24 +202,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.362
-    estimatedShare: 0.73
+    load: 3.132
+    estimatedShare: 0.967
     ratios:
-      oligos: 2.362
-      fructose: 2.12
-      polyols: 0.9
+      oligos: 2.369
+      fructose: 2.087
+      polyols: 3.132
       lactose: 0
     perServing:
-      fructan_g: 0.607
+      fructan_g: 0.608
       gos_g: 0.022
-      excessFructose_g: 0.318
+      excessFructose_g: 0.313
       lactose_g: 0
-      sorbitol_g: 0.024
-      mannitol_g: 0.18
-      total_g: 1.151
+      sorbitol_g: 0.088
+      mannitol_g: 0.626
+      total_g: 1.658
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -230,6 +230,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

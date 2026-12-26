@@ -27,7 +27,7 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: extra virgin olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
     fdcId: 92008112
     matchConfidence: high
@@ -71,9 +71,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 67
-    energyKj: 281
-    protein_g: 2.9
+    energyKcal: 69
+    energyKj: 287
+    protein_g: 2.8
     fat_g: 1.5
     satFat_g: 0.2
     carbs_g: 13
@@ -102,17 +102,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 109.5
-    nr: 112.2
+    nrf: 106.2
+    nr: 109
     lim: 2.7
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.4
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "green beans"
-        pct: 52
+        pct: 51
       - name: "shallot"
         pct: 21
       - name: "extra virgin olive oil"

@@ -58,7 +58,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 1 1/2 tbsp garlic-infused olive oil
@@ -67,7 +67,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -144,23 +144,23 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 680
-    energyKj: 2846
-    protein_g: 30.3
-    fat_g: 30
-    satFat_g: 5.7
-    carbs_g: 71.3
-    fiber_g: 4.4
+    energyKcal: 619
+    energyKj: 2590
+    protein_g: 28.8
+    fat_g: 26.6
+    satFat_g: 5.1
+    carbs_g: 68.2
+    fiber_g: 4.3
     sugar_g: 7
     sodium_mg: 106
-    availableCarb_g: 66.8
+    availableCarb_g: 63.9
   glycemic:
     gi: 68
-    gl: 45
+    gl: 43
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: 0
@@ -173,28 +173,28 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 27.6
-    nr: 33.4
-    lim: 5.9
+    nrf: 30.4
+    nr: 36.4
+    lim: 6
     penalties:
-      satFat: 4.2
-      freeSugar: 1.1
+      satFat: 4.1
+      freeSugar: 1.2
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 43
+        pct: 44
       - name: "salmon fillets"
-        pct: 35
+        pct: 32
       - name: "garlic-infused olive oil"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 132
-    niacin: 129
+    niacin: 127
     manganese: 103
     selenium: 75
     vitB6: 64
@@ -202,7 +202,7 @@ nutrition:
     thiamin: 51
     pantothenicAcid: 45
     phosphorus: 43
-    vitE: 38
+    vitE: 40
     copper: 35
     vitA: 34
     magnesium: 33
@@ -223,29 +223,29 @@ nutrition:
       - "low-FODMAP hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
-    band: low
-    lowFodmap: true
-    load: 0.619
-    estimatedShare: 0.097
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.5
+    estimatedShare: 0.938
     ratios:
-      oligos: 0.619
+      oligos: 0.623
       fructose: 0.36
-      polyols: 0.425
+      polyols: 1.5
       lactose: 0
     perServing:
-      fructan_g: 0.082
+      fructan_g: 0.083
       gos_g: 0.059
       excessFructose_g: 0.054
       lactose_g: 0
-      sorbitol_g: 0.022
-      mannitol_g: 0.085
-      total_g: 0.302
+      sorbitol_g: 0.053
+      mannitol_g: 0.3
+      total_g: 0.549
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

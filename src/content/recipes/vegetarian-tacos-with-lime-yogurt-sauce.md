@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 60 g rocket
@@ -137,23 +137,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 491
-    energyKj: 2056
-    protein_g: 10.4
-    fat_g: 33.2
-    satFat_g: 5.5
-    carbs_g: 42.6
-    fiber_g: 8.7
-    sugar_g: 9.3
-    sodium_mg: 175
-    availableCarb_g: 33.9
+    energyKcal: 486
+    energyKj: 2034
+    protein_g: 10.2
+    fat_g: 32.3
+    satFat_g: 5.4
+    carbs_g: 43.5
+    fiber_g: 9.6
+    sugar_g: 9.6
+    sodium_mg: 173
+    availableCarb_g: 33.8
   glycemic:
-    gi: 55
+    gi: 54
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -1
@@ -161,53 +161,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
-    nr: 47.3
+    nrf: 42.5
+    nr: 49.6
     lim: 7.2
     penalties:
       satFat: 5.6
       freeSugar: 0.1
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "taco shells"
-        pct: 37
+        pct: 34
       - name: "ripe avocados"
-        pct: 24
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 74
+    vitC: 78
     vitK: 74
     vitB6: 31
-    vitE: 30
     pantothenicAcid: 30
+    vitE: 29
     copper: 27
     folate: 26
     riboflavin: 25
     niacin: 24
     manganese: 23
-    potassium: 21
-    magnesium: 19
+    potassium: 22
+    magnesium: 18
+    vitA: 15
     vitB12: 14
     thiamin: 13
-    iron: 13
     phosphorus: 13
     calcium: 12
-    vitA: 11
+    iron: 12
     zinc: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 63
+    minimallyProcessedPct: 65.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -216,21 +216,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.38
-    estimatedShare: 0.215
+    load: 3.384
+    estimatedShare: 0.214
     ratios:
-      oligos: 3.38
+      oligos: 3.384
       fructose: 1.376
       polyols: 0.346
-      lactose: 1.141
+      lactose: 1.75
     perServing:
-      fructan_g: 0.666
+      fructan_g: 0.667
       gos_g: 0.062
       excessFructose_g: 0.206
-      lactose_g: 1.141
+      lactose_g: 1.75
       sorbitol_g: 0.069
       mannitol_g: 0
-      total_g: 2.145
+      total_g: 2.754
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -67,16 +67,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 69
-    energyKj: 289
-    protein_g: 1.8
+    energyKcal: 67
+    energyKj: 280
+    protein_g: 1.7
     fat_g: 3.7
     satFat_g: 0.5
-    carbs_g: 7.8
-    fiber_g: 1.9
-    sugar_g: 3
+    carbs_g: 7.5
+    fiber_g: 1.8
+    sugar_g: 2.9
     sodium_mg: 4
-    availableCarb_g: 5.9
+    availableCarb_g: 5.7
   glycemic:
     gi: 38
     gl: 2
@@ -97,19 +97,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 48.2
-    lim: 4.1
+    nrf: 45
+    nr: 49.2
+    lim: 4.2
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 0.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "chickpeas"
-        pct: 27
+        pct: 26
       - name: "jicama"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -150,6 +150,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

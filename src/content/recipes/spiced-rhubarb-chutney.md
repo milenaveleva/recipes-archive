@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 25 g spring onion greens, chopped
@@ -124,23 +124,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 102
-    energyKj: 429
-    protein_g: 0.9
+    energyKcal: 100
+    energyKj: 417
+    protein_g: 0.8
     fat_g: 2.5
     satFat_g: 0.3
-    carbs_g: 20
-    fiber_g: 1.3
-    sugar_g: 17.4
+    carbs_g: 19
+    fiber_g: 1.1
+    sugar_g: 16.8
     sodium_mg: 4
-    availableCarb_g: 18.7
+    availableCarb_g: 17.9
   glycemic:
     gi: 62
-    gl: 12
+    gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: C
     points: 5
@@ -148,24 +148,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 23.9
-    lim: 29.7
+    nrf: -7.1
+    nr: 23.6
+    lim: 30.7
     penalties:
-      satFat: 1.5
-      freeSugar: 28.1
+      satFat: 1.6
+      freeSugar: 28.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 47
+        pct: 50
       - name: "walnuts"
         pct: 13
       - name: "garlic-infused olive oil"
@@ -175,30 +175,30 @@ nutrition:
   micronutrients:
     vitK: 15
   processing:
-    minimallyProcessedPct: 91.9
+    minimallyProcessedPct: 91.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.13
+    load: 1.445
     estimatedShare: 0.001
     ratios:
       oligos: 0.129
-      fructose: 1.13
+      fructose: 1.444
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.022
       gos_g: 0.006
-      excessFructose_g: 0.169
+      excessFructose_g: 0.217
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.198
+      total_g: 0.246
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

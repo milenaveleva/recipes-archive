@@ -73,8 +73,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1619
+    energyKcal: 382
+    energyKj: 1598
     protein_g: 10.1
     fat_g: 27.5
     satFat_g: 4.4
@@ -104,17 +104,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 50.3
-    lim: 8.9
+    nrf: 41.9
+    nr: 50.9
+    lim: 9
     penalties:
-      satFat: 5.7
+      satFat: 5.8
       freeSugar: 0.7
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 54
+        pct: 55
       - name: "whole-wheat bread"
         pct: 24
       - name: "ripe tomatoes"
@@ -142,8 +142,8 @@ nutrition:
     zinc: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 75.6
-    ultraProcessedPct: 24.4
+    minimallyProcessedPct: 76.4
+    ultraProcessedPct: 23.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,7 +174,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

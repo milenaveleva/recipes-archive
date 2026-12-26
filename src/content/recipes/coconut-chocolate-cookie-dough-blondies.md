@@ -87,8 +87,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 945
+    energyKcal: 232
+    energyKj: 969
     protein_g: 2
     fat_g: 12.2
     satFat_g: 4.1
@@ -117,30 +117,30 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.3
-    nr: 15.2
-    lim: 25.5
+    nrf: -10
+    nr: 14.8
+    lim: 24.8
     penalties:
-      satFat: 9.1
-      freeSugar: 16.2
+      satFat: 8.8
+      freeSugar: 15.8
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 26
       - name: "light brown sugar"
         pct: 24
       - name: "semisweet chocolate chunks"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 22
     vitE: 12
   processing:
-    minimallyProcessedPct: 81.1
-    ultraProcessedPct: 18.9
-    band: moderately-processed
+    minimallyProcessedPct: 79.5
+    ultraProcessedPct: 20.5
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "semisweet chocolate chunks"

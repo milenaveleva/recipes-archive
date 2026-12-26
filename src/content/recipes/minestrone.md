@@ -171,16 +171,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1791
-    protein_g: 17.1
+    energyKcal: 418
+    energyKj: 1748
+    protein_g: 16.9
     fat_g: 14.4
     satFat_g: 2.7
-    carbs_g: 63.1
+    carbs_g: 62
     fiber_g: 13.5
-    sugar_g: 12.1
-    sodium_mg: 1110
-    availableCarb_g: 49.4
+    sugar_g: 11.8
+    sodium_mg: 1112
+    availableCarb_g: 48.3
   glycemic:
     gi: 44
     gl: 20
@@ -202,47 +202,47 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.9
-    nr: 64.6
-    lim: 14.7
+    nrf: 51.7
+    nr: 66.8
+    lim: 15.1
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.3
-      sodium: 11.3
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "chickpeas"
-        pct: 19
+        pct: 18
       - name: "cannellini beans"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 138
-    manganese: 95
-    copper: 57
-    vitC: 46
-    niacin: 35
+    vitK: 143
+    manganese: 96
+    copper: 59
+    vitC: 48
+    niacin: 37
     vitA: 34
-    folate: 33
+    folate: 34
     vitB6: 31
-    thiamin: 26
-    potassium: 26
-    vitE: 25
-    magnesium: 24
+    potassium: 28
+    thiamin: 27
+    magnesium: 25
+    iron: 24
     selenium: 24
-    iron: 23
+    vitE: 21
+    pantothenicAcid: 21
+    phosphorus: 21
     zinc: 21
     riboflavin: 20
-    phosphorus: 20
-    pantothenicAcid: 19
-    calcium: 16
+    calcium: 17
     choline: 10
   processing:
-    minimallyProcessedPct: 87.6
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 87.3
+    ultraProcessedPct: 3.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -252,26 +252,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.185
+    load: 11.188
     estimatedShare: 0.218
     ratios:
-      oligos: 11.185
+      oligos: 11.188
       fructose: 0.07
-      polyols: 1.329
+      polyols: 2.375
       lactose: 0
     perServing:
-      fructan_g: 2.053
+      fructan_g: 2.054
       gos_g: 0.419
       excessFructose_g: 0.011
       lactose_g: 0
-      sorbitol_g: 0.012
-      mannitol_g: 0.266
-      total_g: 2.762
+      sorbitol_g: 0.039
+      mannitol_g: 0.475
+      total_g: 2.998
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

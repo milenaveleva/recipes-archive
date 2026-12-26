@@ -167,26 +167,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1472
-    protein_g: 5
-    fat_g: 5.4
+    energyKcal: 340
+    energyKj: 1424
+    protein_g: 4.9
+    fat_g: 5.3
     satFat_g: 1
-    carbs_g: 74.4
-    fiber_g: 5.6
-    sugar_g: 2.7
+    carbs_g: 71
+    fiber_g: 5.3
+    sugar_g: 2.9
     sodium_mg: 13
-    availableCarb_g: 68.8
+    availableCarb_g: 65.4
   glycemic:
     gi: 68
-    gl: 45
+    gl: 43
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -198,19 +198,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.5
-    nr: 29.1
+    nrf: 28.1
+    nr: 29.8
     lim: 1.7
     penalties:
-      satFat: 1.4
+      satFat: 1.5
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 49
+        pct: 48
       - name: "raw cashews"
-        pct: 18
+        pct: 19
       - name: "arrowroot powder"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -240,12 +240,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.601
+    load: 10.6
     estimatedShare: 0.214
     ratios:
-      oligos: 10.601
+      oligos: 10.6
       fructose: 0.772
-      polyols: 1.366
+      polyols: 1.154
       lactose: 0
     perServing:
       fructan_g: 1.858
@@ -253,8 +253,8 @@ nutrition:
       excessFructose_g: 0.116
       lactose_g: 0
       sorbitol_g: 0.015
-      mannitol_g: 0.273
-      total_g: 2.673
+      mannitol_g: 0.231
+      total_g: 2.631
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -264,6 +264,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -43,7 +43,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1/2 onion, diced
@@ -166,19 +166,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2243
-    protein_g: 28.6
-    fat_g: 24.1
+    energyKcal: 533
+    energyKj: 2230
+    protein_g: 28.5
+    fat_g: 24
     satFat_g: 4.9
-    carbs_g: 59.3
+    carbs_g: 58.6
     fiber_g: 15.9
-    sugar_g: 13.6
+    sugar_g: 13.5
     sodium_mg: 3359
-    availableCarb_g: 43.4
+    availableCarb_g: 42.6
   glycemic:
     gi: 39
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -198,20 +198,20 @@ nutrition:
     score: 6
     band: moderate
     nrf: 40.8
-    nr: 72.9
-    lim: 32.1
+    nr: 73.2
+    lim: 32.4
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0.4
-      sodium: 27.2
+      sodium: 27.4
     coverage: 1
     energySources:
-      - name: "whole-wheat tortillas"
-        pct: 24
       - name: "extra-firm tofu"
-        pct: 20
+        pct: 22
+      - name: "whole-wheat tortillas"
+        pct: 22
       - name: "chickpeas"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -221,8 +221,8 @@ nutrition:
     thiamin: 64
     vitC: 60
     calcium: 57
+    selenium: 57
     niacin: 55
-    selenium: 53
     folate: 51
     magnesium: 39
     phosphorus: 39
@@ -236,8 +236,8 @@ nutrition:
     pantothenicAcid: 16
     choline: 10
   processing:
-    minimallyProcessedPct: 47.6
-    ultraProcessedPct: 32.1
+    minimallyProcessedPct: 47.3
+    ultraProcessedPct: 30.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -248,30 +248,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.473
+    load: 11.471
     estimatedShare: 0.088
     ratios:
-      oligos: 11.473
+      oligos: 11.471
       fructose: 2.553
-      polyols: 0.24
+      polyols: 1.244
       lactose: 0
     perServing:
       fructan_g: 2.025
       gos_g: 0.605
       excessFructose_g: 0.383
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.048
-      total_g: 3.064
+      sorbitol_g: 0.029
+      mannitol_g: 0.249
+      total_g: 3.29
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

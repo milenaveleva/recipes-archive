@@ -130,16 +130,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2198
-    protein_g: 8.4
-    fat_g: 17.5
+    energyKcal: 526
+    energyKj: 2202
+    protein_g: 8.2
+    fat_g: 17.3
     satFat_g: 2.7
-    carbs_g: 87.5
-    fiber_g: 6.8
+    carbs_g: 86.5
+    fiber_g: 6.7
     sugar_g: 43.4
     sodium_mg: 67
-    availableCarb_g: 80.7
+    availableCarb_g: 79.9
   glycemic:
     gi: 54
     gl: 43
@@ -160,20 +160,20 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8
-    nr: 24.3
-    lim: 16.3
+    nrf: 7.9
+    nr: 24.1
+    lim: 16.2
     penalties:
-      satFat: 2.6
+      satFat: 2.5
       freeSugar: 13.2
       sodium: 0.6
     coverage: 1
     energySources:
+      - name: "raw honey"
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 23
-      - name: "raw honey"
-        pct: 22
-      - name: "gluten-free rolled oats"
+      - name: "gluten-free oat flour"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -202,21 +202,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.442
+    load: 13.505
     estimatedShare: 0
     ratios:
-      oligos: 2.616
+      oligos: 2.617
       fructose: 13.442
-      polyols: 0
+      polyols: 0.063
       lactose: 0
     perServing:
       fructan_g: 0.477
       gos_g: 0.158
       excessFructose_g: 2.016
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.013
       mannitol_g: 0
-      total_g: 2.651
+      total_g: 2.664
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -226,6 +226,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

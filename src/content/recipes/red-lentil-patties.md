@@ -134,19 +134,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 543
-    energyKj: 2271
-    protein_g: 25.6
+    energyKcal: 515
+    energyKj: 2157
+    protein_g: 25.2
     fat_g: 10.8
     satFat_g: 1.8
-    carbs_g: 89.2
-    fiber_g: 13.5
-    sugar_g: 3.8
+    carbs_g: 85.9
+    fiber_g: 13.3
+    sugar_g: 3.7
     sodium_mg: 66
-    availableCarb_g: 75.7
+    availableCarb_g: 72.6
   glycemic:
     gi: 44
-    gl: 32
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -165,21 +165,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.8
-    nr: 46
-    lim: 2.2
+    nrf: 45.9
+    nr: 48.2
+    lim: 2.3
     penalties:
-      satFat: 1.6
+      satFat: 1.7
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 40
+        pct: 39
       - name: "whole-grain spelt flour"
-        pct: 26
+        pct: 27
       - name: "potatoes"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -214,29 +214,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.029
+    load: 8.031
     estimatedShare: 0.471
     ratios:
-      oligos: 8.029
+      oligos: 8.031
       fructose: 0.009
-      polyols: 0.2
+      polyols: 1.037
       lactose: 0.072
     perServing:
       fructan_g: 1.28
       gos_g: 0.814
       excessFructose_g: 0.001
       lactose_g: 0.072
-      sorbitol_g: 0
-      mannitol_g: 0.04
-      total_g: 2.207
+      sorbitol_g: 0.021
+      mannitol_g: 0.207
+      total_g: 2.396
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -76,9 +76,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1200
-    protein_g: 14.1
+    energyKcal: 283
+    energyKj: 1182
+    protein_g: 13.7
     fat_g: 21.1
     satFat_g: 7.9
     carbs_g: 9.7
@@ -107,12 +107,12 @@ nutrition:
     score: 4
     band: low
     nrf: 16.6
-    nr: 34.6
-    lim: 18
+    nr: 34.9
+    lim: 18.3
     penalties:
-      satFat: 13.8
+      satFat: 14
       freeSugar: 0
-      sodium: 4.2
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "Cheddar"
@@ -120,7 +120,7 @@ nutrition:
       - name: "eggs"
         pct: 25
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -138,8 +138,8 @@ nutrition:
     manganese: 13
     copper: 10
   processing:
-    minimallyProcessedPct: 52
-    ultraProcessedPct: 39.8
+    minimallyProcessedPct: 51.6
+    ultraProcessedPct: 40.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -90,26 +90,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 58
-    energyKj: 241
+    energyKcal: 55
+    energyKj: 228
     protein_g: 1.1
     fat_g: 1.4
     satFat_g: 0.1
-    carbs_g: 11.9
-    fiber_g: 2.6
-    sugar_g: 8
+    carbs_g: 10.4
+    fiber_g: 2.3
+    sugar_g: 7
     sodium_mg: 1
-    availableCarb_g: 9.3
+    availableCarb_g: 8.1
   glycemic:
-    gi: 55
-    gl: 5
-    giBand: low
+    gi: 56
+    gl: 4
+    giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -121,21 +121,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 48.4
-    lim: 11.5
+    nrf: 37.4
+    nr: 49.5
+    lim: 12.1
     penalties:
-      satFat: 1.1
-      freeSugar: 10.3
+      satFat: 1.2
+      freeSugar: 10.9
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "frozen blueberries"
-        pct: 49
+        pct: 44
       - name: "chia seeds"
-        pct: 28
+        pct: 30
       - name: "honey"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,7 +171,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

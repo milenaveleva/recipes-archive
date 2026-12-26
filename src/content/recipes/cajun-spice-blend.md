@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 6
-    energyKj: 27
+    energyKcal: 7
+    energyKj: 29
     protein_g: 0.3
     fat_g: 0.2
     satFat_g: 0
@@ -118,23 +118,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
-    score: 10
-    band: excellent
-    nrf: 174.4
-    nr: 177.7
-    lim: 3.3
+    score: 9
+    band: high
+    nrf: 161.1
+    nr: 164.1
+    lim: 3
     penalties:
-      satFat: 2.5
+      satFat: 2.3
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "low-FODMAP garlic powder"
-        pct: 28
+        pct: 27
       - name: "paprika"
-        pct: 25
+        pct: 26
       - name: "low-FODMAP onion powder"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -169,7 +169,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

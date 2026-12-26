@@ -77,7 +77,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: fried
   - raw: 500 g plums
@@ -110,14 +110,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1901
-    protein_g: 12.5
+    energyKcal: 452
+    energyKj: 1892
+    protein_g: 12.4
     fat_g: 17.2
     satFat_g: 3.1
     carbs_g: 65.3
-    fiber_g: 5.5
-    sugar_g: 26.4
+    fiber_g: 5.6
+    sugar_g: 26.5
     sodium_mg: 83
     availableCarb_g: 58.1
   glycemic:
@@ -134,14 +134,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 20.1
-    nr: 29.1
+    nrf: 19.3
+    nr: 28.3
     lim: 9
     penalties:
       satFat: 3.4
@@ -160,10 +160,10 @@ nutrition:
   micronutrients:
     manganese: 32
     selenium: 27
-    vitE: 25
+    vitE: 21
     niacin: 21
+    magnesium: 20
     copper: 20
-    magnesium: 19
     choline: 18
     riboflavin: 17
     pantothenicAcid: 15
@@ -185,17 +185,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.713
+    load: 12.716
     estimatedShare: 0
     ratios:
-      oligos: 2.296
-      fructose: 4.588
+      oligos: 2.297
+      fructose: 4.591
       polyols: 8.125
       lactose: 0
     perServing:
       fructan_g: 0.506
       gos_g: 0.182
-      excessFructose_g: 0.688
+      excessFructose_g: 0.689
       lactose_g: 0
       sorbitol_g: 1.625
       mannitol_g: 0
@@ -207,7 +207,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

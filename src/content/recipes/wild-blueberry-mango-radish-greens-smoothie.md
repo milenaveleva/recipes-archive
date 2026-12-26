@@ -92,8 +92,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 340
-    energyKj: 1422
+    energyKcal: 341
+    energyKj: 1427
     protein_g: 7.6
     fat_g: 3.2
     satFat_g: 0.4
@@ -122,7 +122,7 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 110.3
+    nrf: 110.5
     nr: 119.4
     lim: 9
     penalties:
@@ -132,11 +132,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "mango"
-        pct: 29
+        pct: 31
       - name: "red apple"
-        pct: 28
+        pct: 27
       - name: "wild blueberries"
-        pct: 26
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,8 +148,8 @@ nutrition:
     vitA: 40
     iron: 31
     niacin: 28
+    magnesium: 24
     vitB6: 22
-    magnesium: 22
     potassium: 21
     zinc: 20
     vitE: 19
@@ -169,30 +169,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 77.879
+    load: 79.101
     estimatedShare: 0
     ratios:
       oligos: 0.129
       fructose: 74.937
-      polyols: 2.943
+      polyols: 4.164
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.026
       excessFructose_g: 11.241
       lactose_g: 0
-      sorbitol_g: 0.589
+      sorbitol_g: 0.833
       mannitol_g: 0
-      total_g: 11.855
+      total_g: 12.099
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -89,25 +89,25 @@ ingredients:
     quantity: 4
     item: slices whole-wheat bread
     grams: 160
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 673
-    protein_g: 13
-    fat_g: 1.8
-    satFat_g: 0.6
-    carbs_g: 25.1
-    fiber_g: 3.2
-    sugar_g: 3.2
-    sodium_mg: 243
-    availableCarb_g: 21.9
+    energyKcal: 151
+    energyKj: 631
+    protein_g: 13.4
+    fat_g: 2.5
+    satFat_g: 0.7
+    carbs_g: 20.1
+    fiber_g: 3.1
+    sugar_g: 3.4
+    sodium_mg: 285
+    availableCarb_g: 17
   glycemic:
-    gi: 54
+    gi: 70
     gl: 12
-    giBand: low
+    giBand: high
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
@@ -118,71 +118,73 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 7
     band: moderate
-    nrf: 56.3
-    nr: 66.3
-    lim: 10
+    nrf: 63.4
+    nr: 76
+    lim: 12.6
     penalties:
-      satFat: 1.9
-      freeSugar: 1.5
-      sodium: 6.6
+      satFat: 2.4
+      freeSugar: 2
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
-        pct: 66
+        pct: 64
       - name: "canned light tuna in water"
-        pct: 19
+        pct: 20
       - name: "Greek yogurt"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    selenium: 80
-    niacin: 45
+    selenium: 67
+    niacin: 49
     vitB12: 42
-    manganese: 33
+    manganese: 40
     vitC: 18
-    vitB6: 18
-    copper: 17
     vitA: 16
-    thiamin: 14
-    phosphorus: 12
-    iron: 11
-    riboflavin: 10
-    pantothenicAcid: 10
+    thiamin: 16
+    vitB6: 16
+    copper: 15
+    riboflavin: 13
+    phosphorus: 13
+    vitE: 10
+    iron: 10
+    magnesium: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 15.1
-    ultraProcessedPct: 65.9
+    minimallyProcessedPct: 16
+    ultraProcessedPct: 63.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.437
-    estimatedShare: 0.025
+    load: 3.399
+    estimatedShare: 0.042
     ratios:
-      oligos: 0.87
-      fructose: 1.41
-      polyols: 0.153
-      lactose: 0.37
+      oligos: 0.783
+      fructose: 3.29
+      polyols: 0.791
+      lactose: 0.564
     perServing:
-      fructan_g: 0.155
-      gos_g: 0.088
-      excessFructose_g: 0.212
-      lactose_g: 0.37
-      sorbitol_g: 0.005
-      mannitol_g: 0.031
-      total_g: 0.86
+      fructan_g: 0.14
+      gos_g: 0.077
+      excessFructose_g: 0.494
+      lactose_g: 0.564
+      sorbitol_g: 0.022
+      mannitol_g: 0.158
+      total_g: 1.454
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -190,7 +192,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

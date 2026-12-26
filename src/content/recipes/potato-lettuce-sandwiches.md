@@ -134,19 +134,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1807
-    protein_g: 14.5
+    energyKcal: 412
+    energyKj: 1722
+    protein_g: 14
     fat_g: 1.9
     satFat_g: 0.4
-    carbs_g: 96.4
-    fiber_g: 16.8
-    sugar_g: 11
+    carbs_g: 92.8
+    fiber_g: 16.3
+    sugar_g: 10.8
     sodium_mg: 119
-    availableCarb_g: 79.5
+    availableCarb_g: 76.4
   glycemic:
     gi: 56
-    gl: 41
+    gl: 39
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 92.9
-    nr: 94.6
+    nrf: 96.9
+    nr: 98.6
     lim: 1.7
     penalties:
       satFat: 0.5
       freeSugar: 0
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 71
+        pct: 69
       - name: "garlic powder"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -216,22 +216,21 @@ nutrition:
     ratios:
       oligos: 28.999
       fructose: 3.323
-      polyols: 0.55
+      polyols: 0.305
       lactose: 0
     perServing:
       fructan_g: 5.539
       gos_g: 0.261
       excessFructose_g: 0.498
       lactose_g: 0
-      sorbitol_g: 0.104
-      mannitol_g: 0.11
-      total_g: 6.512
+      sorbitol_g: 0.061
+      mannitol_g: 0.004
+      total_g: 6.363
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

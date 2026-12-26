@@ -104,8 +104,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1847
+    energyKcal: 450
+    energyKj: 1882
     protein_g: 4.5
     fat_g: 24.6
     satFat_g: 2.6
@@ -128,27 +128,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 7.9
-    nr: 19.7
-    lim: 11.9
+    nrf: 7.7
+    nr: 19.4
+    lim: 11.6
     penalties:
-      satFat: 3
-      freeSugar: 8.8
+      satFat: 2.9
+      freeSugar: 8.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 40
+        pct: 39
       - name: "apples"
         pct: 21
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -167,21 +167,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 55.317
+    load: 56.538
     estimatedShare: 0
     ratios:
       oligos: 0.512
       fructose: 52.617
-      polyols: 2.7
+      polyols: 3.922
       lactose: 0
     perServing:
       fructan_g: 0.105
       gos_g: 0.039
       excessFructose_g: 7.892
       lactose_g: 0
-      sorbitol_g: 0.54
+      sorbitol_g: 0.784
       mannitol_g: 0
-      total_g: 8.577
+      total_g: 8.821
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -189,7 +189,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -44,8 +44,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 983
+    energyKcal: 245
+    energyKj: 1026
     protein_g: 3.2
     fat_g: 1.4
     satFat_g: 0.1
@@ -74,19 +74,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 129.9
-    nr: 145.4
-    lim: 15.5
+    nrf: 128.6
+    nr: 143.5
+    lim: 14.8
     penalties:
       satFat: 0.2
-      freeSugar: 15.2
+      freeSugar: 14.5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "ripe kiwis"
-        pct: 70
+        pct: 68
       - name: "raw honey"
-        pct: 27
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

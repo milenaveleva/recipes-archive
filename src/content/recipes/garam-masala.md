@@ -114,7 +114,7 @@ nutrition:
     satFat_g: 0.1
     carbs_g: 1.2
     fiber_g: 0.5
-    sugar_g: 0
+    sugar_g: 0.1
     sodium_mg: 2
     availableCarb_g: 0.7
   glycemic:
@@ -138,11 +138,11 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 124.2
-    nr: 129.9
-    lim: 5.7
+    nrf: 121.9
+    nr: 127.4
+    lim: 5.6
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 0
       sodium: 1.1
     coverage: 1
@@ -186,7 +186,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

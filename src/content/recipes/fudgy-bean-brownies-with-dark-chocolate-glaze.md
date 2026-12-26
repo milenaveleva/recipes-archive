@@ -106,16 +106,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 857
+    energyKcal: 199
+    energyKj: 835
     protein_g: 7.4
     fat_g: 10.1
     satFat_g: 3.8
-    carbs_g: 22.9
+    carbs_g: 22.6
     fiber_g: 5.4
-    sugar_g: 8.3
+    sugar_g: 8.2
     sodium_mg: 90
-    availableCarb_g: 17.5
+    availableCarb_g: 17.2
   glycemic:
     gi: 42
     gl: 7
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.3
-    nr: 45.2
-    lim: 18.9
+    nrf: 26.9
+    nr: 46.4
+    lim: 19.4
     penalties:
-      satFat: 9.4
-      freeSugar: 7.6
-      sodium: 1.9
+      satFat: 9.6
+      freeSugar: 7.8
+      sodium: 2
     coverage: 1
     energySources:
-      - name: "red kidney beans"
-        pct: 25
       - name: "dark chocolate"
         pct: 24
+      - name: "red kidney beans"
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,8 +163,8 @@ nutrition:
     zinc: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 75.7
-    ultraProcessedPct: 24.3
+    minimallyProcessedPct: 75.9
+    ultraProcessedPct: 24.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

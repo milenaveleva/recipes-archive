@@ -112,52 +112,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 559
-    energyKj: 2338
+    energyKcal: 573
+    energyKj: 2398
     protein_g: 17.7
     fat_g: 24.5
     satFat_g: 3.6
-    carbs_g: 76.2
+    carbs_g: 73.4
     fiber_g: 5.9
     sugar_g: 9.3
     sodium_mg: 771
-    availableCarb_g: 70.3
+    availableCarb_g: 67.4
   glycemic:
     gi: 56
-    gl: 39
+    gl: 37
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 5
     band: moderate
-    nrf: 17.8
-    nr: 29.3
-    lim: 11.5
+    nrf: 17.3
+    nr: 28.6
+    lim: 11.2
     penalties:
-      satFat: 3.2
-      freeSugar: 2.3
-      sodium: 6
+      satFat: 3.1
+      freeSugar: 2.2
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "soba noodles"
-        pct: 48
+        pct: 47
       - name: "toasted sesame oil"
-        pct: 22
+        pct: 21
       - name: "salted roasted peanuts"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -177,7 +177,7 @@ nutrition:
     iron: 14
     vitE: 13
   processing:
-    minimallyProcessedPct: 31.7
+    minimallyProcessedPct: 31.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -190,27 +190,25 @@ nutrition:
     estimatedShare: 0.846
     ratios:
       oligos: 1.094
-      fructose: 0.035
+      fructose: 0.015
       polyols: 0.403
       lactose: 0
     perServing:
       fructan_g: 0.293
       gos_g: 0.028
-      excessFructose_g: 0.005
+      excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0.054
       mannitol_g: 0.081
-      total_g: 0.461
+      total_g: 0.458
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

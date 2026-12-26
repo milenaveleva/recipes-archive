@@ -57,8 +57,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 385
+    energyKcal: 95
+    energyKj: 398
     protein_g: 2.4
     fat_g: 7.6
     satFat_g: 1.6
@@ -87,12 +87,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.7
-    nr: 48.9
-    lim: 13.2
+    nrf: 34.5
+    nr: 47.3
+    lim: 12.8
     penalties:
-      satFat: 8.6
-      freeSugar: 4.5
+      satFat: 8.4
+      freeSugar: 4.3
       sodium: 0.1
     coverage: 1
     energySources:
@@ -101,7 +101,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 16
       - name: "Dutch-process cocoa powder"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -109,8 +109,8 @@ nutrition:
     vitE: 16
     manganese: 14
   processing:
-    minimallyProcessedPct: 92.9
-    ultraProcessedPct: 7.1
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 7.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

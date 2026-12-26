@@ -71,8 +71,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 102
-    energyKj: 429
+    energyKcal: 104
+    energyKj: 434
     protein_g: 5.5
     fat_g: 4.1
     satFat_g: 1.7
@@ -95,27 +95,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 33.9
-    nr: 46.6
-    lim: 12.7
+    nrf: 33.5
+    nr: 46
+    lim: 12.5
     penalties:
-      satFat: 8.2
+      satFat: 8.1
       freeSugar: 2
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "lactose-free plain yoghurt"
-        pct: 43
+        pct: 42
       - name: "soy milk"
         pct: 29
       - name: "ripe banana"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -126,7 +126,7 @@ nutrition:
     vitB12: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 71
+    minimallyProcessedPct: 71.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -140,22 +140,21 @@ nutrition:
     ratios:
       oligos: 2.141
       fructose: 0.06
-      polyols: 0
+      polyols: 0.018
       lactose: 0
     perServing:
       fructan_g: 0.193
       gos_g: 0.407
       excessFructose_g: 0.009
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.609
+      total_g: 0.613
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -57,16 +57,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 152
-    energyKj: 636
-    protein_g: 4.4
+    energyKcal: 146
+    energyKj: 611
+    protein_g: 4.3
     fat_g: 4.6
     satFat_g: 0.7
-    carbs_g: 24.1
-    fiber_g: 3.5
+    carbs_g: 23.6
+    fiber_g: 3.4
     sugar_g: 2.4
     sodium_mg: 1
-    availableCarb_g: 20.7
+    availableCarb_g: 20.3
   glycemic:
     gi: 46
     gl: 9
@@ -81,27 +81,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 32
-    nr: 34.3
-    lim: 2.2
+    nrf: 32.4
+    nr: 34.7
+    lim: 2.3
     penalties:
-      satFat: 2.2
+      satFat: 2.3
       freeSugar: 0
       sodium: 0
-    coverage: 1
+    coverage: 0.68
     energySources:
       - name: "whole-wheat flour"
-        pct: 37
+        pct: 36
       - name: "whole-grain durum flour"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -127,16 +127,16 @@ nutrition:
     ratios:
       oligos: 1.659
       fructose: 0
-      polyols: 0
+      polyols: 0.011
       lactose: 0
     perServing:
       fructan_g: 0.368
       gos_g: 0.104
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.472
+      total_g: 0.474
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -145,6 +145,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

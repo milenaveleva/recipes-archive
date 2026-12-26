@@ -90,8 +90,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 328
-    energyKj: 1374
+    energyKcal: 340
+    energyKj: 1423
     protein_g: 8.8
     fat_g: 12.4
     satFat_g: 1.1
@@ -120,13 +120,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.1
-    nr: 80.9
-    lim: 8.8
+    nrf: 69.6
+    nr: 78.1
+    lim: 8.5
     penalties:
-      satFat: 1.7
-      freeSugar: 3.9
-      sodium: 3.2
+      satFat: 1.6
+      freeSugar: 3.8
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "frozen banana"
@@ -157,7 +157,7 @@ nutrition:
     zinc: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 87.9
+    minimallyProcessedPct: 88.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -171,25 +171,25 @@ nutrition:
     ratios:
       oligos: 2.954
       fructose: 0.796
-      polyols: 0.004
+      polyols: 0.088
       lactose: 0
     perServing:
       fructan_g: 0.603
       gos_g: 0.06
       excessFructose_g: 0.119
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0.018
       mannitol_g: 0
-      total_g: 0.783
+      total_g: 0.8
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

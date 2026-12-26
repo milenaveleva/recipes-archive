@@ -140,21 +140,21 @@ nutrition:
   perServing:
     energyKcal: 273
     energyKj: 1143
-    protein_g: 23
+    protein_g: 22.8
     fat_g: 9.6
     satFat_g: 1.4
-    carbs_g: 28.9
-    fiber_g: 7.2
-    sugar_g: 6.6
+    carbs_g: 27.3
+    fiber_g: 7
+    sugar_g: 6.3
     sodium_mg: 44
-    availableCarb_g: 21.7
+    availableCarb_g: 20.3
   glycemic:
     gi: 58
-    gl: 12
+    gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -2
@@ -169,8 +169,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 98.8
-    nr: 102.2
+    nrf: 98.4
+    nr: 101.8
     lim: 3.5
     penalties:
       satFat: 2.5
@@ -179,11 +179,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 53
+        pct: 56
       - name: "russet potatoes"
-        pct: 18
+        pct: 17
       - name: "green peas"
-        pct: 11
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -191,7 +191,7 @@ nutrition:
     vitC: 74
     copper: 70
     calcium: 55
-    niacin: 38
+    niacin: 37
     selenium: 35
     thiamin: 29
     vitB6: 29
@@ -204,7 +204,7 @@ nutrition:
     riboflavin: 16
     vitK: 15
   processing:
-    minimallyProcessedPct: 47.3
+    minimallyProcessedPct: 43.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -213,21 +213,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.206
-    estimatedShare: 0.117
+    load: 7.905
+    estimatedShare: 0.124
     ratios:
-      oligos: 8.206
-      fructose: 1.358
+      oligos: 7.905
+      fructose: 1.352
       polyols: 0.074
       lactose: 0
     perServing:
-      fructan_g: 1.446
+      fructan_g: 1.355
       gos_g: 0.327
-      excessFructose_g: 0.204
+      excessFructose_g: 0.203
       lactose_g: 0
       sorbitol_g: 0.015
       mannitol_g: 0
-      total_g: 1.991
+      total_g: 1.9
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

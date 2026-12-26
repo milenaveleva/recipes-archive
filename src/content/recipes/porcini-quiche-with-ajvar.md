@@ -110,9 +110,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1862
-    protein_g: 19.5
+    energyKcal: 437
+    energyKj: 1830
+    protein_g: 18.9
     fat_g: 32.1
     satFat_g: 13.3
     carbs_g: 20
@@ -140,19 +140,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.3
-    nr: 37.5
-    lim: 19.1
+    nrf: 18.4
+    nr: 37.9
+    lim: 19.5
     penalties:
-      satFat: 15
+      satFat: 15.2
       freeSugar: 0
-      sodium: 4.2
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "Gouda"
         pct: 44
       - name: "whole-wheat flour"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,8 +178,8 @@ nutrition:
     folate: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 47
-    ultraProcessedPct: 52.7
+    minimallyProcessedPct: 46.4
+    ultraProcessedPct: 53.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,7 +196,7 @@ nutrition:
     ratios:
       oligos: 1.656
       fructose: 0.113
-      polyols: 0.305
+      polyols: 0.238
       lactose: 0
     perServing:
       fructan_g: 0.275
@@ -204,8 +204,8 @@ nutrition:
       excessFructose_g: 0.017
       lactose_g: 0
       sorbitol_g: 0.011
-      mannitol_g: 0.061
-      total_g: 0.586
+      mannitol_g: 0.048
+      total_g: 0.572
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -214,7 +214,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

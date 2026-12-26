@@ -106,19 +106,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 632
-    energyKj: 2644
-    protein_g: 18.7
-    fat_g: 29.7
+    energyKcal: 623
+    energyKj: 2608
+    protein_g: 18.2
+    fat_g: 29.5
     satFat_g: 6.6
-    carbs_g: 80
-    fiber_g: 11.8
-    sugar_g: 14.8
+    carbs_g: 77.1
+    fiber_g: 11.5
+    sugar_g: 14.5
     sodium_mg: 468
-    availableCarb_g: 67.2
+    availableCarb_g: 65.6
   glycemic:
     gi: 60
-    gl: 39
+    gl: 38
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -137,17 +137,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.7
-    nr: 37.2
-    lim: 8.4
+    nrf: 28.8
+    nr: 37.4
+    lim: 8.5
     penalties:
-      satFat: 5.2
+      satFat: 5.3
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 19
       - name: "parsnips"
@@ -157,7 +157,7 @@ nutrition:
   micronutrients:
     manganese: 144
     copper: 68
-    niacin: 63
+    niacin: 62
     vitK: 51
     magnesium: 40
     zinc: 39
@@ -174,7 +174,7 @@ nutrition:
     riboflavin: 16
     vitC: 13
   processing:
-    minimallyProcessedPct: 87.6
+    minimallyProcessedPct: 87.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

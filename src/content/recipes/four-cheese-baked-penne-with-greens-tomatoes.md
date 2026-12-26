@@ -127,31 +127,31 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 213
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2720
-    protein_g: 30.3
+    energyKcal: 642
+    energyKj: 2688
+    protein_g: 29.6
     fat_g: 27.7
     satFat_g: 12
-    carbs_g: 74.8
-    fiber_g: 8.1
-    sugar_g: 8.4
-    sodium_mg: 735
-    availableCarb_g: 66.7
+    carbs_g: 72.6
+    fiber_g: 8
+    sugar_g: 8.6
+    sodium_mg: 734
+    availableCarb_g: 64.6
   glycemic:
     gi: 54
-    gl: 36
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -163,13 +163,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.5
-    nr: 34.7
-    lim: 14.1
+    nrf: 20.8
+    nr: 35.1
+    lim: 14.3
     penalties:
-      satFat: 9.2
+      satFat: 9.3
       freeSugar: 0
-      sodium: 4.9
+      sodium: 5
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -194,15 +194,15 @@ nutrition:
     thiamin: 27
     pantothenicAcid: 23
     vitB6: 19
-    vitE: 18
+    vitA: 17
     iron: 17
-    vitA: 16
+    vitE: 16
     folate: 15
+    vitC: 12
     vitB12: 12
-    vitC: 11
   processing:
     minimallyProcessedPct: 57.6
-    ultraProcessedPct: 4
+    ultraProcessedPct: 3.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -212,33 +212,32 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.869
-    estimatedShare: 0.542
+    load: 0.87
+    estimatedShare: 0.541
     ratios:
-      oligos: 0.869
+      oligos: 0.87
       fructose: 0.852
       polyols: 0
       lactose: 0.006
     perServing:
-      fructan_g: 0.186
+      fructan_g: 0.187
       gos_g: 0.072
       excessFructose_g: 0.128
       lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.392
+      total_g: 0.393
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

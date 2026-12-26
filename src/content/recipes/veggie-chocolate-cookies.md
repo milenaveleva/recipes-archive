@@ -82,7 +82,7 @@ ingredients:
     unit: g
     item: quick-cooking rolled oats
     grams: 40
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: baked
     starchForm: biscuit
@@ -127,23 +127,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 111
-    energyKj: 463
-    protein_g: 3.6
+    energyKcal: 108
+    energyKj: 451
+    protein_g: 3.5
     fat_g: 3.3
     satFat_g: 1.6
-    carbs_g: 17.7
+    carbs_g: 17.5
     fiber_g: 2.9
     sugar_g: 5.6
     sodium_mg: 44
-    availableCarb_g: 14.8
+    availableCarb_g: 14.6
   glycemic:
     gi: 43
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: B
     points: 2
@@ -157,32 +157,32 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.8
-    nr: 49.9
-    lim: 17.1
+    nrf: 33.2
+    nr: 50.8
+    lim: 17.5
     penalties:
-      satFat: 7.1
-      freeSugar: 8.3
-      sodium: 1.7
+      satFat: 7.3
+      freeSugar: 8.5
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 32
       - name: "dark chocolate"
-        pct: 23
-      - name: "quick-cooking rolled oats"
-        pct: 12
+        pct: 22
+      - name: "honey"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 27
-    copper: 26
+    manganese: 31
+    copper: 27
     vitK: 11
     magnesium: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 77.5
-    ultraProcessedPct: 22.5
+    minimallyProcessedPct: 77.7
+    ultraProcessedPct: 22.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,21 +192,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.247
-    estimatedShare: 0
+    load: 3.27
+    estimatedShare: 0.009
     ratios:
-      oligos: 0.68
+      oligos: 0.685
       fructose: 3.247
-      polyols: 0.042
+      polyols: 0.216
       lactose: 0
     perServing:
-      fructan_g: 0.145
+      fructan_g: 0.147
       gos_g: 0.046
       excessFructose_g: 0.487
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.008
-      total_g: 0.686
+      sorbitol_g: 0.004
+      mannitol_g: 0.043
+      total_g: 0.727
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -214,13 +214,14 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

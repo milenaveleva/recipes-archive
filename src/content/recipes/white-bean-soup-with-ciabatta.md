@@ -53,7 +53,7 @@ ingredients:
     quantity: 8
     unit: tbsp
     item: extra virgin olive oil
-    grams: 101
+    grams: 108
     milliliters: 118.2944
     fdcId: 92008112
     matchConfidence: high
@@ -119,16 +119,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 491
-    energyKj: 2055
-    protein_g: 15.8
-    fat_g: 27.6
-    satFat_g: 4.5
-    carbs_g: 48.7
+    energyKcal: 496
+    energyKj: 2077
+    protein_g: 15.5
+    fat_g: 29.3
+    satFat_g: 4.8
+    carbs_g: 47.7
     fiber_g: 10.4
-    sugar_g: 6.7
+    sugar_g: 6.3
     sodium_mg: 206
-    availableCarb_g: 38.3
+    availableCarb_g: 37.3
   glycemic:
     gi: 46
     gl: 15
@@ -150,19 +150,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.7
-    nr: 39.6
-    lim: 6.9
+    nrf: 30.5
+    nr: 37.6
+    lim: 7.1
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0.5
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 48
       - name: "white beans"
-        pct: 26
+        pct: 25
       - name: "slices whole-wheat ciabatta"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,14 +170,14 @@ nutrition:
   micronutrients:
     manganese: 76
     copper: 46
-    vitE: 45
-    niacin: 28
+    vitE: 37
     selenium: 28
+    niacin: 27
     folate: 26
     thiamin: 24
     magnesium: 21
+    vitK: 20
     zinc: 20
-    vitK: 19
     vitB6: 19
     phosphorus: 19
     iron: 18
@@ -187,8 +187,8 @@ nutrition:
     pantothenicAcid: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 15.4
+    minimallyProcessedPct: 82.4
+    ultraProcessedPct: 14.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -204,15 +204,15 @@ nutrition:
       oligos: 19.833
       fructose: 2.587
       polyols: 0
-      lactose: 0.009
+      lactose: 0.037
     perServing:
       fructan_g: 3.699
       gos_g: 0.531
       excessFructose_g: 0.388
-      lactose_g: 0.009
+      lactose_g: 0.037
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.627
+      total_g: 4.655
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

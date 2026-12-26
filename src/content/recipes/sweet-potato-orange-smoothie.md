@@ -112,8 +112,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1046
+    energyKcal: 255
+    energyKj: 1065
     protein_g: 5.1
     fat_g: 6.5
     satFat_g: 0.6
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.8
-    nr: 76.7
-    lim: 7.9
+    nrf: 67.6
+    nr: 75.4
+    lim: 7.8
     penalties:
-      satFat: 1.2
-      freeSugar: 4.7
-      sodium: 2.1
+      satFat: 1.1
+      freeSugar: 4.6
+      sodium: 2
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 43
+        pct: 42
       - name: "ripe banana"
-        pct: 21
+        pct: 22
       - name: "almond butter"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,7 +176,7 @@ nutrition:
     phosphorus: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 94
+    minimallyProcessedPct: 94.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -190,16 +190,16 @@ nutrition:
     ratios:
       oligos: 2.188
       fructose: 0.85
-      polyols: 0
+      polyols: 0.042
       lactose: 0
     perServing:
       fructan_g: 0.443
       gos_g: 0.033
       excessFructose_g: 0.127
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.008
       mannitol_g: 0
-      total_g: 0.604
+      total_g: 0.613
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -212,6 +212,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

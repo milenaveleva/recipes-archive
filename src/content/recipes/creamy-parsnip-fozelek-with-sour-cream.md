@@ -44,7 +44,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1024
-    protein_g: 7.3
-    fat_g: 7.6
-    satFat_g: 1
-    carbs_g: 40.9
-    fiber_g: 10.4
-    sugar_g: 13.8
+    energyKcal: 223
+    energyKj: 932
+    protein_g: 6.9
+    fat_g: 7.1
+    satFat_g: 0.9
+    carbs_g: 37.7
+    fiber_g: 9.7
+    sugar_g: 12.5
     sodium_mg: 469
-    availableCarb_g: 28.9
+    availableCarb_g: 28
   glycemic:
     gi: 50
     gl: 13
@@ -134,24 +134,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 7
     band: moderate
-    nrf: 53.7
-    nr: 64.4
-    lim: 10.7
+    nrf: 57.6
+    nr: 69.2
+    lim: 11.6
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.3
-      sodium: 8.3
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "parsnips"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 20
       - name: "whole-wheat flour"
@@ -159,12 +159,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 130
+    vitK: 129
     manganese: 36
     vitC: 33
-    niacin: 30
     folate: 30
     copper: 30
+    niacin: 29
     potassium: 22
     magnesium: 18
     vitB6: 17
@@ -172,11 +172,11 @@ nutrition:
     riboflavin: 14
     phosphorus: 14
     pantothenicAcid: 12
-    vitE: 11
+    vitE: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 88
-    ultraProcessedPct: 12
+    minimallyProcessedPct: 87.3
+    ultraProcessedPct: 12.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,13 +206,13 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

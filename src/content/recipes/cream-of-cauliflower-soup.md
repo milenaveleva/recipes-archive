@@ -90,15 +90,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 290
-    energyKj: 1214
+    energyKcal: 288
+    energyKj: 1206
     protein_g: 6.2
     fat_g: 22.8
     satFat_g: 3.1
     carbs_g: 17.7
     fiber_g: 4.7
     sugar_g: 4.8
-    sodium_mg: 20
+    sodium_mg: 21
     availableCarb_g: 10.9
   glycemic:
     gi: 41
@@ -114,14 +114,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
     nrf: 53.4
-    nr: 59
+    nr: 59.1
     lim: 5.7
     penalties:
       satFat: 5.4
@@ -133,29 +133,29 @@ nutrition:
         pct: 52
       - name: "plant-based cooking cream"
         pct: 20
-      - name: "whole-wheat flour"
-        pct: 13
+      - name: "cauliflower"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 67
-    vitE: 40
-    vitK: 30
-    manganese: 29
+    vitC: 72
+    vitE: 34
+    vitK: 32
+    manganese: 31
+    folate: 22
+    pantothenicAcid: 21
     vitB6: 19
-    folate: 18
-    pantothenicAcid: 17
-    copper: 17
+    copper: 18
     niacin: 14
     choline: 13
-    potassium: 11
-    thiamin: 10
-    magnesium: 10
-    phosphorus: 10
+    potassium: 12
+    thiamin: 11
+    magnesium: 11
+    phosphorus: 11
   processing:
-    minimallyProcessedPct: 80.3
-    ultraProcessedPct: 19.7
-    band: moderately-processed
+    minimallyProcessedPct: 80
+    ultraProcessedPct: 20
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
@@ -167,18 +167,18 @@ nutrition:
     load: 21.128
     estimatedShare: 0
     ratios:
-      oligos: 6.489
+      oligos: 6.5
       fructose: 0.902
       polyols: 21.128
       lactose: 0
     perServing:
-      fructan_g: 1.112
+      fructan_g: 1.114
       gos_g: 0.304
       excessFructose_g: 0.135
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 4.226
-      total_g: 5.777
+      total_g: 5.779
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -186,6 +186,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

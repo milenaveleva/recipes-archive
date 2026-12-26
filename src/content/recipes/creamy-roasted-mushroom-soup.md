@@ -121,23 +121,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1866
-    protein_g: 17.1
+    energyKcal: 456
+    energyKj: 1906
+    protein_g: 17
     fat_g: 25.6
     satFat_g: 4.1
-    carbs_g: 44
+    carbs_g: 43.5
     fiber_g: 8.3
     sugar_g: 12.3
     sodium_mg: 285
-    availableCarb_g: 35.6
+    availableCarb_g: 35.2
   glycemic:
     gi: 37
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 46
   nutriScore:
     grade: A
     points: -1
@@ -152,21 +152,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36
-    nr: 44
-    lim: 8.1
+    nrf: 35.2
+    nr: 43.1
+    lim: 7.9
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 0.7
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 33
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 27
-      - name: "butter beans"
-        pct: 15
+        pct: 26
+      - name: "cremini mushrooms"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -189,8 +189,8 @@ nutrition:
     choline: 14
     vitB12: 10
   processing:
-    minimallyProcessedPct: 95.3
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 95.6
+    ultraProcessedPct: 1.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -200,21 +200,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.379
+    load: 34.375
     estimatedShare: 0.28
     ratios:
-      oligos: 34.379
+      oligos: 34.375
       fructose: 0.912
-      polyols: 18.892
+      polyols: 20.173
       lactose: 0
     perServing:
       fructan_g: 5.895
-      gos_g: 1.542
+      gos_g: 1.541
       excessFructose_g: 0.137
       lactose_g: 0
       sorbitol_g: 0.207
-      mannitol_g: 3.778
-      total_g: 11.559
+      mannitol_g: 4.035
+      total_g: 11.814
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

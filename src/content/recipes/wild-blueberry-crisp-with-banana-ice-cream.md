@@ -42,7 +42,7 @@ ingredients:
     item: finely grated lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: ½ cup raw honey
@@ -140,16 +140,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 388
-    energyKj: 1621
-    protein_g: 4.4
-    fat_g: 2
+    energyKcal: 381
+    energyKj: 1594
+    protein_g: 4.3
+    fat_g: 1.8
     satFat_g: 0.4
-    carbs_g: 92.5
-    fiber_g: 10.4
+    carbs_g: 91.6
+    fiber_g: 10.3
     sugar_g: 55.5
     sodium_mg: 7
-    availableCarb_g: 82.1
+    availableCarb_g: 81.3
   glycemic:
     gi: 58
     gl: 47
@@ -170,21 +170,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2.9
-    nr: 25.7
-    lim: 22.8
+    nrf: 2.8
+    nr: 25.9
+    lim: 23.1
     penalties:
-      satFat: 0.6
-      freeSugar: 22.2
+      satFat: 0.5
+      freeSugar: 22.5
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 37
+        pct: 41
       - name: "gluten-free rolled oats"
-        pct: 26
+        pct: 24
       - name: "frozen wild blueberries"
-        pct: 19
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -210,21 +210,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.632
+    load: 19.673
     estimatedShare: 0
     ratios:
       oligos: 1.633
-      fructose: 19.632
-      polyols: 0
+      fructose: 19.631
+      polyols: 0.042
       lactose: 0
     perServing:
       fructan_g: 0.306
       gos_g: 0.083
       excessFructose_g: 2.945
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.008
       mannitol_g: 0
-      total_g: 3.334
+      total_g: 3.342
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -234,6 +234,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

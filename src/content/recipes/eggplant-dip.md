@@ -49,7 +49,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp pomegranate seeds
@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 97
-    energyKj: 406
+    energyKcal: 96
+    energyKj: 401
     protein_g: 2.8
     fat_g: 5.6
     satFat_g: 0.8
@@ -93,21 +93,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.2
-    nr: 55.8
-    lim: 4.6
+    nrf: 51.9
+    nr: 56.7
+    lim: 4.8
     penalties:
-      satFat: 4.1
+      satFat: 4.3
       freeSugar: 0.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 45
+        pct: 47
       - name: "eggplant"
-        pct: 37
+        pct: 35
       - name: "garlic-infused olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -122,24 +122,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.959
-    estimatedShare: 0
+    load: 0.456
+    estimatedShare: 0.429
     ratios:
       oligos: 0.456
       fructose: 0.164
-      polyols: 0.795
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.06
       gos_g: 0.076
       excessFructose_g: 0.025
       lactose_g: 0
-      sorbitol_g: 0.159
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.319
+      total_g: 0.161
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

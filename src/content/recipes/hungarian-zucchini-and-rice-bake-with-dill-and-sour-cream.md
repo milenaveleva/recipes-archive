@@ -132,23 +132,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1924
-    protein_g: 19.9
-    fat_g: 24.4
+    energyKcal: 449
+    energyKj: 1878
+    protein_g: 19.3
+    fat_g: 24.2
     satFat_g: 9.9
-    carbs_g: 42.6
-    fiber_g: 5.7
-    sugar_g: 7.6
+    carbs_g: 41.2
+    fiber_g: 5.6
+    sugar_g: 7.4
     sodium_mg: 933
-    availableCarb_g: 37
+    availableCarb_g: 35.6
   glycemic:
     gi: 55
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: C
     points: 3
@@ -163,36 +163,36 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.6
+    nrf: 34.1
     nr: 54.1
-    lim: 19.6
+    lim: 20
     penalties:
-      satFat: 10.8
+      satFat: 11
       freeSugar: 0
-      sodium: 8.8
+      sodium: 9
     coverage: 1
     energySources:
       - name: "trappista cheese"
-        pct: 32
+        pct: 33
       - name: "brown rice"
-        pct: 30
+        pct: 28
       - name: "sunflower oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 82
     vitC: 48
-    niacin: 44
+    niacin: 43
     copper: 40
     phosphorus: 38
     vitB6: 37
     riboflavin: 34
     zinc: 32
     selenium: 32
-    vitE: 30
     calcium: 28
     magnesium: 28
+    vitE: 25
     thiamin: 24
     folate: 22
     pantothenicAcid: 21
@@ -203,8 +203,8 @@ nutrition:
     vitK: 15
     choline: 12
   processing:
-    minimallyProcessedPct: 59.5
-    ultraProcessedPct: 40.5
+    minimallyProcessedPct: 59.3
+    ultraProcessedPct: 40.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,21 +215,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.809
+    load: 8.801
     estimatedShare: 0
     ratios:
-      oligos: 8.809
+      oligos: 8.801
       fructose: 4.782
       polyols: 0.045
       lactose: 0.158
     perServing:
-      fructan_g: 1.554
+      fructan_g: 1.552
       gos_g: 0.287
       excessFructose_g: 0.717
       lactose_g: 0.158
       sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 2.725
+      total_g: 2.723
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

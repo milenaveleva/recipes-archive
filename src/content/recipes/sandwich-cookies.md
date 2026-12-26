@@ -53,7 +53,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp vanilla extract
@@ -73,7 +73,7 @@ ingredients:
     item: strawberries
     note: hulled
     grams: 38
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 1 1/2 tsp chia seeds
@@ -110,14 +110,14 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 916
+    energyKcal: 220
+    energyKj: 920
     protein_g: 4.9
     fat_g: 13.1
-    satFat_g: 1.4
-    carbs_g: 21.2
+    satFat_g: 1.5
+    carbs_g: 21.8
     fiber_g: 3
-    sugar_g: 9.5
+    sugar_g: 9.4
     sodium_mg: 4
     availableCarb_g: 18.9
   glycemic:
@@ -140,11 +140,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.8
-    nr: 36.8
-    lim: 11
+    nrf: 26.2
+    nr: 37.4
+    lim: 11.1
     penalties:
-      satFat: 3.2
+      satFat: 3.4
       freeSugar: 7.7
       sodium: 0.1
     coverage: 1
@@ -177,17 +177,17 @@ nutrition:
     estimatedShare: 0.921
     ratios:
       oligos: 0.443
-      fructose: 0.228
+      fructose: 0.051
       polyols: 0.067
       lactose: 0
     perServing:
       fructan_g: 0.107
       gos_g: 0.026
-      excessFructose_g: 0.034
+      excessFructose_g: 0.008
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0.013
-      total_g: 0.186
+      total_g: 0.159
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

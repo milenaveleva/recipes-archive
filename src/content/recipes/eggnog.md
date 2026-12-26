@@ -68,8 +68,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 561
+    energyKcal: 135
+    energyKj: 564
     protein_g: 4.3
     fat_g: 9.4
     satFat_g: 1.6
@@ -99,8 +99,8 @@ nutrition:
     score: 4
     band: low
     nrf: 16.2
-    nr: 33.3
-    lim: 17.1
+    nr: 33.2
+    lim: 17
     penalties:
       satFat: 5.9
       freeSugar: 9.8
@@ -108,11 +108,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 54
+        pct: 55
       - name: "eggs"
         pct: 21
       - name: "sugar"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -120,8 +120,8 @@ nutrition:
     selenium: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 45.6
-    ultraProcessedPct: 54.4
+    minimallyProcessedPct: 45.3
+    ultraProcessedPct: 54.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -151,7 +151,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

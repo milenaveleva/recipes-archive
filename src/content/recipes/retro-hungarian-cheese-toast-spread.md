@@ -40,7 +40,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
@@ -111,11 +111,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 510
-    energyKj: 2134
-    protein_g: 21.7
-    fat_g: 32.5
-    satFat_g: 15.4
+    energyKcal: 507
+    energyKj: 2123
+    protein_g: 21
+    fat_g: 33.2
+    satFat_g: 15.5
     carbs_g: 32.9
     fiber_g: 3.3
     sugar_g: 0.5
@@ -142,27 +142,27 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.8
+    nrf: 9.7
     nr: 31.3
-    lim: 21.4
+    lim: 21.6
     penalties:
-      satFat: 15.1
+      satFat: 15.3
       freeSugar: 0
-      sodium: 6.3
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "trappista cheese"
         pct: 48
       - name: "whole-wheat baguette"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 58
-    niacin: 39
     calcium: 39
+    niacin: 38
     phosphorus: 38
     riboflavin: 31
     zinc: 31
@@ -170,14 +170,14 @@ nutrition:
     folate: 27
     vitB12: 25
     vitK: 21
+    vitE: 20
     copper: 20
-    vitE: 19
     vitA: 15
     magnesium: 14
     vitB6: 10
   processing:
-    minimallyProcessedPct: 20.2
-    ultraProcessedPct: 50.3
+    minimallyProcessedPct: 21.4
+    ultraProcessedPct: 50
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -170,8 +170,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1874
+    energyKcal: 457
+    energyKj: 1911
     protein_g: 16.1
     fat_g: 18.1
     satFat_g: 5.9
@@ -200,17 +200,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.6
-    nr: 31.7
-    lim: 21.1
+    nrf: 10
+    nr: 30.7
+    lim: 20.7
     penalties:
-      satFat: 6.6
-      freeSugar: 13.3
-      sodium: 1.2
+      satFat: 6.5
+      freeSugar: 13.1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 24
+        pct: 26
       - name: "quark"
         pct: 21
       - name: "pitted sour cherries"
@@ -221,8 +221,8 @@ nutrition:
     manganese: 41
     copper: 30
     niacin: 25
-    vitE: 21
     vitC: 19
+    vitE: 19
     selenium: 17
     magnesium: 13
     vitA: 11
@@ -234,8 +234,8 @@ nutrition:
     potassium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 80.5
-    ultraProcessedPct: 19.5
+    minimallyProcessedPct: 81.4
+    ultraProcessedPct: 18.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -247,21 +247,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.644
-    estimatedShare: 0
+    load: 19.977
+    estimatedShare: 0.449
     ratios:
       oligos: 2.807
       fructose: 12.394
-      polyols: 6.25
+      polyols: 7.583
       lactose: 1.965
     perServing:
       fructan_g: 0.405
       gos_g: 0.296
       excessFructose_g: 1.859
       lactose_g: 1.965
-      sorbitol_g: 1.25
+      sorbitol_g: 1.517
       mannitol_g: 0
-      total_g: 5.775
+      total_g: 6.042
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -269,7 +269,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

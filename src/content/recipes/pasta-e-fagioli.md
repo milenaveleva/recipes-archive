@@ -198,9 +198,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 10 ml lemon juice
@@ -229,16 +229,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 384
-    energyKj: 1605
-    protein_g: 17.6
+    energyKcal: 376
+    energyKj: 1574
+    protein_g: 17.4
     fat_g: 7.9
     satFat_g: 1.1
-    carbs_g: 67.4
+    carbs_g: 66.6
     fiber_g: 15.2
     sugar_g: 12
-    sodium_mg: 789
-    availableCarb_g: 52
+    sodium_mg: 792
+    availableCarb_g: 51.2
   glycemic:
     gi: 42
     gl: 21
@@ -260,17 +260,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.7
-    nr: 78.5
-    lim: 10.9
+    nrf: 69.8
+    nr: 80.9
+    lim: 11.1
     penalties:
       satFat: 1.5
       freeSugar: 0.4
-      sodium: 8.9
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "small whole-wheat pasta"
-        pct: 19
+        pct: 20
       - name: "French lentils"
         pct: 16
       - name: "medium-large russet potato"
@@ -279,27 +279,27 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 149
-    manganese: 62
-    copper: 52
+    manganese: 63
+    copper: 54
     vitC: 48
+    niacin: 43
     vitA: 41
-    niacin: 41
     selenium: 41
-    thiamin: 33
+    thiamin: 35
     vitB6: 33
-    iron: 30
-    magnesium: 29
-    potassium: 28
-    vitE: 24
-    folate: 24
-    phosphorus: 23
+    iron: 31
+    potassium: 31
+    magnesium: 30
+    folate: 25
+    phosphorus: 25
+    vitE: 22
     zinc: 20
     riboflavin: 16
-    pantothenicAcid: 14
+    pantothenicAcid: 16
     calcium: 12
   processing:
     minimallyProcessedPct: 90.2
-    ultraProcessedPct: 2.3
+    ultraProcessedPct: 2.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -309,26 +309,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.899
+    load: 11.901
     estimatedShare: 0.197
     ratios:
-      oligos: 11.899
-      fructose: 0.284
-      polyols: 1.088
+      oligos: 11.901
+      fructose: 0.28
+      polyols: 2.293
       lactose: 0
     perServing:
       fructan_g: 2.304
       gos_g: 0.378
-      excessFructose_g: 0.043
+      excessFructose_g: 0.042
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.218
-      total_g: 2.944
+      sorbitol_g: 0.032
+      mannitol_g: 0.459
+      total_g: 3.215
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -336,6 +335,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

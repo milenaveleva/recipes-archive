@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: white button mushrooms
     grams: 15
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: fried
   - raw: 10 g rapeseed oil
@@ -94,15 +94,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 497
-    energyKj: 2078
-    protein_g: 16.4
+    energyKcal: 488
+    energyKj: 2041
+    protein_g: 16.3
     fat_g: 17.7
     satFat_g: 2.8
-    carbs_g: 68.6
-    fiber_g: 5.5
-    sugar_g: 2.9
-    sodium_mg: 651
+    carbs_g: 68.8
+    fiber_g: 5.4
+    sugar_g: 3.1
+    sodium_mg: 650
     availableCarb_g: 63
   glycemic:
     gi: 69
@@ -112,8 +112,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -125,13 +125,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.1
+    nrf: 33.9
     nr: 42.6
-    lim: 8.6
+    lim: 8.7
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 5.7
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
@@ -145,26 +145,26 @@ nutrition:
   micronutrients:
     vitK: 153
     manganese: 124
-    selenium: 61
+    selenium: 58
     niacin: 57
-    copper: 45
-    riboflavin: 37
+    copper: 44
+    pantothenicAcid: 38
     thiamin: 36
+    riboflavin: 36
     vitB6: 36
     vitC: 35
-    pantothenicAcid: 35
     magnesium: 35
     phosphorus: 34
     choline: 29
     folate: 26
     zinc: 26
     vitA: 24
-    vitE: 24
+    vitE: 21
     iron: 19
     vitB12: 16
     potassium: 15
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -178,24 +178,26 @@ nutrition:
     ratios:
       oligos: 8.807
       fructose: 0.46
-      polyols: 0.975
+      polyols: 0.989
       lactose: 0.063
     perServing:
       fructan_g: 1.604
       gos_g: 0.189
       excessFructose_g: 0.069
       lactose_g: 0.063
-      sorbitol_g: 0.131
-      mannitol_g: 0.195
-      total_g: 2.251
+      sorbitol_g: 0.123
+      mannitol_g: 0.198
+      total_g: 2.246
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -105,8 +105,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 215
+    energyKcal: 47
+    energyKj: 198
     protein_g: 0.8
     fat_g: 2
     satFat_g: 0.3
@@ -129,28 +129,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
     score: 7
     band: moderate
-    nrf: 61.7
-    nr: 64.9
-    lim: 3.2
+    nrf: 67
+    nr: 70.5
+    lim: 3.5
     penalties:
-      satFat: 2.9
+      satFat: 3.2
       freeSugar: 0
       sodium: 0.3
-    coverage: 1
+    coverage: 0.9
     energySources:
       - name: "mango"
-        pct: 44
+        pct: 50
       - name: "extra virgin olive oil"
-        pct: 29
-      - name: "apple cider vinegar"
-        pct: 12
+        pct: 32
+      - name: "ground fenugreek"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,18 +166,18 @@ nutrition:
     band: high
     lowFodmap: false
     load: 7.113
-    estimatedShare: 0
+    estimatedShare: 0.001
     ratios:
       oligos: 0.806
       fructose: 7.11
-      polyols: 0.002
+      polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.147
       gos_g: 0.027
       excessFructose_g: 1.067
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
       total_g: 1.242
     method: FODMAP v2 (Varney 2017 cut-offs)

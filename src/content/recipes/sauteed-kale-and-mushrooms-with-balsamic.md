@@ -111,23 +111,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 64
-    energyKj: 266
-    protein_g: 4.8
+    energyKcal: 60
+    energyKj: 250
+    protein_g: 4.7
     fat_g: 2.2
-    satFat_g: 0.3
-    carbs_g: 7.9
-    fiber_g: 3.3
-    sugar_g: 2.5
+    satFat_g: 0.2
+    carbs_g: 7.5
+    fiber_g: 3.4
+    sugar_g: 3.6
     sodium_mg: 48
-    availableCarb_g: 4.6
+    availableCarb_g: 2.9
   glycemic:
-    gi: 18
+    gi: 21
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 31
   nutriScore:
     grade: A
     points: -3
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 172.4
-    nr: 178.7
-    lim: 6.3
+    nrf: 184.2
+    nr: 190.9
+    lim: 6.7
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 1.1
-      sodium: 3.3
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "hemp seeds"
-        pct: 29
-      - name: "white mushrooms"
-        pct: 27
+        pct: 33
       - name: "lacinato kale"
         pct: 25
+      - name: "white mushrooms"
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -172,12 +172,12 @@ nutrition:
     vitA: 13
     thiamin: 13
     phosphorus: 12
-    potassium: 12
     magnesium: 11
+    potassium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 97.5
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 2.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -187,21 +187,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.906
-    estimatedShare: 0.052
+    load: 4.99
+    estimatedShare: 0.002
     ratios:
-      oligos: 2.467
+      oligos: 2.466
       fructose: 0.465
-      polyols: 5.906
+      polyols: 4.99
       lactose: 0.002
     perServing:
       fructan_g: 0.457
       gos_g: 0.055
       excessFructose_g: 0.07
       lactose_g: 0.002
-      sorbitol_g: 0.108
-      mannitol_g: 1.181
-      total_g: 1.873
+      sorbitol_g: 0.107
+      mannitol_g: 0.998
+      total_g: 1.688
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -209,9 +209,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

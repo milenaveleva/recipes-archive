@@ -124,9 +124,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1658
-    energyKj: 6937
-    protein_g: 80.6
+    energyKcal: 1597
+    energyKj: 6684
+    protein_g: 78.6
     fat_g: 66.2
     satFat_g: 32.3
     carbs_g: 186.3
@@ -155,26 +155,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.7
-    nr: 39
-    lim: 13.2
+    nrf: 26.4
+    nr: 40.2
+    lim: 13.7
     penalties:
-      satFat: 9.7
+      satFat: 10.1
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 56
+        pct: 55
       - name: "mozzarella"
         pct: 12
       - name: "gouda"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 398
-    niacin: 185
+    niacin: 183
     copper: 148
     selenium: 138
     phosphorus: 132
@@ -194,8 +194,8 @@ nutrition:
     potassium: 29
     choline: 17
   processing:
-    minimallyProcessedPct: 63.9
-    ultraProcessedPct: 9.5
+    minimallyProcessedPct: 63
+    ultraProcessedPct: 9.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -210,16 +210,16 @@ nutrition:
     ratios:
       oligos: 11.88
       fructose: 1.55
-      polyols: 0.01
+      polyols: 0
       lactose: 0.293
     perServing:
       fructan_g: 2.679
       gos_g: 0.881
       excessFructose_g: 0.233
       lactose_g: 0.293
-      sorbitol_g: 0.002
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.087
+      total_g: 4.085
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -228,7 +228,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

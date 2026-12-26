@@ -61,7 +61,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -171,16 +171,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 574
-    energyKj: 2401
-    protein_g: 29.4
+    energyKcal: 567
+    energyKj: 2370
+    protein_g: 29.2
     fat_g: 25.9
     satFat_g: 5.2
-    carbs_g: 60.1
-    fiber_g: 11.3
-    sugar_g: 13.7
-    sodium_mg: 623
-    availableCarb_g: 48.7
+    carbs_g: 59.7
+    fiber_g: 11.1
+    sugar_g: 14.4
+    sodium_mg: 621
+    availableCarb_g: 48.5
   glycemic:
     gi: 22
     gl: 10
@@ -195,24 +195,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 35.4
-    nr: 44.7
-    lim: 9.3
+    nrf: 37.5
+    nr: 47
+    lim: 9.5
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0.1
-      sodium: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "beluga lentils"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 21
       - name: "plain Greek yogurt"
@@ -224,22 +224,23 @@ nutrition:
     copper: 70
     manganese: 60
     folate: 47
+    vitC: 44
     thiamin: 44
     niacin: 43
-    vitC: 40
     vitB6: 36
     riboflavin: 35
     pantothenicAcid: 32
     phosphorus: 32
     vitB12: 31
     iron: 31
+    vitE: 29
     zinc: 28
-    vitE: 26
     potassium: 22
     selenium: 21
     magnesium: 19
     choline: 15
     calcium: 14
+    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -250,26 +251,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.943
-    estimatedShare: 0.513
+    load: 11.947
+    estimatedShare: 0.512
     ratios:
-      oligos: 11.943
+      oligos: 11.947
       fructose: 4.398
-      polyols: 0.375
-      lactose: 2.608
+      polyols: 0.027
+      lactose: 4
     perServing:
-      fructan_g: 1.717
+      fructan_g: 1.718
       gos_g: 1.162
       excessFructose_g: 0.66
-      lactose_g: 2.608
+      lactose_g: 4
       sorbitol_g: 0.003
-      mannitol_g: 0.075
-      total_g: 6.225
+      mannitol_g: 0.005
+      total_g: 7.548
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

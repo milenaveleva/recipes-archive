@@ -40,7 +40,7 @@ ingredients:
     item: strawberries
     note: fresh
     grams: 75
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -56,16 +56,16 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 119
-    energyKj: 497
+    energyKcal: 128
+    energyKj: 536
     protein_g: 2.4
-    fat_g: 0.7
-    satFat_g: 0.1
+    fat_g: 0.6
+    satFat_g: 0
     carbs_g: 29.9
-    fiber_g: 2.9
-    sugar_g: 22.5
+    fiber_g: 3
+    sugar_g: 23
     sodium_mg: 6
-    availableCarb_g: 26.3
+    availableCarb_g: 26.2
   glycemic:
     gi: 48
     gl: 12
@@ -86,29 +86,29 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 106.5
-    nr: 116.8
-    lim: 10.3
+    nrf: 110.3
+    nr: 119.9
+    lim: 9.7
     penalties:
-      satFat: 0.3
-      freeSugar: 9.8
+      satFat: 0.2
+      freeSugar: 9.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "seedless watermelon"
-        pct: 76
+        pct: 77
       - name: "strawberries"
-        pct: 20
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 81
+    vitC: 96
     copper: 18
     manganese: 18
     pantothenicAcid: 16
     vitB6: 11
+    potassium: 11
     magnesium: 10
-    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -119,27 +119,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.86
+    load: 36.11
     estimatedShare: 0
     ratios:
       oligos: 4.593
-      fructose: 37.86
-      polyols: 3.6
+      fructose: 36.11
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.918
       gos_g: 0
-      excessFructose_g: 5.679
+      excessFructose_g: 5.417
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.72
-      total_g: 7.318
+      mannitol_g: 0
+      total_g: 6.335
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

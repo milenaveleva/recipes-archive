@@ -73,8 +73,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 432
+    energyKcal: 101
+    energyKj: 423
     protein_g: 3.8
     fat_g: 0.5
     satFat_g: 0.1
@@ -103,19 +103,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 91.1
-    nr: 178
-    lim: 86.9
+    nrf: 90.9
+    nr: 179.7
+    lim: 88.8
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 86.4
+      sodium: 88.3
     coverage: 1
     energySources:
       - name: "white cabbage"
-        pct: 61
+        pct: 60
       - name: "apples"
-        pct: 27
+        pct: 28
       - name: "onions"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -140,21 +140,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.986
+    load: 14.352
     estimatedShare: 0
     ratios:
       oligos: 4.374
       fructose: 12.492
-      polyols: 1.494
+      polyols: 1.86
       lactose: 0
     perServing:
       fructan_g: 0.799
       gos_g: 0.076
       excessFructose_g: 1.874
       lactose_g: 0
-      sorbitol_g: 0.299
+      sorbitol_g: 0.372
       mannitol_g: 0
-      total_g: 3.047
+      total_g: 3.121
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

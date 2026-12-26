@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 149 g sugar
@@ -101,7 +101,7 @@ ingredients:
     item: olive oil
     grams: 64.1
     milliliters: 70.2373
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 160 g light brown sugar
@@ -134,11 +134,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1643
+    energyKcal: 398
+    energyKj: 1664
     protein_g: 3.9
     fat_g: 15.2
-    satFat_g: 2.4
+    satFat_g: 2.6
     carbs_g: 62
     fiber_g: 2.2
     sugar_g: 39.7
@@ -158,23 +158,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -6.2
-    nr: 17.8
+    nrf: -6
+    nr: 17.9
     lim: 23.9
     penalties:
-      satFat: 3.1
-      freeSugar: 19.6
+      satFat: 3.3
+      freeSugar: 19.3
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 29
+        pct: 30
       - name: "brown rice flour"
         pct: 22
       - name: "light brown sugar"
@@ -183,9 +183,9 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 50
-    vitK: 21
+    vitK: 20
+    vitE: 19
     phosphorus: 18
-    vitE: 17
     niacin: 14
     vitB6: 11
     calcium: 11
@@ -200,21 +200,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.115
-    estimatedShare: 0.182
+    load: 0.387
+    estimatedShare: 0
     ratios:
       oligos: 0.115
-      fructose: 0.008
+      fructose: 0.387
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.012
       gos_g: 0.02
-      excessFructose_g: 0.001
+      excessFructose_g: 0.058
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.033
+      total_g: 0.09
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

@@ -94,8 +94,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 396
-    energyKj: 1656
+    energyKcal: 400
+    energyKj: 1675
     protein_g: 14.4
     fat_g: 10.9
     satFat_g: 2.1
@@ -118,27 +118,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 6
     band: moderate
-    nrf: 38.8
-    nr: 42.8
+    nrf: 38
+    nr: 42
     lim: 4
     penalties:
-      satFat: 2.7
+      satFat: 2.6
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "hulled buckwheat"
         pct: 70
       - name: "eggs"
         pct: 9
-      - name: "extra virgin olive oil"
+      - name: "basil pesto"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -155,13 +155,13 @@ nutrition:
     vitB6: 24
     choline: 21
     thiamin: 20
-    vitE: 18
+    vitE: 16
     iron: 16
     folate: 15
     potassium: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 92.3
+    minimallyProcessedPct: 92.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -175,7 +175,7 @@ nutrition:
     ratios:
       oligos: 5.311
       fructose: 0.05
-      polyols: 4.594
+      polyols: 4.879
       lactose: 0.09
     perServing:
       fructan_g: 1.049
@@ -183,8 +183,8 @@ nutrition:
       excessFructose_g: 0.007
       lactose_g: 0.09
       sorbitol_g: 0.076
-      mannitol_g: 0.919
-      total_g: 2.203
+      mannitol_g: 0.976
+      total_g: 2.26
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

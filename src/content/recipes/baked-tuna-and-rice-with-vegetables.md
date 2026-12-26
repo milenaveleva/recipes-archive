@@ -64,7 +64,7 @@ ingredients:
     item: grated lemon zest
     grams: 12
     milliliters: 29.5736
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 20 g grated Parmesan
@@ -132,19 +132,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2306
-    protein_g: 25.8
-    fat_g: 13
+    energyKcal: 526
+    energyKj: 2201
+    protein_g: 25.3
+    fat_g: 12.8
     satFat_g: 2.7
-    carbs_g: 83.4
-    fiber_g: 6
+    carbs_g: 80.6
+    fiber_g: 6.1
     sugar_g: 7.9
     sodium_mg: 361
-    availableCarb_g: 77.1
+    availableCarb_g: 74.1
   glycemic:
-    gi: 67
-    gl: 51
+    gi: 66
+    gl: 49
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -156,24 +156,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 6
     band: moderate
-    nrf: 32.5
-    nr: 37.8
-    lim: 5.3
+    nrf: 34.5
+    nr: 40
+    lim: 5.5
     penalties:
       satFat: 2.5
       freeSugar: 0
-      sodium: 2.8
+      sodium: 3
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 53
+        pct: 51
       - name: "canned tuna in water"
         pct: 12
       - name: "extra virgin olive oil"
@@ -183,7 +183,7 @@ nutrition:
   micronutrients:
     selenium: 124
     manganese: 113
-    niacin: 111
+    niacin: 110
     vitB12: 81
     vitB6: 45
     copper: 40
@@ -197,12 +197,12 @@ nutrition:
     vitK: 18
     riboflavin: 18
     iron: 17
+    vitC: 15
     potassium: 15
-    vitC: 13
-    folate: 10
+    folate: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 76.3
+    minimallyProcessedPct: 75.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -211,21 +211,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.818
+    load: 4.825
     estimatedShare: 0.039
     ratios:
-      oligos: 4.818
-      fructose: 0.775
-      polyols: 2.125
-      lactose: 0.008
+      oligos: 4.825
+      fructose: 0.794
+      polyols: 3.171
+      lactose: 0.045
     perServing:
-      fructan_g: 0.881
+      fructan_g: 0.882
       gos_g: 0.169
-      excessFructose_g: 0.116
-      lactose_g: 0.008
-      sorbitol_g: 0
-      mannitol_g: 0.425
-      total_g: 1.598
+      excessFructose_g: 0.119
+      lactose_g: 0.045
+      sorbitol_g: 0.027
+      mannitol_g: 0.634
+      total_g: 1.876
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -233,7 +233,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

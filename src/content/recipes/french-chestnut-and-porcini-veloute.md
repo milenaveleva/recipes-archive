@@ -128,9 +128,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 872
-    protein_g: 4.5
+    energyKcal: 209
+    energyKj: 874
+    protein_g: 4.4
     fat_g: 13.1
     satFat_g: 1.8
     carbs_g: 20
@@ -152,33 +152,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
     score: 6
     band: moderate
-    nrf: 31.5
-    nr: 47.4
-    lim: 15.9
+    nrf: 30.1
+    nr: 46
+    lim: 15.8
     penalties:
       satFat: 4.4
       freeSugar: 0.4
-      sodium: 11.1
+      sodium: 11
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
       - name: "plant-based cooking cream"
-        pct: 27
+        pct: 28
       - name: "cooked chestnuts"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     pantothenicAcid: 32
-    vitE: 24
+    vitE: 22
     niacin: 22
     copper: 22
     vitC: 18
@@ -192,8 +192,8 @@ nutrition:
     phosphorus: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 42.6
-    ultraProcessedPct: 31.3
+    minimallyProcessedPct: 42.5
+    ultraProcessedPct: 31.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -204,21 +204,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.014
-    estimatedShare: 0.181
+    load: 11.056
+    estimatedShare: 0.186
     ratios:
-      oligos: 11.014
+      oligos: 11.056
       fructose: 0.348
-      polyols: 0.609
+      polyols: 0.476
       lactose: 0
     perServing:
       fructan_g: 2.006
-      gos_g: 0.322
+      gos_g: 0.334
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.018
-      mannitol_g: 0.122
-      total_g: 2.52
+      mannitol_g: 0.095
+      total_g: 2.506
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

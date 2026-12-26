@@ -49,7 +49,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 81 g butter beans, dry
@@ -58,7 +58,7 @@ ingredients:
     item: butter beans
     note: dry
     grams: 81
-    fdcId: 175202
+    fdcId: 174252
     matchConfidence: medium
     cooking: boiled
     canned: true
@@ -127,18 +127,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1088
-    protein_g: 11.2
+    energyKcal: 265
+    energyKj: 1109
+    protein_g: 11.1
     fat_g: 4.9
-    satFat_g: 0.7
-    carbs_g: 49.6
-    fiber_g: 10.6
-    sugar_g: 25.1
-    sodium_mg: 287
-    availableCarb_g: 39
+    satFat_g: 0.8
+    carbs_g: 49.8
+    fiber_g: 11.4
+    sugar_g: 26.1
+    sodium_mg: 290
+    availableCarb_g: 38.4
   glycemic:
-    gi: 39
+    gi: 40
     gl: 14
     giBand: low
     glBand: medium
@@ -158,44 +158,45 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.7
-    nr: 98.9
-    lim: 13.2
+    nrf: 86.7
+    nr: 99.8
+    lim: 13.1
     penalties:
       satFat: 1.4
-      freeSugar: 7
+      freeSugar: 6.9
       sodium: 4.8
     coverage: 1
     energySources:
       - name: "vine tomatoes"
-        pct: 31
+        pct: 32
       - name: "butter beans"
-        pct: 24
+        pct: 23
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 72
-    copper: 58
-    manganese: 54
+    copper: 55
+    manganese: 53
     vitK: 47
-    thiamin: 42
-    vitB6: 35
-    niacin: 33
-    potassium: 33
+    thiamin: 43
+    vitB6: 36
+    niacin: 34
+    potassium: 34
     folate: 25
+    vitE: 24
+    magnesium: 24
     vitA: 23
-    vitE: 23
-    magnesium: 22
-    phosphorus: 18
-    zinc: 18
-    iron: 16
+    phosphorus: 20
+    iron: 18
+    zinc: 16
+    pantothenicAcid: 15
     riboflavin: 14
-    pantothenicAcid: 14
+    choline: 10
   processing:
-    minimallyProcessedPct: 95.8
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 95.7
+    ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -205,21 +206,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.133
-    estimatedShare: 0.034
+    load: 20.714
+    estimatedShare: 0.209
     ratios:
-      oligos: 19.133
+      oligos: 20.714
       fructose: 7.517
-      polyols: 0.005
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.662
-      gos_g: 0.272
+      fructan_g: 3.638
+      gos_g: 0.771
       excessFructose_g: 1.127
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.063
+      total_g: 5.536
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

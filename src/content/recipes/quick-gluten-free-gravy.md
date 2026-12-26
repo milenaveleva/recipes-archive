@@ -95,7 +95,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: black pepper to taste
@@ -106,23 +106,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 41
-    energyKj: 172
+    energyKcal: 42
+    energyKj: 175
     protein_g: 0.6
     fat_g: 3
-    satFat_g: 0.4
-    carbs_g: 3.2
+    satFat_g: 0.5
+    carbs_g: 3.1
     fiber_g: 0.3
     sugar_g: 0.4
     sodium_mg: 268
-    availableCarb_g: 3
+    availableCarb_g: 2.9
   glycemic:
-    gi: 55
+    gi: 54
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: C
     points: 4
@@ -137,26 +137,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.1
-    nr: 24.2
-    lim: 34.3
+    nrf: -9.7
+    nr: 24.6
+    lim: 34.4
     penalties:
-      satFat: 5.2
+      satFat: 5.8
       freeSugar: 0.7
-      sodium: 28.4
+      sodium: 27.9
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 62
       - name: "tapioca flour"
-        pct: 19
+        pct: 18
       - name: "vegetable broth"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 88.2
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 87.8
+    ultraProcessedPct: 8.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -171,7 +171,7 @@ nutrition:
     ratios:
       oligos: 0.756
       fructose: 0.01
-      polyols: 0.002
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.146
@@ -186,8 +186,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

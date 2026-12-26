@@ -64,16 +64,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 86
-    energyKj: 361
+    energyKcal: 84
+    energyKj: 352
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 21.3
-    fiber_g: 0.6
-    sugar_g: 19.9
+    carbs_g: 20.7
+    fiber_g: 0.5
+    sugar_g: 19.6
     sodium_mg: 4
-    availableCarb_g: 20.6
+    availableCarb_g: 20.2
   glycemic:
     gi: 64
     gl: 13
@@ -94,19 +94,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -22.8
-    nr: 22.6
-    lim: 45.5
+    nrf: -23.6
+    nr: 22.7
+    lim: 46.3
     penalties:
       satFat: 0.1
-      freeSugar: 45.2
+      freeSugar: 45.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "caster sugar"
-        pct: 86
+        pct: 89
       - name: "rhubarb"
-        pct: 8
+        pct: 7
       - name: "orange juice"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -121,27 +121,26 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.283
+    load: 0.501
     estimatedShare: 0
     ratios:
       oligos: 0.046
-      fructose: 0.283
+      fructose: 0.501
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.009
       gos_g: 0
-      excessFructose_g: 0.042
+      excessFructose_g: 0.075
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.052
+      total_g: 0.084
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

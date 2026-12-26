@@ -89,26 +89,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 703
+    energyKcal: 162
+    energyKj: 679
     protein_g: 1.8
     fat_g: 8.8
     satFat_g: 1.2
-    carbs_g: 22.2
-    fiber_g: 2.1
-    sugar_g: 11.6
+    carbs_g: 20
+    fiber_g: 1.9
+    sugar_g: 9.6
     sodium_mg: 47
-    availableCarb_g: 20.1
+    availableCarb_g: 18
   glycemic:
     gi: 53
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.9
-    nr: 24.5
-    lim: 6.6
+    nrf: 18
+    nr: 24.8
+    lim: 6.8
     penalties:
-      satFat: 3.7
-      freeSugar: 1.7
-      sodium: 1.2
+      satFat: 3.8
+      freeSugar: 1.8
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 46
       - name: "whole spelt flour"
-        pct: 26
+        pct: 27
       - name: "pitted dates"
-        pct: 25
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

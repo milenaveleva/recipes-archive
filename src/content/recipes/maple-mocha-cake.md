@@ -89,8 +89,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1151
+    energyKcal: 273
+    energyKj: 1140
     protein_g: 3.4
     fat_g: 15.1
     satFat_g: 5.8
@@ -120,18 +120,18 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.1
-    nr: 25.2
-    lim: 25.1
+    nr: 25.4
+    lim: 25.3
     penalties:
-      satFat: 10.5
-      freeSugar: 11.9
+      satFat: 10.6
+      freeSugar: 12
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "baking chocolate"
-        pct: 33
+        pct: 32
       - name: "pure maple syrup"
-        pct: 26
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)

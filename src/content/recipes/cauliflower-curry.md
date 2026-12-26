@@ -134,15 +134,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1367
+    energyKcal: 329
+    energyKj: 1375
     protein_g: 6.5
     fat_g: 24.7
     satFat_g: 2.3
     carbs_g: 23.7
     fiber_g: 6.2
     sugar_g: 12.5
-    sodium_mg: 32
+    sodium_mg: 33
     availableCarb_g: 16.1
   glycemic:
     gi: 32
@@ -158,24 +158,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.031
   balance:
     score: 7
     band: moderate
-    nrf: 54.3
-    nr: 60.6
-    lim: 6.4
+    nrf: 53.8
+    nr: 60.2
+    lim: 6.3
     penalties:
       satFat: 3.5
-      freeSugar: 2.5
+      freeSugar: 2.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 39
+        pct: 38
       - name: "plant-based cooking cream"
         pct: 31
       - name: "onions"
@@ -183,24 +183,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 63
-    vitE: 49
-    manganese: 34
-    vitK: 31
-    copper: 27
+    vitC: 66
+    vitE: 45
+    manganese: 35
+    vitK: 33
+    copper: 28
     vitB6: 23
-    folate: 18
-    pantothenicAcid: 15
-    potassium: 15
+    folate: 20
+    pantothenicAcid: 18
+    potassium: 16
     niacin: 14
-    magnesium: 12
+    magnesium: 13
+    phosphorus: 12
     thiamin: 11
-    phosphorus: 11
     choline: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 69
-    ultraProcessedPct: 31
+    minimallyProcessedPct: 68.9
+    ultraProcessedPct: 31.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -210,17 +210,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.777
+    load: 17.784
     estimatedShare: 0
     ratios:
-      oligos: 17.777
-      fructose: 2.963
+      oligos: 17.784
+      fructose: 2.952
       polyols: 14.085
       lactose: 0
     perServing:
-      fructan_g: 3.155
+      fructan_g: 3.157
       gos_g: 0.526
-      excessFructose_g: 0.444
+      excessFructose_g: 0.443
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 2.817

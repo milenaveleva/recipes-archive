@@ -163,23 +163,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1172
-    protein_g: 13.3
+    energyKcal: 279
+    energyKj: 1166
+    protein_g: 13.2
     fat_g: 8.7
     satFat_g: 1.1
-    carbs_g: 42.1
+    carbs_g: 41.5
     fiber_g: 8.7
     sugar_g: 15.7
     sodium_mg: 371
-    availableCarb_g: 32.9
+    availableCarb_g: 32.3
   glycemic:
     gi: 42
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: 0
@@ -194,8 +194,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.9
-    nr: 72.7
+    nrf: 64.2
+    nr: 73
     lim: 8.8
     penalties:
       satFat: 2
@@ -204,11 +204,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "French lentils"
-        pct: 27
+        pct: 26
       - name: "tahini"
-        pct: 23
+        pct: 24
       - name: "Medjool dates"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -228,7 +228,7 @@ nutrition:
     pantothenicAcid: 15
     potassium: 15
   processing:
-    minimallyProcessedPct: 94.2
+    minimallyProcessedPct: 94.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -237,21 +237,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.606
-    estimatedShare: 0.078
+    load: 8.785
+    estimatedShare: 0.075
     ratios:
       oligos: 3.321
-      fructose: 7.509
-      polyols: 1.097
+      fructose: 7.501
+      polyols: 1.284
       lactose: 0.004
     perServing:
       fructan_g: 0.503
       gos_g: 0.359
-      excessFructose_g: 1.126
+      excessFructose_g: 1.125
       lactose_g: 0.004
-      sorbitol_g: 0.219
+      sorbitol_g: 0.257
       mannitol_g: 0.19
-      total_g: 2.402
+      total_g: 2.438
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

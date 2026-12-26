@@ -33,7 +33,7 @@ ingredients:
     item: strawberries
     note: hulled and halved
     grams: 280
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 99 g sugar
@@ -100,7 +100,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 90 ml oat milk, unsweetened
@@ -125,16 +125,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1035
+    energyKcal: 249
+    energyKj: 1043
     protein_g: 3.4
     fat_g: 8.3
-    satFat_g: 1.3
+    satFat_g: 1.4
     carbs_g: 41.8
-    fiber_g: 2.9
-    sugar_g: 18.8
-    sodium_mg: 86
-    availableCarb_g: 38.9
+    fiber_g: 3
+    sugar_g: 19
+    sodium_mg: 85
+    availableCarb_g: 38.8
   glycemic:
     gi: 69
     gl: 27
@@ -153,14 +153,14 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 16.6
-    nr: 33.6
-    lim: 16.9
+    score: 5
+    band: moderate
+    nrf: 18.9
+    nr: 35.9
+    lim: 17
     penalties:
-      satFat: 2.7
-      freeSugar: 12.8
+      satFat: 2.9
+      freeSugar: 12.7
       sodium: 1.5
     coverage: 1
     energySources:
@@ -174,7 +174,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 44
-    vitC: 23
+    vitC: 29
     vitK: 21
     phosphorus: 14
     niacin: 12
@@ -182,30 +182,30 @@ nutrition:
     vitB6: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 97.9
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.05
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.708
     estimatedShare: 0
     ratios:
       oligos: 0.101
-      fructose: 1.05
+      fructose: 0.708
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.011
       gos_g: 0.015
-      excessFructose_g: 0.157
+      excessFructose_g: 0.106
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.184
+      total_g: 0.133
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

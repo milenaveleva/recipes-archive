@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 41
-    energyKj: 170
+    energyKcal: 44
+    energyKj: 186
     protein_g: 0.8
     fat_g: 0.3
     satFat_g: 0.1
@@ -95,33 +95,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 8
     band: high
-    nrf: 93.7
-    nr: 134.6
-    lim: 40.9
+    nrf: 76.6
+    nr: 114.1
+    lim: 37.5
     penalties:
       satFat: 0.8
-      freeSugar: 38.3
-      sodium: 1.7
-    coverage: 1
+      freeSugar: 35.2
+      sodium: 1.6
+    coverage: 0.17
     energySources:
       - name: "mango"
-        pct: 74
+        pct: 72
       - name: "lime"
-        pct: 12
+        pct: 16
       - name: "piece fresh turmeric root"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 30
-    vitK: 26
     folate: 10
   processing:
     minimallyProcessedPct: 100
@@ -133,31 +132,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.449
+    load: 9.427
     estimatedShare: 0
     ratios:
       oligos: 0.069
-      fructose: 9.449
+      fructose: 9.427
       polyols: 0.66
       lactose: 0
     perServing:
       fructan_g: 0.012
       gos_g: 0.001
-      excessFructose_g: 1.417
+      excessFructose_g: 1.414
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.132
-      total_g: 1.563
+      total_g: 1.56
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

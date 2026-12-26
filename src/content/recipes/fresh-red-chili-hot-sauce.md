@@ -29,7 +29,7 @@ ingredients:
     item: cherry tomatoes
     note: chopped
     grams: 50
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 3 cloves garlic
@@ -70,23 +70,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 18
-    energyKj: 77
-    protein_g: 0.4
+    energyKcal: 21
+    energyKj: 87
+    protein_g: 0.5
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 4.7
-    fiber_g: 0.5
-    sugar_g: 3.2
-    sodium_mg: 2
-    availableCarb_g: 4.1
+    carbs_g: 4.9
+    fiber_g: 0.4
+    sugar_g: 3.3
+    sodium_mg: 1
+    availableCarb_g: 4.3
   glycemic:
-    gi: 51
+    gi: 50
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: -3
@@ -94,28 +94,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: high
-    nrf: 134.3
-    nr: 157.4
-    lim: 23
+    nrf: 134.1
+    nr: 154.4
+    lim: 20.3
     penalties:
       satFat: 0.3
-      freeSugar: 22.4
-      sodium: 0.4
+      freeSugar: 19.7
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 39
+        pct: 37
       - name: "fresh red chilies"
-        pct: 18
-      - name: "red bell pepper"
-        pct: 12
+        pct: 17
+      - name: "lime juice"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -130,15 +130,15 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.363
+    load: 1.364
     estimatedShare: 0
     ratios:
-      oligos: 1.363
+      oligos: 1.364
       fructose: 1.306
       polyols: 0.037
       lactose: 0
     perServing:
-      fructan_g: 0.267
+      fructan_g: 0.268
       gos_g: 0.005
       excessFructose_g: 0.196
       lactose_g: 0

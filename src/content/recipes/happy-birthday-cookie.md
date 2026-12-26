@@ -104,8 +104,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 991
+    energyKcal: 244
+    energyKj: 1020
     protein_g: 2
     fat_g: 10.4
     satFat_g: 2.5
@@ -134,29 +134,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -11.3
-    nr: 14.3
-    lim: 25.5
+    nrf: -11
+    nr: 13.9
+    lim: 24.8
     penalties:
-      satFat: 5.3
-      freeSugar: 18.9
-      sodium: 1.3
+      satFat: 5.2
+      freeSugar: 18.4
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 23
       - name: "light brown sugar"
         pct: 23
-      - name: "brown rice flour"
-        pct: 22
+      - name: "mini semisweet chocolate chips"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 25
     vitE: 11
   processing:
-    minimallyProcessedPct: 78.7
-    ultraProcessedPct: 21.3
+    minimallyProcessedPct: 76.9
+    ultraProcessedPct: 23.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

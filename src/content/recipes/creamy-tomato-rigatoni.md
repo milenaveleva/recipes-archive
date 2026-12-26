@@ -57,7 +57,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -107,19 +107,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 601
-    energyKj: 2515
+    energyKcal: 596
+    energyKj: 2493
     protein_g: 25.9
-    fat_g: 23.6
+    fat_g: 23.4
     satFat_g: 5.9
-    carbs_g: 78.9
+    carbs_g: 76.3
     fiber_g: 11.9
-    sugar_g: 13.3
+    sugar_g: 13.1
     sodium_mg: 687
-    availableCarb_g: 67
+    availableCarb_g: 64.5
   glycemic:
-    gi: 46
-    gl: 30
+    gi: 45
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -139,8 +139,8 @@ nutrition:
     score: 6
     band: moderate
     nrf: 40.1
-    nr: 50
-    lim: 9.9
+    nr: 50.1
+    lim: 10
     penalties:
       satFat: 4.9
       freeSugar: 0
@@ -148,7 +148,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
-        pct: 47
+        pct: 46
       - name: "plant-based cooking cream"
         pct: 16
       - name: "Parmesan"
@@ -160,8 +160,8 @@ nutrition:
     selenium: 126
     copper: 91
     niacin: 71
-    vitE: 50
     vitK: 50
+    vitE: 48
     phosphorus: 42
     magnesium: 37
     zinc: 36
@@ -177,8 +177,8 @@ nutrition:
     vitA: 14
     vitB12: 13
   processing:
-    minimallyProcessedPct: 57.2
-    ultraProcessedPct: 15.8
+    minimallyProcessedPct: 56.4
+    ultraProcessedPct: 16.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -207,7 +207,6 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -215,6 +214,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

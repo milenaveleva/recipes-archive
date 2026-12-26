@@ -84,9 +84,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2124
-    protein_g: 26.8
+    energyKcal: 493
+    energyKj: 2063
+    protein_g: 26.4
     fat_g: 32.8
     satFat_g: 11.8
     carbs_g: 26
@@ -113,19 +113,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.2
-    nr: 49.8
-    lim: 19.6
+    nrf: 29.5
+    nr: 49.7
+    lim: 20.2
     penalties:
-      satFat: 11.6
+      satFat: 12
       freeSugar: 0.3
-      sodium: 7.6
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-wheat tortilla"
-        pct: 31
+        pct: 29
       - name: "eggs"
         pct: 28
       - name: "reduced-fat Edam cheese"
@@ -137,14 +137,14 @@ nutrition:
     vitK: 86
     riboflavin: 60
     choline: 49
-    niacin: 46
+    niacin: 45
     phosphorus: 45
     vitB12: 42
-    vitE: 41
     thiamin: 41
     folate: 37
     vitA: 35
     calcium: 35
+    vitE: 34
     zinc: 33
     copper: 30
     pantothenicAcid: 28
@@ -156,8 +156,8 @@ nutrition:
     potassium: 11
     vitD: 10
   processing:
-    minimallyProcessedPct: 48.2
-    ultraProcessedPct: 51.8
+    minimallyProcessedPct: 49.3
+    ultraProcessedPct: 50.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -168,10 +168,10 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.266
+    load: 1.264
     estimatedShare: 0.046
     ratios:
-      oligos: 1.266
+      oligos: 1.264
       fructose: 1.087
       polyols: 0
       lactose: 0
@@ -182,12 +182,12 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.502
+      total_g: 0.501
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

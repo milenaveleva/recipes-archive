@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 25 g carrot, very finely chopped
@@ -289,18 +289,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 540
-    energyKj: 2261
-    protein_g: 18.8
+    energyKcal: 555
+    energyKj: 2320
+    protein_g: 18.3
     fat_g: 33.6
     satFat_g: 9.9
-    carbs_g: 46.9
+    carbs_g: 48.3
     fiber_g: 7.2
-    sugar_g: 3
+    sugar_g: 2.9
     sodium_mg: 346
-    availableCarb_g: 40.5
+    availableCarb_g: 41.1
   glycemic:
-    gi: 41
+    gi: 40
     gl: 16
     giBand: low
     glBand: medium
@@ -313,25 +313,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 25.6
-    nr: 37.5
-    lim: 12
+    nrf: 24.7
+    nr: 36.3
+    lim: 11.7
     penalties:
-      satFat: 9.1
+      satFat: 8.9
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "tortilla chips"
-        pct: 50
+        pct: 51
       - name: "cheddar"
-        pct: 32
+        pct: 31
       - name: "tempeh"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -354,8 +354,8 @@ nutrition:
     vitB12: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 15
-    ultraProcessedPct: 32.9
+    minimallyProcessedPct: 15.3
+    ultraProcessedPct: 31.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -366,21 +366,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.003
-    estimatedShare: 0.066
+    load: 1.019
+    estimatedShare: 0.086
     ratios:
-      oligos: 0.497
-      fructose: 0.976
-      polyols: 0.49
+      oligos: 0.498
+      fructose: 0.975
+      polyols: 0.621
       lactose: 0.078
     perServing:
       fructan_g: 0.065
       gos_g: 0.059
       excessFructose_g: 0.146
       lactose_g: 0.078
-      sorbitol_g: 0.005
-      mannitol_g: 0.098
-      total_g: 0.452
+      sorbitol_g: 0.009
+      mannitol_g: 0.124
+      total_g: 0.481
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

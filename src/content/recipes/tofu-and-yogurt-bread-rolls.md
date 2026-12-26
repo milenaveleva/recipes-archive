@@ -73,9 +73,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 693
-    protein_g: 11.5
+    energyKcal: 165
+    energyKj: 689
+    protein_g: 11.4
     fat_g: 5.4
     satFat_g: 1.1
     carbs_g: 19.1
@@ -103,8 +103,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.9
-    nr: 56.8
+    nrf: 50.1
+    nr: 57.1
     lim: 6.9
     penalties:
       satFat: 3.5
@@ -113,9 +113,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pastry flour"
-        pct: 50
+        pct: 48
       - name: "extra-firm tofu"
-        pct: 31
+        pct: 33
       - name: "Greek yogurt"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -132,7 +132,7 @@ nutrition:
     zinc: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 66.2
+    minimallyProcessedPct: 63.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -147,15 +147,15 @@ nutrition:
       oligos: 1.345
       fructose: 0
       polyols: 0
-      lactose: 0.554
+      lactose: 0.85
     perServing:
       fructan_g: 0.26
       gos_g: 0.143
       excessFructose_g: 0
-      lactose_g: 0.554
+      lactose_g: 0.85
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.958
+      total_g: 1.253
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

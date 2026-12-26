@@ -27,11 +27,11 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 5 g sage, fresh
@@ -88,10 +88,10 @@ ingredients:
     cooking: raw
   - raw: 2.5 tbsp extra virgin olive oil
     quantity: 2.5
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 33.8
-    milliliters: 36.967
+    grams: 45.6
+    milliliters: 50
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -105,52 +105,52 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 602
-    energyKj: 2517
+    energyKcal: 681
+    energyKj: 2850
     protein_g: 23.3
-    fat_g: 32.8
-    satFat_g: 4.8
-    carbs_g: 60
+    fat_g: 41.1
+    satFat_g: 6.1
+    carbs_g: 57.9
     fiber_g: 6.5
-    sugar_g: 8.8
+    sugar_g: 8.6
     sodium_mg: 322
-    availableCarb_g: 53.5
+    availableCarb_g: 51.4
   glycemic:
     gi: 65
-    gl: 34
+    gl: 33
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 6
     band: moderate
-    nrf: 41.7
-    nr: 48
-    lim: 6.4
+    nrf: 36
+    nr: 42.6
+    lim: 6.6
     penalties:
-      satFat: 4
+      satFat: 4.5
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 37
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 30
       - name: "extra-firm tofu"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -159,7 +159,7 @@ nutrition:
     vitA: 56
     manganese: 54
     calcium: 44
-    vitE: 41
+    vitE: 43
     niacin: 37
     selenium: 26
     riboflavin: 22
@@ -167,16 +167,16 @@ nutrition:
     phosphorus: 22
     folate: 21
     iron: 21
+    vitK: 19
     potassium: 19
     zinc: 19
     vitC: 16
-    vitK: 15
     pantothenicAcid: 15
     vitB6: 12
   processing:
-    minimallyProcessedPct: 43.5
+    minimallyProcessedPct: 50.3
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
@@ -187,23 +187,23 @@ nutrition:
     estimatedShare: 0.832
     ratios:
       oligos: 5.799
-      fructose: 0.038
+      fructose: 1.704
       polyols: 4.974
       lactose: 0
     perServing:
       fructan_g: 0.974
       gos_g: 0.308
-      excessFructose_g: 0.006
+      excessFructose_g: 0.256
       lactose_g: 0
-      sorbitol_g: 0.003
+      sorbitol_g: 0
       mannitol_g: 0.995
-      total_g: 2.285
+      total_g: 2.533
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

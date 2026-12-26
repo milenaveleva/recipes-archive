@@ -101,7 +101,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -115,11 +115,11 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 776
-    energyKj: 3246
-    protein_g: 34.6
+    energyKcal: 736
+    energyKj: 3079
+    protein_g: 27.2
     fat_g: 53.4
-    satFat_g: 7.7
+    satFat_g: 7.9
     carbs_g: 37.9
     fiber_g: 2.7
     sugar_g: 1.5
@@ -134,41 +134,41 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 5
     band: moderate
-    nrf: 28
-    nr: 39.3
-    lim: 11.3
+    nrf: 27.6
+    nr: 39.6
+    lim: 12.1
     penalties:
-      satFat: 5
+      satFat: 5.4
       freeSugar: 0.1
-      sodium: 6.2
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 45
       - name: "blue or black mussels"
-        pct: 28
+        pct: 24
       - name: "whole-wheat sourdough baguettes"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 1125
     manganese: 337
     selenium: 213
-    vitE: 76
-    niacin: 72
+    vitE: 77
+    niacin: 64
     vitK: 61
     thiamin: 56
     iron: 53
@@ -176,16 +176,16 @@ nutrition:
     zinc: 43
     folate: 38
     phosphorus: 37
-    copper: 35
+    copper: 36
     choline: 31
     vitC: 28
     magnesium: 28
-    pantothenicAcid: 19
+    pantothenicAcid: 20
     potassium: 19
     vitB6: 16
     vitA: 14
   processing:
-    minimallyProcessedPct: 84.1
+    minimallyProcessedPct: 83.8
     ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true

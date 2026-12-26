@@ -113,9 +113,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1239
-    protein_g: 8.8
+    energyKcal: 294
+    energyKj: 1231
+    protein_g: 8.5
     fat_g: 13.7
     satFat_g: 3.5
     carbs_g: 36.1
@@ -143,28 +143,28 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.7
-    nr: 38.1
-    lim: 23.4
+    nrf: 12.7
+    nr: 36.2
+    lim: 23.5
     penalties:
-      satFat: 5.9
+      satFat: 6
       freeSugar: 2.5
-      sodium: 15
+      sodium: 15.1
     coverage: 1
     energySources:
       - name: "slices whole-wheat baguette"
         pct: 24
-      - name: "onions"
-        pct: 20
       - name: "sunflower oil"
+        pct: 21
+      - name: "onions"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 24
     thiamin: 24
     niacin: 20
     selenium: 19
+    vitE: 18
     copper: 17
     vitB6: 15
     folate: 15
@@ -174,8 +174,8 @@ nutrition:
     manganese: 13
     magnesium: 10
   processing:
-    minimallyProcessedPct: 54.7
-    ultraProcessedPct: 4.9
+    minimallyProcessedPct: 55.3
+    ultraProcessedPct: 5.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 250
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 1 packet clear cake glaze powder (about 12 g)
@@ -52,23 +52,23 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1685
+    energyKcal: 395
+    energyKj: 1652
     protein_g: 11.2
     fat_g: 31.9
     satFat_g: 9.8
-    carbs_g: 16.2
-    fiber_g: 0.6
-    sugar_g: 13.2
+    carbs_g: 16.1
+    fiber_g: 0.7
+    sugar_g: 13.4
     sodium_mg: 24
-    availableCarb_g: 15.5
+    availableCarb_g: 15.4
   glycemic:
     gi: 49
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: D
     points: 16
@@ -76,35 +76,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 4.2
-    nr: 22.4
-    lim: 18.3
+    nrf: 5.8
+    nr: 24.5
+    lim: 18.6
     penalties:
-      satFat: 12.2
-      freeSugar: 5.8
+      satFat: 12.5
+      freeSugar: 5.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "chocolate-coated quark bars"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 48
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 32
-    vitC: 20
+    vitC: 26
     niacin: 12
     vitK: 11
   processing:
-    minimallyProcessedPct: 50.5
-    ultraProcessedPct: 49.5
+    minimallyProcessedPct: 51.3
+    ultraProcessedPct: 48.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -118,17 +118,17 @@ nutrition:
     estimatedShare: 1
     ratios:
       oligos: 0
-      fructose: 0.938
+      fructose: 0.208
       polyols: 0
       lactose: 0.988
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.141
+      excessFructose_g: 0.031
       lactose_g: 0.988
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.128
+      total_g: 1.019
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -68,13 +68,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 782
+    energyKcal: 185
+    energyKj: 774
     protein_g: 5.5
     fat_g: 11.8
     satFat_g: 2.2
-    carbs_g: 17.3
-    fiber_g: 7.8
+    carbs_g: 18.7
+    fiber_g: 9.1
     sugar_g: 5.2
     sodium_mg: 7
     availableCarb_g: 9.6
@@ -87,31 +87,31 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: A
-    points: -6
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 7
     band: moderate
-    nrf: 67.9
-    nr: 74.6
-    lim: 6.7
+    nrf: 71.2
+    nr: 78
+    lim: 6.8
     penalties:
-      satFat: 5.9
+      satFat: 6
       freeSugar: 0.6
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 64
+        pct: 66
       - name: "green peas"
-        pct: 31
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

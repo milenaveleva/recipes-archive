@@ -144,16 +144,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2256
-    protein_g: 30.9
-    fat_g: 13.4
+    energyKcal: 511
+    energyKj: 2138
+    protein_g: 25.3
+    fat_g: 13.3
     satFat_g: 2.1
     carbs_g: 75.4
     fiber_g: 5.6
-    sugar_g: 7.8
+    sugar_g: 7.6
     sodium_mg: 865
-    availableCarb_g: 69.5
+    availableCarb_g: 69.4
   glycemic:
     gi: 64
     gl: 43
@@ -162,47 +162,47 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
     score: 6
     band: moderate
-    nrf: 44.6
-    nr: 53.8
-    lim: 9.2
+    nrf: 44.1
+    nr: 53.9
+    lim: 9.7
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.3
-      sodium: 7
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 54
-      - name: "cod fillet"
-        pct: 18
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
+      - name: "cod fillet"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 146
     vitC: 69
     vitK: 64
-    niacin: 63
+    niacin: 57
     copper: 43
     vitB6: 41
     magnesium: 41
-    vitE: 37
+    vitE: 33
     thiamin: 33
-    pantothenicAcid: 28
+    pantothenicAcid: 33
     potassium: 21
     phosphorus: 20
     iron: 19
@@ -211,8 +211,8 @@ nutrition:
     riboflavin: 14
     folate: 11
   processing:
-    minimallyProcessedPct: 94.9
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 94.2
+    ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -241,7 +241,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -249,6 +248,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

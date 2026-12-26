@@ -92,8 +92,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 740
+    energyKcal: 185
+    energyKj: 774
     protein_g: 6.2
     fat_g: 12.5
     satFat_g: 2.2
@@ -123,13 +123,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.7
-    nr: 35.2
-    lim: 8.5
+    nrf: 25.5
+    nr: 33.7
+    lim: 8.1
     penalties:
-      satFat: 6.2
+      satFat: 6
       freeSugar: 0.1
-      sodium: 2.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "cashews"
@@ -148,7 +148,7 @@ nutrition:
     niacin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 96
+    minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -162,7 +162,7 @@ nutrition:
     ratios:
       oligos: 9.808
       fructose: 0.18
-      polyols: 0.002
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.45
@@ -171,13 +171,12 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.308
+      total_g: 2.307
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

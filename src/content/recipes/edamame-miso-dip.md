@@ -80,26 +80,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 711
-    protein_g: 7.4
-    fat_g: 13.3
+    energyKcal: 166
+    energyKj: 694
+    protein_g: 6.8
+    fat_g: 13.1
     satFat_g: 1.7
-    carbs_g: 7.1
-    fiber_g: 3.2
-    sugar_g: 2.2
+    carbs_g: 6.8
+    fiber_g: 3.1
+    sugar_g: 2
     sodium_mg: 339
-    availableCarb_g: 3.9
+    availableCarb_g: 3.7
   glycemic:
-    gi: 59
+    gi: 61
     gl: 2
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 43
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -110,19 +110,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.6
-    nr: 49.4
-    lim: 13.9
+    nrf: 35.4
+    nr: 49.5
+    lim: 14.1
     penalties:
       satFat: 5.1
       freeSugar: 0.1
-      sodium: 8.7
+      sodium: 8.9
     coverage: 1
     energySources:
-      - name: "shelled edamame"
-        pct: 35
       - name: "avocado oil"
-        pct: 35
+        pct: 37
+      - name: "shelled edamame"
+        pct: 33
       - name: "sesame oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,9 +134,9 @@ nutrition:
     copper: 20
     vitK: 19
     riboflavin: 11
-    niacin: 11
+    niacin: 10
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 89.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -165,9 +165,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

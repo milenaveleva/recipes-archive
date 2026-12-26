@@ -87,8 +87,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1157
+    energyKcal: 283
+    energyKj: 1184
     protein_g: 8.6
     fat_g: 1
     satFat_g: 0.2
@@ -117,21 +117,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 176.7
-    nr: 194.7
-    lim: 18
+    nrf: 172.6
+    nr: 190.2
+    lim: 17.6
     penalties:
       satFat: 0.3
-      freeSugar: 17.4
-      sodium: 0.4
+      freeSugar: 16.9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "butternut squash"
-        pct: 34
+        pct: 35
       - name: "Brussels sprouts"
         pct: 22
-      - name: "cranberry-orange sauce"
-        pct: 21
+      - name: "raw honey"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -154,7 +154,7 @@ nutrition:
     calcium: 13
     zinc: 10
   processing:
-    minimallyProcessedPct: 79
+    minimallyProcessedPct: 81
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -166,18 +166,18 @@ nutrition:
     load: 13.519
     estimatedShare: 0.929
     ratios:
-      oligos: 2.758
-      fructose: 7.76
+      oligos: 2.759
+      fructose: 7.678
       polyols: 13.519
       lactose: 0
     perServing:
       fructan_g: 0.474
       gos_g: 0.077
-      excessFructose_g: 1.164
+      excessFructose_g: 1.152
       lactose_g: 0
       sorbitol_g: 0.207
       mannitol_g: 2.704
-      total_g: 4.626
+      total_g: 4.614
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

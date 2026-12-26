@@ -34,7 +34,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp garlic powder
@@ -188,23 +188,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 691
-    energyKj: 2890
-    protein_g: 41.1
-    fat_g: 39.1
+    energyKcal: 722
+    energyKj: 3020
+    protein_g: 40.5
+    fat_g: 38.7
     satFat_g: 5.9
-    carbs_g: 55.8
-    fiber_g: 16.7
-    sugar_g: 15.6
+    carbs_g: 61.1
+    fiber_g: 16.5
+    sugar_g: 14.7
     sodium_mg: 551
-    availableCarb_g: 39.1
+    availableCarb_g: 44.6
   glycemic:
-    gi: 43
-    gl: 16
+    gi: 39
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -1
@@ -212,27 +212,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.008
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 49.2
-    nr: 58.7
-    lim: 9.5
+    nrf: 46.9
+    nr: 56
+    lim: 9.1
     penalties:
-      satFat: 4.3
-      freeSugar: 1.7
-      sodium: 3.5
+      satFat: 4.1
+      freeSugar: 1.6
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 29
+        pct: 32
       - name: "smooth peanut butter"
         pct: 19
-      - name: "quinoa"
+      - name: "peanuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -245,7 +245,7 @@ nutrition:
     riboflavin: 57
     folate: 57
     phosphorus: 53
-    vitE: 46
+    vitE: 47
     vitB6: 44
     vitA: 38
     iron: 37
@@ -266,28 +266,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.08
+    load: 7.085
     estimatedShare: 0.217
     ratios:
-      oligos: 7.08
-      fructose: 3.148
-      polyols: 0.492
+      oligos: 7.085
+      fructose: 3.141
+      polyols: 1.999
       lactose: 0
     perServing:
-      fructan_g: 1.32
+      fructan_g: 1.321
       gos_g: 0.313
-      excessFructose_g: 0.472
+      excessFructose_g: 0.471
       lactose_g: 0
-      sorbitol_g: 0.034
-      mannitol_g: 0.098
-      total_g: 2.238
+      sorbitol_g: 0.072
+      mannitol_g: 0.4
+      total_g: 2.578
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

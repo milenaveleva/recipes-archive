@@ -18,7 +18,7 @@ ingredients:
     unit: g
     item: fresh or frozen strawberries
     grams: 300
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 5½ tbsp extra virgin olive oil
@@ -99,13 +99,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 281
-    energyKj: 1175
+    energyKj: 1177
     protein_g: 6.9
     fat_g: 10.3
     satFat_g: 1.6
     carbs_g: 42.6
-    fiber_g: 4.3
-    sugar_g: 11.2
+    fiber_g: 4.4
+    sugar_g: 11.4
     sodium_mg: 102
     availableCarb_g: 38.2
   glycemic:
@@ -128,12 +128,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.9
-    nr: 35.2
-    lim: 10.3
+    nrf: 26.6
+    nr: 36.8
+    lim: 10.2
     penalties:
       satFat: 2.8
-      freeSugar: 5.9
+      freeSugar: 5.8
       sodium: 1.6
     coverage: 1
     energySources:
@@ -141,19 +141,19 @@ nutrition:
         pct: 50
       - name: "extra virgin olive oil"
         pct: 24
-      - name: "eggs"
-        pct: 5
+      - name: "runny honey"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 17
+    vitC: 21
     vitE: 15
     magnesium: 13
     iron: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 93.6
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 93.7
+    ultraProcessedPct: 1.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -163,21 +163,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.361
+    load: 3.661
     estimatedShare: 0
     ratios:
       oligos: 1.962
-      fructose: 4.361
+      fructose: 3.661
       polyols: 0
       lactose: 0.018
     perServing:
       fructan_g: 0.391
       gos_g: 0.198
-      excessFructose_g: 0.654
+      excessFructose_g: 0.549
       lactose_g: 0.018
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.261
+      total_g: 1.156
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

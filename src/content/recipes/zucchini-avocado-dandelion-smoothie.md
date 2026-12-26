@@ -64,16 +64,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1341
+    energyKcal: 336
+    energyKj: 1404
     protein_g: 13.3
     fat_g: 25.8
     satFat_g: 3.2
-    carbs_g: 15
-    fiber_g: 5.9
+    carbs_g: 15.9
+    fiber_g: 6.8
     sugar_g: 4.7
     sodium_mg: 276
-    availableCarb_g: 9
+    availableCarb_g: 9.1
   glycemic:
     gi: 13
     gl: 1
@@ -94,21 +94,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.4
-    nr: 77.3
-    lim: 8.9
+    nrf: 66.3
+    nr: 74.8
+    lim: 8.5
     penalties:
-      satFat: 5
+      satFat: 4.7
       freeSugar: 0.2
-      sodium: 3.7
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "hemp seeds"
-        pct: 52
+        pct: 53
       - name: "avocado"
-        pct: 25
+        pct: 24
       - name: "walnut milk"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -131,7 +131,7 @@ nutrition:
     pantothenicAcid: 17
     calcium: 10
   processing:
-    minimallyProcessedPct: 84.5
+    minimallyProcessedPct: 85.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -140,10 +140,10 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.332
-    estimatedShare: 0.442
+    load: 2.331
+    estimatedShare: 0.443
     ratios:
-      oligos: 2.332
+      oligos: 2.331
       fructose: 1.047
       polyols: 0
       lactose: 0.021
@@ -160,7 +160,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

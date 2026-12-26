@@ -81,7 +81,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp hemp hearts
@@ -144,18 +144,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1545
+    energyKcal: 362
+    energyKj: 1513
     protein_g: 15
     fat_g: 15.3
-    satFat_g: 2.1
-    carbs_g: 46
+    satFat_g: 2.2
+    carbs_g: 45.6
     fiber_g: 8.9
-    sugar_g: 7.4
+    sugar_g: 7.3
     sodium_mg: 627
-    availableCarb_g: 37.1
+    availableCarb_g: 36.7
   glycemic:
-    gi: 61
+    gi: 62
     gl: 21
     giBand: medium
     glBand: high
@@ -175,21 +175,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 48.7
-    lim: 11.8
+    nrf: 37.7
+    nr: 49.8
+    lim: 12.1
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 1.5
-      sodium: 7.4
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
-        pct: 44
+        pct: 42
       - name: "hummus"
         pct: 17
       - name: "chickpeas"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -212,8 +212,8 @@ nutrition:
     calcium: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 30.2
-    ultraProcessedPct: 44.2
+    minimallyProcessedPct: 30.3
+    ultraProcessedPct: 43
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -245,9 +245,9 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

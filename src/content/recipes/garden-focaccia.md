@@ -114,16 +114,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1415
+    energyKcal: 326
+    energyKj: 1366
     protein_g: 11.2
     fat_g: 10.3
     satFat_g: 1.5
-    carbs_g: 51.4
+    carbs_g: 51.3
     fiber_g: 8.2
     sugar_g: 3.9
     sodium_mg: 60
-    availableCarb_g: 43.2
+    availableCarb_g: 43.1
   glycemic:
     gi: 71
     gl: 30
@@ -144,19 +144,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.6
-    nr: 40
-    lim: 3.4
+    nrf: 37.9
+    nr: 41.4
+    lim: 3.5
     penalties:
-      satFat: 2.2
+      satFat: 2.3
       freeSugar: 0.4
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 70
+        pct: 68
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "sun-dried tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,7 +173,7 @@ nutrition:
     phosphorus: 21
     zinc: 21
     vitE: 16
-    folate: 15
+    folate: 16
     vitB6: 12
     riboflavin: 11
     potassium: 11
@@ -193,7 +193,7 @@ nutrition:
     ratios:
       oligos: 4.457
       fructose: 3.573
-      polyols: 0.002
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.953
@@ -202,16 +202,16 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.73
+      total_g: 1.729
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

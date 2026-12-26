@@ -83,8 +83,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 992
+    energyKcal: 243
+    energyKj: 1015
     protein_g: 4.1
     fat_g: 1.2
     satFat_g: 0.5
@@ -113,21 +113,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.3
-    nr: 57.1
-    lim: 21.7
+    nrf: 34.5
+    nr: 55.8
+    lim: 21.2
     penalties:
       satFat: 1
-      freeSugar: 17.2
-      sodium: 3.6
+      freeSugar: 16.8
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "frozen bananas"
-        pct: 44
+        pct: 45
       - name: "peaches"
         pct: 26
-      - name: "coconut water"
-        pct: 15
+      - name: "raw honey"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -151,21 +151,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.674
+    load: 8.758
     estimatedShare: 0
     ratios:
       oligos: 5.083
       fructose: 6.349
-      polyols: 2.325
+      polyols: 2.409
       lactose: 0
     perServing:
       fructan_g: 1.028
       gos_g: 0.012
       excessFructose_g: 0.952
       lactose_g: 0
-      sorbitol_g: 0.465
+      sorbitol_g: 0.482
       mannitol_g: 0.192
-      total_g: 2.649
+      total_g: 2.666
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -173,8 +173,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

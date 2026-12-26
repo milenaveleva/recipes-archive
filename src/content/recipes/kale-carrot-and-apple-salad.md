@@ -94,8 +94,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 76
-    energyKj: 317
+    energyKcal: 74
+    energyKj: 310
     protein_g: 0.9
     fat_g: 5.4
     satFat_g: 0.8
@@ -110,7 +110,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: A
     points: -2
@@ -118,24 +118,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 8
     band: high
-    nrf: 84.8
-    nr: 95.6
-    lim: 10.8
+    nrf: 86.9
+    nr: 97.9
+    lim: 11
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 2
-      sodium: 3.8
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 59
+        pct: 61
       - name: "carrots"
         pct: 12
       - name: "apple (Pink Lady)"
@@ -149,7 +149,7 @@ nutrition:
     manganese: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 96.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -158,30 +158,28 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.147
-    estimatedShare: 0
+    load: 5.268
+    estimatedShare: 0.03
     ratios:
-      oligos: 0.285
+      oligos: 0.288
       fructose: 4.7
-      polyols: 0.447
+      polyols: 1.167
       lactose: 0
     perServing:
       fructan_g: 0.053
       gos_g: 0.005
       excessFructose_g: 0.705
       lactose_g: 0
-      sorbitol_g: 0.089
-      mannitol_g: 0.045
-      total_g: 0.897
+      sorbitol_g: 0.114
+      mannitol_g: 0.233
+      total_g: 1.11
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

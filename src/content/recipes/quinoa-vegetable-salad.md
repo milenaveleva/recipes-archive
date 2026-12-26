@@ -109,7 +109,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp ground cumin
@@ -130,16 +130,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1448
+    energyKcal: 348
+    energyKj: 1455
     protein_g: 13.5
     fat_g: 5.4
     satFat_g: 0.7
-    carbs_g: 66.2
-    fiber_g: 8.3
-    sugar_g: 10.5
+    carbs_g: 65.5
+    fiber_g: 8.4
+    sugar_g: 10.4
     sodium_mg: 8
-    availableCarb_g: 57.6
+    availableCarb_g: 56.9
   glycemic:
     gi: 50
     gl: 28
@@ -161,8 +161,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 103.8
-    nr: 105.1
+    nrf: 103.4
+    nr: 104.6
     lim: 1.2
     penalties:
       satFat: 1
@@ -171,7 +171,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 82
+        pct: 81
       - name: "tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,8 +191,8 @@ nutrition:
     vitE: 25
     iron: 23
     potassium: 22
+    pantothenicAcid: 21
     vitK: 18
-    pantothenicAcid: 18
     vitA: 16
     selenium: 14
     choline: 13
@@ -206,21 +206,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.189
+    load: 3.188
     estimatedShare: 0.15
     ratios:
-      oligos: 3.189
-      fructose: 2.792
-      polyols: 0.75
+      oligos: 3.188
+      fructose: 2.789
+      polyols: 0.402
       lactose: 0
     perServing:
       fructan_g: 0.515
       gos_g: 0.234
-      excessFructose_g: 0.419
+      excessFructose_g: 0.418
       lactose_g: 0
       sorbitol_g: 0.061
-      mannitol_g: 0.15
-      total_g: 1.379
+      mannitol_g: 0.08
+      total_g: 1.309
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

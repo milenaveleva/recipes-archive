@@ -111,16 +111,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 785
+    energyKcal: 196
+    energyKj: 820
     protein_g: 3.3
     fat_g: 0.4
     satFat_g: 0
-    carbs_g: 46
-    fiber_g: 1.9
-    sugar_g: 41.5
+    carbs_g: 45.5
+    fiber_g: 1.7
+    sugar_g: 41.3
     sodium_mg: 44
-    availableCarb_g: 44.1
+    availableCarb_g: 43.8
   glycemic:
     gi: 61
     gl: 27
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -26.1
-    nr: 15.4
-    lim: 41.6
+    nrf: -25.4
+    nr: 14.4
+    lim: 39.8
     penalties:
       satFat: 0.1
-      freeSugar: 40.5
+      freeSugar: 38.8
       sodium: 1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 75
+        pct: 78
       - name: "seeds of pomegranate"
         pct: 8
       - name: "egg whites"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

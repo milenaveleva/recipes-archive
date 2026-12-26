@@ -62,7 +62,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 27
-    energyKj: 114
+    energyKj: 115
     protein_g: 0.9
     fat_g: 0.2
     satFat_g: 0.2
@@ -91,19 +91,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 97
-    nr: 141.7
-    lim: 44.7
+    nrf: 96.1
+    nr: 140.4
+    lim: 44.3
     penalties:
-      satFat: 3.4
-      freeSugar: 23.5
-      sodium: 17.8
+      satFat: 3.3
+      freeSugar: 23.3
+      sodium: 17.6
     coverage: 1
     energySources:
       - name: "coconut water"
-        pct: 72
+        pct: 61
       - name: "lime juice"
-        pct: 28
+        pct: 39
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -139,6 +139,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

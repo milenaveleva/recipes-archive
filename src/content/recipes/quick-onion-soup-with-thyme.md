@@ -127,8 +127,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 221
-    energyKj: 925
+    energyKcal: 217
+    energyKj: 909
     protein_g: 6.4
     fat_g: 8.4
     satFat_g: 1.3
@@ -151,45 +151,46 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
     score: 5
     band: moderate
-    nrf: 18.2
-    nr: 42.3
-    lim: 24.2
+    nrf: 17.9
+    nr: 42.4
+    lim: 24.6
     penalties:
-      satFat: 3
-      freeSugar: 4.2
-      sodium: 16.9
+      satFat: 3.1
+      freeSugar: 4.3
+      sodium: 17.2
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
-        pct: 40
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "onions"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 43
+    manganese: 44
     vitK: 23
     thiamin: 20
     niacin: 19
     selenium: 18
     copper: 18
-    vitE: 17
+    vitE: 14
     vitB6: 14
     riboflavin: 11
     iron: 11
+    pantothenicAcid: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 54.2
-    ultraProcessedPct: 5.1
+    minimallyProcessedPct: 54.9
+    ultraProcessedPct: 5.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -220,10 +221,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

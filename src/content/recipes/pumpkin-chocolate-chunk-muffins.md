@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 149 g sugar
@@ -95,11 +95,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1136
+    energyKcal: 280
+    energyKj: 1172
     protein_g: 3
-    fat_g: 11.9
-    satFat_g: 2.9
+    fat_g: 11.8
+    satFat_g: 3
     carbs_g: 41
     fiber_g: 1.7
     sugar_g: 23.7
@@ -113,8 +113,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
@@ -125,30 +125,31 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 1.4
-    nr: 21.9
-    lim: 20.5
+    nrf: 1.5
+    nr: 21.5
+    lim: 20.1
     penalties:
-      satFat: 5.3
-      freeSugar: 13.2
+      satFat: 5.4
+      freeSugar: 12.8
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 25
+        pct: 24
       - name: "olive oil"
         pct: 23
       - name: "semisweet chocolate chunks"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 34
     vitA: 18
+    vitE: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 70.1
-    ultraProcessedPct: 20.4
+    minimallyProcessedPct: 68.8
+    ultraProcessedPct: 22
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -177,9 +178,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

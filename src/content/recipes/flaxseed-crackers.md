@@ -81,8 +81,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 176
-    energyKj: 736
+    energyKcal: 174
+    energyKj: 730
     protein_g: 6.6
     fat_g: 12.9
     satFat_g: 1.4
@@ -105,26 +105,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
-    nr: 51.5
+    nrf: 45.8
+    nr: 51.9
     lim: 6.1
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 0.1
       sodium: 2
     coverage: 1
     energySources:
       - name: "flaxseed meal"
-        pct: 65
+        pct: 64
       - name: "sesame seeds"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -138,8 +138,8 @@ nutrition:
     phosphorus: 13
     iron: 12
   processing:
-    minimallyProcessedPct: 99.4
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 99.3
+    ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -154,14 +154,14 @@ nutrition:
     ratios:
       oligos: 5.928
       fructose: 0.078
-      polyols: 0.004
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.108
       gos_g: 0.21
       excessFructose_g: 0.012
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
       total_g: 1.33
     method: FODMAP v2 (Varney 2017 cut-offs)

@@ -54,7 +54,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 pinch black pepper
@@ -98,12 +98,12 @@ nutrition:
     energyKcal: 412
     energyKj: 1725
     protein_g: 14.6
-    fat_g: 34.7
-    satFat_g: 13.1
-    carbs_g: 14.1
-    fiber_g: 7.9
+    fat_g: 34.6
+    satFat_g: 13.3
+    carbs_g: 15
+    fiber_g: 8.8
     sugar_g: 6.4
-    sodium_mg: 1498
+    sodium_mg: 1497
     availableCarb_g: 6
   glycemic:
     gi: 31
@@ -114,7 +114,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -125,11 +125,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.3
-    nr: 40
-    lim: 31.7
+    nrf: 8.5
+    nr: 40.4
+    lim: 31.9
     penalties:
-      satFat: 15.9
+      satFat: 16.1
       freeSugar: 0
       sodium: 15.8
     coverage: 1
@@ -137,13 +137,13 @@ nutrition:
       - name: "feta cheese"
         pct: 44
       - name: "avocado"
-        pct: 19
+        pct: 20
       - name: "olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 67
+    vitK: 66
     riboflavin: 54
     vitB12: 48
     pantothenicAcid: 36
@@ -153,8 +153,8 @@ nutrition:
     calcium: 25
     phosphorus: 24
     zinc: 24
-    vitE: 23
     folate: 23
+    vitE: 22
     manganese: 21
     selenium: 20
     thiamin: 16
@@ -163,36 +163,36 @@ nutrition:
     vitA: 12
     magnesium: 12
   processing:
-    minimallyProcessedPct: 49.1
+    minimallyProcessedPct: 49
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.917
-    estimatedShare: 0
+    load: 0.035
+    estimatedShare: 0.429
     ratios:
       oligos: 0.032
       fructose: 0
-      polyols: 0.917
-      lactose: 0.022
+      polyols: 0
+      lactose: 0.035
     perServing:
       fructan_g: 0.006
       gos_g: 0
       excessFructose_g: 0
-      lactose_g: 0.022
-      sorbitol_g: 0.183
+      lactose_g: 0.035
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.212
+      total_g: 0.041
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

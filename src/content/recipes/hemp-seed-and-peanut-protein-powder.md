@@ -60,8 +60,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 606
+    energyKcal: 152
+    energyKj: 636
     protein_g: 7.7
     fat_g: 11.9
     satFat_g: 1.5
@@ -84,25 +84,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 54.5
-    nr: 59.6
-    lim: 5.1
+    nrf: 51.9
+    nr: 56.8
+    lim: 4.9
     penalties:
-      satFat: 5
+      satFat: 4.8
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "hemp hearts"
-        pct: 38
+        pct: 39
       - name: "pumpkin seeds"
-        pct: 23
+        pct: 24
       - name: "unsalted peanuts"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,7 +152,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

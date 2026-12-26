@@ -109,9 +109,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 681
-    energyKj: 2851
-    protein_g: 42.2
+    energyKcal: 680
+    energyKj: 2846
+    protein_g: 40.1
     fat_g: 55
     satFat_g: 8.4
     carbs_g: 7.5
@@ -133,15 +133,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 5
     band: moderate
-    nrf: 28.5
-    nr: 39.7
+    nrf: 25.7
+    nr: 36.9
     lim: 11.2
     penalties:
       satFat: 6.2
@@ -150,16 +150,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 54
+        pct: 55
       - name: "whole gilthead sea bream"
-        pct: 42
+        pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 198
-    niacin: 138
+    niacin: 136
     vitK: 96
-    vitE: 74
+    vitE: 59
     vitB6: 51
     vitC: 43
     phosphorus: 41
@@ -173,7 +173,7 @@ nutrition:
     iron: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 99.6
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -204,7 +204,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

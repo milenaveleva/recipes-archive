@@ -191,19 +191,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 693
-    energyKj: 2899
-    protein_g: 27.5
+    energyKcal: 681
+    energyKj: 2848
+    protein_g: 27
     fat_g: 26.9
     satFat_g: 8.4
-    carbs_g: 93.7
+    carbs_g: 91
     fiber_g: 16.6
-    sugar_g: 18.2
+    sugar_g: 18.1
     sodium_mg: 719
-    availableCarb_g: 77
+    availableCarb_g: 74.2
   glycemic:
     gi: 50
-    gl: 38
+    gl: 36
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -222,17 +222,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.7
-    nr: 45.3
-    lim: 10.6
+    nrf: 35.2
+    nr: 45.9
+    lim: 10.8
     penalties:
-      satFat: 6
+      satFat: 6.2
       freeSugar: 0
-      sodium: 4.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "whole-wheat lasagne sheets"
-        pct: 41
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 18
       - name: "grated parmesan"
@@ -249,7 +249,7 @@ nutrition:
     vitK: 42
     magnesium: 41
     zinc: 41
-    thiamin: 37
+    thiamin: 36
     vitB6: 36
     riboflavin: 34
     pantothenicAcid: 33
@@ -261,7 +261,7 @@ nutrition:
     vitA: 14
     vitB12: 13
   processing:
-    minimallyProcessedPct: 70.5
+    minimallyProcessedPct: 69.9
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -277,16 +277,16 @@ nutrition:
     ratios:
       oligos: 7.225
       fructose: 3.109
-      polyols: 0.917
-      lactose: 0.099
+      polyols: 0
+      lactose: 0.224
     perServing:
       fructan_g: 1.456
       gos_g: 0.151
       excessFructose_g: 0.466
-      lactose_g: 0.099
-      sorbitol_g: 0.183
+      lactose_g: 0.224
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.356
+      total_g: 2.297
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 40 g Parmesan, grated
@@ -101,19 +101,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2236
-    protein_g: 14.7
+    energyKcal: 536
+    energyKj: 2242
+    protein_g: 14.4
     fat_g: 40.4
     satFat_g: 16.2
-    carbs_g: 30.3
-    fiber_g: 4.8
-    sugar_g: 3
+    carbs_g: 31
+    fiber_g: 4.7
+    sugar_g: 3.4
     sodium_mg: 325
-    availableCarb_g: 25.5
+    availableCarb_g: 26.3
   glycemic:
-    gi: 46
-    gl: 11
+    gi: 45
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -132,11 +132,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.4
-    nr: 31.3
+    nrf: 14.3
+    nr: 32.1
     lim: 17.8
     penalties:
-      satFat: 15.2
+      satFat: 15.1
       freeSugar: 0
       sodium: 2.6
     coverage: 1
@@ -144,32 +144,32 @@ nutrition:
       - name: "whole-wheat puff pastry"
         pct: 57
       - name: "ricotta"
-        pct: 18
+        pct: 17
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 27
+    vitE: 29
     riboflavin: 25
+    vitC: 22
     calcium: 22
-    vitC: 20
     vitK: 19
-    niacin: 19
     vitB12: 19
+    vitA: 18
+    niacin: 18
     phosphorus: 18
     selenium: 18
-    vitA: 15
     magnesium: 15
     pantothenicAcid: 11
     vitB6: 11
-    iron: 11
     potassium: 11
+    iron: 10
     zinc: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 18.3
-    ultraProcessedPct: 74.4
+    minimallyProcessedPct: 18.9
+    ultraProcessedPct: 74.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,10 +199,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

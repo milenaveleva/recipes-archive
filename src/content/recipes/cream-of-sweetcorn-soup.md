@@ -100,23 +100,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 772
-    protein_g: 5.4
+    energyKcal: 189
+    energyKj: 790
+    protein_g: 5.3
     fat_g: 12.4
     satFat_g: 1.5
-    carbs_g: 13.5
+    carbs_g: 16
     fiber_g: 3.6
     sugar_g: 4.9
     sodium_mg: 16
-    availableCarb_g: 9.6
+    availableCarb_g: 12
   glycemic:
-    gi: 41
-    gl: 3
+    gi: 44
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -1
@@ -124,18 +124,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 42
-    nr: 46.5
-    lim: 4.5
+    nrf: 41.2
+    nr: 45.6
+    lim: 4.4
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 0
       sodium: 0.4
     coverage: 1
@@ -143,20 +143,20 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 41
       - name: "sweetcorn kernels"
-        pct: 28
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 23
-    magnesium: 11
+    vitE: 22
+    magnesium: 12
     vitC: 10
     copper: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 58.8
-    ultraProcessedPct: 41.2
+    minimallyProcessedPct: 59.4
+    ultraProcessedPct: 40.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -171,16 +171,16 @@ nutrition:
     ratios:
       oligos: 12.406
       fructose: 0.03
-      polyols: 1.969
+      polyols: 2.019
       lactose: 0
     perServing:
       fructan_g: 2.168
       gos_g: 0.408
       excessFructose_g: 0.005
       lactose_g: 0
-      sorbitol_g: 0.394
+      sorbitol_g: 0.404
       mannitol_g: 0
-      total_g: 2.974
+      total_g: 2.984
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -188,6 +188,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

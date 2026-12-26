@@ -28,7 +28,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 80
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 80 g avocado
@@ -117,15 +117,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1958
+    energyKcal: 475
+    energyKj: 1989
     protein_g: 14
-    fat_g: 34.6
+    fat_g: 34.5
     satFat_g: 11
-    carbs_g: 29.3
-    fiber_g: 5.1
-    sugar_g: 24
-    sodium_mg: 459
+    carbs_g: 29.9
+    fiber_g: 5.6
+    sugar_g: 24.2
+    sodium_mg: 458
     availableCarb_g: 24.3
   glycemic:
     gi: 53
@@ -147,13 +147,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.9
-    nr: 57.9
-    lim: 20
+    nrf: 38.5
+    nr: 58.2
+    lim: 19.7
     penalties:
-      satFat: 11.8
-      freeSugar: 4
-      sodium: 4.3
+      satFat: 11.6
+      freeSugar: 3.9
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "Gorgonzola"
@@ -165,7 +165,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 94
+    vitC: 98
     vitA: 47
     niacin: 36
     copper: 36
@@ -178,14 +178,14 @@ nutrition:
     vitB6: 20
     phosphorus: 20
     calcium: 19
+    potassium: 18
     zinc: 18
     thiamin: 17
-    potassium: 17
     vitB12: 15
     magnesium: 14
-    iron: 11
+    iron: 12
   processing:
-    minimallyProcessedPct: 62.4
+    minimallyProcessedPct: 62.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -194,21 +194,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.076
+    load: 7.61
     estimatedShare: 0
     ratios:
       oligos: 1.868
-      fructose: 8.076
+      fructose: 7.61
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.34
       gos_g: 0.05
-      excessFructose_g: 1.211
+      excessFructose_g: 1.141
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.602
+      total_g: 1.532
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

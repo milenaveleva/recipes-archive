@@ -55,7 +55,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 34
-    energyKj: 142
+    energyKj: 143
     protein_g: 0.6
     fat_g: 0.2
     satFat_g: 0
@@ -78,23 +78,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -11.3
-    nr: 19.5
-    lim: 30.8
+    nrf: -11.2
+    nr: 19.4
+    lim: 30.7
     penalties:
       satFat: 0.5
-      freeSugar: 29.4
+      freeSugar: 29.2
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "caster sugar"
-        pct: 59
+        pct: 58
       - name: "full-fat oat milk"
         pct: 24
       - name: "strong brewed coffee"
@@ -102,7 +102,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 75.9
+    minimallyProcessedPct: 76.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

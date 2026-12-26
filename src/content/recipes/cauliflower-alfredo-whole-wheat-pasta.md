@@ -104,26 +104,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1706
-    protein_g: 16.2
+    energyKcal: 398
+    energyKj: 1667
+    protein_g: 16.1
     fat_g: 9.9
     satFat_g: 1.4
-    carbs_g: 71
-    fiber_g: 11.7
-    sugar_g: 6.3
+    carbs_g: 67.7
+    fiber_g: 11.5
+    sugar_g: 5.9
     sodium_mg: 44
-    availableCarb_g: 57.7
+    availableCarb_g: 54.7
   glycemic:
     gi: 46
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -135,11 +135,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.1
-    nr: 51.4
+    nrf: 49.4
+    nr: 51.7
     lim: 2.3
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0
       sodium: 0.5
     coverage: 1
@@ -149,7 +149,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 15
       - name: "cauliflower"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -168,8 +168,8 @@ nutrition:
     phosphorus: 28
     riboflavin: 20
     iron: 17
-    vitE: 14
     potassium: 13
+    vitE: 12
     choline: 10
   processing:
     minimallyProcessedPct: 98.7
@@ -182,20 +182,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 16.198
-    estimatedShare: 0.001
+    estimatedShare: 0
     ratios:
-      oligos: 9.172
+      oligos: 9.18
       fructose: 1.081
       polyols: 16.198
       lactose: 0
     perServing:
-      fructan_g: 1.781
+      fructan_g: 1.783
       gos_g: 0.113
       excessFructose_g: 0.162
       lactose_g: 0
-      sorbitol_g: 0.003
+      sorbitol_g: 0
       mannitol_g: 3.24
-      total_g: 5.299
+      total_g: 5.298
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -208,6 +208,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

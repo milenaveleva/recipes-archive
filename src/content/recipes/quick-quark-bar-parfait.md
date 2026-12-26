@@ -42,8 +42,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 722
+    energyKcal: 170
+    energyKj: 711
     protein_g: 6.9
     fat_g: 12.7
     satFat_g: 4.2
@@ -72,21 +72,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 7
-    nr: 26.2
-    lim: 19.2
+    nrf: 7.1
+    nr: 26.7
+    lim: 19.5
     penalties:
-      satFat: 12.1
-      freeSugar: 6.6
+      satFat: 12.3
+      freeSugar: 6.7
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "chocolate-coated quark bars"
-        pct: 56
+        pct: 55
       - name: "plant-based whipping cream"
-        pct: 37
+        pct: 38
       - name: "plant-based cooking cream"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

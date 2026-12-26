@@ -176,23 +176,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 418
-    energyKj: 1751
-    protein_g: 15.8
-    fat_g: 16.4
+    energyKcal: 415
+    energyKj: 1738
+    protein_g: 15.7
+    fat_g: 16.3
     satFat_g: 2.4
     carbs_g: 59.3
-    fiber_g: 15.1
+    fiber_g: 15.7
     sugar_g: 16.9
-    sodium_mg: 140
-    availableCarb_g: 43.9
+    sodium_mg: 141
+    availableCarb_g: 43.3
   glycemic:
     gi: 43
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -6
@@ -207,9 +207,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.9
-    nr: 86.2
-    lim: 6.3
+    nrf: 81.2
+    nr: 87.5
+    lim: 6.4
     penalties:
       satFat: 2.9
       freeSugar: 2
@@ -217,35 +217,35 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 27
+        pct: 26
       - name: "tahini"
-        pct: 15
+        pct: 16
       - name: "avocado, diced"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 223
+    vitK: 224
     vitA: 122
-    folate: 120
+    folate: 122
     manganese: 106
-    copper: 80
+    copper: 81
     thiamin: 48
     vitB6: 41
     niacin: 40
     vitC: 38
+    pantothenicAcid: 32
     magnesium: 32
     potassium: 32
     phosphorus: 31
     riboflavin: 30
-    pantothenicAcid: 30
     iron: 29
     zinc: 26
     calcium: 14
     choline: 13
     vitE: 10
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -254,21 +254,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.322
+    load: 19.608
     estimatedShare: 0
     ratios:
       oligos: 10.334
       fructose: 18.612
-      polyols: 0.71
+      polyols: 0.997
       lactose: 0.004
     perServing:
       fructan_g: 1.674
       gos_g: 0.807
       excessFructose_g: 2.792
       lactose_g: 0.004
-      sorbitol_g: 0.142
-      mannitol_g: 0.005
-      total_g: 5.423
+      sorbitol_g: 0.199
+      mannitol_g: 0
+      total_g: 5.476
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

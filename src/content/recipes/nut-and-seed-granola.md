@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 124
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 90 g buckwheat groats
@@ -75,10 +75,10 @@ ingredients:
     cooking: baked
   - raw: ½ tbsp ground cinnamon
     quantity: 0.5
-    unit: tbsp
+    unit: AU tbsp
     item: ground cinnamon
-    grams: 3.9
-    milliliters: 7.3934
+    grams: 5.3
+    milliliters: 10
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
@@ -101,10 +101,10 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
+    grams: 36.5
+    milliliters: 40
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -127,26 +127,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 632
-    protein_g: 4
-    fat_g: 9.9
-    satFat_g: 1.3
-    carbs_g: 13.3
+    energyKcal: 155
+    energyKj: 650
+    protein_g: 3.9
+    fat_g: 10.4
+    satFat_g: 1.4
+    carbs_g: 13.1
     fiber_g: 3.1
     sugar_g: 3.1
     sodium_mg: 3
-    availableCarb_g: 10.2
+    availableCarb_g: 9.9
   glycemic:
     gi: 50
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -157,28 +157,28 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.8
-    nr: 39.6
-    lim: 7.8
+    nrf: 30.8
+    nr: 38.5
+    lim: 7.7
     penalties:
       satFat: 4.4
-      freeSugar: 3.3
+      freeSugar: 3.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 28
       - name: "rolled oats"
-        pct: 16
+        pct: 14
       - name: "almonds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 22
-    copper: 16
-    vitE: 15
-    magnesium: 14
+    manganese: 30
+    copper: 18
+    vitE: 16
+    magnesium: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -189,21 +189,21 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.627
-    estimatedShare: 0.487
+    load: 0.637
+    estimatedShare: 0.48
     ratios:
-      oligos: 0.627
-      fructose: 0.003
+      oligos: 0.637
+      fructose: 0.004
       polyols: 0.022
       lactose: 0
     perServing:
-      fructan_g: 0.108
-      gos_g: 0.081
-      excessFructose_g: 0
+      fructan_g: 0.111
+      gos_g: 0.08
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0.004
-      total_g: 0.195
+      total_g: 0.198
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -218,8 +218,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

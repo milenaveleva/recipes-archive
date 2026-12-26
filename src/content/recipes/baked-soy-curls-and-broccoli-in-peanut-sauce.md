@@ -48,7 +48,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp sesame oil
@@ -150,16 +150,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1995
+    energyKcal: 493
+    energyKj: 2064
     protein_g: 33.6
     fat_g: 27.1
     satFat_g: 4.5
-    carbs_g: 33.2
+    carbs_g: 33.1
     fiber_g: 8.7
     sugar_g: 19.3
     sodium_mg: 1108
-    availableCarb_g: 24.5
+    availableCarb_g: 24.4
   glycemic:
     gi: 36
     gl: 8
@@ -181,17 +181,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.6
-    nr: 75.2
-    lim: 20.5
+    nrf: 52.8
+    nr: 72.7
+    lim: 19.9
     penalties:
-      satFat: 4.7
-      freeSugar: 5.7
-      sodium: 10.1
+      satFat: 4.6
+      freeSugar: 5.5
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "soy curls"
-        pct: 29
+        pct: 28
       - name: "smooth peanut butter"
         pct: 27
       - name: "sesame oil"
@@ -201,7 +201,7 @@ nutrition:
   micronutrients:
     vitC: 135
     niacin: 53
-    vitE: 41
+    vitE: 42
     iron: 28
     magnesium: 23
     manganese: 23
@@ -209,8 +209,8 @@ nutrition:
     copper: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 66.6
-    ultraProcessedPct: 30.1
+    minimallyProcessedPct: 67.5
+    ultraProcessedPct: 29.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -225,17 +225,17 @@ nutrition:
     estimatedShare: 0.637
     ratios:
       oligos: 10.45
-      fructose: 6.498
+      fructose: 6.491
       polyols: 2.379
       lactose: 0
     perServing:
       fructan_g: 1.755
       gos_g: 0.805
-      excessFructose_g: 0.975
+      excessFructose_g: 0.974
       lactose_g: 0
       sorbitol_g: 0.476
       mannitol_g: 0
-      total_g: 4.011
+      total_g: 4.01
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

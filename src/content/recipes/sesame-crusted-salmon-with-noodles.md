@@ -131,7 +131,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 5 g coriander, fresh
@@ -146,78 +146,78 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 923
-    energyKj: 3860
-    protein_g: 34.8
-    fat_g: 51.7
-    satFat_g: 9
-    carbs_g: 85.9
-    fiber_g: 11.8
-    sugar_g: 7.4
-    sodium_mg: 154
-    availableCarb_g: 74.1
+    energyKcal: 847
+    energyKj: 3545
+    protein_g: 33.9
+    fat_g: 44.3
+    satFat_g: 7.8
+    carbs_g: 84.9
+    fiber_g: 13.2
+    sugar_g: 7.8
+    sodium_mg: 155
+    availableCarb_g: 71.7
   glycemic:
     gi: 49
-    gl: 35
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 33.5
-    nr: 39.2
-    lim: 5.7
+    nrf: 38.7
+    nr: 44.2
+    lim: 5.5
     penalties:
-      satFat: 4.9
+      satFat: 4.6
       freeSugar: 0.1
-      sodium: 0.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 31
+        pct: 32
       - name: "salmon fillet"
         pct: 23
       - name: "avocado"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     niacin: 111
     vitB12: 101
-    copper: 67
+    copper: 68
     vitA: 65
-    vitB6: 60
+    vitB6: 62
     pantothenicAcid: 56
-    selenium: 52
-    vitE: 50
-    magnesium: 47
+    selenium: 56
+    magnesium: 48
+    vitE: 46
     vitD: 44
+    vitK: 44
     folate: 44
-    vitK: 43
+    vitC: 43
     thiamin: 42
-    phosphorus: 37
+    phosphorus: 38
     manganese: 33
-    vitC: 31
     riboflavin: 31
     potassium: 28
     zinc: 22
     iron: 20
     choline: 19
   processing:
-    minimallyProcessedPct: 92.7
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -226,21 +226,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.473
+    load: 6.48
     estimatedShare: 0.107
     ratios:
-      oligos: 6.473
-      fructose: 0.826
-      polyols: 0.75
+      oligos: 6.48
+      fructose: 0.988
+      polyols: 3.122
       lactose: 0
     perServing:
-      fructan_g: 1.124
+      fructan_g: 1.125
       gos_g: 0.305
-      excessFructose_g: 0.124
+      excessFructose_g: 0.148
       lactose_g: 0
-      sorbitol_g: 0.033
-      mannitol_g: 0.15
-      total_g: 1.736
+      sorbitol_g: 0.068
+      mannitol_g: 0.624
+      total_g: 2.271
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

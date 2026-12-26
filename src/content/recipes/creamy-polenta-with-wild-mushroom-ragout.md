@@ -135,9 +135,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1832
-    protein_g: 7.6
+    energyKcal: 440
+    energyKj: 1843
+    protein_g: 7.5
     fat_g: 22.2
     satFat_g: 3.3
     carbs_g: 55.2
@@ -159,16 +159,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 21.7
-    nr: 26.1
-    lim: 4.4
+    nrf: 21
+    nr: 25.3
+    lim: 4.3
     penalties:
       satFat: 3.7
       freeSugar: 0
@@ -186,12 +186,12 @@ nutrition:
   micronutrients:
     copper: 53
     selenium: 44
-    vitE: 33
     niacin: 33
+    vitE: 31
     riboflavin: 31
     manganese: 27
-    thiamin: 24
     vitK: 23
+    thiamin: 23
     pantothenicAcid: 23
     phosphorus: 20
     vitB6: 17
@@ -200,7 +200,7 @@ nutrition:
     iron: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 83.7
+    minimallyProcessedPct: 83.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -214,16 +214,16 @@ nutrition:
     ratios:
       oligos: 9.86
       fructose: 0.4
-      polyols: 5.248
+      polyols: 5.604
       lactose: 0
     perServing:
       fructan_g: 1.916
       gos_g: 0.094
       excessFructose_g: 0.06
       lactose_g: 0
-      sorbitol_g: 0.058
-      mannitol_g: 1.05
-      total_g: 3.176
+      sorbitol_g: 0.057
+      mannitol_g: 1.121
+      total_g: 3.247
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

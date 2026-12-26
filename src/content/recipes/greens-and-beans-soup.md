@@ -168,23 +168,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 388
-    energyKj: 1623
-    protein_g: 26.1
+    energyKcal: 392
+    energyKj: 1639
+    protein_g: 25.8
     fat_g: 13.5
     satFat_g: 1.5
-    carbs_g: 50
+    carbs_g: 48.8
     fiber_g: 14.3
-    sugar_g: 7.2
-    sodium_mg: 858
-    availableCarb_g: 35.8
+    sugar_g: 6.6
+    sodium_mg: 859
+    availableCarb_g: 34.5
   glycemic:
-    gi: 32
+    gi: 33
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -1
@@ -200,46 +200,46 @@ nutrition:
     score: 7
     band: moderate
     nrf: 67.2
-    nr: 79.2
-    lim: 11.9
+    nr: 79.1
+    lim: 11.8
     penalties:
       satFat: 1.9
       freeSugar: 0.4
-      sodium: 9.6
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 42
+        pct: 41
       - name: "hemp hearts"
-        pct: 31
+        pct: 32
       - name: "frozen shelled edamame"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 231
-    manganese: 148
-    copper: 103
+    manganese: 151
+    copper: 104
+    folate: 64
     magnesium: 64
-    folate: 60
     niacin: 48
-    phosphorus: 47
+    phosphorus: 48
     thiamin: 46
     zinc: 43
     iron: 36
-    vitC: 28
-    potassium: 27
+    vitC: 30
+    potassium: 28
     riboflavin: 26
     vitB6: 26
-    calcium: 19
+    calcium: 20
     vitA: 18
     selenium: 16
+    pantothenicAcid: 14
     vitE: 12
-    pantothenicAcid: 12
     choline: 12
   processing:
-    minimallyProcessedPct: 93.4
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 93.3
+    ultraProcessedPct: 3.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -268,7 +268,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

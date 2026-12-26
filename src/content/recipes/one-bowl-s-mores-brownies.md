@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 43 g cocoa powder, unsweetened, sifted
@@ -96,14 +96,14 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 109
-    energyKj: 455
+    energyKcal: 111
+    energyKj: 463
     protein_g: 1.4
     fat_g: 5.3
     satFat_g: 1.4
     carbs_g: 14.7
     fiber_g: 0.8
-    sugar_g: 10.3
+    sugar_g: 10.2
     sodium_mg: 22
     availableCarb_g: 13.9
   glycemic:
@@ -126,29 +126,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.4
-    nr: 17.5
-    lim: 25.9
+    nrf: -8.2
+    nr: 17.6
+    lim: 25.8
     penalties:
-      satFat: 6.4
-      freeSugar: 18.7
+      satFat: 6.5
+      freeSugar: 18.4
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 27
       - name: "sugar"
-        pct: 21
+        pct: 22
       - name: "milk chocolate"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 11
     manganese: 10
   processing:
-    minimallyProcessedPct: 79.9
-    ultraProcessedPct: 13.8
+    minimallyProcessedPct: 80.4
+    ultraProcessedPct: 13.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -178,8 +178,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

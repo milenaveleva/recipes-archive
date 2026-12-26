@@ -52,26 +52,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 65
-    energyKj: 273
+    energyKcal: 63
+    energyKj: 263
     protein_g: 0.2
     fat_g: 0
     satFat_g: 0
-    carbs_g: 16.2
-    fiber_g: 0.7
-    sugar_g: 10.9
+    carbs_g: 15.7
+    fiber_g: 0.6
+    sugar_g: 10.7
     sodium_mg: 7
-    availableCarb_g: 15.5
+    availableCarb_g: 15.1
   glycemic:
-    gi: 59
+    gi: 60
     gl: 9
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -82,26 +82,24 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.7
-    nr: 22.3
-    lim: 32
+    nrf: -10.4
+    nr: 22.6
+    lim: 32.9
     penalties:
       satFat: 0
-      freeSugar: 31.5
-      sodium: 0.4
+      freeSugar: 32.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "bitter orange marmalade"
-        pct: 85
+        pct: 88
       - name: "cranberries"
-        pct: 10
-      - name: "orange juice"
-        pct: 5
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 14.9
-    ultraProcessedPct: 85.1
+    minimallyProcessedPct: 12.3
+    ultraProcessedPct: 87.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -131,7 +129,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

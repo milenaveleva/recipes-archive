@@ -88,7 +88,7 @@ ingredients:
     quantity: 1.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 23.6
     milliliters: 25.8769
     fdcId: 92008112
     matchConfidence: high
@@ -135,18 +135,18 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 483
-    energyKj: 2019
-    protein_g: 21.6
-    fat_g: 12.2
+    energyKcal: 472
+    energyKj: 1975
+    protein_g: 21.2
+    fat_g: 12.4
     satFat_g: 1.7
-    carbs_g: 75.3
+    carbs_g: 74
     fiber_g: 10.2
-    sugar_g: 6.7
-    sodium_mg: 959
-    availableCarb_g: 65
+    sugar_g: 6.6
+    sodium_mg: 960
+    availableCarb_g: 63.7
   glycemic:
-    gi: 44
+    gi: 45
     gl: 27
     giBand: low
     glBand: high
@@ -166,46 +166,46 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
-    nr: 44.3
-    lim: 10.6
+    nrf: 33.6
+    nr: 44.4
+    lim: 10.9
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.2
-      sodium: 8.6
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 36
+        pct: 35
       - name: "whole-wheat baguette"
         pct: 31
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 103
+    copper: 104
     selenium: 84
     vitK: 81
     niacin: 68
     thiamin: 63
     riboflavin: 59
     folate: 56
-    pantothenicAcid: 44
-    manganese: 43
+    pantothenicAcid: 45
+    manganese: 44
     zinc: 32
     vitA: 31
     vitB6: 31
     phosphorus: 30
     iron: 24
-    potassium: 21
-    vitE: 20
+    potassium: 22
+    vitE: 17
     magnesium: 17
     choline: 15
-    vitC: 13
+    vitC: 14
   processing:
-    minimallyProcessedPct: 66.6
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 66.8
+    ultraProcessedPct: 2.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,21 +215,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.532
+    load: 14.536
     estimatedShare: 0.326
     ratios:
-      oligos: 14.532
+      oligos: 14.536
       fructose: 1.23
-      polyols: 8.697
+      polyols: 10.521
       lactose: 0
     perServing:
       fructan_g: 2.616
       gos_g: 0.61
       excessFructose_g: 0.185
       lactose_g: 0
-      sorbitol_g: 0.092
-      mannitol_g: 1.739
-      total_g: 5.242
+      sorbitol_g: 0.124
+      mannitol_g: 2.104
+      total_g: 5.639
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -237,11 +237,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

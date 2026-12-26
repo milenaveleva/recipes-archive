@@ -60,8 +60,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 576
+    energyKcal: 134
+    energyKj: 561
     protein_g: 3.8
     fat_g: 7.7
     satFat_g: 1.2
@@ -91,19 +91,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.6
-    nr: 33.8
-    lim: 10.2
+    nrf: 24.2
+    nr: 34.7
+    lim: 10.4
     penalties:
-      satFat: 4.2
-      freeSugar: 1.6
-      sodium: 4.3
+      satFat: 4.3
+      freeSugar: 1.7
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole-wheat bread"
-        pct: 55
+        pct: 54
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -113,8 +113,8 @@ nutrition:
     niacin: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 45.1
-    ultraProcessedPct: 54.9
+    minimallyProcessedPct: 46.3
+    ultraProcessedPct: 53.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -146,7 +146,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

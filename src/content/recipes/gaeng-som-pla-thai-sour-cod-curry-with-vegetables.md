@@ -79,7 +79,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -152,74 +152,72 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 506
-    energyKj: 2117
+    energyKcal: 465
+    energyKj: 1945
     protein_g: 31.5
-    fat_g: 6.8
-    satFat_g: 1.2
-    carbs_g: 81
-    fiber_g: 7.2
+    fat_g: 3.1
+    satFat_g: 0.6
+    carbs_g: 81.3
+    fiber_g: 7.3
     sugar_g: 11.9
-    sodium_mg: 1174
-    availableCarb_g: 73.8
+    sodium_mg: 1168
+    availableCarb_g: 74.1
   glycemic:
     gi: 65
     gl: 47
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 6
     band: moderate
-    nrf: 38
-    nr: 50.1
-    lim: 12.1
+    nrf: 43.4
+    nr: 55.9
+    lim: 12.4
     penalties:
-      satFat: 1.2
+      satFat: 0.7
       freeSugar: 0.8
-      sodium: 10.1
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 57
+        pct: 61
       - name: "cod fillet"
-        pct: 19
-      - name: "red chilli"
-        pct: 7
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 150
+    manganese: 152
     niacin: 62
-    vitK: 50
+    vitK: 51
     magnesium: 47
-    vitB6: 40
+    vitB6: 41
+    copper: 35
     vitA: 34
-    copper: 34
-    thiamin: 31
-    pantothenicAcid: 23
+    thiamin: 32
+    pantothenicAcid: 30
+    vitC: 27
+    potassium: 22
     phosphorus: 21
-    potassium: 21
-    vitC: 19
     zinc: 19
     iron: 18
-    vitE: 17
-    folate: 13
+    vitE: 15
+    folate: 14
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 92.4
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -228,21 +226,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.759
+    load: 11.764
     estimatedShare: 0.107
     ratios:
-      oligos: 11.759
-      fructose: 1.157
-      polyols: 0.566
+      oligos: 11.764
+      fructose: 1.238
+      polyols: 2.135
       lactose: 0
     perServing:
-      fructan_g: 2.265
+      fructan_g: 2.266
       gos_g: 0.104
-      excessFructose_g: 0.174
+      excessFructose_g: 0.186
       lactose_g: 0
-      sorbitol_g: 0.101
-      mannitol_g: 0.113
-      total_g: 2.757
+      sorbitol_g: 0.127
+      mannitol_g: 0.427
+      total_g: 3.109
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

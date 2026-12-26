@@ -21,14 +21,14 @@ ingredients:
     item: strawberries
     note: plus extra to decorate
     grams: 500
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: zest of 2 large lemons
     group: Main ingredients
     item: zest of 2 large lemons
     grams: 6
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 90 ml lemon juice
@@ -92,14 +92,14 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 838
+    energyKcal: 201
+    energyKj: 840
     protein_g: 6.2
     fat_g: 11.7
     satFat_g: 1.6
-    carbs_g: 18.3
-    fiber_g: 1.9
-    sugar_g: 10.1
+    carbs_g: 18.4
+    fiber_g: 2.1
+    sugar_g: 10.5
     sodium_mg: 56
     availableCarb_g: 16.3
   glycemic:
@@ -122,8 +122,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52
-    nr: 62.7
+    nrf: 58.7
+    nr: 69.3
     lim: 10.6
     penalties:
       satFat: 3.9
@@ -132,23 +132,23 @@ nutrition:
     coverage: 1
     energySources:
       - name: "cold plant-based whipping cream"
-        pct: 47
+        pct: 48
       - name: "ladyfingers"
-        pct: 23
+        pct: 22
       - name: "plant-based sour cream"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 52
+    vitC: 64
     vitE: 25
     manganese: 23
     copper: 19
     folate: 13
     niacin: 10
   processing:
-    minimallyProcessedPct: 16
-    ultraProcessedPct: 84
+    minimallyProcessedPct: 16.7
+    ultraProcessedPct: 83.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -157,24 +157,24 @@ nutrition:
       - "ladyfingers"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.825
-    estimatedShare: 0
+    load: 1.958
+    estimatedShare: 0.126
     ratios:
-      oligos: 1.96
-      fructose: 2.825
+      oligos: 1.958
+      fructose: 1.372
       polyols: 0
       lactose: 0.112
     perServing:
-      fructan_g: 0.076
+      fructan_g: 0.075
       gos_g: 0.51
-      excessFructose_g: 0.424
+      excessFructose_g: 0.206
       lactose_g: 0.112
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.122
+      total_g: 0.903
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

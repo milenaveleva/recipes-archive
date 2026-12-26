@@ -21,7 +21,7 @@ ingredients:
     item: strawberries
     note: hulled and halved
     grams: 455
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -73,16 +73,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 964
+    energyKcal: 231
+    energyKj: 967
     protein_g: 4.8
-    fat_g: 7.3
+    fat_g: 7.2
     satFat_g: 2.4
-    carbs_g: 38.4
-    fiber_g: 3.7
-    sugar_g: 28.4
-    sodium_mg: 48
-    availableCarb_g: 34.7
+    carbs_g: 38.5
+    fiber_g: 3.8
+    sugar_g: 29.1
+    sodium_mg: 47
+    availableCarb_g: 34.6
   glycemic:
     gi: 49
     gl: 17
@@ -103,54 +103,54 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36
-    nr: 60.8
-    lim: 24.8
+    nrf: 45.5
+    nr: 70.4
+    lim: 24.9
     penalties:
       satFat: 5.2
-      freeSugar: 18.7
+      freeSugar: 18.8
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "maple syrup"
-        pct: 34
+        pct: 35
       - name: "granola"
-        pct: 31
+        pct: 30
       - name: "lactose-free plain yogurt"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 76
+    vitC: 98
     manganese: 57
     riboflavin: 38
     magnesium: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 69.1
+    minimallyProcessedPct: 69.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.417
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.763
     estimatedShare: 0
     ratios:
       oligos: 0.121
-      fructose: 3.417
+      fructose: 0.763
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.019
       gos_g: 0.017
-      excessFructose_g: 0.513
+      excessFructose_g: 0.114
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.549
+      total_g: 0.151
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

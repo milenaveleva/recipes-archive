@@ -55,7 +55,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -72,8 +72,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 664
+    energyKcal: 168
+    energyKj: 704
     protein_g: 15.1
     fat_g: 10.8
     satFat_g: 1.6
@@ -81,7 +81,7 @@ nutrition:
     fiber_g: 2.3
     sugar_g: 1.4
     sodium_mg: 13
-    availableCarb_g: 1.5
+    availableCarb_g: 1.4
   glycemic:
     gi: 15
     gl: 0
@@ -102,19 +102,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.8
-    nr: 78.4
-    lim: 5.6
+    nrf: 68.7
+    nr: 74
+    lim: 5.3
     penalties:
-      satFat: 4.9
-      freeSugar: 0.4
-      sodium: 0.4
+      satFat: 4.6
+      freeSugar: 0.3
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 77
+        pct: 78
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -129,7 +129,7 @@ nutrition:
     zinc: 13
     magnesium: 12
   processing:
-    minimallyProcessedPct: 22.9
+    minimallyProcessedPct: 22.1
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -138,21 +138,21 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.631
+    load: 0.63
     estimatedShare: 0.777
     ratios:
-      oligos: 0.631
-      fructose: 0.092
-      polyols: 0.003
+      oligos: 0.63
+      fructose: 0.088
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.042
       gos_g: 0.145
-      excessFructose_g: 0.014
+      excessFructose_g: 0.013
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.201
+      total_g: 0.2
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -148,19 +148,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2371
-    protein_g: 28.8
+    energyKcal: 563
+    energyKj: 2355
+    protein_g: 28.7
     fat_g: 21.7
     satFat_g: 6.6
-    carbs_g: 71.5
-    fiber_g: 12.4
-    sugar_g: 20.3
+    carbs_g: 70.3
+    fiber_g: 13
+    sugar_g: 20.7
     sodium_mg: 1026
-    availableCarb_g: 57.8
+    availableCarb_g: 56
   glycemic:
-    gi: 47
-    gl: 26
+    gi: 46
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -179,21 +179,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.7
-    nr: 100.1
-    lim: 14.4
+    nrf: 86.3
+    nr: 100.9
+    lim: 14.6
     penalties:
       satFat: 5.8
-      freeSugar: 0.7
+      freeSugar: 0.9
       sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-grain rye bread"
-        pct: 32
+        pct: 31
       - name: "eggs"
         pct: 25
       - name: "canned peeled tomatoes"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -207,8 +207,8 @@ nutrition:
     vitB6: 62
     vitA: 59
     folate: 59
-    vitE: 56
     iron: 55
+    vitE: 54
     thiamin: 53
     pantothenicAcid: 53
     choline: 51
@@ -220,8 +220,8 @@ nutrition:
     calcium: 28
     vitD: 10
   processing:
-    minimallyProcessedPct: 48.5
-    ultraProcessedPct: 32.2
+    minimallyProcessedPct: 48.4
+    ultraProcessedPct: 31.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -250,7 +250,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

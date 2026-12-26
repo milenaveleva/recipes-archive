@@ -130,7 +130,7 @@ ingredients:
     milliliters: 50
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.905
     cooking: fried
   - raw: 1 tsp salt
     group: Seasoning and frying
@@ -189,14 +189,14 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1744
-    protein_g: 18.4
-    fat_g: 23.7
-    satFat_g: 6.6
+    energyKcal: 458
+    energyKj: 1916
+    protein_g: 18.1
+    fat_g: 28.3
+    satFat_g: 7.1
     carbs_g: 36.7
     fiber_g: 8.1
-    sugar_g: 11.9
+    sugar_g: 11.7
     sodium_mg: 921
     availableCarb_g: 28.6
   glycemic:
@@ -207,61 +207,61 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 59
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 52.1
-    nr: 70.2
-    lim: 18.1
+    nrf: 48.1
+    nr: 65.1
+    lim: 17
     penalties:
-      satFat: 7.9
+      satFat: 7.8
       freeSugar: 0.5
-      sodium: 9.6
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 27
-      - name: "whole-wheat breadcrumbs"
-        pct: 19
+        pct: 34
       - name: "trappista cheese"
-        pct: 19
+        pct: 17
+      - name: "whole-wheat breadcrumbs"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 83
-    vitC: 70
+    manganese: 85
+    vitC: 72
     vitB6: 52
     riboflavin: 50
-    vitE: 47
-    copper: 43
+    vitE: 48
+    copper: 44
     niacin: 41
+    phosphorus: 33
     selenium: 33
-    phosphorus: 32
-    folate: 29
-    thiamin: 28
-    magnesium: 28
-    zinc: 28
-    potassium: 26
-    calcium: 22
-    pantothenicAcid: 21
+    folate: 32
+    thiamin: 29
+    magnesium: 29
+    zinc: 29
+    potassium: 27
+    pantothenicAcid: 23
+    calcium: 23
     iron: 20
     vitK: 17
     choline: 14
     vitA: 13
     vitB12: 11
   processing:
-    minimallyProcessedPct: 57.3
-    ultraProcessedPct: 42.7
+    minimallyProcessedPct: 62.4
+    ultraProcessedPct: 37.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -273,21 +273,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.131
+    load: 11.114
     estimatedShare: 0
     ratios:
-      oligos: 11.131
+      oligos: 11.114
       fructose: 6.113
       polyols: 0.011
       lactose: 0.09
     perServing:
-      fructan_g: 2.085
+      fructan_g: 2.081
       gos_g: 0.264
       excessFructose_g: 0.917
       lactose_g: 0.09
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 3.357
+      total_g: 3.354
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

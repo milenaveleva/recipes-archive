@@ -80,7 +80,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -149,26 +149,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2760
-    protein_g: 19.7
-    fat_g: 23.7
-    satFat_g: 9.5
-    carbs_g: 97.1
-    fiber_g: 11.5
+    energyKcal: 637
+    energyKj: 2666
+    protein_g: 19.3
+    fat_g: 22.9
+    satFat_g: 9.4
+    carbs_g: 94.1
+    fiber_g: 11.4
     sugar_g: 7.3
-    sodium_mg: 22
-    availableCarb_g: 85.5
+    sodium_mg: 23
+    availableCarb_g: 82.7
   glycemic:
-    gi: 62
-    gl: 52
+    gi: 61
+    gl: 49
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -180,17 +180,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.6
-    nr: 31.9
-    lim: 7.4
+    nrf: 25.2
+    nr: 32.7
+    lim: 7.5
     penalties:
-      satFat: 7.2
+      satFat: 7.4
       freeSugar: 0
-      sodium: 0.1
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 43
+        pct: 42
       - name: "chickpeas"
         pct: 26
       - name: "coconut chips"
@@ -199,19 +199,19 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 178
-    copper: 97
+    copper: 99
     niacin: 60
-    magnesium: 42
-    iron: 39
-    thiamin: 36
-    folate: 34
-    phosphorus: 33
+    magnesium: 43
+    iron: 40
+    thiamin: 37
+    folate: 37
+    phosphorus: 34
     zinc: 33
     selenium: 33
-    pantothenicAcid: 26
-    vitB6: 21
+    pantothenicAcid: 29
+    vitB6: 22
     vitK: 20
-    vitE: 16
+    vitE: 14
     potassium: 14
     vitC: 12
   processing:
@@ -228,17 +228,17 @@ nutrition:
     estimatedShare: 0.352
     ratios:
       oligos: 4.019
-      fructose: 0.544
+      fructose: 0.502
       polyols: 0.011
       lactose: 0
     perServing:
       fructan_g: 0.516
       gos_g: 0.687
-      excessFructose_g: 0.082
+      excessFructose_g: 0.075
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 1.286
+      total_g: 1.28
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -248,10 +248,11 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

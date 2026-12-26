@@ -148,19 +148,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 991
-    protein_g: 8.5
+    energyKcal: 225
+    energyKj: 943
+    protein_g: 8.1
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 52.3
-    fiber_g: 9.2
-    sugar_g: 13.1
+    carbs_g: 49.8
+    fiber_g: 8.8
+    sugar_g: 12.4
     sodium_mg: 39
-    availableCarb_g: 43.1
+    availableCarb_g: 41
   glycemic:
     gi: 51
-    gl: 21
+    gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -179,9 +179,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 106.1
-    nr: 107.6
-    lim: 1.4
+    nrf: 110.6
+    nr: 112
+    lim: 1.5
     penalties:
       satFat: 0.6
       freeSugar: 0.1
@@ -189,11 +189,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 55
+        pct: 54
+      - name: "zucchini"
+        pct: 16
       - name: "fresh tomatoes"
         pct: 15
-      - name: "zucchini"
-        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -203,7 +203,7 @@ nutrition:
     manganese: 43
     vitK: 38
     potassium: 37
-    niacin: 33
+    niacin: 32
     thiamin: 25
     magnesium: 25
     folate: 24
@@ -225,21 +225,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.671
+    load: 10.663
     estimatedShare: 0.007
     ratios:
-      oligos: 10.671
+      oligos: 10.663
       fructose: 5.919
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.047
+      fructan_g: 2.045
       gos_g: 0.093
       excessFructose_g: 0.888
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.028
+      total_g: 3.026
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

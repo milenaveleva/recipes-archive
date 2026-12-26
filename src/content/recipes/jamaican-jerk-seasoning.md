@@ -136,7 +136,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 3
-    energyKj: 14
+    energyKj: 15
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
@@ -154,10 +154,10 @@ nutrition:
     measuredGiPct: 50
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.92
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -166,21 +166,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 137.6
-    nr: 154.2
-    lim: 16.6
+    nrf: 127.4
+    nr: 143.8
+    lim: 16.4
     penalties:
-      satFat: 4.5
-      freeSugar: 11.4
+      satFat: 4.2
+      freeSugar: 11.5
       sodium: 0.7
-    coverage: 1
+    coverage: 0.92
     energySources:
       - name: "dark brown sugar"
         pct: 22
       - name: "smoked paprika"
-        pct: 17
+        pct: 18
       - name: "ground cayenne pepper"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -217,9 +217,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

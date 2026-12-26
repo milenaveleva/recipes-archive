@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 198
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 120 g vanilla protein powder
@@ -86,16 +86,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1182
-    protein_g: 16.3
-    fat_g: 13.6
+    energyKcal: 290
+    energyKj: 1214
+    protein_g: 16.2
+    fat_g: 13.5
     satFat_g: 2.6
-    carbs_g: 28.2
-    fiber_g: 4.1
+    carbs_g: 27.9
+    fiber_g: 4
     sugar_g: 11.8
     sodium_mg: 34
-    availableCarb_g: 24.1
+    availableCarb_g: 23.9
   glycemic:
     gi: 47
     gl: 11
@@ -116,33 +116,35 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.1
-    nr: 34.3
-    lim: 10.3
+    nrf: 22.8
+    nr: 32.8
+    lim: 10
     penalties:
-      satFat: 4.6
-      freeSugar: 5.2
+      satFat: 4.4
+      freeSugar: 5.1
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "crunchy peanut butter"
-        pct: 44
+        pct: 45
       - name: "rolled oats"
-        pct: 22
+        pct: 21
       - name: "vanilla protein powder"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 35
-    manganese: 30
-    magnesium: 18
-    copper: 15
+    manganese: 49
+    niacin: 37
+    copper: 22
+    magnesium: 17
     riboflavin: 11
     vitE: 10
+    phosphorus: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 78.5
-    ultraProcessedPct: 20.9
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 21.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -156,26 +158,30 @@ nutrition:
     load: 0.972
     estimatedShare: 0
     ratios:
-      oligos: 0.918
+      oligos: 0.942
       fructose: 0.972
       polyols: 0
       lactose: 0.13
     perServing:
-      fructan_g: 0.197
-      gos_g: 0.075
+      fructan_g: 0.205
+      gos_g: 0.074
       excessFructose_g: 0.146
       lactose_g: 0.13
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.548
+      total_g: 0.555
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

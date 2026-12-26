@@ -63,7 +63,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 216
     milliliters: 236.5888
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 85 g roasted red peppers, very finely chopped
@@ -109,7 +109,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 340 g large shrimp, shell on, deveined
@@ -131,7 +131,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 140 g leek greens, finely chopped
@@ -265,15 +265,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 775
-    energyKj: 3244
+    energyKcal: 778
+    energyKj: 3255
     protein_g: 48.3
     fat_g: 52.7
-    satFat_g: 7.6
+    satFat_g: 8.4
     carbs_g: 29.5
     fiber_g: 3.8
     sugar_g: 4.6
-    sodium_mg: 642
+    sodium_mg: 694
     availableCarb_g: 25.8
   glycemic:
     gi: 72
@@ -283,56 +283,56 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 6
     band: moderate
-    nrf: 30
-    nr: 38.9
-    lim: 8.9
+    nrf: 30.1
+    nr: 39.8
+    lim: 9.7
     penalties:
-      satFat: 4.9
+      satFat: 5.4
       freeSugar: 0.4
-      sodium: 3.6
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 56
+        pct: 57
       - name: "whole-wheat baguette"
-        pct: 13
+        pct: 12
       - name: "cod fillets"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitB12: 115
-    vitE: 68
+    vitB12: 172
+    vitE: 75
     niacin: 65
     vitK: 53
-    selenium: 47
+    selenium: 50
     vitC: 38
     magnesium: 24
     thiamin: 22
     iron: 22
-    copper: 21
+    copper: 22
+    potassium: 20
     folate: 19
-    potassium: 19
-    riboflavin: 12
-    calcium: 12
-    phosphorus: 12
+    phosphorus: 14
+    riboflavin: 13
     choline: 11
+    calcium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 85.4
+    minimallyProcessedPct: 85.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -345,7 +345,7 @@ nutrition:
     estimatedShare: 0.01
     ratios:
       oligos: 4.288
-      fructose: 1.55
+      fructose: 1.547
       polyols: 0.041
       lactose: 0.002
     perServing:
@@ -355,7 +355,7 @@ nutrition:
       lactose_g: 0.002
       sorbitol_g: 0.005
       mannitol_g: 0.008
-      total_g: 1.167
+      total_g: 1.166
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -368,7 +368,6 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

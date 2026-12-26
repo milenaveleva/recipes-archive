@@ -88,12 +88,12 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1181
+    energyKcal: 278
+    energyKj: 1163
     protein_g: 9.7
     fat_g: 18.5
     satFat_g: 3.5
-    carbs_g: 19.2
+    carbs_g: 19.1
     fiber_g: 2.2
     sugar_g: 0.5
     sodium_mg: 185
@@ -119,13 +119,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.9
-    nr: 30.9
-    lim: 9
+    nrf: 22.3
+    nr: 31.5
+    lim: 9.2
     penalties:
-      satFat: 6.2
+      satFat: 6.3
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -147,12 +147,12 @@ nutrition:
     vitB12: 16
     copper: 16
     folate: 15
+    pantothenicAcid: 14
     manganese: 14
-    pantothenicAcid: 13
     phosphorus: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 74.6
+    minimallyProcessedPct: 75.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

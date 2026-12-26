@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 340 g extra-firm tofu
@@ -157,16 +157,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 607
-    energyKj: 2539
-    protein_g: 29.2
+    energyKcal: 597
+    energyKj: 2496
+    protein_g: 29.1
     fat_g: 29.9
-    satFat_g: 11.2
-    carbs_g: 60.8
-    fiber_g: 15.9
+    satFat_g: 11.3
+    carbs_g: 61
+    fiber_g: 16.6
     sugar_g: 5.5
     sodium_mg: 960
-    availableCarb_g: 44.9
+    availableCarb_g: 44.4
   glycemic:
     gi: 44
     gl: 19
@@ -188,19 +188,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 59.4
-    lim: 16.7
+    nrf: 43.7
+    nr: 60.7
+    lim: 17
     penalties:
-      satFat: 9.2
+      satFat: 9.4
       freeSugar: 0.5
-      sodium: 6.9
+      sodium: 7
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 36
+        pct: 34
       - name: "extra-firm tofu"
-        pct: 20
+        pct: 22
       - name: "plant-based cheese"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -219,15 +219,15 @@ nutrition:
     vitC: 42
     vitB6: 38
     riboflavin: 37
-    iron: 37
+    iron: 36
     zinc: 35
     potassium: 24
     vitE: 20
     pantothenicAcid: 20
     vitA: 16
   processing:
-    minimallyProcessedPct: 30.1
-    ultraProcessedPct: 49.1
+    minimallyProcessedPct: 29.7
+    ultraProcessedPct: 47.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -245,16 +245,16 @@ nutrition:
     ratios:
       oligos: 3.646
       fructose: 1.133
-      polyols: 0.075
+      polyols: 0.067
       lactose: 0.076
     perServing:
       fructan_g: 0.563
       gos_g: 0.452
       excessFructose_g: 0.17
       lactose_g: 0.076
-      sorbitol_g: 0.015
+      sorbitol_g: 0.013
       mannitol_g: 0
-      total_g: 1.276
+      total_g: 1.274
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

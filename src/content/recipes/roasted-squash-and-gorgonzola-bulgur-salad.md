@@ -117,8 +117,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 675
-    energyKj: 2826
+    energyKcal: 680
+    energyKj: 2846
     protein_g: 20.7
     fat_g: 32
     satFat_g: 8.7
@@ -136,7 +136,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -147,17 +147,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.2
-    nr: 46.8
-    lim: 9.6
+    nrf: 36.9
+    nr: 46.4
+    lim: 9.5
     penalties:
-      satFat: 6.5
+      satFat: 6.4
       freeSugar: 1.3
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 41
+        pct: 40
       - name: "gorgonzola"
         pct: 18
       - name: "walnuts"
@@ -177,7 +177,7 @@ nutrition:
     vitB6: 28
     vitK: 26
     thiamin: 26
-    pantothenicAcid: 23
+    pantothenicAcid: 24
     folate: 23
     calcium: 21
     iron: 20
@@ -185,7 +185,7 @@ nutrition:
     riboflavin: 14
     vitB12: 11
   processing:
-    minimallyProcessedPct: 82.3
+    minimallyProcessedPct: 82.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -224,7 +224,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

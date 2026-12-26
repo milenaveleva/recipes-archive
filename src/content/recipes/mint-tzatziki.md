@@ -63,7 +63,7 @@ ingredients:
     quantity: 1.25
     unit: tbsp
     item: extra virgin olive oil
-    grams: 16
+    grams: 16.9
     milliliters: 18.4835
     fdcId: 92008112
     matchConfidence: high
@@ -97,16 +97,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 491
+    energyKcal: 120
+    energyKj: 500
     protein_g: 8.2
-    fat_g: 6.9
+    fat_g: 7.1
     satFat_g: 2.4
     carbs_g: 6.2
     fiber_g: 0.7
     sugar_g: 4.3
     sodium_mg: 57
-    availableCarb_g: 5.4
+    availableCarb_g: 5.5
   glycemic:
     gi: 30
     gl: 1
@@ -116,7 +116,7 @@ nutrition:
     measuredGiPct: 68
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -128,21 +128,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.7
-    nr: 45.1
-    lim: 12.5
+    nrf: 31.9
+    nr: 44.2
+    lim: 12.3
     penalties:
-      satFat: 10.2
+      satFat: 10.1
       freeSugar: 0.1
       sodium: 2.1
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "Greek yogurt"
-        pct: 69
+        pct: 68
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "cucumber"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -159,24 +159,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.173
-    estimatedShare: 0
+    load: 3.333
+    estimatedShare: 1
     ratios:
       oligos: 2.007
       fructose: 0.434
-      polyols: 0.25
-      lactose: 2.173
+      polyols: 0.018
+      lactose: 3.333
     perServing:
       fructan_g: 0.397
       gos_g: 0.004
       excessFructose_g: 0.065
-      lactose_g: 2.173
+      lactose_g: 3.333
       sorbitol_g: 0
-      mannitol_g: 0.05
-      total_g: 2.69
+      mannitol_g: 0.004
+      total_g: 3.803
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -184,7 +184,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

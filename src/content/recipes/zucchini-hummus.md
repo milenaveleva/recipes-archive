@@ -30,7 +30,7 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 9
+    grams: 10.1
     milliliters: 11.0901
     fdcId: 92008112
     matchConfidence: high
@@ -55,11 +55,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 618
+    energyKcal: 157
+    energyKj: 659
     protein_g: 4.8
-    fat_g: 11.1
-    satFat_g: 1.6
+    fat_g: 11.6
+    satFat_g: 1.7
     carbs_g: 10
     fiber_g: 3.3
     sugar_g: 5.1
@@ -86,19 +86,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.9
-    nr: 69.2
-    lim: 6.3
+    nrf: 59.3
+    nr: 65.5
+    lim: 6.1
     penalties:
-      satFat: 5.5
+      satFat: 5.4
       freeSugar: 0
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 29
       - name: "zucchini"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -116,6 +116,7 @@ nutrition:
     magnesium: 12
     potassium: 12
     zinc: 11
+    vitK: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -129,18 +130,18 @@ nutrition:
     load: 4.16
     estimatedShare: 0
     ratios:
-      oligos: 3.868
+      oligos: 3.86
       fructose: 4.16
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.715
+      fructan_g: 0.714
       gos_g: 0.132
       excessFructose_g: 0.624
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.471
+      total_g: 1.47
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

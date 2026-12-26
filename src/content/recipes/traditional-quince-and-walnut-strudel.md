@@ -110,8 +110,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 561
-    energyKj: 2347
+    energyKcal: 570
+    energyKj: 2384
     protein_g: 9.9
     fat_g: 31.3
     satFat_g: 3.6
@@ -140,21 +140,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17
-    nr: 27.3
-    lim: 10.2
+    nrf: 16.8
+    nr: 26.8
+    lim: 10.1
     penalties:
-      satFat: 3.2
-      freeSugar: 4.7
+      satFat: 3.1
+      freeSugar: 4.6
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "walnuts"
         pct: 31
       - name: "whole-wheat filo pastry"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,8 +171,8 @@ nutrition:
     phosphorus: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 71.7
-    ultraProcessedPct: 28.3
+    minimallyProcessedPct: 72.4
+    ultraProcessedPct: 27.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

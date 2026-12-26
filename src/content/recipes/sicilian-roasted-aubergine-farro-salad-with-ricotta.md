@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 150 g ricotta
@@ -121,39 +121,39 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 743
-    energyKj: 3108
-    protein_g: 22.7
-    fat_g: 40.3
+    energyKcal: 742
+    energyKj: 3104
+    protein_g: 22.4
+    fat_g: 40.2
     satFat_g: 8.8
-    carbs_g: 81.1
-    fiber_g: 15.9
-    sugar_g: 17.2
-    sodium_mg: 107
+    carbs_g: 80.2
+    fiber_g: 15.2
+    sugar_g: 18
+    sodium_mg: 105
     availableCarb_g: 64.9
   glycemic:
-    gi: 56
-    gl: 35
-    giBand: medium
+    gi: 55
+    gl: 34
+    giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 6
     band: moderate
-    nrf: 38.6
-    nr: 45.2
+    nrf: 40.4
+    nr: 46.9
     lim: 6.5
     penalties:
       satFat: 5.9
@@ -162,7 +162,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "farro (whole spelt grains)"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 24
       - name: "ricotta"
@@ -172,27 +172,27 @@ nutrition:
   micronutrients:
     manganese: 191
     copper: 91
-    niacin: 72
+    niacin: 71
     vitK: 64
-    magnesium: 51
-    vitE: 50
+    vitE: 54
+    magnesium: 50
     phosphorus: 46
+    vitC: 42
     zinc: 42
     vitB6: 37
-    vitC: 36
     pantothenicAcid: 35
     thiamin: 34
     riboflavin: 34
-    iron: 33
+    iron: 31
+    potassium: 28
     vitB12: 27
-    potassium: 27
     selenium: 27
     folate: 26
+    vitA: 23
     calcium: 20
-    vitA: 17
   processing:
-    minimallyProcessedPct: 84.9
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 84.7
+    ultraProcessedPct: 15.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -202,21 +202,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.106
+    load: 9.112
     estimatedShare: 0.171
     ratios:
-      oligos: 9.106
+      oligos: 9.112
       fructose: 2.552
-      polyols: 0.825
+      polyols: 0.001
       lactose: 3.218
     perServing:
-      fructan_g: 2.067
+      fructan_g: 2.068
       gos_g: 0.381
       excessFructose_g: 0.383
       lactose_g: 3.218
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.213
+      total_g: 6.049
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

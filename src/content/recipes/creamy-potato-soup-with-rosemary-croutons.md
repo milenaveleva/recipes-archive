@@ -115,8 +115,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1447
+    energyKcal: 343
+    energyKj: 1434
     protein_g: 4.5
     fat_g: 23.1
     satFat_g: 3.2
@@ -146,8 +146,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.2
-    nr: 34.9
+    nrf: 29.7
+    nr: 35.4
     lim: 5.7
     penalties:
       satFat: 4.7
@@ -156,26 +156,26 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 52
       - name: "potatoes"
-        pct: 28
+        pct: 27
       - name: "whole-wheat bread roll"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 39
+    vitE: 37
+    vitC: 25
     vitB6: 25
-    vitC: 23
+    copper: 20
     vitK: 19
-    copper: 19
+    potassium: 14
+    manganese: 14
     niacin: 13
-    potassium: 13
-    manganese: 13
     magnesium: 10
   processing:
-    minimallyProcessedPct: 83.7
-    ultraProcessedPct: 16.3
+    minimallyProcessedPct: 83.6
+    ultraProcessedPct: 16.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

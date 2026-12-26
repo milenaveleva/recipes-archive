@@ -132,23 +132,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1828
-    protein_g: 20.6
-    fat_g: 16.9
+    energyKcal: 425
+    energyKj: 1779
+    protein_g: 20.4
+    fat_g: 16.8
     satFat_g: 4.6
-    carbs_g: 53.3
-    fiber_g: 8.4
-    sugar_g: 9.7
+    carbs_g: 52.3
+    fiber_g: 8.3
+    sugar_g: 9.3
     sodium_mg: 682
-    availableCarb_g: 44.6
+    availableCarb_g: 43.6
   glycemic:
-    gi: 55
+    gi: 56
     gl: 24
-    giBand: low
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: 0
@@ -163,19 +163,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.1
-    nr: 59.1
-    lim: 12
+    nrf: 48.3
+    nr: 60.6
+    lim: 12.3
     penalties:
-      satFat: 5.2
+      satFat: 5.4
       freeSugar: 0
-      sodium: 6.8
+      sodium: 7
     coverage: 1
     energySources:
       - name: "whole-grain sourdough bread"
         pct: 27
       - name: "chickpeas"
-        pct: 22
+        pct: 21
       - name: "eggs"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -203,7 +203,7 @@ nutrition:
     potassium: 16
     calcium: 14
   processing:
-    minimallyProcessedPct: 57.6
+    minimallyProcessedPct: 56.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

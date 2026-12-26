@@ -61,8 +61,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 142
-    energyKj: 593
+    energyKcal: 144
+    energyKj: 602
     protein_g: 3.1
     fat_g: 8.9
     satFat_g: 2.3
@@ -91,21 +91,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.6
-    nr: 25
-    lim: 15.4
+    nrf: 9.5
+    nr: 24.7
+    lim: 15.2
     penalties:
-      satFat: 8.1
-      freeSugar: 7
-      sodium: 0.4
+      satFat: 7.9
+      freeSugar: 6.9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 54
+        pct: 55
       - name: "dark chocolate (70–85 %)"
-        pct: 23
-      - name: "brown rice flour"
-        pct: 12
+        pct: 22
+      - name: "maple syrup"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -115,8 +115,8 @@ nutrition:
     riboflavin: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 76.6
-    ultraProcessedPct: 23.4
+    minimallyProcessedPct: 77.7
+    ultraProcessedPct: 22.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

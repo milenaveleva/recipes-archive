@@ -35,7 +35,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37.5
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
@@ -113,10 +113,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 490
+    energyKcal: 119
+    energyKj: 500
     protein_g: 2.5
-    fat_g: 4.2
+    fat_g: 4.4
     satFat_g: 1.4
     carbs_g: 18.3
     fiber_g: 1.6
@@ -124,9 +124,9 @@ nutrition:
     sodium_mg: 82
     availableCarb_g: 16.7
   glycemic:
-    gi: 56
+    gi: 55
     gl: 9
-    giBand: medium
+    giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
@@ -144,25 +144,25 @@ nutrition:
     score: 3
     band: low
     nrf: 7.1
-    nr: 24.8
-    lim: 17.6
+    nr: 24.5
+    lim: 17.4
     penalties:
       satFat: 5.9
-      freeSugar: 8.6
-      sodium: 3.1
+      freeSugar: 8.5
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 44
+        pct: 42
       - name: "honey"
-        pct: 16
-      - name: "plain cream cheese"
+        pct: 17
+      - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 85.2
-    ultraProcessedPct: 14.8
+    minimallyProcessedPct: 85.5
+    ultraProcessedPct: 14.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

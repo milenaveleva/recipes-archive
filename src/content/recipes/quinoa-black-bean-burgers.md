@@ -128,18 +128,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 727
+    energyKcal: 169
+    energyKj: 708
     protein_g: 8.4
     fat_g: 2.8
     satFat_g: 0.4
-    carbs_g: 31.1
+    carbs_g: 30.6
     fiber_g: 6
     sugar_g: 6
     sodium_mg: 186
-    availableCarb_g: 25.1
+    availableCarb_g: 24.6
   glycemic:
-    gi: 42
+    gi: 43
     gl: 10
     giBand: low
     glBand: low
@@ -147,29 +147,29 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
     score: 7
     band: moderate
-    nrf: 64.8
-    nr: 72.1
-    lim: 7.3
+    nrf: 66.5
+    nr: 74
+    lim: 7.5
     penalties:
       satFat: 1.3
       freeSugar: 1.4
-      sodium: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 32
+        pct: 30
       - name: "quinoa"
         pct: 22
       - name: "whole-wheat breadcrumbs"
@@ -193,8 +193,8 @@ nutrition:
     selenium: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 67.8
-    ultraProcessedPct: 20.8
+    minimallyProcessedPct: 67.1
+    ultraProcessedPct: 20.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -226,7 +226,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

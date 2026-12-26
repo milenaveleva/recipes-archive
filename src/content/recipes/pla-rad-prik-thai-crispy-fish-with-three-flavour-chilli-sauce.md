@@ -43,7 +43,7 @@ ingredients:
     milliliters: 80
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.3
+    eatenFraction: 0.08
     cooking: fried
   - raw: 4 cloves garlic
     group: Three-flavour chilli sauce
@@ -118,59 +118,58 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 664
-    energyKj: 2779
-    protein_g: 43.5
-    fat_g: 14.8
-    satFat_g: 1.8
-    carbs_g: 90.5
+    energyKcal: 578
+    energyKj: 2420
+    protein_g: 41.7
+    fat_g: 6.7
+    satFat_g: 1
+    carbs_g: 89.8
     fiber_g: 3.8
     sugar_g: 12.1
     sodium_mg: 1573
-    availableCarb_g: 86.7
+    availableCarb_g: 86
   glycemic:
-    gi: 73
-    gl: 61
+    gi: 72
+    gl: 60
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 25.2
-    nr: 39.8
-    lim: 14.7
+    nrf: 24.8
+    nr: 40.9
+    lim: 16.1
     penalties:
-      satFat: 1.4
-      freeSugar: 3
-      sodium: 10.3
+      satFat: 0.9
+      freeSugar: 3.4
+      sodium: 11.8
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 44
+        pct: 49
       - name: "cod fillet"
-        pct: 23
-      - name: "sunflower oil"
-        pct: 15
+        pct: 25
+      - name: "cornstarch"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 108
-    niacin: 82
+    niacin: 81
     magnesium: 44
-    vitE: 43
     vitB6: 35
     copper: 34
     vitC: 32
@@ -178,12 +177,13 @@ nutrition:
     selenium: 31
     potassium: 24
     phosphorus: 21
+    vitE: 19
+    pantothenicAcid: 19
     zinc: 18
-    vitK: 16
-    pantothenicAcid: 16
+    vitK: 15
     iron: 12
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 98.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

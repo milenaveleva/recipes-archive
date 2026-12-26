@@ -199,23 +199,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 691
-    energyKj: 2892
-    protein_g: 21.4
-    fat_g: 13.4
+    energyKcal: 657
+    energyKj: 2750
+    protein_g: 20.8
+    fat_g: 13.1
     satFat_g: 7.7
-    carbs_g: 124.7
-    fiber_g: 13.5
-    sugar_g: 8.1
-    sodium_mg: 1091
-    availableCarb_g: 111.2
+    carbs_g: 120.6
+    fiber_g: 13.3
+    sugar_g: 8
+    sodium_mg: 1093
+    availableCarb_g: 107.3
   glycemic:
     gi: 63
-    gl: 67
+    gl: 64
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 1
@@ -230,46 +230,46 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.8
-    nr: 38.4
-    lim: 12.7
+    nrf: 27.2
+    nr: 40.5
+    lim: 13.3
     penalties:
-      satFat: 5.6
+      satFat: 5.8
       freeSugar: 0.2
-      sodium: 6.9
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "brown rice, dry, to serve"
-        pct: 42
+        pct: 41
       - name: "kidney beans"
-        pct: 23
+        pct: 21
       - name: "reduced-fat coconut milk"
-        pct: 10
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 165
+    manganese: 166
     copper: 78
     niacin: 72
-    thiamin: 58
+    thiamin: 59
     vitB6: 50
     magnesium: 48
-    phosphorus: 43
+    phosphorus: 44
     vitA: 34
     iron: 34
     zinc: 34
-    folate: 30
-    pantothenicAcid: 29
+    folate: 31
+    pantothenicAcid: 30
     selenium: 29
-    potassium: 24
+    potassium: 25
     riboflavin: 23
-    vitC: 14
+    vitC: 15
     vitE: 14
     vitK: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 87.2
-    ultraProcessedPct: 12.8
+    minimallyProcessedPct: 85.6
+    ultraProcessedPct: 14.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -280,26 +280,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.758
+    load: 16.762
     estimatedShare: 0.172
     ratios:
-      oligos: 16.758
+      oligos: 16.762
       fructose: 0.197
-      polyols: 0.325
+      polyols: 1.685
       lactose: 0
     perServing:
-      fructan_g: 3.061
+      fructan_g: 3.062
       gos_g: 0.7
       excessFructose_g: 0.029
       lactose_g: 0
-      sorbitol_g: 0.002
-      mannitol_g: 0.065
-      total_g: 3.858
+      sorbitol_g: 0.037
+      mannitol_g: 0.337
+      total_g: 4.166
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -307,6 +306,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

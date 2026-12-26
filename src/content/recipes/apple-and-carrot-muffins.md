@@ -75,16 +75,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 75
-    energyKj: 314
+    energyKcal: 74
+    energyKj: 309
     protein_g: 2.1
-    fat_g: 3.2
+    fat_g: 3.1
     satFat_g: 0.3
     carbs_g: 10.4
-    fiber_g: 2
+    fiber_g: 1.9
     sugar_g: 3.1
     sodium_mg: 86
-    availableCarb_g: 8.6
+    availableCarb_g: 8.3
   glycemic:
     gi: 47
     gl: 4
@@ -105,21 +105,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.4
-    nr: 62
+    nrf: 55.1
+    nr: 62.7
     lim: 7.6
     penalties:
       satFat: 2.3
       freeSugar: 0.3
-      sodium: 5
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "gluten-free rolled oats"
-        pct: 42
+        pct: 40
       - name: "ground almonds"
-        pct: 34
+        pct: 35
       - name: "banana"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -136,21 +136,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.663
-    estimatedShare: 0
+    load: 3.787
+    estimatedShare: 0.015
     ratios:
-      oligos: 0.557
+      oligos: 0.558
       fructose: 3.501
-      polyols: 0.163
+      polyols: 0.432
       lactose: 0
     perServing:
-      fructan_g: 0.112
-      gos_g: 0.031
+      fructan_g: 0.113
+      gos_g: 0.032
       excessFructose_g: 0.525
       lactose_g: 0
-      sorbitol_g: 0.033
-      mannitol_g: 0.017
-      total_g: 0.718
+      sorbitol_g: 0.057
+      mannitol_g: 0.086
+      total_g: 0.813
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -158,8 +158,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

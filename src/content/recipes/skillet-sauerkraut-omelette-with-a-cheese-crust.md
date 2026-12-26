@@ -103,9 +103,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 401
-    energyKj: 1679
-    protein_g: 27
+    energyKcal: 388
+    energyKj: 1624
+    protein_g: 26.4
     fat_g: 28.4
     satFat_g: 11.1
     carbs_g: 9.2
@@ -135,12 +135,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 29.1
-    nr: 57.6
-    lim: 28.5
+    nr: 58.6
+    lim: 29.4
     penalties:
-      satFat: 13.9
+      satFat: 14.3
       freeSugar: 0
-      sodium: 14.6
+      sodium: 15.1
     coverage: 1
     energySources:
       - name: "eggs"
@@ -159,8 +159,8 @@ nutrition:
     vitB12: 46
     phosphorus: 38
     calcium: 34
-    niacin: 31
     copper: 31
+    niacin: 30
     zinc: 30
     vitA: 29
     pantothenicAcid: 29
@@ -168,13 +168,13 @@ nutrition:
     iron: 24
     vitB6: 22
     folate: 22
-    vitE: 21
+    vitE: 19
     manganese: 16
     magnesium: 13
     vitD: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 52.7
+    minimallyProcessedPct: 53.4
     ultraProcessedPct: 41.4
     band: highly-processed
     containsUltraProcessed: true
@@ -205,6 +205,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

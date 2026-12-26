@@ -149,8 +149,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1140
+    energyKcal: 280
+    energyKj: 1170
     protein_g: 4.2
     fat_g: 13
     satFat_g: 2
@@ -179,21 +179,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.7
-    nr: 30.5
-    lim: 18.8
+    nrf: 11.4
+    nr: 29.8
+    lim: 18.3
     penalties:
-      satFat: 3.8
-      freeSugar: 14
+      satFat: 3.7
+      freeSugar: 13.7
       sodium: 1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 26
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 26
-      - name: "gluten-free oat flour"
-        pct: 19
+        pct: 25
+      - name: "cashews"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -44,19 +44,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1194
-    protein_g: 5
-    fat_g: 7
-    satFat_g: 1.1
-    carbs_g: 50.2
-    fiber_g: 2.7
+    energyKcal: 267
+    energyKj: 1116
+    protein_g: 4.8
+    fat_g: 6.8
+    satFat_g: 1
+    carbs_g: 47.8
+    fiber_g: 2.6
     sugar_g: 1.6
     sodium_mg: 4
-    availableCarb_g: 47.5
+    availableCarb_g: 45.2
   glycemic:
     gi: 69
-    gl: 32
+    gl: 31
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -74,19 +74,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.7
-    nr: 20.6
+    nrf: 19
+    nr: 21
     lim: 2
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
-        pct: 80
+        pct: 79
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -100,7 +100,6 @@ nutrition:
     phosphorus: 15
     zinc: 13
     pantothenicAcid: 11
-    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

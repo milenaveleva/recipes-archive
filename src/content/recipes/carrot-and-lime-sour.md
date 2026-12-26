@@ -56,8 +56,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 481
+    energyKcal: 125
+    energyKj: 522
     protein_g: 0.8
     fat_g: 0.1
     satFat_g: 0
@@ -86,19 +86,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 86.6
-    lim: 46.6
+    nrf: 36.9
+    nr: 79.7
+    lim: 42.9
     penalties:
       satFat: 0.1
-      freeSugar: 44.8
-      sodium: 1.7
+      freeSugar: 41.3
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "honey"
         pct: 74
       - name: "carrot juice"
-        pct: 22
+        pct: 20
+      - name: "lime juice"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -117,25 +119,24 @@ nutrition:
     load: 10.018
     estimatedShare: 0.042
     ratios:
-      oligos: 0.754
+      oligos: 0.761
       fructose: 9.701
       polyols: 3.056
       lactose: 0
     perServing:
-      fructan_g: 0.146
+      fructan_g: 0.147
       gos_g: 0.005
       excessFructose_g: 1.455
       lactose_g: 0
       sorbitol_g: 0.063
       mannitol_g: 0.611
-      total_g: 2.281
+      total_g: 2.282
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

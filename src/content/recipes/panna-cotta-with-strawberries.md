@@ -57,7 +57,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 270
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 40 g honey
@@ -89,16 +89,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 314
-    energyKj: 1314
+    energyKcal: 326
+    energyKj: 1363
     protein_g: 3.9
-    fat_g: 14.9
+    fat_g: 14.8
     satFat_g: 1.7
-    carbs_g: 45
-    fiber_g: 1.5
-    sugar_g: 39.8
+    carbs_g: 44.9
+    fiber_g: 1.6
+    sugar_g: 40.2
     sodium_mg: 28
-    availableCarb_g: 43.4
+    availableCarb_g: 43.3
   glycemic:
     gi: 57
     gl: 25
@@ -117,33 +117,33 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 14
-    nr: 39.2
-    lim: 25.3
+    score: 5
+    band: moderate
+    nrf: 17.6
+    nr: 41.9
+    lim: 24.3
     penalties:
-      satFat: 2.6
-      freeSugar: 22.2
+      satFat: 2.5
+      freeSugar: 21.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 48
+        pct: 47
       - name: "honey"
-        pct: 41
+        pct: 43
       - name: "strawberries"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 44
-    vitE: 37
+    vitC: 57
+    vitE: 36
     manganese: 22
     copper: 18
   processing:
-    minimallyProcessedPct: 51.6
-    ultraProcessedPct: 48.4
+    minimallyProcessedPct: 52.9
+    ultraProcessedPct: 47.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -153,21 +153,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.73
+    load: 15.155
     estimatedShare: 0
     ratios:
       oligos: 1.886
-      fructose: 16.73
+      fructose: 15.155
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.031
       gos_g: 0.535
-      excessFructose_g: 2.509
+      excessFructose_g: 2.273
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.075
+      total_g: 2.839
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -106,8 +106,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 440
-    energyKj: 1841
+    energyKcal: 447
+    energyKj: 1871
     protein_g: 7.2
     fat_g: 3.6
     satFat_g: 0.6
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 7.6
-    nr: 22.2
-    lim: 14.6
+    nrf: 7.5
+    nr: 21.8
+    lim: 14.4
     penalties:
       satFat: 0.7
-      freeSugar: 13.8
+      freeSugar: 13.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 32
+        pct: 30
       - name: "cherries"
         pct: 26
       - name: "plus 2 tbsp raw honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -175,21 +175,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.412
-    estimatedShare: 0
+    load: 31.461
+    estimatedShare: 0.518
     ratios:
       oligos: 3.47
       fructose: 17.424
-      polyols: 18.988
+      polyols: 14.037
       lactose: 0
     perServing:
       fructan_g: 0.669
       gos_g: 0.112
       excessFructose_g: 2.614
       lactose_g: 0
-      sorbitol_g: 3.798
+      sorbitol_g: 2.807
       mannitol_g: 0
-      total_g: 7.192
+      total_g: 6.202
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

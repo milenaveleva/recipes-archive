@@ -80,8 +80,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1004
+    energyKcal: 237
+    energyKj: 992
     protein_g: 9.2
     fat_g: 14.6
     satFat_g: 5.4
@@ -110,19 +110,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.2
-    nr: 40.4
-    lim: 16.2
+    nrf: 24.5
+    nr: 40.9
+    lim: 16.4
     penalties:
-      satFat: 11.3
+      satFat: 11.5
       freeSugar: 0.9
-      sodium: 3.9
+      sodium: 4
     coverage: 1
     energySources:
       - name: "ricotta cheese"
-        pct: 39
+        pct: 40
       - name: "slices whole-wheat toast bread"
-        pct: 32
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -143,8 +143,8 @@ nutrition:
     copper: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 29.4
-    ultraProcessedPct: 70.6
+    minimallyProcessedPct: 29.8
+    ultraProcessedPct: 70.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

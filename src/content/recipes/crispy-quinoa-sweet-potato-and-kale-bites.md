@@ -149,19 +149,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 91
-    energyKj: 380
+    energyKcal: 89
+    energyKj: 374
     protein_g: 3.5
-    fat_g: 3.4
+    fat_g: 3.3
     satFat_g: 0.4
-    carbs_g: 12.9
+    carbs_g: 12.6
     fiber_g: 2.5
     sugar_g: 1.8
     sodium_mg: 8
-    availableCarb_g: 10.3
+    availableCarb_g: 10.1
   glycemic:
     gi: 55
-    gl: 6
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -180,8 +180,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.1
-    nr: 64.5
+    nrf: 62.8
+    nr: 65.3
     lim: 2.5
     penalties:
       satFat: 2.1
@@ -190,10 +190,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 24
-      - name: "oat flour"
-        pct: 18
+        pct: 23
       - name: "sunflower seeds"
+        pct: 19
+      - name: "oat flour"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

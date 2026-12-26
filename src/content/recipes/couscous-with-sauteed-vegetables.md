@@ -119,19 +119,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2235
-    protein_g: 18.1
-    fat_g: 13
+    energyKcal: 516
+    energyKj: 2160
+    protein_g: 17.3
+    fat_g: 12.9
     satFat_g: 1.8
-    carbs_g: 91.7
-    fiber_g: 12.6
-    sugar_g: 14.5
+    carbs_g: 89.3
+    fiber_g: 12.8
+    sugar_g: 14.3
     sodium_mg: 32
-    availableCarb_g: 78.5
+    availableCarb_g: 75.9
   glycemic:
     gi: 56
-    gl: 43
+    gl: 42
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -149,8 +149,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.1
-    nr: 54.1
+    nrf: 53.1
+    nr: 55.1
     lim: 2
     penalties:
       satFat: 1.7
@@ -163,7 +163,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 17
       - name: "chickpeas"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -173,8 +173,8 @@ nutrition:
     niacin: 50
     vitB6: 32
     pantothenicAcid: 31
-    vitE: 30
     folate: 30
+    vitE: 26
     vitA: 25
     thiamin: 25
     magnesium: 24
@@ -199,16 +199,16 @@ nutrition:
     ratios:
       oligos: 6.135
       fructose: 2.609
-      polyols: 0.706
+      polyols: 0.791
       lactose: 0
     perServing:
       fructan_g: 1.249
       gos_g: 0.535
       excessFructose_g: 0.391
       lactose_g: 0
-      sorbitol_g: 0.141
-      mannitol_g: 0.031
-      total_g: 2.348
+      sorbitol_g: 0.034
+      mannitol_g: 0.158
+      total_g: 2.368
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

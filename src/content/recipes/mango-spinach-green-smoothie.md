@@ -168,23 +168,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 921
+    energyKcal: 225
+    energyKj: 943
     protein_g: 7
     fat_g: 7.9
     satFat_g: 0.8
-    carbs_g: 34.9
-    fiber_g: 5.8
-    sugar_g: 24.7
+    carbs_g: 34.8
+    fiber_g: 6.5
+    sugar_g: 23.7
     sodium_mg: 38
-    availableCarb_g: 29
+    availableCarb_g: 28.3
   glycemic:
     gi: 49
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 82
   nutriScore:
     grade: D
     points: 8
@@ -199,21 +199,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.6
-    nr: 74.5
-    lim: 7.9
+    nrf: 66.3
+    nr: 73.8
+    lim: 7.5
     penalties:
       satFat: 1.8
-      freeSugar: 5.3
-      sodium: 0.8
+      freeSugar: 5
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "almond butter"
-        pct: 22
+        pct: 23
       - name: "mango"
-        pct: 19
+        pct: 20
       - name: "Medjool date"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -236,7 +236,7 @@ nutrition:
     pantothenicAcid: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 89.2
+    minimallyProcessedPct: 89.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -265,7 +265,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

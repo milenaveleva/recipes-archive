@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1794
+    energyKcal: 449
+    energyKj: 1880
     protein_g: 2.7
     fat_g: 0.8
     satFat_g: 0.3
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.7
-    nr: 87.7
-    lim: 27.1
+    nrf: 57.9
+    nr: 83.7
+    lim: 25.8
     penalties:
       satFat: 0.3
-      freeSugar: 26.7
+      freeSugar: 25.5
       sodium: 0
     coverage: 1
     energySources:
       - name: "frozen bananas"
         pct: 49
       - name: "peach fruit spread"
-        pct: 17
+        pct: 16
       - name: "wild blueberry fruit spread"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,8 +148,8 @@ nutrition:
     niacin: 13
     folate: 12
   processing:
-    minimallyProcessedPct: 66.6
-    ultraProcessedPct: 33.4
+    minimallyProcessedPct: 67.2
+    ultraProcessedPct: 32.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -160,28 +160,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.175
-    estimatedShare: 0
+    load: 8.125
+    estimatedShare: 0.099
     ratios:
       oligos: 4.114
       fructose: 7.335
-      polyols: 0.84
+      polyols: 0.79
       lactose: 0
     perServing:
       fructan_g: 0.823
       gos_g: 0
       excessFructose_g: 1.1
       lactose_g: 0
-      sorbitol_g: 0.168
+      sorbitol_g: 0.158
       mannitol_g: 0
-      total_g: 2.091
+      total_g: 2.081
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

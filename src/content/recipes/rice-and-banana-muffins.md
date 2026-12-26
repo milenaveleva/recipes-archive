@@ -90,21 +90,21 @@ ingredients:
     item: grated lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 64
-    energyKj: 267
+    energyKcal: 61
+    energyKj: 257
     protein_g: 2.1
-    fat_g: 1.4
+    fat_g: 1.3
     satFat_g: 0.4
-    carbs_g: 10.7
+    carbs_g: 10.4
     fiber_g: 0.7
     sugar_g: 1.7
     sodium_mg: 54
-    availableCarb_g: 10
+    availableCarb_g: 9.6
   glycemic:
     gi: 65
     gl: 6
@@ -125,27 +125,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27
-    nr: 33.7
-    lim: 6.7
+    nrf: 29.1
+    nr: 36
+    lim: 6.9
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 52
+        pct: 49
       - name: "eggs"
-        pct: 22
+        pct: 23
       - name: "banana"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 13
   processing:
-    minimallyProcessedPct: 97.7
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -154,26 +154,25 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.233
+    load: 0.234
     estimatedShare: 0.044
     ratios:
-      oligos: 0.233
-      fructose: 0
-      polyols: 0
+      oligos: 0.234
+      fructose: 0.004
+      polyols: 0.008
       lactose: 0
     perServing:
-      fructan_g: 0.042
+      fructan_g: 0.043
       gos_g: 0.007
-      excessFructose_g: 0
+      excessFructose_g: 0.001
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.05
+      total_g: 0.052
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

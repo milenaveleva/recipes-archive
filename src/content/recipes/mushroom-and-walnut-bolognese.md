@@ -141,9 +141,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2366
-    protein_g: 15.7
+    energyKcal: 577
+    energyKj: 2416
+    protein_g: 15.5
     fat_g: 30.7
     satFat_g: 3.5
     carbs_g: 67.7
@@ -172,35 +172,35 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.7
-    nr: 56.3
-    lim: 8.7
+    nrf: 46.2
+    nr: 54.7
+    lim: 8.5
     penalties:
       satFat: 3.1
       freeSugar: 0.6
-      sodium: 4.9
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "walnuts"
         pct: 37
       - name: "spaghetti squash"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 172
     manganese: 103
-    niacin: 86
+    niacin: 85
     pantothenicAcid: 82
     vitB6: 82
     riboflavin: 66
     selenium: 65
     potassium: 44
     magnesium: 40
-    vitE: 39
     thiamin: 38
+    vitE: 37
     iron: 36
     zinc: 36
     phosphorus: 34
@@ -211,8 +211,8 @@ nutrition:
     choline: 20
     calcium: 19
   processing:
-    minimallyProcessedPct: 91.4
-    ultraProcessedPct: 7.2
+    minimallyProcessedPct: 91
+    ultraProcessedPct: 7.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -222,21 +222,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.541
-    estimatedShare: 0.657
+    load: 32.019
+    estimatedShare: 0.66
     ratios:
-      oligos: 22.928
+      oligos: 22.93
       fructose: 1.195
-      polyols: 30.541
+      polyols: 32.019
       lactose: 0
     perServing:
-      fructan_g: 4.431
+      fructan_g: 4.432
       gos_g: 0.218
       excessFructose_g: 0.179
       lactose_g: 0
-      sorbitol_g: 0.104
-      mannitol_g: 6.108
-      total_g: 11.04
+      sorbitol_g: 0.125
+      mannitol_g: 6.404
+      total_g: 11.357
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -244,7 +244,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

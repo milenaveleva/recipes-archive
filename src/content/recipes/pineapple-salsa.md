@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 9
-    energyKj: 38
+    energyKcal: 10
+    energyKj: 41
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
@@ -102,19 +102,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 156
-    nr: 157
+    nrf: 152.7
+    nr: 153.7
     lim: 1
     penalties:
       satFat: 0.3
-      freeSugar: 0.5
+      freeSugar: 0.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "pineapple"
         pct: 77
       - name: "red bell pepper"
-        pct: 15
+        pct: 14
+      - name: "lime juice"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -26,10 +26,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 13.5
-    milliliters: 14.7868
+    grams: 18.3
+    milliliters: 20
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -51,16 +51,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 66
-    energyKj: 277
+    energyKcal: 75
+    energyKj: 312
     protein_g: 2.9
-    fat_g: 5
-    satFat_g: 1.3
-    carbs_g: 3.6
+    fat_g: 6.2
+    satFat_g: 1.5
+    carbs_g: 3.2
     fiber_g: 2.9
     sugar_g: 0.7
     sodium_mg: 114
-    availableCarb_g: 0.7
+    availableCarb_g: 0.3
   glycemic:
     gi: 0
     gl: 0
@@ -70,7 +70,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -82,32 +82,33 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 135.5
-    nr: 152.8
-    lim: 17.3
+    nrf: 121.5
+    nr: 137.9
+    lim: 16.5
     penalties:
       satFat: 9.8
       freeSugar: 0
-      sodium: 7.5
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 54
       - name: "kale"
-        pct: 30
+        pct: 25
       - name: "pecorino"
-        pct: 24
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 205
+    vitK: 206
     vitC: 34
     manganese: 26
     vitA: 17
     riboflavin: 16
     calcium: 12
+    vitE: 11
   processing:
-    minimallyProcessedPct: 76.2
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -138,7 +139,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

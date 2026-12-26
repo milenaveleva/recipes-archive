@@ -112,23 +112,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 385
-    energyKj: 1610
-    protein_g: 17.4
+    energyKcal: 383
+    energyKj: 1601
+    protein_g: 16.9
     fat_g: 19.3
     satFat_g: 7.1
-    carbs_g: 41.7
+    carbs_g: 40.9
     fiber_g: 9.9
-    sugar_g: 13.2
+    sugar_g: 12.9
     sodium_mg: 881
-    availableCarb_g: 30.3
+    availableCarb_g: 29.5
   glycemic:
     gi: 32
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: -2
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 97.8
-    nr: 117
-    lim: 19.2
+    nrf: 97
+    nr: 116.3
+    lim: 19.3
     penalties:
-      satFat: 9.2
+      satFat: 9.3
       freeSugar: 0
       sodium: 10
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 27
+        pct: 26
       - name: "feta"
         pct: 26
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -167,8 +167,8 @@ nutrition:
     vitB6: 48
     manganese: 48
     riboflavin: 47
-    vitE: 41
-    niacin: 39
+    niacin: 38
+    vitE: 37
     folate: 37
     vitA: 33
     thiamin: 26
@@ -182,7 +182,7 @@ nutrition:
     selenium: 20
     vitB12: 15
   processing:
-    minimallyProcessedPct: 65.4
+    minimallyProcessedPct: 64.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -210,7 +210,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

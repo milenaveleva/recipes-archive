@@ -74,8 +74,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 94
-    energyKj: 392
+    energyKcal: 92
+    energyKj: 386
     protein_g: 2.2
     fat_g: 3.1
     satFat_g: 0.5
@@ -104,17 +104,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.7
-    nr: 51.3
-    lim: 15.6
+    nrf: 36.2
+    nr: 52
+    lim: 15.8
     penalties:
       satFat: 2.7
-      freeSugar: 11.7
+      freeSugar: 11.8
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 47
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 24
       - name: "fruit spread"
@@ -125,8 +125,8 @@ nutrition:
     vitC: 23
     manganese: 19
   processing:
-    minimallyProcessedPct: 87.2
-    ultraProcessedPct: 12.8
+    minimallyProcessedPct: 86.7
+    ultraProcessedPct: 13.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

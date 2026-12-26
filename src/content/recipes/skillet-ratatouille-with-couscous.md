@@ -58,7 +58,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 100 g red bell pepper
@@ -136,26 +136,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1829
+    energyKcal: 449
+    energyKj: 1878
     protein_g: 12.9
-    fat_g: 11.5
+    fat_g: 11.6
     satFat_g: 1.3
-    carbs_g: 74.6
-    fiber_g: 8.1
-    sugar_g: 9.6
-    sodium_mg: 15
-    availableCarb_g: 66.2
+    carbs_g: 77.4
+    fiber_g: 8.3
+    sugar_g: 10.4
+    sodium_mg: 14
+    availableCarb_g: 68.8
   glycemic:
-    gi: 61
-    gl: 39
+    gi: 60
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -167,38 +167,41 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.3
-    nr: 50.9
+    nrf: 49.2
+    nr: 50.8
     lim: 1.6
     penalties:
-      satFat: 1.5
+      satFat: 1.4
       freeSugar: 0
-      sodium: 0.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat couscous"
-        pct: 65
+        pct: 64
       - name: "sunflower oil"
         pct: 21
+      - name: "cherry tomatoes"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 67
+    vitC: 71
     manganese: 50
     niacin: 38
     copper: 38
-    vitE: 35
+    vitE: 31
     vitK: 29
-    pantothenicAcid: 24
+    pantothenicAcid: 28
     vitB6: 23
-    iron: 19
-    magnesium: 19
     thiamin: 18
+    iron: 18
+    magnesium: 18
     phosphorus: 17
-    potassium: 16
+    potassium: 17
     riboflavin: 14
     folate: 14
     zinc: 12
+    vitA: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -209,21 +212,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.746
+    load: 11.749
     estimatedShare: 0
     ratios:
-      oligos: 11.746
+      oligos: 11.749
       fructose: 2.947
-      polyols: 0.32
+      polyols: 0.045
       lactose: 0
     perServing:
       fructan_g: 2.385
       gos_g: 0.343
       excessFructose_g: 0.442
       lactose_g: 0
-      sorbitol_g: 0.064
+      sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 3.234
+      total_g: 3.179
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

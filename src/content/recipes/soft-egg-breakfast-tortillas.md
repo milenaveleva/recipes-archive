@@ -83,8 +83,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 320
-    energyKj: 1338
+    energyKcal: 318
+    energyKj: 1329
     protein_g: 17
     fat_g: 22.3
     satFat_g: 9
@@ -114,11 +114,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.3
-    nr: 39.7
-    lim: 17.5
+    nrf: 22.4
+    nr: 40
+    lim: 17.6
     penalties:
-      satFat: 14.1
+      satFat: 14.2
       freeSugar: 0
       sodium: 3.4
     coverage: 1
@@ -126,7 +126,7 @@ nutrition:
       - name: "mozzarella"
         pct: 32
       - name: "macadamia dukkah"
-        pct: 23
+        pct: 24
       - name: "eggs"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -149,7 +149,7 @@ nutrition:
     vitB6: 13
     magnesium: 11
   processing:
-    minimallyProcessedPct: 54.6
+    minimallyProcessedPct: 54.4
     ultraProcessedPct: 13.2
     band: moderately-processed
     containsUltraProcessed: true

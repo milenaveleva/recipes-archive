@@ -41,7 +41,7 @@ ingredients:
   - raw: zest of ½ lemon
     item: zest of ½ lemon
     grams: 3
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
   - raw: ½ tsp dried rosemary
@@ -65,19 +65,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1808
+    energyKcal: 411
+    energyKj: 1721
     protein_g: 14.2
     fat_g: 11.5
     satFat_g: 6.5
-    carbs_g: 69.8
-    fiber_g: 8.9
+    carbs_g: 67.2
+    fiber_g: 9
     sugar_g: 1.6
     sodium_mg: 178
-    availableCarb_g: 60.9
+    availableCarb_g: 58.2
   glycemic:
     gi: 69
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -96,19 +96,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.2
-    nr: 29.5
-    lim: 9.3
+    nrf: 21.6
+    nr: 31.3
+    lim: 9.7
     penalties:
-      satFat: 7.5
+      satFat: 7.9
       freeSugar: 0
-      sodium: 1.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-grain corn spaghetti"
-        pct: 66
+        pct: 64
       - name: "ricotta"
-        pct: 29
+        pct: 31
       - name: "grated Parmesan"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -116,12 +116,12 @@ nutrition:
   micronutrients:
     phosphorus: 27
     riboflavin: 25
+    niacin: 24
     magnesium: 24
-    niacin: 23
     selenium: 23
     vitB12: 19
+    calcium: 19
     zinc: 19
-    calcium: 18
     copper: 18
     manganese: 17
     pantothenicAcid: 14
@@ -129,8 +129,8 @@ nutrition:
     vitB6: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 66.3
-    ultraProcessedPct: 28.9
+    minimallyProcessedPct: 64.4
+    ultraProcessedPct: 30.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -140,26 +140,25 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.583
-    estimatedShare: 0.998
+    load: 3.62
+    estimatedShare: 1
     ratios:
-      oligos: 0.01
-      fructose: 0
+      oligos: 0.008
+      fructose: 0.006
       polyols: 0
-      lactose: 3.583
+      lactose: 3.62
     perServing:
       fructan_g: 0.001
       gos_g: 0.001
-      excessFructose_g: 0
-      lactose_g: 3.583
+      excessFructose_g: 0.001
+      lactose_g: 3.62
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.585
+      total_g: 3.623
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

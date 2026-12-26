@@ -23,7 +23,7 @@ ingredients:
     item: strawberries
     note: chopped
     grams: 300
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 2 Medjool dates, pitted and chopped
@@ -96,57 +96,57 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1603
-    protein_g: 20.8
-    fat_g: 16.3
+    energyKcal: 364
+    energyKj: 1524
+    protein_g: 20.7
+    fat_g: 16.2
     satFat_g: 3.9
-    carbs_g: 44.4
-    fiber_g: 12.5
-    sugar_g: 29.2
-    sodium_mg: 86
-    availableCarb_g: 31.8
+    carbs_g: 38.5
+    fiber_g: 11.7
+    sugar_g: 25.3
+    sodium_mg: 85
+    availableCarb_g: 26.8
   glycemic:
-    gi: 44
-    gl: 14
+    gi: 43
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 60.2
-    nr: 66.3
-    lim: 6.1
+    nrf: 68.2
+    nr: 74.5
+    lim: 6.4
     penalties:
-      satFat: 5.1
+      satFat: 5.4
       freeSugar: 0
       sodium: 1
     coverage: 1
     energySources:
       - name: "plain Greek yogurt"
-        pct: 30
+        pct: 32
       - name: "chia seeds"
-        pct: 26
+        pct: 27
       - name: "Medjool dates"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitC: 89
     manganese: 83
     copper: 74
-    vitC: 69
     niacin: 41
     vitB12: 38
     phosphorus: 38
@@ -155,14 +155,14 @@ nutrition:
     selenium: 31
     calcium: 25
     zinc: 23
-    potassium: 19
+    potassium: 20
     pantothenicAcid: 18
+    iron: 18
     vitB6: 17
-    iron: 17
     folate: 16
     thiamin: 15
   processing:
-    minimallyProcessedPct: 87.6
+    minimallyProcessedPct: 87
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -171,21 +171,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.952
-    estimatedShare: 0.118
+    load: 4.8
+    estimatedShare: 1
     ratios:
       oligos: 4.119
-      fructose: 4.502
+      fructose: 1.002
       polyols: 0.451
-      lactose: 3.13
+      lactose: 4.8
     perServing:
       fructan_g: 0.361
       gos_g: 0.854
-      excessFructose_g: 0.675
-      lactose_g: 3.13
+      excessFructose_g: 0.15
+      lactose_g: 4.8
       sorbitol_g: 0.09
       mannitol_g: 0
-      total_g: 5.11
+      total_g: 6.255
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

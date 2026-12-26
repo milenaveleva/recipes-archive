@@ -84,8 +84,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 69
-    energyKj: 287
+    energyKcal: 74
+    energyKj: 309
     protein_g: 0.5
     fat_g: 4.3
     satFat_g: 3.8
@@ -114,28 +114,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -21.8
-    nr: 24.7
-    lim: 46.5
+    nrf: -20.3
+    nr: 23
+    lim: 43.2
     penalties:
-      satFat: 27.6
-      freeSugar: 18.7
+      satFat: 25.6
+      freeSugar: 17.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
         pct: 57
       - name: "maple syrup"
-        pct: 19
-      - name: "cane sugar"
         pct: 18
+      - name: "cane sugar"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 13
   processing:
-    minimallyProcessedPct: 42.6
-    ultraProcessedPct: 57.4
+    minimallyProcessedPct: 42.8
+    ultraProcessedPct: 57.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -149,7 +149,7 @@ nutrition:
     estimatedShare: 0.712
     ratios:
       oligos: 0.17
-      fructose: 0.012
+      fructose: 0.011
       polyols: 0
       lactose: 0
     perServing:
@@ -159,7 +159,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.05
+      total_g: 0.049
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

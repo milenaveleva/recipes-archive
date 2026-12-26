@@ -139,18 +139,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 876
+    energyKcal: 202
+    energyKj: 847
     protein_g: 5.6
     fat_g: 6
     satFat_g: 0.9
-    carbs_g: 35
-    fiber_g: 4.3
-    sugar_g: 14.2
+    carbs_g: 33.7
+    fiber_g: 4
+    sugar_g: 13.3
     sodium_mg: 19
-    availableCarb_g: 30.3
+    availableCarb_g: 29.3
   glycemic:
-    gi: 64
+    gi: 65
     gl: 19
     giBand: medium
     glBand: medium
@@ -169,21 +169,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23
-    nr: 31.5
-    lim: 8.5
+    nrf: 23.4
+    nr: 32.2
+    lim: 8.8
     penalties:
-      satFat: 2.2
-      freeSugar: 5.9
+      satFat: 2.3
+      freeSugar: 6.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -207,21 +207,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.837
+    load: 15.141
     estimatedShare: 0
     ratios:
       oligos: 1.231
       fructose: 14.161
-      polyols: 0.676
+      polyols: 0.98
       lactose: 0
     perServing:
       fructan_g: 0.274
       gos_g: 0.091
       excessFructose_g: 2.124
       lactose_g: 0
-      sorbitol_g: 0.135
+      sorbitol_g: 0.196
       mannitol_g: 0
-      total_g: 2.625
+      total_g: 2.686
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -233,7 +233,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

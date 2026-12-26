@@ -47,7 +47,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 225
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 60 g radishes, thinly sliced
@@ -140,19 +140,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1328
-    protein_g: 8.9
-    fat_g: 3.6
+    energyKcal: 319
+    energyKj: 1335
+    protein_g: 8.8
+    fat_g: 3.7
     satFat_g: 0.5
     carbs_g: 68.1
-    fiber_g: 11.5
-    sugar_g: 21.8
-    sodium_mg: 214
-    availableCarb_g: 56.5
+    fiber_g: 10.8
+    sugar_g: 22.9
+    sodium_mg: 212
+    availableCarb_g: 57.2
   glycemic:
-    gi: 57
-    gl: 32
+    gi: 56
+    gl: 31
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -164,51 +164,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
     score: 8
     band: high
-    nrf: 82.1
-    nr: 94.3
-    lim: 12.2
+    nrf: 86.8
+    nr: 98.9
+    lim: 12.1
     penalties:
       satFat: 0.8
-      freeSugar: 8.5
+      freeSugar: 8.4
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "baby potatoes"
-        pct: 55
+        pct: 50
       - name: "raw honey"
-        pct: 15
-      - name: "pitted black olives"
-        pct: 10
+        pct: 16
+      - name: "cherry tomatoes"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 95
+    vitC: 102
     vitB6: 51
     copper: 51
     manganese: 42
-    iron: 35
-    potassium: 35
+    potassium: 36
+    iron: 34
     vitK: 32
     magnesium: 32
     niacin: 30
     folate: 29
+    vitA: 25
     thiamin: 22
     pantothenicAcid: 22
-    vitA: 18
+    vitE: 18
     riboflavin: 18
     phosphorus: 18
     zinc: 14
-    vitE: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 90.5
+    minimallyProcessedPct: 90.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -217,21 +217,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.546
-    estimatedShare: 0.064
+    load: 8.434
+    estimatedShare: 0.065
     ratios:
-      oligos: 1.372
+      oligos: 1.379
       fructose: 7.915
-      polyols: 0.631
+      polyols: 0.52
       lactose: 0
     perServing:
-      fructan_g: 0.263
+      fructan_g: 0.265
       gos_g: 0.011
       excessFructose_g: 1.187
       lactose_g: 0
-      sorbitol_g: 0.126
-      mannitol_g: 0.086
-      total_g: 1.674
+      sorbitol_g: 0.104
+      mannitol_g: 0.056
+      total_g: 1.623
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -239,8 +239,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

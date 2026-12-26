@@ -120,9 +120,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1165
-    protein_g: 11.6
+    energyKcal: 275
+    energyKj: 1151
+    protein_g: 11.2
     fat_g: 16.8
     satFat_g: 4.5
     carbs_g: 23.3
@@ -151,13 +151,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 53.6
-    lim: 13.7
+    nrf: 40.2
+    nr: 54
+    lim: 13.8
     penalties:
-      satFat: 8
+      satFat: 8.1
       freeSugar: 0.4
-      sodium: 5.2
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -165,7 +165,7 @@ nutrition:
       - name: "Parmesan"
         pct: 22
       - name: "whole-wheat breadcrumbs"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -187,8 +187,8 @@ nutrition:
     magnesium: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 63.8
-    ultraProcessedPct: 13.9
+    minimallyProcessedPct: 64.6
+    ultraProcessedPct: 13.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -203,28 +203,27 @@ nutrition:
     ratios:
       oligos: 6.905
       fructose: 0.122
-      polyols: 6.297
-      lactose: 0.023
+      polyols: 6.725
+      lactose: 0.135
     perServing:
       fructan_g: 1.314
       gos_g: 0.09
       excessFructose_g: 0.018
-      lactose_g: 0.023
-      sorbitol_g: 0.236
-      mannitol_g: 1.259
-      total_g: 2.94
+      lactose_g: 0.135
+      sorbitol_g: 0.071
+      mannitol_g: 1.345
+      total_g: 2.973
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

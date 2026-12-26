@@ -102,26 +102,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 480
-    energyKj: 2008
-    protein_g: 12.3
-    fat_g: 18.5
+    energyKcal: 470
+    energyKj: 1967
+    protein_g: 11.8
+    fat_g: 18.3
     satFat_g: 2.7
-    carbs_g: 72.4
-    fiber_g: 10
-    sugar_g: 13.9
+    carbs_g: 69.4
+    fiber_g: 9.7
+    sugar_g: 13.7
     sodium_mg: 209
-    availableCarb_g: 62.4
+    availableCarb_g: 59.7
   glycemic:
-    gi: 60
-    gl: 36
+    gi: 59
+    gl: 35
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -132,11 +132,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
-    nr: 47.7
-    lim: 4.7
+    nrf: 43.4
+    nr: 48.2
+    lim: 4.8
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 0
       sodium: 1.9
     coverage: 1
@@ -144,7 +144,7 @@ nutrition:
       - name: "farro"
         pct: 57
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 26
       - name: "oranges"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -199,7 +199,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

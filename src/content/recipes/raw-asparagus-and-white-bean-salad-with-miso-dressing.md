@@ -167,23 +167,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 316
-    energyKj: 1324
-    protein_g: 13.5
+    energyKcal: 322
+    energyKj: 1346
+    protein_g: 13.4
     fat_g: 19.8
     satFat_g: 2.1
-    carbs_g: 27.5
+    carbs_g: 27.1
     fiber_g: 9.4
-    sugar_g: 6.8
+    sugar_g: 6.6
     sodium_mg: 231
-    availableCarb_g: 18.1
+    availableCarb_g: 17.6
   glycemic:
     gi: 38
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -4
@@ -198,19 +198,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.9
-    nr: 66
-    lim: 8.2
+    nrf: 56.9
+    nr: 64.9
+    lim: 8
     penalties:
       satFat: 3.3
       freeSugar: 1.6
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "almonds"
-        pct: 42
+        pct: 43
       - name: "cannellini beans"
-        pct: 19
+        pct: 18
       - name: "sesame oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -244,21 +244,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.51
-    estimatedShare: 0.803
+    load: 13.438
+    estimatedShare: 0.802
     ratios:
-      oligos: 13.51
-      fructose: 3.742
-      polyols: 0.511
+      oligos: 13.438
+      fructose: 3.739
+      polyols: 0.527
       lactose: 0
     perServing:
-      fructan_g: 2.659
+      fructan_g: 2.644
       gos_g: 0.232
       excessFructose_g: 0.561
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.102
-      total_g: 3.555
+      mannitol_g: 0.105
+      total_g: 3.543
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

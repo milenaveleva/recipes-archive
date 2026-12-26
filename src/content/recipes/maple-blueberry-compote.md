@@ -35,16 +35,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 177
+    energyKcal: 41
+    energyKj: 171
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 10.9
-    fiber_g: 0.7
-    sugar_g: 8.9
+    carbs_g: 10.1
+    fiber_g: 0.5
+    sugar_g: 8.4
     sodium_mg: 1
-    availableCarb_g: 10.2
+    availableCarb_g: 9.5
   glycemic:
     gi: 54
     gl: 5
@@ -54,7 +54,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -65,19 +65,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.4
-    nr: 21.9
-    lim: 29.2
+    nrf: -8.9
+    nr: 21.5
+    lim: 30.3
     penalties:
       satFat: 0.1
-      freeSugar: 29
+      freeSugar: 30.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "maple syrup"
-        pct: 62
+        pct: 67
       - name: "fresh blueberries"
-        pct: 38
+        pct: 33
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -112,7 +112,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

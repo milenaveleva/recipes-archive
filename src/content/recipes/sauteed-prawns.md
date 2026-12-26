@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ¼ tsp black pepper, freshly ground
@@ -46,11 +46,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 111
-    energyKj: 464
-    protein_g: 15.5
+    energyKcal: 109
+    energyKj: 456
+    protein_g: 14.7
     fat_g: 4.1
-    satFat_g: 0.8
+    satFat_g: 0.9
     carbs_g: 3.4
     fiber_g: 0
     sugar_g: 3.3
@@ -70,32 +70,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 7
     band: moderate
-    nrf: 61.4
-    nr: 77.6
-    lim: 16.2
+    nrf: 64.2
+    nr: 80.9
+    lim: 16.8
     penalties:
-      satFat: 3.7
-      freeSugar: 5.9
-      sodium: 6.5
+      satFat: 4.1
+      freeSugar: 6.1
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "large prawns"
-        pct: 73
+        pct: 72
       - name: "olive oil"
-        pct: 27
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 16
-    vitE: 14
-    iron: 12
+    vitE: 18
+    niacin: 15
+    iron: 11
     magnesium: 11
     calcium: 10
   processing:
@@ -127,8 +127,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

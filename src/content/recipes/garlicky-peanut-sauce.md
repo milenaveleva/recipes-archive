@@ -74,7 +74,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: ½ tsp chilli powder
@@ -99,11 +99,11 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 532
-    energyKj: 2225
+    energyKcal: 550
+    energyKj: 2301
     protein_g: 13.7
     fat_g: 46.4
-    satFat_g: 8.1
+    satFat_g: 8.2
     carbs_g: 20.9
     fiber_g: 2.9
     sugar_g: 11.8
@@ -130,17 +130,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.9
-    nr: 23
-    lim: 18.2
+    nrf: 4.7
+    nr: 22.4
+    lim: 17.7
     penalties:
-      satFat: 7.6
+      satFat: 7.4
       freeSugar: 2.3
-      sodium: 8.2
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "smooth natural peanut butter"
-        pct: 56
+        pct: 57
       - name: "toasted sesame oil"
         pct: 23
       - name: "garlic-infused olive oil"
@@ -150,7 +150,7 @@ nutrition:
   micronutrients:
     niacin: 58
     manganese: 49
-    vitE: 40
+    vitE: 41
     copper: 26
     magnesium: 25
     phosphorus: 17
@@ -160,7 +160,7 @@ nutrition:
     zinc: 14
     riboflavin: 13
   processing:
-    minimallyProcessedPct: 97.1
+    minimallyProcessedPct: 97
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -173,23 +173,24 @@ nutrition:
     estimatedShare: 0.817
     ratios:
       oligos: 1.503
-      fructose: 0.072
+      fructose: 0.047
       polyols: 0.006
       lactose: 0
     perServing:
       fructan_g: 0.397
       gos_g: 0.05
-      excessFructose_g: 0.011
+      excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.459
+      total_g: 0.455
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

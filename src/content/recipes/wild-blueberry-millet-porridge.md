@@ -76,8 +76,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 340
-    energyKj: 1424
+    energyKcal: 339
+    energyKj: 1420
     protein_g: 9.5
     fat_g: 2.6
     satFat_g: 0.5
@@ -94,8 +94,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -104,11 +104,11 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 16.7
-    nr: 22.5
-    lim: 5.8
+    score: 5
+    band: moderate
+    nrf: 16.8
+    nr: 22.6
+    lim: 5.9
     penalties:
       satFat: 0.7
       freeSugar: 5.1
@@ -118,9 +118,9 @@ nutrition:
       - name: "millet"
         pct: 83
       - name: "raw honey"
-        pct: 9
+        pct: 10
       - name: "wild blueberries"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -132,9 +132,9 @@ nutrition:
     selenium: 19
     thiamin: 18
     phosphorus: 15
+    pantothenicAcid: 13
     iron: 13
     folate: 12
-    pantothenicAcid: 10
     vitB6: 10
   processing:
     minimallyProcessedPct: 100

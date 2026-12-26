@@ -34,8 +34,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 6
-    energyKj: 24
+    energyKcal: 8
+    energyKj: 33
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
@@ -64,13 +64,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 207.1
-    nr: 238.5
-    lim: 31.4
+    nrf: 177
+    nr: 199.6
+    lim: 22.6
     penalties:
-      satFat: 0.9
-      freeSugar: 22.9
-      sodium: 7.6
+      satFat: 0.7
+      freeSugar: 16.5
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "lemon juice"

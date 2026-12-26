@@ -113,19 +113,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1356
-    protein_g: 14.4
+    energyKcal: 316
+    energyKj: 1324
+    protein_g: 14.1
     fat_g: 15
     satFat_g: 2.1
-    carbs_g: 35.8
+    carbs_g: 34.5
     fiber_g: 6.8
     sugar_g: 1
     sodium_mg: 15
-    availableCarb_g: 29
+    availableCarb_g: 27.7
   glycemic:
     gi: 17
-    gl: 5
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -144,19 +144,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.3
-    nr: 35
-    lim: 3.7
+    nrf: 31.9
+    nr: 35.7
+    lim: 3.8
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 0.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 53
+        pct: 51
       - name: "tahini"
-        pct: 26
+        pct: 28
       - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)

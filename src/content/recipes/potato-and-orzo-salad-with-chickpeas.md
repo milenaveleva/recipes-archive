@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 86 g chickpeas, dry
@@ -155,23 +155,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1836
-    protein_g: 15
+    energyKcal: 425
+    energyKj: 1777
+    protein_g: 14.7
     fat_g: 13.6
-    satFat_g: 1.8
-    carbs_g: 69.1
-    fiber_g: 11
-    sugar_g: 7.6
+    satFat_g: 1.9
+    carbs_g: 66.4
+    fiber_g: 10.8
+    sugar_g: 7.4
     sodium_mg: 160
-    availableCarb_g: 58
+    availableCarb_g: 55.5
   glycemic:
     gi: 52
-    gl: 29
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: -1
@@ -186,21 +186,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.4
-    nr: 42.8
-    lim: 4.4
+    nrf: 39.3
+    nr: 43.9
+    lim: 4.6
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0.8
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "baby potatoes"
-        pct: 30
-      - name: "chickpeas"
-        pct: 19
+        pct: 28
       - name: "tahini"
-        pct: 19
+        pct: 21
+      - name: "whole-wheat orzo"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -208,9 +208,9 @@ nutrition:
     copper: 73
     niacin: 42
     vitB6: 40
+    selenium: 39
     thiamin: 37
     vitC: 35
-    selenium: 34
     folate: 28
     phosphorus: 28
     magnesium: 24
@@ -219,7 +219,6 @@ nutrition:
     pantothenicAcid: 20
     iron: 20
     riboflavin: 16
-    vitK: 10
     calcium: 10
   processing:
     minimallyProcessedPct: 97.6

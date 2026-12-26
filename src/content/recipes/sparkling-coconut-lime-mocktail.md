@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 78
-    energyKj: 324
+    energyKcal: 79
+    energyKj: 330
     protein_g: 1.3
     fat_g: 0.5
     satFat_g: 0.2
@@ -102,19 +102,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.7
-    nr: 58.7
-    lim: 40
+    nrf: 18.4
+    nr: 57.7
+    lim: 39.4
     penalties:
       satFat: 1.5
-      freeSugar: 31.2
-      sodium: 7.2
+      freeSugar: 30.7
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 42
+        pct: 44
       - name: "coconut water"
-        pct: 29
+        pct: 25
       - name: "pomegranate seeds"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,6 +154,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

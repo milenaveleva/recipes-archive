@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 50 g baby spinach
@@ -112,18 +112,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 993
-    energyKj: 4154
-    protein_g: 42
+    energyKcal: 1001
+    energyKj: 4187
+    protein_g: 41.2
     fat_g: 55.9
     satFat_g: 21.4
-    carbs_g: 92
-    fiber_g: 15.6
-    sugar_g: 22.7
-    sodium_mg: 1170
-    availableCarb_g: 76.3
+    carbs_g: 90.9
+    fiber_g: 15.4
+    sugar_g: 23.4
+    sodium_mg: 1168
+    availableCarb_g: 75.5
   glycemic:
-    gi: 44
+    gi: 43
     gl: 32
     giBand: low
     glBand: high
@@ -143,17 +143,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.4
-    nr: 48.4
-    lim: 16
+    nrf: 33.2
+    nr: 49.1
+    lim: 15.9
     penalties:
-      satFat: 10.8
+      satFat: 10.7
       freeSugar: 0.1
       sodium: 5.1
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 31
+        pct: 30
       - name: "whole-wheat orzo"
         pct: 28
       - name: "extra virgin olive oil"
@@ -165,24 +165,24 @@ nutrition:
     selenium: 158
     copper: 138
     vitK: 129
-    niacin: 99
+    niacin: 98
     phosphorus: 82
+    vitC: 63
     calcium: 63
-    vitC: 58
-    magnesium: 58
     zinc: 58
+    magnesium: 57
     thiamin: 52
     riboflavin: 49
     potassium: 44
+    vitA: 43
     vitB6: 43
-    iron: 42
-    vitE: 39
-    vitA: 38
+    vitE: 42
+    iron: 41
     pantothenicAcid: 37
     folate: 36
     vitB12: 18
   processing:
-    minimallyProcessedPct: 69
+    minimallyProcessedPct: 69.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -194,23 +194,22 @@ nutrition:
     load: 22.315
     estimatedShare: 0
     ratios:
-      oligos: 6.065
+      oligos: 6.07
       fructose: 22.298
       polyols: 0.016
       lactose: 1
     perServing:
-      fructan_g: 0.825
+      fructan_g: 0.826
       gos_g: 0.692
       excessFructose_g: 3.345
       lactose_g: 1
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 5.865
+      total_g: 5.866
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

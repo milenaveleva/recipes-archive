@@ -31,7 +31,7 @@ ingredients:
     note: divided
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: grilled
   - raw: 1½ tbsp extra virgin olive oil
@@ -92,11 +92,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 488
+    energyKcal: 125
+    energyKj: 521
     protein_g: 2.4
     fat_g: 7.1
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 13.4
     fiber_g: 1.5
     sugar_g: 4.5
@@ -116,15 +116,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 26.3
-    nr: 31.4
+    nrf: 24.8
+    nr: 29.8
     lim: 5.1
     penalties:
       satFat: 4.7
@@ -133,11 +133,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet corn"
-        pct: 53
+        pct: 55
       - name: "garlic-infused olive oil"
-        pct: 34
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -174,7 +174,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -70,26 +70,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1084
-    protein_g: 15.7
-    fat_g: 5.5
+    energyKcal: 251
+    energyKj: 1049
+    protein_g: 15.5
+    fat_g: 5.4
     satFat_g: 1.8
-    carbs_g: 38.2
+    carbs_g: 36.5
     fiber_g: 3
     sugar_g: 0.5
     sodium_mg: 340
-    availableCarb_g: 35.1
+    availableCarb_g: 33.5
   glycemic:
     gi: 68
-    gl: 24
+    gl: 23
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -100,19 +100,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.2
-    nr: 55.4
-    lim: 9.2
+    nrf: 47.6
+    nr: 57
+    lim: 9.4
     penalties:
       satFat: 3.5
       freeSugar: 0
-      sodium: 5.7
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 61
+        pct: 60
       - name: "fresh red tuna fillet"
-        pct: 31
+        pct: 32
       - name: "nori sheets"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)

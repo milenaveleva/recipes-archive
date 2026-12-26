@@ -20,7 +20,7 @@ ingredients:
     item: strawberries
     note: fresh or thawed, hulled
     grams: 75
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: juiced
@@ -71,23 +71,23 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 32
-    energyKj: 136
+    energyKcal: 33
+    energyKj: 139
     protein_g: 1.6
-    fat_g: 0.5
+    fat_g: 0.4
     satFat_g: 0.1
     carbs_g: 6
     fiber_g: 0.4
-    sugar_g: 4.2
-    sodium_mg: 29
+    sugar_g: 4.5
+    sodium_mg: 28
     availableCarb_g: 5.5
   glycemic:
-    gi: 33
+    gi: 32
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: -2
@@ -95,32 +95,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 10
     band: excellent
-    nrf: 235.1
-    nr: 265.9
-    lim: 30.8
+    nrf: 220.2
+    nr: 251.9
+    lim: 31.7
     penalties:
-      satFat: 0.9
-      freeSugar: 26
-      sodium: 3.9
-    coverage: 1
+      satFat: 0.8
+      freeSugar: 27.2
+      sodium: 3.7
+    coverage: 0.1
     energySources:
       - name: "strawberries"
-        pct: 44
+        pct: 41
       - name: "tomato"
-        pct: 19
+        pct: 20
       - name: "parsley"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 295
-    vitC: 74
+    vitC: 84
     vitA: 18
     folate: 15
     manganese: 14
@@ -133,32 +132,32 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 1.959
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.804
     estimatedShare: 0
     ratios:
       oligos: 0.086
-      fructose: 1.959
+      fructose: 0.804
       polyols: 0.66
       lactose: 0
     perServing:
       fructan_g: 0.006
       gos_g: 0.011
-      excessFructose_g: 0.294
+      excessFructose_g: 0.121
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.132
-      total_g: 0.443
+      total_g: 0.27
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

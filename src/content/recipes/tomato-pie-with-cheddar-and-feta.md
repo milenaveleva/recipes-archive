@@ -100,7 +100,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 100 g feta
@@ -146,18 +146,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 401
-    energyKj: 1677
-    protein_g: 15.3
+    energyKcal: 394
+    energyKj: 1647
+    protein_g: 15.2
     fat_g: 25.8
     satFat_g: 8.2
-    carbs_g: 27.1
+    carbs_g: 27.4
     fiber_g: 4.4
-    sugar_g: 2
+    sugar_g: 2.2
     sodium_mg: 453
-    availableCarb_g: 22.7
+    availableCarb_g: 23.1
   glycemic:
-    gi: 69
+    gi: 68
     gl: 15
     giBand: medium
     glBand: medium
@@ -176,19 +176,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.1
-    nr: 37.2
-    lim: 15.1
+    nrf: 23
+    nr: 38.4
+    lim: 15.4
     penalties:
-      satFat: 10.2
+      satFat: 10.4
       freeSugar: 0
-      sodium: 4.9
+      sodium: 5
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 30
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
+      - name: "whole-wheat flour"
+        pct: 29
       - name: "cheddar"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -206,16 +206,16 @@ nutrition:
     vitB12: 20
     calcium: 17
     thiamin: 16
+    vitA: 15
     magnesium: 15
-    vitA: 14
-    vitC: 13
+    vitC: 14
     vitB6: 13
     pantothenicAcid: 12
     iron: 11
     folate: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 68.5
+    minimallyProcessedPct: 68.2
     ultraProcessedPct: 20.3
     band: highly-processed
     containsUltraProcessed: true
@@ -227,10 +227,10 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.813
+    load: 1.814
     estimatedShare: 0
     ratios:
-      oligos: 1.813
+      oligos: 1.814
       fructose: 0.6
       polyols: 0
       lactose: 0.088
@@ -248,9 +248,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

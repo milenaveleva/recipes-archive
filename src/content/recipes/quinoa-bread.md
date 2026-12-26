@@ -95,21 +95,21 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 948
-    protein_g: 8.9
-    fat_g: 8.1
+    energyKcal: 223
+    energyKj: 932
+    protein_g: 8.7
+    fat_g: 7.9
     satFat_g: 1.3
-    carbs_g: 33
-    fiber_g: 6
-    sugar_g: 1.1
+    carbs_g: 32.1
+    fiber_g: 5.9
+    sugar_g: 1
     sodium_mg: 183
-    availableCarb_g: 27
+    availableCarb_g: 26.1
   glycemic:
     gi: 53
     gl: 14
@@ -130,21 +130,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 47
-    lim: 6.4
+    nrf: 41.1
+    nr: 47.6
+    lim: 6.5
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 38
+        pct: 36
       - name: "oat flour"
-        pct: 33
+        pct: 34
       - name: "pumpkin seeds"
-        pct: 23
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -190,7 +190,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

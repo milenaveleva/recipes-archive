@@ -34,9 +34,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 366
-    energyKj: 1532
-    protein_g: 23.8
+    energyKcal: 361
+    energyKj: 1511
+    protein_g: 22.9
     fat_g: 29.7
     satFat_g: 17.9
     carbs_g: 0.6
@@ -53,7 +53,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: E
-    points: 19
+    points: 20
     category: general
     version: "2023"
     coverage: 1
@@ -64,19 +64,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.5
-    nr: 37.6
-    lim: 32.1
+    nrf: 5.1
+    nr: 37.7
+    lim: 32.6
     penalties:
-      satFat: 24.4
+      satFat: 24.8
       freeSugar: 0
-      sodium: 7.7
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "grated gouda"
-        pct: 80
+        pct: 81
       - name: "eggs"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -86,13 +86,13 @@ nutrition:
     phosphorus: 41
     riboflavin: 36
     zinc: 32
-    niacin: 25
+    niacin: 24
     choline: 24
     vitA: 23
     pantothenicAcid: 16
   processing:
-    minimallyProcessedPct: 19.5
-    ultraProcessedPct: 80.5
+    minimallyProcessedPct: 19.2
+    ultraProcessedPct: 80.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -121,7 +121,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

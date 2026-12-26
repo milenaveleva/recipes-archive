@@ -115,16 +115,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 955
-    energyKj: 3997
-    protein_g: 28.8
+    energyKcal: 953
+    energyKj: 3986
+    protein_g: 28.5
     fat_g: 49.1
     satFat_g: 10.2
-    carbs_g: 103.9
+    carbs_g: 103.7
     fiber_g: 7.9
-    sugar_g: 13.3
-    sodium_mg: 1049
-    availableCarb_g: 96
+    sugar_g: 14.8
+    sodium_mg: 1634
+    availableCarb_g: 94.3
   glycemic:
     gi: 63
     gl: 60
@@ -133,8 +133,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -146,13 +146,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
-    nr: 30.7
-    lim: 10.1
+    nrf: 18.8
+    nr: 31.6
+    lim: 12.8
     penalties:
       satFat: 5.3
       freeSugar: 0
-      sodium: 4.8
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -164,29 +164,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 73
+    vitE: 64
     copper: 59
     niacin: 54
     riboflavin: 45
     vitK: 39
+    potassium: 38
     pantothenicAcid: 37
     phosphorus: 31
-    vitC: 29
+    vitC: 30
     calcium: 29
     selenium: 29
-    magnesium: 25
-    potassium: 25
+    magnesium: 26
     manganese: 25
     vitB6: 22
     zinc: 20
     vitA: 16
     folate: 14
     thiamin: 13
-    iron: 11
+    iron: 13
     vitB12: 10
   processing:
-    minimallyProcessedPct: 27.2
-    ultraProcessedPct: 15.9
+    minimallyProcessedPct: 27
+    ultraProcessedPct: 16.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,21 +196,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.912
-    estimatedShare: 0.541
+    load: 12.907
+    estimatedShare: 0.542
     ratios:
-      oligos: 12.912
+      oligos: 12.907
       fructose: 2.624
-      polyols: 7.805
-      lactose: 0.038
+      polyols: 6.595
+      lactose: 0.225
     perServing:
-      fructan_g: 2.226
+      fructan_g: 2.225
       gos_g: 0.545
       excessFructose_g: 0.394
-      lactose_g: 0.038
-      sorbitol_g: 0.086
-      mannitol_g: 1.561
-      total_g: 4.849
+      lactose_g: 0.225
+      sorbitol_g: 0.084
+      mannitol_g: 1.319
+      total_g: 4.792
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -218,7 +218,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

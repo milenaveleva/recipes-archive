@@ -73,23 +73,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 242
-    energyKj: 1011
-    protein_g: 5.9
+    energyKcal: 239
+    energyKj: 1002
+    protein_g: 5.8
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 56.5
-    fiber_g: 5.8
-    sugar_g: 11.9
+    carbs_g: 56.4
+    fiber_g: 5.9
+    sugar_g: 12.9
     sodium_mg: 92
-    availableCarb_g: 50.7
+    availableCarb_g: 49.5
   glycemic:
-    gi: 85
+    gi: 86
     gl: 41
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
     grade: B
     points: 1
@@ -104,8 +104,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 94.9
-    nr: 96.9
+    nrf: 95.8
+    nr: 97.8
     lim: 2
     penalties:
       satFat: 0.2
@@ -114,9 +114,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 89
+        pct: 90
       - name: "button mushrooms"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -129,7 +129,7 @@ nutrition:
     manganese: 34
     riboflavin: 32
     niacin: 29
-    potassium: 24
+    potassium: 23
     thiamin: 19
     selenium: 16
     phosphorus: 15
@@ -151,16 +151,16 @@ nutrition:
     ratios:
       oligos: 6.816
       fructose: 0.133
-      polyols: 5.464
+      polyols: 4.616
       lactose: 0
     perServing:
       fructan_g: 1.342
       gos_g: 0.021
       excessFructose_g: 0.02
       lactose_g: 0
-      sorbitol_g: 0.06
-      mannitol_g: 1.093
-      total_g: 2.536
+      sorbitol_g: 0.059
+      mannitol_g: 0.923
+      total_g: 2.365
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -168,7 +168,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

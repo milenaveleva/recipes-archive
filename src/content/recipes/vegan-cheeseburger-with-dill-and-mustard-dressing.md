@@ -158,23 +158,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2232
+    energyKcal: 523
+    energyKj: 2187
     protein_g: 21
     fat_g: 23.5
     satFat_g: 5.9
-    carbs_g: 62.1
+    carbs_g: 62.6
     fiber_g: 12
     sugar_g: 17.2
     sodium_mg: 1403
-    availableCarb_g: 50.3
+    availableCarb_g: 50.6
   glycemic:
-    gi: 62
+    gi: 61
     gl: 31
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: C
     points: 5
@@ -188,17 +188,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.2
-    nr: 50.2
-    lim: 20
+    nrf: 31.1
+    nr: 51.8
+    lim: 20.7
     penalties:
-      satFat: 5.5
-      freeSugar: 3
-      sodium: 11.4
+      satFat: 5.7
+      freeSugar: 3.3
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "whole-wheat hamburger buns"
-        pct: 33
+        pct: 34
       - name: "vegan burger patties"
         pct: 30
       - name: "extra virgin olive oil"
@@ -208,23 +208,23 @@ nutrition:
   micronutrients:
     copper: 64
     manganese: 52
-    vitE: 51
+    vitE: 50
     magnesium: 39
     niacin: 34
     iron: 28
-    potassium: 26
+    potassium: 27
     phosphorus: 21
     vitK: 20
     calcium: 19
     zinc: 17
+    vitC: 16
     folate: 15
-    vitC: 14
     pantothenicAcid: 12
     thiamin: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 17.8
-    ultraProcessedPct: 74.3
+    minimallyProcessedPct: 18.3
+    ultraProcessedPct: 74.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -237,21 +237,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.556
-    estimatedShare: 0.13
+    load: 6.575
+    estimatedShare: 0.132
     ratios:
-      oligos: 6.556
+      oligos: 6.575
       fructose: 5.592
       polyols: 0.008
       lactose: 0
     perServing:
-      fructan_g: 0.724
-      gos_g: 0.903
+      fructan_g: 0.727
+      gos_g: 0.904
       excessFructose_g: 0.839
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.002
-      total_g: 2.467
+      total_g: 2.471
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -259,7 +259,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

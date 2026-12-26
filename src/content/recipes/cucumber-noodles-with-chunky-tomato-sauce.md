@@ -76,8 +76,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 57
-    energyKj: 240
+    energyKcal: 63
+    energyKj: 263
     protein_g: 2.7
     fat_g: 0.6
     satFat_g: 0.1
@@ -85,7 +85,7 @@ nutrition:
     fiber_g: 2.8
     sugar_g: 6.7
     sodium_mg: 11
-    availableCarb_g: 10.2
+    availableCarb_g: 10.3
   glycemic:
     gi: 36
     gl: 3
@@ -107,19 +107,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 155.6
-    nr: 157.7
-    lim: 2.2
+    nrf: 142.1
+    nr: 144.1
+    lim: 2
     penalties:
-      satFat: 1.1
+      satFat: 1
       freeSugar: 0.2
-      sodium: 0.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "English cucumber"
-        pct: 52
+        pct: 54
       - name: "tomatoes"
-        pct: 39
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -147,7 +147,7 @@ nutrition:
     ratios:
       oligos: 1.382
       fructose: 2.564
-      polyols: 1
+      polyols: 0.071
       lactose: 0
     perServing:
       fructan_g: 0.271
@@ -155,8 +155,8 @@ nutrition:
       excessFructose_g: 0.385
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 0.2
-      total_g: 0.863
+      mannitol_g: 0.014
+      total_g: 0.677
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

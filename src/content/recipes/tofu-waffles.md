@@ -74,23 +74,23 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 222
-    energyKj: 928
+    energyKcal: 231
+    energyKj: 965
     protein_g: 21.4
     fat_g: 11.2
     satFat_g: 1.6
-    carbs_g: 13.3
+    carbs_g: 13
     fiber_g: 3.8
     sugar_g: 1.5
     sodium_mg: 23
-    availableCarb_g: 9.6
+    availableCarb_g: 9.2
   glycemic:
-    gi: 80
+    gi: 79
     gl: 7
     giBand: high
     glBand: low
@@ -110,21 +110,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.8
-    nr: 72.9
-    lim: 4.1
+    nrf: 66.1
+    nr: 70.1
+    lim: 4
     penalties:
-      satFat: 3.7
+      satFat: 3.6
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 74
+        pct: 76
       - name: "cornstarch"
-        pct: 14
+        pct: 12
       - name: "nutritional yeast"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -141,7 +141,7 @@ nutrition:
     folate: 15
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 26.3
+    minimallyProcessedPct: 24.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -155,21 +155,22 @@ nutrition:
     ratios:
       oligos: 3.549
       fructose: 0.049
-      polyols: 0.01
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.58
       gos_g: 0.211
       excessFructose_g: 0.007
       lactose_g: 0
-      sorbitol_g: 0.002
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.8
+      total_g: 0.798
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 150 g mozzarella
@@ -123,26 +123,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2716
-    protein_g: 26.3
+    energyKcal: 634
+    energyKj: 2652
+    protein_g: 25.8
     fat_g: 24.1
     satFat_g: 9.3
-    carbs_g: 83.4
-    fiber_g: 11
-    sugar_g: 3.5
-    sodium_mg: 433
-    availableCarb_g: 72.4
+    carbs_g: 83.7
+    fiber_g: 10.8
+    sugar_g: 4
+    sodium_mg: 432
+    availableCarb_g: 73
   glycemic:
     gi: 66
-    gl: 48
+    gl: 47
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -154,26 +154,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.2
-    nr: 36.5
-    lim: 10.3
+    nrf: 27.9
+    nr: 38.5
+    lim: 10.6
     penalties:
-      satFat: 7.2
+      satFat: 7.4
       freeSugar: 0.2
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "durum wheat semolina"
-        pct: 20
+        pct: 21
       - name: "mozzarella"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 142
-    niacin: 58
+    niacin: 57
     copper: 52
     thiamin: 45
     zinc: 38
@@ -182,15 +182,15 @@ nutrition:
     magnesium: 31
     folate: 30
     riboflavin: 26
+    vitE: 24
     calcium: 24
+    vitC: 23
     vitB6: 22
-    iron: 22
-    vitE: 21
-    vitC: 20
+    iron: 21
     vitK: 20
+    vitA: 17
     pantothenicAcid: 16
     vitB12: 15
-    vitA: 14
     potassium: 14
   processing:
     minimallyProcessedPct: 77.6
@@ -202,30 +202,31 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.679
+    load: 4.682
     estimatedShare: 0
     ratios:
-      oligos: 4.679
+      oligos: 4.682
       fructose: 1.329
-      polyols: 0.005
+      polyols: 0
       lactose: 0.133
     perServing:
-      fructan_g: 1.055
+      fructan_g: 1.056
       gos_g: 0.347
       excessFructose_g: 0.199
       lactose_g: 0.133
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.735
+      total_g: 1.734
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

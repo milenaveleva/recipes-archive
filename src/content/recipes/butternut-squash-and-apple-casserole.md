@@ -174,18 +174,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 97
-    energyKj: 407
+    energyKcal: 102
+    energyKj: 428
     protein_g: 2
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 24.8
+    carbs_g: 24.7
     fiber_g: 3.8
-    sugar_g: 11.7
+    sugar_g: 11.6
     sodium_mg: 69
     availableCarb_g: 20.6
   glycemic:
-    gi: 53
+    gi: 54
     gl: 10
     giBand: low
     glBand: low
@@ -198,26 +198,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: high
-    nrf: 140.8
-    nr: 156.7
-    lim: 15.9
+    nrf: 133.8
+    nr: 149
+    lim: 15.1
     penalties:
       satFat: 0.4
-      freeSugar: 12.4
-      sodium: 3.1
+      freeSugar: 11.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "butternut squash"
-        pct: 43
+        pct: 44
       - name: "raw honey"
-        pct: 22
+        pct: 23
       - name: "apple"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -248,9 +248,9 @@ nutrition:
     band: high
     lowFodmap: false
     load: 8.629
-    estimatedShare: 0.676
+    estimatedShare: 0.666
     ratios:
-      oligos: 5.079
+      oligos: 5.08
       fructose: 7.832
       polyols: 8.629
       lactose: 0
@@ -259,9 +259,9 @@ nutrition:
       gos_g: 0.054
       excessFructose_g: 1.175
       lactose_g: 0
-      sorbitol_g: 0.063
+      sorbitol_g: 0.091
       mannitol_g: 1.726
-      total_g: 3.979
+      total_g: 4.007
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 60 g sunflower seeds
@@ -93,22 +93,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 221
-    energyKj: 925
-    protein_g: 5.2
+    energyKj: 923
+    protein_g: 5.1
     fat_g: 16.1
     satFat_g: 4.2
-    carbs_g: 15.7
+    carbs_g: 15.4
     fiber_g: 2.9
     sugar_g: 8.6
     sodium_mg: 8
-    availableCarb_g: 12.8
+    availableCarb_g: 12.5
   glycemic:
-    gi: 82
+    gi: 83
     gl: 10
     giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 32
+    measuredGiPct: 30
   nutriScore:
     grade: D
     points: 18
@@ -120,10 +120,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 17
-    nr: 33.9
+    score: 4
+    band: low
+    nrf: 16.6
+    nr: 33.5
     lim: 16.9
     penalties:
       satFat: 9.5
@@ -135,16 +135,17 @@ nutrition:
         pct: 25
       - name: "rice malt syrup"
         pct: 16
-      - name: "rolled oats"
+      - name: "sesame seeds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 26
+    copper: 29
+    manganese: 29
     vitE: 22
-    manganese: 21
-    magnesium: 19
+    magnesium: 18
     niacin: 15
+    phosphorus: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -155,21 +156,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.882
-    estimatedShare: 0.484
+    load: 0.892
+    estimatedShare: 0.478
     ratios:
-      oligos: 0.882
+      oligos: 0.892
       fructose: 0.138
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.148
-      gos_g: 0.117
+      fructan_g: 0.151
+      gos_g: 0.116
       excessFructose_g: 0.021
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.285
+      total_g: 0.288
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -179,8 +180,11 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

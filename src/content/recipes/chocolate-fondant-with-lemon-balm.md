@@ -81,8 +81,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1899
+    energyKcal: 451
+    energyKj: 1886
     protein_g: 8.7
     fat_g: 28.7
     satFat_g: 9.3
@@ -112,20 +112,20 @@ nutrition:
     score: 3
     band: low
     nrf: 4
-    nr: 26.5
-    lim: 22.6
+    nr: 26.7
+    lim: 22.7
     penalties:
-      satFat: 10.3
-      freeSugar: 11.7
+      satFat: 10.4
+      freeSugar: 11.8
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 28
       - name: "honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -143,8 +143,8 @@ nutrition:
     vitB12: 14
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 67.1
-    ultraProcessedPct: 32.9
+    minimallyProcessedPct: 68
+    ultraProcessedPct: 32
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -175,7 +175,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

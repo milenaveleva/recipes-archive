@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -132,23 +132,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2318
-    protein_g: 26
-    fat_g: 31.2
+    energyKcal: 556
+    energyKj: 2324
+    protein_g: 26.1
+    fat_g: 31.4
     satFat_g: 13
-    carbs_g: 46.2
-    fiber_g: 11.3
-    sugar_g: 10.4
-    sodium_mg: 1406
-    availableCarb_g: 34.8
+    carbs_g: 47.7
+    fiber_g: 10.9
+    sugar_g: 11.8
+    sodium_mg: 1403
+    availableCarb_g: 36.8
   glycemic:
-    gi: 38
-    gl: 12
+    gi: 37
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: 0
@@ -163,9 +163,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.8
-    nr: 56.7
-    lim: 23
+    nrf: 36.3
+    nr: 59.2
+    lim: 22.9
     penalties:
       satFat: 11.7
       freeSugar: 0.2
@@ -175,14 +175,14 @@ nutrition:
       - name: "feta cheese"
         pct: 37
       - name: "red kidney beans"
-        pct: 26
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 98
-    vitC: 64
+    vitC: 72
     riboflavin: 61
     vitB12: 53
     copper: 46
@@ -194,13 +194,13 @@ nutrition:
     zinc: 37
     thiamin: 35
     pantothenicAcid: 34
-    iron: 33
     calcium: 32
-    potassium: 26
+    iron: 31
+    potassium: 27
+    vitA: 26
     vitE: 25
     magnesium: 25
     selenium: 25
-    vitA: 18
   processing:
     minimallyProcessedPct: 63.5
     ultraProcessedPct: 0
@@ -211,26 +211,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.218
+    load: 15.226
     estimatedShare: 0.002
     ratios:
-      oligos: 15.218
+      oligos: 15.226
       fructose: 3.81
-      polyols: 0.75
+      polyols: 0.053
       lactose: 0.023
     perServing:
-      fructan_g: 2.817
+      fructan_g: 2.818
       gos_g: 0.451
       excessFructose_g: 0.572
       lactose_g: 0.023
       sorbitol_g: 0
-      mannitol_g: 0.15
-      total_g: 4.012
+      mannitol_g: 0.011
+      total_g: 3.874
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

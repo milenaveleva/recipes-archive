@@ -72,19 +72,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 772
-    energyKj: 3231
-    protein_g: 47.3
-    fat_g: 37.4
-    satFat_g: 6.6
-    carbs_g: 66.7
-    fiber_g: 9.6
-    sugar_g: 6.4
+    energyKcal: 718
+    energyKj: 3006
+    protein_g: 45.5
+    fat_g: 33.3
+    satFat_g: 5.7
+    carbs_g: 63.8
+    fiber_g: 9.4
+    sugar_g: 6.1
     sodium_mg: 118
-    availableCarb_g: 57.1
+    availableCarb_g: 54.3
   glycemic:
     gi: 47
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -96,33 +96,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 38.7
-    nr: 43.9
-    lim: 5.1
+    nrf: 41.7
+    nr: 46.6
+    lim: 4.9
     penalties:
-      satFat: 4.3
+      satFat: 4
       freeSugar: 0.2
       sodium: 0.7
     coverage: 1
     energySources:
-      - name: "salmon fillet"
-        pct: 40
       - name: "whole-wheat spaghetti"
+        pct: 38
+      - name: "salmon fillet"
         pct: 36
       - name: "plant-based crème fraîche"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 182
-    niacin: 164
+    niacin: 163
     vitB12: 151
     manganese: 119
     copper: 81
@@ -143,9 +143,9 @@ nutrition:
     potassium: 21
     vitA: 18
   processing:
-    minimallyProcessedPct: 80.3
-    ultraProcessedPct: 19.7
-    band: moderately-processed
+    minimallyProcessedPct: 78.6
+    ultraProcessedPct: 21.4
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based crème fraîche"
@@ -154,21 +154,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.847
-    estimatedShare: 0.769
+    load: 11.783
+    estimatedShare: 0.768
     ratios:
-      oligos: 11.847
+      oligos: 11.783
       fructose: 2.873
-      polyols: 0.45
+      polyols: 0.464
       lactose: 0
     perServing:
-      fructan_g: 2.052
+      fructan_g: 2.039
       gos_g: 0.562
       excessFructose_g: 0.431
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.09
-      total_g: 3.135
+      mannitol_g: 0.093
+      total_g: 3.125
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
@@ -176,6 +176,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

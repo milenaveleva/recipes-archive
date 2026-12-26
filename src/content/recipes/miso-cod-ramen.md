@@ -182,23 +182,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2717
-    protein_g: 48.3
+    energyKcal: 643
+    energyKj: 2689
+    protein_g: 46.2
     fat_g: 36.5
     satFat_g: 4
-    carbs_g: 34
+    carbs_g: 33.1
     fiber_g: 3.4
     sugar_g: 7.1
     sodium_mg: 1809
-    availableCarb_g: 30.6
+    availableCarb_g: 29.7
   glycemic:
     gi: 58
     gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 62
   nutriScore:
     grade: B
     points: 2
@@ -206,49 +206,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
     score: 5
     band: moderate
-    nrf: 26
-    nr: 42.4
-    lim: 16.3
+    nrf: 24.7
+    nr: 41.2
+    lim: 16.5
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 1.2
-      sodium: 12.1
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "canola oil"
         pct: 29
       - name: "skin-on cod fillets"
-        pct: 27
+        pct: 26
       - name: "soba noodles"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 58
-    vitE: 42
+    niacin: 56
+    vitE: 35
     manganese: 31
     magnesium: 29
+    vitB6: 28
     potassium: 28
     vitC: 24
     vitA: 23
     vitK: 20
     copper: 20
+    thiamin: 18
     folate: 17
+    riboflavin: 14
     iron: 13
-    thiamin: 12
-    vitB6: 11
     zinc: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 68.9
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 68.6
+    ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -256,32 +257,32 @@ nutrition:
       - "oyster sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.365
-    estimatedShare: 0.847
+    load: 1.36
+    estimatedShare: 0.846
     ratios:
-      oligos: 1.365
-      fructose: 0.307
+      oligos: 1.36
+      fructose: 0.16
       polyols: 0.342
       lactose: 0
     perServing:
-      fructan_g: 0.236
+      fructan_g: 0.235
       gos_g: 0.065
-      excessFructose_g: 0.046
+      excessFructose_g: 0.024
       lactose_g: 0
       sorbitol_g: 0.068
       mannitol_g: 0.026
-      total_g: 0.441
+      total_g: 0.418
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

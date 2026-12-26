@@ -109,9 +109,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 844
-    energyKj: 3531
-    protein_g: 31.5
+    energyKcal: 842
+    energyKj: 3524
+    protein_g: 30.5
     fat_g: 30.9
     satFat_g: 11.9
     carbs_g: 114.6
@@ -139,8 +139,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.7
-    nr: 41.2
+    nrf: 30.5
+    nr: 41.1
     lim: 10.5
     penalties:
       satFat: 7
@@ -149,16 +149,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 54
+        pct: 55
       - name: "low-moisture mozzarella"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 228
-    niacin: 91
+    niacin: 90
     phosphorus: 75
     vitB6: 66
     zinc: 60
@@ -178,8 +178,8 @@ nutrition:
     vitK: 18
     potassium: 18
   processing:
-    minimallyProcessedPct: 67.6
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 67.8
+    ultraProcessedPct: 2.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -194,16 +194,16 @@ nutrition:
     ratios:
       oligos: 0.303
       fructose: 0.545
-      polyols: 0.072
+      polyols: 0.067
       lactose: 0.952
     perServing:
       fructan_g: 0.008
       gos_g: 0.079
       excessFructose_g: 0.082
       lactose_g: 0.952
-      sorbitol_g: 0.014
+      sorbitol_g: 0.013
       mannitol_g: 0
-      total_g: 1.135
+      total_g: 1.134
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

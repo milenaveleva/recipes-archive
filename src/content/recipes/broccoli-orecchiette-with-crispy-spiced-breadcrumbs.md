@@ -69,7 +69,7 @@ ingredients:
     group: Pasta and sauce
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch black pepper
@@ -102,19 +102,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 571
-    energyKj: 2388
-    protein_g: 23.2
+    energyKcal: 557
+    energyKj: 2330
+    protein_g: 22.8
     fat_g: 21
     satFat_g: 4.8
-    carbs_g: 79
-    fiber_g: 12.5
-    sugar_g: 5.7
+    carbs_g: 75.6
+    fiber_g: 12.2
+    sugar_g: 5.2
     sodium_mg: 323
-    availableCarb_g: 66
+    availableCarb_g: 62.9
   glycemic:
     gi: 52
-    gl: 34
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -134,10 +134,10 @@ nutrition:
     score: 7
     band: moderate
     nrf: 50
-    nr: 57
-    lim: 7
+    nr: 57.1
+    lim: 7.1
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 0.3
       sodium: 2.5
     coverage: 1
@@ -145,7 +145,7 @@ nutrition:
       - name: "whole-wheat orecchiette"
         pct: 49
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "whole-wheat breadcrumbs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,10 +158,10 @@ nutrition:
     niacin: 64
     copper: 55
     phosphorus: 37
-    vitE: 35
     zinc: 34
     thiamin: 33
     magnesium: 33
+    vitE: 30
     vitB6: 30
     riboflavin: 29
     pantothenicAcid: 27
@@ -170,9 +170,9 @@ nutrition:
     iron: 21
     potassium: 12
   processing:
-    minimallyProcessedPct: 79.5
-    ultraProcessedPct: 10.1
-    band: moderately-processed
+    minimallyProcessedPct: 79.8
+    ultraProcessedPct: 9.9
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat breadcrumbs"
@@ -181,21 +181,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.477
+    load: 5.474
     estimatedShare: 0.276
     ratios:
-      oligos: 5.477
-      fructose: 2.06
-      polyols: 2.51
+      oligos: 5.474
+      fructose: 2.049
+      polyols: 2.316
       lactose: 0.279
     perServing:
       fructan_g: 0.914
       gos_g: 0.271
-      excessFructose_g: 0.309
+      excessFructose_g: 0.307
       lactose_g: 0.279
-      sorbitol_g: 0.502
+      sorbitol_g: 0.463
       mannitol_g: 0
-      total_g: 2.275
+      total_g: 2.235
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
@@ -207,6 +207,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

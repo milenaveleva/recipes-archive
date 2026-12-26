@@ -86,8 +86,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 688
-    energyKj: 2880
+    energyKcal: 685
+    energyKj: 2866
     protein_g: 30.4
     fat_g: 50.6
     satFat_g: 24.1
@@ -117,19 +117,19 @@ nutrition:
     score: 5
     band: moderate
     nrf: 16.9
-    nr: 41.2
-    lim: 24.4
+    nr: 41.4
+    lim: 24.5
     penalties:
-      satFat: 17.5
+      satFat: 17.6
       freeSugar: 1.4
       sodium: 5.5
     coverage: 1
     energySources:
       - name: "Camembert cheeses"
-        pct: 60
-      - name: "slices whole-wheat sourdough bread"
-        pct: 14
+        pct: 59
       - name: "pecans"
+        pct: 13
+      - name: "slices whole-wheat sourdough bread"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -152,7 +152,7 @@ nutrition:
     magnesium: 22
     vitC: 18
   processing:
-    minimallyProcessedPct: 24.7
+    minimallyProcessedPct: 25.8
     ultraProcessedPct: 1.3
     band: moderately-processed
     containsUltraProcessed: true
@@ -188,7 +188,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -123,9 +123,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1224
-    energyKj: 5122
-    protein_g: 63
+    energyKcal: 1184
+    energyKj: 4955
+    protein_g: 61.1
     fat_g: 58.3
     satFat_g: 30.3
     carbs_g: 112.5
@@ -154,26 +154,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
-    nr: 37.5
-    lim: 16.9
+    nrf: 21
+    nr: 38.5
+    lim: 17.5
     penalties:
-      satFat: 12.4
+      satFat: 12.8
       freeSugar: 0.5
-      sodium: 4.1
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 45
+        pct: 44
       - name: "mozzarella"
         pct: 16
-      - name: "gouda"
+      - name: "gorgonzola"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 238
-    niacin: 126
+    niacin: 124
     phosphorus: 100
     selenium: 92
     zinc: 90
@@ -192,8 +192,8 @@ nutrition:
     vitE: 25
     potassium: 16
   processing:
-    minimallyProcessedPct: 54.6
-    ultraProcessedPct: 11.2
+    minimallyProcessedPct: 53.9
+    ultraProcessedPct: 11.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -208,16 +208,16 @@ nutrition:
     ratios:
       oligos: 7.104
       fructose: 1.228
-      polyols: 0.009
+      polyols: 0
       lactose: 0.293
     perServing:
       fructan_g: 1.603
       gos_g: 0.528
       excessFructose_g: 0.184
       lactose_g: 0.293
-      sorbitol_g: 0.002
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.61
+      total_g: 2.608
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

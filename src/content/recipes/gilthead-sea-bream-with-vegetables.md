@@ -54,7 +54,7 @@ ingredients:
     unit: g
     item: green asparagus
     grams: 150
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: high
     cooking: fried
   - raw: 10 cherry tomatoes
@@ -62,7 +62,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 1 bunch parsley, fresh
@@ -105,18 +105,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1809
-    protein_g: 26.7
-    fat_g: 17.4
-    satFat_g: 2.9
-    carbs_g: 44.3
-    fiber_g: 7.4
-    sugar_g: 8.4
-    sodium_mg: 376
-    availableCarb_g: 36.9
+    energyKcal: 397
+    energyKj: 1659
+    protein_g: 22.2
+    fat_g: 15.7
+    satFat_g: 2.6
+    carbs_g: 45.2
+    fiber_g: 7.2
+    sugar_g: 9.1
+    sodium_mg: 375
+    availableCarb_g: 38
   glycemic:
-    gi: 63
+    gi: 62
     gl: 22
     giBand: medium
     glBand: high
@@ -124,57 +124,57 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 57.3
-    nr: 65.1
-    lim: 7.8
+    nrf: 61.4
+    nr: 69.5
+    lim: 8.1
     penalties:
-      satFat: 3.3
-      freeSugar: 0.7
-      sodium: 3.8
+      satFat: 3.2
+      freeSugar: 0.8
+      sodium: 4.1
     coverage: 1
     energySources:
-      - name: "whole gilthead sea bream (about 750 g)"
-        pct: 28
       - name: "slices whole-wheat bread"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
+      - name: "whole gilthead sea bream (about 750 g)"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 95
     vitK: 91
-    vitC: 89
-    niacin: 84
-    manganese: 55
+    vitC: 88
+    niacin: 79
+    manganese: 54
     vitB6: 51
-    copper: 33
+    copper: 38
     thiamin: 32
     phosphorus: 31
     vitE: 30
-    potassium: 27
-    selenium: 25
+    selenium: 27
+    potassium: 26
     magnesium: 24
     riboflavin: 21
-    pantothenicAcid: 20
+    pantothenicAcid: 21
+    iron: 20
     folate: 18
-    iron: 18
-    zinc: 16
+    zinc: 17
     calcium: 10
   processing:
-    minimallyProcessedPct: 76.1
-    ultraProcessedPct: 23.9
+    minimallyProcessedPct: 75.2
+    ultraProcessedPct: 24.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -185,30 +185,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.874
-    estimatedShare: 0.27
+    load: 14.635
+    estimatedShare: 0.258
     ratios:
-      oligos: 14.874
-      fructose: 5.17
-      polyols: 0.185
+      oligos: 14.635
+      fructose: 5.295
+      polyols: 0.174
       lactose: 0.004
     perServing:
-      fructan_g: 2.839
+      fructan_g: 2.791
       gos_g: 0.196
-      excessFructose_g: 0.775
+      excessFructose_g: 0.794
       lactose_g: 0.004
       sorbitol_g: 0.013
-      mannitol_g: 0.037
-      total_g: 3.864
+      mannitol_g: 0.035
+      total_g: 3.833
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -78,14 +78,14 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 329
-    energyKj: 1379
+    energyKcal: 325
+    energyKj: 1359
     protein_g: 5
     fat_g: 17.7
     satFat_g: 9.5
     carbs_g: 38.9
     fiber_g: 5
-    sugar_g: 22.7
+    sugar_g: 22.6
     sodium_mg: 63
     availableCarb_g: 33.9
   glycemic:
@@ -108,21 +108,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.1
-    nr: 29.7
-    lim: 25.6
+    nrf: 4.2
+    nr: 30.1
+    lim: 25.9
     penalties:
-      satFat: 14.4
-      freeSugar: 10.4
+      satFat: 14.6
+      freeSugar: 10.5
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 64
+        pct: 62
       - name: "oat milk"
         pct: 21
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -133,8 +133,8 @@ nutrition:
     phosphorus: 15
     zinc: 15
   processing:
-    minimallyProcessedPct: 15.8
-    ultraProcessedPct: 63.5
+    minimallyProcessedPct: 16.9
+    ultraProcessedPct: 62.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -171,6 +171,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

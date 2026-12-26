@@ -73,19 +73,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1468
-    protein_g: 9.4
+    energyKcal: 324
+    energyKj: 1357
+    protein_g: 8.9
     fat_g: 0.5
-    satFat_g: 0.2
-    carbs_g: 79.6
-    fiber_g: 9.9
-    sugar_g: 3.9
+    satFat_g: 0.1
+    carbs_g: 75.6
+    fiber_g: 9.3
+    sugar_g: 3.7
     sodium_mg: 26
-    availableCarb_g: 69.8
+    availableCarb_g: 66.3
   glycemic:
     gi: 62
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -104,13 +104,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.7
-    nr: 62.3
+    nrf: 65.9
+    nr: 66.5
     lim: 0.6
     penalties:
       satFat: 0.2
       freeSugar: 0.1
-      sodium: 0.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "Yukon Gold potatoes"
@@ -121,7 +121,7 @@ nutrition:
     vitC: 76
     vitB6: 76
     copper: 53
-    niacin: 39
+    niacin: 38
     potassium: 37
     manganese: 30
     thiamin: 24
@@ -170,7 +170,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

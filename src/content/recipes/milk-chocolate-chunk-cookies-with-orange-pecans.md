@@ -116,8 +116,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1060
+    energyKcal: 255
+    energyKj: 1065
     protein_g: 2.7
     fat_g: 13.5
     satFat_g: 3.2
@@ -147,12 +147,12 @@ nutrition:
     score: 1
     band: poor
     nrf: -4.1
-    nr: 17.3
-    lim: 21.4
+    nr: 17.2
+    lim: 21.3
     penalties:
       satFat: 6.3
-      freeSugar: 14
-      sodium: 1.2
+      freeSugar: 13.9
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -160,7 +160,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 20
       - name: "milk chocolate"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -168,8 +168,8 @@ nutrition:
     copper: 15
     vitE: 13
   processing:
-    minimallyProcessedPct: 80.2
-    ultraProcessedPct: 19.8
+    minimallyProcessedPct: 80.5
+    ultraProcessedPct: 19.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -183,17 +183,17 @@ nutrition:
     estimatedShare: 0.59
     ratios:
       oligos: 0.148
-      fructose: 0.037
+      fructose: 0.026
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.028
+      fructan_g: 0.029
       gos_g: 0.014
-      excessFructose_g: 0.005
+      excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.048
+      total_g: 0.047
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

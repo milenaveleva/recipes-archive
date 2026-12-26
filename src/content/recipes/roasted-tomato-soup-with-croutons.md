@@ -114,8 +114,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1235
+    energyKcal: 296
+    energyKj: 1237
     protein_g: 6.3
     fat_g: 15.4
     satFat_g: 2.4
@@ -143,23 +143,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30
+    nrf: 29.9
     nr: 45.4
-    lim: 15.5
+    lim: 15.4
     penalties:
       satFat: 4
       freeSugar: 2.3
-      sodium: 9.2
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 41
       - name: "whole-wheat croutons"
-        pct: 34
+        pct: 33
       - name: "tomato paste"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -177,8 +177,8 @@ nutrition:
     potassium: 14
     vitB6: 13
   processing:
-    minimallyProcessedPct: 63.1
-    ultraProcessedPct: 36.9
+    minimallyProcessedPct: 64.4
+    ultraProcessedPct: 35.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

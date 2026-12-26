@@ -105,8 +105,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 982
+    energyKcal: 237
+    energyKj: 994
     protein_g: 2.6
     fat_g: 13.6
     satFat_g: 1.3
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.6
-    nr: 17.2
-    lim: 11.6
+    nrf: 5.5
+    nr: 16.9
+    lim: 11.4
     penalties:
       satFat: 2.7
-      freeSugar: 7.7
-      sodium: 1.2
+      freeSugar: 7.6
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "canola oil"
@@ -173,16 +173,16 @@ nutrition:
     ratios:
       oligos: 0.305
       fructose: 0.028
-      polyols: 0
+      polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 0.059
       gos_g: 0.016
       excessFructose_g: 0.004
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.079
+      total_g: 0.08
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -193,6 +193,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -129,8 +129,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1500
+    energyKcal: 360
+    energyKj: 1506
     protein_g: 5.8
     fat_g: 14
     satFat_g: 2.1
@@ -160,20 +160,20 @@ nutrition:
     score: 4
     band: low
     nrf: 8.7
-    nr: 23.9
+    nr: 23.8
     lim: 15.1
     penalties:
       satFat: 2.9
-      freeSugar: 11.7
+      freeSugar: 11.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 31
       - name: "whole-wheat flour"
-        pct: 26
+        pct: 24
       - name: "honey"
-        pct: 21
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -187,8 +187,8 @@ nutrition:
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 93.6
-    ultraProcessedPct: 5.4
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 5.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -198,21 +198,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.255
+    load: 26.706
     estimatedShare: 0
     ratios:
       oligos: 1.363
       fructose: 25.253
-      polyols: 1.001
+      polyols: 1.452
       lactose: 0
     perServing:
       fructan_g: 0.297
       gos_g: 0.107
       excessFructose_g: 3.788
       lactose_g: 0
-      sorbitol_g: 0.2
+      sorbitol_g: 0.29
       mannitol_g: 0
-      total_g: 4.393
+      total_g: 4.483
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

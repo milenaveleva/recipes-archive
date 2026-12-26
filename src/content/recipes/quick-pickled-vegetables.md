@@ -104,8 +104,8 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2587
+    energyKcal: 613
+    energyKj: 2563
     protein_g: 8.1
     fat_g: 1.4
     satFat_g: 0.4
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 3.1
-    nr: 39.8
-    lim: 36.6
+    nrf: 3.2
+    nr: 40.1
+    lim: 37
     penalties:
       satFat: 0.3
-      freeSugar: 33.2
-      sodium: 3.1
+      freeSugar: 33.5
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 61
+        pct: 67
       - name: "celeriac"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -178,21 +178,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 51
-    estimatedShare: 0.048
+    load: 51.843
+    estimatedShare: 0.063
     ratios:
-      oligos: 6.286
-      fructose: 46.872
-      polyols: 42
+      oligos: 6.291
+      fructose: 49.372
+      polyols: 43.221
       lactose: 0
     perServing:
-      fructan_g: 1.102
+      fructan_g: 1.103
       gos_g: 0.155
-      excessFructose_g: 7.031
+      excessFructose_g: 7.406
       lactose_g: 0
-      sorbitol_g: 0.826
-      mannitol_g: 8.4
-      total_g: 17.514
+      sorbitol_g: 0.494
+      mannitol_g: 8.644
+      total_g: 17.802
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -200,7 +200,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

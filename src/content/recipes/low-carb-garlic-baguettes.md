@@ -101,9 +101,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 870
-    protein_g: 13.2
+    energyKcal: 207
+    energyKj: 866
+    protein_g: 13
     fat_g: 14.5
     satFat_g: 4.6
     carbs_g: 9.6
@@ -120,7 +120,7 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -133,10 +133,10 @@ nutrition:
     score: 7
     band: moderate
     nrf: 52.1
-    nr: 65.8
-    lim: 13.7
+    nr: 65.9
+    lim: 13.8
     penalties:
-      satFat: 11
+      satFat: 11.1
       freeSugar: 0
       sodium: 2.7
     coverage: 1
@@ -144,7 +144,7 @@ nutrition:
       - name: "quark"
         pct: 30
       - name: "eggs"
-        pct: 23
+        pct: 22
       - name: "sunflower seeds"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)

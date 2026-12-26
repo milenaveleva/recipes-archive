@@ -135,19 +135,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 457
-    energyKj: 1911
-    protein_g: 13.5
-    fat_g: 13.7
+    energyKcal: 433
+    energyKj: 1810
+    protein_g: 13.1
+    fat_g: 13.4
     satFat_g: 2.7
-    carbs_g: 70.6
-    fiber_g: 5.4
+    carbs_g: 67.5
+    fiber_g: 5.3
     sugar_g: 4.6
     sodium_mg: 1039
-    availableCarb_g: 65.1
+    availableCarb_g: 62.2
   glycemic:
-    gi: 67
-    gl: 42
+    gi: 66
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -159,26 +159,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 5
     band: moderate
-    nrf: 26.9
-    nr: 39.8
-    lim: 12.9
+    nrf: 28.2
+    nr: 41.7
+    lim: 13.5
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0
-      sodium: 9.9
+      sodium: 10.4
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 64
+        pct: 62
       - name: "sesame oil"
-        pct: 13
+        pct: 14
       - name: "eggs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -188,15 +188,15 @@ nutrition:
     niacin: 51
     selenium: 49
     vitK: 46
+    vitB6: 43
     vitA: 42
+    thiamin: 37
     copper: 37
-    vitB6: 35
-    thiamin: 34
     magnesium: 33
     phosphorus: 29
+    riboflavin: 26
     pantothenicAcid: 26
     zinc: 24
-    riboflavin: 23
     choline: 22
     folate: 19
     vitC: 17
@@ -204,7 +204,7 @@ nutrition:
     vitB12: 14
     potassium: 13
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -213,28 +213,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.626
+    load: 11.63
     estimatedShare: 0.004
     ratios:
-      oligos: 11.626
+      oligos: 11.63
       fructose: 0.468
-      polyols: 0.3
+      polyols: 1.555
       lactose: 0
     perServing:
       fructan_g: 2.22
       gos_g: 0.134
       excessFructose_g: 0.07
       lactose_g: 0
-      sorbitol_g: 0.014
-      mannitol_g: 0.06
-      total_g: 2.498
+      sorbitol_g: 0.047
+      mannitol_g: 0.311
+      total_g: 2.782
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -103,8 +103,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 788
-    energyKj: 3295
+    energyKcal: 801
+    energyKj: 3351
     protein_g: 14.8
     fat_g: 5.6
     satFat_g: 1.1
@@ -133,19 +133,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.7
-    nr: 31.9
-    lim: 5.2
+    nrf: 26.3
+    nr: 31.3
+    lim: 5.1
     penalties:
       satFat: 0.7
-      freeSugar: 4.4
+      freeSugar: 4.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "gluten-free rolled oats"
-        pct: 38
+        pct: 36
       - name: "Medjool dates, pitted and roughly chopped"
-        pct: 25
+        pct: 27
       - name: "mashed banana"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,7 +155,7 @@ nutrition:
     copper: 90
     vitB6: 49
     magnesium: 48
-    pantothenicAcid: 41
+    pantothenicAcid: 47
     selenium: 40
     niacin: 37
     phosphorus: 32
@@ -176,21 +176,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.718
-    estimatedShare: 0.209
+    load: 10.816
+    estimatedShare: 0.206
     ratios:
-      oligos: 5.625
+      oligos: 5.626
       fructose: 8.315
-      polyols: 2.402
+      polyols: 2.501
       lactose: 0
     perServing:
       fructan_g: 1.006
       gos_g: 0.29
       excessFructose_g: 1.247
       lactose_g: 0
-      sorbitol_g: 0.48
+      sorbitol_g: 0.5
       mannitol_g: 0.079
-      total_g: 3.103
+      total_g: 3.123
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -199,6 +199,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

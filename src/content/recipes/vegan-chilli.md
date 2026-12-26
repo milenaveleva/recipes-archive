@@ -166,19 +166,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2318
-    protein_g: 21.9
+    energyKcal: 537
+    energyKj: 2247
+    protein_g: 21.6
     fat_g: 13
     satFat_g: 1.9
-    carbs_g: 95.7
+    carbs_g: 94.2
     fiber_g: 21
-    sugar_g: 21.8
+    sugar_g: 21.7
     sodium_mg: 520
-    availableCarb_g: 74.1
+    availableCarb_g: 72.6
   glycemic:
-    gi: 49
-    gl: 35
+    gi: 50
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -197,38 +197,38 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.2
-    nr: 95
-    lim: 5.8
+    nrf: 91.9
+    nr: 97.9
+    lim: 6
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 4.1
+      sodium: 4.2
     coverage: 1
     energySources:
-      - name: "kidney beans"
-        pct: 22
       - name: "sweet potatoes"
-        pct: 19
-      - name: "black beans"
+        pct: 20
+      - name: "kidney beans"
+        pct: 20
+      - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 115
-    vitC: 96
-    vitA: 92
+    copper: 116
+    vitC: 99
+    vitA: 93
     manganese: 78
     vitB6: 62
     iron: 60
-    niacin: 58
-    vitE: 55
+    niacin: 57
     thiamin: 52
-    folate: 47
+    vitE: 51
+    folate: 48
     potassium: 45
-    pantothenicAcid: 42
+    pantothenicAcid: 43
     magnesium: 40
-    vitK: 36
+    vitK: 37
     riboflavin: 34
     phosphorus: 34
     zinc: 27
@@ -236,7 +236,7 @@ nutrition:
     choline: 14
     selenium: 10
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -245,21 +245,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.497
+    load: 12.5
     estimatedShare: 0.022
     ratios:
-      oligos: 12.497
+      oligos: 12.5
       fructose: 5.564
-      polyols: 1.3
+      polyols: 2.556
       lactose: 0
     perServing:
       fructan_g: 2.263
       gos_g: 0.567
       excessFructose_g: 0.835
       lactose_g: 0
-      sorbitol_g: 0.035
-      mannitol_g: 0.26
-      total_g: 3.959
+      sorbitol_g: 0.067
+      mannitol_g: 0.511
+      total_g: 4.243
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

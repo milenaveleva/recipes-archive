@@ -79,8 +79,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 586
+    energyKcal: 139
+    energyKj: 582
     protein_g: 2.5
     fat_g: 6.9
     satFat_g: 1.1
@@ -109,9 +109,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.9
-    nr: 28.4
-    lim: 10.4
+    nrf: 18
+    nr: 28.5
+    lim: 10.5
     penalties:
       satFat: 4
       freeSugar: 2.5
@@ -121,7 +121,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 35
       - name: "fine stone-ground blue cornmeal"
-        pct: 25
+        pct: 24
       - name: "brown rice flour"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)

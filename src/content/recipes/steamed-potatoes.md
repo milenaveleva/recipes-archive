@@ -44,7 +44,7 @@ ingredients:
     note: optional
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp black pepper, freshly ground
@@ -59,19 +59,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 149
-    energyKj: 624
-    protein_g: 3.2
+    energyKcal: 142
+    energyKj: 595
+    protein_g: 3.1
     fat_g: 3.6
-    satFat_g: 0.5
-    carbs_g: 27.1
-    fiber_g: 2.9
-    sugar_g: 2.2
+    satFat_g: 0.6
+    carbs_g: 25.7
+    fiber_g: 2.8
+    sugar_g: 2.1
     sodium_mg: 29
-    availableCarb_g: 24.2
+    availableCarb_g: 23
   glycemic:
     gi: 62
-    gl: 15
+    gl: 14
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -90,19 +90,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
-    nr: 42.8
-    lim: 2.6
+    nrf: 41.6
+    nr: 44.6
+    lim: 2.9
     penalties:
-      satFat: 1.8
+      satFat: 2
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "red potatoes"
-        pct: 80
+        pct: 78
       - name: "olive oil"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -141,6 +141,7 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

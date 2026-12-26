@@ -209,23 +209,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1287
+    energyKcal: 312
+    energyKj: 1306
     protein_g: 14.5
     fat_g: 8.3
     satFat_g: 1.4
-    carbs_g: 48
+    carbs_g: 48.5
     fiber_g: 7.4
-    sugar_g: 7.1
-    sodium_mg: 31
-    availableCarb_g: 40.6
+    sugar_g: 9.2
+    sodium_mg: 32
+    availableCarb_g: 41.1
   glycemic:
     gi: 34
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: -1
@@ -240,43 +240,44 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.6
+    nrf: 62.7
     nr: 65.6
     lim: 3
     penalties:
-      satFat: 2.3
+      satFat: 2.2
       freeSugar: 0.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 28
+        pct: 27
       - name: "quinoa"
-        pct: 25
+        pct: 24
       - name: "cashews"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 76
+    copper: 78
     vitK: 69
-    manganese: 68
-    vitC: 53
+    manganese: 69
+    vitC: 54
     magnesium: 28
     iron: 27
     vitB6: 26
     niacin: 24
     zinc: 22
     phosphorus: 21
-    thiamin: 19
-    folate: 18
+    thiamin: 20
+    folate: 19
     riboflavin: 15
     potassium: 15
     vitE: 10
+    pantothenicAcid: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 86.8
-    ultraProcessedPct: 13.2
+    minimallyProcessedPct: 85.9
+    ultraProcessedPct: 14.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -290,7 +291,7 @@ nutrition:
     estimatedShare: 0.423
     ratios:
       oligos: 8.83
-      fructose: 0.709
+      fructose: 0.704
       polyols: 0.176
       lactose: 0
     perServing:
@@ -300,7 +301,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.035
       mannitol_g: 0.02
-      total_g: 2.237
+      total_g: 2.236
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -310,7 +311,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

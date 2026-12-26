@@ -160,18 +160,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 751
-    energyKj: 3144
-    protein_g: 40.5
+    energyKcal: 740
+    energyKj: 3096
+    protein_g: 40.1
     fat_g: 25
     satFat_g: 8.6
-    carbs_g: 99.6
+    carbs_g: 98
     fiber_g: 18.7
-    sugar_g: 15.9
+    sugar_g: 15.1
     sodium_mg: 790
-    availableCarb_g: 81
+    availableCarb_g: 79.3
   glycemic:
-    gi: 51
+    gi: 52
     gl: 38
     giBand: low
     glBand: high
@@ -191,9 +191,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39
-    nr: 50.3
-    lim: 11.3
+    nrf: 39.2
+    nr: 50.7
+    lim: 11.5
     penalties:
       satFat: 5.8
       freeSugar: 1
@@ -201,7 +201,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 29
+        pct: 28
       - name: "whole-wheat mini burger buns"
         pct: 24
       - name: "Greek yogurt"
@@ -219,8 +219,8 @@ nutrition:
     magnesium: 44
     phosphorus: 43
     zinc: 42
-    vitE: 41
     iron: 40
+    vitE: 39
     vitB6: 38
     calcium: 36
     potassium: 32
@@ -231,8 +231,8 @@ nutrition:
     vitA: 20
     vitC: 18
   processing:
-    minimallyProcessedPct: 67.4
-    ultraProcessedPct: 23.6
+    minimallyProcessedPct: 67.1
+    ultraProcessedPct: 23.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -248,15 +248,15 @@ nutrition:
       oligos: 21.885
       fructose: 1.414
       polyols: 0.059
-      lactose: 2.616
+      lactose: 4.008
     perServing:
       fructan_g: 4.043
       gos_g: 0.843
       excessFructose_g: 0.212
-      lactose_g: 2.616
+      lactose_g: 4.008
       sorbitol_g: 0.012
       mannitol_g: 0
-      total_g: 7.726
+      total_g: 9.118
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

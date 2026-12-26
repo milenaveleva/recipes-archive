@@ -138,16 +138,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 455
-    energyKj: 1902
-    protein_g: 22.8
+    energyKcal: 447
+    energyKj: 1869
+    protein_g: 22.1
     fat_g: 22.9
     satFat_g: 10
-    carbs_g: 42.4
+    carbs_g: 42.3
     fiber_g: 7.1
     sugar_g: 13.1
     sodium_mg: 869
-    availableCarb_g: 33.3
+    availableCarb_g: 33.2
   glycemic:
     gi: 58
     gl: 20
@@ -169,13 +169,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 98
-    nr: 118.3
-    lim: 20.3
+    nrf: 99.5
+    nr: 120.1
+    lim: 20.6
     penalties:
-      satFat: 11
+      satFat: 11.2
       freeSugar: 0.9
-      sodium: 8.3
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -189,7 +189,7 @@ nutrition:
   micronutrients:
     vitC: 274
     manganese: 71
-    niacin: 56
+    niacin: 55
     vitA: 52
     vitB6: 49
     vitE: 48
@@ -208,8 +208,8 @@ nutrition:
     magnesium: 21
     potassium: 16
   processing:
-    minimallyProcessedPct: 25.8
-    ultraProcessedPct: 30.5
+    minimallyProcessedPct: 26.4
+    ultraProcessedPct: 29.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -242,7 +242,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

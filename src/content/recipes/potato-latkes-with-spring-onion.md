@@ -59,24 +59,24 @@ ingredients:
     cooking: fried
   - raw: 2 tbsp olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1051
+    energyKcal: 269
+    energyKj: 1125
     protein_g: 7.2
-    fat_g: 9.5
-    satFat_g: 1.8
+    fat_g: 11.8
+    satFat_g: 2.3
     carbs_g: 35.4
     fiber_g: 4.1
     sugar_g: 1.8
-    sodium_mg: 48
+    sodium_mg: 47
     availableCarb_g: 31.3
   glycemic:
     gi: 67
@@ -99,21 +99,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 47.2
-    lim: 4.4
+    nrf: 39.5
+    nr: 44.5
+    lim: 5
     penalties:
-      satFat: 3.6
+      satFat: 4.3
       freeSugar: 0
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "floury potatoes"
-        pct: 54
+        pct: 49
       - name: "olive oil"
-        pct: 24
+        pct: 31
       - name: "eggs"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -122,9 +122,9 @@ nutrition:
     copper: 25
     manganese: 22
     niacin: 21
+    vitK: 17
     pantothenicAcid: 17
     potassium: 17
-    vitK: 16
     choline: 15
     selenium: 15
     riboflavin: 13
@@ -132,6 +132,7 @@ nutrition:
     thiamin: 12
     magnesium: 12
     iron: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -162,6 +163,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

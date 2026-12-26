@@ -50,7 +50,7 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: extra virgin olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
     fdcId: 92008112
     matchConfidence: high
@@ -78,23 +78,23 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 109
-    energyKj: 457
-    protein_g: 7.7
-    fat_g: 1.9
+    energyKcal: 94
+    energyKj: 395
+    protein_g: 6.8
+    fat_g: 1.8
     satFat_g: 0.3
-    carbs_g: 18
-    fiber_g: 4.5
-    sugar_g: 6.2
-    sodium_mg: 21
-    availableCarb_g: 13.2
+    carbs_g: 16.2
+    fiber_g: 4.4
+    sugar_g: 8.5
+    sodium_mg: 20
+    availableCarb_g: 8.7
   glycemic:
-    gi: 17
+    gi: 18
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 29
   nutriScore:
     grade: A
     points: -6
@@ -102,37 +102,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.024
   balance:
     score: 8
     band: high
-    nrf: 89.7
-    nr: 92
-    lim: 2.3
+    nrf: 101.1
+    nr: 103.7
+    lim: 2.5
     penalties:
-      satFat: 1.4
+      satFat: 1.6
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "mushrooms"
-        pct: 44
+        pct: 39
       - name: "onion"
-        pct: 20
+        pct: 21
       - name: "sun-dried tomatoes"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 87
+    copper: 86
     riboflavin: 67
-    niacin: 56
+    niacin: 55
     pantothenicAcid: 50
     selenium: 34
-    potassium: 24
+    potassium: 23
     vitB6: 21
     vitC: 20
     thiamin: 18
@@ -140,8 +140,9 @@ nutrition:
     manganese: 17
     zinc: 13
     folate: 12
+    vitK: 11
     choline: 11
-    vitK: 10
+    iron: 11
     magnesium: 10
   processing:
     minimallyProcessedPct: 100
@@ -153,21 +154,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.265
-    estimatedShare: 0.042
+    load: 17.723
+    estimatedShare: 0
     ratios:
-      oligos: 12.168
+      oligos: 12.17
       fructose: 3.703
-      polyols: 20.265
+      polyols: 17.723
       lactose: 0
     perServing:
       fructan_g: 2.313
       gos_g: 0.121
       excessFructose_g: 0.556
       lactose_g: 0
-      sorbitol_g: 0.18
-      mannitol_g: 4.053
-      total_g: 7.222
+      sorbitol_g: 0.176
+      mannitol_g: 3.545
+      total_g: 6.71
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -175,7 +176,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

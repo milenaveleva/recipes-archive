@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: grilled
   - raw: 45 g basil pesto
@@ -83,23 +83,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 633
-    energyKj: 2649
-    protein_g: 28.5
+    energyKcal: 637
+    energyKj: 2664
+    protein_g: 27.3
     fat_g: 53.4
     satFat_g: 24.5
-    carbs_g: 11.5
-    fiber_g: 2.9
-    sugar_g: 7.5
-    sodium_mg: 1613
-    availableCarb_g: 8.6
+    carbs_g: 13
+    fiber_g: 2.7
+    sugar_g: 8.3
+    sodium_mg: 1611
+    availableCarb_g: 10.3
   glycemic:
-    gi: 20
+    gi: 22
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 45
   nutriScore:
     grade: D
     points: 13
@@ -107,24 +107,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 18.7
-    nr: 49.2
-    lim: 30.5
+    nrf: 20
+    nr: 50.3
+    lim: 30.4
     penalties:
-      satFat: 19.3
+      satFat: 19.2
       freeSugar: 0.1
-      sodium: 11.1
+      sodium: 11
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 61
+        pct: 60
       - name: "extra virgin olive oil"
         pct: 19
       - name: "basil pesto"
@@ -133,14 +133,14 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 72
+    vitC: 61
     phosphorus: 61
-    vitC: 56
-    vitE: 48
+    vitE: 51
     selenium: 48
+    vitA: 36
     zinc: 36
-    niacin: 35
+    niacin: 34
     riboflavin: 32
-    vitA: 31
     vitK: 31
     copper: 25
     vitB12: 23
@@ -150,7 +150,7 @@ nutrition:
     potassium: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 24.9
+    minimallyProcessedPct: 26.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -178,12 +178,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

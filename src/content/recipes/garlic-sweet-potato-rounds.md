@@ -54,7 +54,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 252
-    energyKj: 1053
+    energyKj: 1054
     protein_g: 4.2
     fat_g: 2.6
     satFat_g: 0.4
@@ -84,8 +84,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 91.5
-    nr: 93.9
+    nrf: 91.4
+    nr: 93.7
     lim: 2.4
     penalties:
       satFat: 0.7
@@ -148,6 +148,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

@@ -114,23 +114,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 546
-    energyKj: 2285
-    protein_g: 28.6
+    energyKcal: 538
+    energyKj: 2251
+    protein_g: 28.1
     fat_g: 42.5
     satFat_g: 12.9
-    carbs_g: 12.7
+    carbs_g: 12.6
     fiber_g: 2.8
-    sugar_g: 6.9
+    sugar_g: 7.5
     sodium_mg: 418
-    availableCarb_g: 9.4
+    availableCarb_g: 8.7
   glycemic:
-    gi: 27
-    gl: 2
+    gi: 28
+    gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 56
   nutriScore:
     grade: B
     points: 1
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 60.8
-    lim: 15.2
+    nrf: 45
+    nr: 60.4
+    lim: 15.4
     penalties:
-      satFat: 11.8
+      satFat: 12
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 39
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "sliced Cheddar or Gouda"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,8 +170,8 @@ nutrition:
     vitB12: 56
     pantothenicAcid: 55
     vitA: 52
-    vitE: 48
-    niacin: 47
+    niacin: 46
+    vitE: 42
     phosphorus: 42
     copper: 40
     zinc: 33
@@ -186,8 +186,8 @@ nutrition:
     manganese: 14
     magnesium: 13
   processing:
-    minimallyProcessedPct: 77.9
-    ultraProcessedPct: 22.1
+    minimallyProcessedPct: 77.7
+    ultraProcessedPct: 22.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -197,21 +197,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.122
-    estimatedShare: 0.077
+    load: 2.638
+    estimatedShare: 0.031
     ratios:
       oligos: 0.902
       fructose: 1.956
-      polyols: 3.122
+      polyols: 2.638
       lactose: 0.036
     perServing:
       fructan_g: 0.18
       gos_g: 0
       excessFructose_g: 0.293
       lactose_g: 0.036
-      sorbitol_g: 0.052
-      mannitol_g: 0.624
-      total_g: 1.186
+      sorbitol_g: 0.051
+      mannitol_g: 0.528
+      total_g: 1.089
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -219,7 +219,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

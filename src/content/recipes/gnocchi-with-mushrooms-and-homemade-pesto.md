@@ -113,23 +113,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 580
-    energyKj: 2428
-    protein_g: 16.2
+    energyKcal: 577
+    energyKj: 2413
+    protein_g: 16.1
     fat_g: 34.3
     satFat_g: 5.9
-    carbs_g: 55.6
+    carbs_g: 53.5
     fiber_g: 5.3
-    sugar_g: 6.5
+    sugar_g: 6.3
     sodium_mg: 466
-    availableCarb_g: 50.3
+    availableCarb_g: 48.2
   glycemic:
     gi: 64
-    gl: 32
+    gl: 30
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 2
@@ -137,16 +137,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 5
     band: moderate
-    nrf: 24.1
-    nr: 32.7
-    lim: 8.6
+    nrf: 24.2
+    nr: 32.8
+    lim: 8.7
     penalties:
       satFat: 5.1
       freeSugar: 0
@@ -154,7 +154,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 31
       - name: "walnuts"
@@ -167,7 +167,7 @@ nutrition:
     selenium: 57
     riboflavin: 50
     vitE: 43
-    niacin: 43
+    niacin: 42
     manganese: 37
     pantothenicAcid: 32
     phosphorus: 23
@@ -183,7 +183,7 @@ nutrition:
     vitB12: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 53.6
+    minimallyProcessedPct: 55.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -192,21 +192,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.816
-    estimatedShare: 0.052
+    load: 9.414
+    estimatedShare: 0.049
     ratios:
       oligos: 4.822
       fructose: 0.082
-      polyols: 8.816
+      polyols: 9.414
       lactose: 0.014
     perServing:
       fructan_g: 0.971
       gos_g: 0.022
       excessFructose_g: 0.012
       lactose_g: 0.014
-      sorbitol_g: 0.097
-      mannitol_g: 1.763
-      total_g: 2.879
+      sorbitol_g: 0.096
+      mannitol_g: 1.883
+      total_g: 2.998
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -214,7 +214,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

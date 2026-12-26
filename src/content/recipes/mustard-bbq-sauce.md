@@ -98,8 +98,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 85
-    energyKj: 356
+    energyKcal: 86
+    energyKj: 358
     protein_g: 1.3
     fat_g: 1
     satFat_g: 0.1
@@ -129,17 +129,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -31.3
-    nr: 25.4
-    lim: 56.7
+    nrf: -30.9
+    nr: 25.7
+    lim: 56.6
     penalties:
       satFat: 0.4
       freeSugar: 36.9
-      sodium: 19.4
+      sodium: 19.3
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 38
+        pct: 41
       - name: "light brown sugar"
         pct: 31
       - name: "yellow mustard"
@@ -149,7 +149,7 @@ nutrition:
   micronutrients:
     selenium: 19
   processing:
-    minimallyProcessedPct: 74.5
+    minimallyProcessedPct: 74.8
     ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
@@ -160,10 +160,10 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.996
+    load: 3.997
     estimatedShare: 0.001
     ratios:
-      oligos: 0.043
+      oligos: 0.045
       fructose: 3.994
       polyols: 0.003
       lactose: 0
@@ -174,7 +174,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.608
+      total_g: 0.609
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -182,7 +182,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

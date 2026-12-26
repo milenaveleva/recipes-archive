@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -91,14 +91,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 344
-    energyKj: 1440
-    protein_g: 13.6
+    energyKcal: 338
+    energyKj: 1415
+    protein_g: 13.3
     fat_g: 22.8
     satFat_g: 9.4
-    carbs_g: 22.1
-    fiber_g: 5.2
-    sugar_g: 3
+    carbs_g: 23.1
+    fiber_g: 6.1
+    sugar_g: 3.1
     sodium_mg: 412
     availableCarb_g: 17
   glycemic:
@@ -115,28 +115,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
     score: 5
     band: moderate
-    nrf: 26.6
-    nr: 46.3
-    lim: 19.8
+    nrf: 28.5
+    nr: 48.6
+    lim: 20.1
     penalties:
-      satFat: 13.6
-      freeSugar: 0.9
-      sodium: 5.2
+      satFat: 13.9
+      freeSugar: 1
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "Camembert cheeses"
         pct: 38
       - name: "slices whole-wheat sourdough bread"
-        pct: 29
+        pct: 28
       - name: "avocados"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -147,19 +147,19 @@ nutrition:
     riboflavin: 26
     copper: 25
     vitA: 24
+    vitC: 22
     folate: 21
     calcium: 21
     phosphorus: 21
-    vitE: 20
     vitK: 20
-    vitC: 19
+    vitE: 19
     zinc: 19
     vitB6: 18
     thiamin: 17
     magnesium: 14
     vitB12: 12
   processing:
-    minimallyProcessedPct: 32.2
+    minimallyProcessedPct: 33.5
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -168,21 +168,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.538
-    estimatedShare: 0
+    load: 0.486
+    estimatedShare: 0.433
     ratios:
       oligos: 0.486
-      fructose: 0.538
+      fructose: 0.149
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.065
       gos_g: 0.08
-      excessFructose_g: 0.081
+      excessFructose_g: 0.022
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.229
+      total_g: 0.171
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -64,26 +64,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1699
+    energyKcal: 400
+    energyKj: 1672
     protein_g: 28.8
     fat_g: 22.5
     satFat_g: 1.9
-    carbs_g: 25.8
-    fiber_g: 3.6
-    sugar_g: 17.8
+    carbs_g: 22.2
+    fiber_g: 3.3
+    sugar_g: 14.6
     sodium_mg: 309
-    availableCarb_g: 22.2
+    availableCarb_g: 18.9
   glycemic:
     gi: 52
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: beverage
     version: "2023"
     coverage: 1
@@ -94,21 +94,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.3
-    nr: 38.9
-    lim: 7.6
+    nrf: 31.9
+    nr: 39.2
+    lim: 7.3
     penalties:
-      satFat: 2.3
-      freeSugar: 2
-      sodium: 3.3
+      satFat: 2.4
+      freeSugar: 1.6
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 52
+        pct: 53
       - name: "pea protein powder"
-        pct: 27
+        pct: 29
       - name: "Medjool date"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -125,8 +125,8 @@ nutrition:
     potassium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 69.3
-    ultraProcessedPct: 27.3
+    minimallyProcessedPct: 67.8
+    ultraProcessedPct: 28.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

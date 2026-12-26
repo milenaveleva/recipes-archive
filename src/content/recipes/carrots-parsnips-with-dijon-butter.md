@@ -79,23 +79,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 728
+    energyKcal: 169
+    energyKj: 706
     protein_g: 2.3
     fat_g: 9.9
     satFat_g: 1.3
-    carbs_g: 20.9
+    carbs_g: 21
     fiber_g: 6.9
-    sugar_g: 9.8
+    sugar_g: 9.7
     sodium_mg: 187
-    availableCarb_g: 13.4
+    availableCarb_g: 14.1
   glycemic:
-    gi: 43
-    gl: 5
+    gi: 42
+    gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: A
     points: -3
@@ -103,44 +103,44 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 8
     band: high
-    nrf: 92.2
-    nr: 100.7
-    lim: 8.5
+    nrf: 97.8
+    nr: 106.5
+    lim: 8.8
     penalties:
-      satFat: 3.8
+      satFat: 3.9
       freeSugar: 0
-      sodium: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 47
       - name: "parsnips"
-        pct: 26
+        pct: 27
       - name: "baby carrots"
-        pct: 23
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 83
     vitK: 28
     copper: 20
+    vitE: 19
     folate: 17
     manganese: 15
-    vitE: 14
     potassium: 14
     niacin: 13
     pantothenicAcid: 13
     vitB6: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 96.8
+    minimallyProcessedPct: 96.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -152,18 +152,18 @@ nutrition:
     load: 4.843
     estimatedShare: 1
     ratios:
-      oligos: 2.171
+      oligos: 2.182
       fructose: 0
       polyols: 4.843
       lactose: 0
     perServing:
-      fructan_g: 0.414
+      fructan_g: 0.416
       gos_g: 0.02
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.1
       mannitol_g: 0.969
-      total_g: 1.503
+      total_g: 1.505
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -174,6 +174,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -154,23 +154,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 579
-    energyKj: 2424
-    protein_g: 22.2
+    energyKcal: 556
+    energyKj: 2324
+    protein_g: 21.1
     fat_g: 33.3
     satFat_g: 8.4
-    carbs_g: 51.4
-    fiber_g: 10.6
+    carbs_g: 47.9
+    fiber_g: 10.1
     sugar_g: 7.3
     sodium_mg: 801
-    availableCarb_g: 40.8
+    availableCarb_g: 37.8
   glycemic:
     gi: 29
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 2
@@ -185,30 +185,30 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.5
-    nr: 39.9
-    lim: 13.4
+    nrf: 27
+    nr: 40.9
+    lim: 14
     penalties:
-      satFat: 7.3
+      satFat: 7.6
       freeSugar: 0.1
-      sodium: 6
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "fresh shelled borlotti beans"
-        pct: 33
+        pct: 30
       - name: "walnuts"
-        pct: 18
+        pct: 19
       - name: "feta"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 64
     vitK: 62
     manganese: 58
-    thiamin: 47
+    thiamin: 49
     riboflavin: 41
-    niacin: 35
+    niacin: 34
     vitB6: 32
     phosphorus: 30
     iron: 29
@@ -220,10 +220,10 @@ nutrition:
     potassium: 23
     calcium: 22
     pantothenicAcid: 19
+    selenium: 18
     vitC: 17
-    selenium: 15
   processing:
-    minimallyProcessedPct: 82.5
+    minimallyProcessedPct: 81.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -97,26 +97,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1894
+    energyKcal: 446
+    energyKj: 1866
     protein_g: 19.2
     fat_g: 20.2
     satFat_g: 3.1
-    carbs_g: 53.1
+    carbs_g: 52.4
     fiber_g: 10.4
     sugar_g: 9.2
     sodium_mg: 17
-    availableCarb_g: 42
+    availableCarb_g: 41.2
   glycemic:
     gi: 37
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -128,38 +128,38 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.2
-    nr: 63.9
-    lim: 3.7
+    nrf: 60.9
+    nr: 64.6
+    lim: 3.8
     penalties:
       satFat: 3.5
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "chickpeas"
-        pct: 27
-      - name: "chickpea pasta"
-        pct: 26
       - name: "plain cashews"
+        pct: 28
+      - name: "chickpeas"
         pct: 26
+      - name: "chickpea pasta"
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 109
     manganese: 80
-    copper: 73
-    thiamin: 55
+    copper: 74
+    thiamin: 56
     vitK: 49
-    folate: 35
+    folate: 38
     niacin: 32
     magnesium: 28
     vitB6: 27
     iron: 24
-    vitE: 23
     zinc: 23
     phosphorus: 21
-    pantothenicAcid: 18
+    vitE: 20
+    pantothenicAcid: 20
     riboflavin: 16
     potassium: 14
     vitA: 12
@@ -178,27 +178,28 @@ nutrition:
     ratios:
       oligos: 6.276
       fructose: 1.144
-      polyols: 0.143
+      polyols: 0.133
       lactose: 0
     perServing:
       fructan_g: 0.609
       gos_g: 1.183
       excessFructose_g: 0.172
       lactose_g: 0
-      sorbitol_g: 0.029
+      sorbitol_g: 0.027
       mannitol_g: 0
-      total_g: 1.992
+      total_g: 1.99
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

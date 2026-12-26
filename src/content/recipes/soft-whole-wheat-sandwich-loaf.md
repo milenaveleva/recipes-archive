@@ -28,7 +28,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
@@ -65,10 +65,10 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 827
+    energyKcal: 189
+    energyKj: 792
     protein_g: 7.2
-    fat_g: 3.8
+    fat_g: 4
     satFat_g: 0.6
     carbs_g: 33.7
     fiber_g: 5.1
@@ -89,25 +89,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 34
-    nr: 35.4
-    lim: 1.4
+    nrf: 35.6
+    nr: 37.1
+    lim: 1.6
     penalties:
-      satFat: 1.4
+      satFat: 1.5
       freeSugar: 0
       sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 88
+        pct: 86
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -135,7 +135,7 @@ nutrition:
     ratios:
       oligos: 2.22
       fructose: 0
-      polyols: 0.002
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.501

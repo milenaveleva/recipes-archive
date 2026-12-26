@@ -108,17 +108,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 175
-    energyKj: 733
-    protein_g: 6
+    energyKj: 734
+    protein_g: 5.9
     fat_g: 3.5
     satFat_g: 1.4
-    carbs_g: 32.9
-    fiber_g: 1.8
-    sugar_g: 27.5
+    carbs_g: 30.9
+    fiber_g: 1.6
+    sugar_g: 25.7
     sodium_mg: 37
-    availableCarb_g: 31.1
+    availableCarb_g: 29.2
   glycemic:
-    gi: 54
+    gi: 55
     gl: 16
     giBand: low
     glBand: medium
@@ -137,21 +137,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.8
-    nr: 61.7
-    lim: 20.9
+    nrf: 41.3
+    nr: 61.2
+    lim: 20
     penalties:
       satFat: 3.9
-      freeSugar: 16
+      freeSugar: 15.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "plain Greek yogurt"
         pct: 28
       - name: "honey"
-        pct: 18
-      - name: "mango"
-        pct: 17
+        pct: 20
+      - name: "mangosteens"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -162,7 +162,7 @@ nutrition:
     niacin: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 87
+    minimallyProcessedPct: 87.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -177,21 +177,22 @@ nutrition:
       oligos: 0.227
       fructose: 13.45
       polyols: 0
-      lactose: 1.304
+      lactose: 2
     perServing:
       fructan_g: 0.041
       gos_g: 0.016
       excessFructose_g: 2.017
-      lactose_g: 1.304
+      lactose_g: 2
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.378
+      total_g: 4.074
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

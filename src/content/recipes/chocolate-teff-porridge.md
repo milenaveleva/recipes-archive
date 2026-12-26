@@ -98,26 +98,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1743
+    energyKcal: 416
+    energyKj: 1738
     protein_g: 11.4
     fat_g: 7.3
     satFat_g: 2.5
-    carbs_g: 79.3
+    carbs_g: 80.1
     fiber_g: 8.1
-    sugar_g: 26.9
+    sugar_g: 28.9
     sodium_mg: 78
-    availableCarb_g: 71.2
+    availableCarb_g: 72
   glycemic:
     gi: 56
-    gl: 39
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -128,7 +128,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.1
+    nrf: 31.2
     nr: 35.6
     lim: 4.4
     penalties:
@@ -138,11 +138,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "teff"
-        pct: 42
+        pct: 41
       - name: "oat milk"
         pct: 20
       - name: "Medjool dates"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -153,15 +153,15 @@ nutrition:
     niacin: 26
     phosphorus: 25
     zinc: 23
-    thiamin: 20
+    thiamin: 19
     vitB6: 18
+    pantothenicAcid: 14
     potassium: 13
     riboflavin: 12
-    pantothenicAcid: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 63.4
-    ultraProcessedPct: 17
+    minimallyProcessedPct: 62.8
+    ultraProcessedPct: 17.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

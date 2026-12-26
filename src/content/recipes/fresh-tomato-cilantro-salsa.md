@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 24
-    energyKj: 100
+    energyKcal: 25
+    energyKj: 104
     protein_g: 1.1
     fat_g: 0.3
     satFat_g: 0
@@ -110,21 +110,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 191.2
-    nr: 194.1
-    lim: 2.9
+    nrf: 182.6
+    nr: 185.4
+    lim: 2.8
     penalties:
       satFat: 0.7
-      freeSugar: 1.1
+      freeSugar: 1
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "tomato"
-        pct: 68
+        pct: 67
       - name: "red onion"
-        pct: 14
+        pct: 13
       - name: "lime juice"
-        pct: 8
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

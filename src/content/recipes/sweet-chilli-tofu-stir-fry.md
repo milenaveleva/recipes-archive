@@ -129,18 +129,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 643
-    energyKj: 2689
-    protein_g: 41
+    energyKcal: 667
+    energyKj: 2790
+    protein_g: 40.8
     fat_g: 41.2
     satFat_g: 5.5
-    carbs_g: 38.7
+    carbs_g: 38.5
     fiber_g: 9.6
     sugar_g: 18.9
     sodium_mg: 790
-    availableCarb_g: 27.9
+    availableCarb_g: 27.7
   glycemic:
-    gi: 57
+    gi: 56
     gl: 15
     giBand: medium
     glBand: medium
@@ -153,26 +153,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 8
     band: high
-    nrf: 80.2
-    nr: 93.2
-    lim: 12.9
+    nrf: 75.8
+    nr: 88.3
+    lim: 12.5
     penalties:
-      satFat: 4.2
-      freeSugar: 3.4
-      sodium: 5.3
+      satFat: 4.1
+      freeSugar: 3.2
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 45
+        pct: 46
       - name: "sunflower oil"
-        pct: 19
+        pct: 18
       - name: "toasted sesame oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -185,7 +185,7 @@ nutrition:
     copper: 107
     selenium: 72
     niacin: 59
-    vitE: 53
+    vitE: 44
     magnesium: 44
     phosphorus: 43
     iron: 40
@@ -198,8 +198,8 @@ nutrition:
     pantothenicAcid: 22
     vitA: 17
   processing:
-    minimallyProcessedPct: 46.2
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 45.2
+    ultraProcessedPct: 7.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -209,26 +209,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.021
+    load: 10.02
     estimatedShare: 0.346
     ratios:
-      oligos: 10.021
-      fructose: 2.641
-      polyols: 2.133
+      oligos: 10.02
+      fructose: 2.575
+      polyols: 1.978
       lactose: 0.21
     perServing:
       fructan_g: 1.59
       gos_g: 0.597
-      excessFructose_g: 0.396
+      excessFructose_g: 0.386
       lactose_g: 0.21
-      sorbitol_g: 0.427
+      sorbitol_g: 0.396
       mannitol_g: 0
-      total_g: 3.219
+      total_g: 3.178
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -116,8 +116,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1114
+    energyKcal: 268
+    energyKj: 1122
     protein_g: 5.1
     fat_g: 7.2
     satFat_g: 1.2
@@ -147,8 +147,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.8
-    nr: 22.5
+    nrf: 17.7
+    nr: 22.3
     lim: 4.6
     penalties:
       satFat: 2.3
@@ -157,7 +157,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 69
+        pct: 68
       - name: "extra-virgin olive oil"
         pct: 17
       - name: "red grapes"
@@ -187,21 +187,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.083
-    estimatedShare: 0.003
+    load: 2.079
+    estimatedShare: 0
     ratios:
       oligos: 0.134
       fructose: 2.079
-      polyols: 0.004
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.006
       gos_g: 0.031
       excessFructose_g: 0.312
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.35
+      total_g: 0.349
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

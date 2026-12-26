@@ -118,22 +118,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 524
-    energyKj: 2193
-    protein_g: 19.4
+    energyKj: 2192
+    protein_g: 19.3
     fat_g: 28.7
     satFat_g: 8.2
-    carbs_g: 53.4
+    carbs_g: 52.5
     fiber_g: 11
-    sugar_g: 12.8
+    sugar_g: 12.6
     sodium_mg: 739
-    availableCarb_g: 42.5
+    availableCarb_g: 41.6
   glycemic:
     gi: 46
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -2
@@ -157,10 +157,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 26
+        pct: 24
       - name: "feta"
         pct: 19
-      - name: "extra virgin olive oil"
+      - name: "tahini"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -184,9 +184,9 @@ nutrition:
     calcium: 26
     iron: 24
     potassium: 22
-    selenium: 13
+    selenium: 18
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 80.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -218,7 +218,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

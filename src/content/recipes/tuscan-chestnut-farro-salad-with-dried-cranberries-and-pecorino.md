@@ -113,26 +113,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1015
-    energyKj: 4247
-    protein_g: 25.5
-    fat_g: 47
+    energyKcal: 978
+    energyKj: 4093
+    protein_g: 24.9
+    fat_g: 46.8
     satFat_g: 10.4
-    carbs_g: 128.2
-    fiber_g: 16.4
-    sugar_g: 33.7
+    carbs_g: 124.9
+    fiber_g: 21.1
+    sugar_g: 26.6
     sodium_mg: 702
-    availableCarb_g: 111.8
+    availableCarb_g: 103.7
   glycemic:
-    gi: 62
-    gl: 68
+    gi: 63
+    gl: 63
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 47
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.6
-    nr: 35.3
-    lim: 8.7
+    nrf: 29.2
+    nr: 38.2
+    lim: 9
     penalties:
-      satFat: 5.1
+      satFat: 5.3
       freeSugar: 0.6
-      sodium: 3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "farro (whole spelt grains)"
-        pct: 27
+        pct: 26
       - name: "roasted chestnuts"
         pct: 18
       - name: "extra virgin olive oil"
@@ -182,7 +182,7 @@ nutrition:
     potassium: 24
     selenium: 22
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 88.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -191,21 +191,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.093
-    estimatedShare: 0.403
+    load: 8.227
+    estimatedShare: 0.413
     ratios:
-      oligos: 8.093
+      oligos: 8.227
       fructose: 1.847
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.824
-      gos_g: 0.588
+      gos_g: 0.628
       excessFructose_g: 0.277
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.69
+      total_g: 2.73
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -220,7 +220,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

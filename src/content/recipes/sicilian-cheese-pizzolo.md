@@ -123,9 +123,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 758
-    energyKj: 3172
-    protein_g: 36
+    energyKcal: 733
+    energyKj: 3068
+    protein_g: 35
     fat_g: 34.1
     satFat_g: 15.8
     carbs_g: 77.4
@@ -154,26 +154,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.5
-    nr: 37.1
-    lim: 13.6
+    nrf: 24
+    nr: 38.1
+    lim: 14.1
     penalties:
-      satFat: 10.4
+      satFat: 10.8
       freeSugar: 0.2
-      sodium: 3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 49
+        pct: 48
       - name: "mozzarella"
-        pct: 21
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 160
-    niacin: 72
+    niacin: 71
     selenium: 61
     phosphorus: 56
     copper: 54
@@ -192,9 +192,9 @@ nutrition:
     vitK: 14
     potassium: 12
   processing:
-    minimallyProcessedPct: 62.1
-    ultraProcessedPct: 9.9
-    band: minimally-processed
+    minimallyProcessedPct: 61.3
+    ultraProcessedPct: 10.2
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "ricotta"
@@ -208,23 +208,22 @@ nutrition:
     ratios:
       oligos: 4.736
       fructose: 0.329
-      polyols: 0.005
-      lactose: 2.385
+      polyols: 0
+      lactose: 2.479
     perServing:
       fructan_g: 1.069
       gos_g: 0.352
       excessFructose_g: 0.049
-      lactose_g: 2.385
-      sorbitol_g: 0.001
+      lactose_g: 2.479
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.856
+      total_g: 3.949
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

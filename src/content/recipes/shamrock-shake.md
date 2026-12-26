@@ -119,8 +119,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1731
+    energyKcal: 438
+    energyKj: 1834
     protein_g: 5
     fat_g: 20.2
     satFat_g: 15.7
@@ -149,13 +149,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.8
-    nr: 24.5
-    lim: 35.3
+    nrf: -10.6
+    nr: 22.8
+    lim: 33.3
     penalties:
-      satFat: 19
-      freeSugar: 14.3
-      sodium: 2
+      satFat: 18
+      freeSugar: 13.5
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "coconut cream"
@@ -163,7 +163,7 @@ nutrition:
       - name: "frozen bananas"
         pct: 25
       - name: "raw honey"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -177,11 +177,11 @@ nutrition:
     potassium: 14
     riboflavin: 13
     pantothenicAcid: 13
-    vitE: 11
+    vitE: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 51.4
-    ultraProcessedPct: 39.9
+    minimallyProcessedPct: 51.9
+    ultraProcessedPct: 39.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -191,21 +191,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.739
-    estimatedShare: 0
+    load: 11.604
+    estimatedShare: 0.07
     ratios:
       oligos: 2.993
       fructose: 10.899
-      polyols: 0.84
+      polyols: 0.705
       lactose: 0
     perServing:
       fructan_g: 0.62
       gos_g: 0.067
       excessFructose_g: 1.635
       lactose_g: 0
-      sorbitol_g: 0.168
+      sorbitol_g: 0.141
       mannitol_g: 0
-      total_g: 2.489
+      total_g: 2.462
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -213,6 +213,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

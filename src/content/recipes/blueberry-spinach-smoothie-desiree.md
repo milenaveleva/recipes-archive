@@ -71,8 +71,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 256
-    energyKj: 1071
+    energyKcal: 269
+    energyKj: 1125
     protein_g: 9.5
     fat_g: 12.9
     satFat_g: 1.2
@@ -102,21 +102,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.5
-    nr: 71.5
-    lim: 9.1
+    nrf: 59.5
+    nr: 68.1
+    lim: 8.6
     penalties:
-      satFat: 2.4
-      freeSugar: 2.9
-      sodium: 3.7
+      satFat: 2.3
+      freeSugar: 2.8
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 43
+        pct: 44
       - name: "ripe banana"
         pct: 21
       - name: "blueberries"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -137,7 +137,7 @@ nutrition:
     riboflavin: 16
     potassium: 16
   processing:
-    minimallyProcessedPct: 84.4
+    minimallyProcessedPct: 85.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -150,25 +150,26 @@ nutrition:
     estimatedShare: 0.353
     ratios:
       oligos: 2.565
-      fructose: 0.697
-      polyols: 0
+      fructose: 0.677
+      polyols: 0.043
       lactose: 0.014
     perServing:
       fructan_g: 0.435
       gos_g: 0.221
-      excessFructose_g: 0.104
+      excessFructose_g: 0.101
       lactose_g: 0.014
-      sorbitol_g: 0
+      sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 0.774
+      total_g: 0.78
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

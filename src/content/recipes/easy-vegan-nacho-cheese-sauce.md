@@ -110,23 +110,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 141
-    energyKj: 591
+    energyKcal: 148
+    energyKj: 620
     protein_g: 5.4
     fat_g: 10.4
     satFat_g: 1.8
-    carbs_g: 9.1
+    carbs_g: 9
     fiber_g: 1.5
-    sugar_g: 1.7
+    sugar_g: 1.6
     sodium_mg: 21
-    availableCarb_g: 7.6
+    availableCarb_g: 7.5
   glycemic:
     gi: 24
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -139,19 +139,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.7
-    nr: 38.1
-    lim: 7.4
+    nrf: 29.3
+    nr: 36.3
+    lim: 7
     penalties:
-      satFat: 6.5
+      satFat: 6.2
       freeSugar: 0.2
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 91
+        pct: 92
       - name: "nutritional yeast"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,8 +166,8 @@ nutrition:
     niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 99.6
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 99.7
+    ultraProcessedPct: 0.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -182,22 +182,22 @@ nutrition:
     ratios:
       oligos: 3.607
       fructose: 0.131
-      polyols: 0.011
+      polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.323
       gos_g: 0.663
       excessFructose_g: 0.02
       lactose_g: 0
-      sorbitol_g: 0.002
+      sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.009
+      total_g: 1.007
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

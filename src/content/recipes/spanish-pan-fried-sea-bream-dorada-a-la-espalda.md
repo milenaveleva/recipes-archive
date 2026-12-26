@@ -47,7 +47,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 25 ml white wine vinegar
@@ -102,23 +102,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3240
-    protein_g: 42.7
-    fat_g: 46.5
-    satFat_g: 7.3
-    carbs_g: 47.6
-    fiber_g: 6
-    sugar_g: 2.6
-    sodium_mg: 119
-    availableCarb_g: 41.5
+    energyKcal: 696
+    energyKj: 2914
+    protein_g: 41
+    fat_g: 39.1
+    satFat_g: 6.1
+    carbs_g: 48.2
+    fiber_g: 6.1
+    sugar_g: 3
+    sodium_mg: 120
+    availableCarb_g: 42.1
   glycemic:
-    gi: 66
+    gi: 65
     gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: A
     points: -1
@@ -133,45 +133,45 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.6
-    nr: 42.1
-    lim: 5.5
+    nrf: 40.7
+    nr: 46
+    lim: 5.3
     penalties:
-      satFat: 4.7
+      satFat: 4.4
       freeSugar: 0.1
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
-        pct: 33
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 34
       - name: "potatoes"
-        pct: 25
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 178
-    niacin: 145
+    niacin: 143
     vitK: 121
-    vitB6: 89
-    vitC: 62
-    vitE: 55
+    vitB6: 91
+    vitC: 72
     phosphorus: 49
-    potassium: 43
-    copper: 36
+    potassium: 44
+    vitE: 41
+    copper: 37
     magnesium: 30
     manganese: 26
     thiamin: 25
     pantothenicAcid: 24
     vitD: 22
-    iron: 19
+    iron: 20
     riboflavin: 16
     selenium: 16
     zinc: 15
     folate: 13
   processing:
-    minimallyProcessedPct: 91.3
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -184,29 +184,28 @@ nutrition:
     estimatedShare: 0
     ratios:
       oligos: 6.747
-      fructose: 0.211
-      polyols: 0.165
+      fructose: 0.372
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 1.323
       gos_g: 0.026
-      excessFructose_g: 0.032
+      excessFructose_g: 0.056
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 1.414
+      total_g: 1.409
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -49,8 +49,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 11
-    energyKj: 47
+    energyKcal: 10
+    energyKj: 42
     protein_g: 0.7
     fat_g: 0.1
     satFat_g: 0
@@ -77,15 +77,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 8
+    score: 9
     band: high
-    nrf: 110.5
-    nr: 113.2
-    lim: 2.6
+    nrf: 122.3
+    nr: 125.2
+    lim: 2.9
     penalties:
-      satFat: 0.2
+      satFat: 0.3
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "ripe passionfruit"

@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 25
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp chia seeds
@@ -131,16 +131,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 760
+    energyKcal: 185
+    energyKj: 773
     protein_g: 4.6
     fat_g: 6.5
     satFat_g: 1.2
     carbs_g: 27.9
-    fiber_g: 2.3
+    fiber_g: 2.2
     sugar_g: 11.5
     sodium_mg: 131
-    availableCarb_g: 25.7
+    availableCarb_g: 25.6
   glycemic:
     gi: 66
     gl: 17
@@ -161,17 +161,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.3
-    nr: 27.5
-    lim: 16.2
+    nrf: 10.9
+    nr: 26.9
+    lim: 15.9
     penalties:
       satFat: 3.3
-      freeSugar: 9.7
+      freeSugar: 9.6
       sodium: 3.1
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 31
+        pct: 30
       - name: "natural peanut butter"
         pct: 25
       - name: "light brown sugar"
@@ -179,13 +179,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 41
+    manganese: 42
     niacin: 18
-    copper: 15
+    copper: 16
     magnesium: 13
     vitB6: 12
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -194,21 +194,21 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.663
-    estimatedShare: 0.505
+    load: 0.665
+    estimatedShare: 0.503
     ratios:
-      oligos: 0.663
+      oligos: 0.665
       fructose: 0.017
-      polyols: 0
+      polyols: 0.009
       lactose: 0.001
     perServing:
-      fructan_g: 0.126
+      fructan_g: 0.127
       gos_g: 0.05
       excessFructose_g: 0.003
       lactose_g: 0.001
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.18
+      total_g: 0.182
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -223,8 +223,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

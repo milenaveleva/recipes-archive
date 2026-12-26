@@ -60,23 +60,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 50
-    energyKj: 208
+    energyKcal: 47
+    energyKj: 199
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 11.7
+    carbs_g: 11.4
     fiber_g: 0.4
     sugar_g: 7.3
     sodium_mg: 587
-    availableCarb_g: 11.3
+    availableCarb_g: 11
   glycemic:
-    gi: 59
+    gi: 60
     gl: 7
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 62
   nutriScore:
     grade: E
     points: 20
@@ -84,28 +84,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 1
     band: poor
-    nrf: -62.2
-    nr: 17.1
-    lim: 79.3
+    nrf: -65.4
+    nr: 17.6
+    lim: 83
     penalties:
       satFat: 0.4
-      freeSugar: 27.6
-      sodium: 51.4
+      freeSugar: 28.8
+      sodium: 53.8
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 51
+        pct: 58
       - name: "young ginger"
-        pct: 30
+        pct: 29
       - name: "rice vinegar"
-        pct: 19
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -118,27 +118,28 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.009
+    load: 2.883
     estimatedShare: 0
     ratios:
       oligos: 0.013
-      fructose: 3.009
+      fructose: 2.883
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.003
-      excessFructose_g: 0.451
+      excessFructose_g: 0.432
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.455
+      total_g: 0.436
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -80,7 +80,7 @@ ingredients:
     milliliters: 100
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.545
     cooking: fried
   - raw: 250 g plant-based sour cream
     group: Dill and garlic sour cream
@@ -103,14 +103,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1188
-    protein_g: 11.1
-    fat_g: 16.1
-    satFat_g: 2.3
+    energyKcal: 289
+    energyKj: 1209
+    protein_g: 11
+    fat_g: 17.1
+    satFat_g: 2.4
     carbs_g: 25.2
     fiber_g: 4.9
-    sugar_g: 3.6
+    sugar_g: 3.5
     sodium_mg: 635
     availableCarb_g: 20.3
   glycemic:
@@ -134,26 +134,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 56.5
-    lim: 13.7
+    nrf: 39.8
+    nr: 53.5
+    lim: 13.6
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 0
-      sodium: 9.7
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 36
+        pct: 39
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 30
       - name: "eggs"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 62
-    vitE: 37
+    vitE: 31
     copper: 30
     vitC: 29
     selenium: 27
@@ -170,8 +170,8 @@ nutrition:
     iron: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 90.2
-    ultraProcessedPct: 9.8
+    minimallyProcessedPct: 90.9
+    ultraProcessedPct: 9.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -181,28 +181,27 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.572
+    load: 4.566
     estimatedShare: 0
     ratios:
-      oligos: 4.572
+      oligos: 4.566
       fructose: 1.697
       polyols: 0
       lactose: 0.112
     perServing:
-      fructan_g: 0.843
+      fructan_g: 0.842
       gos_g: 0.24
       excessFructose_g: 0.255
       lactose_g: 0.112
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.451
+      total_g: 1.45
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

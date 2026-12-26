@@ -101,8 +101,8 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1094
+    energyKcal: 278
+    energyKj: 1162
     protein_g: 11.6
     fat_g: 11.1
     satFat_g: 3.6
@@ -132,21 +132,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33
-    nr: 41.8
-    lim: 8.8
+    nrf: 31
+    nr: 39.3
+    lim: 8.3
     penalties:
-      satFat: 6.9
+      satFat: 6.5
       freeSugar: 0.1
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "sweetcorn"
-        pct: 49
+        pct: 52
       - name: "cheddar cheese"
         pct: 15
       - name: "Greek yogurt"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,9 +166,9 @@ nutrition:
     vitB6: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 71.2
-    ultraProcessedPct: 20.5
-    band: highly-processed
+    minimallyProcessedPct: 72.8
+    ultraProcessedPct: 19.1
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based sour cream"
@@ -184,15 +184,15 @@ nutrition:
       oligos: 2.272
       fructose: 0.106
       polyols: 3.464
-      lactose: 0.848
+      lactose: 1.266
     perServing:
       fructan_g: 0.359
       gos_g: 0.12
       excessFructose_g: 0.016
-      lactose_g: 0.848
+      lactose_g: 1.266
       sorbitol_g: 0.693
       mannitol_g: 0
-      total_g: 2.036
+      total_g: 2.454
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -42,7 +42,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -83,7 +83,7 @@ ingredients:
     item: olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 248 g sugar
@@ -129,8 +129,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 578
+    energyKcal: 140
+    energyKj: 586
     protein_g: 2
     fat_g: 8.1
     satFat_g: 0.9
@@ -159,13 +159,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6
-    nr: 12.1
-    lim: 18.1
+    nrf: -5.8
+    nr: 12.2
+    lim: 18
     penalties:
-      satFat: 3.2
-      freeSugar: 13.4
-      sodium: 1.6
+      satFat: 3.3
+      freeSugar: 13.2
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -173,15 +173,15 @@ nutrition:
       - name: "sugar"
         pct: 21
       - name: "sheets filo dough"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 15
     manganese: 15
   processing:
-    minimallyProcessedPct: 81.3
-    ultraProcessedPct: 18.7
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 18.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -191,11 +191,11 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.747
+    load: 0.746
     estimatedShare: 0
     ratios:
       oligos: 0.288
-      fructose: 0.747
+      fructose: 0.746
       polyols: 0
       lactose: 0
     perServing:

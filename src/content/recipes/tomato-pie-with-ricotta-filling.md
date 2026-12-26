@@ -140,9 +140,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1628
-    protein_g: 14.2
+    energyKcal: 383
+    energyKj: 1600
+    protein_g: 13.8
     fat_g: 25.5
     satFat_g: 8.3
     carbs_g: 26.4
@@ -159,33 +159,33 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.008
   balance:
     score: 5
     band: moderate
-    nrf: 27.5
-    nr: 40.1
-    lim: 12.6
+    nrf: 27.8
+    nr: 40.6
+    lim: 12.8
     penalties:
-      satFat: 10.7
+      satFat: 10.9
       freeSugar: 0
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "whole-wheat flour"
-        pct: 25
+        pct: 24
       - name: "ricotta"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -210,8 +210,8 @@ nutrition:
     iron: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 67.8
-    ultraProcessedPct: 32.2
+    minimallyProcessedPct: 67.4
+    ultraProcessedPct: 32.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -248,6 +248,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

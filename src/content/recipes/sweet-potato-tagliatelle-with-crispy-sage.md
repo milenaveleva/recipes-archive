@@ -105,19 +105,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 663
-    energyKj: 2774
+    energyKcal: 657
+    energyKj: 2747
     protein_g: 19.9
     fat_g: 22.6
     satFat_g: 5.3
-    carbs_g: 101.6
+    carbs_g: 99
     fiber_g: 11.5
-    sugar_g: 11.5
+    sugar_g: 11.3
     sodium_mg: 326
-    availableCarb_g: 90.1
+    availableCarb_g: 87.5
   glycemic:
     gi: 66
-    gl: 59
+    gl: 57
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 46.7
-    lim: 6.1
+    nrf: 40.4
+    nr: 46.6
+    lim: 6.2
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -165,8 +165,8 @@ nutrition:
     vitC: 34
     zinc: 32
     magnesium: 31
-    vitE: 30
     thiamin: 30
+    vitE: 27
     riboflavin: 23
     calcium: 20
     iron: 18
@@ -189,15 +189,15 @@ nutrition:
       oligos: 3.714
       fructose: 0.35
       polyols: 0
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 0.764
       gos_g: 0.035
       excessFructose_g: 0.053
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.874
+      total_g: 0.986
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -211,6 +211,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

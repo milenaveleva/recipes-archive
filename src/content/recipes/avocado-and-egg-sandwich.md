@@ -99,18 +99,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 401
-    energyKj: 1677
+    energyKcal: 397
+    energyKj: 1662
     protein_g: 15.2
     fat_g: 26.2
     satFat_g: 7.5
-    carbs_g: 28.2
-    fiber_g: 7.6
+    carbs_g: 29.5
+    fiber_g: 8.9
     sugar_g: 6.2
     sodium_mg: 308
     availableCarb_g: 20.6
   glycemic:
-    gi: 62
+    gi: 61
     gl: 12
     giBand: medium
     glBand: medium
@@ -130,21 +130,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.5
-    nr: 50.9
-    lim: 13.4
+    nrf: 38.6
+    nr: 52.2
+    lim: 13.6
     penalties:
       satFat: 9.4
-      freeSugar: 0.7
-      sodium: 3.3
-    coverage: 1
+      freeSugar: 0.8
+      sodium: 3.4
+    coverage: 0.99
     energySources:
       - name: "avocado"
-        pct: 30
+        pct: 31
       - name: "slice whole-wheat bread"
-        pct: 25
+        pct: 24
       - name: "egg"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -154,8 +154,8 @@ nutrition:
     niacin: 40
     copper: 39
     riboflavin: 34
-    vitE: 31
     vitC: 30
+    vitE: 29
     folate: 29
     choline: 29
     vitB6: 28
@@ -170,8 +170,8 @@ nutrition:
     iron: 15
     calcium: 10
   processing:
-    minimallyProcessedPct: 61.8
-    ultraProcessedPct: 38.2
+    minimallyProcessedPct: 62.7
+    ultraProcessedPct: 37.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -209,7 +209,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

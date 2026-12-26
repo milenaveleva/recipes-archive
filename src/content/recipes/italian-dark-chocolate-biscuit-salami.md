@@ -101,8 +101,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1167
+    energyKcal: 276
+    energyKj: 1153
     protein_g: 5.6
     fat_g: 21.4
     satFat_g: 6.1
@@ -125,26 +125,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 19.1
-    nr: 35
-    lim: 15.8
+    nrf: 19.4
+    nr: 35.4
+    lim: 16
     penalties:
-      satFat: 10.9
+      satFat: 11
       freeSugar: 4.7
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 32
+        pct: 31
       - name: "oat biscuits"
         pct: 27
-      - name: "pistachios"
+      - name: "almonds"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -155,8 +155,8 @@ nutrition:
     vitE: 19
     iron: 17
   processing:
-    minimallyProcessedPct: 40.9
-    ultraProcessedPct: 32.2
+    minimallyProcessedPct: 41.8
+    ultraProcessedPct: 31.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -170,7 +170,7 @@ nutrition:
     estimatedShare: 0.898
     ratios:
       oligos: 1.27
-      fructose: 0.354
+      fructose: 0.352
       polyols: 0.006
       lactose: 0
     perServing:
@@ -187,9 +187,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

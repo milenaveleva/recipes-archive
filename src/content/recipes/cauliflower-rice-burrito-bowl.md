@@ -193,13 +193,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1025
+    energyKcal: 251
+    energyKj: 1052
     protein_g: 9.8
     fat_g: 12.8
     satFat_g: 2.4
-    carbs_g: 31.6
-    fiber_g: 13.2
+    carbs_g: 32.9
+    fiber_g: 14.6
     sugar_g: 12.3
     sodium_mg: 37
     availableCarb_g: 14.8
@@ -217,26 +217,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 9
     band: high
-    nrf: 159.5
-    nr: 165.4
-    lim: 5.9
+    nrf: 157.2
+    nr: 163
+    lim: 5.8
     penalties:
-      satFat: 4.8
+      satFat: 4.7
       freeSugar: 0.4
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "avocado"
         pct: 49
       - name: "cauliflower"
-        pct: 24
+        pct: 23
       - name: "tomato"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -274,18 +274,18 @@ nutrition:
     load: 35.213
     estimatedShare: 0
     ratios:
-      oligos: 9.641
+      oligos: 9.659
       fructose: 4.898
       polyols: 35.213
       lactose: 0
     perServing:
-      fructan_g: 1.774
+      fructan_g: 1.777
       gos_g: 0.155
       excessFructose_g: 0.735
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 7.043
-      total_g: 9.709
+      total_g: 9.712
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

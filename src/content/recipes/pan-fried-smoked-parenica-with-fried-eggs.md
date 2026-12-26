@@ -89,9 +89,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 792
-    energyKj: 3314
-    protein_g: 48.2
+    energyKcal: 770
+    energyKj: 3220
+    protein_g: 46.9
     fat_g: 46.3
     satFat_g: 20.6
     carbs_g: 44.7
@@ -120,13 +120,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.9
-    nr: 55.9
-    lim: 20
+    nrf: 36.1
+    nr: 56.7
+    lim: 20.6
     penalties:
-      satFat: 13
+      satFat: 13.4
       freeSugar: 0.8
-      sodium: 6.2
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "smoked parenica cheese"
@@ -141,8 +141,8 @@ nutrition:
     selenium: 120
     vitC: 87
     manganese: 79
-    niacin: 75
     calcium: 75
+    niacin: 74
     riboflavin: 71
     phosphorus: 70
     vitB12: 65
@@ -150,8 +150,8 @@ nutrition:
     choline: 52
     vitA: 50
     pantothenicAcid: 43
-    vitE: 41
     vitK: 39
+    vitE: 37
     copper: 34
     thiamin: 31
     iron: 29
@@ -161,7 +161,7 @@ nutrition:
     potassium: 13
     vitD: 12
   processing:
-    minimallyProcessedPct: 32.9
+    minimallyProcessedPct: 33
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

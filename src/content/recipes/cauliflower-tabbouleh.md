@@ -186,23 +186,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1379
-    protein_g: 14
+    energyKcal: 332
+    energyKj: 1388
+    protein_g: 13.8
     fat_g: 12.7
     satFat_g: 2.1
-    carbs_g: 47.3
-    fiber_g: 10.3
-    sugar_g: 25.5
+    carbs_g: 46.6
+    fiber_g: 10
+    sugar_g: 25.3
     sodium_mg: 35
-    availableCarb_g: 34.5
+    availableCarb_g: 34.2
   glycemic:
-    gi: 40
+    gi: 41
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -4
@@ -217,19 +217,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70.8
-    nr: 84.6
-    lim: 13.8
+    nrf: 69.9
+    nr: 83.6
+    lim: 13.7
     penalties:
-      satFat: 3.2
-      freeSugar: 10.2
+      satFat: 3.1
+      freeSugar: 10.1
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 28
+        pct: 29
       - name: "pomegranate molasses"
-        pct: 21
+        pct: 20
       - name: "tahini"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -250,10 +250,10 @@ nutrition:
     zinc: 25
     iron: 23
     potassium: 21
-    selenium: 18
+    selenium: 21
     choline: 17
   processing:
-    minimallyProcessedPct: 78.8
+    minimallyProcessedPct: 80.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -265,18 +265,18 @@ nutrition:
     load: 24.649
     estimatedShare: 0
     ratios:
-      oligos: 5.231
+      oligos: 5.243
       fructose: 4.309
       polyols: 24.649
       lactose: 0
     perServing:
-      fructan_g: 0.875
+      fructan_g: 0.877
       gos_g: 0.352
       excessFructose_g: 0.646
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 4.93
-      total_g: 6.803
+      total_g: 6.806
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 198 g sugar
@@ -61,15 +61,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 311
+    energyKcal: 75
+    energyKj: 315
     protein_g: 0.8
     fat_g: 2.7
-    satFat_g: 0.4
+    satFat_g: 0.5
     carbs_g: 12
     fiber_g: 0.3
     sugar_g: 5.5
-    sodium_mg: 3
+    sodium_mg: 2
     availableCarb_g: 11.7
   glycemic:
     gi: 57
@@ -91,17 +91,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.7
-    nr: 13
-    lim: 17.7
+    nrf: -4.5
+    nr: 13.2
+    lim: 17.8
     penalties:
-      satFat: 2.8
-      freeSugar: 14.8
+      satFat: 3
+      freeSugar: 14.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 40
+        pct: 39
       - name: "sugar"
         pct: 29
       - name: "olive oil"
@@ -139,8 +139,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

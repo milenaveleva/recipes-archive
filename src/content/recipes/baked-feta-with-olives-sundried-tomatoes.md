@@ -81,16 +81,16 @@ ingredients:
     item: garlic-infused olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 152
-    energyKj: 635
-    protein_g: 6.8
+    energyKcal: 151
+    energyKj: 630
+    protein_g: 6.5
     fat_g: 13.1
-    satFat_g: 6.1
+    satFat_g: 6.2
     carbs_g: 2.2
     fiber_g: 0.8
     sugar_g: 1.3
@@ -118,13 +118,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.6
-    nr: 33
-    lim: 42.6
+    nrf: -10
+    nr: 33.1
+    lim: 43.1
     penalties:
-      satFat: 20.2
+      satFat: 20.5
       freeSugar: 0
-      sodium: 22.4
+      sodium: 22.6
     coverage: 1
     energySources:
       - name: "feta"
@@ -144,7 +144,7 @@ nutrition:
     phosphorus: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 26
+    minimallyProcessedPct: 26.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

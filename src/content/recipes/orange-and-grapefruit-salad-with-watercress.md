@@ -67,26 +67,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1150
+    energyKcal: 270
+    energyKj: 1128
     protein_g: 6.8
     fat_g: 1.1
     satFat_g: 0.1
-    carbs_g: 66.1
-    fiber_g: 9.5
-    sugar_g: 48.4
+    carbs_g: 65.6
+    fiber_g: 14.7
+    sugar_g: 41.6
     sodium_mg: 29
-    availableCarb_g: 56.6
+    availableCarb_g: 50.9
   glycemic:
     gi: 45
-    gl: 25
+    gl: 23
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 64
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -97,8 +97,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 146.5
-    nr: 149.8
+    nrf: 156.2
+    nr: 159.6
     lim: 3.3
     penalties:
       satFat: 0.2
@@ -107,11 +107,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "dried cranberries"
-        pct: 34
+        pct: 30
       - name: "grapefruit"
-        pct: 27
+        pct: 29
       - name: "orange"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -165,6 +165,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

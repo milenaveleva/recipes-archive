@@ -114,8 +114,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 827
+    energyKcal: 199
+    energyKj: 833
     protein_g: 1.2
     fat_g: 8.6
     satFat_g: 1.3
@@ -144,12 +144,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.1
-    nr: 14
-    lim: 22.1
+    nrf: -8
+    nr: 13.9
+    lim: 21.9
     penalties:
-      satFat: 3.3
-      freeSugar: 18.4
+      satFat: 3.2
+      freeSugar: 18.3
       sodium: 0.4
     coverage: 1
     energySources:
@@ -174,21 +174,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.08
+    load: 3.164
     estimatedShare: 0
     ratios:
       oligos: 0.024
       fructose: 2.892
-      polyols: 0.188
+      polyols: 0.272
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.007
       excessFructose_g: 0.434
       lactose_g: 0
-      sorbitol_g: 0.038
+      sorbitol_g: 0.054
       mannitol_g: 0
-      total_g: 0.478
+      total_g: 0.495
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -198,6 +198,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

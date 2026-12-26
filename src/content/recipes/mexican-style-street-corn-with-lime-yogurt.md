@@ -102,8 +102,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 83
-    energyKj: 346
+    energyKcal: 87
+    energyKj: 365
     protein_g: 4.1
     fat_g: 3.9
     satFat_g: 1.3
@@ -126,32 +126,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 31.8
-    nr: 44.7
-    lim: 13
+    nrf: 30.1
+    nr: 42.4
+    lim: 12.3
     penalties:
-      satFat: 7.8
+      satFat: 7.4
       freeSugar: 0.1
-      sodium: 5.1
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "corn on the cob"
-        pct: 47
+        pct: 50
       - name: "Greek yogurt"
-        pct: 18
+        pct: 17
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 84.2
+    minimallyProcessedPct: 85.1
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -162,27 +162,26 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.041
+    load: 1.04
     estimatedShare: 0.997
     ratios:
       oligos: 0.073
-      fructose: 0.005
+      fructose: 0.004
       polyols: 1.036
-      lactose: 0.396
+      lactose: 0.628
     perServing:
       fructan_g: 0.001
       gos_g: 0.013
       excessFructose_g: 0.001
-      lactose_g: 0.396
+      lactose_g: 0.628
       sorbitol_g: 0.207
       mannitol_g: 0
-      total_g: 0.618
+      total_g: 0.85
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

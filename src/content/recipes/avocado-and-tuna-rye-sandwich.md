@@ -111,26 +111,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1722
+    energyKcal: 405
+    energyKj: 1694
     protein_g: 21
     fat_g: 11.8
     satFat_g: 2.3
-    carbs_g: 59.8
-    fiber_g: 9.1
-    sugar_g: 6.7
+    carbs_g: 58.9
+    fiber_g: 10.6
+    sugar_g: 7.2
     sodium_mg: 669
-    availableCarb_g: 50.7
+    availableCarb_g: 48.3
   glycemic:
     gi: 58
-    gl: 27
+    gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.1
-    nr: 47.2
-    lim: 11.1
+    nrf: 37.8
+    nr: 49.3
+    lim: 11.6
     penalties:
-      satFat: 2.7
-      freeSugar: 1.3
-      sodium: 7.1
+      satFat: 2.8
+      freeSugar: 1.6
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "rye bread"
-        pct: 59
+        pct: 58
       - name: "ripe avocado"
         pct: 16
       - name: "canned tuna in water"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -179,8 +179,8 @@ nutrition:
     vitE: 14
     potassium: 14
   processing:
-    minimallyProcessedPct: 30.5
-    ultraProcessedPct: 59.1
+    minimallyProcessedPct: 31.3
+    ultraProcessedPct: 58
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -195,14 +195,14 @@ nutrition:
     ratios:
       oligos: 15.058
       fructose: 2.037
-      polyols: 0.027
+      polyols: 0.028
       lactose: 0.216
     perServing:
       fructan_g: 3.135
       gos_g: 0.45
       excessFructose_g: 0.306
       lactose_g: 0.216
-      sorbitol_g: 0.005
+      sorbitol_g: 0.006
       mannitol_g: 0
       total_g: 4.112
     method: FODMAP v2 (Varney 2017 cut-offs)

@@ -107,19 +107,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1237
-    protein_g: 14.1
+    energyKcal: 289
+    energyKj: 1210
+    protein_g: 14
     fat_g: 17.3
     satFat_g: 4.4
-    carbs_g: 22.2
-    fiber_g: 5.7
+    carbs_g: 22.5
+    fiber_g: 6.4
     sugar_g: 1.9
     sodium_mg: 140
-    availableCarb_g: 16.5
+    availableCarb_g: 16.1
   glycemic:
     gi: 41
-    gl: 7
+    gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -137,11 +137,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.4
-    nr: 44
-    lim: 9.6
+    nrf: 35.6
+    nr: 45.5
+    lim: 9.8
     penalties:
-      satFat: 7.5
+      satFat: 7.7
       freeSugar: 0
       sodium: 2.1
     coverage: 1
@@ -149,9 +149,9 @@ nutrition:
       - name: "eggs"
         pct: 24
       - name: "avocado"
-        pct: 22
+        pct: 23
       - name: "red kidney beans"
-        pct: 21
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -167,17 +167,17 @@ nutrition:
     vitB12: 16
     zinc: 16
     manganese: 16
-    vitE: 14
     vitK: 14
     vitA: 13
+    vitE: 13
     iron: 13
     thiamin: 12
     magnesium: 12
     potassium: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 78.7
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 11.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,7 +206,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

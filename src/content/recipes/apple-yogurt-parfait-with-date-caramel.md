@@ -115,8 +115,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 527
-    energyKj: 2207
+    energyKcal: 535
+    energyKj: 2240
     protein_g: 27.3
     fat_g: 23.7
     satFat_g: 6.9
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.5
-    nr: 33.1
-    lim: 8.6
+    nrf: 24.1
+    nr: 32.6
+    lim: 8.4
     penalties:
-      satFat: 6.5
+      satFat: 6.4
       freeSugar: 0.8
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "plain Greek yogurt"
-        pct: 34
+        pct: 33
       - name: "apples"
         pct: 18
       - name: "tahini"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -167,8 +167,8 @@ nutrition:
     vitB12: 57
     riboflavin: 52
     niacin: 40
+    selenium: 39
     phosphorus: 34
-    selenium: 33
     manganese: 30
     thiamin: 25
     calcium: 23
@@ -180,8 +180,8 @@ nutrition:
     potassium: 16
     folate: 10
   processing:
-    minimallyProcessedPct: 90.7
-    ultraProcessedPct: 9.3
+    minimallyProcessedPct: 90.6
+    ultraProcessedPct: 9.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,21 +192,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 45.285
+    load: 46.52
     estimatedShare: 0.013
     ratios:
       oligos: 1.214
       fructose: 42.104
-      polyols: 3.181
-      lactose: 4.792
+      polyols: 4.416
+      lactose: 7.35
     perServing:
       fructan_g: 0.171
       gos_g: 0.172
       excessFructose_g: 6.316
-      lactose_g: 4.792
-      sorbitol_g: 0.636
+      lactose_g: 7.35
+      sorbitol_g: 0.883
       mannitol_g: 0
-      total_g: 12.087
+      total_g: 14.892
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 109
-    energyKj: 456
+    energyKcal: 113
+    energyKj: 472
     protein_g: 1.3
     fat_g: 4.4
     satFat_g: 0.4
@@ -121,26 +121,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 3
     band: low
-    nrf: 6.5
-    nr: 30
-    lim: 23.5
+    nrf: 6.3
+    nr: 29
+    lim: 22.7
     penalties:
-      satFat: 1.9
-      freeSugar: 21.6
-      sodium: 0.1
+      satFat: 1.8
+      freeSugar: 20.9
+      sodium: 0
     coverage: 1
     energySources:
-      - name: "walnuts"
-        pct: 42
       - name: "honey"
-        pct: 40
+        pct: 42
+      - name: "walnuts"
+        pct: 41
       - name: "fresh cranberries"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

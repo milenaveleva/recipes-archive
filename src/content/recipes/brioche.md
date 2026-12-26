@@ -87,8 +87,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 242
-    energyKj: 1015
+    energyKcal: 236
+    energyKj: 989
     protein_g: 6.4
     fat_g: 13.8
     satFat_g: 2.2
@@ -111,25 +111,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 22.1
-    nr: 28.6
-    lim: 6.4
+    nrf: 22.7
+    nr: 29.3
+    lim: 6.6
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 1.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 45
+        pct: 43
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 42
       - name: "eggs"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,7 +159,7 @@ nutrition:
     ratios:
       oligos: 1.396
       fructose: 0.721
-      polyols: 0.001
+      polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.314

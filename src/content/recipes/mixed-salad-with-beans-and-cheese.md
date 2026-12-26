@@ -148,19 +148,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1026
-    energyKj: 4291
-    protein_g: 39.1
+    energyKcal: 1033
+    energyKj: 4323
+    protein_g: 38.8
     fat_g: 50.9
     satFat_g: 16.9
-    carbs_g: 114.5
+    carbs_g: 113.3
     fiber_g: 16.6
     sugar_g: 65.6
     sodium_mg: 744
-    availableCarb_g: 97.9
+    availableCarb_g: 96.7
   glycemic:
     gi: 48
-    gl: 46
+    gl: 45
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -179,19 +179,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.8
-    nr: 44.2
-    lim: 19.4
+    nrf: 24.6
+    nr: 43.9
+    lim: 19.3
     penalties:
       satFat: 8.2
-      freeSugar: 8
-      sodium: 3.2
+      freeSugar: 7.9
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 23
-      - name: "red kidney beans"
-        pct: 18
+      - name: "honey"
+        pct: 16
       - name: "cheddar cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -199,7 +199,7 @@ nutrition:
   micronutrients:
     copper: 119
     manganese: 82
-    niacin: 78
+    niacin: 77
     phosphorus: 61
     riboflavin: 56
     potassium: 55
@@ -220,7 +220,7 @@ nutrition:
     choline: 20
   processing:
     minimallyProcessedPct: 70.5
-    ultraProcessedPct: 26.2
+    ultraProcessedPct: 26
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -231,21 +231,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 43.905
+    load: 43.885
     estimatedShare: 0.027
     ratios:
       oligos: 3.062
-      fructose: 43.011
+      fructose: 42.991
       polyols: 0.894
       lactose: 0.048
     perServing:
       fructan_g: 0.482
       gos_g: 0.409
-      excessFructose_g: 6.452
+      excessFructose_g: 6.449
       lactose_g: 0.048
       sorbitol_g: 0.179
       mannitol_g: 0
-      total_g: 7.569
+      total_g: 7.566
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -255,7 +255,9 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

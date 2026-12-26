@@ -102,7 +102,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 37
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 40 g red onion, chopped
@@ -127,16 +127,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 559
-    energyKj: 2337
+    energyKcal: 566
+    energyKj: 2368
     protein_g: 16.6
     fat_g: 0.9
     satFat_g: 0.3
-    carbs_g: 128.3
-    fiber_g: 11.9
-    sugar_g: 17.1
-    sodium_mg: 72
-    availableCarb_g: 116.2
+    carbs_g: 128.6
+    fiber_g: 11.8
+    sugar_g: 17.3
+    sodium_mg: 71
+    availableCarb_g: 116.6
   glycemic:
     gi: 77
     gl: 89
@@ -158,17 +158,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61
-    nr: 63.5
+    nrf: 60.7
+    nr: 63.2
     lim: 2.5
     penalties:
       satFat: 0.2
       freeSugar: 1.7
-      sodium: 0.6
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 85
+        pct: 84
       - name: "tomato paste"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,7 +176,7 @@ nutrition:
   micronutrients:
     vitB6: 132
     copper: 99
-    vitC: 80
+    vitC: 81
     potassium: 71
     niacin: 69
     manganese: 57
@@ -188,11 +188,11 @@ nutrition:
     vitK: 26
     folate: 25
     riboflavin: 24
-    vitE: 22
+    vitE: 23
     zinc: 21
     choline: 19
+    vitA: 11
     selenium: 11
-    vitA: 10
     calcium: 10
   processing:
     minimallyProcessedPct: 100
@@ -204,10 +204,10 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.217
+    load: 4.218
     estimatedShare: 0
     ratios:
-      oligos: 4.217
+      oligos: 4.218
       fructose: 2.593
       polyols: 0.033
       lactose: 0
@@ -225,7 +225,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

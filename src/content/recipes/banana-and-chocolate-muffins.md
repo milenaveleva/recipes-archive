@@ -115,14 +115,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 908
-    protein_g: 5.5
+    energyKcal: 218
+    energyKj: 910
+    protein_g: 5.4
     fat_g: 9.2
     satFat_g: 3.4
     carbs_g: 29.7
     fiber_g: 2.8
-    sugar_g: 15.5
+    sugar_g: 15.4
     sodium_mg: 174
     availableCarb_g: 27
   glycemic:
@@ -146,8 +146,8 @@ nutrition:
     score: 3
     band: low
     nrf: 6.7
-    nr: 28.9
-    lim: 22.2
+    nr: 28.8
+    lim: 22.1
     penalties:
       satFat: 7.8
       freeSugar: 10.9
@@ -155,7 +155,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 26
+        pct: 24
       - name: "white chocolate"
         pct: 21
       - name: "extra virgin olive oil"
@@ -171,8 +171,8 @@ nutrition:
     riboflavin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 79.3
-    ultraProcessedPct: 20.7
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 21
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -182,28 +182,27 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.902
+    load: 2.917
     estimatedShare: 0
     ratios:
       oligos: 1.054
       fructose: 2.902
-      polyols: 0
+      polyols: 0.014
       lactose: 0.739
     perServing:
       fructan_g: 0.229
       gos_g: 0.053
       excessFructose_g: 0.435
       lactose_g: 0.739
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 1.456
+      total_g: 1.459
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

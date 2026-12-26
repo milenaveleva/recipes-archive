@@ -59,7 +59,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 18
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -105,19 +105,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2361
+    energyKcal: 562
+    energyKj: 2353
     protein_g: 23.4
-    fat_g: 26.7
-    satFat_g: 9.6
-    carbs_g: 62.7
+    fat_g: 27.3
+    satFat_g: 9.7
+    carbs_g: 59.9
     fiber_g: 8.2
-    sugar_g: 2.6
+    sugar_g: 2.5
     sodium_mg: 674
-    availableCarb_g: 54.5
+    availableCarb_g: 51.7
   glycemic:
     gi: 49
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.4
-    nr: 36.1
-    lim: 13.7
+    nrf: 22.5
+    nr: 36.3
+    lim: 13.8
     penalties:
-      satFat: 8.5
+      satFat: 8.6
       freeSugar: 0
       sodium: 5.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 50
+        pct: 49
       - name: "gorgonzola or another blue cheese"
         pct: 21
-      - name: "pitted black olives"
-        pct: 7
+      - name: "extra virgin olive oil"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -158,13 +158,13 @@ nutrition:
     manganese: 111
     niacin: 60
     copper: 56
-    vitK: 40
+    vitK: 41
     phosphorus: 35
     zinc: 33
     calcium: 26
     iron: 26
     magnesium: 25
-    vitE: 23
+    vitE: 24
     riboflavin: 22
     thiamin: 21
     pantothenicAcid: 20
@@ -173,8 +173,8 @@ nutrition:
     folate: 15
     vitB12: 11
   processing:
-    minimallyProcessedPct: 57.8
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 57.7
+    ultraProcessedPct: 6.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -203,7 +203,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -211,6 +210,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

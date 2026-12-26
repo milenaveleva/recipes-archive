@@ -48,8 +48,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 782
+    energyKcal: 176
+    energyKj: 737
     protein_g: 7.8
     fat_g: 1.4
     satFat_g: 0.2
@@ -72,15 +72,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 37.2
-    nr: 37.8
-    lim: 0.6
+    nrf: 39.4
+    nr: 40.1
+    lim: 0.7
     penalties:
       satFat: 0.6
       freeSugar: 0
@@ -117,7 +117,7 @@ nutrition:
     ratios:
       oligos: 2.368
       fructose: 0
-      polyols: 0.002
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.534
@@ -126,7 +126,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.711
+      total_g: 0.71
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

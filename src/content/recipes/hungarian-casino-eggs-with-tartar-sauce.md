@@ -121,8 +121,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1584
+    energyKcal: 375
+    energyKj: 1567
     protein_g: 18.1
     fat_g: 21.7
     satFat_g: 5
@@ -152,12 +152,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.9
-    nr: 41.2
-    lim: 13.3
+    nrf: 28.2
+    nr: 41.6
+    lim: 13.4
     penalties:
       satFat: 6.7
-      freeSugar: 2.5
+      freeSugar: 2.6
       sodium: 4.1
     coverage: 1
     energySources:
@@ -189,8 +189,8 @@ nutrition:
     vitB6: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 63.5
-    ultraProcessedPct: 35.7
+    minimallyProcessedPct: 63.7
+    ultraProcessedPct: 35.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -198,24 +198,24 @@ nutrition:
       - "whole-wheat bread rolls"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.141
-    estimatedShare: 0.013
+    load: 1.568
+    estimatedShare: 0.957
     ratios:
       oligos: 0.954
       fructose: 1.13
       polyols: 0.011
-      lactose: 1.046
+      lactose: 1.568
     perServing:
       fructan_g: 0.118
       gos_g: 0.167
       excessFructose_g: 0.169
-      lactose_g: 1.046
+      lactose_g: 1.568
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 1.502
+      total_g: 2.024
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -224,6 +224,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

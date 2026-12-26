@@ -123,8 +123,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 447
-    energyKj: 1870
+    energyKcal: 446
+    energyKj: 1867
     protein_g: 7.5
     fat_g: 27.8
     satFat_g: 7.2
@@ -154,8 +154,8 @@ nutrition:
     score: 3
     band: low
     nrf: 6.7
-    nr: 26.6
-    lim: 19.9
+    nr: 26.7
+    lim: 20
     penalties:
       satFat: 8.1
       freeSugar: 11
@@ -167,7 +167,7 @@ nutrition:
       - name: "dark chocolate"
         pct: 22
       - name: "honey"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,8 +182,8 @@ nutrition:
     zinc: 15
     vitK: 10
   processing:
-    minimallyProcessedPct: 66.4
-    ultraProcessedPct: 33.6
+    minimallyProcessedPct: 67
+    ultraProcessedPct: 33
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

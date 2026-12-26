@@ -64,7 +64,7 @@ ingredients:
     item: strawberries
     note: hulled and sliced
     grams: 250
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 300 g kiwi fruit, peeled and thinly sliced
@@ -103,14 +103,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 663
+    energyKcal: 157
+    energyKj: 657
     protein_g: 3.1
     fat_g: 1.2
     satFat_g: 0.5
     carbs_g: 35
     fiber_g: 3.1
-    sugar_g: 29.6
+    sugar_g: 29.8
     sodium_mg: 36
     availableCarb_g: 31.9
   glycemic:
@@ -133,25 +133,25 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.7
-    nr: 65.8
-    lim: 30.2
+    nrf: 40
+    nr: 70.4
+    lim: 30.5
     penalties:
       satFat: 1.6
-      freeSugar: 27.6
+      freeSugar: 27.9
       sodium: 1
     coverage: 1
     energySources:
       - name: "caster sugar"
-        pct: 55
+        pct: 56
       - name: "kiwi fruit"
-        pct: 14
+        pct: 15
       - name: "lactose-free plain yoghurt"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 64
+    vitC: 70
     vitK: 14
   processing:
     minimallyProcessedPct: 100
@@ -160,24 +160,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.568
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.838
     estimatedShare: 0
     ratios:
       oligos: 0.025
-      fructose: 1.567
+      fructose: 0.838
       polyols: 0
       lactose: 0.009
     perServing:
       fructan_g: 0.005
       gos_g: 0
-      excessFructose_g: 0.235
+      excessFructose_g: 0.126
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.249
+      total_g: 0.139
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

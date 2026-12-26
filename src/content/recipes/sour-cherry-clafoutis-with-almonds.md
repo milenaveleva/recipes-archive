@@ -115,11 +115,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 362
-    energyKj: 1514
+    energyKj: 1516
     protein_g: 11.7
     fat_g: 15.6
     satFat_g: 2.5
-    carbs_g: 45
+    carbs_g: 45.4
     fiber_g: 4.7
     sugar_g: 23.9
     sodium_mg: 87
@@ -145,8 +145,8 @@ nutrition:
     score: 5
     band: moderate
     nrf: 26.3
-    nr: 37.6
-    lim: 11.3
+    nr: 37.5
+    lim: 11.2
     penalties:
       satFat: 3.5
       freeSugar: 6.7
@@ -154,10 +154,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 20
-      - name: "eggs"
-        pct: 15
+        pct: 19
       - name: "pitted sour cherries"
+        pct: 14
+      - name: "eggs"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -180,7 +180,7 @@ nutrition:
     vitB12: 11
   processing:
     minimallyProcessedPct: 81.6
-    ultraProcessedPct: 10.5
+    ultraProcessedPct: 10.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,28 +190,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.095
-    estimatedShare: 0
+    load: 11.161
+    estimatedShare: 0.614
     ratios:
       oligos: 2.861
       fructose: 5.095
-      polyols: 5
+      polyols: 6.066
       lactose: 0
     perServing:
       fructan_g: 0.513
       gos_g: 0.234
       excessFructose_g: 0.764
       lactose_g: 0
-      sorbitol_g: 1
+      sorbitol_g: 1.213
       mannitol_g: 0
-      total_g: 2.511
+      total_g: 2.724
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

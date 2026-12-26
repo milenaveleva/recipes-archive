@@ -118,14 +118,14 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 500
-    energyKj: 2092
-    protein_g: 12.9
+    energyKcal: 494
+    energyKj: 2068
+    protein_g: 12.8
     fat_g: 31.3
     satFat_g: 5.1
     carbs_g: 42.9
     fiber_g: 5.1
-    sugar_g: 12.7
+    sugar_g: 12.6
     sodium_mg: 94
     availableCarb_g: 37.8
   glycemic:
@@ -142,43 +142,43 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 27.9
-    nr: 37.9
-    lim: 10
+    nrf: 27.4
+    nr: 37.6
+    lim: 10.1
     penalties:
-      satFat: 5.1
-      freeSugar: 4.1
+      satFat: 5.2
+      freeSugar: 4.2
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
       - name: "potatoes"
         pct: 19
       - name: "plant-based cooking cream"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 50
-    copper: 45
+    copper: 46
+    vitE: 43
+    manganese: 36
     selenium: 35
-    manganese: 35
     niacin: 34
     vitB6: 30
+    pantothenicAcid: 29
     riboflavin: 28
-    pantothenicAcid: 28
+    vitC: 25
     choline: 25
-    vitC: 23
     phosphorus: 21
-    potassium: 18
+    potassium: 20
     vitA: 17
     iron: 17
     zinc: 17
@@ -187,10 +187,10 @@ nutrition:
     magnesium: 15
     vitK: 14
     thiamin: 13
-    folate: 12
+    folate: 13
   processing:
-    minimallyProcessedPct: 84.8
-    ultraProcessedPct: 15.2
+    minimallyProcessedPct: 84.5
+    ultraProcessedPct: 15.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -205,7 +205,7 @@ nutrition:
     ratios:
       oligos: 1.417
       fructose: 4.325
-      polyols: 0.421
+      polyols: 0.329
       lactose: 0
     perServing:
       fructan_g: 0.122
@@ -213,19 +213,17 @@ nutrition:
       excessFructose_g: 0.649
       lactose_g: 0
       sorbitol_g: 0.013
-      mannitol_g: 0.084
-      total_g: 1.171
+      mannitol_g: 0.066
+      total_g: 1.152
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

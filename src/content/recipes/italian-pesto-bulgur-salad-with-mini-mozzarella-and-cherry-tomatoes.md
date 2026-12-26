@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 50 g rocket
@@ -123,16 +123,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 641
-    energyKj: 2681
-    protein_g: 22.1
+    energyKcal: 651
+    energyKj: 2722
+    protein_g: 22.2
     fat_g: 33.6
     satFat_g: 9.6
-    carbs_g: 67.7
-    fiber_g: 8.5
-    sugar_g: 5
-    sodium_mg: 808
-    availableCarb_g: 59.2
+    carbs_g: 69
+    fiber_g: 8.3
+    sugar_g: 5.7
+    sodium_mg: 807
+    availableCarb_g: 60.6
   glycemic:
     gi: 45
     gl: 26
@@ -141,8 +141,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -154,17 +154,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.9
-    nr: 41
-    lim: 13.1
+    nrf: 29
+    nr: 41.9
+    lim: 12.9
     penalties:
-      satFat: 7.5
+      satFat: 7.4
       freeSugar: 0.1
-      sodium: 5.5
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 43
+        pct: 42
       - name: "mini mozzarella balls"
         pct: 20
       - name: "basil pesto"
@@ -176,24 +176,24 @@ nutrition:
     copper: 58
     niacin: 56
     vitK: 53
-    vitE: 46
+    vitE: 49
     zinc: 43
-    vitC: 36
+    vitC: 40
     vitB12: 35
     phosphorus: 35
     magnesium: 29
-    vitA: 23
+    vitA: 27
     riboflavin: 23
-    calcium: 22
+    calcium: 21
     thiamin: 20
     iron: 18
     folate: 16
+    pantothenicAcid: 14
     potassium: 14
-    pantothenicAcid: 13
     selenium: 12
   processing:
-    minimallyProcessedPct: 63.2
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 63.7
+    ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -203,21 +203,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.539
+    load: 5.543
     estimatedShare: 0.228
     ratios:
-      oligos: 5.539
+      oligos: 5.543
       fructose: 1.445
       polyols: 0
       lactose: 0.477
     perServing:
-      fructan_g: 1.186
+      fructan_g: 1.187
       gos_g: 0.318
       excessFructose_g: 0.217
       lactose_g: 0.477
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.198
+      total_g: 2.199
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -227,10 +227,11 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

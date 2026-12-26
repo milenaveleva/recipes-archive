@@ -78,7 +78,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 g tahini
@@ -148,19 +148,19 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1789
-    protein_g: 15.3
+    energyKcal: 430
+    energyKj: 1798
+    protein_g: 15.2
     fat_g: 22.8
-    satFat_g: 3.4
-    carbs_g: 47.2
-    fiber_g: 10.3
-    sugar_g: 14.3
+    satFat_g: 3.5
+    carbs_g: 46.4
+    fiber_g: 10.2
+    sugar_g: 14.2
     sodium_mg: 151
-    availableCarb_g: 36.5
+    availableCarb_g: 35.7
   glycemic:
-    gi: 40
-    gl: 14
+    gi: 39
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -178,21 +178,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.1
-    nr: 80.7
+    nrf: 72.7
+    nr: 80.3
     lim: 7.6
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 2
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 23
+        pct: 24
       - name: "tahini"
-        pct: 20
+        pct: 21
       - name: "chickpeas"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -202,7 +202,7 @@ nutrition:
     vitA: 59
     vitK: 39
     thiamin: 36
-    niacin: 32
+    niacin: 31
     folate: 31
     magnesium: 31
     vitB6: 27
@@ -213,9 +213,10 @@ nutrition:
     riboflavin: 20
     potassium: 18
     pantothenicAcid: 17
+    selenium: 15
     calcium: 11
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -224,21 +225,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.204
+    load: 5.21
     estimatedShare: 0.544
     ratios:
-      oligos: 5.204
+      oligos: 5.21
       fructose: 3.659
-      polyols: 1.009
+      polyols: 2.906
       lactose: 0
     perServing:
-      fructan_g: 0.549
+      fructan_g: 0.551
       gos_g: 0.909
       excessFructose_g: 0.549
       lactose_g: 0
-      sorbitol_g: 0.202
-      mannitol_g: 0.121
-      total_g: 2.329
+      sorbitol_g: 0.261
+      mannitol_g: 0.581
+      total_g: 2.85
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -251,6 +252,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

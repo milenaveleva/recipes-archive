@@ -94,9 +94,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 585
+    energyKcal: 586
     energyKj: 2450
-    protein_g: 26.2
+    protein_g: 25
     fat_g: 44.4
     satFat_g: 23.4
     carbs_g: 22.1
@@ -125,8 +125,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -2.3
-    nr: 33.8
+    nrf: -2.8
+    nr: 33.4
     lim: 36.1
     penalties:
       satFat: 20
@@ -135,11 +135,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 66
+        pct: 65
       - name: "extra virgin olive oil"
         pct: 20
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,14 +148,14 @@ nutrition:
     selenium: 49
     zinc: 31
     vitA: 30
-    niacin: 29
+    niacin: 27
     riboflavin: 24
-    vitE: 23
     vitB12: 23
+    vitE: 22
     magnesium: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 34.3
+    minimallyProcessedPct: 35.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

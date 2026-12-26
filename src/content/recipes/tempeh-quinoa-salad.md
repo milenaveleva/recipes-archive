@@ -42,7 +42,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: pinch of garlic powder
@@ -70,7 +70,7 @@ ingredients:
     item: olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp red wine vinegar
@@ -192,23 +192,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 644
-    energyKj: 2697
-    protein_g: 28.7
-    fat_g: 41.2
-    satFat_g: 5.6
-    carbs_g: 48.4
-    fiber_g: 15.9
-    sugar_g: 13.6
+    energyKcal: 653
+    energyKj: 2731
+    protein_g: 27.9
+    fat_g: 40.7
+    satFat_g: 6
+    carbs_g: 51.5
+    fiber_g: 15.7
+    sugar_g: 13
     sodium_mg: 183
-    availableCarb_g: 32.5
+    availableCarb_g: 35.8
   glycemic:
-    gi: 42
-    gl: 13
+    gi: 39
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -2
@@ -223,11 +223,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71.1
-    nr: 76.6
-    lim: 5.6
+    nrf: 70
+    nr: 75.8
+    lim: 5.8
     penalties:
-      satFat: 4.3
+      satFat: 4.6
       freeSugar: 0
       sodium: 1.2
     coverage: 1
@@ -235,26 +235,26 @@ nutrition:
       - name: "olive oil"
         pct: 37
       - name: "tempeh"
-        pct: 21
+        pct: 23
       - name: "quinoa"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 124
-    vitK: 122
+    vitK: 121
     vitC: 118
     copper: 105
     vitA: 76
-    niacin: 63
-    vitE: 56
+    niacin: 62
+    vitE: 60
     riboflavin: 56
     folate: 53
     magnesium: 50
     phosphorus: 44
     vitB6: 42
     thiamin: 36
-    iron: 32
+    iron: 31
     potassium: 31
     zinc: 31
     pantothenicAcid: 22
@@ -270,21 +270,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.791
-    estimatedShare: 0.042
+    load: 4.118
+    estimatedShare: 0.139
     ratios:
-      oligos: 3.28
+      oligos: 3.287
       fructose: 3.587
-      polyols: 0.994
+      polyols: 3.314
       lactose: 0.002
     perServing:
-      fructan_g: 0.48
+      fructan_g: 0.482
       gos_g: 0.32
       excessFructose_g: 0.538
       lactose_g: 0.002
-      sorbitol_g: 0.041
-      mannitol_g: 0.199
-      total_g: 1.58
+      sorbitol_g: 0.106
+      mannitol_g: 0.663
+      total_g: 2.11
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -292,7 +292,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

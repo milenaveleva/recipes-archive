@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 62
-    energyKj: 258
+    energyKcal: 61
+    energyKj: 256
     protein_g: 0.8
     fat_g: 0.2
     satFat_g: 0
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.4
-    nr: 89
-    lim: 28.6
+    nrf: 60.7
+    nr: 89.4
+    lim: 28.7
     penalties:
       satFat: 0.3
-      freeSugar: 27.3
+      freeSugar: 27.4
       sodium: 1
     coverage: 0.98
     energySources:
       - name: "orange juice"
-        pct: 34
+        pct: 35
       - name: "raw honey"
-        pct: 26
+        pct: 29
       - name: "frozen wild blueberries"
-        pct: 24
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

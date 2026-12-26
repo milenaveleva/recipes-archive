@@ -173,19 +173,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2040
-    protein_g: 20.9
-    fat_g: 12
+    energyKcal: 467
+    energyKj: 1956
+    protein_g: 20.4
+    fat_g: 11.7
     satFat_g: 1.8
-    carbs_g: 77.5
-    fiber_g: 8.4
-    sugar_g: 8.9
+    carbs_g: 74.1
+    fiber_g: 8.2
+    sugar_g: 8.8
     sodium_mg: 589
-    availableCarb_g: 69.1
+    availableCarb_g: 65.9
   glycemic:
     gi: 68
-    gl: 45
+    gl: 43
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -197,32 +197,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.035
   balance:
     score: 6
     band: moderate
-    nrf: 34.9
-    nr: 44.1
-    lim: 9.2
+    nrf: 36.1
+    nr: 45.6
+    lim: 9.5
     penalties:
       satFat: 1.9
-      freeSugar: 2
-      sodium: 5.3
+      freeSugar: 2.1
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 60
+        pct: 58
       - name: "extra-firm tofu"
-        pct: 19
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 155
     copper: 72
-    niacin: 66
+    niacin: 65
     selenium: 52
     vitK: 44
     thiamin: 43
@@ -238,7 +238,7 @@ nutrition:
     vitA: 14
     potassium: 13
   processing:
-    minimallyProcessedPct: 74.6
+    minimallyProcessedPct: 72.9
     ultraProcessedPct: 0.8
     band: minimally-processed
     containsUltraProcessed: true
@@ -253,17 +253,17 @@ nutrition:
     estimatedShare: 0.09
     ratios:
       oligos: 9.179
-      fructose: 2.351
-      polyols: 0.193
+      fructose: 2.331
+      polyols: 0.151
       lactose: 0
     perServing:
       fructan_g: 1.665
       gos_g: 0.262
-      excessFructose_g: 0.353
+      excessFructose_g: 0.35
       lactose_g: 0
       sorbitol_g: 0.006
-      mannitol_g: 0.039
-      total_g: 2.325
+      mannitol_g: 0.03
+      total_g: 2.313
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -275,7 +275,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -50,7 +50,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 4 g basil leaves, fresh, optional
@@ -70,7 +70,7 @@ ingredients:
     item: strawberries
     note: halved
     grams: 900
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 4 tbsp raw honey
@@ -95,16 +95,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1434
-    protein_g: 6.6
-    fat_g: 15.3
+    energyKcal: 352
+    energyKj: 1474
+    protein_g: 6.7
+    fat_g: 15.2
     satFat_g: 4.2
     carbs_g: 51.2
-    fiber_g: 7.7
-    sugar_g: 41.2
-    sodium_mg: 4
-    availableCarb_g: 43.5
+    fiber_g: 7.8
+    sugar_g: 41.9
+    sodium_mg: 3
+    availableCarb_g: 43.4
   glycemic:
     gi: 52
     gl: 22
@@ -125,32 +125,32 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.9
-    nr: 49.2
-    lim: 11.3
+    nrf: 43.2
+    nr: 54.1
+    lim: 11
     penalties:
-      satFat: 6.2
-      freeSugar: 5.1
+      satFat: 6
+      freeSugar: 5
       sodium: 0
     coverage: 1
     energySources:
       - name: "shelled pistachios"
-        pct: 40
+        pct: 39
       - name: "Medjool dates"
-        pct: 30
-      - name: "strawberries"
-        pct: 11
+        pct: 31
+      - name: "shredded coconut"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 76
+    vitC: 98
     copper: 60
     manganese: 43
     vitB6: 33
     thiamin: 21
     niacin: 16
     magnesium: 16
-    potassium: 15
+    potassium: 16
     phosphorus: 14
     pantothenicAcid: 12
     folate: 12
@@ -163,24 +163,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.243
-    estimatedShare: 0.111
+    load: 5.617
+    estimatedShare: 0.16
     ratios:
       oligos: 4.287
-      fructose: 7.513
+      fructose: 4.888
       polyols: 0.73
       lactose: 0
     perServing:
-      fructan_g: 0.218
+      fructan_g: 0.217
       gos_g: 1.035
-      excessFructose_g: 1.127
+      excessFructose_g: 0.733
       lactose_g: 0
       sorbitol_g: 0.146
       mannitol_g: 0
-      total_g: 2.526
+      total_g: 2.132
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -111,6 +111,7 @@ ingredients:
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
+    eatenFraction: 0.222
     cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry staples
@@ -136,11 +137,11 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 826
-    energyKj: 3456
-    protein_g: 31.7
-    fat_g: 54.4
-    satFat_g: 16.9
+    energyKcal: 787
+    energyKj: 3291
+    protein_g: 30.9
+    fat_g: 50.9
+    satFat_g: 16.4
     carbs_g: 55.1
     fiber_g: 8.1
     sugar_g: 3.8
@@ -167,27 +168,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.8
-    nr: 36.5
-    lim: 17.7
+    nrf: 19.2
+    nr: 37.4
+    lim: 18.2
     penalties:
-      satFat: 10.2
+      satFat: 10.4
       freeSugar: 0
-      sodium: 7.4
+      sodium: 7.8
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 32
       - name: "whole spelt flour"
-        pct: 28
+        pct: 30
+      - name: "extra virgin olive oil"
+        pct: 29
       - name: "feta"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     riboflavin: 69
-    vitE: 54
     selenium: 50
+    vitE: 48
     vitB12: 42
     niacin: 40
     phosphorus: 35
@@ -200,14 +201,14 @@ nutrition:
     vitB6: 27
     choline: 24
     vitA: 22
-    vitK: 22
     copper: 21
+    vitK: 20
     manganese: 19
     folate: 16
     potassium: 16
     thiamin: 11
   processing:
-    minimallyProcessedPct: 71.4
+    minimallyProcessedPct: 70.6
     ultraProcessedPct: 3.6
     band: minimally-processed
     containsUltraProcessed: true
@@ -218,21 +219,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.231
-    estimatedShare: 0.228
+    load: 4.227
+    estimatedShare: 0.229
     ratios:
-      oligos: 4.231
+      oligos: 4.227
       fructose: 2.068
       polyols: 0
       lactose: 0.147
     perServing:
-      fructan_g: 0.774
+      fructan_g: 0.773
       gos_g: 0.429
       excessFructose_g: 0.31
       lactose_g: 0.147
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.66
+      total_g: 1.659
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

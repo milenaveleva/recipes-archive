@@ -30,7 +30,7 @@ ingredients:
     item: rolled oats
     note: ground
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 20 g desiccated coconut or poppy seeds
@@ -44,16 +44,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 147
-    energyKj: 613
-    protein_g: 4
-    fat_g: 5.1
+    energyKcal: 145
+    energyKj: 605
+    protein_g: 3.9
+    fat_g: 5
     satFat_g: 3.2
-    carbs_g: 23.3
+    carbs_g: 22.9
     fiber_g: 3.8
     sugar_g: 3.1
-    sodium_mg: 2
-    availableCarb_g: 19.5
+    sodium_mg: 3
+    availableCarb_g: 19.1
   glycemic:
     gi: 56
     gl: 11
@@ -74,25 +74,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.7
-    nr: 33.7
-    lim: 11
+    nrf: 21
+    nr: 32.2
+    lim: 11.1
     penalties:
-      satFat: 10.9
+      satFat: 11.1
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 65
+        pct: 64
       - name: "desiccated coconut or poppy seeds"
         pct: 23
       - name: "ripe banana"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    magnesium: 11
+    manganese: 37
+    copper: 16
+    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -103,27 +105,35 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.015
-    estimatedShare: 0.113
+    load: 1.052
+    estimatedShare: 0.108
     ratios:
-      oligos: 1.015
+      oligos: 1.052
       fructose: 0.165
-      polyols: 0
+      polyols: 0.014
       lactose: 0
     perServing:
-      fructan_g: 0.186
-      gos_g: 0.084
+      fructan_g: 0.199
+      gos_g: 0.082
       excessFructose_g: 0.025
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.295
+      total_g: 0.309
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

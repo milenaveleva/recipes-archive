@@ -94,7 +94,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 1 lime
@@ -118,23 +118,23 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 575
-    energyKj: 2407
-    protein_g: 33.9
-    fat_g: 18.7
-    satFat_g: 9.7
-    carbs_g: 69.4
-    fiber_g: 4
-    sugar_g: 4.8
-    sodium_mg: 1255
-    availableCarb_g: 65.4
+    energyKcal: 503
+    energyKj: 2104
+    protein_g: 28.1
+    fat_g: 14.6
+    satFat_g: 9
+    carbs_g: 66.7
+    fiber_g: 3.9
+    sugar_g: 4.9
+    sodium_mg: 1256
+    availableCarb_g: 62.8
   glycemic:
     gi: 67
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: C
     points: 3
@@ -142,52 +142,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
-    nr: 39.3
-    lim: 18.7
+    nrf: 22.8
+    nr: 43.5
+    lim: 20.8
     penalties:
-      satFat: 8.4
-      freeSugar: 0.8
-      sodium: 9.5
+      satFat: 9
+      freeSugar: 1
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 51
-      - name: "cod fillet"
-        pct: 17
+        pct: 54
       - name: "reduced-fat coconut milk"
+        pct: 17
+      - name: "cod fillet"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 126
-    vitK: 118
-    niacin: 72
+    vitK: 119
+    niacin: 66
+    copper: 45
     magnesium: 44
-    copper: 44
     selenium: 41
     thiamin: 32
-    vitB6: 30
+    vitB6: 31
     phosphorus: 27
     iron: 25
     zinc: 22
     pantothenicAcid: 21
     vitA: 20
-    folate: 19
+    folate: 20
     potassium: 19
-    vitE: 17
-    riboflavin: 17
+    vitC: 18
+    riboflavin: 18
     choline: 16
-    vitC: 12
+    vitE: 15
   processing:
-    minimallyProcessedPct: 76.8
-    ultraProcessedPct: 13.9
+    minimallyProcessedPct: 79.1
+    ultraProcessedPct: 17
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,26 +201,26 @@ nutrition:
     estimatedShare: 0.861
     ratios:
       oligos: 2.266
-      fructose: 1.044
-      polyols: 0.083
+      fructose: 1.125
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 0.423
       gos_g: 0.075
-      excessFructose_g: 0.157
+      excessFructose_g: 0.169
       lactose_g: 0
-      sorbitol_g: 0.017
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.671
+      total_g: 0.669
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

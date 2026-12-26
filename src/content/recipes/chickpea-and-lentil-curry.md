@@ -95,7 +95,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 75
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -165,16 +165,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2287
-    protein_g: 20.8
+    energyKcal: 552
+    energyKj: 2309
+    protein_g: 20.5
     fat_g: 25.4
     satFat_g: 16.1
-    carbs_g: 67.7
-    fiber_g: 13.4
-    sugar_g: 19.3
-    sodium_mg: 399
-    availableCarb_g: 54.3
+    carbs_g: 66.8
+    fiber_g: 13.3
+    sugar_g: 19.5
+    sodium_mg: 398
+    availableCarb_g: 53.6
   glycemic:
     gi: 27
     gl: 14
@@ -196,36 +196,36 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.8
-    nr: 53.8
-    lim: 19
+    nrf: 35.2
+    nr: 54
+    lim: 18.8
     penalties:
-      satFat: 14.7
+      satFat: 14.6
       freeSugar: 1.1
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 29
+        pct: 31
       - name: "green lentils"
-        pct: 21
-      - name: "chickpeas"
         pct: 20
+      - name: "chickpeas"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 148
+    manganese: 149
     copper: 104
-    iron: 61
+    iron: 60
     niacin: 48
     folate: 48
+    vitC: 41
     vitB6: 41
     thiamin: 40
-    vitC: 38
     magnesium: 31
-    vitE: 29
-    pantothenicAcid: 29
-    potassium: 28
+    vitE: 30
+    pantothenicAcid: 30
+    potassium: 29
     zinc: 28
     phosphorus: 26
     vitK: 21
@@ -233,8 +233,8 @@ nutrition:
     choline: 18
     calcium: 11
   processing:
-    minimallyProcessedPct: 59
-    ultraProcessedPct: 29.3
+    minimallyProcessedPct: 56.5
+    ultraProcessedPct: 31
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -244,21 +244,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.818
+    load: 10.82
     estimatedShare: 0.176
     ratios:
-      oligos: 10.818
-      fructose: 6.949
+      oligos: 10.82
+      fructose: 6.929
       polyols: 0.014
       lactose: 0
     perServing:
       fructan_g: 1.968
       gos_g: 0.586
-      excessFructose_g: 1.042
+      excessFructose_g: 1.039
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 3.599
+      total_g: 3.597
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

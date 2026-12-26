@@ -49,7 +49,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp onion powder
@@ -186,26 +186,26 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 602
-    energyKj: 2518
+    energyKcal: 611
+    energyKj: 2558
     protein_g: 30.5
     fat_g: 19
     satFat_g: 2.6
-    carbs_g: 90
-    fiber_g: 14.3
+    carbs_g: 86.9
+    fiber_g: 14.4
     sugar_g: 12.7
     sodium_mg: 655
-    availableCarb_g: 75.6
+    availableCarb_g: 72.5
   glycemic:
     gi: 56
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -217,9 +217,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.2
-    nr: 64.6
-    lim: 8.3
+    nrf: 55.4
+    nr: 63.7
+    lim: 8.2
     penalties:
       satFat: 2.2
       freeSugar: 1.4
@@ -229,13 +229,13 @@ nutrition:
       - name: "soba noodles"
         pct: 45
       - name: "unsalted peanuts"
-        pct: 17
+        pct: 18
       - name: "frozen shelled edamame"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 249
+    vitK: 248
     manganese: 127
     vitC: 107
     folate: 82
@@ -249,13 +249,13 @@ nutrition:
     pantothenicAcid: 35
     iron: 35
     zinc: 34
+    vitE: 24
     potassium: 24
-    vitE: 23
     vitA: 22
     calcium: 19
     choline: 13
   processing:
-    minimallyProcessedPct: 52.8
+    minimallyProcessedPct: 52.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -268,17 +268,17 @@ nutrition:
     estimatedShare: 0.134
     ratios:
       oligos: 9.39
-      fructose: 3.226
+      fructose: 3.201
       polyols: 0.655
       lactose: 0
     perServing:
       fructan_g: 1.658
       gos_g: 0.444
-      excessFructose_g: 0.484
+      excessFructose_g: 0.48
       lactose_g: 0
       sorbitol_g: 0.131
       mannitol_g: 0.081
-      total_g: 2.798
+      total_g: 2.794
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -287,7 +287,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

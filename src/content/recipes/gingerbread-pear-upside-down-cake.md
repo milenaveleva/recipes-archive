@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 107 g light brown sugar, packed
@@ -93,7 +93,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 71 g light brown sugar, packed
@@ -189,11 +189,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 719
+    energyKcal: 174
+    energyKj: 729
     protein_g: 1.1
     fat_g: 7.3
-    satFat_g: 1.1
+    satFat_g: 1.2
     carbs_g: 26.4
     fiber_g: 0.9
     sugar_g: 17.1
@@ -220,19 +220,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -3.4
-    nr: 20
+    nrf: -3.2
+    nr: 20.2
     lim: 23.4
     penalties:
-      satFat: 3.1
-      freeSugar: 18.7
+      satFat: 3.4
+      freeSugar: 18.5
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 35
       - name: "brown rice flour"
-        pct: 23
+        pct: 22
       - name: "molasses"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -268,8 +268,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

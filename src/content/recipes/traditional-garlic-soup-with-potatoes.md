@@ -84,29 +84,29 @@ ingredients:
     unit: g
     item: whole-wheat bread croutons
     grams: 30
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: medium
     cooking: baked
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 553
-    protein_g: 3.6
-    fat_g: 3.8
+    energyKcal: 129
+    energyKj: 541
+    protein_g: 3.7
+    fat_g: 3.9
     satFat_g: 0.6
-    carbs_g: 22.1
+    carbs_g: 21.1
     fiber_g: 2.5
-    sugar_g: 2.5
-    sodium_mg: 861
-    availableCarb_g: 19.6
+    sugar_g: 2.6
+    sodium_mg: 869
+    availableCarb_g: 18.7
   glycemic:
-    gi: 60
+    gi: 63
     gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 2
@@ -114,40 +114,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 4
-    band: low
-    nrf: 15.8
-    nr: 47.7
-    lim: 31.9
+    score: 5
+    band: moderate
+    nrf: 17.4
+    nr: 50.3
+    lim: 33
     penalties:
-      satFat: 2.3
-      freeSugar: 1.3
-      sodium: 28.3
+      satFat: 2.4
+      freeSugar: 1.4
+      sodium: 29.2
     coverage: 1
     energySources:
       - name: "waxy potatoes"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 23
       - name: "whole-wheat bread croutons"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 21
-    manganese: 18
+    manganese: 19
     copper: 17
-    vitC: 14
+    vitC: 15
+    niacin: 13
     thiamin: 12
-    niacin: 12
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 25.6
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 25.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -158,29 +158,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.508
-    estimatedShare: 0.231
+    load: 9.491
+    estimatedShare: 0.232
     ratios:
-      oligos: 9.508
-      fructose: 0.325
+      oligos: 9.491
+      fructose: 0.677
       polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 1.85
-      gos_g: 0.065
-      excessFructose_g: 0.049
+      fructan_g: 1.847
+      gos_g: 0.063
+      excessFructose_g: 0.102
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.964
+      total_g: 2.012
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

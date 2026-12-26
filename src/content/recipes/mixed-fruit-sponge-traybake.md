@@ -29,7 +29,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for the tin
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: lemon zest
     grams: 5
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     prep: blended
@@ -123,14 +123,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 863
+    energyKcal: 204
+    energyKj: 854
     protein_g: 4.3
-    fat_g: 15.1
+    fat_g: 15
     satFat_g: 2.3
-    carbs_g: 13.8
+    carbs_g: 13.7
     fiber_g: 1.4
-    sugar_g: 6
+    sugar_g: 5.9
     sodium_mg: 44
     availableCarb_g: 12.3
   glycemic:
@@ -153,26 +153,26 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.4
-    nr: 24.2
-    lim: 11.8
+    nrf: 12.5
+    nr: 24.3
+    lim: 11.9
     penalties:
       satFat: 5.6
-      freeSugar: 5.3
+      freeSugar: 5.4
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 46
       - name: "whole-wheat flour"
-        pct: 18
+        pct: 17
       - name: "walnuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 22
-    vitE: 18
+    vitE: 17
     selenium: 14
     copper: 14
   processing:
@@ -185,21 +185,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.437
-    estimatedShare: 0
+    load: 2.461
+    estimatedShare: 0.081
     ratios:
-      oligos: 0.574
-      fructose: 2.312
-      polyols: 0.125
+      oligos: 0.573
+      fructose: 2.309
+      polyols: 0.152
       lactose: 0
     perServing:
       fructan_g: 0.128
       gos_g: 0.041
-      excessFructose_g: 0.347
+      excessFructose_g: 0.346
       lactose_g: 0
-      sorbitol_g: 0.025
+      sorbitol_g: 0.03
       mannitol_g: 0
-      total_g: 0.541
+      total_g: 0.546
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -207,7 +207,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

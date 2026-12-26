@@ -185,15 +185,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 461
-    energyKj: 1928
+    energyKcal: 465
+    energyKj: 1947
     protein_g: 17.2
     fat_g: 13.3
     satFat_g: 2
     carbs_g: 77.2
     fiber_g: 15.9
     sugar_g: 16.8
-    sodium_mg: 813
+    sodium_mg: 818
     availableCarb_g: 61.2
   glycemic:
     gi: 50
@@ -216,13 +216,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.4
-    nr: 73.5
+    nrf: 64.1
+    nr: 75.1
     lim: 11.1
     penalties:
       satFat: 2.1
       freeSugar: 1.3
-      sodium: 7.7
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "whole-wheat noodle nests"
@@ -234,27 +234,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    selenium: 122
+    selenium: 123
     manganese: 122
-    copper: 93
+    copper: 96
     vitK: 87
-    niacin: 72
+    niacin: 80
     vitC: 67
+    vitB6: 60
     folate: 49
-    magnesium: 46
+    magnesium: 49
+    thiamin: 42
+    riboflavin: 41
+    potassium: 40
+    phosphorus: 39
     vitA: 36
     pantothenicAcid: 36
-    vitB6: 36
-    phosphorus: 36
-    potassium: 36
     zinc: 33
-    riboflavin: 31
-    thiamin: 30
-    iron: 27
+    iron: 30
     vitE: 20
     calcium: 14
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 89
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -263,26 +263,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.45
-    estimatedShare: 0.315
+    load: 8.839
+    estimatedShare: 0.325
     ratios:
-      oligos: 4.495
-      fructose: 2.638
-      polyols: 8.45
+      oligos: 4.491
+      fructose: 2.588
+      polyols: 8.839
       lactose: 0
     perServing:
       fructan_g: 0.897
       gos_g: 0.121
-      excessFructose_g: 0.396
+      excessFructose_g: 0.388
       lactose_g: 0
-      sorbitol_g: 0.243
-      mannitol_g: 1.69
-      total_g: 3.347
+      sorbitol_g: 0.105
+      mannitol_g: 1.768
+      total_g: 3.279
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -290,6 +289,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

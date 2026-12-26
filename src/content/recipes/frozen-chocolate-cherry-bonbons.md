@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 82
-    energyKj: 344
+    energyKcal: 80
+    energyKj: 335
     protein_g: 1.2
     fat_g: 5.5
     satFat_g: 2.8
@@ -82,17 +82,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.7
-    nr: 33.6
-    lim: 22.9
+    nrf: 11
+    nr: 34.5
+    lim: 23.5
     penalties:
-      satFat: 16.8
-      freeSugar: 5.8
+      satFat: 17.2
+      freeSugar: 6
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 73
+        pct: 72
       - name: "sweet cherries"
         pct: 11
       - name: "extra virgin olive oil"
@@ -102,39 +102,38 @@ nutrition:
   micronutrients:
     copper: 21
   processing:
-    minimallyProcessedPct: 27.3
-    ultraProcessedPct: 72.7
+    minimallyProcessedPct: 28
+    ultraProcessedPct: 72
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.47
-    estimatedShare: 0
+    load: 1.087
+    estimatedShare: 1
     ratios:
       oligos: 0.2
       fructose: 0
-      polyols: 1.47
+      polyols: 1.087
       lactose: 0.236
     perServing:
       fructan_g: 0.04
       gos_g: 0
       excessFructose_g: 0
       lactose_g: 0.236
-      sorbitol_g: 0.294
+      sorbitol_g: 0.217
       mannitol_g: 0
-      total_g: 0.57
+      total_g: 0.494
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

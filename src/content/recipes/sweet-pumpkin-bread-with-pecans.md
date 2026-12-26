@@ -139,8 +139,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 546
-    energyKj: 2285
+    energyKcal: 549
+    energyKj: 2297
     protein_g: 11.7
     fat_g: 30
     satFat_g: 3.9
@@ -170,19 +170,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.7
-    nr: 31
+    nrf: 18.6
+    nr: 30.8
     lim: 12.2
     penalties:
-      satFat: 3.6
+      satFat: 3.5
       freeSugar: 7.5
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 28
+        pct: 26
       - name: "pecans"
-        pct: 21
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -208,7 +208,7 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 93.7
-    ultraProcessedPct: 4.6
+    ultraProcessedPct: 4.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -240,6 +240,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

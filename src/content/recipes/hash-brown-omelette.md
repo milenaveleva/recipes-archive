@@ -102,7 +102,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 75
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: ½ avocado, mashed (optional)
@@ -132,18 +132,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1218
-    protein_g: 8.6
-    fat_g: 6.3
+    energyKcal: 292
+    energyKj: 1220
+    protein_g: 8.5
+    fat_g: 6.4
     satFat_g: 1.2
-    carbs_g: 54.1
-    fiber_g: 10.2
-    sugar_g: 6.3
-    sodium_mg: 22
-    availableCarb_g: 43.8
+    carbs_g: 55.4
+    fiber_g: 10.7
+    sugar_g: 6.7
+    sodium_mg: 21
+    availableCarb_g: 44.6
   glycemic:
-    gi: 61
+    gi: 60
     gl: 26
     giBand: medium
     glBand: high
@@ -163,8 +163,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.2
-    nr: 77.7
+    nrf: 77.6
+    nr: 80.1
     lim: 2.4
     penalties:
       satFat: 2.1
@@ -173,20 +173,20 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 60
+        pct: 58
       - name: "avocado, mashed"
-        pct: 19
+        pct: 20
       - name: "asparagus"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitC: 64
     copper: 64
-    vitC: 62
     vitK: 57
     vitB6: 51
     niacin: 34
-    potassium: 32
+    potassium: 33
     manganese: 31
     pantothenicAcid: 30
     iron: 29
@@ -195,8 +195,8 @@ nutrition:
     riboflavin: 21
     magnesium: 21
     phosphorus: 18
+    vitE: 17
     zinc: 16
-    vitE: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -207,21 +207,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.3
-    estimatedShare: 0.649
+    load: 16.23
+    estimatedShare: 0.648
     ratios:
-      oligos: 16.3
+      oligos: 16.23
       fructose: 3.473
-      polyols: 0.506
+      polyols: 0.523
       lactose: 0
     perServing:
-      fructan_g: 3.201
+      fructan_g: 3.187
       gos_g: 0.064
       excessFructose_g: 0.521
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.101
-      total_g: 3.888
+      mannitol_g: 0.105
+      total_g: 3.877
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

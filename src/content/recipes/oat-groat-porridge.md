@@ -92,8 +92,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1263
+    energyKcal: 307
+    energyKj: 1283
     protein_g: 10.3
     fat_g: 8.9
     satFat_g: 1.5
@@ -122,9 +122,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.1
-    nr: 32
-    lim: 2.9
+    nrf: 28.7
+    nr: 31.5
+    lim: 2.8
     penalties:
       satFat: 2.4
       freeSugar: 0
@@ -132,11 +132,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "oat groats"
-        pct: 52
+        pct: 51
       - name: "tahini"
-        pct: 21
+        pct: 22
       - name: "bananas"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,7 +148,7 @@ nutrition:
     vitB6: 13
     iron: 12
   processing:
-    minimallyProcessedPct: 91
+    minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -162,16 +162,16 @@ nutrition:
     ratios:
       oligos: 2.751
       fructose: 0
-      polyols: 0
+      polyols: 0.042
       lactose: 0
     perServing:
       fructan_g: 0.459
       gos_g: 0.266
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.008
       mannitol_g: 0
-      total_g: 0.725
+      total_g: 0.734
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

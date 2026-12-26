@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -142,16 +142,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2759
+    energyKcal: 671
+    energyKj: 2809
     protein_g: 24.8
     fat_g: 24.4
-    satFat_g: 4.5
-    carbs_g: 94.9
-    fiber_g: 14.7
-    sugar_g: 15.3
-    sodium_mg: 538
-    availableCarb_g: 80.1
+    satFat_g: 4.6
+    carbs_g: 95.4
+    fiber_g: 14.6
+    sugar_g: 15.6
+    sodium_mg: 537
+    availableCarb_g: 80.8
   glycemic:
     gi: 41
     gl: 32
@@ -160,8 +160,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -173,9 +173,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.9
-    nr: 48.1
-    lim: 7.2
+    nrf: 41.4
+    nr: 48.4
+    lim: 7
     penalties:
       satFat: 3.4
       freeSugar: 0.2
@@ -183,7 +183,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 18
       - name: "sun-dried tomatoes"
@@ -198,21 +198,21 @@ nutrition:
     magnesium: 45
     zinc: 43
     phosphorus: 42
-    vitC: 37
-    iron: 37
+    vitC: 40
     potassium: 37
+    iron: 36
     thiamin: 34
+    vitE: 29
     folate: 28
-    vitE: 27
-    pantothenicAcid: 25
+    pantothenicAcid: 26
     calcium: 22
     riboflavin: 20
     selenium: 20
     vitB6: 15
+    vitA: 13
     choline: 13
-    vitA: 10
   processing:
-    minimallyProcessedPct: 91.7
+    minimallyProcessedPct: 92
     ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true
@@ -226,12 +226,12 @@ nutrition:
     load: 13.605
     estimatedShare: 0
     ratios:
-      oligos: 13.135
+      oligos: 13.138
       fructose: 13.605
       polyols: 0
       lactose: 0.014
     perServing:
-      fructan_g: 2.587
+      fructan_g: 2.588
       gos_g: 0.541
       excessFructose_g: 2.041
       lactose_g: 0.014

@@ -56,8 +56,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 600
+    energyKcal: 146
+    energyKj: 612
     protein_g: 0.9
     fat_g: 0.2
     satFat_g: 0.1
@@ -65,7 +65,7 @@ nutrition:
     fiber_g: 2
     sugar_g: 34.2
     sodium_mg: 3
-    availableCarb_g: 34
+    availableCarb_g: 34.3
   glycemic:
     gi: 56
     gl: 19
@@ -87,18 +87,18 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.3
-    nr: 21.7
-    lim: 21.3
+    nr: 21.2
+    lim: 20.9
     penalties:
       satFat: 0.2
-      freeSugar: 21
+      freeSugar: 20.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "black grapes"
-        pct: 77
+        pct: 76
       - name: "raw honey"
-        pct: 22
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -134,8 +134,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

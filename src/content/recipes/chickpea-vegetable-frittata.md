@@ -145,23 +145,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2762
-    protein_g: 35.1
+    energyKcal: 625
+    energyKj: 2615
+    protein_g: 34.7
     fat_g: 16.5
     satFat_g: 2.1
-    carbs_g: 95.3
+    carbs_g: 95.1
     fiber_g: 19
-    sugar_g: 23.4
+    sugar_g: 25.1
     sodium_mg: 111
-    availableCarb_g: 75.1
+    availableCarb_g: 73.2
   glycemic:
     gi: 52
-    gl: 35
+    gl: 37
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -1
@@ -169,26 +169,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 8
     band: high
-    nrf: 89.6
-    nr: 92
-    lim: 2.3
+    nrf: 94.2
+    nr: 96.7
+    lim: 2.4
     penalties:
-      satFat: 1.6
+      satFat: 1.7
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 70
+        pct: 69
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
       - name: "red bell peppers"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -204,14 +204,14 @@ nutrition:
     thiamin: 72
     riboflavin: 66
     magnesium: 65
-    iron: 60
+    iron: 61
     pantothenicAcid: 59
     phosphorus: 50
-    potassium: 50
+    potassium: 49
     zinc: 47
     selenium: 41
-    vitE: 35
     vitA: 32
+    vitE: 32
     calcium: 12
   processing:
     minimallyProcessedPct: 100
@@ -223,21 +223,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.708
-    estimatedShare: 0.087
+    load: 29.422
+    estimatedShare: 0.113
     ratios:
-      oligos: 35.708
+      oligos: 29.422
       fructose: 4.399
-      polyols: 8.781
+      polyols: 7.419
       lactose: 0
     perServing:
-      fructan_g: 6.545
+      fructan_g: 4.659
       gos_g: 1.853
       excessFructose_g: 0.66
       lactose_g: 0
-      sorbitol_g: 0.139
-      mannitol_g: 1.756
-      total_g: 10.953
+      sorbitol_g: 0.137
+      mannitol_g: 1.484
+      total_g: 8.794
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

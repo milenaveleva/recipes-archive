@@ -198,14 +198,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 459
-    energyKj: 1922
-    protein_g: 17.3
+    energyKj: 1921
+    protein_g: 17.2
     fat_g: 13.4
     satFat_g: 2.7
     carbs_g: 75.4
     fiber_g: 15.2
     sugar_g: 16.6
-    sodium_mg: 1034
+    sodium_mg: 1040
     availableCarb_g: 59
   glycemic:
     gi: 43
@@ -228,9 +228,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.4
-    nr: 92.5
-    lim: 13
+    nrf: 81.9
+    nr: 94.9
+    lim: 13.1
     penalties:
       satFat: 2.9
       freeSugar: 0.3
@@ -242,33 +242,33 @@ nutrition:
       - name: "whole-wheat conchiglie"
         pct: 19
       - name: "red kidney beans"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 117
-    manganese: 81
-    copper: 74
-    vitK: 67
-    niacin: 56
-    vitC: 51
-    vitE: 45
-    vitB6: 45
+    vitA: 121
+    manganese: 83
+    copper: 77
+    vitK: 69
+    niacin: 60
+    vitC: 53
+    vitB6: 46
+    thiamin: 44
     selenium: 44
-    thiamin: 41
-    magnesium: 37
-    iron: 34
-    potassium: 32
-    folate: 30
-    phosphorus: 30
-    pantothenicAcid: 28
-    riboflavin: 27
-    zinc: 23
-    calcium: 20
+    vitE: 41
+    magnesium: 39
+    iron: 36
+    potassium: 36
+    pantothenicAcid: 34
+    folate: 34
+    phosphorus: 32
+    riboflavin: 28
+    zinc: 24
+    calcium: 21
     choline: 10
   processing:
-    minimallyProcessedPct: 86.1
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 85.4
+    ultraProcessedPct: 2.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -278,26 +278,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.302
-    estimatedShare: 0.57
+    load: 16.394
+    estimatedShare: 0.683
     ratios:
-      oligos: 12.132
-      fructose: 2.594
-      polyols: 14.302
-      lactose: 0.008
+      oligos: 12.138
+      fructose: 2.927
+      polyols: 16.394
+      lactose: 0.045
     perServing:
-      fructan_g: 2.275
+      fructan_g: 2.276
       gos_g: 0.308
-      excessFructose_g: 0.389
-      lactose_g: 0.008
-      sorbitol_g: 0.186
-      mannitol_g: 2.86
-      total_g: 6.027
+      excessFructose_g: 0.439
+      lactose_g: 0.045
+      sorbitol_g: 0.191
+      mannitol_g: 3.279
+      total_g: 6.538
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -305,6 +304,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

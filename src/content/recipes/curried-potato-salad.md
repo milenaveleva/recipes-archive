@@ -100,19 +100,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2052
-    protein_g: 15.5
+    energyKcal: 461
+    energyKj: 1927
+    protein_g: 14.9
     fat_g: 8
     satFat_g: 1.2
-    carbs_g: 93.8
-    fiber_g: 15
-    sugar_g: 7.6
+    carbs_g: 89.3
+    fiber_g: 14.3
+    sugar_g: 7.3
     sodium_mg: 44
-    availableCarb_g: 78.8
+    availableCarb_g: 75.1
   glycemic:
     gi: 59
-    gl: 45
+    gl: 43
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -124,35 +124,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 7
     band: moderate
-    nrf: 61.9
-    nr: 63.6
-    lim: 1.8
+    nrf: 65
+    nr: 66.9
+    lim: 1.9
     penalties:
-      satFat: 1.2
+      satFat: 1.3
       freeSugar: 0.2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "baby potatoes"
-        pct: 71
+        pct: 69
       - name: "tahini"
-        pct: 17
+        pct: 19
       - name: "peas"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 105
     copper: 94
     vitB6: 84
-    niacin: 58
+    niacin: 57
     thiamin: 53
     manganese: 52
     vitK: 47
@@ -165,6 +165,7 @@ nutrition:
     zinc: 25
     riboflavin: 23
     choline: 13
+    selenium: 12
     calcium: 11
   processing:
     minimallyProcessedPct: 100
@@ -200,7 +201,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

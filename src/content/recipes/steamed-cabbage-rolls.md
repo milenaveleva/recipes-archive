@@ -189,19 +189,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1497
-    protein_g: 14.1
+    energyKcal: 353
+    energyKj: 1479
+    protein_g: 13.4
     fat_g: 1.1
     satFat_g: 0.2
-    carbs_g: 85.9
-    fiber_g: 19.8
-    sugar_g: 46.7
+    carbs_g: 82.5
+    fiber_g: 18.7
+    sugar_g: 45.8
     sodium_mg: 141
-    availableCarb_g: 64.7
+    availableCarb_g: 62.5
   glycemic:
     gi: 54
-    gl: 34
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -220,21 +220,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 125.1
-    nr: 144.3
-    lim: 19.2
+    nrf: 125.2
+    nr: 144.6
+    lim: 19.4
     penalties:
       satFat: 0.3
-      freeSugar: 17.2
+      freeSugar: 17.4
       sodium: 1.7
     coverage: 1
     energySources:
-      - name: "savoy cabbage"
-        pct: 34
       - name: "raw honey"
-        pct: 31
+        pct: 35
+      - name: "savoy cabbage"
+        pct: 32
       - name: "potato"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -268,21 +268,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.393
-    estimatedShare: 0.011
+    load: 16.444
+    estimatedShare: 0.167
     ratios:
-      oligos: 11.681
-      fructose: 14.323
-      polyols: 4.054
+      oligos: 11.683
+      fructose: 14.296
+      polyols: 4.015
       lactose: 0
     perServing:
       fructan_g: 2.252
       gos_g: 0.085
-      excessFructose_g: 2.148
+      excessFructose_g: 2.144
       lactose_g: 0
-      sorbitol_g: 0.614
-      mannitol_g: 0.811
-      total_g: 5.909
+      sorbitol_g: 0.43
+      mannitol_g: 0.803
+      total_g: 5.713
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

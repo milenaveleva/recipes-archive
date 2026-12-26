@@ -51,8 +51,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 384
+    energyKcal: 100
+    energyKj: 420
     protein_g: 1.9
     fat_g: 0.5
     satFat_g: 0.1
@@ -81,9 +81,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 74.1
-    nr: 74.9
-    lim: 0.8
+    nrf: 67.8
+    nr: 68.5
+    lim: 0.7
     penalties:
       satFat: 0.3
       freeSugar: 0.1
@@ -109,27 +109,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.641
+    load: 35.64
     estimatedShare: 0
     ratios:
       oligos: 4.593
-      fructose: 35.637
-      polyols: 3.6
+      fructose: 35.636
+      polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.918
       gos_g: 0
-      excessFructose_g: 5.346
+      excessFructose_g: 5.345
       lactose_g: 0
       sorbitol_g: 0.001
-      mannitol_g: 0.72
-      total_g: 6.985
+      mannitol_g: 0
+      total_g: 6.265
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

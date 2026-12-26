@@ -112,9 +112,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1951
-    protein_g: 16.5
+    energyKcal: 458
+    energyKj: 1916
+    protein_g: 16
     fat_g: 27.8
     satFat_g: 10.1
     carbs_g: 40.3
@@ -143,13 +143,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.9
-    nr: 43.5
-    lim: 19.6
+    nrf: 24.1
+    nr: 44.1
+    lim: 20
     penalties:
-      satFat: 10.8
+      satFat: 11
       freeSugar: 0
-      sodium: 8.8
+      sodium: 9
     coverage: 1
     energySources:
       - name: "feta"
@@ -181,7 +181,7 @@ nutrition:
     vitK: 15
     iron: 14
   processing:
-    minimallyProcessedPct: 71.1
+    minimallyProcessedPct: 70.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -195,16 +195,16 @@ nutrition:
     ratios:
       oligos: 1.67
       fructose: 0.02
-      polyols: 0.825
-      lactose: 0.667
+      polyols: 0
+      lactose: 1.015
     perServing:
       fructan_g: 0.324
       gos_g: 0.043
       excessFructose_g: 0.003
-      lactose_g: 0.667
-      sorbitol_g: 0.165
+      lactose_g: 1.015
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.202
+      total_g: 1.385
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

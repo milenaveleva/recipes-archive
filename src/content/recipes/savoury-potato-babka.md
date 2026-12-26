@@ -120,16 +120,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1812
-    protein_g: 18.3
+    energyKcal: 414
+    energyKj: 1734
+    protein_g: 17.9
     fat_g: 14.5
     satFat_g: 4.5
-    carbs_g: 58.1
-    fiber_g: 8.6
+    carbs_g: 57.3
+    fiber_g: 8.5
     sugar_g: 4.6
     sodium_mg: 53
-    availableCarb_g: 49.5
+    availableCarb_g: 48.8
   glycemic:
     gi: 72
     gl: 34
@@ -144,23 +144,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 31.8
-    nr: 37.7
-    lim: 6
+    nrf: 33
+    nr: 39.2
+    lim: 6.2
     penalties:
-      satFat: 5.2
+      satFat: 5.5
       freeSugar: 0.2
-      sodium: 0.5
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
+        pct: 49
       - name: "quark"
         pct: 15
       - name: "extra virgin olive oil"
@@ -169,7 +169,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 98
-    niacin: 45
+    niacin: 44
     copper: 40
     selenium: 36
     thiamin: 31
@@ -186,7 +186,7 @@ nutrition:
     choline: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -200,16 +200,16 @@ nutrition:
     ratios:
       oligos: 9.022
       fructose: 0.383
-      polyols: 0.018
+      polyols: 0.015
       lactose: 1.25
     perServing:
       fructan_g: 1.801
       gos_g: 0.284
       excessFructose_g: 0.057
       lactose_g: 1.25
-      sorbitol_g: 0.004
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 3.396
+      total_g: 3.395
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -223,7 +223,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

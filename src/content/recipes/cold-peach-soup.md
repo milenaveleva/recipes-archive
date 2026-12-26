@@ -93,12 +93,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1051
+    energyKcal: 258
+    energyKj: 1078
     protein_g: 8
     fat_g: 13.8
     satFat_g: 2.1
-    carbs_g: 26.7
+    carbs_g: 27.1
     fiber_g: 3.3
     sugar_g: 24.1
     sodium_mg: 27
@@ -123,19 +123,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.6
-    nr: 47.4
-    lim: 11.7
+    nrf: 34.7
+    nr: 46.2
+    lim: 11.4
     penalties:
-      satFat: 4.2
-      freeSugar: 7.1
+      satFat: 4.1
+      freeSugar: 6.9
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
         pct: 30
       - name: "peaches"
-        pct: 23
+        pct: 24
       - name: "flaked almonds"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,8 +152,8 @@ nutrition:
     phosphorus: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 69.8
-    ultraProcessedPct: 30.2
+    minimallyProcessedPct: 70.2
+    ultraProcessedPct: 29.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -169,15 +169,15 @@ nutrition:
       oligos: 3.896
       fructose: 3.724
       polyols: 2.25
-      lactose: 0.978
+      lactose: 1.5
     perServing:
       fructan_g: 0.615
       gos_g: 0.276
       excessFructose_g: 0.559
-      lactose_g: 0.978
+      lactose_g: 1.5
       sorbitol_g: 0.45
       mannitol_g: 0.186
-      total_g: 3.064
+      total_g: 3.586
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -185,7 +185,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

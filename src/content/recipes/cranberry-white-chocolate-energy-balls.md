@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 135 g natural peanut butter
@@ -69,26 +69,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 780
-    protein_g: 4.3
+    energyKcal: 189
+    energyKj: 790
+    protein_g: 4.2
     fat_g: 9.5
     satFat_g: 3.1
-    carbs_g: 23.1
-    fiber_g: 1.7
-    sugar_g: 14.3
+    carbs_g: 22.9
+    fiber_g: 2.4
+    sugar_g: 13.2
     sodium_mg: 12
-    availableCarb_g: 21.4
+    availableCarb_g: 20.5
   glycemic:
     gi: 46
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 88
   nutriScore:
-    grade: E
-    points: 20
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -99,30 +99,31 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2.1
-    nr: 22.3
-    lim: 20.2
+    nrf: 3
+    nr: 22.9
+    lim: 19.9
     penalties:
-      satFat: 8.4
-      freeSugar: 11.5
+      satFat: 8.3
+      freeSugar: 11.4
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 36
+        pct: 38
       - name: "white chocolate"
         pct: 28
       - name: "rolled oats"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 22
-    niacin: 14
+    manganese: 32
+    niacin: 15
     riboflavin: 12
+    copper: 11
   processing:
-    minimallyProcessedPct: 72.3
-    ultraProcessedPct: 27.7
+    minimallyProcessedPct: 72.1
+    ultraProcessedPct: 27.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -132,27 +133,36 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.449
-    estimatedShare: 0.597
+    load: 0.461
+    estimatedShare: 0.581
     ratios:
-      oligos: 0.449
+      oligos: 0.461
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.098
+      fructan_g: 0.103
       gos_g: 0.036
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.135
+      total_g: 0.138
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

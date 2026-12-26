@@ -157,8 +157,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1078
+    energyKcal: 259
+    energyKj: 1085
     protein_g: 2.5
     fat_g: 12.6
     satFat_g: 1.9
@@ -187,9 +187,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -3.1
-    nr: 16.2
-    lim: 19.3
+    nrf: -3
+    nr: 16.1
+    lim: 19.2
     penalties:
       satFat: 3.7
       freeSugar: 14
@@ -197,9 +197,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 39
       - name: "brown rice flour"
-        pct: 28
+        pct: 27
       - name: "sugar"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -209,8 +209,8 @@ nutrition:
     vitE: 19
     niacin: 10
   processing:
-    minimallyProcessedPct: 98
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

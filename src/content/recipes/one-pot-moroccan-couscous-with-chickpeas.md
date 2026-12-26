@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 medium red onion, diced
@@ -201,16 +201,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2602
-    protein_g: 19.2
+    energyKcal: 623
+    energyKj: 2606
+    protein_g: 19
     fat_g: 21.9
     satFat_g: 3.8
-    carbs_g: 92.9
-    fiber_g: 13.8
-    sugar_g: 10.7
+    carbs_g: 95.5
+    fiber_g: 16
+    sugar_g: 10.6
     sodium_mg: 291
-    availableCarb_g: 79.1
+    availableCarb_g: 79.5
   glycemic:
     gi: 56
     gl: 43
@@ -220,7 +220,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -232,33 +232,33 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 48.6
-    nr: 53.9
+    nrf: 49.5
+    nr: 54.8
     lim: 5.3
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0.2
       sodium: 2
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "couscous"
         pct: 46
       - name: "avocados"
         pct: 26
       - name: "chickpeas"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 128
+    vitK: 127
     vitC: 115
     manganese: 89
     copper: 67
+    pantothenicAcid: 57
     niacin: 56
-    pantothenicAcid: 53
     folate: 45
     vitB6: 39
-    vitE: 28
+    vitE: 27
     thiamin: 27
     magnesium: 26
     potassium: 26
@@ -269,8 +269,8 @@ nutrition:
     zinc: 21
     selenium: 10
   processing:
-    minimallyProcessedPct: 97.8
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 97.9
+    ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -281,21 +281,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.322
+    load: 17.323
     estimatedShare: 0.034
     ratios:
-      oligos: 17.322
+      oligos: 17.323
       fructose: 1.015
-      polyols: 0.153
+      polyols: 0.791
       lactose: 0.027
     perServing:
-      fructan_g: 3.362
+      fructan_g: 3.363
       gos_g: 0.607
       excessFructose_g: 0.152
       lactose_g: 0.027
-      sorbitol_g: 0.022
-      mannitol_g: 0.031
-      total_g: 4.201
+      sorbitol_g: 0.038
+      mannitol_g: 0.158
+      total_g: 4.345
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

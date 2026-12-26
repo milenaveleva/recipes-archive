@@ -93,19 +93,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 790
+    energyKcal: 180
+    energyKj: 752
     protein_g: 1.5
     fat_g: 0.6
     satFat_g: 0
-    carbs_g: 48.5
-    fiber_g: 2.9
-    sugar_g: 44.9
+    carbs_g: 43.7
+    fiber_g: 2.3
+    sugar_g: 40.9
     sodium_mg: 1
-    availableCarb_g: 43
+    availableCarb_g: 39.3
   glycemic:
-    gi: 51
-    gl: 22
+    gi: 52
+    gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -117,25 +117,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 1.7
-    nr: 28.3
-    lim: 26.5
+    score: 2
+    band: poor
+    nrf: 0.7
+    nr: 28.5
+    lim: 27.8
     penalties:
       satFat: 0.1
-      freeSugar: 26.4
+      freeSugar: 27.7
       sodium: 0
     coverage: 1
     energySources:
-      - name: "plums"
-        pct: 49
       - name: "honey"
-        pct: 48
+        pct: 55
+      - name: "plums"
+        pct: 42
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

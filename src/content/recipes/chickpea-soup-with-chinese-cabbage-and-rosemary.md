@@ -84,7 +84,7 @@ ingredients:
     quantity: 7
     unit: tbsp
     item: extra virgin olive oil
-    grams: 91
+    grams: 94.5
     milliliters: 103.5076
     fdcId: 92008112
     matchConfidence: high
@@ -138,23 +138,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2254
-    protein_g: 17.7
-    fat_g: 27.5
-    satFat_g: 3.7
-    carbs_g: 58.6
+    energyKcal: 528
+    energyKj: 2208
+    protein_g: 17.4
+    fat_g: 28.4
+    satFat_g: 3.9
+    carbs_g: 56.7
     fiber_g: 11.8
-    sugar_g: 13.8
-    sodium_mg: 886
-    availableCarb_g: 46.5
+    sugar_g: 13.4
+    sodium_mg: 888
+    availableCarb_g: 44.6
   glycemic:
     gi: 34
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: 0
@@ -162,50 +162,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 31.1
-    nr: 41.9
-    lim: 10.8
+    nrf: 30.4
+    nr: 41.6
+    lim: 11.2
     penalties:
-      satFat: 3.5
+      satFat: 3.7
       freeSugar: 0.2
-      sodium: 7.2
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 53
+        pct: 50
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 147
-    folate: 56
-    vitK: 55
-    copper: 51
-    vitE: 43
+    folate: 57
+    vitK: 56
+    copper: 52
+    vitE: 35
     niacin: 31
     vitB6: 30
     thiamin: 28
     vitA: 27
-    pantothenicAcid: 21
+    pantothenicAcid: 22
     iron: 20
     zinc: 20
-    vitC: 18
+    vitC: 19
     riboflavin: 18
     phosphorus: 17
     potassium: 17
     choline: 16
     magnesium: 16
   processing:
-    minimallyProcessedPct: 95.4
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 95
+    ultraProcessedPct: 2.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,26 +215,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.226
+    load: 12.229
     estimatedShare: 0.133
     ratios:
-      oligos: 12.226
+      oligos: 12.229
       fructose: 0.799
-      polyols: 1.5
+      polyols: 2.546
       lactose: 0
     perServing:
       fructan_g: 2.148
       gos_g: 0.894
       excessFructose_g: 0.12
       lactose_g: 0
-      sorbitol_g: 0.015
-      mannitol_g: 0.3
-      total_g: 3.477
+      sorbitol_g: 0.042
+      mannitol_g: 0.509
+      total_g: 3.713
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -242,6 +241,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

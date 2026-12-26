@@ -159,8 +159,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 95.9
-    nr: 106.3
+    nrf: 96
+    nr: 106.4
     lim: 10.4
     penalties:
       satFat: 3.8
@@ -171,9 +171,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 42
       - name: "fresh blueberries"
-        pct: 17
+        pct: 18
       - name: "sugar"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,39 +182,37 @@ nutrition:
     vitA: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.7
-    estimatedShare: 0.027
+    load: 0.741
+    estimatedShare: 0.094
     ratios:
       oligos: 0.245
       fructose: 0.582
-      polyols: 0.118
+      polyols: 0.395
       lactose: 0
     perServing:
       fructan_g: 0.044
       gos_g: 0.008
       excessFructose_g: 0.087
       lactose_g: 0
-      sorbitol_g: 0.024
-      mannitol_g: 0.015
-      total_g: 0.178
+      sorbitol_g: 0.032
+      mannitol_g: 0.079
+      total_g: 0.25
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

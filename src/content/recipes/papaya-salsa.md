@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 10
-    energyKj: 44
+    energyKcal: 11
+    energyKj: 46
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
@@ -93,9 +93,9 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 171.7
-    nr: 174.4
-    lim: 2.7
+    nrf: 168.9
+    nr: 171.4
+    lim: 2.6
     penalties:
       satFat: 1
       freeSugar: 0.6
@@ -103,10 +103,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "ripe papaya"
-        pct: 87
-      - name: "spring onion greens"
-        pct: 5
+        pct: 86
       - name: "lime juice"
+        pct: 6
+      - name: "spring onion greens"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

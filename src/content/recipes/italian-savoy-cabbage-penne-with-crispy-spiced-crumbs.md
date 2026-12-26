@@ -48,7 +48,7 @@ ingredients:
     group: Cabbage pasta
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 4 tbsp extra virgin olive oil
@@ -101,19 +101,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 540
-    energyKj: 2258
+    energyKcal: 531
+    energyKj: 2221
     protein_g: 20.9
     fat_g: 19.9
-    satFat_g: 4.6
-    carbs_g: 75.8
-    fiber_g: 12.5
+    satFat_g: 4.5
+    carbs_g: 73.4
+    fiber_g: 12.7
     sugar_g: 6
     sodium_mg: 337
-    availableCarb_g: 63.1
+    availableCarb_g: 60.6
   glycemic:
     gi: 52
-    gl: 32
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -125,26 +125,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 37.9
-    nr: 45.1
-    lim: 7.2
+    nrf: 38
+    nr: 45.3
+    lim: 7.3
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 0.3
-      sodium: 2.7
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 52
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "Parmesan cheese"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,22 +155,22 @@ nutrition:
     vitK: 81
     niacin: 58
     copper: 55
-    vitC: 37
+    vitC: 39
     magnesium: 34
     phosphorus: 34
     folate: 33
     zinc: 32
     thiamin: 31
     vitB6: 29
-    vitE: 28
+    vitE: 23
     pantothenicAcid: 21
     calcium: 20
     riboflavin: 19
     iron: 18
     potassium: 10
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 81.7
+    ultraProcessedPct: 8.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -180,26 +180,25 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.539
+    load: 3.536
     estimatedShare: 0.177
     ratios:
-      oligos: 3.539
-      fructose: 0.364
-      polyols: 0.813
-      lactose: 0.019
+      oligos: 3.536
+      fructose: 0.374
+      polyols: 0.557
+      lactose: 0.113
     perServing:
       fructan_g: 0.718
       gos_g: 0.074
-      excessFructose_g: 0.055
-      lactose_g: 0.019
-      sorbitol_g: 0.163
+      excessFructose_g: 0.056
+      lactose_g: 0.113
+      sorbitol_g: 0.111
       mannitol_g: 0
-      total_g: 1.028
+      total_g: 1.071
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -207,6 +206,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

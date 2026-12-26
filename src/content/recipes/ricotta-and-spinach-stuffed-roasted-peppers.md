@@ -65,7 +65,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 cloves garlic
@@ -119,23 +119,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1219
-    protein_g: 14
+    energyKcal: 293
+    energyKj: 1226
+    protein_g: 13.6
     fat_g: 17.9
     satFat_g: 7.4
-    carbs_g: 21.2
-    fiber_g: 3.8
-    sugar_g: 9.3
-    sodium_mg: 266
-    availableCarb_g: 15.6
+    carbs_g: 22
+    fiber_g: 3.7
+    sugar_g: 9.7
+    sodium_mg: 265
+    availableCarb_g: 16.4
   glycemic:
     gi: 33
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 40
   nutriScore:
     grade: A
     points: 0
@@ -150,34 +150,34 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 147.8
-    nr: 164.4
-    lim: 16.7
+    nrf: 147.7
+    nr: 164.3
+    lim: 16.6
     penalties:
       satFat: 12.7
       freeSugar: 0
-      sodium: 4
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "ricotta"
         pct: 32
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
       - name: "red bell peppers"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 262
+    vitC: 264
     vitK: 172
-    vitA: 62
+    vitA: 65
     riboflavin: 46
     vitB6: 41
     folate: 37
-    vitE: 36
+    vitE: 35
     manganese: 32
     niacin: 29
-    calcium: 27
+    calcium: 26
     phosphorus: 23
     pantothenicAcid: 21
     copper: 21
@@ -185,13 +185,13 @@ nutrition:
     vitB12: 19
     potassium: 19
     magnesium: 18
-    iron: 14
     zinc: 14
     thiamin: 13
+    iron: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 51
-    ultraProcessedPct: 32.2
+    minimallyProcessedPct: 52.2
+    ultraProcessedPct: 31.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -204,12 +204,12 @@ nutrition:
     load: 3.807
     estimatedShare: 0.109
     ratios:
-      oligos: 1.503
+      oligos: 1.505
       fructose: 3.487
       polyols: 0.32
       lactose: 2.695
     perServing:
-      fructan_g: 0.295
+      fructan_g: 0.296
       gos_g: 0.005
       excessFructose_g: 0.523
       lactose_g: 2.695
@@ -220,7 +220,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -34,10 +34,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp baking powder
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: baking powder
-    grams: 13.8
-    milliliters: 14.7868
+    grams: 18.7
+    milliliters: 20
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
@@ -86,26 +86,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1208
-    protein_g: 4.9
+    energyKcal: 287
+    energyKj: 1201
+    protein_g: 4.8
     fat_g: 11.8
     satFat_g: 1.9
-    carbs_g: 42.3
+    carbs_g: 41.9
     fiber_g: 2.9
     sugar_g: 9.1
-    sodium_mg: 187
-    availableCarb_g: 39.4
+    sodium_mg: 226
+    availableCarb_g: 39
   glycemic:
     gi: 70
-    gl: 28
+    gl: 27
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -116,13 +116,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.6
-    nr: 23.6
-    lim: 11
+    nrf: 13.1
+    nr: 24.8
+    lim: 11.6
     penalties:
       satFat: 3.3
-      freeSugar: 4.8
-      sodium: 2.8
+      freeSugar: 4.9
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -130,14 +130,15 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 29
       - name: "polenta"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 40
-    phosphorus: 19
+    phosphorus: 23
     vitE: 18
     niacin: 13
+    calcium: 11
     vitB6: 10
     magnesium: 10
   processing:

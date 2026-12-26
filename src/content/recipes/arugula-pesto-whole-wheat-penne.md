@@ -93,26 +93,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 628
-    energyKj: 2626
+    energyKcal: 622
+    energyKj: 2603
     protein_g: 20.5
     fat_g: 34.9
     satFat_g: 7.3
-    carbs_g: 63.5
+    carbs_g: 61
     fiber_g: 9
-    sugar_g: 3.7
+    sugar_g: 3.6
     sodium_mg: 390
-    availableCarb_g: 54.5
+    availableCarb_g: 52
   glycemic:
     gi: 49
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -124,17 +124,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.5
-    nr: 33
-    lim: 8.6
+    nrf: 24.7
+    nr: 33.3
+    lim: 8.7
     penalties:
-      satFat: 5.8
+      satFat: 5.9
       freeSugar: 0.1
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 26
       - name: "walnuts"
@@ -160,7 +160,7 @@ nutrition:
     iron: 18
     vitC: 11
   processing:
-    minimallyProcessedPct: 87
+    minimallyProcessedPct: 87.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -175,15 +175,15 @@ nutrition:
       oligos: 1.856
       fructose: 0.416
       polyols: 0
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 0.366
       gos_g: 0.082
       excessFructose_g: 0.062
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.529
+      total_g: 0.623
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -97,9 +97,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 710
-    energyKj: 2970
-    protein_g: 33.7
+    energyKcal: 685
+    energyKj: 2866
+    protein_g: 32.7
     fat_g: 32.1
     satFat_g: 15.8
     carbs_g: 71.6
@@ -128,26 +128,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.3
-    nr: 37
-    lim: 14.6
+    nrf: 22.8
+    nr: 38
+    lim: 15.2
     penalties:
-      satFat: 11.1
+      satFat: 11.5
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 51
       - name: "stracchino cheese"
-        pct: 21
+        pct: 22
       - name: "mozzarella"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 156
-    niacin: 67
+    niacin: 66
     copper: 50
     selenium: 48
     phosphorus: 47
@@ -165,7 +165,7 @@ nutrition:
     folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 60.8
+    minimallyProcessedPct: 59.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

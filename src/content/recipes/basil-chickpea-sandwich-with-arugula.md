@@ -104,7 +104,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp balsamic vinegar
@@ -125,16 +125,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 418
-    energyKj: 1750
-    protein_g: 17.8
+    energyKcal: 423
+    energyKj: 1769
+    protein_g: 17.7
     fat_g: 21.7
     satFat_g: 3.5
-    carbs_g: 43.1
+    carbs_g: 42.5
     fiber_g: 6.7
-    sugar_g: 7.2
+    sugar_g: 7
     sodium_mg: 314
-    availableCarb_g: 36.3
+    availableCarb_g: 35.8
   glycemic:
     gi: 51
     gl: 17
@@ -156,21 +156,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.5
-    nr: 43.7
+    nrf: 35.1
+    nr: 43.3
     lim: 8.2
     penalties:
       satFat: 4.2
-      freeSugar: 0.8
-      sodium: 3.3
+      freeSugar: 0.7
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 46
+        pct: 48
       - name: "chickpeas"
-        pct: 19
+        pct: 18
       - name: "slices whole-wheat bread"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -178,8 +178,8 @@ nutrition:
     manganese: 119
     vitK: 65
     magnesium: 45
-    niacin: 36
     thiamin: 35
+    niacin: 35
     zinc: 35
     phosphorus: 34
     iron: 28
@@ -189,11 +189,11 @@ nutrition:
     pantothenicAcid: 16
     potassium: 13
     vitC: 12
+    vitE: 12
     riboflavin: 12
-    vitE: 11
   processing:
-    minimallyProcessedPct: 77.5
-    ultraProcessedPct: 19.3
+    minimallyProcessedPct: 78.7
+    ultraProcessedPct: 18.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -225,9 +225,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

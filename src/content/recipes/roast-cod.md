@@ -45,9 +45,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 489
-    protein_g: 20.3
+    energyKcal: 112
+    energyKj: 470
+    protein_g: 19.3
     fat_g: 3.9
     satFat_g: 0.6
     carbs_g: 0.1
@@ -62,30 +62,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 7
     band: moderate
-    nrf: 54.9
-    nr: 60.1
-    lim: 5.3
+    nrf: 55.3
+    nr: 60.8
+    lim: 5.4
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "fresh cod loin"
-        pct: 74
+        pct: 73
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 21
+    niacin: 20
     vitE: 10
   processing:
     minimallyProcessedPct: 100

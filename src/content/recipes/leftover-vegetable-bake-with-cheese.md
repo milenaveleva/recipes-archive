@@ -140,9 +140,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 418
-    energyKj: 1748
-    protein_g: 20.6
+    energyKcal: 406
+    energyKj: 1699
+    protein_g: 20.1
     fat_g: 21.2
     satFat_g: 10
     carbs_g: 37.5
@@ -171,17 +171,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.7
-    nr: 67.9
-    lim: 17.2
+    nrf: 51.9
+    nr: 69.7
+    lim: 17.7
     penalties:
-      satFat: 11.9
+      satFat: 12.3
       freeSugar: 0.1
-      sodium: 5.2
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "trappista cheese"
-        pct: 35
+        pct: 36
       - name: "potatoes"
         pct: 14
       - name: "eggs"
@@ -193,7 +193,7 @@ nutrition:
     vitA: 82
     manganese: 42
     selenium: 41
-    niacin: 39
+    niacin: 38
     phosphorus: 38
     copper: 34
     riboflavin: 32
@@ -211,8 +211,8 @@ nutrition:
     thiamin: 18
     folate: 16
   processing:
-    minimallyProcessedPct: 56.2
-    ultraProcessedPct: 43.8
+    minimallyProcessedPct: 55.8
+    ultraProcessedPct: 44.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,35 +221,35 @@ nutrition:
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.25
-    estimatedShare: 0
+    load: 9.389
+    estimatedShare: 0.455
     ratios:
-      oligos: 3.191
-      fructose: 0.923
-      polyols: 6.25
+      oligos: 3.2
+      fructose: 1.257
+      polyols: 9.389
       lactose: 0.068
     perServing:
-      fructan_g: 0.57
+      fructan_g: 0.572
       gos_g: 0.157
-      excessFructose_g: 0.139
+      excessFructose_g: 0.189
       lactose_g: 0.068
-      sorbitol_g: 0.11
-      mannitol_g: 1.25
-      total_g: 2.294
+      sorbitol_g: 0.141
+      mannitol_g: 1.878
+      total_g: 3.005
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

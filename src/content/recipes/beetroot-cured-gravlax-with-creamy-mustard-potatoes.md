@@ -60,7 +60,7 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 11
+    grams: 10.1
     milliliters: 11.0901
     fdcId: 92008112
     matchConfidence: high
@@ -111,7 +111,7 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 9
+    grams: 10.1
     milliliters: 11.0901
     fdcId: 92008112
     matchConfidence: high
@@ -150,16 +150,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 854
-    energyKj: 3575
+    energyKcal: 842
+    energyKj: 3524
     protein_g: 47.9
-    fat_g: 55.4
+    fat_g: 55.6
     satFat_g: 9.9
-    carbs_g: 39.8
+    carbs_g: 40.1
     fiber_g: 5
-    sugar_g: 5.5
+    sugar_g: 5
     sodium_mg: 2407
-    availableCarb_g: 34.8
+    availableCarb_g: 35.1
   glycemic:
     gi: 77
     gl: 26
@@ -182,16 +182,16 @@ nutrition:
     score: 5
     band: moderate
     nrf: 27.8
-    nr: 46.3
-    lim: 18.5
+    nr: 46.6
+    lim: 18.8
     penalties:
-      satFat: 5.8
+      satFat: 5.9
       freeSugar: 0.5
-      sodium: 12.2
+      sodium: 12.4
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 21
       - name: "baby potatoes"
@@ -203,7 +203,7 @@ nutrition:
     niacin: 173
     vitB6: 112
     vitD: 110
-    vitE: 97
+    vitE: 94
     selenium: 90
     pantothenicAcid: 76
     vitC: 65
@@ -221,8 +221,8 @@ nutrition:
     vitK: 17
     zinc: 16
   processing:
-    minimallyProcessedPct: 89.4
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 89.2
+    ultraProcessedPct: 9.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -232,15 +232,15 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.039
+    load: 1.04
     estimatedShare: 0
     ratios:
-      oligos: 1.039
+      oligos: 1.04
       fructose: 0.655
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.033
+      fructan_g: 0.034
       gos_g: 0.269
       excessFructose_g: 0.098
       lactose_g: 0
@@ -257,7 +257,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

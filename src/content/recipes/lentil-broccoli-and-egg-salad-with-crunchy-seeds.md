@@ -118,14 +118,14 @@ nutrition:
   perServing:
     energyKcal: 377
     energyKj: 1579
-    protein_g: 15.4
+    protein_g: 15.2
     fat_g: 25.7
     satFat_g: 4.6
-    carbs_g: 26.6
-    fiber_g: 10.3
-    sugar_g: 6.5
+    carbs_g: 26.9
+    fiber_g: 11.1
+    sugar_g: 6.4
     sodium_mg: 208
-    availableCarb_g: 16.1
+    availableCarb_g: 15.6
   glycemic:
     gi: 31
     gl: 5
@@ -135,7 +135,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -146,8 +146,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.8
-    nr: 67.8
+    nrf: 57.5
+    nr: 68.5
     lim: 11
     penalties:
       satFat: 6.1
@@ -158,9 +158,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "ripe avocado"
-        pct: 21
+        pct: 22
       - name: "eggs"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -194,21 +194,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.614
-    estimatedShare: 0
+    load: 3.537
+    estimatedShare: 0.318
     ratios:
       oligos: 1.563
       fructose: 2.552
-      polyols: 1.062
+      polyols: 0.984
       lactose: 0.105
     perServing:
       fructan_g: 0.167
       gos_g: 0.259
       excessFructose_g: 0.383
       lactose_g: 0.105
-      sorbitol_g: 0.212
+      sorbitol_g: 0.197
       mannitol_g: 0
-      total_g: 1.127
+      total_g: 1.111
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

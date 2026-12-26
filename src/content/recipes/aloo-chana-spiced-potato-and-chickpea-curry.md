@@ -157,16 +157,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 619
-    energyKj: 2590
-    protein_g: 19.2
+    energyKcal: 611
+    energyKj: 2558
+    protein_g: 19
     fat_g: 12.3
     satFat_g: 1.5
-    carbs_g: 113.5
+    carbs_g: 112.6
     fiber_g: 12.7
-    sugar_g: 11.2
+    sugar_g: 11
     sodium_mg: 207
-    availableCarb_g: 100.8
+    availableCarb_g: 99.9
   glycemic:
     gi: 64
     gl: 62
@@ -176,7 +176,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -188,8 +188,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 43.2
+    nrf: 40.6
+    nr: 43.3
     lim: 2.7
     penalties:
       satFat: 1.2
@@ -200,32 +200,32 @@ nutrition:
       - name: "brown basmati rice"
         pct: 46
       - name: "chickpeas"
-        pct: 22
+        pct: 21
       - name: "potatoes"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 156
+    manganese: 157
     copper: 90
     niacin: 72
     thiamin: 43
     vitB6: 43
     magnesium: 42
     iron: 41
-    vitC: 34
-    folate: 34
+    pantothenicAcid: 37
+    vitC: 35
+    folate: 35
     phosphorus: 34
-    vitE: 33
-    pantothenicAcid: 32
+    vitE: 28
     zinc: 28
     selenium: 28
-    potassium: 25
+    potassium: 26
     vitK: 18
     riboflavin: 12
     choline: 12
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 94.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -238,17 +238,17 @@ nutrition:
     estimatedShare: 0.001
     ratios:
       oligos: 8.838
-      fructose: 2.139
+      fructose: 2.105
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.594
       gos_g: 0.382
-      excessFructose_g: 0.321
+      excessFructose_g: 0.316
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.296
+      total_g: 2.291
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

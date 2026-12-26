@@ -93,7 +93,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 2.5 ml lemon juice
@@ -113,7 +113,7 @@ ingredients:
     item: lemon zest
     grams: 0.5
     milliliters: 1.23223
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -241,8 +241,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1952
+    energyKcal: 469
+    energyKj: 1963
     protein_g: 19.4
     fat_g: 27.3
     satFat_g: 16.4
@@ -273,13 +273,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.5
-    nr: 35.8
-    lim: 26.3
+    nrf: 9.4
+    nr: 35.6
+    lim: 26.2
     penalties:
-      satFat: 17.6
+      satFat: 17.5
       freeSugar: 5.5
-      sodium: 3.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "lactose-free ricotta cheese"
@@ -306,8 +306,8 @@ nutrition:
     vitC: 12
     copper: 10
   processing:
-    minimallyProcessedPct: 9.4
-    ultraProcessedPct: 88.8
+    minimallyProcessedPct: 9.5
+    ultraProcessedPct: 88.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -318,11 +318,11 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.286
+    load: 0.284
     estimatedShare: 0.005
     ratios:
       oligos: 0.039
-      fructose: 0.285
+      fructose: 0.283
       polyols: 0.033
       lactose: 0
     perServing:
@@ -332,7 +332,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.007
-      total_g: 0.058
+      total_g: 0.057
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

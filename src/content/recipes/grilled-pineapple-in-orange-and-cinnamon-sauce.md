@@ -71,20 +71,20 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1121
+    energyKcal: 275
+    energyKj: 1151
     protein_g: 3.1
     fat_g: 7.1
     satFat_g: 4.4
-    carbs_g: 52.4
+    carbs_g: 51.3
     fiber_g: 3.3
-    sugar_g: 43.8
+    sugar_g: 42.9
     sodium_mg: 23
-    availableCarb_g: 49.1
+    availableCarb_g: 48.1
   glycemic:
-    gi: 69
+    gi: 70
     gl: 34
-    giBand: medium
+    giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 67.4
-    lim: 23.2
+    nrf: 43.6
+    nr: 65.6
+    lim: 21.9
     penalties:
-      satFat: 8.1
-      freeSugar: 14.7
+      satFat: 7.9
+      freeSugar: 13.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "ripe pineapple"
-        pct: 42
+        pct: 43
       - name: "scoops vanilla ice cream"
-        pct: 28
+        pct: 27
       - name: "honey"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

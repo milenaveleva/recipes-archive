@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 large yellow onion, finely diced
@@ -159,15 +159,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 405
-    energyKj: 1696
+    energyKcal: 398
+    energyKj: 1667
     protein_g: 22.4
     fat_g: 6.6
-    satFat_g: 0.9
+    satFat_g: 1
     carbs_g: 69.2
     fiber_g: 13.3
     sugar_g: 13.4
-    sodium_mg: 442
+    sodium_mg: 443
     availableCarb_g: 55.6
   glycemic:
     gi: 19
@@ -178,7 +178,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -3
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -190,45 +190,45 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.5
-    nr: 72.5
-    lim: 6.9
+    nrf: 67.9
+    nr: 75
+    lim: 7.1
     penalties:
-      satFat: 1.1
-      freeSugar: 1
-      sodium: 4.7
+      satFat: 1.2
+      freeSugar: 1.1
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 66
+        pct: 65
       - name: "canned diced tomatoes"
-        pct: 11
+        pct: 12
       - name: "olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 77
-    manganese: 66
-    vitC: 60
-    folate: 49
+    copper: 80
+    manganese: 67
+    vitC: 63
+    folate: 54
+    thiamin: 49
     niacin: 47
-    thiamin: 46
-    vitB6: 39
-    iron: 37
+    vitB6: 40
+    iron: 38
+    pantothenicAcid: 36
     vitA: 30
-    pantothenicAcid: 29
-    vitE: 27
-    zinc: 26
-    potassium: 22
-    phosphorus: 21
-    riboflavin: 20
+    zinc: 27
+    vitE: 26
+    potassium: 23
+    phosphorus: 22
+    riboflavin: 21
+    vitK: 18
     choline: 18
     magnesium: 18
-    vitK: 17
   processing:
-    minimallyProcessedPct: 86.8
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 86.2
+    ultraProcessedPct: 2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -238,21 +238,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.179
-    estimatedShare: 0.597
+    load: 14.177
+    estimatedShare: 0.596
     ratios:
-      oligos: 14.179
+      oligos: 14.177
       fructose: 4.974
-      polyols: 0.24
+      polyols: 1.244
       lactose: 0
     perServing:
-      fructan_g: 2.295
-      gos_g: 1.005
+      fructan_g: 2.294
+      gos_g: 1.004
       excessFructose_g: 0.746
       lactose_g: 0
-      sorbitol_g: 0.018
-      mannitol_g: 0.048
-      total_g: 4.111
+      sorbitol_g: 0.043
+      mannitol_g: 0.249
+      total_g: 4.337
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

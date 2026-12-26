@@ -127,16 +127,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1496
-    protein_g: 17.8
-    fat_g: 10.5
+    energyKcal: 348
+    energyKj: 1457
+    protein_g: 17.4
+    fat_g: 10.3
     satFat_g: 1.4
-    carbs_g: 51.7
-    fiber_g: 9.3
-    sugar_g: 19.9
+    carbs_g: 50.6
+    fiber_g: 9.1
+    sugar_g: 19.8
     sodium_mg: 215
-    availableCarb_g: 42.1
+    availableCarb_g: 41.1
   glycemic:
     gi: 49
     gl: 20
@@ -146,7 +146,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -157,19 +157,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
-    nr: 47.5
-    lim: 4.6
+    nrf: 43.6
+    nr: 48.3
+    lim: 4.7
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "steel-cut oats"
-        pct: 35
+        pct: 32
       - name: "Medjool dates"
-        pct: 15
+        pct: 17
       - name: "soy milk"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,7 +181,7 @@ nutrition:
     magnesium: 32
     phosphorus: 32
     iron: 28
-    niacin: 27
+    niacin: 26
     zinc: 18
     thiamin: 16
     calcium: 15
@@ -190,8 +190,8 @@ nutrition:
     vitE: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 79.9
-    ultraProcessedPct: 9
+    minimallyProcessedPct: 79.3
+    ultraProcessedPct: 9.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,21 +201,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.612
-    estimatedShare: 0.039
+    load: 12.949
+    estimatedShare: 0.037
     ratios:
       oligos: 3.545
       fructose: 11.492
-      polyols: 1.121
+      polyols: 1.458
       lactose: 0
     perServing:
       fructan_g: 0.357
       gos_g: 0.689
       excessFructose_g: 1.724
       lactose_g: 0
-      sorbitol_g: 0.224
+      sorbitol_g: 0.292
       mannitol_g: 0
-      total_g: 2.994
+      total_g: 3.061
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -104,21 +104,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1342
-    protein_g: 19.4
+    energyKcal: 318
+    energyKj: 1330
+    protein_g: 19
     fat_g: 6.9
     satFat_g: 2.1
-    carbs_g: 51.8
+    carbs_g: 50.8
     fiber_g: 11.6
-    sugar_g: 13.3
+    sugar_g: 12.8
     sodium_mg: 568
-    availableCarb_g: 40.1
+    availableCarb_g: 39.2
   glycemic:
     gi: 30
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 92
   nutriScore:
@@ -135,19 +135,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78
-    nr: 89.5
-    lim: 11.5
+    nrf: 78.1
+    nr: 89.7
+    lim: 11.6
     penalties:
       satFat: 3.3
       freeSugar: 0.5
-      sodium: 7.7
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 38
+        pct: 37
       - name: "sun-dried tomatoes"
-        pct: 16
+        pct: 18
       - name: "Parmesan"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,15 +157,15 @@ nutrition:
     copper: 92
     manganese: 83
     potassium: 43
-    niacin: 41
+    niacin: 40
     magnesium: 36
     vitB6: 34
     folate: 34
     iron: 32
     thiamin: 30
     phosphorus: 27
-    vitC: 26
     vitA: 25
+    vitC: 25
     vitE: 24
     zinc: 24
     riboflavin: 23
@@ -174,8 +174,8 @@ nutrition:
     pantothenicAcid: 20
     choline: 13
   processing:
-    minimallyProcessedPct: 65.7
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 66.3
+    ultraProcessedPct: 11.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -207,7 +207,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -68,8 +68,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 65
-    energyKj: 270
+    energyKcal: 66
+    energyKj: 276
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -98,19 +98,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.2
-    nr: 33.7
-    lim: 39
+    nrf: -5.1
+    nr: 33
+    lim: 38.1
     penalties:
       satFat: 0.1
-      freeSugar: 38.7
+      freeSugar: 37.8
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 74
+        pct: 75
       - name: "fresh cranberries"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -145,7 +145,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

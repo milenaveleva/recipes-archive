@@ -143,18 +143,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1116
-    protein_g: 8.4
+    energyKcal: 274
+    energyKj: 1148
+    protein_g: 8
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 63.7
+    carbs_g: 63.3
     fiber_g: 9.3
-    sugar_g: 41.6
+    sugar_g: 41.5
     sodium_mg: 91
-    availableCarb_g: 53.5
+    availableCarb_g: 53
   glycemic:
-    gi: 47
+    gi: 46
     gl: 24
     giBand: low
     glBand: high
@@ -174,19 +174,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 126.2
-    nr: 151.1
-    lim: 24.9
+    nrf: 122.4
+    nr: 146.7
+    lim: 24.2
     penalties:
       satFat: 0.5
-      freeSugar: 23
-      sodium: 1.5
+      freeSugar: 22.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "pineapple juice"
         pct: 25
       - name: "raw honey"
-        pct: 24
+        pct: 25
       - name: "broccoli florets"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -222,21 +222,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.455
-    estimatedShare: 0.687
+    load: 19.375
+    estimatedShare: 0.685
     ratios:
-      oligos: 19.455
-      fructose: 12.584
-      polyols: 1.884
+      oligos: 19.375
+      fructose: 12.577
+      polyols: 3.738
       lactose: 0.189
     perServing:
-      fructan_g: 3.704
+      fructan_g: 3.688
       gos_g: 0.193
-      excessFructose_g: 1.888
+      excessFructose_g: 1.887
       lactose_g: 0.189
-      sorbitol_g: 0.377
-      mannitol_g: 0.242
-      total_g: 6.591
+      sorbitol_g: 0.413
+      mannitol_g: 0.748
+      total_g: 7.117
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

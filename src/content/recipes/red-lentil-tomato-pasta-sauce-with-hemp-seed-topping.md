@@ -226,16 +226,16 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 619
-    energyKj: 2589
-    protein_g: 38.8
+    energyKcal: 604
+    energyKj: 2526
+    protein_g: 38.3
     fat_g: 8.5
     satFat_g: 1
-    carbs_g: 105.4
+    carbs_g: 103.1
     fiber_g: 19.1
-    sugar_g: 20.6
-    sodium_mg: 502
-    availableCarb_g: 86.3
+    sugar_g: 20.4
+    sodium_mg: 503
+    availableCarb_g: 84
   glycemic:
     gi: 22
     gl: 18
@@ -257,33 +257,33 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.2
-    nr: 60.8
-    lim: 6.5
+    nrf: 55.7
+    nr: 62.4
+    lim: 6.7
     penalties:
       satFat: 0.8
-      freeSugar: 2.2
-      sodium: 3.5
+      freeSugar: 2.3
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "green lentil penne"
-        pct: 46
+        pct: 43
       - name: "red lentils"
         pct: 22
       - name: "hulled hemp seeds"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 153
+    copper: 156
     manganese: 139
     vitK: 95
-    thiamin: 94
+    thiamin: 95
     niacin: 81
-    folate: 68
-    iron: 63
-    zinc: 51
-    vitB6: 49
+    folate: 69
+    iron: 64
+    zinc: 52
+    vitB6: 50
     phosphorus: 49
     magnesium: 45
     vitC: 40
@@ -294,8 +294,8 @@ nutrition:
     choline: 21
     calcium: 11
   processing:
-    minimallyProcessedPct: 89.6
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 88.8
+    ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -305,21 +305,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.985
+    load: 12.982
     estimatedShare: 0.661
     ratios:
-      oligos: 12.985
+      oligos: 12.982
       fructose: 7.188
-      polyols: 0.007
+      polyols: 0
       lactose: 0.008
     perServing:
-      fructan_g: 1.937
+      fructan_g: 1.936
       gos_g: 1.324
       excessFructose_g: 1.078
       lactose_g: 0.008
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.349
+      total_g: 4.347
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -327,10 +327,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -54,8 +54,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 670
+    energyKcal: 166
+    energyKj: 693
     protein_g: 0.6
     fat_g: 0.3
     satFat_g: 0.1
@@ -85,18 +85,18 @@ nutrition:
     score: 3
     band: low
     nrf: 2.4
-    nr: 24.5
-    lim: 22.1
+    nr: 23.7
+    lim: 21.4
     penalties:
       satFat: 0.2
-      freeSugar: 21.9
+      freeSugar: 21.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "red apples"
-        pct: 58
+        pct: 56
       - name: "raw honey"
-        pct: 40
+        pct: 42
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -109,30 +109,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 51.706
+    load: 52.927
     estimatedShare: 0
     ratios:
       oligos: 0.007
       fructose: 49.006
-      polyols: 2.7
+      polyols: 3.922
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0
       excessFructose_g: 7.351
       lactose_g: 0
-      sorbitol_g: 0.54
+      sorbitol_g: 0.784
       mannitol_g: 0
-      total_g: 7.892
+      total_g: 8.137
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

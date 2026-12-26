@@ -140,12 +140,12 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 721
-    energyKj: 3016
+    energyKcal: 729
+    energyKj: 3050
     protein_g: 25.2
     fat_g: 56.5
     satFat_g: 16
-    carbs_g: 35.2
+    carbs_g: 36.1
     fiber_g: 12.4
     sugar_g: 15.3
     sodium_mg: 1421
@@ -171,13 +171,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.6
-    nr: 49.5
-    lim: 19.8
+    nrf: 29.3
+    nr: 48.9
+    lim: 19.6
     penalties:
-      satFat: 11.1
+      satFat: 11
       freeSugar: 0.2
-      sodium: 8.6
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "feta"
@@ -205,12 +205,12 @@ nutrition:
     folate: 36
     pantothenicAcid: 33
     magnesium: 33
+    selenium: 32
     iron: 30
-    selenium: 25
     vitA: 22
     potassium: 21
   processing:
-    minimallyProcessedPct: 71.9
+    minimallyProcessedPct: 72.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

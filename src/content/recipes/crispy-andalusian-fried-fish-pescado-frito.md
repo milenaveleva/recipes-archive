@@ -55,7 +55,7 @@ ingredients:
     milliliters: 300
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.2
+    eatenFraction: 0.178
     cooking: fried
   - raw: 4 tbsp plain Greek yogurt
     group: Garlic dip
@@ -107,11 +107,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1358
-    protein_g: 29.8
-    fat_g: 19
-    satFat_g: 2.4
+    energyKcal: 306
+    energyKj: 1282
+    protein_g: 28.5
+    fat_g: 17.5
+    satFat_g: 2.3
     carbs_g: 9.5
     fiber_g: 1.4
     sugar_g: 1
@@ -131,24 +131,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
-    nr: 50.1
-    lim: 5.3
+    nrf: 42.7
+    nr: 48.1
+    lim: 5.4
     penalties:
       satFat: 3.7
       freeSugar: 0.2
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 38
+        pct: 36
       - name: "cod fillet"
         pct: 35
       - name: "whole-wheat flour"
@@ -156,9 +156,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 50
+    vitE: 37
     vitK: 37
-    niacin: 35
+    niacin: 33
     manganese: 20
     magnesium: 14
     potassium: 14
@@ -178,26 +178,26 @@ nutrition:
       oligos: 1.84
       fructose: 0.112
       polyols: 0
-      lactose: 0.391
+      lactose: 0.6
     perServing:
       fructan_g: 0.375
       gos_g: 0.041
       excessFructose_g: 0.017
-      lactose_g: 0.391
+      lactose_g: 0.6
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.823
+      total_g: 1.032
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

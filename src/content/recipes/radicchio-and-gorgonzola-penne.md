@@ -105,26 +105,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 640
-    energyKj: 2678
+    energyKcal: 634
+    energyKj: 2654
     protein_g: 25.4
     fat_g: 33.8
     satFat_g: 10.1
-    carbs_g: 64
+    carbs_g: 61.4
     fiber_g: 8.7
-    sugar_g: 3.3
+    sugar_g: 3.1
     sodium_mg: 404
-    availableCarb_g: 55.3
+    availableCarb_g: 52.7
   glycemic:
     gi: 49
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -136,17 +136,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.6
-    nr: 33.3
+    nrf: 22.4
+    nr: 33.2
     lim: 10.7
     penalties:
-      satFat: 7.9
+      satFat: 8
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 44
+        pct: 43
       - name: "gorgonzola"
         pct: 19
       - name: "walnuts"
@@ -162,7 +162,7 @@ nutrition:
     phosphorus: 39
     zinc: 39
     magnesium: 31
-    vitE: 30
+    vitE: 28
     riboflavin: 25
     thiamin: 24
     pantothenicAcid: 24
@@ -173,8 +173,8 @@ nutrition:
     vitA: 16
     vitB12: 11
   processing:
-    minimallyProcessedPct: 69.3
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 69
+    ultraProcessedPct: 6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

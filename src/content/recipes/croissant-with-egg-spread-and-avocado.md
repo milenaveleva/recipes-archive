@@ -67,23 +67,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 492
-    energyKj: 2057
+    energyKcal: 490
+    energyKj: 2051
     protein_g: 15.5
     fat_g: 32.5
     satFat_g: 11.8
-    carbs_g: 35.7
-    fiber_g: 4.9
+    carbs_g: 37.1
+    fiber_g: 6.3
     sugar_g: 5.7
     sodium_mg: 425
-    availableCarb_g: 30.7
+    availableCarb_g: 30.8
   glycemic:
-    gi: 54
+    gi: 53
     gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 7
@@ -97,21 +97,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.6
-    nr: 31.1
+    nrf: 14.6
+    nr: 32.2
     lim: 17.5
     penalties:
       satFat: 12
-      freeSugar: 1.7
+      freeSugar: 1.8
       sodium: 3.8
     coverage: 0.99
     energySources:
       - name: "whole-wheat croissant"
         pct: 50
       - name: "avocado"
-        pct: 26
+        pct: 27
       - name: "egg"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -134,8 +134,8 @@ nutrition:
     vitC: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 49.7
-    ultraProcessedPct: 50.3
+    minimallyProcessedPct: 49.9
+    ultraProcessedPct: 50.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -151,21 +151,20 @@ nutrition:
       oligos: 1.158
       fructose: 4.2
       polyols: 0.069
-      lactose: 0.232
+      lactose: 0.302
     perServing:
       fructan_g: 0.2
       gos_g: 0.146
       excessFructose_g: 0.63
-      lactose_g: 0.232
+      lactose_g: 0.302
       sorbitol_g: 0.014
       mannitol_g: 0
-      total_g: 1.223
+      total_g: 1.293
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

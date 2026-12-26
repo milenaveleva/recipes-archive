@@ -186,8 +186,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 360
-    energyKj: 1506
+    energyKcal: 364
+    energyKj: 1525
     protein_g: 3.5
     fat_g: 16.9
     satFat_g: 2.4
@@ -217,20 +217,20 @@ nutrition:
     score: 1
     band: poor
     nrf: -4.1
-    nr: 15.4
-    lim: 19.5
+    nr: 15.2
+    lim: 19.3
     penalties:
       satFat: 3.3
-      freeSugar: 15.4
-      sodium: 0.9
+      freeSugar: 15.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 27
       - name: "brown rice flour"
         pct: 22
       - name: "sugar"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -251,21 +251,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.257
+    load: 4.374
     estimatedShare: 0
     ratios:
       oligos: 0.217
       fructose: 3.998
-      polyols: 0.259
+      polyols: 0.376
       lactose: 0
     perServing:
       fructan_g: 0.04
       gos_g: 0.025
       excessFructose_g: 0.6
       lactose_g: 0
-      sorbitol_g: 0.052
+      sorbitol_g: 0.075
       mannitol_g: 0
-      total_g: 0.716
+      total_g: 0.74
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

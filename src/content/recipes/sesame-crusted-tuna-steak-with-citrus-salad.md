@@ -135,14 +135,14 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2474
-    protein_g: 44.6
+    energyKcal: 584
+    energyKj: 2443
+    protein_g: 42.8
     fat_g: 33.5
-    satFat_g: 5
+    satFat_g: 4.9
     carbs_g: 31.8
     fiber_g: 7.9
-    sugar_g: 21
+    sugar_g: 21.1
     sodium_mg: 331
     availableCarb_g: 23.9
   glycemic:
@@ -166,26 +166,26 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.8
-    nr: 63.4
-    lim: 7.6
+    nrf: 55.9
+    nr: 63.6
+    lim: 7.7
     penalties:
       satFat: 4.2
       freeSugar: 1
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "tuna steaks"
-        pct: 28
+        pct: 25
       - name: "sesame seeds"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 262
-    niacin: 223
+    niacin: 222
     vitB12: 117
     vitC: 104
     vitB6: 89
@@ -238,11 +238,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

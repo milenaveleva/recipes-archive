@@ -158,26 +158,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2072
+    energyKcal: 492
+    energyKj: 2058
     protein_g: 15.4
     fat_g: 19.5
     satFat_g: 3.4
-    carbs_g: 69.4
-    fiber_g: 9.6
+    carbs_g: 68.7
+    fiber_g: 9.7
     sugar_g: 14.7
     sodium_mg: 249
-    availableCarb_g: 59.4
+    availableCarb_g: 58.6
   glycemic:
     gi: 52
-    gl: 31
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -189,9 +189,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38
-    nr: 45.4
-    lim: 7.4
+    nrf: 38.3
+    nr: 45.8
+    lim: 7.5
     penalties:
       satFat: 3.5
       freeSugar: 1.8
@@ -199,7 +199,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 58
+        pct: 57
       - name: "extra virgin olive oil"
         pct: 12
       - name: "walnuts"
@@ -221,14 +221,14 @@ nutrition:
     vitE: 27
     thiamin: 27
     iron: 22
+    pantothenicAcid: 19
     selenium: 17
-    pantothenicAcid: 16
     potassium: 16
     choline: 12
     calcium: 12
     vitA: 11
   processing:
-    minimallyProcessedPct: 94.1
+    minimallyProcessedPct: 94
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -237,21 +237,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.43
+    load: 16.803
     estimatedShare: 0.011
     ratios:
       oligos: 1.954
       fructose: 15.327
-      polyols: 1.103
+      polyols: 1.476
       lactose: 0.003
     perServing:
       fructan_g: 0.273
       gos_g: 0.241
       excessFructose_g: 2.299
       lactose_g: 0.003
-      sorbitol_g: 0.221
+      sorbitol_g: 0.295
       mannitol_g: 0.075
-      total_g: 3.112
+      total_g: 3.187
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

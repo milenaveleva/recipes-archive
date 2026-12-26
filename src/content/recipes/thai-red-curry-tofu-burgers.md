@@ -99,8 +99,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1268
+    energyKcal: 312
+    energyKj: 1307
     protein_g: 27.9
     fat_g: 13.1
     satFat_g: 1.8
@@ -111,7 +111,7 @@ nutrition:
     availableCarb_g: 17.6
   glycemic:
     gi: 49
-    gl: 7
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -123,25 +123,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 69.6
-    nr: 82.2
-    lim: 12.6
+    nrf: 67.5
+    nr: 79.8
+    lim: 12.3
     penalties:
-      satFat: 3
-      freeSugar: 2
-      sodium: 7.7
+      satFat: 2.9
+      freeSugar: 1.9
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "super-firm tofu"
-        pct: 63
+        pct: 66
       - name: "chickpea flour"
-        pct: 18
+        pct: 16
       - name: "shallots"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,8 +163,8 @@ nutrition:
     potassium: 16
     riboflavin: 15
   processing:
-    minimallyProcessedPct: 28.6
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 26.8
+    ultraProcessedPct: 1.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,27 +174,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.189
-    estimatedShare: 0.13
+    load: 15.456
+    estimatedShare: 0.139
     ratios:
-      oligos: 16.189
+      oligos: 15.456
       fructose: 1.053
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.993
+      fructan_g: 2.773
       gos_g: 0.491
       excessFructose_g: 0.158
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.642
+      total_g: 3.422
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

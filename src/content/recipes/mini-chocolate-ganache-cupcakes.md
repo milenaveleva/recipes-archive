@@ -189,8 +189,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 664
+    energyKcal: 157
+    energyKj: 655
     protein_g: 2.2
     fat_g: 10.3
     satFat_g: 3.6
@@ -219,19 +219,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.2
-    nr: 26.9
-    lim: 22.6
+    nrf: 4.3
+    nr: 27.2
+    lim: 22.9
     penalties:
-      satFat: 11.3
-      freeSugar: 10.6
-      sodium: 0.7
+      satFat: 11.4
+      freeSugar: 10.8
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "dark chocolate (55 to 65 % cacao)"
-        pct: 44
+        pct: 43
       - name: "canola oil"
-        pct: 13
+        pct: 14
       - name: "plant-based whipping cream"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -240,8 +240,8 @@ nutrition:
     copper: 29
     manganese: 18
   processing:
-    minimallyProcessedPct: 45.8
-    ultraProcessedPct: 53.5
+    minimallyProcessedPct: 46.5
+    ultraProcessedPct: 52.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

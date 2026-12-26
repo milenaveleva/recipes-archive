@@ -56,8 +56,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 585
+    energyKcal: 141
+    energyKj: 589
     protein_g: 3.8
     fat_g: 10.7
     satFat_g: 6.1
@@ -86,17 +86,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 124.5
-    nr: 149.3
-    lim: 24.8
+    nrf: 124.3
+    nr: 149
+    lim: 24.6
     penalties:
-      satFat: 21.9
+      satFat: 21.8
       freeSugar: 0
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "herbed cream cheese"
-        pct: 75
+        pct: 74
       - name: "baby sweet peppers"
         pct: 19
       - name: "pumpkin seeds"
@@ -113,8 +113,8 @@ nutrition:
     niacin: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 25.4
-    ultraProcessedPct: 74.6
+    minimallyProcessedPct: 25.9
+    ultraProcessedPct: 74.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

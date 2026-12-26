@@ -77,7 +77,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp parsley, fresh, chopped
@@ -115,26 +115,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1019
-    protein_g: 1.2
-    fat_g: 24
-    satFat_g: 3.5
-    carbs_g: 6.3
+    energyKcal: 211
+    energyKj: 882
+    protein_g: 1.3
+    fat_g: 20.3
+    satFat_g: 2.9
+    carbs_g: 6.6
     fiber_g: 1.6
-    sugar_g: 3.3
-    sodium_mg: 6
-    availableCarb_g: 4.7
+    sugar_g: 3.5
+    sodium_mg: 7
+    availableCarb_g: 5
   glycemic:
     gi: 34
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 65
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -144,31 +144,29 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.015
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 26
-    nr: 33.3
-    lim: 7.3
+    nrf: 33.8
+    nr: 40.8
+    lim: 7
     penalties:
-      satFat: 7.1
+      satFat: 6.8
       freeSugar: 0.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 74
-      - name: "red chilli"
-        pct: 14
+        pct: 85
       - name: "tomatoes"
-        pct: 6
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 36
+    vitE: 34
     vitK: 31
-    vitC: 19
+    vitC: 25
   processing:
-    minimallyProcessedPct: 86.2
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -181,17 +179,17 @@ nutrition:
     estimatedShare: 0
     ratios:
       oligos: 5.214
-      fructose: 0.765
-      polyols: 0.083
+      fructose: 0.846
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 0.997
       gos_g: 0.046
-      excessFructose_g: 0.115
+      excessFructose_g: 0.127
       lactose_g: 0
-      sorbitol_g: 0.017
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 1.174
+      total_g: 1.172
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -199,11 +197,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

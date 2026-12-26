@@ -89,26 +89,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 518
-    energyKj: 2166
+    energyKcal: 511
+    energyKj: 2139
     protein_g: 15.7
     fat_g: 25.2
     satFat_g: 4.9
-    carbs_g: 62
+    carbs_g: 59.4
     fiber_g: 8
-    sugar_g: 2.5
+    sugar_g: 2.3
     sodium_mg: 175
-    availableCarb_g: 54
+    availableCarb_g: 51.4
   glycemic:
     gi: 50
-    gl: 26
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -120,11 +120,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.6
-    nr: 30.8
-    lim: 6.2
+    nrf: 24.9
+    nr: 31.2
+    lim: 6.3
     penalties:
-      satFat: 4.7
+      satFat: 4.8
       freeSugar: 0
       sodium: 1.5
     coverage: 1
@@ -170,20 +170,19 @@ nutrition:
       oligos: 9.516
       fructose: 0.454
       polyols: 0
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 1.897
       gos_g: 0.062
       excessFructose_g: 0.068
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.042
+      total_g: 2.117
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -191,6 +190,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

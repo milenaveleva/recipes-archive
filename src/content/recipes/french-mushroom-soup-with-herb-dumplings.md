@@ -148,9 +148,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1151
-    protein_g: 8.5
+    energyKcal: 276
+    energyKj: 1154
+    protein_g: 8.3
     fat_g: 16.6
     satFat_g: 2.6
     carbs_g: 25.2
@@ -179,21 +179,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25
-    nr: 42.7
+    nrf: 24.3
+    nr: 42
     lim: 17.7
     penalties:
-      satFat: 4.8
+      satFat: 4.7
       freeSugar: 0.5
-      sodium: 12.5
+      sodium: 12.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 47
       - name: "whole-wheat flour"
-        pct: 27
+        pct: 25
       - name: "chestnut mushrooms"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -204,7 +204,7 @@ nutrition:
     manganese: 46
     niacin: 39
     pantothenicAcid: 37
-    vitE: 24
+    vitE: 23
     thiamin: 20
     phosphorus: 19
     zinc: 19
@@ -216,8 +216,8 @@ nutrition:
     magnesium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 95.3
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 4.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -232,7 +232,7 @@ nutrition:
     ratios:
       oligos: 12.114
       fructose: 0.358
-      polyols: 8.397
+      polyols: 8.966
       lactose: 0
     perServing:
       fructan_g: 2.39
@@ -240,8 +240,8 @@ nutrition:
       excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0.092
-      mannitol_g: 1.679
-      total_g: 4.343
+      mannitol_g: 1.793
+      total_g: 4.456
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -253,6 +253,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

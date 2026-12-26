@@ -123,18 +123,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1879
-    protein_g: 10.2
+    energyKcal: 450
+    energyKj: 1883
+    protein_g: 10.1
     fat_g: 35
     satFat_g: 4.7
-    carbs_g: 28.5
-    fiber_g: 10.1
-    sugar_g: 8.8
+    carbs_g: 29.2
+    fiber_g: 11.3
+    sugar_g: 8.7
     sodium_mg: 245
-    availableCarb_g: 18.4
+    availableCarb_g: 17.9
   glycemic:
-    gi: 32
+    gi: 31
     gl: 5
     giBand: low
     glBand: low
@@ -154,8 +154,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
-    nr: 52.1
+    nrf: 45.2
+    nr: 52.8
     lim: 7.7
     penalties:
       satFat: 5.2
@@ -190,7 +190,7 @@ nutrition:
     iron: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 91.6
+    minimallyProcessedPct: 91.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -199,21 +199,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.713
-    estimatedShare: 0.766
+    load: 28.608
+    estimatedShare: 0.765
     ratios:
-      oligos: 28.713
+      oligos: 28.608
       fructose: 2.03
       polyols: 0.015
       lactose: 0
     perServing:
-      fructan_g: 4.233
+      fructan_g: 4.212
       gos_g: 1.84
       excessFructose_g: 0.305
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 6.381
+      total_g: 6.36
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -225,6 +225,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

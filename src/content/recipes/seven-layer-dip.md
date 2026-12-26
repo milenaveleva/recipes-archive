@@ -370,26 +370,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2177
-    protein_g: 19.6
+    energyKcal: 508
+    energyKj: 2127
+    protein_g: 19.3
     fat_g: 22.9
     satFat_g: 4.2
-    carbs_g: 66.3
-    fiber_g: 17
-    sugar_g: 10.2
+    carbs_g: 65.7
+    fiber_g: 18.4
+    sugar_g: 10
     sodium_mg: 111
-    availableCarb_g: 49
+    availableCarb_g: 47
   glycemic:
     gi: 30
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -401,21 +401,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.8
-    nr: 74
-    lim: 5.2
+    nrf: 71.3
+    nr: 76.6
+    lim: 5.3
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 0.2
-      sodium: 0.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 34
+        pct: 31
       - name: "avocados"
-        pct: 26
+        pct: 27
       - name: "raw cashews"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

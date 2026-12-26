@@ -38,18 +38,18 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37.5
+    grams: 33.8
     milliliters: 36.967
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1055
-    energyKj: 4415
+    energyKcal: 1075
+    energyKj: 4498
     protein_g: 2.7
-    fat_g: 39.8
-    satFat_g: 5.6
+    fat_g: 36.2
+    satFat_g: 5.1
     carbs_g: 184.9
     fiber_g: 0.4
     sugar_g: 173.5
@@ -75,30 +75,30 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -26.2
-    nr: 8
-    lim: 34.2
+    nrf: -26
+    nr: 7.3
+    lim: 33.3
     penalties:
-      satFat: 2.7
-      freeSugar: 31.1
+      satFat: 2.4
+      freeSugar: 30.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 58
+        pct: 61
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 28
       - name: "oat milk"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 62
+    vitE: 56
     manganese: 22
-    vitK: 19
+    vitK: 17
     copper: 17
   processing:
-    minimallyProcessedPct: 89.2
+    minimallyProcessedPct: 89.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -134,6 +134,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

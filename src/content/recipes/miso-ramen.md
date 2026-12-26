@@ -201,19 +201,19 @@ ingredients:
     cooking: blanched
 nutrition:
   perServing:
-    energyKcal: 646
-    energyKj: 2703
-    protein_g: 29.9
+    energyKcal: 638
+    energyKj: 2671
+    protein_g: 29.5
     fat_g: 19.1
     satFat_g: 3.8
-    carbs_g: 96.9
-    fiber_g: 15.2
-    sugar_g: 14.1
+    carbs_g: 93.4
+    fiber_g: 15.1
+    sugar_g: 14.5
     sodium_mg: 2684
-    availableCarb_g: 81.7
+    availableCarb_g: 77.5
   glycemic:
     gi: 48
-    gl: 38
+    gl: 36
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -232,13 +232,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.8
-    nr: 48.3
-    lim: 21.5
+    nrf: 27
+    nr: 48.7
+    lim: 21.7
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0.5
-      sodium: 18.1
+      sodium: 18.3
     coverage: 1
     energySources:
       - name: "whole-wheat ramen noodles"
@@ -246,7 +246,7 @@ nutrition:
       - name: "eggs"
         pct: 11
       - name: "toasted sesame oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -254,26 +254,25 @@ nutrition:
     manganese: 155
     copper: 117
     niacin: 86
-    riboflavin: 68
+    riboflavin: 74
     pantothenicAcid: 55
+    vitB6: 54
     vitK: 50
+    thiamin: 50
     zinc: 50
     phosphorus: 47
-    thiamin: 44
     magnesium: 44
     vitB12: 42
     folate: 40
     vitA: 39
     iron: 39
-    vitB6: 38
     vitC: 30
     choline: 30
     potassium: 21
     calcium: 16
-    vitE: 10
   processing:
-    minimallyProcessedPct: 84
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 83.4
+    ultraProcessedPct: 4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -288,17 +287,17 @@ nutrition:
     estimatedShare: 0.234
     ratios:
       oligos: 19.087
-      fructose: 12.451
-      polyols: 4.41
+      fructose: 12.446
+      polyols: 3.726
       lactose: 0
     perServing:
       fructan_g: 3.705
       gos_g: 0.201
-      excessFructose_g: 1.868
+      excessFructose_g: 1.867
       lactose_g: 0
-      sorbitol_g: 0.184
-      mannitol_g: 0.882
-      total_g: 6.84
+      sorbitol_g: 0.183
+      mannitol_g: 0.745
+      total_g: 6.702
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -311,7 +310,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

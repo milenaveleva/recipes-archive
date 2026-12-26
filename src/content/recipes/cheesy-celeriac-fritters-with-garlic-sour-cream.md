@@ -139,9 +139,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1996
-    protein_g: 22.3
+    energyKcal: 463
+    energyKj: 1936
+    protein_g: 21.7
     fat_g: 29
     satFat_g: 9.1
     carbs_g: 32.9
@@ -168,32 +168,32 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.3
-    nr: 51
-    lim: 20.7
+    nrf: 28.9
+    nr: 50.3
+    lim: 21.3
     penalties:
-      satFat: 9.5
+      satFat: 9.8
       freeSugar: 0.3
-      sodium: 10.9
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "Trappista cheese"
         pct: 28
       - name: "sunflower oil"
-        pct: 26
+        pct: 27
       - name: "celeriac"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 152
     manganese: 55
-    vitE: 49
     phosphorus: 41
     selenium: 41
-    niacin: 38
+    vitE: 39
+    niacin: 37
     calcium: 34
     copper: 34
     riboflavin: 30
@@ -210,8 +210,8 @@ nutrition:
     potassium: 15
     folate: 14
   processing:
-    minimallyProcessedPct: 55.7
-    ultraProcessedPct: 44.3
+    minimallyProcessedPct: 56.1
+    ultraProcessedPct: 43.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -224,20 +224,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 13.75
-    estimatedShare: 0
+    estimatedShare: 0.052
     ratios:
       oligos: 8.739
-      fructose: 0.874
+      fructose: 1.707
       polyols: 13.75
       lactose: 0.112
     perServing:
       fructan_g: 1.571
       gos_g: 0.304
-      excessFructose_g: 0.131
+      excessFructose_g: 0.256
       lactose_g: 0.112
-      sorbitol_g: 0.275
+      sorbitol_g: 0.151
       mannitol_g: 2.75
-      total_g: 5.143
+      total_g: 5.144
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -248,6 +248,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

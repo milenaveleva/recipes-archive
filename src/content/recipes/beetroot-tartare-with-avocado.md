@@ -132,23 +132,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1385
+    energyKcal: 326
+    energyKj: 1364
     protein_g: 7
     fat_g: 22.3
     satFat_g: 3.4
-    carbs_g: 27.3
-    fiber_g: 6.6
+    carbs_g: 27.8
+    fiber_g: 7
     sugar_g: 8.8
     sodium_mg: 582
-    availableCarb_g: 20.7
+    availableCarb_g: 20.8
   glycemic:
     gi: 69
     gl: 14
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 4
@@ -163,20 +163,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.6
-    nr: 38.2
-    lim: 13.6
+    nrf: 25.5
+    nr: 39.3
+    lim: 13.8
     penalties:
-      satFat: 5.1
+      satFat: 5.2
       freeSugar: 0.8
-      sodium: 7.6
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 46
       - name: "slices whole-wheat bread"
-        pct: 27
-      - name: "beetroot"
+        pct: 26
+      - name: "avocado"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -198,8 +198,8 @@ nutrition:
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 71.2
-    ultraProcessedPct: 26.8
+    minimallyProcessedPct: 71.9
+    ultraProcessedPct: 26
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

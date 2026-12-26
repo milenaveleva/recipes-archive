@@ -107,7 +107,7 @@ ingredients:
     milliliters: 59.1472
     fdcId: 170556
     matchConfidence: high
-    cooking: raw
+    cooking: baked
   - raw: 4 tbsp extra virgin olive oil
     quantity: 4
     unit: tbsp
@@ -149,9 +149,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2266
-    protein_g: 9.2
+    energyKcal: 550
+    energyKj: 2300
+    protein_g: 9.1
     fat_g: 36.5
     satFat_g: 9.2
     carbs_g: 51
@@ -180,13 +180,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61
-    nr: 75.5
-    lim: 14.6
+    nrf: 60.1
+    nr: 74.4
+    lim: 14.3
     penalties:
-      satFat: 8.5
+      satFat: 8.4
       freeSugar: 0.7
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -194,12 +194,12 @@ nutrition:
       - name: "toasted sesame oil"
         pct: 22
       - name: "butternut squash"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 158
-    thiamin: 72
+    thiamin: 71
     manganese: 64
     vitC: 52
     vitE: 47
@@ -210,15 +210,15 @@ nutrition:
     pantothenicAcid: 28
     folate: 28
     potassium: 28
-    phosphorus: 24
     iron: 22
+    phosphorus: 22
     vitK: 17
     riboflavin: 17
     zinc: 16
     calcium: 11
   processing:
-    minimallyProcessedPct: 87.9
-    ultraProcessedPct: 10.7
+    minimallyProcessedPct: 87.7
+    ultraProcessedPct: 10.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -229,21 +229,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.76
-    estimatedShare: 0.049
+    load: 34.098
+    estimatedShare: 0.007
     ratios:
-      oligos: 11.747
+      oligos: 11.746
       fructose: 32.498
-      polyols: 14.844
+      polyols: 16.351
       lactose: 0
     perServing:
       fructan_g: 2.182
-      gos_g: 0.238
+      gos_g: 0.237
       excessFructose_g: 4.875
       lactose_g: 0
-      sorbitol_g: 0.252
-      mannitol_g: 2.969
-      total_g: 10.516
+      sorbitol_g: 0.32
+      mannitol_g: 3.27
+      total_g: 10.885
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -251,7 +251,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

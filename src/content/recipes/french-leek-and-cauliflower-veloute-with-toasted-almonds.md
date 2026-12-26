@@ -110,16 +110,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1295
+    energyKcal: 313
+    energyKj: 1309
     protein_g: 8.1
     fat_g: 21.3
     satFat_g: 2.6
     carbs_g: 25.9
     fiber_g: 6
     sugar_g: 8.6
-    sodium_mg: 590
-    availableCarb_g: 18.1
+    sodium_mg: 591
+    availableCarb_g: 18.2
   glycemic:
     gi: 21
     gl: 3
@@ -141,13 +141,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.9
-    nr: 74.7
-    lim: 12.7
+    nrf: 62.2
+    nr: 74.8
+    lim: 12.6
     penalties:
       satFat: 4.2
       freeSugar: 0.3
-      sodium: 8.3
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -159,27 +159,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 66
-    vitK: 62
-    vitE: 52
-    manganese: 42
-    copper: 38
+    vitC: 70
+    vitK: 63
+    vitE: 49
+    manganese: 45
+    copper: 39
+    folate: 30
     vitB6: 29
-    folate: 26
+    pantothenicAcid: 22
+    magnesium: 20
     riboflavin: 19
-    magnesium: 19
+    iron: 19
     niacin: 18
-    pantothenicAcid: 18
-    iron: 18
-    thiamin: 14
-    potassium: 14
+    thiamin: 15
+    potassium: 15
     vitA: 13
     choline: 13
-    phosphorus: 12
+    phosphorus: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 78.6
-    ultraProcessedPct: 21.4
+    minimallyProcessedPct: 78.4
+    ultraProcessedPct: 21.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,21 +190,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.597
+    load: 33.606
     estimatedShare: 0.054
     ratios:
-      oligos: 33.597
+      oligos: 33.606
       fructose: 3.438
       polyols: 17.606
       lactose: 0
     perServing:
-      fructan_g: 6.394
+      fructan_g: 6.396
       gos_g: 0.42
       excessFructose_g: 0.516
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 3.521
-      total_g: 10.851
+      total_g: 10.853
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -52,23 +52,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 95
-    energyKj: 399
-    protein_g: 1.1
+    energyKcal: 93
+    energyKj: 388
+    protein_g: 1
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 22.9
-    fiber_g: 2.1
-    sugar_g: 18.2
+    carbs_g: 21.8
+    fiber_g: 1.7
+    sugar_g: 17.9
     sodium_mg: 5
-    availableCarb_g: 20.8
+    availableCarb_g: 20.1
   glycemic:
     gi: 61
-    gl: 13
+    gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -1
@@ -76,26 +76,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 3
     band: low
-    nrf: 4.9
-    nr: 40.5
-    lim: 35.6
+    nrf: 3.3
+    nr: 40
+    lim: 36.7
     penalties:
       satFat: 0.4
-      freeSugar: 35
-      sodium: 0.2
+      freeSugar: 36.1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "cane sugar"
-        pct: 68
+        pct: 72
       - name: "rhubarb"
-        pct: 25
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -108,32 +108,32 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.059
-    estimatedShare: 1
+    load: 0.75
+    estimatedShare: 0
     ratios:
       oligos: 0.059
-      fructose: 0.033
+      fructose: 0.75
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.011
       gos_g: 0
-      excessFructose_g: 0.005
+      excessFructose_g: 0.112
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.017
+      total_g: 0.124
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

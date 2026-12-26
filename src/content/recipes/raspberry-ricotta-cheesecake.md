@@ -91,9 +91,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 256
-    energyKj: 1070
-    protein_g: 7.4
+    energyKcal: 250
+    energyKj: 1047
+    protein_g: 7.3
     fat_g: 13
     satFat_g: 3.3
     carbs_g: 28.7
@@ -121,19 +121,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.3
-    nr: 39.5
-    lim: 13.2
+    nrf: 26.8
+    nr: 40.2
+    lim: 13.5
     penalties:
-      satFat: 6.5
-      freeSugar: 5.8
+      satFat: 6.6
+      freeSugar: 6
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "whole-wheat flour"
-        pct: 25
+        pct: 24
       - name: "ricotta"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -151,8 +151,8 @@ nutrition:
     pantothenicAcid: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 84.1
-    ultraProcessedPct: 14.7
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 14.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,7 +184,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

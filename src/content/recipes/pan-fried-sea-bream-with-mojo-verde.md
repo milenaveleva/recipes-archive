@@ -112,23 +112,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 721
-    energyKj: 3018
-    protein_g: 48.4
+    energyKcal: 695
+    energyKj: 2907
+    protein_g: 46.1
     fat_g: 40.8
     satFat_g: 6.4
-    carbs_g: 41.5
-    fiber_g: 4.7
-    sugar_g: 3.6
+    carbs_g: 38.1
+    fiber_g: 4.5
+    sugar_g: 3.4
     sodium_mg: 135
-    availableCarb_g: 36.8
+    availableCarb_g: 33.6
   glycemic:
-    gi: 69
-    gl: 24
+    gi: 68
+    gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -1
@@ -143,27 +143,27 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.1
-    nr: 61.3
-    lim: 5.2
+    nrf: 57.5
+    nr: 62.9
+    lim: 5.4
     penalties:
-      satFat: 4.4
+      satFat: 4.6
       freeSugar: 0
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "gilthead sea bream fillets"
-        pct: 39
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 35
       - name: "new potatoes"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 257
     vitB12: 198
-    niacin: 167
+    niacin: 165
     vitC: 141
     vitB6: 124
     vitE: 57
@@ -210,7 +210,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

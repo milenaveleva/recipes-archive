@@ -134,15 +134,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1122
+    energyKcal: 265
+    energyKj: 1109
     protein_g: 9.2
     fat_g: 12.1
     satFat_g: 1.7
     carbs_g: 32.4
     fiber_g: 5.3
     sugar_g: 3.3
-    sodium_mg: 21
+    sodium_mg: 22
     availableCarb_g: 27.1
   glycemic:
     gi: 32
@@ -153,7 +153,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -165,35 +165,36 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
-    nr: 45.5
-    lim: 3.8
+    nrf: 41.3
+    nr: 45.2
+    lim: 3.9
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 0.3
-      sodium: 0.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
       - name: "russet potato"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 39
+    copper: 41
     manganese: 31
-    vitE: 21
     vitA: 19
-    niacin: 16
-    vitB6: 16
-    iron: 15
-    thiamin: 12
-    vitK: 11
-    zinc: 11
-    folate: 10
+    vitE: 17
+    niacin: 17
+    vitB6: 17
+    iron: 16
+    thiamin: 13
+    vitK: 12
+    zinc: 12
+    folate: 11
+    vitC: 10
     phosphorus: 10
     potassium: 10
   processing:
@@ -206,21 +207,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.652
+    load: 6.654
     estimatedShare: 0.381
     ratios:
-      oligos: 6.652
+      oligos: 6.654
       fructose: 0.209
-      polyols: 0.2
+      polyols: 1.037
       lactose: 0
     perServing:
       fructan_g: 1.109
       gos_g: 0.414
       excessFructose_g: 0.031
       lactose_g: 0
-      sorbitol_g: 0.002
-      mannitol_g: 0.04
-      total_g: 1.597
+      sorbitol_g: 0.024
+      mannitol_g: 0.207
+      total_g: 1.786
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

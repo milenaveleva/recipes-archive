@@ -74,14 +74,14 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1094
+    energyKcal: 258
+    energyKj: 1078
     protein_g: 6
     fat_g: 17.2
     satFat_g: 8.1
     carbs_g: 21.8
     fiber_g: 4.4
-    sugar_g: 13
+    sugar_g: 12.9
     sodium_mg: 38
     availableCarb_g: 17.3
   glycemic:
@@ -104,20 +104,20 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.3
-    nr: 36.3
-    lim: 26
+    nrf: 10.5
+    nr: 36.9
+    lim: 26.4
     penalties:
-      satFat: 15.5
-      freeSugar: 9.8
+      satFat: 15.8
+      freeSugar: 10
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 57
-      - name: "extra virgin olive oil"
+        pct: 56
+      - name: "honey"
         pct: 11
-      - name: "Dutch-process cocoa powder"
+      - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -132,8 +132,8 @@ nutrition:
     riboflavin: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 42.8
-    ultraProcessedPct: 57.2
+    minimallyProcessedPct: 44
+    ultraProcessedPct: 56
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

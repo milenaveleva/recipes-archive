@@ -109,8 +109,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 679
-    energyKj: 2842
+    energyKcal: 676
+    energyKj: 2830
     protein_g: 27.2
     fat_g: 38.9
     satFat_g: 15.1
@@ -141,12 +141,12 @@ nutrition:
     score: 4
     band: low
     nrf: 11.6
-    nr: 32.1
+    nr: 32.3
     lim: 20.6
     penalties:
-      satFat: 11.1
+      satFat: 11.2
       freeSugar: 0
-      sodium: 9.4
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
@@ -179,7 +179,7 @@ nutrition:
     folate: 18
   processing:
     minimallyProcessedPct: 66.9
-    ultraProcessedPct: 3.3
+    ultraProcessedPct: 3.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

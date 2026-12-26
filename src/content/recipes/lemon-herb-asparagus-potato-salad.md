@@ -73,7 +73,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 22 ml lemon juice, freshly squeezed
@@ -142,19 +142,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 242
-    energyKj: 1011
-    protein_g: 9.9
+    energyKcal: 224
+    energyKj: 936
+    protein_g: 9.4
     fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 52.5
-    fiber_g: 10
-    sugar_g: 8.1
+    carbs_g: 49.9
+    fiber_g: 9.4
+    sugar_g: 7.7
     sodium_mg: 57
-    availableCarb_g: 42.1
+    availableCarb_g: 40.1
   glycemic:
     gi: 56
-    gl: 24
+    gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -172,21 +172,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 93.7
-    nr: 96.3
-    lim: 2.6
+    nrf: 99.9
+    nr: 102.7
+    lim: 2.8
     penalties:
       satFat: 0.3
-      freeSugar: 1.3
-      sodium: 1
+      freeSugar: 1.4
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "baby potatoes"
-        pct: 72
+        pct: 71
       - name: "green peas"
-        pct: 12
+        pct: 11
       - name: "asparagus"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -194,7 +194,7 @@ nutrition:
     copper: 56
     vitB6: 49
     vitK: 41
-    niacin: 35
+    niacin: 34
     manganese: 34
     thiamin: 30
     folate: 29
@@ -208,7 +208,7 @@ nutrition:
     vitA: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 99.1
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -217,21 +217,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.214
-    estimatedShare: 0.738
+    load: 11.16
+    estimatedShare: 0.737
     ratios:
-      oligos: 11.214
-      fructose: 3.454
-      polyols: 3.904
+      oligos: 11.16
+      fructose: 3.45
+      polyols: 3.916
       lactose: 0
     perServing:
-      fructan_g: 2.201
+      fructan_g: 2.19
       gos_g: 0.044
       excessFructose_g: 0.518
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.781
-      total_g: 3.543
+      mannitol_g: 0.783
+      total_g: 3.535
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -239,7 +239,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

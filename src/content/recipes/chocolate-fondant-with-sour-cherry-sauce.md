@@ -123,16 +123,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 716
-    energyKj: 2997
+    energyKcal: 709
+    energyKj: 2968
     protein_g: 10.6
     fat_g: 42.8
     satFat_g: 16
-    carbs_g: 74.9
-    fiber_g: 7.2
-    sugar_g: 53.5
+    carbs_g: 73.5
+    fiber_g: 7
+    sugar_g: 52.5
     sodium_mg: 71
-    availableCarb_g: 67.7
+    availableCarb_g: 66.4
   glycemic:
     gi: 53
     gl: 35
@@ -153,21 +153,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 0.7
-    nr: 25.8
-    lim: 25
+    nrf: 0.6
+    nr: 25.9
+    lim: 25.3
     penalties:
-      satFat: 11.2
-      freeSugar: 13.4
+      satFat: 11.3
+      freeSugar: 13.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 22
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -188,8 +188,8 @@ nutrition:
     potassium: 12
     vitA: 11
   processing:
-    minimallyProcessedPct: 58.3
-    ultraProcessedPct: 41.7
+    minimallyProcessedPct: 59.4
+    ultraProcessedPct: 40.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,21 +199,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.224
-    estimatedShare: 0
+    load: 18.864
+    estimatedShare: 0.242
     ratios:
       oligos: 0.954
       fructose: 15.224
-      polyols: 3
+      polyols: 3.64
       lactose: 0
     perServing:
       fructan_g: 0.198
       gos_g: 0.021
       excessFructose_g: 2.284
       lactose_g: 0
-      sorbitol_g: 0.6
+      sorbitol_g: 0.728
       mannitol_g: 0
-      total_g: 3.103
+      total_g: 3.231
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

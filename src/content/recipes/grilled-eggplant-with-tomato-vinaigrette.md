@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: raw
   - raw: 1 clove garlic
@@ -65,7 +65,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 1 tbsp red wine vinegar
@@ -88,98 +88,96 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 723
-    protein_g: 2.2
-    fat_g: 13.8
-    satFat_g: 1.9
-    carbs_g: 11.9
-    fiber_g: 5.3
-    sugar_g: 7.1
-    sodium_mg: 75
-    availableCarb_g: 6.5
+    energyKcal: 178
+    energyKj: 744
+    protein_g: 2.4
+    fat_g: 13.9
+    satFat_g: 2.2
+    carbs_g: 13.4
+    fiber_g: 5.1
+    sugar_g: 7.9
+    sodium_mg: 73
+    availableCarb_g: 8.3
   glycemic:
-    gi: 36
-    gl: 2
+    gi: 35
+    gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 56
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 48.4
-    nr: 55.8
-    lim: 7.4
+    nrf: 54.2
+    nr: 62
+    lim: 7.9
     penalties:
-      satFat: 5.5
+      satFat: 6.1
       freeSugar: 0
-      sodium: 1.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 69
+        pct: 68
       - name: "eggplant"
-        pct: 18
+        pct: 16
       - name: "cherry tomatoes"
-        pct: 10
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitC: 31
     vitK: 28
-    vitC: 26
+    vitE: 22
     manganese: 21
     copper: 19
-    vitE: 17
     folate: 11
     potassium: 11
     niacin: 10
     pantothenicAcid: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 99.6
+    minimallyProcessedPct: 99.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.208
+    load: 1.52
     estimatedShare: 0
     ratios:
-      oligos: 1.373
+      oligos: 1.378
       fructose: 1.52
-      polyols: 0.688
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.269
+      fructan_g: 0.27
       gos_g: 0.005
       excessFructose_g: 0.228
       lactose_g: 0
-      sorbitol_g: 0.138
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.64
+      total_g: 0.504
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

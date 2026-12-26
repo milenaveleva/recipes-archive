@@ -216,15 +216,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 323
-    energyKj: 1350
+    energyKcal: 315
+    energyKj: 1317
     protein_g: 9.7
     fat_g: 3.2
     satFat_g: 2.1
     carbs_g: 67.3
     fiber_g: 10.9
     sugar_g: 14.2
-    sodium_mg: 1567
+    sodium_mg: 1571
     availableCarb_g: 56.1
   glycemic:
     gi: 54
@@ -247,43 +247,43 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.3
-    nr: 81.4
-    lim: 25.2
+    nrf: 60.1
+    nr: 85.9
+    lim: 25.9
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 0.8
-      sodium: 21.1
+      sodium: 21.7
     coverage: 1
     energySources:
       - name: "potatoes"
         pct: 36
       - name: "green peas"
-        pct: 12
+        pct: 11
       - name: "arrowroot starch"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 65
-    vitC: 60
+    vitC: 63
+    copper: 51
     vitB6: 50
-    copper: 49
-    manganese: 40
-    vitK: 35
+    manganese: 43
+    vitK: 36
+    niacin: 35
     thiamin: 34
-    niacin: 34
-    potassium: 27
+    potassium: 29
+    folate: 26
     riboflavin: 23
-    folate: 23
-    magnesium: 20
-    pantothenicAcid: 19
-    iron: 18
-    phosphorus: 18
+    pantothenicAcid: 23
+    magnesium: 21
+    iron: 19
+    phosphorus: 19
     zinc: 16
   processing:
-    minimallyProcessedPct: 83
-    ultraProcessedPct: 17
+    minimallyProcessedPct: 82.1
+    ultraProcessedPct: 17.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -294,21 +294,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.518
+    load: 27.526
     estimatedShare: 0.174
     ratios:
-      oligos: 27.518
+      oligos: 27.526
       fructose: 1.415
-      polyols: 2.3
+      polyols: 4.951
       lactose: 0
     perServing:
-      fructan_g: 5.27
+      fructan_g: 5.272
       gos_g: 0.254
       excessFructose_g: 0.212
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.46
-      total_g: 6.2
+      sorbitol_g: 0.071
+      mannitol_g: 0.99
+      total_g: 6.8
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

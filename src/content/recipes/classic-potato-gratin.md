@@ -83,8 +83,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 164
-    energyKj: 684
-    protein_g: 5.5
+    energyKj: 685
+    protein_g: 5.4
     fat_g: 10.3
     satFat_g: 2.4
     carbs_g: 12.8
@@ -113,8 +113,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.1
-    nr: 41.5
+    nrf: 31.9
+    nr: 41.3
     lim: 9.4
     penalties:
       satFat: 7.4
@@ -127,7 +127,7 @@ nutrition:
       - name: "russet potatoes"
         pct: 31
       - name: "Gruyère cheese"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -137,7 +137,7 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 31.5
-    ultraProcessedPct: 47.8
+    ultraProcessedPct: 48.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

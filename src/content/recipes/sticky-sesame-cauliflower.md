@@ -172,23 +172,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1763
+    energyKcal: 428
+    energyKj: 1791
     protein_g: 5.6
     fat_g: 3.4
     satFat_g: 0.6
-    carbs_g: 96.8
+    carbs_g: 98.8
     fiber_g: 7.9
     sugar_g: 30.9
     sodium_mg: 1368
-    availableCarb_g: 86.1
+    availableCarb_g: 88.1
   glycemic:
     gi: 60
-    gl: 52
+    gl: 54
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 72
   nutriScore:
     grade: C
     points: 4
@@ -203,19 +203,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.9
-    nr: 48.2
-    lim: 27.3
+    nrf: 20.6
+    nr: 47.4
+    lim: 26.8
     penalties:
       satFat: 0.7
-      freeSugar: 12.5
-      sodium: 14.1
+      freeSugar: 12.3
+      sodium: 13.9
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 46
+        pct: 47
       - name: "coconut aminos"
-        pct: 20
+        pct: 18
       - name: "cauliflower"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -238,7 +238,7 @@ nutrition:
     iron: 11
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 80
+    minimallyProcessedPct: 82
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -250,18 +250,18 @@ nutrition:
     load: 26.996
     estimatedShare: 0
     ratios:
-      oligos: 8.773
-      fructose: 6.158
+      oligos: 8.786
+      fructose: 6.145
       polyols: 26.996
       lactose: 0
     perServing:
-      fructan_g: 1.681
+      fructan_g: 1.684
       gos_g: 0.124
-      excessFructose_g: 0.924
+      excessFructose_g: 0.922
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 5.399
-      total_g: 8.129
+      total_g: 8.13
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

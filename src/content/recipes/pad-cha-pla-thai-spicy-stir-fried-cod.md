@@ -134,9 +134,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 673
-    energyKj: 2818
-    protein_g: 53.9
+    energyKcal: 661
+    energyKj: 2765
+    protein_g: 51.7
     fat_g: 18.1
     satFat_g: 2.2
     carbs_g: 75.4
@@ -153,54 +153,54 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 31.3
-    nr: 45.3
-    lim: 14
+    nrf: 29.7
+    nr: 44
+    lim: 14.3
     penalties:
       satFat: 1.7
       freeSugar: 0.9
-      sodium: 11.5
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 44
+        pct: 43
       - name: "cod fillet"
-        pct: 28
+        pct: 27
       - name: "sunflower oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 145
-    niacin: 95
-    vitE: 53
+    niacin: 93
     magnesium: 49
     copper: 49
     vitK: 44
+    vitE: 43
     vitB6: 35
     thiamin: 32
     selenium: 30
     potassium: 29
     phosphorus: 23
+    pantothenicAcid: 21
     zinc: 19
     vitC: 17
-    pantothenicAcid: 17
     iron: 17
     riboflavin: 13
   processing:
-    minimallyProcessedPct: 97.2
+    minimallyProcessedPct: 97.1
     ultraProcessedPct: 1.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -215,17 +215,17 @@ nutrition:
     estimatedShare: 0.008
     ratios:
       oligos: 5.698
-      fructose: 1.625
+      fructose: 1.525
       polyols: 0.027
       lactose: 0
     perServing:
       fructan_g: 1.092
       gos_g: 0.075
-      excessFructose_g: 0.244
+      excessFructose_g: 0.229
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0
-      total_g: 1.416
+      total_g: 1.401
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -99,15 +99,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1150
+    energyKcal: 274
+    energyKj: 1147
     protein_g: 5.6
     fat_g: 13.4
     satFat_g: 1.8
     carbs_g: 35
-    fiber_g: 4.4
+    fiber_g: 4.3
     sugar_g: 7.4
-    sodium_mg: 585
+    sodium_mg: 587
     availableCarb_g: 30.6
   glycemic:
     gi: 57
@@ -129,8 +129,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
-    nr: 53
+    nrf: 40.8
+    nr: 53.6
     lim: 12.8
     penalties:
       satFat: 3.2
@@ -139,7 +139,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 24
       - name: "plant-based cooking cream"
@@ -149,22 +149,22 @@ nutrition:
   micronutrients:
     vitK: 45
     vitB6: 34
-    copper: 31
-    vitE: 29
-    manganese: 28
-    vitC: 27
+    copper: 32
+    manganese: 30
+    vitC: 29
+    vitE: 26
+    folate: 17
+    iron: 17
     niacin: 16
-    iron: 16
-    folate: 15
-    potassium: 15
+    potassium: 16
     thiamin: 14
     magnesium: 14
     vitA: 12
-    pantothenicAcid: 10
+    pantothenicAcid: 12
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 75.9
-    ultraProcessedPct: 24.1
+    minimallyProcessedPct: 75.4
+    ultraProcessedPct: 24.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -204,7 +204,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

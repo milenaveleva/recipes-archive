@@ -72,7 +72,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
@@ -129,10 +129,10 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1416
-    protein_g: 12.7
-    fat_g: 6.8
+    energyKcal: 321
+    energyKj: 1343
+    protein_g: 12.6
+    fat_g: 6.5
     satFat_g: 1.4
     carbs_g: 57
     fiber_g: 8.1
@@ -160,9 +160,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
-    nr: 36.5
-    lim: 2.8
+    nrf: 35.3
+    nr: 38.2
+    lim: 2.9
     penalties:
       satFat: 2.1
       freeSugar: 0.4
@@ -172,7 +172,7 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 80
       - name: "extra virgin olive oil"
-        pct: 7
+        pct: 6
       - name: "plain yogurt"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -180,7 +180,7 @@ nutrition:
   micronutrients:
     manganese: 116
     copper: 39
-    niacin: 38
+    niacin: 37
     selenium: 33
     thiamin: 31
     magnesium: 25
@@ -190,9 +190,8 @@ nutrition:
     vitB6: 13
     folate: 12
     riboflavin: 11
-    vitE: 10
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 96.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -206,7 +205,7 @@ nutrition:
     ratios:
       oligos: 4.601
       fructose: 0.34
-      polyols: 0.006
+      polyols: 0.004
       lactose: 0.739
     perServing:
       fructan_g: 1.001
@@ -215,7 +214,7 @@ nutrition:
       lactose_g: 0.739
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 2.067
+      total_g: 2.066
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 18
-    energyKj: 75
+    energyKcal: 19
+    energyKj: 81
     protein_g: 0.8
     fat_g: 0.8
     satFat_g: 0.1
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 239
-    nr: 243.2
-    lim: 4.2
+    nrf: 221
+    nr: 224.8
+    lim: 3.8
     penalties:
-      satFat: 3.1
+      satFat: 2.8
       freeSugar: 0
-      sodium: 1.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "sweet paprika"
-        pct: 55
+        pct: 58
       - name: "ground cumin"
-        pct: 25
-      - name: "ground coriander"
-        pct: 6
+        pct: 23
+      - name: "dried oregano"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -78,18 +78,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 97
-    energyKj: 406
-    protein_g: 8.7
+    energyKcal: 100
+    energyKj: 416
+    protein_g: 8.5
     fat_g: 1.3
     satFat_g: 0.1
-    carbs_g: 18.6
-    fiber_g: 7.2
-    sugar_g: 9.3
+    carbs_g: 18.1
+    fiber_g: 6.9
+    sugar_g: 9.1
     sodium_mg: 43
-    availableCarb_g: 8.6
+    availableCarb_g: 8.4
   glycemic:
-    gi: 18
+    gi: 19
     gl: 2
     giBand: low
     glBand: low
@@ -109,18 +109,18 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 198.4
-    nr: 201.1
-    lim: 2.7
+    nrf: 192.3
+    nr: 194.9
+    lim: 2.6
     penalties:
       satFat: 0.7
       freeSugar: 0
       sodium: 1.9
     coverage: 1
     energySources:
-      - name: "cauliflower"
-        pct: 48
       - name: "portobello mushrooms"
+        pct: 49
+      - name: "cauliflower"
         pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -151,21 +151,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 43.472
-    estimatedShare: 0.019
+    load: 44.509
+    estimatedShare: 0.018
     ratios:
-      oligos: 3.015
+      oligos: 3.029
       fructose: 1.239
-      polyols: 43.472
+      polyols: 44.509
       lactose: 0
     perServing:
-      fructan_g: 0.574
+      fructan_g: 0.576
       gos_g: 0.032
       excessFructose_g: 0.186
       lactose_g: 0
-      sorbitol_g: 0.168
-      mannitol_g: 8.694
-      total_g: 9.653
+      sorbitol_g: 0.167
+      mannitol_g: 8.902
+      total_g: 9.863
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

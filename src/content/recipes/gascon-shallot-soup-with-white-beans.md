@@ -121,14 +121,14 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1691
-    protein_g: 13.3
+    energyKcal: 399
+    energyKj: 1671
+    protein_g: 13.1
     fat_g: 11.1
     satFat_g: 1.5
     carbs_g: 66.9
     fiber_g: 10
-    sugar_g: 11.8
+    sugar_g: 11.6
     sodium_mg: 907
     availableCarb_g: 56.9
   glycemic:
@@ -145,24 +145,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 5
     band: moderate
-    nrf: 28
-    nr: 40
-    lim: 12
+    nrf: 27.6
+    nr: 39.7
+    lim: 12.1
     penalties:
       satFat: 1.9
       freeSugar: 0.3
-      sodium: 9.7
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 37
+        pct: 36
       - name: "shallots"
         pct: 22
       - name: "extra virgin olive oil"
@@ -170,10 +170,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 44
+    copper: 45
     selenium: 43
     thiamin: 41
-    folate: 37
+    folate: 38
     manganese: 37
     vitB6: 35
     niacin: 33
@@ -182,14 +182,14 @@ nutrition:
     riboflavin: 19
     phosphorus: 19
     zinc: 18
-    vitE: 17
     potassium: 17
     vitK: 16
+    vitE: 13
     vitC: 12
-    pantothenicAcid: 11
+    pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 60.3
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 61
+    ultraProcessedPct: 2.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -222,7 +222,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

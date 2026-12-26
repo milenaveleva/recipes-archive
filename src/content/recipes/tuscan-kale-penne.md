@@ -118,26 +118,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 496
-    energyKj: 2076
-    protein_g: 18.1
+    energyKcal: 488
+    energyKj: 2040
+    protein_g: 18
     fat_g: 21.3
     satFat_g: 4.7
-    carbs_g: 64.3
-    fiber_g: 10.6
-    sugar_g: 3.2
+    carbs_g: 61.2
+    fiber_g: 10.5
+    sugar_g: 3.1
     sodium_mg: 241
-    availableCarb_g: 53.7
+    availableCarb_g: 50.7
   glycemic:
     gi: 49
-    gl: 26
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -149,9 +149,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
+    nrf: 42
     nr: 49.1
-    lim: 6.9
+    lim: 7
     penalties:
       satFat: 4.8
       freeSugar: 0
@@ -159,11 +159,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 57
+        pct: 56
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "Parmesan cheese"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -173,10 +173,10 @@ nutrition:
     niacin: 52
     copper: 46
     vitC: 44
-    vitE: 30
     riboflavin: 30
     phosphorus: 29
     zinc: 28
+    vitE: 26
     magnesium: 26
     thiamin: 24
     calcium: 23
@@ -201,15 +201,15 @@ nutrition:
       oligos: 3.298
       fructose: 0.463
       polyols: 0.267
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 0.668
       gos_g: 0.047
       excessFructose_g: 0.069
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0.053
       mannitol_g: 0
-      total_g: 0.857
+      total_g: 0.951
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -218,7 +218,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

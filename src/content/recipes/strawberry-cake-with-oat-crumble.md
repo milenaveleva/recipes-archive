@@ -18,7 +18,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 400
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 80 g honey
@@ -134,7 +134,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 35
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 20 g sliced almonds
@@ -148,16 +148,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1034
+    energyKcal: 244
+    energyKj: 1023
     protein_g: 5.3
-    fat_g: 12.1
+    fat_g: 12
     satFat_g: 1.3
-    carbs_g: 30.6
+    carbs_g: 30.4
     fiber_g: 3.7
-    sugar_g: 11.4
+    sugar_g: 11.6
     sodium_mg: 59
-    availableCarb_g: 26.9
+    availableCarb_g: 26.7
   glycemic:
     gi: 64
     gl: 17
@@ -172,36 +172,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 26.9
-    nr: 37.9
-    lim: 11
+    nrf: 29.6
+    nr: 40.7
+    lim: 11.1
     penalties:
       satFat: 2.6
-      freeSugar: 7.3
+      freeSugar: 7.4
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 30
       - name: "rapeseed oil"
         pct: 24
       - name: "honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 43
-    vitC: 22
+    manganese: 47
+    vitC: 28
     vitE: 18
-    copper: 17
+    copper: 18
     niacin: 14
-    phosphorus: 13
+    phosphorus: 14
     selenium: 13
     magnesium: 11
   processing:
@@ -213,24 +213,24 @@ nutrition:
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.007
+    load: 4.074
     estimatedShare: 0
     ratios:
-      oligos: 1.192
-      fructose: 5.007
+      oligos: 1.197
+      fructose: 4.074
       polyols: 0
       lactose: 0.015
     perServing:
-      fructan_g: 0.25
+      fructan_g: 0.252
       gos_g: 0.107
-      excessFructose_g: 0.751
+      excessFructose_g: 0.611
       lactose_g: 0.015
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.124
+      total_g: 0.985
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -241,6 +241,11 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

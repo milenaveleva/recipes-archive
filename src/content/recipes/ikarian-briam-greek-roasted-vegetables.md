@@ -133,8 +133,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 689
-    energyKj: 2883
+    energyKcal: 686
+    energyKj: 2870
     protein_g: 5.6
     fat_g: 60.1
     satFat_g: 8.6
@@ -164,9 +164,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.1
-    nr: 56.5
-    lim: 6.3
+    nrf: 50.3
+    nr: 56.7
+    lim: 6.4
     penalties:
       satFat: 6.2
       freeSugar: 0
@@ -174,9 +174,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 77
+        pct: 78
       - name: "potatoes"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -207,21 +207,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.346
+    load: 13.343
     estimatedShare: 0
     ratios:
-      oligos: 13.346
+      oligos: 13.343
       fructose: 3.37
-      polyols: 0.655
+      polyols: 0.16
       lactose: 0
     perServing:
-      fructan_g: 2.535
+      fructan_g: 2.534
       gos_g: 0.135
       excessFructose_g: 0.506
       lactose_g: 0
-      sorbitol_g: 0.131
+      sorbitol_g: 0.032
       mannitol_g: 0
-      total_g: 3.306
+      total_g: 3.206
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -229,11 +229,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

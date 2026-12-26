@@ -80,8 +80,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 142
-    energyKj: 595
+    energyKcal: 155
+    energyKj: 650
     protein_g: 0.9
     fat_g: 0.1
     satFat_g: 0
@@ -110,19 +110,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -23
-    nr: 27.2
-    lim: 50.2
+    nrf: -21.3
+    nr: 24.8
+    lim: 46
     penalties:
       satFat: 0
-      freeSugar: 49.6
+      freeSugar: 45.4
       sodium: 0.6
-    coverage: 0.97
+    coverage: 0.98
     energySources:
       - name: "raw honey"
-        pct: 90
+        pct: 89
       - name: "fresh lime juice"
-        pct: 5
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -157,7 +157,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

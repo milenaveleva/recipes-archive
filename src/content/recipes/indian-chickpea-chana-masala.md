@@ -170,19 +170,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 644
-    energyKj: 2695
-    protein_g: 21
-    fat_g: 15.3
+    energyKcal: 609
+    energyKj: 2549
+    protein_g: 20.5
+    fat_g: 15.1
     satFat_g: 2.5
-    carbs_g: 108.4
-    fiber_g: 12.6
-    sugar_g: 12.9
+    carbs_g: 104.1
+    fiber_g: 12.5
+    sugar_g: 12.7
     sodium_mg: 59
-    availableCarb_g: 95.8
+    availableCarb_g: 91.6
   glycemic:
     gi: 57
-    gl: 52
+    gl: 49
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -201,9 +201,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
-    nr: 42.6
-    lim: 2.5
+    nrf: 41.9
+    nr: 44.4
+    lim: 2.6
     penalties:
       satFat: 2
       freeSugar: 0.1
@@ -211,7 +211,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 46
+        pct: 44
       - name: "chickpeas"
         pct: 29
       - name: "canola oil"
@@ -219,10 +219,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 222
-    manganese: 212
+    vitK: 223
+    manganese: 213
     copper: 68
-    niacin: 65
+    niacin: 64
     vitC: 50
     thiamin: 50
     vitB6: 49
@@ -235,7 +235,7 @@ nutrition:
     iron: 29
     riboflavin: 22
     potassium: 22
-    vitE: 21
+    vitE: 19
     vitA: 16
     choline: 16
     calcium: 11
@@ -253,17 +253,17 @@ nutrition:
     estimatedShare: 0.001
     ratios:
       oligos: 16.545
-      fructose: 1.355
+      fructose: 1.342
       polyols: 0.011
       lactose: 1.478
     perServing:
       fructan_g: 3.08
       gos_g: 0.511
-      excessFructose_g: 0.203
+      excessFructose_g: 0.201
       lactose_g: 1.478
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 5.274
+      total_g: 5.272
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

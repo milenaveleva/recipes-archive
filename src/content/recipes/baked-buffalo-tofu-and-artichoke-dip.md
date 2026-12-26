@@ -54,7 +54,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 240 g canned artichoke hearts, drained and chopped
@@ -93,9 +93,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 141
-    energyKj: 588
-    protein_g: 9.7
+    energyKcal: 144
+    energyKj: 604
+    protein_g: 9.6
     fat_g: 9.3
     satFat_g: 3.8
     carbs_g: 6.8
@@ -117,27 +117,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 20.7
-    nr: 58.4
-    lim: 37.7
+    nrf: 20.1
+    nr: 56.9
+    lim: 36.8
     penalties:
-      satFat: 13.3
+      satFat: 13.1
       freeSugar: 0
-      sodium: 24.3
+      sodium: 23.7
     coverage: 1
     energySources:
       - name: "medium-firm tofu"
-        pct: 44
+        pct: 45
       - name: "vegan cheese shreds"
-        pct: 26
+        pct: 25
       - name: "Greek yogurt"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,8 +148,8 @@ nutrition:
     niacin: 14
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 24.9
-    ultraProcessedPct: 26.1
+    minimallyProcessedPct: 24.1
+    ultraProcessedPct: 25.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -159,21 +159,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.265
-    estimatedShare: 0.785
+    load: 12.216
+    estimatedShare: 0.784
     ratios:
-      oligos: 12.265
+      oligos: 12.216
       fructose: 0.148
       polyols: 0.25
-      lactose: 0.489
+      lactose: 0.75
     perServing:
-      fructan_g: 1.893
+      fructan_g: 1.883
       gos_g: 0.591
       excessFructose_g: 0.022
-      lactose_g: 0.489
+      lactose_g: 0.75
       sorbitol_g: 0
       mannitol_g: 0.05
-      total_g: 3.045
+      total_g: 3.296
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

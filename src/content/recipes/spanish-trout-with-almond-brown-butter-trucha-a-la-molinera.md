@@ -109,12 +109,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 701
-    energyKj: 2932
-    protein_g: 42.4
+    energyKcal: 684
+    energyKj: 2863
+    protein_g: 40.6
     fat_g: 54.7
     satFat_g: 7.8
-    carbs_g: 7.9
+    carbs_g: 9.4
     fiber_g: 4.1
     sugar_g: 1.7
     sodium_mg: 101
@@ -140,19 +140,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 46.8
-    lim: 6.3
+    nrf: 39.3
+    nr: 45.8
+    lim: 6.5
     penalties:
-      satFat: 5.5
+      satFat: 5.7
       freeSugar: 0.2
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 39
       - name: "whole trout, cleaned"
-        pct: 36
+        pct: 35
       - name: "flaked almonds"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,8 +161,8 @@ nutrition:
     vitB12: 242
     vitK: 151
     vitD: 114
-    niacin: 114
-    vitE: 107
+    niacin: 112
+    vitE: 96
     selenium: 81
     pantothenicAcid: 52
     phosphorus: 44
@@ -210,9 +210,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -96,8 +96,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 405
-    energyKj: 1692
+    energyKcal: 407
+    energyKj: 1702
     protein_g: 14.9
     fat_g: 31.3
     satFat_g: 2.9
@@ -126,8 +126,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54
-    nr: 58.8
+    nrf: 53.7
+    nr: 58.4
     lim: 4.7
     penalties:
       satFat: 3.5
@@ -138,7 +138,7 @@ nutrition:
       - name: "almond flour"
         pct: 45
       - name: "hemp seeds"
-        pct: 14
+        pct: 15
       - name: "chia seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -160,8 +160,8 @@ nutrition:
     potassium: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 89.5
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 89.9
+    ultraProcessedPct: 10.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

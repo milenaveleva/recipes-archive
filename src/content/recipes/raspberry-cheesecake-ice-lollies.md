@@ -93,26 +93,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 710
+    energyKcal: 164
+    energyKj: 688
     protein_g: 6.5
     fat_g: 6
     satFat_g: 2.6
-    carbs_g: 21.9
-    fiber_g: 3.9
-    sugar_g: 15.6
+    carbs_g: 21
+    fiber_g: 3.4
+    sugar_g: 15.3
     sodium_mg: 25
-    availableCarb_g: 17.9
+    availableCarb_g: 17.5
   glycemic:
     gi: 48
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -123,21 +123,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.7
-    nr: 42.3
-    lim: 21.5
+    nrf: 20.2
+    nr: 42.4
+    lim: 22.2
     penalties:
-      satFat: 7.8
-      freeSugar: 13.1
-      sodium: 0.6
+      satFat: 8
+      freeSugar: 13.5
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "dark chocolate"
         pct: 35
       - name: "honey"
-        pct: 19
+        pct: 21
       - name: "plain skyr"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,8 +148,8 @@ nutrition:
     niacin: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 61.8
-    ultraProcessedPct: 35.3
+    minimallyProcessedPct: 61.9
+    ultraProcessedPct: 35.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -159,21 +159,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.068
+    load: 5.061
     estimatedShare: 0
     ratios:
       oligos: 0.025
-      fructose: 5.068
+      fructose: 5.061
       polyols: 0.188
       lactose: 1.27
     perServing:
       fructan_g: 0.004
       gos_g: 0.004
-      excessFructose_g: 0.76
+      excessFructose_g: 0.759
       lactose_g: 1.27
       sorbitol_g: 0
       mannitol_g: 0.038
-      total_g: 2.075
+      total_g: 2.074
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

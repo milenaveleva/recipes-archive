@@ -76,7 +76,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp extra virgin olive oil
@@ -109,16 +109,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2602
-    protein_g: 27.2
+    energyKcal: 626
+    energyKj: 2617
+    protein_g: 26.4
     fat_g: 28
     satFat_g: 11.3
     carbs_g: 67.5
     fiber_g: 2.9
     sugar_g: 34.6
     sodium_mg: 136
-    availableCarb_g: 64.7
+    availableCarb_g: 64.6
   glycemic:
     gi: 62
     gl: 40
@@ -139,31 +139,31 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.5
-    nr: 24.2
-    lim: 19.8
+    nrf: 3.7
+    nr: 23.3
+    lim: 19.7
     penalties:
-      satFat: 9.1
+      satFat: 9
       freeSugar: 9.7
-      sodium: 1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 31
+        pct: 30
       - name: "apricot jam"
-        pct: 15
+        pct: 16
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 35
-    niacin: 33
+    niacin: 32
     choline: 23
     manganese: 21
-    vitE: 19
     riboflavin: 19
     magnesium: 17
+    vitE: 16
     vitB12: 16
     copper: 15
     pantothenicAcid: 14
@@ -173,8 +173,8 @@ nutrition:
     iron: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 85.4
-    ultraProcessedPct: 14.6
+    minimallyProcessedPct: 84.3
+    ultraProcessedPct: 15.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,28 +184,27 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.882
+    load: 5.885
     estimatedShare: 0
     ratios:
-      oligos: 2.753
-      fructose: 5.882
+      oligos: 2.754
+      fructose: 5.885
       polyols: 0
       lactose: 3.75
     perServing:
       fructan_g: 0.521
       gos_g: 0.191
-      excessFructose_g: 0.882
+      excessFructose_g: 0.883
       lactose_g: 3.75
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.344
+      total_g: 5.345
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

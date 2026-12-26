@@ -142,16 +142,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 878
-    energyKj: 3675
-    protein_g: 32.7
+    energyKcal: 876
+    energyKj: 3666
+    protein_g: 32.5
     fat_g: 47.1
     satFat_g: 7.6
-    carbs_g: 91.1
+    carbs_g: 90
     fiber_g: 18.8
-    sugar_g: 22.5
+    sugar_g: 22.3
     sodium_mg: 288
-    availableCarb_g: 72.1
+    availableCarb_g: 71
   glycemic:
     gi: 45
     gl: 31
@@ -183,17 +183,17 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
+        pct: 21
+      - name: "whole-wheat pitas"
         pct: 20
       - name: "chickpeas"
-        pct: 19
-      - name: "whole-wheat pitas"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 220
     copper: 118
-    selenium: 71
+    selenium: 76
     niacin: 68
     thiamin: 59
     folate: 52
@@ -212,8 +212,8 @@ nutrition:
     choline: 18
     vitC: 16
   processing:
-    minimallyProcessedPct: 80.7
-    ultraProcessedPct: 19.3
+    minimallyProcessedPct: 80.3
+    ultraProcessedPct: 19.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -228,16 +228,16 @@ nutrition:
     ratios:
       oligos: 6.069
       fructose: 3.489
-      polyols: 1.1
-      lactose: 2.616
+      polyols: 0
+      lactose: 4.008
     perServing:
       fructan_g: 1.041
       gos_g: 0.636
       excessFructose_g: 0.523
-      lactose_g: 2.616
-      sorbitol_g: 0.22
+      lactose_g: 4.008
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.037
+      total_g: 6.209
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

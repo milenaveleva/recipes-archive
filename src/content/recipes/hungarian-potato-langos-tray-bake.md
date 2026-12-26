@@ -93,23 +93,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 646
-    energyKj: 2705
-    protein_g: 24.9
+    energyKcal: 615
+    energyKj: 2574
+    protein_g: 24.7
     fat_g: 27.7
     satFat_g: 10.5
-    carbs_g: 75.4
-    fiber_g: 10.7
-    sugar_g: 3.4
+    carbs_g: 72
+    fiber_g: 10.4
+    sugar_g: 3.2
     sodium_mg: 343
-    availableCarb_g: 64.7
+    availableCarb_g: 61.6
   glycemic:
-    gi: 75
-    gl: 47
+    gi: 74
+    gl: 45
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 2
@@ -124,21 +124,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31
-    nr: 41.4
-    lim: 10.5
+    nrf: 32.3
+    nr: 43.3
+    lim: 11
     penalties:
-      satFat: 8.2
+      satFat: 8.6
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 29
-      - name: "floury potatoes"
-        pct: 24
+        pct: 28
       - name: "trappista cheese"
-        pct: 23
+        pct: 24
+      - name: "floury potatoes"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -163,8 +163,8 @@ nutrition:
     choline: 14
     vitK: 13
   processing:
-    minimallyProcessedPct: 72.9
-    ultraProcessedPct: 27.1
+    minimallyProcessedPct: 71.7
+    ultraProcessedPct: 28.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

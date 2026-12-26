@@ -99,18 +99,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1732
-    protein_g: 19.4
+    energyKcal: 413
+    energyKj: 1728
+    protein_g: 19.3
     fat_g: 10.9
     satFat_g: 2.7
-    carbs_g: 65.5
+    carbs_g: 64.6
     fiber_g: 12.1
-    sugar_g: 31
+    sugar_g: 30.9
     sodium_mg: 60
-    availableCarb_g: 53.4
+    availableCarb_g: 52.6
   glycemic:
-    gi: 42
+    gi: 43
     gl: 22
     giBand: low
     glBand: high
@@ -139,9 +139,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 28
+        pct: 26
       - name: "Medjool dates"
-        pct: 21
+        pct: 23
       - name: "plain Greek yogurt"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,21 +173,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.131
-    estimatedShare: 0.649
+    load: 3.267
+    estimatedShare: 1
     ratios:
       oligos: 3.131
       fructose: 0.004
-      polyols: 0.601
-      lactose: 2.13
+      polyols: 0.617
+      lactose: 3.267
     perServing:
       fructan_g: 0.416
       gos_g: 0.457
       excessFructose_g: 0.001
-      lactose_g: 2.13
-      sorbitol_g: 0.12
+      lactose_g: 3.267
+      sorbitol_g: 0.123
       mannitol_g: 0
-      total_g: 3.123
+      total_g: 4.263
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

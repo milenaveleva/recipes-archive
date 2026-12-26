@@ -25,8 +25,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 48
-    energyKj: 203
+    energyKcal: 52
+    energyKj: 217
     protein_g: 6.5
     fat_g: 0.4
     satFat_g: 0.1
@@ -49,34 +49,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 10
     band: excellent
-    nrf: 248.9
-    nr: 273.7
-    lim: 24.8
+    nrf: 190
+    nr: 213.2
+    lim: 23.2
     penalties:
-      satFat: 1.2
-      freeSugar: 23
+      satFat: 1.1
+      freeSugar: 21.6
       sodium: 0.5
-    coverage: 1
+    coverage: 0
     energySources:
       - name: "asparagus spears"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 103
     copper: 63
     folate: 39
     thiamin: 35
     iron: 35
     riboflavin: 32
     niacin: 25
-    vitE: 22
     manganese: 21
     vitC: 18
     pantothenicAcid: 16
@@ -97,21 +95,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.774
+    load: 27.584
     estimatedShare: 1
     ratios:
-      oligos: 27.774
+      oligos: 27.584
       fructose: 6.93
-      polyols: 1.336
+      polyols: 1.38
       lactose: 0
     perServing:
-      fructan_g: 5.555
+      fructan_g: 5.517
       gos_g: 0
       excessFructose_g: 1.04
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.267
-      total_g: 6.862
+      mannitol_g: 0.276
+      total_g: 6.832
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

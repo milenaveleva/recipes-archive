@@ -106,16 +106,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 491
-    energyKj: 2052
-    protein_g: 15.9
+    energyKcal: 474
+    energyKj: 1982
+    protein_g: 15.7
     fat_g: 16.5
     satFat_g: 3
-    carbs_g: 73.5
+    carbs_g: 72.2
     fiber_g: 13.1
-    sugar_g: 8.7
+    sugar_g: 8.4
     sodium_mg: 273
-    availableCarb_g: 60.1
+    availableCarb_g: 58.9
   glycemic:
     gi: 53
     gl: 30
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.3
-    nr: 36
-    lim: 5.7
+    nrf: 31.3
+    nr: 37.2
+    lim: 5.9
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.2
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 39
+        pct: 37
       - name: "red lentil tortillas"
         pct: 35
       - name: "tahini"
-        pct: 22
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -172,8 +172,9 @@ nutrition:
     calcium: 12
     vitK: 10
     choline: 10
+    selenium: 10
   processing:
-    minimallyProcessedPct: 64.9
+    minimallyProcessedPct: 65.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

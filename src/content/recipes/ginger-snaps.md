@@ -117,8 +117,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 139
-    energyKj: 582
+    energyKcal: 143
+    energyKj: 597
     protein_g: 2.2
     fat_g: 7
     satFat_g: 0.8
@@ -148,21 +148,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.6
-    nr: 27.9
-    lim: 19.3
+    nrf: 8.4
+    nr: 27.2
+    lim: 18.9
     penalties:
-      satFat: 2.9
-      freeSugar: 15.7
+      satFat: 2.8
+      freeSugar: 15.3
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 29
+        pct: 31
       - name: "almond flour"
         pct: 26
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

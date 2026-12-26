@@ -62,7 +62,7 @@ ingredients:
     milliliters: 500
     fdcId: 84006159
     matchConfidence: medium
-    eatenFraction: 0.1
+    eatenFraction: 0.056
     cooking: fried
   - raw: 1 tbsp lemon juice, for the prawns
     group: Prawns
@@ -150,23 +150,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 371
-    energyKj: 1552
-    protein_g: 19.2
-    fat_g: 18.3
-    satFat_g: 2.9
-    carbs_g: 31.5
+    energyKcal: 311
+    energyKj: 1303
+    protein_g: 18.7
+    fat_g: 13.1
+    satFat_g: 2.6
+    carbs_g: 30.9
     fiber_g: 2.5
     sugar_g: 3.3
     sodium_mg: 332
-    availableCarb_g: 28.9
+    availableCarb_g: 28.4
   glycemic:
     gi: 83
     gl: 23
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 60
   nutriScore:
     grade: B
     points: 1
@@ -174,51 +174,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 26.8
-    nr: 35.7
-    lim: 9
+    nrf: 30.2
+    nr: 40.6
+    lim: 10.4
     penalties:
-      satFat: 4
-      freeSugar: 1.1
-      sodium: 3.9
+      satFat: 4.1
+      freeSugar: 1.7
+      sodium: 4.6
     coverage: 1
     energySources:
-      - name: "vegetable oil"
-        pct: 29
       - name: "whole-wheat panko breadcrumbs"
-        pct: 26
+        pct: 30
+      - name: "vegetable oil"
+        pct: 19
       - name: "egg yolks"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 39
     copper: 38
     selenium: 37
-    niacin: 32
-    vitE: 28
+    niacin: 31
     choline: 24
     phosphorus: 22
+    vitE: 20
     zinc: 17
     thiamin: 15
     pantothenicAcid: 14
     riboflavin: 13
     vitB12: 13
     magnesium: 13
-    vitK: 10
+    vitC: 10
     vitB6: 10
     folate: 10
     calcium: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 71
-    ultraProcessedPct: 26.9
+    minimallyProcessedPct: 67.6
+    ultraProcessedPct: 30.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -229,21 +229,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.78
-    estimatedShare: 0.107
+    load: 0.794
+    estimatedShare: 0.118
     ratios:
-      oligos: 0.78
+      oligos: 0.794
       fructose: 0.187
       polyols: 0
-      lactose: 0.123
+      lactose: 0.175
     perServing:
-      fructan_g: 0.128
+      fructan_g: 0.13
       gos_g: 0.092
       excessFructose_g: 0.028
-      lactose_g: 0.123
+      lactose_g: 0.175
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.371
+      total_g: 0.426
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -256,7 +256,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -215,16 +215,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1894
+    energyKcal: 454
+    energyKj: 1898
     protein_g: 7.5
     fat_g: 28
     satFat_g: 8
-    carbs_g: 45.1
-    fiber_g: 4.2
-    sugar_g: 30.9
+    carbs_g: 44.7
+    fiber_g: 4
+    sugar_g: 30.5
     sodium_mg: 178
-    availableCarb_g: 41.1
+    availableCarb_g: 40.7
   glycemic:
     gi: 54
     gl: 22
@@ -245,9 +245,9 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.9
-    nr: 28
-    lim: 23.1
+    nrf: 4.8
+    nr: 27.8
+    lim: 23
     penalties:
       satFat: 8.8
       freeSugar: 12.5
@@ -259,7 +259,7 @@ nutrition:
       - name: "sunflower oil"
         pct: 15
       - name: "honey"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -310,7 +310,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

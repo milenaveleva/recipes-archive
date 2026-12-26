@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 104
-    energyKj: 434
+    energyKcal: 111
+    energyKj: 462
     protein_g: 0.9
     fat_g: 6.1
     satFat_g: 3.6
@@ -109,17 +109,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.2
-    nr: 23.6
-    lim: 30.8
+    nrf: -6.8
+    nr: 22.1
+    lim: 28.9
     penalties:
-      satFat: 17.5
-      freeSugar: 13.1
+      satFat: 16.4
+      freeSugar: 12.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "semisweet chocolate"
-        pct: 32
+        pct: 34
       - name: "reduced-fat coconut milk"
         pct: 25
       - name: "very ripe bananas"
@@ -127,8 +127,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 42.3
-    ultraProcessedPct: 57.7
+    minimallyProcessedPct: 40.7
+    ultraProcessedPct: 59.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -144,16 +144,16 @@ nutrition:
     ratios:
       oligos: 0.515
       fructose: 0
-      polyols: 0
+      polyols: 0.018
       lactose: 0
     perServing:
       fructan_g: 0.107
       gos_g: 0.005
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.112
+      total_g: 0.116
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

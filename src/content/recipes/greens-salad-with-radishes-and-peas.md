@@ -106,7 +106,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 50
-    energyKj: 210
+    energyKj: 208
     protein_g: 1.3
     fat_g: 3.6
     satFat_g: 0.5
@@ -135,11 +135,11 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 137.8
-    nr: 144.2
-    lim: 6.3
+    nrf: 139.4
+    nr: 145.8
+    lim: 6.4
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 0
       sodium: 1.3
     coverage: 1
@@ -168,7 +168,7 @@ nutrition:
     load: 0.511
     estimatedShare: 0.037
     ratios:
-      oligos: 0.193
+      oligos: 0.194
       fructose: 0.24
       polyols: 0.271
       lactose: 0
@@ -187,10 +187,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

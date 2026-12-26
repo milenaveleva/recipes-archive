@@ -54,8 +54,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 154
-    energyKj: 644
+    energyKcal: 160
+    energyKj: 669
     protein_g: 1
     fat_g: 5.3
     satFat_g: 4.6
@@ -84,19 +84,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.7
-    nr: 49.6
-    lim: 38.9
+    nrf: 10.3
+    nr: 47.8
+    lim: 37.5
     penalties:
-      satFat: 15
-      freeSugar: 23.3
+      satFat: 14.4
+      freeSugar: 22.4
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "simple syrup"
-        pct: 41
+        pct: 40
       - name: "reduced-fat coconut milk"
-        pct: 31
+        pct: 32
       - name: "pineapple"
         pct: 28
     version: NRF9.3 (vitamin E, free sugars)
@@ -106,8 +106,8 @@ nutrition:
     manganese: 43
     copper: 18
   processing:
-    minimallyProcessedPct: 68.9
-    ultraProcessedPct: 31.1
+    minimallyProcessedPct: 67.9
+    ultraProcessedPct: 32.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

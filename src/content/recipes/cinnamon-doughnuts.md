@@ -19,7 +19,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37.5
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
@@ -88,11 +88,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 191
-    energyKj: 799
+    energyKcal: 199
+    energyKj: 834
     protein_g: 2.7
-    fat_g: 7.1
-    satFat_g: 1
+    fat_g: 7.6
+    satFat_g: 1.1
     carbs_g: 31.2
     fiber_g: 2.3
     sugar_g: 14.8
@@ -118,27 +118,27 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2.1
-    nr: 22.9
-    lim: 20.8
+    nrf: 2.2
+    nr: 22.3
+    lim: 20.1
     penalties:
-      satFat: 2.6
-      freeSugar: 14.4
-      sodium: 3.8
+      satFat: 2.7
+      freeSugar: 13.7
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 37
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "honey"
-        pct: 27
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 11
+    vitE: 12
   processing:
-    minimallyProcessedPct: 94
+    minimallyProcessedPct: 94.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -169,7 +169,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

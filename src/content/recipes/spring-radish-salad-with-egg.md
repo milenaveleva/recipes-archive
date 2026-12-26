@@ -81,23 +81,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1006
-    protein_g: 19.5
+    energyKcal: 226
+    energyKj: 944
+    protein_g: 19.2
     fat_g: 11.5
-    satFat_g: 4
-    carbs_g: 14.7
-    fiber_g: 5
-    sugar_g: 6.9
+    satFat_g: 3.9
+    carbs_g: 13.9
+    fiber_g: 4.7
+    sugar_g: 6.5
     sodium_mg: 185
-    availableCarb_g: 9.5
+    availableCarb_g: 9
   glycemic:
-    gi: 27
+    gi: 26
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: -1
@@ -111,21 +111,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.2
-    nr: 74
-    lim: 11.8
+    nrf: 65.6
+    nr: 78.1
+    lim: 12.6
     penalties:
-      satFat: 8.2
-      freeSugar: 0.2
-      sodium: 3.4
+      satFat: 8.8
+      freeSugar: 0.3
+      sodium: 3.6
     coverage: 0.99
     energySources:
       - name: "eggs"
-        pct: 59
+        pct: 62
       - name: "frozen green peas"
-        pct: 21
+        pct: 18
       - name: "Greek yogurt"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -134,8 +134,8 @@ nutrition:
     choline: 48
     vitC: 43
     vitB12: 41
-    niacin: 31
     pantothenicAcid: 31
+    niacin: 30
     phosphorus: 26
     copper: 26
     folate: 24
@@ -165,24 +165,22 @@ nutrition:
     ratios:
       oligos: 3.836
       fructose: 1.258
-      polyols: 0.551
-      lactose: 0.782
+      polyols: 0.273
+      lactose: 1.2
     perServing:
       fructan_g: 0.729
       gos_g: 0.039
       excessFructose_g: 0.189
-      lactose_g: 0.782
-      sorbitol_g: 0.11
-      mannitol_g: 0.075
-      total_g: 1.924
+      lactose_g: 1.2
+      sorbitol_g: 0.055
+      mannitol_g: 0
+      total_g: 2.21
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

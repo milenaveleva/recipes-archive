@@ -91,23 +91,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 950
-    energyKj: 3975
-    protein_g: 31.7
+    energyKcal: 936
+    energyKj: 3918
+    protein_g: 30.9
     fat_g: 42.8
     satFat_g: 15.2
-    carbs_g: 115.8
+    carbs_g: 112.3
     fiber_g: 10.4
-    sugar_g: 27.8
+    sugar_g: 27.4
     sodium_mg: 1127
-    availableCarb_g: 105.9
+    availableCarb_g: 101.5
   glycemic:
     gi: 68
-    gl: 72
+    gl: 69
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
     grade: C
     points: 3
@@ -122,26 +122,26 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.6
-    nr: 30.1
-    lim: 14.5
+    nrf: 15.3
+    nr: 30
+    lim: 14.7
     penalties:
-      satFat: 8
+      satFat: 8.1
       freeSugar: 1.3
       sodium: 5.2
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 46
+        pct: 45
       - name: "gorgonzola"
         pct: 25
-      - name: "flaked almonds"
+      - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 57
-    vitE: 49
+    niacin: 56
+    vitE: 45
     vitK: 33
     riboflavin: 32
     copper: 32
@@ -158,7 +158,7 @@ nutrition:
     vitB12: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 28.6
+    minimallyProcessedPct: 29.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -191,7 +191,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

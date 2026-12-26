@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, finely chopped
@@ -122,7 +122,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 28 g brown rice flour
@@ -232,21 +232,21 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 340
-    energyKj: 1422
-    protein_g: 6.1
+    energyKcal: 337
+    energyKj: 1410
+    protein_g: 5.9
     fat_g: 15.9
-    satFat_g: 2.2
-    carbs_g: 46.6
-    fiber_g: 5.4
-    sugar_g: 5.1
+    satFat_g: 2.5
+    carbs_g: 45.3
+    fiber_g: 5.3
+    sugar_g: 4.8
     sodium_mg: 553
-    availableCarb_g: 40.8
+    availableCarb_g: 40
   glycemic:
     gi: 70
     gl: 28
@@ -268,11 +268,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
-    nr: 41.7
-    lim: 10.5
+    nrf: 31
+    nr: 41.9
+    lim: 10.9
     penalties:
-      satFat: 3.3
+      satFat: 3.7
       freeSugar: 0.1
       sodium: 7.1
     coverage: 1
@@ -280,7 +280,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 38
       - name: "olive oil"
-        pct: 26
+        pct: 27
       - name: "garlic-infused olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -292,8 +292,8 @@ nutrition:
     phosphorus: 31
     copper: 31
     vitB6: 25
+    vitE: 21
     pantothenicAcid: 21
-    vitE: 20
     thiamin: 20
     magnesium: 18
     riboflavin: 17
@@ -302,45 +302,43 @@ nutrition:
     calcium: 14
     potassium: 14
     zinc: 14
-    iron: 13
+    iron: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 94.3
+    ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.342
-    estimatedShare: 0.056
+    load: 1.423
+    estimatedShare: 0.125
     ratios:
-      oligos: 0.969
+      oligos: 0.971
       fructose: 1.256
-      polyols: 0.375
+      polyols: 1.059
       lactose: 0
     perServing:
       fructan_g: 0.167
       gos_g: 0.044
       excessFructose_g: 0.188
       lactose_g: 0
-      sorbitol_g: 0.017
-      mannitol_g: 0.075
-      total_g: 0.492
+      sorbitol_g: 0.033
+      mannitol_g: 0.212
+      total_g: 0.645
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

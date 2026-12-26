@@ -122,23 +122,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 790
+    energyKcal: 192
+    energyKj: 803
     protein_g: 2.7
     fat_g: 16.5
     satFat_g: 2.2
-    carbs_g: 9.2
+    carbs_g: 9.5
     fiber_g: 2.6
     sugar_g: 4.4
     sodium_mg: 226
-    availableCarb_g: 6.5
+    availableCarb_g: 6.9
   glycemic:
-    gi: 40
+    gi: 38
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 34
   nutriScore:
     grade: A
     points: -2
@@ -153,19 +153,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55
-    nr: 68.7
-    lim: 13.7
+    nrf: 53.9
+    nr: 67.4
+    lim: 13.4
     penalties:
-      satFat: 5.9
+      satFat: 5.8
       freeSugar: 2.5
-      sodium: 5.2
-    coverage: 1
+      sodium: 5.1
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 64
+        pct: 63
       - name: "salted sunflower seeds"
-        pct: 12
+        pct: 13
       - name: "Dijon mustard"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,37 +181,35 @@ nutrition:
     pantothenicAcid: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 81.7
+    minimallyProcessedPct: 81.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.744
-    estimatedShare: 0.001
+    load: 0.604
+    estimatedShare: 0.002
     ratios:
       oligos: 0.155
       fructose: 0.48
-      polyols: 0.438
+      polyols: 0.124
       lactose: 0
     perServing:
       fructan_g: 0.037
       gos_g: 0.006
       excessFructose_g: 0.072
       lactose_g: 0
-      sorbitol_g: 0.053
-      mannitol_g: 0.088
-      total_g: 0.255
+      sorbitol_g: 0.025
+      mannitol_g: 0.004
+      total_g: 0.143
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

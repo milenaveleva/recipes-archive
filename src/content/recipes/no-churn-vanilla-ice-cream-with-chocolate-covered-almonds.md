@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 165
-    energyKj: 689
+    energyKcal: 167
+    energyKj: 698
     protein_g: 3.5
     fat_g: 11.5
     satFat_g: 1.1
@@ -82,12 +82,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.3
-    nr: 38.1
-    lim: 15.8
+    nrf: 22
+    nr: 37.6
+    lim: 15.6
     penalties:
       satFat: 3.4
-      freeSugar: 12
+      freeSugar: 11.9
       sodium: 0.3
     coverage: 1
     energySources:
@@ -104,8 +104,8 @@ nutrition:
     copper: 16
     manganese: 12
   processing:
-    minimallyProcessedPct: 55.7
-    ultraProcessedPct: 44.3
+    minimallyProcessedPct: 55.9
+    ultraProcessedPct: 44.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -136,7 +136,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

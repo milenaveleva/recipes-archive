@@ -46,8 +46,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 20
-    energyKj: 84
+    energyKcal: 23
+    energyKj: 94
     protein_g: 0.3
     fat_g: 0
     satFat_g: 0
@@ -76,19 +76,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 86.6
-    nr: 99.5
-    lim: 12.9
+    nrf: 77.3
+    nr: 88.7
+    lim: 11.5
     penalties:
       satFat: 0.2
-      freeSugar: 11.1
-      sodium: 1.5
+      freeSugar: 9.9
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "fresh lychees"
-        pct: 91
+        pct: 90
       - name: "black tea"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -101,30 +101,28 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.795
-    estimatedShare: 0
+    load: 0.016
+    estimatedShare: 1
     ratios:
       oligos: 0.016
       fructose: 0
-      polyols: 0.795
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.003
       gos_g: 0.001
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.159
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.162
+      total_g: 0.003
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

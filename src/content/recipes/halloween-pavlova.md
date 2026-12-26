@@ -116,8 +116,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1976
+    energyKcal: 492
+    energyKj: 2060
     protein_g: 6.2
     fat_g: 25.6
     satFat_g: 3.6
@@ -146,17 +146,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -11.3
-    nr: 16.4
-    lim: 27.7
+    nrf: -10.9
+    nr: 15.7
+    lim: 26.6
     penalties:
-      satFat: 3.8
-      freeSugar: 23.4
+      satFat: 3.6
+      freeSugar: 22.5
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 43
+        pct: 44
       - name: "pecans"
         pct: 18
       - name: "plant-based whipping cream"
@@ -171,8 +171,8 @@ nutrition:
     selenium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 22.9
+    minimallyProcessedPct: 78.1
+    ultraProcessedPct: 21.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

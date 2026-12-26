@@ -81,22 +81,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 214
-    energyKj: 897
+    energyKj: 896
     protein_g: 4.4
     fat_g: 12.3
     satFat_g: 1.7
     carbs_g: 22.9
     fiber_g: 2.8
     sugar_g: 6.4
-    sodium_mg: 777
-    availableCarb_g: 20
+    sodium_mg: 778
+    availableCarb_g: 20.1
   glycemic:
     gi: 46
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 36
   nutriScore:
     grade: B
     points: 2
@@ -104,14 +104,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 27.6
-    nr: 48.3
+    nrf: 26.9
+    nr: 47.8
     lim: 20.8
     penalties:
       satFat: 4.1
@@ -129,20 +129,20 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 43
-    manganese: 34
-    vitE: 27
-    copper: 20
+    manganese: 36
+    vitE: 24
+    copper: 21
     vitB6: 17
+    folate: 14
     iron: 14
     thiamin: 13
-    folate: 13
     vitA: 12
     niacin: 12
-    vitC: 10
+    vitC: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 67.5
-    ultraProcessedPct: 32.5
+    minimallyProcessedPct: 67.8
+    ultraProcessedPct: 32.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -178,6 +178,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -118,16 +118,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 384
-    energyKj: 1608
-    protein_g: 36.6
+    energyKcal: 374
+    energyKj: 1565
+    protein_g: 35.1
     fat_g: 14.8
     satFat_g: 2.2
-    carbs_g: 29.8
+    carbs_g: 28.9
     fiber_g: 7.4
-    sugar_g: 1.7
+    sugar_g: 1.2
     sodium_mg: 172
-    availableCarb_g: 22.5
+    availableCarb_g: 21.5
   glycemic:
     gi: 35
     gl: 7
@@ -142,37 +142,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.6
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
     score: 7
     band: moderate
-    nrf: 52.1
-    nr: 57
-    lim: 4.8
+    nrf: 51.4
+    nr: 56.4
+    lim: 5
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 0.1
-      sodium: 1.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "white beans"
         pct: 32
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "cod fillet"
-        pct: 30
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 112
     manganese: 45
-    niacin: 41
+    niacin: 40
     copper: 35
-    vitE: 28
     magnesium: 24
+    vitE: 23
     potassium: 23
     folate: 21
     iron: 18
@@ -213,7 +213,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

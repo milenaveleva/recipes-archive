@@ -97,8 +97,8 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: olive oil
-    grams: 45.6
-    fdcId: 171413
+    grams: 47.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 500 ml reduced-fat coconut milk
@@ -131,11 +131,11 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2104
+    energyKcal: 530
+    energyKj: 2219
     protein_g: 8.6
-    fat_g: 35.4
-    satFat_g: 13.4
+    fat_g: 35.8
+    satFat_g: 13.7
     carbs_g: 47
     fiber_g: 7.4
     sugar_g: 14.3
@@ -162,13 +162,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68
-    nr: 86.5
-    lim: 18.5
+    nrf: 67.2
+    nr: 85
+    lim: 17.8
     penalties:
-      satFat: 13.4
-      freeSugar: 1.9
-      sodium: 3.2
+      satFat: 12.9
+      freeSugar: 1.8
+      sodium: 3
     coverage: 1
     energySources:
       - name: "butternut squash"
@@ -180,26 +180,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 162
-    manganese: 69
-    vitC: 66
-    copper: 57
-    magnesium: 48
-    vitE: 47
-    niacin: 37
+    vitA: 171
+    manganese: 72
+    vitC: 70
+    copper: 59
+    magnesium: 49
+    vitE: 46
+    niacin: 38
     vitB6: 30
-    thiamin: 28
-    iron: 28
-    potassium: 27
+    thiamin: 29
+    iron: 29
+    potassium: 29
+    pantothenicAcid: 28
     vitK: 25
-    pantothenicAcid: 23
-    phosphorus: 22
-    folate: 20
+    folate: 23
+    phosphorus: 23
     zinc: 17
     calcium: 13
   processing:
-    minimallyProcessedPct: 79.3
-    ultraProcessedPct: 20.7
+    minimallyProcessedPct: 78.9
+    ultraProcessedPct: 21.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

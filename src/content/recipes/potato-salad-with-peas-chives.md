@@ -75,7 +75,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 6 tbsp chives, fresh, chopped
@@ -97,20 +97,20 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 626
-    protein_g: 5.3
+    energyKcal: 135
+    energyKj: 567
+    protein_g: 5.1
     fat_g: 2.9
     satFat_g: 0.8
-    carbs_g: 25.5
-    fiber_g: 2
-    sugar_g: 2.3
+    carbs_g: 23.3
+    fiber_g: 1.9
+    sugar_g: 2.2
     sodium_mg: 48
-    availableCarb_g: 23.4
+    availableCarb_g: 21.3
   glycemic:
-    gi: 70
-    gl: 16
-    giBand: high
+    gi: 69
+    gl: 15
+    giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
@@ -128,51 +128,51 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 45.8
-    lim: 4.1
+    nrf: 45.8
+    nr: 50.3
+    lim: 4.6
     penalties:
-      satFat: 2.7
+      satFat: 3
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "small red new potatoes"
-        pct: 70
+        pct: 68
       - name: "Greek yogurt"
-        pct: 15
+        pct: 16
       - name: "garlic-infused olive oil"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     potassium: 15
     vitC: 14
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.677
-    estimatedShare: 0.997
+    load: 0.904
+    estimatedShare: 1
     ratios:
       oligos: 0.677
       fructose: 0.017
       polyols: 0.25
-      lactose: 0.589
+      lactose: 0.904
     perServing:
       fructan_g: 0.131
       gos_g: 0.005
       excessFructose_g: 0.003
-      lactose_g: 0.589
+      lactose_g: 0.904
       sorbitol_g: 0
       mannitol_g: 0.05
-      total_g: 0.777
+      total_g: 1.092
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -180,7 +180,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

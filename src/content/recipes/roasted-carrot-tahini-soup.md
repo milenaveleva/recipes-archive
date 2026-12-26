@@ -49,7 +49,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: black pepper, to taste
@@ -159,14 +159,14 @@ ingredients:
     grams: 15
     fdcId: 170556
     matchConfidence: high
-    cooking: raw
+    cooking: baked
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1261
+    energyKcal: 306
+    energyKj: 1280
     protein_g: 7.1
     fat_g: 21
-    satFat_g: 5
+    satFat_g: 5.1
     carbs_g: 25.8
     fiber_g: 7.2
     sugar_g: 10.3
@@ -193,19 +193,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.8
-    nr: 92.9
-    lim: 20.2
+    nrf: 71.7
+    nr: 91.7
+    lim: 20
     penalties:
       satFat: 8.3
       freeSugar: 0.4
-      sodium: 11.5
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 36
+        pct: 37
       - name: "carrots"
-        pct: 23
+        pct: 21
       - name: "garlic-infused olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -217,11 +217,11 @@ nutrition:
     vitK: 36
     thiamin: 31
     niacin: 28
-    phosphorus: 22
+    phosphorus: 21
     riboflavin: 19
     vitB6: 18
+    vitE: 17
     magnesium: 17
-    vitE: 16
     potassium: 16
     zinc: 16
     pantothenicAcid: 15
@@ -230,8 +230,8 @@ nutrition:
     calcium: 12
     iron: 12
   processing:
-    minimallyProcessedPct: 88.3
-    ultraProcessedPct: 11.7
+    minimallyProcessedPct: 87.7
+    ultraProcessedPct: 12.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -239,24 +239,24 @@ nutrition:
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 4.727
-    estimatedShare: 0.207
+    load: 8.814
+    estimatedShare: 1
     ratios:
-      oligos: 4.727
+      oligos: 4.747
       fructose: 0.368
-      polyols: 1.7
+      polyols: 8.814
       lactose: 0
     perServing:
-      fructan_g: 0.829
+      fructan_g: 0.833
       gos_g: 0.257
       excessFructose_g: 0.055
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.34
-      total_g: 1.482
+      sorbitol_g: 0.183
+      mannitol_g: 1.763
+      total_g: 3.091
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -268,6 +268,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

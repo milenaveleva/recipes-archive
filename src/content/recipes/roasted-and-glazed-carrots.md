@@ -45,8 +45,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 308
+    energyKcal: 71
+    energyKj: 297
     protein_g: 1.1
     fat_g: 2.8
     satFat_g: 0.4
@@ -69,25 +69,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 9
     band: high
-    nrf: 148.9
-    nr: 159.3
-    lim: 10.4
+    nrf: 150.6
+    nr: 161.4
+    lim: 10.8
     penalties:
-      satFat: 2.6
-      freeSugar: 3.1
-      sodium: 4.6
+      satFat: 2.7
+      freeSugar: 3.2
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "medium carrots"
-        pct: 63
+        pct: 62
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "sugar"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -102,30 +102,29 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
+    rating: 9
+    band: high
     lowFodmap: false
-    load: 1.375
-    estimatedShare: 0
+    load: 5.898
+    estimatedShare: 1
     ratios:
-      oligos: 1.375
+      oligos: 1.388
       fructose: 0
-      polyols: 1.138
+      polyols: 5.898
       lactose: 0
     perServing:
-      fructan_g: 0.265
+      fructan_g: 0.268
       gos_g: 0.01
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.228
-      total_g: 0.503
+      sorbitol_g: 0.122
+      mannitol_g: 1.18
+      total_g: 1.579
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

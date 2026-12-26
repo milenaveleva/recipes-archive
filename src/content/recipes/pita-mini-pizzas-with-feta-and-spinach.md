@@ -83,7 +83,7 @@ ingredients:
     quantity: 8
     item: cherry tomatoes
     grams: 136
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 30 g fresh baby spinach
@@ -106,16 +106,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1209
-    protein_g: 13.6
+    energyKcal: 293
+    energyKj: 1227
+    protein_g: 13.4
     fat_g: 9.2
-    satFat_g: 4.7
-    carbs_g: 41.3
-    fiber_g: 5.9
-    sugar_g: 5
-    sodium_mg: 702
-    availableCarb_g: 35.5
+    satFat_g: 4.8
+    carbs_g: 42
+    fiber_g: 5.8
+    sugar_g: 5.4
+    sodium_mg: 701
+    availableCarb_g: 36.3
   glycemic:
     gi: 53
     gl: 19
@@ -137,13 +137,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.8
-    nr: 51.1
-    lim: 20.4
+    nrf: 31.9
+    nr: 51.9
+    lim: 20
     penalties:
-      satFat: 8.2
+      satFat: 8.1
       freeSugar: 1.6
-      sodium: 10.6
+      sodium: 10.4
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
@@ -151,33 +151,33 @@ nutrition:
       - name: "feta"
         pct: 16
       - name: "grated mozzarella"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 60
     manganese: 56
     vitK: 34
-    niacin: 31
+    niacin: 30
     copper: 30
     thiamin: 24
     riboflavin: 22
-    iron: 20
     vitB6: 19
+    iron: 19
     phosphorus: 19
     zinc: 18
+    vitC: 16
     pantothenicAcid: 16
     calcium: 16
     magnesium: 16
-    vitC: 14
-    vitA: 12
+    vitA: 14
+    vitE: 13
     folate: 12
-    vitE: 11
     vitB12: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 4.9
-    ultraProcessedPct: 63.9
+    minimallyProcessedPct: 6
+    ultraProcessedPct: 63.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -191,12 +191,12 @@ nutrition:
     load: 2.589
     estimatedShare: 0
     ratios:
-      oligos: 1.171
+      oligos: 1.173
       fructose: 2.589
       polyols: 0
       lactose: 0.045
     perServing:
-      fructan_g: 0.205
+      fructan_g: 0.206
       gos_g: 0.138
       excessFructose_g: 0.388
       lactose_g: 0.045
@@ -209,10 +209,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

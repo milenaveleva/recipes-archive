@@ -123,28 +123,28 @@ ingredients:
     item: zest of 1 lemon
     note: optional
     grams: 2
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 689
-    energyKj: 2884
-    protein_g: 30.8
+    energyKcal: 651
+    energyKj: 2723
+    protein_g: 30.3
     fat_g: 16.8
     satFat_g: 2.4
-    carbs_g: 108.5
+    carbs_g: 105.5
     fiber_g: 20.8
-    sugar_g: 21.7
-    sodium_mg: 609
-    availableCarb_g: 86.8
+    sugar_g: 21.6
+    sodium_mg: 619
+    availableCarb_g: 83.8
   glycemic:
-    gi: 18
+    gi: 19
     gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -1
@@ -159,45 +159,45 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.4
-    nr: 68.1
-    lim: 7.6
+    nrf: 63.5
+    nr: 71.6
+    lim: 8.1
     penalties:
-      satFat: 1.8
-      freeSugar: 2
-      sodium: 3.8
+      satFat: 1.9
+      freeSugar: 2.1
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "red lentils"
         pct: 58
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 18
       - name: "carrots"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 153
-    copper: 127
-    manganese: 114
+    copper: 128
+    manganese: 116
     vitK: 56
-    niacin: 52
+    niacin: 51
     iron: 48
     thiamin: 41
     vitB6: 40
-    folate: 39
+    folate: 40
     zinc: 39
-    potassium: 33
-    vitE: 32
-    phosphorus: 32
+    potassium: 35
+    phosphorus: 33
     vitC: 29
+    vitE: 27
     magnesium: 25
     riboflavin: 20
-    pantothenicAcid: 14
-    calcium: 13
+    pantothenicAcid: 19
+    calcium: 14
   processing:
-    minimallyProcessedPct: 95.6
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 3.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -207,21 +207,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.029
-    estimatedShare: 0.444
+    load: 34.032
+    estimatedShare: 0.443
     ratios:
-      oligos: 34.029
-      fructose: 0.267
-      polyols: 6.3
+      oligos: 34.032
+      fructose: 0.26
+      polyols: 13.833
       lactose: 0
     perServing:
-      fructan_g: 5.952
-      gos_g: 1.368
-      excessFructose_g: 0.04
+      fructan_g: 5.954
+      gos_g: 1.367
+      excessFructose_g: 0.039
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 1.26
-      total_g: 8.62
+      sorbitol_g: 0.193
+      mannitol_g: 2.767
+      total_g: 10.32
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

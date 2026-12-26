@@ -67,7 +67,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: grilled
   - raw: 180 ml low-FODMAP vegetable broth
@@ -90,16 +90,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 701
-    protein_g: 5.6
+    energyKcal: 166
+    energyKj: 695
+    protein_g: 5.5
     fat_g: 10
-    satFat_g: 1.4
-    carbs_g: 15.2
+    satFat_g: 1.6
+    carbs_g: 14.6
     fiber_g: 1.8
     sugar_g: 0.7
     sodium_mg: 220
-    availableCarb_g: 13.4
+    availableCarb_g: 12.8
   glycemic:
     gi: 54
     gl: 7
@@ -119,34 +119,33 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.3
-    nr: 40.3
-    lim: 10
+    nrf: 24.3
+    nr: 34.9
+    lim: 10.5
     penalties:
-      satFat: 4.2
+      satFat: 4.7
       freeSugar: 0
       sodium: 5.7
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 48
+        pct: 49
       - name: "whole-wheat breadcrumbs"
         pct: 39
       - name: "littleneck clams"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 134
     selenium: 26
     manganese: 26
-    iron: 17
     niacin: 14
+    vitE: 13
     vitK: 12
     copper: 12
-    vitE: 11
     magnesium: 11
   processing:
     minimallyProcessedPct: 99.6
@@ -179,12 +178,11 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

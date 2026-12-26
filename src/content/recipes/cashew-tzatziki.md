@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 558
+    energyKcal: 141
+    energyKj: 589
     protein_g: 4.4
     fat_g: 10.3
     satFat_g: 1.8
@@ -102,17 +102,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.1
-    nr: 36.4
-    lim: 7.2
+    nrf: 27.6
+    nr: 34.4
+    lim: 6.9
     penalties:
-      satFat: 6.8
+      satFat: 6.5
       freeSugar: 0.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 97
+        pct: 96
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -136,7 +136,7 @@ nutrition:
     ratios:
       oligos: 3.115
       fructose: 0.149
-      polyols: 0.058
+      polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.229
@@ -144,8 +144,8 @@ nutrition:
       excessFructose_g: 0.022
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.012
-      total_g: 0.922
+      mannitol_g: 0.001
+      total_g: 0.912
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

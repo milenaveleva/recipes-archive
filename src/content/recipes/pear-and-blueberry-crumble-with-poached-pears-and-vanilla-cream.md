@@ -114,7 +114,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 50 g ground almonds
@@ -212,7 +212,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for the cream
-    grams: 18.8
+    grams: 18
     milliliters: 19.710804399999997
     fdcId: 92008112
     matchConfidence: high
@@ -308,19 +308,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 838
-    energyKj: 3506
-    protein_g: 11.5
-    fat_g: 36.1
+    energyKcal: 811
+    energyKj: 3393
+    protein_g: 11.3
+    fat_g: 35.7
     satFat_g: 5
-    carbs_g: 124.3
-    fiber_g: 13.5
-    sugar_g: 70.9
+    carbs_g: 119.3
+    fiber_g: 12.5
+    sugar_g: 67.9
     sodium_mg: 35
-    availableCarb_g: 106.9
+    availableCarb_g: 100.9
   glycemic:
-    gi: 58
-    gl: 61
+    gi: 59
+    gl: 59
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -338,44 +338,44 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.4
-    nr: 25.9
-    lim: 13.5
+    nrf: 12.1
+    nr: 26
+    lim: 13.9
     penalties:
-      satFat: 3
-      freeSugar: 10.3
+      satFat: 3.1
+      freeSugar: 10.7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "honey"
-        pct: 17
+        pct: 20
       - name: "whole-wheat flour"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 68
-    vitE: 66
-    copper: 51
+    manganese: 87
+    vitE: 65
+    copper: 57
     vitK: 27
+    niacin: 26
     magnesium: 26
-    niacin: 25
-    selenium: 18
+    phosphorus: 21
+    zinc: 20
+    selenium: 20
+    thiamin: 19
     riboflavin: 17
     iron: 17
-    phosphorus: 17
-    zinc: 16
-    thiamin: 15
+    pantothenicAcid: 14
+    vitB6: 14
     potassium: 13
     vitC: 12
-    vitB6: 12
-    pantothenicAcid: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 91.7
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 91.4
+    ultraProcessedPct: 6.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -385,21 +385,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 99.714
+    load: 99.021
     estimatedShare: 0
     ratios:
-      oligos: 2.515
+      oligos: 2.539
       fructose: 74.222
-      polyols: 25.492
+      polyols: 24.799
       lactose: 0.004
     perServing:
-      fructan_g: 0.409
-      gos_g: 0.342
+      fructan_g: 0.417
+      gos_g: 0.341
       excessFructose_g: 11.133
       lactose_g: 0.004
-      sorbitol_g: 5.098
+      sorbitol_g: 4.96
       mannitol_g: 0
-      total_g: 16.986
+      total_g: 16.855
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -414,8 +414,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

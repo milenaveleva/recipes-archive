@@ -164,23 +164,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 592
-    energyKj: 2478
+    energyKcal: 588
+    energyKj: 2461
     protein_g: 24.5
     fat_g: 27.1
     satFat_g: 5.9
-    carbs_g: 69.2
-    fiber_g: 12.6
-    sugar_g: 28.5
+    carbs_g: 69.1
+    fiber_g: 13.4
+    sugar_g: 27.3
     sodium_mg: 60
-    availableCarb_g: 54.5
+    availableCarb_g: 53.5
   glycemic:
     gi: 44
-    gl: 24
+    gl: 23
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 2
@@ -194,8 +194,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.7
-    nr: 38.1
+    nrf: 33.4
+    nr: 38.9
     lim: 5.5
     penalties:
       satFat: 5
@@ -208,7 +208,7 @@ nutrition:
       - name: "walnuts"
         pct: 18
       - name: "steel-cut oats"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -246,15 +246,15 @@ nutrition:
       oligos: 3.552
       fructose: 0.494
       polyols: 10.349
-      lactose: 3.13
+      lactose: 4.8
     perServing:
       fructan_g: 0.662
       gos_g: 0.244
       excessFructose_g: 0.074
-      lactose_g: 3.13
+      lactose_g: 4.8
       sorbitol_g: 2.07
       mannitol_g: 0
-      total_g: 6.179
+      total_g: 7.849
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

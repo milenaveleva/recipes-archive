@@ -67,8 +67,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 682
+    energyKcal: 168
+    energyKj: 701
     protein_g: 2.4
     fat_g: 0.8
     satFat_g: 0.2
@@ -97,21 +97,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 105.7
-    nr: 121.7
-    lim: 16
+    nrf: 102.9
+    nr: 118.5
+    lim: 15.6
     penalties:
       satFat: 0.5
-      freeSugar: 14.3
+      freeSugar: 13.9
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 44
+        pct: 45
       - name: "orange juice"
         pct: 22
       - name: "mango"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -137,28 +137,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.033
-    estimatedShare: 0
+    load: 11.419
+    estimatedShare: 0.038
     ratios:
-      oligos: 2.324
+      oligos: 2.331
       fructose: 11.033
-      polyols: 0.61
+      polyols: 3.163
       lactose: 0
     perServing:
-      fructan_g: 0.46
+      fructan_g: 0.461
       gos_g: 0.005
       excessFructose_g: 1.655
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.122
-      total_g: 2.242
+      sorbitol_g: 0.077
+      mannitol_g: 0.633
+      total_g: 2.831
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

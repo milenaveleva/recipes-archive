@@ -51,7 +51,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 6 cloves garlic
@@ -94,11 +94,11 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 963
+    energyKcal: 229
+    energyKj: 959
     protein_g: 5.5
     fat_g: 15.1
-    satFat_g: 2.1
+    satFat_g: 2.3
     carbs_g: 19.8
     fiber_g: 3.8
     sugar_g: 11.3
@@ -125,18 +125,18 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.2
-    nr: 66.3
-    lim: 9.1
+    nrf: 57.6
+    nr: 67.1
+    lim: 9.5
     penalties:
-      satFat: 4.6
+      satFat: 5
       freeSugar: 0.1
       sodium: 4.4
     coverage: 1
     energySources:
-      - name: "pumpkin"
-        pct: 40
       - name: "olive oil"
+        pct: 40
+      - name: "pumpkin"
         pct: 39
       - name: "plant-based cooking cream"
         pct: 17
@@ -144,7 +144,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 51
-    vitE: 25
+    vitE: 27
     copper: 23
     potassium: 17
     manganese: 17
@@ -156,8 +156,8 @@ nutrition:
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 81.9
-    ultraProcessedPct: 18.1
+    minimallyProcessedPct: 81.5
+    ultraProcessedPct: 18.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -189,6 +189,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

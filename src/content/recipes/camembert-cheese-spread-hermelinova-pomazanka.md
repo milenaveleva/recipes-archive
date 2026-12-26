@@ -77,8 +77,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 975
+    energyKcal: 230
+    energyKj: 961
     protein_g: 14.9
     fat_g: 17.6
     satFat_g: 10.7
@@ -108,13 +108,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13
-    nr: 42.7
-    lim: 29.8
+    nrf: 13.1
+    nr: 43.4
+    lim: 30.2
     penalties:
-      satFat: 23
+      satFat: 23.3
       freeSugar: 0
-      sodium: 6.8
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "Camembert"
@@ -138,36 +138,35 @@ nutrition:
     vitB6: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 28
+    minimallyProcessedPct: 28.1
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.347
-    estimatedShare: 0
+    load: 1.869
+    estimatedShare: 0.802
     ratios:
       oligos: 0.847
       fructose: 0
       polyols: 0
-      lactose: 1.347
+      lactose: 1.869
     perServing:
       fructan_g: 0.16
       gos_g: 0.01
       excessFructose_g: 0
-      lactose_g: 1.347
+      lactose_g: 1.869
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.517
+      total_g: 2.039
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

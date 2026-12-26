@@ -57,8 +57,8 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 685
+    energyKcal: 173
+    energyKj: 723
     protein_g: 2.4
     fat_g: 13.2
     satFat_g: 3.7
@@ -87,19 +87,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -1.1
-    nr: 21.4
-    lim: 22.4
+    nrf: -1
+    nr: 20.3
+    lim: 21.3
     penalties:
-      satFat: 11.3
-      freeSugar: 10.6
+      satFat: 10.7
+      freeSugar: 10.1
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "semisweet chocolate"
-        pct: 53
+        pct: 56
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 35
       - name: "eggs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -107,8 +107,8 @@ nutrition:
   micronutrients:
     vitE: 11
   processing:
-    minimallyProcessedPct: 47.2
-    ultraProcessedPct: 52.8
+    minimallyProcessedPct: 44.4
+    ultraProcessedPct: 55.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

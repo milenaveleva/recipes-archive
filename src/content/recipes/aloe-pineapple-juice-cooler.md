@@ -64,8 +64,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 139
-    energyKj: 582
+    energyKcal: 142
+    energyKj: 595
     protein_g: 1
     fat_g: 0.3
     satFat_g: 0
@@ -94,17 +94,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.1
-    nr: 45.3
-    lim: 37.1
+    nrf: 7.9
+    nr: 44.3
+    lim: 36.3
     penalties:
       satFat: 0.1
-      freeSugar: 36.8
+      freeSugar: 36
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "pineapple juice"
-        pct: 97
+        pct: 96
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -143,7 +143,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

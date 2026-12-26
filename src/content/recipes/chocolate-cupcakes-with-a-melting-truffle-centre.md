@@ -177,14 +177,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 531
-    energyKj: 2222
+    energyKcal: 536
+    energyKj: 2242
     protein_g: 7.4
     fat_g: 30.6
     satFat_g: 9.7
     carbs_g: 60
     fiber_g: 5.2
-    sugar_g: 43.3
+    sugar_g: 43.2
     sodium_mg: 144
     availableCarb_g: 54.8
   glycemic:
@@ -208,18 +208,18 @@ nutrition:
     score: 2
     band: poor
     nrf: 0
-    nr: 26.1
-    lim: 26.1
+    nr: 25.9
+    lim: 25.8
     penalties:
-      satFat: 9.1
-      freeSugar: 15.8
+      satFat: 9
+      freeSugar: 15.6
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 22
+        pct: 24
       - name: "dark chocolate"
-        pct: 19
+        pct: 18
       - name: "sunflower oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -237,8 +237,8 @@ nutrition:
     riboflavin: 13
     vitB12: 10
   processing:
-    minimallyProcessedPct: 66.3
-    ultraProcessedPct: 33.7
+    minimallyProcessedPct: 67.4
+    ultraProcessedPct: 32.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -272,7 +272,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

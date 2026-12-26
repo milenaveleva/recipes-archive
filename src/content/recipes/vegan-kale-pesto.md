@@ -85,18 +85,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 91
-    energyKj: 383
+    energyKcal: 93
+    energyKj: 389
     protein_g: 1.5
     fat_g: 9
     satFat_g: 1.1
-    carbs_g: 2.1
+    carbs_g: 2
     fiber_g: 1
     sugar_g: 0.4
     sodium_mg: 7
     availableCarb_g: 1.1
   glycemic:
-    gi: 13
+    gi: 15
     gl: 0
     giBand: low
     glBand: low
@@ -115,19 +115,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 46.7
-    lim: 6.6
+    nrf: 39.4
+    nr: 45.9
+    lim: 6.5
     penalties:
-      satFat: 6.1
+      satFat: 6
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 66
+        pct: 65
       - name: "pine nuts"
-        pct: 23
+        pct: 24
       - name: "nutritional yeast"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -153,16 +153,16 @@ nutrition:
     ratios:
       oligos: 0.09
       fructose: 0.028
-      polyols: 0.033
+      polyols: 0.028
       lactose: 0
     perServing:
       fructan_g: 0.021
       gos_g: 0.005
       excessFructose_g: 0.004
       lactose_g: 0
-      sorbitol_g: 0.007
+      sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 0.037
+      total_g: 0.036
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -171,7 +171,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

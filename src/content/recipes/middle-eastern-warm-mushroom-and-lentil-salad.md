@@ -128,16 +128,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 538
-    energyKj: 2252
-    protein_g: 24.8
+    energyKcal: 528
+    energyKj: 2208
+    protein_g: 24.4
     fat_g: 28.5
     satFat_g: 6.5
-    carbs_g: 49.7
+    carbs_g: 48.1
     fiber_g: 9.5
-    sugar_g: 4.4
+    sugar_g: 4.3
     sodium_mg: 490
-    availableCarb_g: 40.3
+    availableCarb_g: 38.6
   glycemic:
     gi: 19
     gl: 7
@@ -159,21 +159,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.4
-    nr: 43.5
-    lim: 10.1
+    nrf: 33.9
+    nr: 44.2
+    lim: 10.3
     penalties:
-      satFat: 6
+      satFat: 6.1
       freeSugar: 0.1
       sodium: 4
     coverage: 1
     energySources:
       - name: "green lentils"
-        pct: 41
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "walnuts"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,7 +182,7 @@ nutrition:
     manganese: 77
     riboflavin: 55
     folate: 54
-    niacin: 53
+    niacin: 52
     selenium: 45
     pantothenicAcid: 43
     thiamin: 42
@@ -199,7 +199,7 @@ nutrition:
     choline: 16
     calcium: 15
   processing:
-    minimallyProcessedPct: 87.5
+    minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -213,7 +213,7 @@ nutrition:
     ratios:
       oligos: 10.113
       fructose: 1.286
-      polyols: 6.297
+      polyols: 6.725
       lactose: 0.008
     perServing:
       fructan_g: 1.692
@@ -221,8 +221,8 @@ nutrition:
       excessFructose_g: 0.193
       lactose_g: 0.008
       sorbitol_g: 0.069
-      mannitol_g: 1.259
-      total_g: 3.857
+      mannitol_g: 1.345
+      total_g: 3.942
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

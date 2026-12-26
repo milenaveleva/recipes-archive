@@ -134,15 +134,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1258
+    energyKcal: 291
+    energyKj: 1218
     protein_g: 10.8
     fat_g: 14.7
     satFat_g: 2.6
     carbs_g: 32.3
     fiber_g: 5.9
     sugar_g: 7.3
-    sodium_mg: 345
+    sodium_mg: 349
     availableCarb_g: 25.5
   glycemic:
     gi: 59
@@ -165,19 +165,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.3
-    nr: 73.6
-    lim: 10.3
+    nrf: 66.3
+    nr: 77
+    lim: 10.7
     penalties:
-      satFat: 4.3
+      satFat: 4.5
       freeSugar: 1
-      sodium: 5
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "eggs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,59 +189,58 @@ nutrition:
     selenium: 36
     vitE: 33
     niacin: 28
-    vitC: 24
-    copper: 20
+    vitC: 25
+    copper: 21
     thiamin: 19
     riboflavin: 19
+    pantothenicAcid: 17
     vitB6: 17
+    magnesium: 16
     phosphorus: 16
-    pantothenicAcid: 15
     choline: 15
-    magnesium: 15
+    potassium: 15
     iron: 14
-    potassium: 14
     zinc: 13
     folate: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 63.8
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 64.4
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.038
-    estimatedShare: 0
+    load: 6.639
+    estimatedShare: 0.618
     ratios:
-      oligos: 2.165
-      fructose: 0.434
-      polyols: 5.038
+      oligos: 2.174
+      fructose: 0.613
+      polyols: 6.639
       lactose: 0.027
     perServing:
-      fructan_g: 0.367
+      fructan_g: 0.369
       gos_g: 0.12
-      excessFructose_g: 0.065
+      excessFructose_g: 0.092
       lactose_g: 0.027
-      sorbitol_g: 0.055
-      mannitol_g: 1.008
-      total_g: 1.642
+      sorbitol_g: 0.111
+      mannitol_g: 1.328
+      total_g: 2.047
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

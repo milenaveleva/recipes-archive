@@ -50,7 +50,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 3
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 2¾ tbsp extra virgin olive oil
@@ -189,16 +189,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1134
-    energyKj: 4744
+    energyKcal: 1118
+    energyKj: 4676
     protein_g: 24.4
     fat_g: 48.6
     satFat_g: 13.7
     carbs_g: 153.7
     fiber_g: 16
-    sugar_g: 42.8
+    sugar_g: 42.7
     sodium_mg: 254
-    availableCarb_g: 137.7
+    availableCarb_g: 137.6
   glycemic:
     gi: 71
     gl: 97
@@ -219,21 +219,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.4
-    nr: 25.2
-    lim: 12.8
+    nrf: 12.5
+    nr: 25.5
+    lim: 13
     penalties:
-      satFat: 6
-      freeSugar: 5.8
+      satFat: 6.1
+      freeSugar: 5.9
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 39
       - name: "extra virgin olive oil"
         pct: 25
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -247,7 +247,7 @@ nutrition:
     magnesium: 46
     zinc: 46
     iron: 34
-    pantothenicAcid: 27
+    pantothenicAcid: 26
     vitB6: 26
     riboflavin: 25
     folate: 24
@@ -256,7 +256,7 @@ nutrition:
     calcium: 17
     potassium: 14
   processing:
-    minimallyProcessedPct: 91.2
+    minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -265,21 +265,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.354
+    load: 14.345
     estimatedShare: 0
     ratios:
-      oligos: 6.744
-      fructose: 14.35
-      polyols: 0.005
+      oligos: 6.743
+      fructose: 14.345
+      polyols: 0
       lactose: 0.009
     perServing:
       fructan_g: 1.494
       gos_g: 0.529
       excessFructose_g: 2.152
       lactose_g: 0.009
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.185
+      total_g: 4.183
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

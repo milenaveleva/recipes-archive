@@ -130,23 +130,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1409
-    protein_g: 18.7
+    energyKcal: 326
+    energyKj: 1364
+    protein_g: 18.5
     fat_g: 20.4
     satFat_g: 3.5
-    carbs_g: 20.7
-    fiber_g: 5.2
-    sugar_g: 4.2
+    carbs_g: 19.6
+    fiber_g: 5
+    sugar_g: 4.1
     sodium_mg: 372
-    availableCarb_g: 15.7
+    availableCarb_g: 14.6
   glycemic:
-    gi: 61
+    gi: 60
     gl: 9
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: 0
@@ -154,26 +154,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 7
     band: moderate
-    nrf: 53.4
-    nr: 63.4
-    lim: 10
+    nrf: 54.9
+    nr: 65.2
+    lim: 10.4
     penalties:
-      satFat: 5.2
+      satFat: 5.4
       freeSugar: 0
-      sodium: 4.8
+      sodium: 5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "baby potatoes"
-        pct: 17
+        pct: 16
       - name: "eggs"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -200,7 +200,7 @@ nutrition:
     magnesium: 14
     zinc: 13
   processing:
-    minimallyProcessedPct: 78.6
+    minimallyProcessedPct: 77.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -230,7 +230,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

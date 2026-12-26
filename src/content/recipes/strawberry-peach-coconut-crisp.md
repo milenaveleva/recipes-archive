@@ -23,7 +23,7 @@ ingredients:
     item: strawberries
     note: hulled and halved
     grams: 910
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 240 g yellow peaches, stoned and chopped, skin on
@@ -63,7 +63,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 160 g light brown sugar
@@ -90,7 +90,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 65
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 1/4 tsp ground cinnamon
@@ -115,19 +115,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1392
+    energyKcal: 332
+    energyKj: 1391
     protein_g: 3.1
-    fat_g: 13.6
-    satFat_g: 3.2
-    carbs_g: 52.6
-    fiber_g: 4.5
-    sugar_g: 31.6
-    sodium_mg: 5
-    availableCarb_g: 48
+    fat_g: 13.4
+    satFat_g: 3.3
+    carbs_g: 52.1
+    fiber_g: 4.6
+    sugar_g: 32.3
+    sodium_mg: 3
+    availableCarb_g: 47.5
   glycemic:
     gi: 66
-    gl: 32
+    gl: 31
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -145,30 +145,31 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.9
-    nr: 37.7
-    lim: 18.8
+    nrf: 24.2
+    nr: 43.3
+    lim: 19.1
     penalties:
-      satFat: 4.8
+      satFat: 5
       freeSugar: 14
-      sodium: 0.1
+      sodium: 0
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 28
+        pct: 29
       - name: "light brown sugar"
-        pct: 23
+        pct: 24
       - name: "brown rice flour"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 61
-    manganese: 45
-    vitE: 15
-    copper: 13
+    vitC: 79
+    manganese: 54
+    vitE: 16
+    copper: 16
     niacin: 12
-    magnesium: 11
+    vitB6: 10
+    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -176,35 +177,39 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 3.863
+    load: 1.209
     estimatedShare: 0
     ratios:
-      oligos: 0.818
-      fructose: 3.413
+      oligos: 0.83
+      fructose: 0.759
       polyols: 0.45
       lactose: 0
     perServing:
-      fructan_g: 0.154
-      gos_g: 0.036
-      excessFructose_g: 0.512
+      fructan_g: 0.158
+      gos_g: 0.035
+      excessFructose_g: 0.114
       lactose_g: 0
       sorbitol_g: 0.09
       mannitol_g: 0.037
-      total_g: 0.829
+      total_g: 0.435
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

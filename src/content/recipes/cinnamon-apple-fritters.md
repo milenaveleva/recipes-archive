@@ -105,9 +105,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2177
-    protein_g: 11.6
+    energyKcal: 514
+    energyKj: 2150
+    protein_g: 11.5
     fat_g: 22.1
     satFat_g: 3.1
     carbs_g: 71.7
@@ -135,26 +135,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.3
-    nr: 32.4
-    lim: 8.1
+    nrf: 22.6
+    nr: 30.7
+    lim: 8.2
     penalties:
       satFat: 3
-      freeSugar: 3.9
-      sodium: 1.1
+      freeSugar: 4
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "sunflower oil, for frying"
-        pct: 21
+        pct: 22
       - name: "apples"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 89
-    vitE: 49
+    vitE: 38
     selenium: 36
     copper: 34
     niacin: 29
@@ -178,21 +178,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.278
+    load: 42.296
     estimatedShare: 0
     ratios:
       oligos: 2.485
       fructose: 39.028
-      polyols: 2.25
+      polyols: 3.268
       lactose: 0
     perServing:
       fructan_g: 0.553
       gos_g: 0.193
       excessFructose_g: 5.854
       lactose_g: 0
-      sorbitol_g: 0.45
+      sorbitol_g: 0.654
       mannitol_g: 0
-      total_g: 7.05
+      total_g: 7.253
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -200,7 +200,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

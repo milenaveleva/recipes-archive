@@ -90,26 +90,26 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1178
+    energyKcal: 298
+    energyKj: 1245
     protein_g: 11
     fat_g: 12.9
     satFat_g: 1.3
-    carbs_g: 35.8
+    carbs_g: 37.4
     fiber_g: 5.8
-    sugar_g: 18.6
+    sugar_g: 22.8
     sodium_mg: 23
-    availableCarb_g: 29.8
+    availableCarb_g: 31.5
   glycemic:
-    gi: 47
+    gi: 46
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: D
-    points: 8
+    grade: E
+    points: 10
     category: beverage
     version: "2023"
     coverage: 1
@@ -120,19 +120,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 47.2
-    lim: 5
+    nrf: 39.9
+    nr: 44.6
+    lim: 4.7
     penalties:
-      satFat: 2.4
-      freeSugar: 2.3
-      sodium: 0.4
+      satFat: 2.3
+      freeSugar: 2.1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "plant-based Greek-style yogurt"
         pct: 30
       - name: "hemp hearts"
-        pct: 29
+        pct: 30
       - name: "Medjool date"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -150,8 +150,8 @@ nutrition:
     vitB6: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 65.6
-    ultraProcessedPct: 29.6
+    minimallyProcessedPct: 65.3
+    ultraProcessedPct: 30.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,7 +166,7 @@ nutrition:
     ratios:
       oligos: 2.626
       fructose: 9.129
-      polyols: 0.912
+      polyols: 0.225
       lactose: 0.011
     perServing:
       fructan_g: 0.439
@@ -174,8 +174,8 @@ nutrition:
       excessFructose_g: 1.369
       lactose_g: 0.011
       sorbitol_g: 0.045
-      mannitol_g: 0.182
-      total_g: 2.269
+      mannitol_g: 0
+      total_g: 2.087
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

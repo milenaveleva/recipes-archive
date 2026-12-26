@@ -94,23 +94,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 688
-    energyKj: 2877
-    protein_g: 21.5
+    energyKcal: 675
+    energyKj: 2825
+    protein_g: 21.4
     fat_g: 36.7
     satFat_g: 6.3
-    carbs_g: 74.2
+    carbs_g: 71.6
     fiber_g: 11.2
-    sugar_g: 4.8
+    sugar_g: 4.7
     sodium_mg: 304
-    availableCarb_g: 60.2
+    availableCarb_g: 57.6
   glycemic:
     gi: 46
-    gl: 29
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: B
     points: 1
@@ -125,13 +125,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.4
-    nr: 31.9
-    lim: 6.5
+    nrf: 24.9
+    nr: 31.5
+    lim: 6.6
     penalties:
       satFat: 4.6
       freeSugar: 0
-      sodium: 1.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -139,7 +139,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 22
       - name: "walnuts"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -151,9 +151,9 @@ nutrition:
     phosphorus: 43
     magnesium: 36
     zinc: 35
-    vitE: 32
     vitB6: 31
     thiamin: 28
+    vitE: 26
     pantothenicAcid: 25
     riboflavin: 22
     calcium: 21
@@ -161,7 +161,7 @@ nutrition:
     folate: 16
     potassium: 13
   processing:
-    minimallyProcessedPct: 91.4
+    minimallyProcessedPct: 91.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -171,20 +171,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 13.75
-    estimatedShare: 0
+    estimatedShare: 0.052
     ratios:
       oligos: 3.028
-      fructose: 1.183
+      fructose: 2.017
       polyols: 13.75
       lactose: 0.017
     perServing:
       fructan_g: 0.609
       gos_g: 0.086
-      excessFructose_g: 0.178
+      excessFructose_g: 0.303
       lactose_g: 0.017
-      sorbitol_g: 0.275
+      sorbitol_g: 0.151
       mannitol_g: 2.75
-      total_g: 3.914
+      total_g: 3.915
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

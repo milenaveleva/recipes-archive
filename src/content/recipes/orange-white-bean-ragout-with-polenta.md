@@ -114,8 +114,8 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: olive oil
-    grams: 1.8
-    fdcId: 171413
+    grams: 2.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -171,15 +171,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 613
-    energyKj: 2565
+    energyKj: 2567
     protein_g: 27.8
-    fat_g: 15.4
-    satFat_g: 2
+    fat_g: 15.7
+    satFat_g: 2.1
     carbs_g: 97.4
     fiber_g: 13.9
-    sugar_g: 11.9
-    sodium_mg: 465
-    availableCarb_g: 83
+    sugar_g: 11.5
+    sodium_mg: 468
+    availableCarb_g: 83.1
   glycemic:
     gi: 53
     gl: 40
@@ -201,46 +201,46 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 48.1
+    nrf: 42.5
+    nr: 48.9
     lim: 6.3
     penalties:
-      satFat: 1.6
+      satFat: 1.7
       freeSugar: 1.3
       sodium: 3.3
     coverage: 1
     energySources:
       - name: "cornmeal"
-        pct: 36
+        pct: 35
       - name: "white beans"
         pct: 20
       - name: "plain tofu"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 105
-    copper: 93
-    thiamin: 70
-    vitK: 46
-    folate: 46
+    manganese: 107
+    copper: 96
+    thiamin: 71
+    folate: 50
+    vitK: 47
     selenium: 46
     niacin: 45
-    iron: 39
-    magnesium: 38
+    iron: 40
+    magnesium: 39
     vitB6: 37
-    vitC: 33
+    pantothenicAcid: 35
+    vitC: 34
+    phosphorus: 33
     zinc: 33
-    pantothenicAcid: 32
-    phosphorus: 32
     calcium: 31
-    potassium: 24
+    potassium: 25
     riboflavin: 21
     choline: 15
     vitE: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 83.7
     ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
@@ -263,9 +263,9 @@ nutrition:
       gos_g: 0.57
       excessFructose_g: 0.511
       lactose_g: 0
-      sorbitol_g: 0.006
+      sorbitol_g: 0.004
       mannitol_g: 0.4
-      total_g: 7.067
+      total_g: 7.064
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

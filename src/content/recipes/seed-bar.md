@@ -84,8 +84,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 975
+    energyKcal: 240
+    energyKj: 1006
     protein_g: 6.4
     fat_g: 15.8
     satFat_g: 4.9
@@ -114,17 +114,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.7
-    nr: 42.5
-    lim: 22.8
+    nrf: 19.1
+    nr: 41.2
+    lim: 22.1
     penalties:
-      satFat: 10.5
-      freeSugar: 12.1
+      satFat: 10.2
+      freeSugar: 11.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 22
+        pct: 24
       - name: "sunflower seeds"
         pct: 17
       - name: "large unsweetened coconut flakes"

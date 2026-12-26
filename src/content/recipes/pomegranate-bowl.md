@@ -50,8 +50,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 213
-    energyKj: 891
+    energyKcal: 220
+    energyKj: 922
     protein_g: 3
     fat_g: 1.9
     satFat_g: 0.2
@@ -74,25 +74,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 26.3
-    nr: 46.5
-    lim: 20.2
+    nrf: 25.4
+    nr: 45
+    lim: 19.6
     penalties:
-      satFat: 0.5
-      freeSugar: 19.7
+      satFat: 0.4
+      freeSugar: 19
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pomegranate"
-        pct: 60
+        pct: 59
       - name: "raw honey"
-        pct: 30
+        pct: 32
       - name: "fresh orange juice"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -115,17 +115,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.766
+    load: 17.762
     estimatedShare: 0
     ratios:
       oligos: 0.388
-      fructose: 17.766
+      fructose: 17.762
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.078
       gos_g: 0
-      excessFructose_g: 2.665
+      excessFructose_g: 2.664
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

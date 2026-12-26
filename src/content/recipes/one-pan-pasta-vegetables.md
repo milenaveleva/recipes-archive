@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, chopped
@@ -68,7 +68,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
   - raw: 1 medium carrot, peeled and cut into matchsticks
@@ -102,7 +102,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 85 g Parmesan, finely grated
@@ -130,7 +130,7 @@ ingredients:
     note: finely grated
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -152,26 +152,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 456
-    energyKj: 1907
-    protein_g: 17.9
+    energyKcal: 450
+    energyKj: 1884
+    protein_g: 17.8
     fat_g: 16.6
-    satFat_g: 4.3
-    carbs_g: 64.8
-    fiber_g: 9.5
-    sugar_g: 5.2
+    satFat_g: 4.4
+    carbs_g: 62.1
+    fiber_g: 9.3
+    sugar_g: 5
     sodium_mg: 262
-    availableCarb_g: 55.2
+    availableCarb_g: 52.7
   glycemic:
     gi: 49
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -183,17 +183,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
-    nr: 47
-    lim: 7.2
+    nrf: 40.6
+    nr: 48.1
+    lim: 7.5
     penalties:
-      satFat: 4.7
+      satFat: 4.9
       freeSugar: 0.1
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
-        pct: 62
+        pct: 61
       - name: "garlic-infused olive oil"
         pct: 13
       - name: "Parmesan"
@@ -203,20 +203,20 @@ nutrition:
   micronutrients:
     selenium: 119
     manganese: 116
-    vitK: 86
+    vitK: 85
     niacin: 51
     copper: 49
-    vitC: 36
+    vitC: 37
     phosphorus: 30
     zinc: 28
     magnesium: 27
+    vitA: 23
     thiamin: 23
-    vitA: 21
     riboflavin: 21
-    calcium: 21
+    calcium: 20
     vitB6: 18
+    vitE: 17
     pantothenicAcid: 17
-    vitE: 16
     folate: 16
     iron: 16
   processing:
@@ -229,35 +229,34 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.567
-    estimatedShare: 0.015
+    load: 1.619
+    estimatedShare: 0.058
     ratios:
-      oligos: 0.959
-      fructose: 1.47
-      polyols: 0.102
-      lactose: 0.021
+      oligos: 0.96
+      fructose: 1.468
+      polyols: 0.527
+      lactose: 0.128
     perServing:
-      fructan_g: 0.212
+      fructan_g: 0.213
       gos_g: 0.035
       excessFructose_g: 0.22
-      lactose_g: 0.021
-      sorbitol_g: 0.019
-      mannitol_g: 0.02
-      total_g: 0.529
+      lactose_g: 0.128
+      sorbitol_g: 0.03
+      mannitol_g: 0.105
+      total_g: 0.731
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -63,11 +63,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 101
-    energyKj: 424
+    energyKcal: 103
+    energyKj: 431
     protein_g: 0.8
     fat_g: 6.4
-    satFat_g: 0.8
+    satFat_g: 0.9
     carbs_g: 10.8
     fiber_g: 0.5
     sugar_g: 4
@@ -82,7 +82,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -93,12 +93,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 1.5
-    nr: 13.4
-    lim: 11.8
+    nrf: 1.7
+    nr: 13.7
+    lim: 12
     penalties:
-      satFat: 4.1
-      freeSugar: 7.7
+      satFat: 4.4
+      freeSugar: 7.6
       sodium: 0
     coverage: 1
     energySources:
@@ -106,7 +106,7 @@ nutrition:
         pct: 41
       - name: "brown rice flour"
         pct: 29
-      - name: "powdered sugar"
+      - name: "pecan halves"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -142,6 +142,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

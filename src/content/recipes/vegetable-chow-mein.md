@@ -170,23 +170,23 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 430
-    energyKj: 1800
-    protein_g: 9.8
+    energyKcal: 420
+    energyKj: 1758
+    protein_g: 9.7
     fat_g: 5.9
     satFat_g: 0.5
-    carbs_g: 88.5
+    carbs_g: 85.4
     fiber_g: 6.5
     sugar_g: 15
     sodium_mg: 335
-    availableCarb_g: 81.8
+    availableCarb_g: 78.8
   glycemic:
     gi: 50
-    gl: 40
+    gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -201,13 +201,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.8
-    nr: 51.1
-    lim: 7.3
+    nrf: 44.9
+    nr: 52.3
+    lim: 7.5
     penalties:
       satFat: 0.6
-      freeSugar: 3.3
-      sodium: 3.4
+      freeSugar: 3.4
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "brown rice spaghetti"
@@ -233,7 +233,7 @@ nutrition:
     riboflavin: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 96.4
+    minimallyProcessedPct: 96.6
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -244,21 +244,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.794
+    load: 14.798
     estimatedShare: 0.044
     ratios:
-      oligos: 14.794
-      fructose: 2.752
-      polyols: 0.3
+      oligos: 14.798
+      fructose: 2.745
+      polyols: 1.555
       lactose: 0
     perServing:
-      fructan_g: 2.822
+      fructan_g: 2.823
       gos_g: 0.185
-      excessFructose_g: 0.413
+      excessFructose_g: 0.412
       lactose_g: 0
-      sorbitol_g: 0.037
-      mannitol_g: 0.06
-      total_g: 3.517
+      sorbitol_g: 0.069
+      mannitol_g: 0.311
+      total_g: 3.8
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -266,11 +266,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -155,16 +155,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 723
-    protein_g: 10.5
+    energyKcal: 178
+    energyKj: 743
+    protein_g: 10.4
     fat_g: 8.7
     satFat_g: 0.8
-    carbs_g: 18.2
+    carbs_g: 18
     fiber_g: 7.1
-    sugar_g: 3.2
+    sugar_g: 3.1
     sodium_mg: 356
-    availableCarb_g: 11.1
+    availableCarb_g: 10.8
   glycemic:
     gi: 42
     gl: 4
@@ -186,21 +186,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.9
-    nr: 90.4
-    lim: 11.5
+    nrf: 76.7
+    nr: 87.9
+    lim: 11.2
     penalties:
       satFat: 2.4
       freeSugar: 0.1
-      sodium: 8.9
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "hemp hearts"
-        pct: 51
+        pct: 53
       - name: "white beans"
-        pct: 16
+        pct: 15
       - name: "artichoke hearts in brine"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -220,7 +220,7 @@ nutrition:
     vitC: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 77.6
+    minimallyProcessedPct: 78.7
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -231,21 +231,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.104
-    estimatedShare: 0.673
+    load: 36.973
+    estimatedShare: 0.672
     ratios:
-      oligos: 37.104
+      oligos: 36.973
       fructose: 0.257
-      polyols: 0.003
+      polyols: 0
       lactose: 0.011
     perServing:
-      fructan_g: 5.948
+      fructan_g: 5.921
       gos_g: 1.615
       excessFructose_g: 0.039
       lactose_g: 0.011
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 7.612
+      total_g: 7.586
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

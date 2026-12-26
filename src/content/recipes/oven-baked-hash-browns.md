@@ -80,8 +80,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 839
+    energyKcal: 192
+    energyKj: 803
     protein_g: 4.9
     fat_g: 0.3
     satFat_g: 0.1
@@ -89,7 +89,7 @@ nutrition:
     fiber_g: 5.2
     sugar_g: 4
     sodium_mg: 225
-    availableCarb_g: 39.6
+    availableCarb_g: 39.7
   glycemic:
     gi: 81
     gl: 31
@@ -111,26 +111,26 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61
-    nr: 66.3
-    lim: 5.3
+    nrf: 65.3
+    nr: 72.2
+    lim: 6.9
     penalties:
       satFat: 0.2
-      freeSugar: 0.2
-      sodium: 4.9
+      freeSugar: 1.6
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "small potatoes"
-        pct: 86
+        pct: 88
       - name: "ketchup"
-        pct: 10
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 44
+    vitC: 48
     vitB6: 42
     copper: 32
-    potassium: 24
+    potassium: 28
     niacin: 22
     manganese: 17
     magnesium: 15
@@ -139,7 +139,7 @@ nutrition:
     phosphorus: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 90
+    minimallyProcessedPct: 91.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -148,21 +148,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.444
-    estimatedShare: 0.216
+    load: 3.482
+    estimatedShare: 0.224
     ratios:
-      oligos: 3.444
+      oligos: 3.482
       fructose: 0.245
       polyols: 0.015
       lactose: 0
     perServing:
-      fructan_g: 0.666
-      gos_g: 0.022
+      fructan_g: 0.672
+      gos_g: 0.024
       excessFructose_g: 0.037
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.728
+      total_g: 0.736
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -178,7 +178,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

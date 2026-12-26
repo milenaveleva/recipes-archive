@@ -89,23 +89,23 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 600
-    protein_g: 25.1
+    energyKcal: 139
+    energyKj: 582
+    protein_g: 24
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 9.9
-    fiber_g: 1.4
+    carbs_g: 9.7
+    fiber_g: 1.3
     sugar_g: 1.9
     sodium_mg: 383
-    availableCarb_g: 8.6
+    availableCarb_g: 8.4
   glycemic:
-    gi: 43
+    gi: 42
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 20
+    measuredGiPct: 21
   nutriScore:
     grade: A
     points: -2
@@ -120,31 +120,31 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 56
-    lim: 14.3
+    nrf: 41.4
+    nr: 56.1
+    lim: 14.7
     penalties:
       satFat: 0.5
       freeSugar: 2.2
-      sodium: 11.6
+      sodium: 12
     coverage: 1
     energySources:
       - name: "vital wheat gluten"
-        pct: 77
+        pct: 76
       - name: "nutritional yeast"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     thiamin: 38
-    niacin: 31
+    niacin: 30
     selenium: 23
     iron: 11
     phosphorus: 11
     copper: 10
   processing:
-    minimallyProcessedPct: 18.4
-    ultraProcessedPct: 78.9
+    minimallyProcessedPct: 19.6
+    ultraProcessedPct: 77.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -160,16 +160,16 @@ nutrition:
     ratios:
       oligos: 6.304
       fructose: 0.676
-      polyols: 0.01
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.287
       gos_g: 0.102
       excessFructose_g: 0.101
       lactose_g: 0
-      sorbitol_g: 0.002
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.493
+      total_g: 1.491
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

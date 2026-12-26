@@ -38,9 +38,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp Dijon mustard
@@ -106,14 +106,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 94
-    energyKj: 393
+    energyKcal: 95
+    energyKj: 395
     protein_g: 4.8
     fat_g: 6.8
     satFat_g: 1.8
     carbs_g: 3.8
     fiber_g: 0.3
-    sugar_g: 2.7
+    sugar_g: 2.6
     sodium_mg: 105
     availableCarb_g: 3.5
   glycemic:
@@ -137,9 +137,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.8
-    nr: 38.3
-    lim: 15.5
+    nrf: 22
+    nr: 37.4
+    lim: 15.4
     penalties:
       satFat: 9.4
       freeSugar: 1.2
@@ -147,7 +147,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 51
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 38
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,39 +156,38 @@ nutrition:
     vitB12: 15
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 94.8
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 94.9
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.278
-    estimatedShare: 0
+    load: 1.96
+    estimatedShare: 1
     ratios:
-      oligos: 1.176
-      fructose: 0.307
+      oligos: 1.174
+      fructose: 0.303
       polyols: 0
-      lactose: 1.278
+      lactose: 1.96
     perServing:
-      fructan_g: 0.231
+      fructan_g: 0.23
       gos_g: 0.005
-      excessFructose_g: 0.046
-      lactose_g: 1.278
+      excessFructose_g: 0.045
+      lactose_g: 1.96
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.559
+      total_g: 2.24
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

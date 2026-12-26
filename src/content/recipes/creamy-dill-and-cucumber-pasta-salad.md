@@ -113,23 +113,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 532
-    energyKj: 2227
+    energyKcal: 530
+    energyKj: 2216
     protein_g: 24.2
     fat_g: 20.7
     satFat_g: 8.1
-    carbs_g: 68.6
+    carbs_g: 66.1
     fiber_g: 8.7
-    sugar_g: 7.4
+    sugar_g: 7.1
     sodium_mg: 726
-    availableCarb_g: 59.9
+    availableCarb_g: 57.4
   glycemic:
     gi: 47
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 1
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.2
-    nr: 36.8
-    lim: 13.6
+    nrf: 23.3
+    nr: 37
+    lim: 13.7
     penalties:
       satFat: 7.6
       freeSugar: 0.1
-      sodium: 5.9
+      sodium: 6
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 53
+        pct: 52
       - name: "feta"
         pct: 19
       - name: "extra virgin olive oil"
@@ -183,7 +183,7 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 78.9
-    ultraProcessedPct: 2.1
+    ultraProcessedPct: 2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -198,16 +198,16 @@ nutrition:
     ratios:
       oligos: 2.118
       fructose: 1.497
-      polyols: 0.75
-      lactose: 1.36
+      polyols: 0.053
+      lactose: 2.056
     perServing:
       fructan_g: 0.41
       gos_g: 0.09
       excessFructose_g: 0.225
-      lactose_g: 1.36
+      lactose_g: 2.056
       sorbitol_g: 0
-      mannitol_g: 0.15
-      total_g: 2.234
+      mannitol_g: 0.011
+      total_g: 2.791
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

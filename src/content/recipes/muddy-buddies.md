@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 61
-    energyKj: 256
+    energyKcal: 63
+    energyKj: 265
     protein_g: 1.2
     fat_g: 2.4
     satFat_g: 0.7
@@ -100,26 +100,26 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 1.9
-    nr: 20.9
-    lim: 19
+    nrf: 1.8
+    nr: 20.2
+    lim: 18.4
     penalties:
-      satFat: 5.6
-      freeSugar: 13.4
+      satFat: 5.4
+      freeSugar: 12.9
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "puffed rice cereal squares"
-        pct: 31
+        pct: 30
       - name: "smooth peanut butter"
-        pct: 27
+        pct: 28
       - name: "semisweet chocolate"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 82.2
-    ultraProcessedPct: 17.8
+    minimallyProcessedPct: 80.9
+    ultraProcessedPct: 19.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

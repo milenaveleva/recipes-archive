@@ -110,8 +110,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 552
-    energyKj: 2309
+    energyKcal: 580
+    energyKj: 2429
     protein_g: 4.9
     fat_g: 14.7
     satFat_g: 12.6
@@ -140,12 +140,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.7
-    nr: 51.4
-    lim: 22.7
+    nrf: 27
+    nr: 48.6
+    lim: 21.5
     penalties:
-      satFat: 11.4
-      freeSugar: 11.2
+      satFat: 10.8
+      freeSugar: 10.7
       sodium: 0
     coverage: 1
     energySources:
@@ -171,8 +171,8 @@ nutrition:
     iron: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 87
-    ultraProcessedPct: 13
+    minimallyProcessedPct: 87.3
+    ultraProcessedPct: 12.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -187,22 +187,23 @@ nutrition:
     ratios:
       oligos: 4.975
       fructose: 0
-      polyols: 1.685
+      polyols: 1.634
       lactose: 0
     perServing:
       fructan_g: 0.994
       gos_g: 0.047
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.337
+      sorbitol_g: 0.327
       mannitol_g: 0
-      total_g: 1.379
+      total_g: 1.369
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

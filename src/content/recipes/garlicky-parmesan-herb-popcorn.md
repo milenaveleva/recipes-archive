@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: ¼ tsp dried basil
@@ -96,16 +96,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 122
-    energyKj: 509
-    protein_g: 3.1
-    fat_g: 9.4
+    energyKcal: 120
+    energyKj: 501
+    protein_g: 3
+    fat_g: 9.3
     satFat_g: 1.7
-    carbs_g: 6.7
-    fiber_g: 1
-    sugar_g: 0.2
+    carbs_g: 6.4
+    fiber_g: 0.9
+    sugar_g: 0.1
     sodium_mg: 80
-    availableCarb_g: 5.7
+    availableCarb_g: 5.5
   glycemic:
     gi: 61
     gl: 3
@@ -127,25 +127,25 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.7
-    nr: 23.5
-    lim: 9.8
+    nrf: 12.8
+    nr: 23
+    lim: 10.1
     penalties:
-      satFat: 6.9
+      satFat: 7.2
       freeSugar: 0
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 30
+        pct: 31
       - name: "popcorn kernels"
-        pct: 29
+        pct: 28
       - name: "garlic-infused olive oil"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 83.9
+    minimallyProcessedPct: 83.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -154,21 +154,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.007
-    estimatedShare: 0
+    load: 0.042
+    estimatedShare: 1
     ratios:
       oligos: 0.001
       fructose: 0
       polyols: 0
-      lactose: 0.007
+      lactose: 0.042
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 0
-      lactose_g: 0.007
+      lactose_g: 0.042
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.007
+      total_g: 0.043
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

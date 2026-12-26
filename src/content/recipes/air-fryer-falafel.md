@@ -122,31 +122,31 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1170
-    protein_g: 14.5
+    energyKcal: 263
+    energyKj: 1100
+    protein_g: 14.2
     fat_g: 5.2
-    satFat_g: 0.5
-    carbs_g: 46.3
+    satFat_g: 0.6
+    carbs_g: 44.6
     fiber_g: 9.4
-    sugar_g: 8.3
+    sugar_g: 8
     sodium_mg: 82
-    availableCarb_g: 36.9
+    availableCarb_g: 35.2
   glycemic:
     gi: 36
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -8
+    points: -7
     category: general
     version: "2023"
     coverage: 1
@@ -156,19 +156,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 45.9
-    nr: 48.2
-    lim: 2.2
+    nrf: 48.7
+    nr: 51.1
+    lim: 2.4
     penalties:
-      satFat: 1
+      satFat: 1.1
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 90
+        pct: 89
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -176,8 +176,8 @@ nutrition:
     vitK: 79
     folate: 44
     copper: 39
-    iron: 21
     niacin: 20
+    iron: 20
     phosphorus: 20
     thiamin: 17
     zinc: 17
@@ -216,7 +216,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

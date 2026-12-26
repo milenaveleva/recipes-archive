@@ -62,22 +62,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 51
-    energyKj: 215
+    energyKj: 213
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
-    carbs_g: 13.3
-    fiber_g: 0.7
-    sugar_g: 11.8
+    carbs_g: 12.9
+    fiber_g: 0.6
+    sugar_g: 11.6
     sodium_mg: 0
-    availableCarb_g: 12.6
+    availableCarb_g: 12.3
   glycemic:
     gi: 64
     gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 90
   nutriScore:
     grade: C
     points: 8
@@ -91,19 +91,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -27.6
-    nr: 15.2
-    lim: 42.7
+    nrf: -28.9
+    nr: 14.3
+    lim: 43.2
     penalties:
       satFat: 0
-      freeSugar: 42.7
+      freeSugar: 43.2
       sodium: 0
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 83
+        pct: 87
       - name: "fresh cranberries"
-        pct: 17
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -116,11 +116,11 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.003
+    load: 0.002
     estimatedShare: 0
     ratios:
       oligos: 0.001
-      fructose: 0.003
+      fructose: 0.002
       polyols: 0
       lactose: 0
     perServing:
@@ -136,7 +136,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

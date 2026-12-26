@@ -46,7 +46,7 @@ ingredients:
     group: Main ingredients
     item: zest of 1 organic lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice (from the same lemon)
@@ -101,19 +101,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 892
-    energyKj: 3732
-    protein_g: 30
+    energyKcal: 874
+    energyKj: 3657
+    protein_g: 29.6
     fat_g: 38
     satFat_g: 9
-    carbs_g: 115.6
-    fiber_g: 15.5
-    sugar_g: 15.6
+    carbs_g: 111.4
+    fiber_g: 15.6
+    sugar_g: 15.2
     sodium_mg: 1021
-    availableCarb_g: 99.9
+    availableCarb_g: 95.6
   glycemic:
     gi: 65
-    gl: 63
+    gl: 60
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -132,17 +132,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.1
-    nr: 58.2
-    lim: 10.1
+    nrf: 48
+    nr: 58.4
+    lim: 10.4
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 0.1
-      sodium: 5
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 27
       - name: "Parmesan"
@@ -151,9 +151,9 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 309
-    vitC: 243
-    vitE: 54
-    niacin: 41
+    vitC: 244
+    vitE: 44
+    niacin: 40
     manganese: 37
     vitB6: 30
     calcium: 30
@@ -171,7 +171,7 @@ nutrition:
     vitA: 14
     iron: 13
   processing:
-    minimallyProcessedPct: 39
+    minimallyProcessedPct: 40
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -180,26 +180,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.878
+    load: 14.876
     estimatedShare: 0.636
     ratios:
-      oligos: 14.878
-      fructose: 0.259
+      oligos: 14.876
+      fructose: 0.265
       polyols: 1.591
-      lactose: 0.038
+      lactose: 0.225
     perServing:
       fructan_g: 2.955
       gos_g: 0.021
-      excessFructose_g: 0.039
-      lactose_g: 0.038
+      excessFructose_g: 0.04
+      lactose_g: 0.225
       sorbitol_g: 0.318
       mannitol_g: 0
-      total_g: 3.37
+      total_g: 3.558
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -85,26 +85,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1893
-    protein_g: 16.2
+    energyKcal: 451
+    energyKj: 1889
+    protein_g: 16.1
     fat_g: 16.2
     satFat_g: 2.4
-    carbs_g: 66.8
-    fiber_g: 11.9
+    carbs_g: 66.7
+    fiber_g: 12.6
     sugar_g: 6
     sodium_mg: 163
-    availableCarb_g: 54.9
+    availableCarb_g: 54.1
   glycemic:
     gi: 49
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: 0
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -115,8 +115,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57
-    nr: 61.2
+    nrf: 57.6
+    nr: 61.8
     lim: 4.2
     penalties:
       satFat: 2.6
@@ -129,7 +129,7 @@ nutrition:
       - name: "hummus"
         pct: 15
       - name: "avocado"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -145,8 +145,8 @@ nutrition:
     zinc: 32
     thiamin: 31
     riboflavin: 31
+    pantothenicAcid: 31
     vitE: 30
-    pantothenicAcid: 28
     iron: 25
     potassium: 23
     selenium: 23
@@ -154,7 +154,7 @@ nutrition:
     choline: 17
     calcium: 13
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -163,28 +163,27 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.214
-    estimatedShare: 0.672
+    load: 3.218
+    estimatedShare: 0.671
     ratios:
-      oligos: 3.214
+      oligos: 3.218
       fructose: 0.917
-      polyols: 0.925
+      polyols: 1.948
       lactose: 0
     perServing:
-      fructan_g: 0.492
+      fructan_g: 0.493
       gos_g: 0.433
       excessFructose_g: 0.138
       lactose_g: 0
-      sorbitol_g: 0.058
-      mannitol_g: 0.185
-      total_g: 1.305
+      sorbitol_g: 0.09
+      mannitol_g: 0.39
+      total_g: 1.542
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

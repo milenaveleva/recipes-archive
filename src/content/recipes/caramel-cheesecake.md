@@ -42,7 +42,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for the sauce
-    grams: 11.3
+    grams: 10.1
     milliliters: 11.0901
     fdcId: 92008112
     matchConfidence: medium
@@ -116,9 +116,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 647
-    energyKj: 2707
-    protein_g: 13.7
-    fat_g: 51.8
+    energyKj: 2706
+    protein_g: 13.4
+    fat_g: 51.7
     satFat_g: 21.9
     carbs_g: 33.1
     fiber_g: 2.7
@@ -145,8 +145,8 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.3
-    nr: 21.1
+    nrf: -4.4
+    nr: 21
     lim: 25.4
     penalties:
       satFat: 17
@@ -174,8 +174,8 @@ nutrition:
     phosphorus: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 29
-    ultraProcessedPct: 51.7
+    minimallyProcessedPct: 29.5
+    ultraProcessedPct: 51.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

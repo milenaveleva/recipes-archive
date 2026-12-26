@@ -107,8 +107,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 955
+    energyKcal: 229
+    energyKj: 957
     protein_g: 4.7
     fat_g: 6.9
     satFat_g: 0.6
@@ -137,21 +137,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.3
-    nr: 61.5
-    lim: 18.2
+    nrf: 43.2
+    nr: 61.4
+    lim: 18.1
     penalties:
       satFat: 1.3
       freeSugar: 15.1
       sodium: 1.7
     coverage: 1
     energySources:
+      - name: "raw honey"
+        pct: 30
       - name: "chia seeds"
         pct: 30
-      - name: "raw honey"
-        pct: 28
       - name: "raspberries"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -174,21 +174,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.223
+    load: 10.241
     estimatedShare: 0
     ratios:
       oligos: 1.477
-      fructose: 10.223
+      fructose: 10.22
       polyols: 0.382
       lactose: 0
     perServing:
       fructan_g: 0.24
       gos_g: 0.152
-      excessFructose_g: 1.534
+      excessFructose_g: 1.533
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0.077
-      total_g: 2.002
+      total_g: 2.006
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

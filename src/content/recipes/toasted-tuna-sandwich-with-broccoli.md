@@ -65,7 +65,7 @@ ingredients:
     quantity: 0.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 7.5
+    grams: 6.8
     milliliters: 7.3934
     fdcId: 92008112
     matchConfidence: high
@@ -91,11 +91,11 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1602
-    protein_g: 31.7
-    fat_g: 14.2
-    satFat_g: 5.6
+    energyKcal: 369
+    energyKj: 1543
+    protein_g: 31.3
+    fat_g: 13.9
+    satFat_g: 5.5
     carbs_g: 32.2
     fiber_g: 5
     sugar_g: 3.6
@@ -122,26 +122,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.7
-    nr: 52.7
-    lim: 17.1
+    nrf: 36.8
+    nr: 54.5
+    lim: 17.7
     penalties:
-      satFat: 7.3
+      satFat: 7.5
       freeSugar: 1.4
-      sodium: 8.4
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
         pct: 46
       - name: "Edam cheese"
-        pct: 23
+        pct: 24
       - name: "canned tuna in water"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 137
-    niacin: 101
+    niacin: 100
     vitB12: 89
     manganese: 71
     vitK: 34
@@ -152,15 +152,15 @@ nutrition:
     calcium: 26
     zinc: 26
     riboflavin: 23
-    vitE: 22
+    vitE: 21
     magnesium: 21
     iron: 19
     vitC: 16
     pantothenicAcid: 14
     folate: 13
   processing:
-    minimallyProcessedPct: 10.7
-    ultraProcessedPct: 72.5
+    minimallyProcessedPct: 10.3
+    ultraProcessedPct: 72.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -172,25 +172,26 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.869
-    estimatedShare: 0
+    load: 5.846
+    estimatedShare: 0.062
     ratios:
       oligos: 2.553
       fructose: 5.569
-      polyols: 0.3
+      polyols: 0.277
       lactose: 0.083
     perServing:
       fructan_g: 0.41
       gos_g: 0.226
       excessFructose_g: 0.835
       lactose_g: 0.083
-      sorbitol_g: 0.06
+      sorbitol_g: 0.055
       mannitol_g: 0
-      total_g: 1.614
+      total_g: 1.61
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

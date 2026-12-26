@@ -60,8 +60,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 63
-    energyKj: 265
+    energyKcal: 66
+    energyKj: 276
     protein_g: 0.2
     fat_g: 0.6
     satFat_g: 0
@@ -90,19 +90,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.3
-    nr: 46.8
-    lim: 17.5
+    nrf: 28.4
+    nr: 45.2
+    lim: 16.8
     penalties:
       satFat: 0.1
-      freeSugar: 16.4
+      freeSugar: 15.8
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "cranberry juice"
-        pct: 75
+        pct: 74
       - name: "lychees"
-        pct: 19
+        pct: 21
       - name: "blueberries"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -116,31 +116,28 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.566
+    load: 0.036
     estimatedShare: 0
     ratios:
       oligos: 0
       fructose: 0.036
-      polyols: 0.53
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 0.005
       lactose_g: 0
-      sorbitol_g: 0.106
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.111
+      total_g: 0.005
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

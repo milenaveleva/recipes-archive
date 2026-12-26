@@ -187,19 +187,19 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1649
-    protein_g: 18.7
+    energyKcal: 373
+    energyKj: 1560
+    protein_g: 18.4
     fat_g: 1.1
     satFat_g: 0.2
-    carbs_g: 80.6
-    fiber_g: 12.4
-    sugar_g: 7.4
-    sodium_mg: 524
-    availableCarb_g: 68.1
+    carbs_g: 78.4
+    fiber_g: 12.1
+    sugar_g: 7.3
+    sodium_mg: 525
+    availableCarb_g: 66.2
   glycemic:
     gi: 41
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -218,42 +218,42 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.5
-    nr: 60.9
-    lim: 6.4
+    nrf: 57.6
+    nr: 64.4
+    lim: 6.8
     penalties:
       satFat: 0.3
       freeSugar: 0.3
-      sodium: 5.8
+      sodium: 6.1
     coverage: 1
     energySources:
-      - name: "gold potatoes"
-        pct: 44
       - name: "brown lentils"
+        pct: 44
+      - name: "gold potatoes"
         pct: 43
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 64
-    vitB6: 56
+    copper: 66
+    vitB6: 57
     manganese: 52
     vitC: 49
     niacin: 45
-    thiamin: 41
-    folate: 38
+    thiamin: 43
+    folate: 41
+    pantothenicAcid: 32
     potassium: 30
-    pantothenicAcid: 28
-    iron: 28
+    iron: 29
     phosphorus: 23
-    zinc: 22
+    zinc: 23
     vitA: 20
     magnesium: 20
-    riboflavin: 17
+    riboflavin: 18
     choline: 16
     vitK: 15
   processing:
-    minimallyProcessedPct: 97.8
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -263,21 +263,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.284
+    load: 11.286
     estimatedShare: 0.447
     ratios:
-      oligos: 11.284
+      oligos: 11.286
       fructose: 1.253
-      polyols: 0.867
+      polyols: 1.704
       lactose: 0
     perServing:
       fructan_g: 1.91
       gos_g: 0.64
       excessFructose_g: 0.188
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.173
-      total_g: 2.912
+      sorbitol_g: 0.022
+      mannitol_g: 0.341
+      total_g: 3.102
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

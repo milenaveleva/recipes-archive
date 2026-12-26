@@ -96,8 +96,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 156
-    energyKj: 653
+    energyKcal: 166
+    energyKj: 696
     protein_g: 5.8
     fat_g: 1.2
     satFat_g: 0.2
@@ -127,21 +127,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 143.8
-    nr: 157.3
-    lim: 13.5
+    nrf: 135.1
+    nr: 147.7
+    lim: 12.6
     penalties:
-      satFat: 0.7
-      freeSugar: 11.9
-      sodium: 0.9
+      satFat: 0.6
+      freeSugar: 11.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "heirloom tomatoes"
-        pct: 52
+        pct: 50
       - name: "raw honey"
         pct: 21
       - name: "English cucumber"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -177,7 +177,7 @@ nutrition:
     ratios:
       oligos: 7.614
       fructose: 8.558
-      polyols: 0.75
+      polyols: 0.053
       lactose: 0
     perServing:
       fructan_g: 1.447
@@ -185,8 +185,8 @@ nutrition:
       excessFructose_g: 1.284
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.15
-      total_g: 2.957
+      mannitol_g: 0.011
+      total_g: 2.817
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -194,10 +194,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

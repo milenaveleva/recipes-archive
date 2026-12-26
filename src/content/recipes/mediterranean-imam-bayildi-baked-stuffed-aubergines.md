@@ -132,9 +132,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1825
-    protein_g: 7
+    energyKcal: 432
+    energyKj: 1809
+    protein_g: 6.8
     fat_g: 27.9
     satFat_g: 4
     carbs_g: 45.9
@@ -163,19 +163,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.3
-    nr: 61.2
-    lim: 17.9
+    nrf: 43.6
+    nr: 61.7
+    lim: 18
     penalties:
       satFat: 4.6
       freeSugar: 1.6
-      sodium: 11.7
+      sodium: 11.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 55
+        pct: 56
       - name: "aubergines"
-        pct: 17
+        pct: 16
       - name: "onions"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -213,16 +213,16 @@ nutrition:
     ratios:
       oligos: 30.884
       fructose: 2.919
-      polyols: 1.65
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 5.864
       gos_g: 0.312
       excessFructose_g: 0.438
       lactose_g: 0
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.945
+      total_g: 6.615
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -234,6 +234,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

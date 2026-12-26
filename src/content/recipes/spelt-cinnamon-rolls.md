@@ -49,7 +49,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for greasing
-    grams: 7.5
+    grams: 6.8
     milliliters: 7.3934
     fdcId: 92008112
     matchConfidence: high
@@ -89,8 +89,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 370
-    energyKj: 1549
+    energyKcal: 371
+    energyKj: 1551
     protein_g: 8.6
     fat_g: 14.9
     satFat_g: 2.3
@@ -119,8 +119,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.8
-    nr: 27.8
+    nrf: 18.7
+    nr: 27.7
     lim: 9
     penalties:
       satFat: 3.1
@@ -129,11 +129,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
         pct: 28
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -152,19 +152,19 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.338
-    estimatedShare: 0.001
+    load: 4.335
+    estimatedShare: 0
     ratios:
       oligos: 2.514
       fructose: 4.335
-      polyols: 0.003
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.523
       gos_g: 0.232
       excessFructose_g: 0.65
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
       total_g: 1.405
     method: FODMAP v2 (Varney 2017 cut-offs)

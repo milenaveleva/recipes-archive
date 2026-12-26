@@ -104,19 +104,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1193
-    energyKj: 4993
-    protein_g: 49.9
-    fat_g: 60.5
-    satFat_g: 27
-    carbs_g: 114.1
-    fiber_g: 4.5
-    sugar_g: 6.8
+    energyKcal: 1151
+    energyKj: 4818
+    protein_g: 47.4
+    fat_g: 59.5
+    satFat_g: 26.9
+    carbs_g: 108.7
+    fiber_g: 4.3
+    sugar_g: 6.5
     sodium_mg: 1491
-    availableCarb_g: 109.6
+    availableCarb_g: 104.4
   glycemic:
-    gi: 72
-    gl: 78
+    gi: 71
+    gl: 74
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -128,33 +128,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 4
     band: low
-    nrf: 10.8
-    nr: 27.5
-    lim: 16.7
+    nrf: 10.7
+    nr: 28
+    lim: 17.3
     penalties:
-      satFat: 11.3
+      satFat: 11.7
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "whole-wheat pizza dough"
-        pct: 48
+        pct: 47
       - name: "mozzarella"
-        pct: 13
+        pct: 14
       - name: "gorgonzola or other blue cheese"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 78
-    niacin: 63
+    niacin: 60
     riboflavin: 50
     vitA: 49
     vitB12: 49
@@ -169,8 +169,8 @@ nutrition:
     vitB6: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 10.3
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 10.7
+    ultraProcessedPct: 6.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,7 +201,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

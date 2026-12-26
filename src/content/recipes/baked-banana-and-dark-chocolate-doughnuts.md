@@ -52,10 +52,10 @@ ingredients:
     cooking: baked
   - raw: 3 tbsp warm water
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: warm water
-    grams: 44.4
-    milliliters: 44.3604
+    grams: 60.1
+    milliliters: 60
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -80,11 +80,11 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp cocoa powder, unsweetened
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: cocoa powder
     note: unsweetened
-    grams: 5.4
-    milliliters: 14.7868
+    grams: 7.3
+    milliliters: 20
     fdcId: 169593
     matchConfidence: medium
     cooking: baked
@@ -139,12 +139,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 674
+    energyKcal: 162
+    energyKj: 679
     protein_g: 5.1
-    fat_g: 4.7
+    fat_g: 4.8
     satFat_g: 2
-    carbs_g: 26.5
+    carbs_g: 26.7
     fiber_g: 3.9
     sugar_g: 9.7
     sodium_mg: 81
@@ -169,32 +169,32 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.3
-    nr: 42.7
+    nrf: 25.6
+    nr: 43.1
     lim: 17.5
     penalties:
-      satFat: 6.2
-      freeSugar: 9.1
+      satFat: 6.3
+      freeSugar: 9
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "buckwheat flour"
-        pct: 34
+        pct: 33
       - name: "dark chocolate chips"
-        pct: 25
+        pct: 24
       - name: "brown sugar"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 27
-    manganese: 19
-    magnesium: 16
-    iron: 13
+    copper: 28
+    manganese: 20
+    magnesium: 17
+    iron: 14
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 71.4
-    ultraProcessedPct: 28.6
+    minimallyProcessedPct: 72.4
+    ultraProcessedPct: 27.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -217,15 +217,14 @@ nutrition:
       gos_g: 0.028
       excessFructose_g: 0.001
       lactose_g: 0
-      sorbitol_g: 0.006
+      sorbitol_g: 0.008
       mannitol_g: 0.015
-      total_g: 0.161
+      total_g: 0.164
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

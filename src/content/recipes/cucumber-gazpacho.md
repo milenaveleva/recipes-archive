@@ -96,8 +96,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1090
+    energyKcal: 259
+    energyKj: 1082
     protein_g: 7.6
     fat_g: 15.9
     satFat_g: 1.6
@@ -127,19 +127,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.9
-    nr: 54.5
-    lim: 8.6
+    nrf: 46.2
+    nr: 54.8
+    lim: 8.7
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.5
     coverage: 1
     energySources:
-      - name: "whole-wheat sourdough bread"
-        pct: 28
       - name: "whole almonds"
-        pct: 28
+        pct: 29
+      - name: "whole-wheat sourdough bread"
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -160,7 +160,7 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 57.2
+    minimallyProcessedPct: 57.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -190,10 +190,8 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

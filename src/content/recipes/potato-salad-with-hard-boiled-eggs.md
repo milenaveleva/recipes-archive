@@ -114,51 +114,51 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 311
-    protein_g: 3.8
+    energyKcal: 68
+    energyKj: 286
+    protein_g: 3.7
     fat_g: 1.8
     satFat_g: 0.7
-    carbs_g: 11
-    fiber_g: 1.4
+    carbs_g: 10
+    fiber_g: 1.3
     sugar_g: 1.2
     sodium_mg: 48
-    availableCarb_g: 9.5
+    availableCarb_g: 8.7
   glycemic:
-    gi: 69
-    gl: 7
+    gi: 68
+    gl: 6
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 50.4
-    nr: 57.6
-    lim: 7.3
+    nrf: 54.2
+    nr: 62.1
+    lim: 7.9
     penalties:
-      satFat: 4.5
+      satFat: 4.8
       freeSugar: 0
-      sodium: 2.8
+      sodium: 3
     coverage: 1
     energySources:
       - name: "small waxy potatoes"
-        pct: 59
-      - name: "eggs"
-        pct: 18
+        pct: 56
       - name: "Greek yogurt"
-        pct: 18
+        pct: 20
+      - name: "eggs"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,40 +166,39 @@ nutrition:
     vitB6: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.368
-    estimatedShare: 0
+    load: 0.565
+    estimatedShare: 1
     ratios:
       oligos: 0.032
       fructose: 0.083
       polyols: 0.25
-      lactose: 0.368
+      lactose: 0.565
     perServing:
       fructan_g: 0.005
       gos_g: 0.002
       excessFructose_g: 0.012
-      lactose_g: 0.368
+      lactose_g: 0.565
       sorbitol_g: 0
       mannitol_g: 0.05
-      total_g: 0.437
+      total_g: 0.634
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

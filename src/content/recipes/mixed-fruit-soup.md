@@ -124,8 +124,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1024
+    energyKcal: 246
+    energyKj: 1028
     protein_g: 3.3
     fat_g: 6.8
     satFat_g: 0.8
@@ -148,14 +148,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 50.7
-    nr: 59.8
+    nrf: 50.5
+    nr: 59.6
     lim: 9.1
     penalties:
       satFat: 1.6
@@ -164,7 +164,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "mixed berries"
-        pct: 31
+        pct: 29
       - name: "plant-based whipping cream"
         pct: 25
       - name: "apples"
@@ -176,11 +176,11 @@ nutrition:
     vitC: 44
     vitE: 27
     copper: 22
-    pantothenicAcid: 10
+    pantothenicAcid: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 75.2
-    ultraProcessedPct: 24.8
+    minimallyProcessedPct: 75
+    ultraProcessedPct: 25
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,21 +190,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.82
-    estimatedShare: 0
+    load: 27.735
+    estimatedShare: 0.111
     ratios:
       oligos: 1.449
       fructose: 23.74
-      polyols: 3.08
+      polyols: 3.995
       lactose: 0
     perServing:
       fructan_g: 0.151
       gos_g: 0.214
       excessFructose_g: 3.561
       lactose_g: 0
-      sorbitol_g: 0.616
+      sorbitol_g: 0.799
       mannitol_g: 0
-      total_g: 4.542
+      total_g: 4.725
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

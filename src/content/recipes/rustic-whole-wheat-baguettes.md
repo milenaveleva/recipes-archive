@@ -56,7 +56,7 @@ ingredients:
     note: for greasing the bowl
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     eatenFraction: 0.3
     cooking: raw
@@ -83,8 +83,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 733
+    energyKcal: 166
+    energyKj: 693
     protein_g: 6.5
     fat_g: 2.4
     satFat_g: 0.4
@@ -107,23 +107,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 32.6
-    nr: 34.9
-    lim: 2.3
+    nrf: 34.5
+    nr: 36.9
+    lim: 2.5
     penalties:
-      satFat: 1
+      satFat: 1.1
       freeSugar: 1.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 90
+        pct: 89
       - name: "extra virgin olive oil"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -138,8 +138,8 @@ nutrition:
     zinc: 13
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 96.7
+    ultraProcessedPct: 3.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -154,7 +154,7 @@ nutrition:
     ratios:
       oligos: 2.022
       fructose: 0
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.456
@@ -169,7 +169,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

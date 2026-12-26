@@ -105,8 +105,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1275
+    energyKcal: 311
+    energyKj: 1302
     protein_g: 3
     fat_g: 16.9
     satFat_g: 3.9
@@ -135,12 +135,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.9
-    nr: 16.4
-    lim: 23.3
+    nrf: -6.7
+    nr: 16.1
+    lim: 22.8
     penalties:
-      satFat: 6.4
-      freeSugar: 15.9
+      satFat: 6.3
+      freeSugar: 15.6
       sodium: 1
     coverage: 1
     energySources:
@@ -149,7 +149,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "chocolate sandwich cookies"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -157,8 +157,8 @@ nutrition:
     manganese: 17
     copper: 14
   processing:
-    minimallyProcessedPct: 71
-    ultraProcessedPct: 29
+    minimallyProcessedPct: 70.2
+    ultraProcessedPct: 29.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,7 +192,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

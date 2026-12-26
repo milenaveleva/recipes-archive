@@ -101,23 +101,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1073
-    energyKj: 4489
-    protein_g: 52.8
+    energyKcal: 1072
+    energyKj: 4486
+    protein_g: 50.9
     fat_g: 79.4
     satFat_g: 9.7
-    carbs_g: 39.9
+    carbs_g: 40.9
     fiber_g: 4.9
     sugar_g: 7.6
     sodium_mg: 846
-    availableCarb_g: 35
+    availableCarb_g: 36
   glycemic:
-    gi: 68
+    gi: 66
     gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 1
@@ -125,14 +125,14 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 35.6
-    nr: 43.6
+    nrf: 33.5
+    nr: 41.5
     lim: 8
     penalties:
       satFat: 4.5
@@ -141,17 +141,17 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 28
+        pct: 29
       - name: "gilthead sea bream fillets"
-        pct: 25
+        pct: 24
       - name: "sunflower oil"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 188
-    vitE: 169
-    niacin: 160
+    niacin: 158
+    vitE: 150
     vitB6: 105
     phosphorus: 62
     potassium: 51
@@ -171,8 +171,8 @@ nutrition:
     vitA: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 67.7
-    ultraProcessedPct: 28.3
+    minimallyProcessedPct: 67.3
+    ultraProcessedPct: 28.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -203,9 +203,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

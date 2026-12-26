@@ -130,47 +130,47 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2444
+    energyKcal: 580
+    energyKj: 2426
     protein_g: 25.4
     fat_g: 8.8
     satFat_g: 2.2
-    carbs_g: 97.3
+    carbs_g: 94.8
     fiber_g: 10.1
-    sugar_g: 22.2
-    sodium_mg: 2895
-    availableCarb_g: 87.3
+    sugar_g: 22.1
+    sodium_mg: 2896
+    availableCarb_g: 84.7
   glycemic:
-    gi: 63
-    gl: 54
+    gi: 64
+    gl: 53
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 60
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 14.3
-    nr: 43.4
-    lim: 29.1
+    nrf: 15.2
+    nr: 44.5
+    lim: 29.3
     penalties:
       satFat: 1.9
-      freeSugar: 5.6
-      sodium: 21.6
+      freeSugar: 5.7
+      sodium: 21.7
     coverage: 1
     energySources:
       - name: "whole-wheat udon noodles"
-        pct: 48
+        pct: 47
       - name: "mirin"
         pct: 25
       - name: "eggs"
@@ -182,25 +182,25 @@ nutrition:
     manganese: 143
     niacin: 63
     copper: 61
-    riboflavin: 44
+    riboflavin: 53
+    vitB6: 46
     vitA: 42
     magnesium: 39
     phosphorus: 39
     zinc: 37
-    folate: 34
+    thiamin: 36
+    folate: 36
     pantothenicAcid: 33
     vitB12: 32
     iron: 28
-    thiamin: 27
+    vitC: 27
     choline: 25
-    vitC: 24
-    vitB6: 24
     vitK: 15
     potassium: 15
     calcium: 11
   processing:
-    minimallyProcessedPct: 65.9
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 65.1
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -231,6 +231,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

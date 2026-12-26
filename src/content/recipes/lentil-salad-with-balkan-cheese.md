@@ -141,16 +141,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1814
-    protein_g: 22
+    energyKcal: 421
+    energyKj: 1763
+    protein_g: 21.8
     fat_g: 22.2
     satFat_g: 8.9
-    carbs_g: 38.4
+    carbs_g: 37.2
     fiber_g: 6.8
     sugar_g: 4.2
     sodium_mg: 1184
-    availableCarb_g: 31.3
+    availableCarb_g: 30.1
   glycemic:
     gi: 17
     gl: 5
@@ -165,26 +165,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 30.1
-    nr: 52.4
-    lim: 22.3
+    nrf: 30.8
+    nr: 53.8
+    lim: 22.9
     penalties:
-      satFat: 10.2
+      satFat: 10.5
       freeSugar: 0.2
-      sodium: 11.9
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "black beluga lentils"
-        pct: 41
+        pct: 39
       - name: "Balkan white cheese"
-        pct: 31
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,9 +194,9 @@ nutrition:
     riboflavin: 44
     folate: 40
     manganese: 39
-    niacin: 35
     vitB12: 35
     copper: 35
+    niacin: 34
     thiamin: 33
     vitB6: 32
     vitK: 31
@@ -211,7 +211,7 @@ nutrition:
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 67.6
+    minimallyProcessedPct: 66.5
     ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true
@@ -227,16 +227,16 @@ nutrition:
     ratios:
       oligos: 6.79
       fructose: 1.399
-      polyols: 0.141
+      polyols: 0.095
       lactose: 0.015
     perServing:
       fructan_g: 1.094
       gos_g: 0.491
       excessFructose_g: 0.21
       lactose_g: 0.015
-      sorbitol_g: 0.028
-      mannitol_g: 0.013
-      total_g: 1.851
+      sorbitol_g: 0.019
+      mannitol_g: 0
+      total_g: 1.829
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -246,7 +246,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -140,18 +140,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 280
-    energyKj: 1170
-    protein_g: 5.3
+    energyKj: 1173
+    protein_g: 5.2
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 68.4
-    fiber_g: 6.5
-    sugar_g: 30.2
+    carbs_g: 66.3
+    fiber_g: 6.3
+    sugar_g: 29.7
     sodium_mg: 117
-    availableCarb_g: 61.5
+    availableCarb_g: 59.7
   glycemic:
     gi: 49
-    gl: 29
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -170,9 +170,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 74.2
-    nr: 89.1
-    lim: 15
+    nrf: 73.6
+    nr: 88.5
+    lim: 14.9
     penalties:
       satFat: 0.3
       freeSugar: 12.9
@@ -180,9 +180,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 62
+        pct: 58
       - name: "raw honey"
-        pct: 23
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -218,7 +218,7 @@ nutrition:
     ratios:
       oligos: 6.46
       fructose: 8.285
-      polyols: 2.325
+      polyols: 2.023
       lactose: 0
     perServing:
       fructan_g: 1.21
@@ -226,8 +226,8 @@ nutrition:
       excessFructose_g: 1.243
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 0.465
-      total_g: 3.002
+      mannitol_g: 0.405
+      total_g: 2.942
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -235,7 +235,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

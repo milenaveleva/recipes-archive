@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 80
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 150 g whole-grain spelt flour
@@ -76,7 +76,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 170 ml still water
@@ -93,16 +93,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 400
-    protein_g: 3.5
-    fat_g: 1.7
+    energyKcal: 94
+    energyKj: 392
+    protein_g: 3.4
+    fat_g: 1.6
     satFat_g: 0.4
-    carbs_g: 17.4
-    fiber_g: 2
+    carbs_g: 17.1
+    fiber_g: 1.9
     sugar_g: 3.4
     sodium_mg: 65
-    availableCarb_g: 15.4
+    availableCarb_g: 15.1
   glycemic:
     gi: 58
     gl: 9
@@ -123,19 +123,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.5
-    nr: 42.3
-    lim: 10.7
+    nrf: 32.6
+    nr: 43.6
+    lim: 10.9
     penalties:
       satFat: 2.1
-      freeSugar: 5.7
+      freeSugar: 5.8
       sodium: 3
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 46
+        pct: 47
       - name: "rolled oats"
-        pct: 27
+        pct: 25
       - name: "eggs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,24 +147,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.403
+    load: 1.209
     estimatedShare: 0
     ratios:
-      oligos: 0.712
-      fructose: 1.403
+      oligos: 0.722
+      fructose: 1.209
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.141
+      fructan_g: 0.145
       gos_g: 0.072
-      excessFructose_g: 0.211
+      excessFructose_g: 0.181
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.424
+      total_g: 0.398
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -172,8 +172,15 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

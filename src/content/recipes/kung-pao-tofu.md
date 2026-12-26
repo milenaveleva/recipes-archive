@@ -149,23 +149,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 719
-    energyKj: 3010
+    energyKcal: 747
+    energyKj: 3124
     protein_g: 44.3
     fat_g: 48.5
     satFat_g: 6.2
-    carbs_g: 38.6
+    carbs_g: 38
     fiber_g: 9
     sugar_g: 13.9
     sodium_mg: 697
-    availableCarb_g: 28.8
+    availableCarb_g: 28.3
   glycemic:
     gi: 65
     gl: 18
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 29
   nutriScore:
     grade: B
     points: 1
@@ -173,24 +173,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: moderate
-    nrf: 62.4
-    nr: 72.6
-    lim: 10.3
+    nrf: 58.8
+    nr: 68.7
+    lim: 9.9
     penalties:
-      satFat: 4.3
-      freeSugar: 1.7
-      sodium: 4.2
+      satFat: 4.2
+      freeSugar: 1.6
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 40
+        pct: 41
       - name: "unsalted peanuts"
         pct: 20
       - name: "sunflower oil"
@@ -204,7 +204,7 @@ nutrition:
     vitC: 106
     niacin: 76
     selenium: 69
-    vitE: 64
+    vitE: 54
     magnesium: 45
     vitK: 44
     thiamin: 44
@@ -218,7 +218,7 @@ nutrition:
     pantothenicAcid: 21
     vitA: 14
   processing:
-    minimallyProcessedPct: 58.5
+    minimallyProcessedPct: 57.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -231,17 +231,17 @@ nutrition:
     estimatedShare: 0.235
     ratios:
       oligos: 9.769
-      fructose: 4.122
+      fructose: 4.072
       polyols: 0.151
       lactose: 0
     perServing:
       fructan_g: 1.749
       gos_g: 0.422
-      excessFructose_g: 0.618
+      excessFructose_g: 0.611
       lactose_g: 0
       sorbitol_g: 0.03
       mannitol_g: 0
-      total_g: 2.82
+      total_g: 2.812
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

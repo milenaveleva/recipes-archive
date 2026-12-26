@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 30 g icing sugar, sifted
@@ -89,11 +89,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 911
+    energyKcal: 219
+    energyKj: 917
     protein_g: 1.7
     fat_g: 9.1
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 32.9
     fiber_g: 0.9
     sugar_g: 14.8
@@ -119,11 +119,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.9
-    nr: 13
-    lim: 16.9
+    nrf: -3.8
+    nr: 13.3
+    lim: 17.1
     penalties:
-      satFat: 3.2
+      satFat: 3.5
       freeSugar: 13.5
       sodium: 0.1
     coverage: 1
@@ -138,10 +138,10 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 33
-    vitE: 10
+    vitE: 11
   processing:
-    minimallyProcessedPct: 82.1
-    ultraProcessedPct: 17.9
+    minimallyProcessedPct: 82.4
+    ultraProcessedPct: 17.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -173,7 +173,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 500
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 50 g Parmesan, finely grated
@@ -106,40 +106,40 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2237
-    protein_g: 20.1
-    fat_g: 23.2
+    energyKcal: 537
+    energyKj: 2248
+    protein_g: 20.3
+    fat_g: 23.3
     satFat_g: 6.8
     carbs_g: 66.3
-    fiber_g: 9.7
-    sugar_g: 6.7
-    sodium_mg: 497
-    availableCarb_g: 56.7
+    fiber_g: 9.3
+    sugar_g: 8
+    sodium_mg: 495
+    availableCarb_g: 57
   glycemic:
-    gi: 48
+    gi: 47
     gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 6
     band: moderate
-    nrf: 31.6
-    nr: 42
-    lim: 10.4
+    nrf: 34
+    nr: 44.3
+    lim: 10.3
     penalties:
       satFat: 6.3
       freeSugar: 0
@@ -147,7 +147,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 53
+        pct: 51
       - name: "extra virgin olive oil"
         pct: 22
       - name: "Parmesan"
@@ -159,22 +159,23 @@ nutrition:
     manganese: 114
     niacin: 53
     copper: 50
-    vitC: 35
+    vitC: 43
     phosphorus: 30
     magnesium: 28
     zinc: 28
-    vitE: 25
+    vitE: 26
     calcium: 25
     thiamin: 24
     vitK: 21
     pantothenicAcid: 19
-    iron: 18
     vitB6: 17
+    vitA: 16
     riboflavin: 16
     folate: 16
-    potassium: 10
+    iron: 16
+    potassium: 11
   processing:
-    minimallyProcessedPct: 81.1
+    minimallyProcessedPct: 81.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -186,23 +187,22 @@ nutrition:
     load: 2.855
     estimatedShare: 0
     ratios:
-      oligos: 2.621
+      oligos: 2.629
       fructose: 2.854
       polyols: 0.001
-      lactose: 0.019
+      lactose: 0.113
     perServing:
-      fructan_g: 0.545
+      fructan_g: 0.547
       gos_g: 0.035
       excessFructose_g: 0.428
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.027
+      total_g: 1.122
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -210,6 +210,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

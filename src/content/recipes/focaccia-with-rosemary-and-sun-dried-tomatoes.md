@@ -47,7 +47,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
@@ -86,11 +86,11 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1141
+    energyKcal: 280
+    energyKj: 1172
     protein_g: 7.8
-    fat_g: 9.4
-    satFat_g: 1.3
+    fat_g: 10.1
+    satFat_g: 1.4
     carbs_g: 42.7
     fiber_g: 6.4
     sugar_g: 5.5
@@ -105,7 +105,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -117,21 +117,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.9
-    nr: 39.5
-    lim: 3.5
+    nrf: 35
+    nr: 38.6
+    lim: 3.6
     penalties:
-      satFat: 2.4
-      freeSugar: 0.9
+      satFat: 2.5
+      freeSugar: 0.8
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 62
+        pct: 60
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 26
       - name: "sun-dried tomatoes"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -141,7 +141,7 @@ nutrition:
     copper: 17
     thiamin: 16
     niacin: 16
-    vitE: 14
+    vitE: 15
     potassium: 12
   processing:
     minimallyProcessedPct: 100
@@ -153,21 +153,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.496
-    estimatedShare: 0.001
+    load: 5.492
+    estimatedShare: 0
     ratios:
       oligos: 2.215
       fructose: 5.492
-      polyols: 0.004
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.462
       gos_g: 0.198
       excessFructose_g: 0.824
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.485
+      total_g: 1.484
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

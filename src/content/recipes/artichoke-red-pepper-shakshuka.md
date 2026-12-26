@@ -109,9 +109,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1251
-    protein_g: 11.4
+    energyKcal: 301
+    energyKj: 1259
+    protein_g: 11.3
     fat_g: 19.2
     satFat_g: 3.7
     carbs_g: 24
@@ -138,30 +138,30 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 8
-    band: high
-    nrf: 75.3
-    nr: 89.8
-    lim: 14.5
+    score: 7
+    band: moderate
+    nrf: 73.1
+    nr: 87.5
+    lim: 14.4
     penalties:
-      satFat: 6.3
+      satFat: 6.2
       freeSugar: 0
-      sodium: 8.2
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 40
-      - name: "eggs"
-        pct: 24
       - name: "canned chopped tomatoes"
-        pct: 21
+        pct: 23
+      - name: "eggs"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 83
     vitK: 71
     copper: 54
-    vitE: 48
+    vitE: 43
     vitB6: 32
     niacin: 31
     selenium: 31
@@ -180,7 +180,7 @@ nutrition:
     zinc: 14
     calcium: 10
   processing:
-    minimallyProcessedPct: 75.6
+    minimallyProcessedPct: 74.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -189,26 +189,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.248
-    estimatedShare: 0.518
+    load: 21.189
+    estimatedShare: 0.517
     ratios:
-      oligos: 21.248
+      oligos: 21.189
       fructose: 4.865
       polyols: 0.078
       lactose: 0
     perServing:
-      fructan_g: 3.573
+      fructan_g: 3.562
       gos_g: 0.676
       excessFructose_g: 0.73
       lactose_g: 0
       sorbitol_g: 0.016
       mannitol_g: 0
-      total_g: 4.995
+      total_g: 4.983
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

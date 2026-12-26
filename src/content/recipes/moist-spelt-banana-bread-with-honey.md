@@ -95,8 +95,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 215
-    energyKj: 901
+    energyKcal: 216
+    energyKj: 906
     protein_g: 4.3
     fat_g: 11
     satFat_g: 1.1
@@ -125,8 +125,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.9
-    nr: 25
+    nrf: 14.8
+    nr: 24.8
     lim: 10
     penalties:
       satFat: 2.6
@@ -137,9 +137,9 @@ nutrition:
       - name: "rapeseed oil"
         pct: 38
       - name: "whole-grain spelt flour"
-        pct: 38
+        pct: 37
       - name: "ripe bananas"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -154,21 +154,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.732
+    load: 1.746
     estimatedShare: 0
     ratios:
       oligos: 1.392
       fructose: 1.732
-      polyols: 0
+      polyols: 0.014
       lactose: 0
     perServing:
       fructan_g: 0.287
       gos_g: 0.096
       excessFructose_g: 0.26
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.643
+      total_g: 0.646
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -176,7 +176,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

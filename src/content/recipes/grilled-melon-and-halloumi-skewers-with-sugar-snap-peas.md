@@ -100,9 +100,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2196
-    protein_g: 16.7
+    energyKcal: 528
+    energyKj: 2207
+    protein_g: 16.1
     fat_g: 41
     satFat_g: 14.4
     carbs_g: 25.1
@@ -131,11 +131,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.4
-    nr: 53
-    lim: 19.6
+    nrf: 33
+    nr: 52.4
+    lim: 19.5
     penalties:
-      satFat: 13.7
+      satFat: 13.6
       freeSugar: 0
       sodium: 5.8
     coverage: 1
@@ -143,7 +143,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 43
       - name: "halloumi cheese"
-        pct: 37
+        pct: 36
       - name: "slices watermelon"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,7 +170,7 @@ nutrition:
     vitB12: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 63.4
+    minimallyProcessedPct: 64.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -184,7 +184,7 @@ nutrition:
     ratios:
       oligos: 3.915
       fructose: 19.308
-      polyols: 1.8
+      polyols: 0
       lactose: 0.625
     perServing:
       fructan_g: 0.745
@@ -192,8 +192,8 @@ nutrition:
       excessFructose_g: 2.896
       lactose_g: 0.625
       sorbitol_g: 0
-      mannitol_g: 0.36
-      total_g: 4.664
+      mannitol_g: 0
+      total_g: 4.304
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -203,7 +203,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

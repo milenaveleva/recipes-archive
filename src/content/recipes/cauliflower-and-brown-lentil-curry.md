@@ -176,18 +176,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 743
-    energyKj: 3109
-    protein_g: 29.4
+    energyKcal: 736
+    energyKj: 3081
+    protein_g: 29.1
     fat_g: 19.6
     satFat_g: 9.4
-    carbs_g: 121.5
+    carbs_g: 119.9
     fiber_g: 16.4
-    sugar_g: 11.9
-    sodium_mg: 228
-    availableCarb_g: 103.3
+    sugar_g: 11.8
+    sodium_mg: 230
+    availableCarb_g: 101.7
   glycemic:
-    gi: 49
+    gi: 50
     gl: 50
     giBand: low
     glBand: high
@@ -195,7 +195,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -207,47 +207,47 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.2
-    nr: 52.9
+    nrf: 46
+    nr: 53.8
     lim: 7.7
     penalties:
-      satFat: 6.3
+      satFat: 6.4
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "brown basmati rice"
         pct: 38
       - name: "brown lentils"
-        pct: 30
+        pct: 28
       - name: "reduced-fat coconut milk"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 147
-    vitK: 136
+    manganese: 149
+    vitK: 138
     copper: 114
     niacin: 87
-    vitC: 78
-    folate: 65
-    thiamin: 63
+    vitC: 82
+    folate: 69
+    thiamin: 64
     iron: 59
-    pantothenicAcid: 49
-    magnesium: 49
+    pantothenicAcid: 56
+    magnesium: 50
     vitB6: 48
     phosphorus: 44
     zinc: 41
-    vitE: 32
-    potassium: 31
+    potassium: 32
     selenium: 30
+    vitE: 29
     choline: 26
     riboflavin: 22
     vitA: 15
     calcium: 11
   processing:
-    minimallyProcessedPct: 84.9
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 83.7
+    ultraProcessedPct: 11.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -260,18 +260,18 @@ nutrition:
     load: 17.606
     estimatedShare: 0
     ratios:
-      oligos: 12.433
-      fructose: 4.072
+      oligos: 12.442
+      fructose: 4.039
       polyols: 17.606
       lactose: 0
     perServing:
-      fructan_g: 2.106
+      fructan_g: 2.108
       gos_g: 0.709
-      excessFructose_g: 0.611
+      excessFructose_g: 0.606
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 3.521
-      total_g: 6.948
+      total_g: 6.945
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

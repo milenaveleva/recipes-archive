@@ -171,26 +171,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 657
-    energyKj: 2748
-    protein_g: 35.1
+    energyKcal: 658
+    energyKj: 2752
+    protein_g: 34.4
     fat_g: 25
     satFat_g: 3.5
-    carbs_g: 82.1
+    carbs_g: 79.6
     fiber_g: 11.5
-    sugar_g: 16.5
+    sugar_g: 16.4
     sodium_mg: 1701
-    availableCarb_g: 70.6
+    availableCarb_g: 68.1
   glycemic:
     gi: 51
-    gl: 35
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -202,28 +202,28 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.3
-    nr: 44.9
-    lim: 16.6
+    nrf: 28
+    nr: 44.6
+    lim: 16.5
     penalties:
       satFat: 2.7
-      freeSugar: 2.7
-      sodium: 11.3
+      freeSugar: 2.6
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "whole-wheat thin noodles"
-        pct: 43
+        pct: 42
       - name: "sesame oil"
-        pct: 18
+        pct: 19
       - name: "unsalted peanuts"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 140
     selenium: 119
     copper: 110
-    niacin: 85
+    niacin: 84
     vitK: 60
     magnesium: 48
     phosphorus: 43
@@ -240,7 +240,7 @@ nutrition:
     potassium: 19
     calcium: 10
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 97.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -249,21 +249,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.411
-    estimatedShare: 0.213
+    load: 5.419
+    estimatedShare: 0.052
     ratios:
-      oligos: 5.411
-      fructose: 5.238
-      polyols: 0.625
+      oligos: 5.415
+      fructose: 5.204
+      polyols: 1.962
       lactose: 0
     perServing:
-      fructan_g: 1.111
+      fructan_g: 1.112
       gos_g: 0.093
-      excessFructose_g: 0.786
+      excessFructose_g: 0.781
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.125
-      total_g: 2.117
+      sorbitol_g: 0.043
+      mannitol_g: 0.392
+      total_g: 2.421
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -275,6 +275,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

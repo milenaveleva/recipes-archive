@@ -140,23 +140,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 329
-    energyKj: 1376
-    protein_g: 11.1
+    energyKcal: 322
+    energyKj: 1346
+    protein_g: 11
     fat_g: 5.9
     satFat_g: 1.3
-    carbs_g: 61.5
+    carbs_g: 60.9
     fiber_g: 7.8
     sugar_g: 14
     sodium_mg: 576
-    availableCarb_g: 51.7
+    availableCarb_g: 51.2
   glycemic:
     gi: 59
     gl: 31
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 68
   nutriScore:
     grade: B
     points: 2
@@ -171,21 +171,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47
-    nr: 61.5
-    lim: 14.5
+    nrf: 48
+    nr: 62.7
+    lim: 14.8
     penalties:
       satFat: 2
-      freeSugar: 4.9
-      sodium: 7.6
+      freeSugar: 5
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "crackers"
-        pct: 31
+        pct: 32
       - name: "whole-wheat flour"
         pct: 20
       - name: "cornstarch"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -207,8 +207,8 @@ nutrition:
     potassium: 14
     iron: 13
   processing:
-    minimallyProcessedPct: 61.2
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 60.6
+    ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,18 +221,18 @@ nutrition:
     load: 19.719
     estimatedShare: 0
     ratios:
-      oligos: 4.012
+      oligos: 4.022
       fructose: 3.804
       polyols: 19.719
-      lactose: 0.626
+      lactose: 0.96
     perServing:
-      fructan_g: 0.778
+      fructan_g: 0.78
       gos_g: 0.175
       excessFructose_g: 0.571
-      lactose_g: 0.626
+      lactose_g: 0.96
       sorbitol_g: 0
       mannitol_g: 3.944
-      total_g: 6.093
+      total_g: 6.429
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

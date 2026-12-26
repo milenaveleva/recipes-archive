@@ -57,8 +57,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 571
+    energyKcal: 150
+    energyKj: 627
     protein_g: 1.5
     fat_g: 0.3
     satFat_g: 0
@@ -87,12 +87,12 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.6
-    nr: 42.9
-    lim: 31.3
+    nrf: 10.6
+    nr: 39
+    lim: 28.5
     penalties:
       satFat: 0.1
-      freeSugar: 31
+      freeSugar: 28.3
       sodium: 0.1
     coverage: 1
     energySources:
@@ -116,12 +116,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.055
+    load: 34.053
     estimatedShare: 0
     ratios:
       oligos: 3.457
-      fructose: 34.055
-      polyols: 2.7
+      fructose: 34.053
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.691
@@ -129,8 +129,8 @@ nutrition:
       excessFructose_g: 5.108
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.54
-      total_g: 6.34
+      mannitol_g: 0
+      total_g: 5.799
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -138,6 +138,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

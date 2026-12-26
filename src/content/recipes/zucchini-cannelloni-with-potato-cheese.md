@@ -175,16 +175,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 757
-    protein_g: 6.8
+    energyKcal: 177
+    energyKj: 742
+    protein_g: 6.6
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 40.6
-    fiber_g: 8
-    sugar_g: 11.3
+    carbs_g: 39.3
+    fiber_g: 7.8
+    sugar_g: 11.1
     sodium_mg: 267
-    availableCarb_g: 32.5
+    availableCarb_g: 31.4
   glycemic:
     gi: 47
     gl: 14
@@ -206,21 +206,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 113.8
-    nr: 121.1
-    lim: 7.2
+    nrf: 115.6
+    nr: 123
+    lim: 7.4
     penalties:
       satFat: 0.6
       freeSugar: 0.2
-      sodium: 6.4
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 48
+        pct: 45
       - name: "crushed tomatoes"
-        pct: 21
+        pct: 23
       - name: "zucchini"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -242,7 +242,7 @@ nutrition:
     phosphorus: 14
     zinc: 12
   processing:
-    minimallyProcessedPct: 78.6
+    minimallyProcessedPct: 76.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -256,16 +256,16 @@ nutrition:
     ratios:
       oligos: 11.146
       fructose: 4.722
-      polyols: 0.325
+      polyols: 1.685
       lactose: 0
     perServing:
       fructan_g: 2.155
       gos_g: 0.074
       excessFructose_g: 0.708
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.065
-      total_g: 3.006
+      sorbitol_g: 0.038
+      mannitol_g: 0.337
+      total_g: 3.313
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

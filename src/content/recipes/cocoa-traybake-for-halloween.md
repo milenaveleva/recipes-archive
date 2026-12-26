@@ -34,7 +34,7 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: extra virgin olive oil
-    grams: 52
+    grams: 54
     milliliters: 59.1472
     fdcId: 92008112
     matchConfidence: high
@@ -89,10 +89,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 731
+    energyKcal: 176
+    energyKj: 737
     protein_g: 4
-    fat_g: 6
+    fat_g: 6.2
     satFat_g: 1.2
     carbs_g: 27.4
     fiber_g: 2.6
@@ -120,20 +120,20 @@ nutrition:
     score: 4
     band: low
     nrf: 11.4
-    nr: 29.1
-    lim: 17.7
+    nr: 29
+    lim: 17.6
     penalties:
       satFat: 3.4
-      freeSugar: 12.6
+      freeSugar: 12.5
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 39
+        pct: 36
       - name: "honey"
-        pct: 23
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -143,7 +143,7 @@ nutrition:
     niacin: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 93.5
+    minimallyProcessedPct: 93.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

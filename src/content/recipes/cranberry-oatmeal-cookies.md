@@ -111,26 +111,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 90
-    energyKj: 375
+    energyKcal: 87
+    energyKj: 365
     protein_g: 1.8
-    fat_g: 0.9
+    fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 19.6
-    fiber_g: 1.7
-    sugar_g: 9.1
+    carbs_g: 19.3
+    fiber_g: 2.3
+    sugar_g: 8.2
     sodium_mg: 12
-    availableCarb_g: 17.9
+    availableCarb_g: 17
   glycemic:
     gi: 53
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 10
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.1
-    nr: 26.4
-    lim: 16.3
+    nrf: 12.8
+    nr: 29.5
+    lim: 16.7
     penalties:
       satFat: 0.9
-      freeSugar: 14.8
+      freeSugar: 15.2
       sodium: 0.6
     coverage: 1
     energySources:
-      - name: "rolled oats"
-        pct: 32
       - name: "raw honey"
-        pct: 27
+        pct: 30
+      - name: "rolled oats"
+        pct: 29
       - name: "oat flour"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -170,29 +170,27 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.964
+    load: 3.963
     estimatedShare: 0
     ratios:
       oligos: 0.292
-      fructose: 3.964
+      fructose: 3.963
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.047
       gos_g: 0.04
-      excessFructose_g: 0.595
+      excessFructose_g: 0.594
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.682
+      total_g: 0.681
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

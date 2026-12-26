@@ -123,18 +123,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 502
-    energyKj: 2102
-    protein_g: 19
+    energyKcal: 499
+    energyKj: 2090
+    protein_g: 18.9
     fat_g: 23
     satFat_g: 3.1
-    carbs_g: 62.7
+    carbs_g: 61.9
     fiber_g: 14.8
-    sugar_g: 10.8
+    sugar_g: 10.6
     sodium_mg: 702
-    availableCarb_g: 47.7
+    availableCarb_g: 46.8
   glycemic:
-    gi: 45
+    gi: 46
     gl: 20
     giBand: low
     glBand: high
@@ -154,8 +154,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.3
-    nr: 49.7
+    nrf: 39.5
+    nr: 49.9
     lim: 10.4
     penalties:
       satFat: 3.1
@@ -164,9 +164,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 45
+        pct: 47
       - name: "chickpeas"
-        pct: 32
+        pct: 30
       - name: "rye crispbread"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,8 +176,8 @@ nutrition:
     copper: 98
     thiamin: 57
     vitC: 47
-    niacin: 42
     folate: 42
+    niacin: 41
     phosphorus: 34
     vitA: 28
     zinc: 28
@@ -187,6 +187,7 @@ nutrition:
     iron: 19
     calcium: 18
     pantothenicAcid: 17
+    selenium: 16
     potassium: 14
     vitK: 13
     vitE: 11
@@ -200,21 +201,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.863
+    load: 7.865
     estimatedShare: 0.139
     ratios:
-      oligos: 7.863
+      oligos: 7.865
       fructose: 2.24
-      polyols: 0.215
+      polyols: 1.115
       lactose: 0
     perServing:
-      fructan_g: 1.385
+      fructan_g: 1.386
       gos_g: 0.813
       excessFructose_g: 0.336
       lactose_g: 0
-      sorbitol_g: 0.025
-      mannitol_g: 0.043
-      total_g: 2.602
+      sorbitol_g: 0.048
+      mannitol_g: 0.223
+      total_g: 2.805
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -226,6 +227,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

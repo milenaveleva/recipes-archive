@@ -118,23 +118,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 360
-    energyKj: 1508
-    protein_g: 18.8
+    energyKcal: 340
+    energyKj: 1423
+    protein_g: 18.5
     fat_g: 19.4
     satFat_g: 4.7
-    carbs_g: 27.6
-    fiber_g: 6.2
-    sugar_g: 7.4
+    carbs_g: 25.4
+    fiber_g: 5.8
+    sugar_g: 6.9
     sodium_mg: 401
-    availableCarb_g: 21.5
+    availableCarb_g: 19.6
   glycemic:
     gi: 52
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 1
@@ -142,27 +142,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 55.9
-    nr: 67.3
-    lim: 11.4
+    nrf: 58.7
+    nr: 70.7
+    lim: 12
     penalties:
-      satFat: 6.5
+      satFat: 6.9
       freeSugar: 0
-      sodium: 4.8
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 30
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "waxy potatoes"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -188,7 +188,7 @@ nutrition:
     magnesium: 15
     calcium: 11
   processing:
-    minimallyProcessedPct: 93.4
+    minimallyProcessedPct: 93.3
     ultraProcessedPct: 5.8
     band: minimally-processed
     containsUltraProcessed: true
@@ -197,36 +197,34 @@ nutrition:
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.328
-    estimatedShare: 0.042
+    load: 2.604
+    estimatedShare: 1
     ratios:
-      oligos: 2.328
+      oligos: 2.334
       fructose: 0.731
-      polyols: 0.512
-      lactose: 1.046
+      polyols: 2.604
+      lactose: 1.568
     perServing:
-      fructan_g: 0.384
+      fructan_g: 0.385
       gos_g: 0.112
       excessFructose_g: 0.11
-      lactose_g: 1.046
-      sorbitol_g: 0
-      mannitol_g: 0.102
-      total_g: 1.754
+      lactose_g: 1.568
+      sorbitol_g: 0.054
+      mannitol_g: 0.521
+      total_g: 2.749
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

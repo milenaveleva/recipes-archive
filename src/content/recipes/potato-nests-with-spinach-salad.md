@@ -61,7 +61,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: ½ ripe avocado, diced
@@ -103,16 +103,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 191
-    energyKj: 799
+    energyKcal: 195
+    energyKj: 816
     protein_g: 4.7
     fat_g: 4
     satFat_g: 0.8
-    carbs_g: 36.1
-    fiber_g: 4.2
-    sugar_g: 2.2
+    carbs_g: 37.2
+    fiber_g: 4.6
+    sugar_g: 2.5
     sodium_mg: 19
-    availableCarb_g: 31.9
+    availableCarb_g: 32.6
   glycemic:
     gi: 79
     gl: 25
@@ -134,9 +134,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.7
-    nr: 57.3
-    lim: 2.6
+    nrf: 56.4
+    nr: 58.9
+    lim: 2.5
     penalties:
       satFat: 2
       freeSugar: 0.1
@@ -144,7 +144,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 70
+        pct: 69
       - name: "ripe avocado"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -153,7 +153,7 @@ nutrition:
     vitK: 50
     vitB6: 39
     copper: 28
-    vitC: 24
+    vitC: 25
     potassium: 21
     manganese: 21
     niacin: 19
@@ -161,7 +161,7 @@ nutrition:
     folate: 17
     magnesium: 14
     thiamin: 13
-    iron: 12
+    iron: 11
     phosphorus: 10
   processing:
     minimallyProcessedPct: 100
@@ -176,7 +176,7 @@ nutrition:
     load: 0.555
     estimatedShare: 0
     ratios:
-      oligos: 0.193
+      oligos: 0.194
       fructose: 0.555
       polyols: 0
       lactose: 0
@@ -192,8 +192,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

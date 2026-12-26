@@ -58,7 +58,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 141 g light brown sugar
@@ -114,7 +114,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 160
-    energyKj: 671
+    energyKj: 670
     protein_g: 1.9
     fat_g: 8
     satFat_g: 2.7
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.9
-    nr: 19.4
-    lim: 25.4
+    nrf: -5.8
+    nr: 19.8
+    lim: 25.6
     penalties:
-      satFat: 8.4
-      freeSugar: 15.8
+      satFat: 8.6
+      freeSugar: 15.9
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "dark chocolate (65 to 70 % cocoa)"
-        pct: 29
+        pct: 28
       - name: "olive oil"
-        pct: 21
+        pct: 22
       - name: "light brown sugar"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,8 +164,8 @@ nutrition:
     copper: 17
     manganese: 16
   processing:
-    minimallyProcessedPct: 71.2
-    ultraProcessedPct: 28.8
+    minimallyProcessedPct: 72.2
+    ultraProcessedPct: 27.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -195,7 +195,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

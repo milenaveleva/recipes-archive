@@ -73,7 +73,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 220 g cucumber (150 g for the bowls, 70 g for the dressing)
@@ -149,18 +149,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 719
-    energyKj: 3010
-    protein_g: 22.3
+    energyKcal: 706
+    energyKj: 2954
+    protein_g: 22.1
     fat_g: 23.1
     satFat_g: 7.3
-    carbs_g: 108.9
-    fiber_g: 13.3
-    sugar_g: 9.1
+    carbs_g: 109.4
+    fiber_g: 14
+    sugar_g: 9.3
     sodium_mg: 658
-    availableCarb_g: 95.4
+    availableCarb_g: 95.2
   glycemic:
-    gi: 67
+    gi: 66
     gl: 62
     giBand: medium
     glBand: high
@@ -168,7 +168,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -179,21 +179,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.3
-    nr: 42.4
-    lim: 9.1
+    nrf: 35
+    nr: 44.3
+    lim: 9.2
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 0
-      sodium: 4
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 41
-      - name: "red kidney beans"
-        pct: 14
+        pct: 40
       - name: "white brined cheese"
         pct: 13
+      - name: "red kidney beans"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -201,25 +201,25 @@ nutrition:
     vitK: 93
     copper: 72
     niacin: 70
+    pantothenicAcid: 57
     vitB6: 55
     thiamin: 53
-    pantothenicAcid: 53
-    vitC: 45
+    vitC: 47
     phosphorus: 44
     magnesium: 43
+    vitA: 42
     riboflavin: 42
-    vitA: 40
     zinc: 38
     selenium: 37
     folate: 36
     potassium: 28
     vitB12: 23
     iron: 23
-    vitE: 18
+    vitE: 20
     calcium: 16
     choline: 12
   processing:
-    minimallyProcessedPct: 87.5
+    minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -228,21 +228,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.216
+    load: 2.218
     estimatedShare: 0.018
     ratios:
-      oligos: 2.216
+      oligos: 2.218
       fructose: 1.241
       polyols: 0.833
       lactose: 0.01
     perServing:
-      fructan_g: 0.335
+      fructan_g: 0.336
       gos_g: 0.274
       excessFructose_g: 0.186
       lactose_g: 0.01
       sorbitol_g: 0.167
-      mannitol_g: 0.073
-      total_g: 1.046
+      mannitol_g: 0.005
+      total_g: 0.978
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

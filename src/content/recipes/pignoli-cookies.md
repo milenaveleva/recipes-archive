@@ -74,8 +74,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 680
+    energyKcal: 168
+    energyKj: 705
     protein_g: 3.3
     fat_g: 11.2
     satFat_g: 1
@@ -104,19 +104,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.6
-    nr: 35.1
-    lim: 17.5
+    nrf: 17
+    nr: 33.8
+    lim: 16.8
     penalties:
-      satFat: 3.1
-      freeSugar: 14.3
+      satFat: 3
+      freeSugar: 13.8
       sodium: 0
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 44
+        pct: 43
       - name: "raw honey"
-        pct: 27
+        pct: 28
       - name: "pine nuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)

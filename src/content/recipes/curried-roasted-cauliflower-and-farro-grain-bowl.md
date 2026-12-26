@@ -183,26 +183,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 529
-    energyKj: 2215
-    protein_g: 22.1
-    fat_g: 11.4
-    satFat_g: 1.5
-    carbs_g: 94.2
-    fiber_g: 15.5
-    sugar_g: 14.8
+    energyKcal: 514
+    energyKj: 2153
+    protein_g: 21.4
+    fat_g: 11.1
+    satFat_g: 1.4
+    carbs_g: 90.6
+    fiber_g: 15.2
+    sugar_g: 14.3
     sodium_mg: 47
-    availableCarb_g: 76.7
+    availableCarb_g: 73.4
   glycemic:
     gi: 52
-    gl: 39
+    gl: 37
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -214,8 +214,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.6
-    nr: 63.5
+    nrf: 63
+    nr: 64.9
     lim: 1.9
     penalties:
       satFat: 1.4
@@ -228,7 +228,7 @@ nutrition:
       - name: "chickpeas"
         pct: 20
       - name: "cauliflower florets"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -246,14 +246,14 @@ nutrition:
     vitB6: 35
     iron: 32
     potassium: 25
+    selenium: 21
     riboflavin: 20
-    selenium: 20
     choline: 18
     vitE: 16
     calcium: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 92.1
+    minimallyProcessedPct: 92
     ultraProcessedPct: 5.7
     band: minimally-processed
     containsUltraProcessed: true
@@ -267,18 +267,18 @@ nutrition:
     load: 20.188
     estimatedShare: 0
     ratios:
-      oligos: 16.52
+      oligos: 16.53
       fructose: 0.995
       polyols: 20.188
       lactose: 0
     perServing:
-      fructan_g: 3.131
+      fructan_g: 3.133
       gos_g: 0.721
       excessFructose_g: 0.149
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 4.038
-      total_g: 8.039
+      total_g: 8.041
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -292,6 +292,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

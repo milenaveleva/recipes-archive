@@ -105,15 +105,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1559
-    protein_g: 27
-    fat_g: 13
+    energyKcal: 348
+    energyKj: 1455
+    protein_g: 21.5
+    fat_g: 12.9
     satFat_g: 1.9
     carbs_g: 39.1
     fiber_g: 5.2
     sugar_g: 7.7
-    sodium_mg: 675
+    sodium_mg: 678
     availableCarb_g: 33.8
   glycemic:
     gi: 56
@@ -124,53 +124,54 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 7
     band: moderate
-    nrf: 57.2
-    nr: 67.9
-    lim: 10.7
+    nrf: 58.4
+    nr: 69.8
+    lim: 11.4
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 0.2
-      sodium: 7.9
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 28
-      - name: "cod fillet"
-        pct: 25
+        pct: 30
       - name: "potatoes"
+        pct: 22
+      - name: "cod fillet"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 107
-    niacin: 41
     vitA: 39
+    vitC: 37
     vitB6: 37
-    vitC: 35
-    manganese: 32
-    vitE: 31
-    copper: 31
-    potassium: 23
-    iron: 21
-    magnesium: 21
-    folate: 18
-    thiamin: 15
-    pantothenicAcid: 10
+    niacin: 35
+    manganese: 35
+    copper: 33
+    vitE: 27
+    potassium: 25
+    iron: 22
+    magnesium: 22
+    folate: 20
+    thiamin: 16
+    pantothenicAcid: 13
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 97.5
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 97.2
+    ultraProcessedPct: 2.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -180,21 +181,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.662
+    load: 36.665
     estimatedShare: 0.04
     ratios:
-      oligos: 36.662
+      oligos: 36.665
       fructose: 3.04
-      polyols: 0.3
+      polyols: 1.555
       lactose: 0
     perServing:
       fructan_g: 7.115
       gos_g: 0.218
       excessFructose_g: 0.456
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.06
-      total_g: 7.848
+      sorbitol_g: 0.032
+      mannitol_g: 0.311
+      total_g: 8.132
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -202,11 +203,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

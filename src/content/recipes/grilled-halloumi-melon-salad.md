@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     eatenFraction: 0.75
     cooking: raw
@@ -117,7 +117,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: grilled
   - raw: black pepper, to taste
@@ -130,11 +130,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 292
-    energyKj: 1220
-    protein_g: 10.7
+    energyKcal: 295
+    energyKj: 1233
+    protein_g: 10.2
     fat_g: 21
-    satFat_g: 9.2
+    satFat_g: 9.4
     carbs_g: 17.1
     fiber_g: 1.7
     sugar_g: 15.6
@@ -161,21 +161,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.6
-    nr: 55.4
-    lim: 23.7
+    nrf: 31.1
+    nr: 54.9
+    lim: 23.8
     penalties:
-      satFat: 15.8
+      satFat: 15.9
       freeSugar: 0
-      sodium: 8
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 48
+        pct: 47
       - name: "garlic-infused olive oil"
         pct: 29
       - name: "honeydew melon"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -185,15 +185,15 @@ nutrition:
     phosphorus: 22
     selenium: 19
     vitK: 18
-    niacin: 18
+    niacin: 17
     zinc: 13
-    vitE: 10
+    vitE: 11
     riboflavin: 10
     vitB6: 10
     folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 52
+    minimallyProcessedPct: 53.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -223,7 +223,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -36,7 +36,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 150 g butterhead lettuce
@@ -145,23 +145,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1542
-    protein_g: 19.2
+    energyKcal: 357
+    energyKj: 1492
+    protein_g: 19
     fat_g: 19
     satFat_g: 3.7
-    carbs_g: 31.9
-    fiber_g: 6.9
-    sugar_g: 5.9
-    sodium_mg: 717
-    availableCarb_g: 25.1
+    carbs_g: 30.5
+    fiber_g: 6.5
+    sugar_g: 6.1
+    sodium_mg: 716
+    availableCarb_g: 24.1
   glycemic:
-    gi: 63
-    gl: 16
+    gi: 61
+    gl: 15
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: 0
@@ -175,18 +175,18 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.6
-    nr: 65
-    lim: 13.5
+    nrf: 55.1
+    nr: 69
+    lim: 13.9
     penalties:
-      satFat: 5
+      satFat: 5.2
       freeSugar: 0
-      sodium: 8.5
+      sodium: 8.7
     coverage: 1
     energySources:
-      - name: "potatoes"
-        pct: 26
       - name: "extra virgin olive oil"
+        pct: 25
+      - name: "potatoes"
         pct: 24
       - name: "eggs"
         pct: 19
@@ -195,27 +195,27 @@ nutrition:
   micronutrients:
     selenium: 71
     vitK: 65
-    niacin: 62
-    vitC: 45
+    niacin: 61
+    vitC: 48
     vitB12: 42
     vitB6: 40
     copper: 34
     riboflavin: 33
     iron: 31
+    vitE: 30
     choline: 30
-    vitE: 27
     pantothenicAcid: 26
+    vitA: 24
     folate: 23
     phosphorus: 23
     potassium: 22
     manganese: 22
-    vitA: 20
     magnesium: 19
     thiamin: 18
     zinc: 17
     calcium: 11
   processing:
-    minimallyProcessedPct: 81.6
+    minimallyProcessedPct: 81.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -227,27 +227,26 @@ nutrition:
     load: 1.774
     estimatedShare: 0.389
     ratios:
-      oligos: 0.219
+      oligos: 0.222
       fructose: 1.2
       polyols: 0.574
-      lactose: 0.052
+      lactose: 0.08
     perServing:
       fructan_g: 0.023
       gos_g: 0.021
       excessFructose_g: 0.18
-      lactose_g: 0.052
+      lactose_g: 0.08
       sorbitol_g: 0.115
       mannitol_g: 0.076
-      total_g: 0.467
+      total_g: 0.495
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

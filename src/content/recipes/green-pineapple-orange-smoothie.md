@@ -90,8 +90,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 410
-    energyKj: 1716
+    energyKcal: 427
+    energyKj: 1786
     protein_g: 13.8
     fat_g: 21.7
     satFat_g: 1.9
@@ -114,23 +114,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 95.3
-    nr: 103.5
-    lim: 8.1
+    nrf: 91.6
+    nr: 99.4
+    lim: 7.8
     penalties:
-      satFat: 2.3
-      freeSugar: 3.6
-      sodium: 2.3
+      satFat: 2.2
+      freeSugar: 3.4
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 27
+        pct: 28
       - name: "almond butter"
         pct: 24
       - name: "pineapple chunks"
@@ -157,7 +157,7 @@ nutrition:
     pantothenicAcid: 16
     calcium: 15
   processing:
-    minimallyProcessedPct: 90.3
+    minimallyProcessedPct: 90.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -166,30 +166,30 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.317
+    load: 6.298
     estimatedShare: 0
     ratios:
       oligos: 2.364
-      fructose: 6.317
+      fructose: 6.298
       polyols: 0
       lactose: 0.014
     perServing:
       fructan_g: 0.415
       gos_g: 0.241
-      excessFructose_g: 0.948
+      excessFructose_g: 0.945
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.617
+      total_g: 1.614
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

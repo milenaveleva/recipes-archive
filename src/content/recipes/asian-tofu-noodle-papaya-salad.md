@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     eatenFraction: 0.75
     cooking: raw
@@ -120,7 +120,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 320 g whole-wheat spaghetti
@@ -223,23 +223,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2714
+    energyKcal: 658
+    energyKj: 2751
     protein_g: 30.8
     fat_g: 27.5
-    satFat_g: 3.9
-    carbs_g: 80.7
+    satFat_g: 4.1
+    carbs_g: 78.1
     fiber_g: 12.7
-    sugar_g: 17.3
+    sugar_g: 17.2
     sodium_mg: 733
-    availableCarb_g: 68
+    availableCarb_g: 65.4
   glycemic:
     gi: 50
-    gl: 34
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 1
@@ -254,19 +254,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 56.1
-    lim: 10.4
+    nrf: 45
+    nr: 55.5
+    lim: 10.5
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 2.5
-      sodium: 4.9
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 43
+        pct: 42
       - name: "extra-firm tofu"
-        pct: 22
+        pct: 23
       - name: "garlic-infused olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -289,10 +289,10 @@ nutrition:
     vitA: 25
     riboflavin: 24
     pantothenicAcid: 22
-    vitE: 20
+    vitE: 21
     potassium: 15
   processing:
-    minimallyProcessedPct: 77
+    minimallyProcessedPct: 75.8
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -303,21 +303,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.765
+    load: 1.767
     estimatedShare: 0.699
     ratios:
-      oligos: 1.765
-      fructose: 0.591
-      polyols: 0.26
+      oligos: 1.767
+      fructose: 0.584
+      polyols: 0.791
       lactose: 0
     perServing:
-      fructan_g: 0.265
+      fructan_g: 0.266
       gos_g: 0.217
-      excessFructose_g: 0.089
+      excessFructose_g: 0.088
       lactose_g: 0
       sorbitol_g: 0.052
-      mannitol_g: 0.031
-      total_g: 0.654
+      mannitol_g: 0.158
+      total_g: 0.781
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -330,6 +330,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

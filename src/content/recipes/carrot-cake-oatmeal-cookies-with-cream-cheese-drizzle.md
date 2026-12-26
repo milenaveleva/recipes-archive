@@ -109,7 +109,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
     starchForm: biscuit
@@ -186,16 +186,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 139
-    energyKj: 582
+    energyKcal: 140
+    energyKj: 584
     protein_g: 1.8
     fat_g: 5.4
     satFat_g: 1.9
-    carbs_g: 21.8
+    carbs_g: 21.6
     fiber_g: 1.4
     sugar_g: 13
     sodium_mg: 65
-    availableCarb_g: 20.4
+    availableCarb_g: 20.2
   glycemic:
     gi: 58
     gl: 12
@@ -216,9 +216,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -3.1
-    nr: 20.4
-    lim: 23.6
+    nrf: -3.5
+    nr: 20
+    lim: 23.5
     penalties:
       satFat: 6.9
       freeSugar: 14.6
@@ -230,11 +230,11 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 14
       - name: "light brown sugar"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 16
+    manganese: 21
   processing:
     minimallyProcessedPct: 96.8
     ultraProcessedPct: 3
@@ -247,21 +247,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.026
-    estimatedShare: 0
+    load: 1.05
+    estimatedShare: 0.031
     ratios:
-      oligos: 0.261
+      oligos: 0.268
       fructose: 1.026
-      polyols: 0.046
+      polyols: 0.238
       lactose: 0.043
     perServing:
-      fructan_g: 0.047
+      fructan_g: 0.049
       gos_g: 0.023
       excessFructose_g: 0.154
       lactose_g: 0.043
-      sorbitol_g: 0
-      mannitol_g: 0.009
-      total_g: 0.276
+      sorbitol_g: 0.005
+      mannitol_g: 0.048
+      total_g: 0.321
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -277,8 +277,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

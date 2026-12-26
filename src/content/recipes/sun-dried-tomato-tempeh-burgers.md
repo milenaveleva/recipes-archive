@@ -133,23 +133,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1431
+    energyKcal: 368
+    energyKj: 1541
     protein_g: 26.9
     fat_g: 15
     satFat_g: 2
-    carbs_g: 31
+    carbs_g: 37.7
     fiber_g: 12.5
-    sugar_g: 6.9
+    sugar_g: 6.2
     sodium_mg: 434
-    availableCarb_g: 18.6
+    availableCarb_g: 25.2
   glycemic:
-    gi: 54
-    gl: 9
+    gi: 44
+    gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: A
     points: -9
@@ -157,26 +157,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
     score: 7
     band: moderate
-    nrf: 59.5
-    nr: 69.2
-    lim: 9.8
+    nrf: 55.2
+    nr: 64.3
+    lim: 9.1
     penalties:
-      satFat: 2.9
-      freeSugar: 1.3
-      sodium: 5.5
+      satFat: 2.7
+      freeSugar: 1.2
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 59
+        pct: 62
       - name: "whole-wheat breadcrumbs"
-        pct: 17
+        pct: 15
       - name: "sun-dried tomatoes in oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -201,8 +201,8 @@ nutrition:
     pantothenicAcid: 13
     folate: 12
   processing:
-    minimallyProcessedPct: 72.6
-    ultraProcessedPct: 16.9
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 15
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

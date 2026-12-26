@@ -40,7 +40,7 @@ ingredients:
     item: ground rolled oats
     grams: 20
     milliliters: 36.967
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp ground poppy seeds or ground walnuts
@@ -55,16 +55,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 66
-    energyKj: 274
+    energyKcal: 64
+    energyKj: 268
     protein_g: 2.8
     fat_g: 2.4
     satFat_g: 0.6
-    carbs_g: 8.8
+    carbs_g: 8.5
     fiber_g: 1.4
     sugar_g: 2.6
     sodium_mg: 19
-    availableCarb_g: 7.4
+    availableCarb_g: 7.1
   glycemic:
     gi: 53
     gl: 4
@@ -85,23 +85,25 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
+    nrf: 40.3
     nr: 46
     lim: 5.6
     penalties:
-      satFat: 4.3
+      satFat: 4.4
       freeSugar: 0
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
-      - name: "ground rolled oats"
-        pct: 29
       - name: "banana"
-        pct: 28
+        pct: 30
       - name: "egg"
+        pct: 27
+      - name: "ground rolled oats"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
+  micronutrients:
+    manganese: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -112,28 +114,35 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.533
-    estimatedShare: 0.19
+    load: 0.54
+    estimatedShare: 0.187
     ratios:
-      oligos: 0.533
+      oligos: 0.54
       fructose: 0
-      polyols: 0.005
+      polyols: 0.019
       lactose: 0
     perServing:
-      fructan_g: 0.101
-      gos_g: 0.025
+      fructan_g: 0.103
+      gos_g: 0.024
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.126
+      total_g: 0.131
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

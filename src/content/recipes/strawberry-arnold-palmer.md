@@ -21,7 +21,7 @@ ingredients:
     item: strawberries
     note: hulled and halved
     grams: 225
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -65,15 +65,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 323
+    energyKcal: 82
+    energyKj: 343
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
     carbs_g: 20.3
     fiber_g: 0.5
-    sugar_g: 18.2
-    sodium_mg: 4
+    sugar_g: 18.3
+    sodium_mg: 3
     availableCarb_g: 19.8
   glycemic:
     gi: 63
@@ -93,27 +93,27 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: -2.3
-    nr: 43.2
-    lim: 45.6
+    score: 3
+    band: low
+    nrf: 2.3
+    nr: 45.3
+    lim: 42.9
     penalties:
       satFat: 0.1
-      freeSugar: 45.2
+      freeSugar: 42.7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 83
+        pct: 80
       - name: "lemon juice"
-        pct: 9
+        pct: 12
       - name: "strawberries"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 26
+    vitC: 29
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -121,24 +121,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.789
+    load: 0.352
     estimatedShare: 0
     ratios:
       oligos: 0.06
-      fructose: 0.789
+      fructose: 0.352
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.012
       gos_g: 0
-      excessFructose_g: 0.118
+      excessFructose_g: 0.053
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.13
+      total_g: 0.065
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

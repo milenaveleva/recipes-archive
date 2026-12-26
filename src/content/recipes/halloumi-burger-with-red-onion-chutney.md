@@ -20,7 +20,7 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: extra virgin olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
     fdcId: 92008112
     matchConfidence: high
@@ -198,9 +198,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1225
-    energyKj: 5126
-    protein_g: 56.5
+    energyKcal: 1218
+    energyKj: 5095
+    protein_g: 54.3
     fat_g: 84.5
     satFat_g: 51.1
     carbs_g: 63.8
@@ -229,13 +229,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8
-    nr: 40.8
-    lim: 32.8
+    nrf: 7.6
+    nr: 40.7
+    lim: 33
     penalties:
-      satFat: 20.8
+      satFat: 21
       freeSugar: 2.4
-      sodium: 9.6
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "halloumi"
@@ -252,7 +252,7 @@ nutrition:
     phosphorus: 102
     selenium: 91
     vitA: 79
-    niacin: 66
+    niacin: 63
     zinc: 58
     riboflavin: 54
     vitB12: 47
@@ -268,8 +268,8 @@ nutrition:
     folate: 14
     thiamin: 10
   processing:
-    minimallyProcessedPct: 15
-    ultraProcessedPct: 34.7
+    minimallyProcessedPct: 15.4
+    ultraProcessedPct: 34.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g red bell pepper
@@ -103,23 +103,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 467
-    energyKj: 1952
-    protein_g: 22.3
-    fat_g: 34.3
+    energyKcal: 469
+    energyKj: 1960
+    protein_g: 22.5
+    fat_g: 34.4
     satFat_g: 15.8
-    carbs_g: 20.2
-    fiber_g: 8.7
-    sugar_g: 11.9
-    sodium_mg: 991
-    availableCarb_g: 11.1
+    carbs_g: 21.7
+    fiber_g: 8.4
+    sugar_g: 12.7
+    sodium_mg: 990
+    availableCarb_g: 12.8
   glycemic:
-    gi: 35
-    gl: 4
+    gi: 34
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 33
   nutriScore:
     grade: C
     points: 3
@@ -127,15 +127,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 43.9
-    nr: 70
-    lim: 26.1
+    nrf: 46.3
+    nr: 72.3
+    lim: 26
     penalties:
       satFat: 16.9
       freeSugar: 0
@@ -147,17 +147,17 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "aubergine"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 105
+    vitC: 110
     vitB12: 71
     riboflavin: 45
+    vitA: 42
+    vitE: 38
     niacin: 38
-    vitA: 37
     copper: 35
-    vitE: 34
     calcium: 31
     zinc: 31
     manganese: 30
@@ -171,40 +171,40 @@ nutrition:
     thiamin: 14
     selenium: 13
   processing:
-    minimallyProcessedPct: 43.7
+    minimallyProcessedPct: 43.5
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.41
-    estimatedShare: 0.031
+    load: 2.31
+    estimatedShare: 0.051
     ratios:
-      oligos: 0.029
+      oligos: 0.034
       fructose: 2.22
-      polyols: 1.189
+      polyols: 0.089
       lactose: 0.354
     perServing:
-      fructan_g: 0.006
+      fructan_g: 0.007
       gos_g: 0
       excessFructose_g: 0.333
       lactose_g: 0.354
-      sorbitol_g: 0.238
+      sorbitol_g: 0.018
       mannitol_g: 0
-      total_g: 0.931
+      total_g: 0.712
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

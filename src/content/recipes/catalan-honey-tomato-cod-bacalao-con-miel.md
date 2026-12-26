@@ -106,16 +106,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 341
-    energyKj: 1425
-    protein_g: 30.1
+    energyKcal: 337
+    energyKj: 1412
+    protein_g: 28.7
     fat_g: 14.7
     satFat_g: 2.1
-    carbs_g: 24.7
-    fiber_g: 3.6
-    sugar_g: 14.5
+    carbs_g: 24.4
+    fiber_g: 3.5
+    sugar_g: 14.4
     sodium_mg: 359
-    availableCarb_g: 21.2
+    availableCarb_g: 20.9
   glycemic:
     gi: 52
     gl: 10
@@ -125,39 +125,39 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
-    nr: 57.8
-    lim: 12.9
+    nrf: 43
+    nr: 55.9
+    lim: 13
     penalties:
-      satFat: 3.1
-      freeSugar: 5.1
+      satFat: 3.2
+      freeSugar: 5.2
       sodium: 4.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "cod fillet"
-        pct: 33
+        pct: 32
       - name: "canned chopped tomatoes"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 115
-    niacin: 42
-    vitE: 35
+    niacin: 41
+    vitE: 30
     copper: 28
     manganese: 25
     vitC: 23
@@ -167,8 +167,8 @@ nutrition:
     vitB6: 14
     thiamin: 11
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 0.3
+    minimallyProcessedPct: 89.4
+    ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -204,6 +204,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

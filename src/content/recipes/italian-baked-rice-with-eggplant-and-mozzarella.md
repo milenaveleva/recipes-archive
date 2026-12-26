@@ -129,19 +129,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 748
-    energyKj: 3128
-    protein_g: 28.1
-    fat_g: 32.6
-    satFat_g: 13.3
-    carbs_g: 89.8
-    fiber_g: 11.8
-    sugar_g: 17
+    energyKcal: 723
+    energyKj: 3025
+    protein_g: 27
+    fat_g: 32.4
+    satFat_g: 13.2
+    carbs_g: 86.7
+    fiber_g: 11.6
+    sugar_g: 16.8
     sodium_mg: 1904
-    availableCarb_g: 77.8
+    availableCarb_g: 74.9
   glycemic:
-    gi: 61
-    gl: 46
+    gi: 60
+    gl: 44
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -160,27 +160,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.8
-    nr: 45.9
-    lim: 20
+    nrf: 26.4
+    nr: 47.1
+    lim: 20.7
     penalties:
-      satFat: 8.9
+      satFat: 9.1
       freeSugar: 0.1
-      sodium: 11.1
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 39
+        pct: 37
       - name: "mozzarella cheese"
-        pct: 21
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 169
     copper: 84
-    niacin: 74
+    niacin: 73
     vitB6: 54
     vitE: 48
     magnesium: 48
@@ -199,8 +199,8 @@ nutrition:
     folate: 21
     selenium: 16
   processing:
-    minimallyProcessedPct: 61.9
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 60.4
+    ultraProcessedPct: 1.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,16 +215,16 @@ nutrition:
     ratios:
       oligos: 8.239
       fructose: 4.163
-      polyols: 0.825
-      lactose: 0.24
+      polyols: 0
+      lactose: 0.334
     perServing:
       fructan_g: 1.541
       gos_g: 0.124
       excessFructose_g: 0.625
-      lactose_g: 0.24
-      sorbitol_g: 0.165
+      lactose_g: 0.334
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.694
+      total_g: 2.623
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -148,7 +148,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, chopped
@@ -192,19 +192,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2194
-    protein_g: 24.4
-    fat_g: 13.5
-    satFat_g: 2.3
-    carbs_g: 77.7
-    fiber_g: 5.2
-    sugar_g: 10.9
+    energyKcal: 501
+    energyKj: 2095
+    protein_g: 23.3
+    fat_g: 13.3
+    satFat_g: 2.4
+    carbs_g: 74.6
+    fiber_g: 5.1
+    sugar_g: 10.8
     sodium_mg: 784
-    availableCarb_g: 72.4
+    availableCarb_g: 69.5
   glycemic:
     gi: 70
-    gl: 51
+    gl: 48
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -216,37 +216,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
-    nrf: 32.1
-    nr: 43.9
-    lim: 11.8
+    nrf: 33.6
+    nr: 46
+    lim: 12.4
     penalties:
-      satFat: 2.2
-      freeSugar: 3.1
-      sodium: 6.5
+      satFat: 2.4
+      freeSugar: 3.2
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "wide brown rice noodles"
-        pct: 56
+        pct: 54
       - name: "medium prawns"
-        pct: 15
+        pct: 16
       - name: "garlic-infused olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 106
-    niacin: 61
+    niacin: 60
     vitC: 42
     magnesium: 37
+    vitE: 31
     thiamin: 31
-    vitE: 28
     copper: 28
     selenium: 25
     iron: 24
@@ -259,7 +259,7 @@ nutrition:
     vitK: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
@@ -271,32 +271,32 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.873
-    estimatedShare: 0.429
+    load: 1.856
+    estimatedShare: 0.432
     ratios:
       oligos: 0.679
-      fructose: 1.198
+      fructose: 1.182
       polyols: 0.674
       lactose: 0
     perServing:
       fructan_g: 0.054
       gos_g: 0.11
-      excessFructose_g: 0.18
+      excessFructose_g: 0.177
       lactose_g: 0
       sorbitol_g: 0.135
       mannitol_g: 0
-      total_g: 0.478
+      total_g: 0.476
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

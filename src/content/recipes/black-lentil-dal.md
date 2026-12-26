@@ -205,18 +205,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2275
-    protein_g: 31.9
+    energyKcal: 536
+    energyKj: 2243
+    protein_g: 31.4
     fat_g: 15
     satFat_g: 1.7
-    carbs_g: 85.3
+    carbs_g: 83.5
     fiber_g: 29.4
-    sugar_g: 13.4
-    sodium_mg: 208
-    availableCarb_g: 56
+    sugar_g: 13.3
+    sodium_mg: 209
+    availableCarb_g: 54.2
   glycemic:
-    gi: 21
+    gi: 22
     gl: 11
     giBand: low
     glBand: medium
@@ -236,9 +236,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.1
-    nr: 76.5
-    lim: 4.4
+    nrf: 73.9
+    nr: 78.3
+    lim: 4.5
     penalties:
       satFat: 1.6
       freeSugar: 1.2
@@ -248,34 +248,34 @@ nutrition:
       - name: "black lentils"
         pct: 54
       - name: "plant-based cooking cream"
-        pct: 22
+        pct: 23
       - name: "sweet potato"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 115
-    copper: 104
-    manganese: 102
+    copper: 105
+    manganese: 104
     riboflavin: 100
     vitK: 99
-    niacin: 54
+    niacin: 53
     vitE: 50
     iron: 49
-    vitC: 38
+    vitC: 41
     vitB6: 38
     zinc: 38
     thiamin: 34
+    pantothenicAcid: 34
     magnesium: 34
     phosphorus: 34
-    vitA: 32
-    pantothenicAcid: 32
+    vitA: 33
     potassium: 32
     folate: 29
     calcium: 13
   processing:
-    minimallyProcessedPct: 70.4
-    ultraProcessedPct: 29.6
+    minimallyProcessedPct: 69.6
+    ultraProcessedPct: 30.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -287,21 +287,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.14
-    estimatedShare: 0.393
+    load: 18.135
+    estimatedShare: 0.392
     ratios:
-      oligos: 18.14
-      fructose: 0.173
+      oligos: 18.135
+      fructose: 0.16
       polyols: 0.11
       lactose: 0
     perServing:
-      fructan_g: 2.923
+      fructan_g: 2.922
       gos_g: 1.138
-      excessFructose_g: 0.026
+      excessFructose_g: 0.024
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0
-      total_g: 4.11
+      total_g: 4.107
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

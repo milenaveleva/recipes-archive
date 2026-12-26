@@ -64,7 +64,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 400 g tofu, extra firm
@@ -156,15 +156,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1700
+    energyKcal: 418
+    energyKj: 1750
     protein_g: 22.1
     fat_g: 17.7
-    satFat_g: 2.6
+    satFat_g: 2.7
     carbs_g: 47.5
     fiber_g: 9.4
     sugar_g: 18.1
-    sodium_mg: 468
+    sodium_mg: 467
     availableCarb_g: 37.4
   glycemic:
     gi: 67
@@ -187,17 +187,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 101.5
-    nr: 112.7
-    lim: 11.2
+    nrf: 98.6
+    nr: 109.6
+    lim: 11
     penalties:
       satFat: 3.2
       freeSugar: 2.9
-      sodium: 5
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 28
+        pct: 29
       - name: "sweet potato"
         pct: 19
       - name: "tahini"
@@ -207,26 +207,26 @@ nutrition:
   micronutrients:
     vitC: 161
     vitK: 89
-    copper: 80
+    copper: 81
     manganese: 78
-    vitA: 70
+    vitA: 71
     calcium: 52
     niacin: 42
     vitB6: 42
     thiamin: 37
+    selenium: 35
     riboflavin: 34
     pantothenicAcid: 33
     folate: 33
     phosphorus: 31
-    selenium: 31
     magnesium: 28
     potassium: 27
     zinc: 26
     iron: 24
     vitE: 18
   processing:
-    minimallyProcessedPct: 66.7
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 65.7
+    ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -236,21 +236,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.567
-    estimatedShare: 0.009
+    load: 7.575
+    estimatedShare: 0.305
     ratios:
       oligos: 3.916
-      fructose: 5.709
-      polyols: 1.858
+      fructose: 5.702
+      polyols: 1.873
       lactose: 0.189
     perServing:
       fructan_g: 0.53
       gos_g: 0.368
-      excessFructose_g: 0.856
+      excessFructose_g: 0.855
       lactose_g: 0.189
-      sorbitol_g: 0.372
-      mannitol_g: 0.058
-      total_g: 2.372
+      sorbitol_g: 0.375
+      mannitol_g: 0.299
+      total_g: 2.615
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

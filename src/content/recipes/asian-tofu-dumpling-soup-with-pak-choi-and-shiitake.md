@@ -137,15 +137,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 871
+    energyKcal: 216
+    energyKj: 906
     protein_g: 13.7
     fat_g: 10.8
     satFat_g: 1.7
     carbs_g: 18.3
     fiber_g: 4.4
     sugar_g: 5
-    sodium_mg: 1012
+    sodium_mg: 1013
     availableCarb_g: 13.9
   glycemic:
     gi: 58
@@ -161,52 +161,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.034
   balance:
     score: 7
     band: moderate
-    nrf: 57.8
-    nr: 83.6
-    lim: 25.8
+    nrf: 57.3
+    nr: 82.1
+    lim: 24.8
     penalties:
-      satFat: 4.2
+      satFat: 4
       freeSugar: 0.5
-      sodium: 21.1
+      sodium: 20.3
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 40
+        pct: 42
       - name: "sesame oil"
-        pct: 15
-      - name: "cornstarch"
         pct: 14
+      - name: "cornstarch"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 47
+    manganese: 49
     copper: 41
     vitA: 37
+    vitB6: 33
+    pantothenicAcid: 32
     selenium: 30
-    pantothenicAcid: 29
-    niacin: 28
+    niacin: 29
     calcium: 27
-    vitC: 19
+    riboflavin: 23
+    vitC: 22
     vitK: 19
-    zinc: 18
+    zinc: 19
+    thiamin: 18
+    phosphorus: 18
     iron: 17
     magnesium: 17
-    phosphorus: 17
-    riboflavin: 16
-    vitB6: 16
-    folate: 15
-    thiamin: 12
-    potassium: 11
+    folate: 16
+    potassium: 12
   processing:
-    minimallyProcessedPct: 52.3
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 50.5
+    ultraProcessedPct: 5.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -216,26 +216,25 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.228
+    load: 5.23
     estimatedShare: 0.44
     ratios:
-      oligos: 5.228
-      fructose: 0.113
-      polyols: 0.451
+      oligos: 5.23
+      fructose: 0.079
+      polyols: 1.013
       lactose: 0
     perServing:
       fructan_g: 0.942
       gos_g: 0.168
-      excessFructose_g: 0.017
+      excessFructose_g: 0.012
       lactose_g: 0
-      sorbitol_g: 0.038
-      mannitol_g: 0.09
-      total_g: 1.255
+      sorbitol_g: 0.054
+      mannitol_g: 0.203
+      total_g: 1.379
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

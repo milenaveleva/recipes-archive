@@ -77,8 +77,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1966
+    energyKcal: 484
+    energyKj: 2025
     protein_g: 7.9
     fat_g: 42.3
     satFat_g: 6.6
@@ -86,7 +86,7 @@ nutrition:
     fiber_g: 2.3
     sugar_g: 5.8
     sodium_mg: 10
-    availableCarb_g: 16.7
+    availableCarb_g: 16.8
   glycemic:
     gi: 31
     gl: 5
@@ -108,21 +108,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.8
-    nr: 29.9
-    lim: 7.1
+    nrf: 22.1
+    nr: 29
+    lim: 6.9
     penalties:
-      satFat: 7
+      satFat: 6.8
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 50
       - name: "cashews"
-        pct: 41
+        pct: 42
       - name: "cucumbers"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -155,7 +155,7 @@ nutrition:
     ratios:
       oligos: 5.324
       fructose: 1.67
-      polyols: 1.125
+      polyols: 0.08
       lactose: 0
     perServing:
       fructan_g: 0.472
@@ -163,8 +163,8 @@ nutrition:
       excessFructose_g: 0.251
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.225
-      total_g: 1.938
+      mannitol_g: 0.016
+      total_g: 1.729
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

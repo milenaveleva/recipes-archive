@@ -136,19 +136,19 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2049
-    protein_g: 14.7
-    fat_g: 18.5
+    energyKcal: 477
+    energyKj: 1994
+    protein_g: 14.4
+    fat_g: 18.3
     satFat_g: 7
-    carbs_g: 69.1
-    fiber_g: 5
+    carbs_g: 66
+    fiber_g: 4.8
     sugar_g: 3.4
-    sodium_mg: 362
-    availableCarb_g: 64.1
+    sodium_mg: 363
+    availableCarb_g: 61.2
   glycemic:
     gi: 66
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -167,25 +167,25 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.8
-    nr: 34.3
-    lim: 10.5
+    nrf: 24.6
+    nr: 35.4
+    lim: 10.7
     penalties:
-      satFat: 7.2
+      satFat: 7.3
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "brown basmati or jasmine rice"
-        pct: 60
+        pct: 57
       - name: "peanut butter"
-        pct: 10
+        pct: 11
       - name: "reduced-fat coconut milk"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 139
+    manganese: 140
     vitK: 108
     niacin: 57
     copper: 52
@@ -197,15 +197,15 @@ nutrition:
     pantothenicAcid: 25
     zinc: 25
     iron: 22
-    folate: 15
+    folate: 16
     calcium: 15
     vitE: 14
     vitA: 13
     riboflavin: 13
-    potassium: 11
+    potassium: 12
   processing:
-    minimallyProcessedPct: 79.1
-    ultraProcessedPct: 10.3
+    minimallyProcessedPct: 77
+    ultraProcessedPct: 11.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -220,22 +220,21 @@ nutrition:
     estimatedShare: 0.269
     ratios:
       oligos: 7.455
-      fructose: 0.104
+      fructose: 0.094
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.392
       gos_g: 0.173
-      excessFructose_g: 0.016
+      excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.581
+      total_g: 1.579
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

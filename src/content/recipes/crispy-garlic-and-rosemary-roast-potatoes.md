@@ -95,8 +95,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1357
+    energyKcal: 319
+    energyKj: 1335
     protein_g: 5.8
     fat_g: 13.8
     satFat_g: 2
@@ -126,9 +126,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.7
-    nr: 51
-    lim: 3.3
+    nrf: 48.4
+    nr: 51.8
+    lim: 3.4
     penalties:
       satFat: 3.1
       freeSugar: 0
@@ -138,7 +138,7 @@ nutrition:
       - name: "potatoes"
         pct: 59
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -193,6 +193,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -127,8 +127,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 386
-    energyKj: 1615
-    protein_g: 19.3
+    energyKj: 1614
+    protein_g: 18.6
     fat_g: 19.4
     satFat_g: 8.1
     carbs_g: 36.1
@@ -157,8 +157,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.5
-    nr: 41.1
+    nrf: 18.4
+    nr: 40.1
     lim: 21.7
     penalties:
       satFat: 10.5
@@ -169,7 +169,7 @@ nutrition:
       - name: "Emmental cheese"
         pct: 37
       - name: "slices whole-wheat baguette"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,7 +177,7 @@ nutrition:
   micronutrients:
     selenium: 89
     copper: 85
-    niacin: 61
+    niacin: 60
     riboflavin: 58
     pantothenicAcid: 38
     calcium: 36
@@ -187,14 +187,14 @@ nutrition:
     vitB6: 19
     zinc: 19
     potassium: 17
-    vitE: 14
     magnesium: 14
     manganese: 14
     vitA: 13
+    vitE: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 29
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 30.5
+    ultraProcessedPct: 2.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -210,7 +210,7 @@ nutrition:
     ratios:
       oligos: 13.312
       fructose: 0.433
-      polyols: 10.496
+      polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 2.582
@@ -218,8 +218,8 @@ nutrition:
       excessFructose_g: 0.065
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
-      total_g: 5.015
+      mannitol_g: 2.242
+      total_g: 5.157
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -117,8 +117,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 347
-    energyKj: 1451
+    energyKcal: 366
+    energyKj: 1532
     protein_g: 30.7
     fat_g: 21
     satFat_g: 3
@@ -141,24 +141,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 49.2
-    nr: 79.7
-    lim: 30.6
+    nrf: 46.6
+    nr: 75.5
+    lim: 28.9
     penalties:
-      satFat: 4.4
-      freeSugar: 2
-      sodium: 24.2
+      satFat: 4.2
+      freeSugar: 1.9
+      sodium: 22.9
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 62
+        pct: 63
       - name: "sesame oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,9 +166,9 @@ nutrition:
   micronutrients:
     manganese: 95
     calcium: 83
-    copper: 80
+    copper: 81
     vitK: 65
-    niacin: 57
+    niacin: 58
     selenium: 55
     riboflavin: 44
     iron: 41
@@ -178,11 +178,11 @@ nutrition:
     magnesium: 30
     thiamin: 28
     folate: 27
-    pantothenicAcid: 20
+    pantothenicAcid: 23
     potassium: 17
   processing:
-    minimallyProcessedPct: 26.7
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 26
+    ultraProcessedPct: 4.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -197,7 +197,7 @@ nutrition:
     ratios:
       oligos: 9.881
       fructose: 1.514
-      polyols: 0.402
+      polyols: 0.314
       lactose: 0
     perServing:
       fructan_g: 1.772
@@ -205,8 +205,8 @@ nutrition:
       excessFructose_g: 0.227
       lactose_g: 0
       sorbitol_g: 0.055
-      mannitol_g: 0.08
-      total_g: 2.461
+      mannitol_g: 0.063
+      total_g: 2.444
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -111,18 +111,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 2001
-    protein_g: 18.5
-    fat_g: 38.5
+    energyKcal: 470
+    energyKj: 1965
+    protein_g: 18
+    fat_g: 38.4
     satFat_g: 7.4
-    carbs_g: 16.8
-    fiber_g: 5
-    sugar_g: 5.5
+    carbs_g: 15.4
+    fiber_g: 4.7
+    sugar_g: 5
     sodium_mg: 290
-    availableCarb_g: 11.5
+    availableCarb_g: 10.4
   glycemic:
-    gi: 38
+    gi: 37
     gl: 4
     giBand: low
     glBand: low
@@ -142,17 +142,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.9
-    nr: 76.3
-    lim: 10.4
+    nrf: 66.7
+    nr: 77.2
+    lim: 10.6
     penalties:
-      satFat: 7.7
+      satFat: 7.9
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 52
+        pct: 53
       - name: "eggs"
         pct: 32
       - name: "butternut squash"
@@ -173,7 +173,7 @@ nutrition:
     manganese: 34
     vitB6: 33
     copper: 32
-    niacin: 30
+    niacin: 29
     phosphorus: 25
     iron: 24
     magnesium: 23
@@ -183,8 +183,8 @@ nutrition:
     calcium: 13
     vitD: 10
   processing:
-    minimallyProcessedPct: 99.8
-    ultraProcessedPct: 0.2
+    minimallyProcessedPct: 99.7
+    ultraProcessedPct: 0.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -195,9 +195,9 @@ nutrition:
     band: high
     lowFodmap: false
     load: 3.219
-    estimatedShare: 0.701
+    estimatedShare: 0.917
     ratios:
-      oligos: 1.404
+      oligos: 1.402
       fructose: 1.8
       polyols: 3.219
       lactose: 0.105
@@ -206,17 +206,15 @@ nutrition:
       gos_g: 0.091
       excessFructose_g: 0.27
       lactose_g: 0.105
-      sorbitol_g: 0.275
+      sorbitol_g: 0.26
       mannitol_g: 0.644
-      total_g: 1.574
+      total_g: 1.559
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

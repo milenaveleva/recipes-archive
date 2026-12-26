@@ -155,19 +155,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 341
-    energyKj: 1428
-    protein_g: 11.5
+    energyKcal: 301
+    energyKj: 1261
+    protein_g: 10.8
     fat_g: 1.4
     satFat_g: 0.2
-    carbs_g: 74.1
-    fiber_g: 13.2
-    sugar_g: 11.9
+    carbs_g: 67.7
+    fiber_g: 12.4
+    sugar_g: 11
     sodium_mg: 37
-    availableCarb_g: 60.9
+    availableCarb_g: 55.3
   glycemic:
     gi: 67
-    gl: 38
+    gl: 35
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -184,21 +184,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.037
   balance:
-    score: 7
-    band: moderate
-    nrf: 73.4
-    nr: 76
-    lim: 2.6
+    score: 8
+    band: high
+    nrf: 81.7
+    nr: 84.7
+    lim: 2.9
     penalties:
-      satFat: 0.3
-      freeSugar: 1.8
+      satFat: 0.4
+      freeSugar: 2
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "potatoes"
         pct: 68
       - name: "peas"
-        pct: 16
+        pct: 15
       - name: "onion"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -208,7 +208,7 @@ nutrition:
     vitB6: 65
     copper: 59
     manganese: 48
-    niacin: 42
+    niacin: 41
     thiamin: 33
     potassium: 32
     vitK: 29

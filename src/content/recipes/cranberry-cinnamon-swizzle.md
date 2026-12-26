@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 25
-    energyKj: 106
+    energyKcal: 26
+    energyKj: 108
     protein_g: 0
     fat_g: 0.1
     satFat_g: 0
@@ -93,21 +93,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -36.6
-    nr: 19.4
-    lim: 56.1
+    nrf: -35.7
+    nr: 19
+    lim: 54.8
     penalties:
       satFat: 0
-      freeSugar: 40.3
-      sodium: 15.7
+      freeSugar: 39.4
+      sodium: 15.3
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 70
+        pct: 71
       - name: "cranberry juice"
         pct: 19
       - name: "fresh cranberries"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -141,7 +141,6 @@ nutrition:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

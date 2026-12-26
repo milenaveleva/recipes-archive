@@ -83,26 +83,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 628
-    protein_g: 6.2
+    energyKcal: 148
+    energyKj: 618
+    protein_g: 6.1
     fat_g: 6.9
     satFat_g: 0.9
-    carbs_g: 17.5
+    carbs_g: 17.1
     fiber_g: 3.5
-    sugar_g: 4.9
+    sugar_g: 4.8
     sodium_mg: 308
-    availableCarb_g: 14
+    availableCarb_g: 13.6
   glycemic:
     gi: 42
-    gl: 6
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -113,19 +113,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.3
-    nr: 35.8
-    lim: 15.5
+    nrf: 20.5
+    nr: 36.3
+    lim: 15.8
     penalties:
       satFat: 3.1
       freeSugar: 3.6
-      sodium: 8.9
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 46
+        pct: 48
       - name: "chickpeas"
-        pct: 43
+        pct: 41
       - name: "hot sauce"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -138,8 +138,8 @@ nutrition:
     niacin: 13
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 93.8
-    ultraProcessedPct: 4.8
+    minimallyProcessedPct: 93.9
+    ultraProcessedPct: 4.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -172,6 +172,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

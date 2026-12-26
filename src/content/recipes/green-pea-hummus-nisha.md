@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1109
-    protein_g: 14.7
+    energyKcal: 255
+    energyKj: 1068
+    protein_g: 14.5
     fat_g: 8.3
     satFat_g: 1.2
-    carbs_g: 36.1
+    carbs_g: 35.3
     fiber_g: 9.4
     sugar_g: 4.8
     sodium_mg: 54
-    availableCarb_g: 26.7
+    availableCarb_g: 25.9
   glycemic:
     gi: 22
     gl: 5
@@ -123,7 +123,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -9
+    points: -8
     category: general
     version: "2023"
     coverage: 1
@@ -135,21 +135,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62
-    nr: 65.4
-    lim: 3.4
+    nrf: 64.1
+    nr: 67.7
+    lim: 3.5
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 0.2
       sodium: 0.9
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "red lentils"
-        pct: 43
+        pct: 42
       - name: "tahini"
-        pct: 32
+        pct: 35
       - name: "green peas"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -168,7 +168,7 @@ nutrition:
     magnesium: 15
     potassium: 10
   processing:
-    minimallyProcessedPct: 99.9
+    minimallyProcessedPct: 99.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

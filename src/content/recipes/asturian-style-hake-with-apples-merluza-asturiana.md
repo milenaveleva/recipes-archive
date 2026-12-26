@@ -122,9 +122,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1255
-    protein_g: 26
+    energyKcal: 291
+    energyKj: 1218
+    protein_g: 24.8
     fat_g: 11
     satFat_g: 1.6
     carbs_g: 25.1
@@ -141,39 +141,39 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 6
     band: moderate
-    nrf: 38.6
-    nr: 48.8
-    lim: 10.2
+    nrf: 37.6
+    nr: 48.1
+    lim: 10.5
     penalties:
-      satFat: 2.7
-      freeSugar: 4.3
-      sodium: 3.2
+      satFat: 2.8
+      freeSugar: 4.4
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "hake fillets"
-        pct: 36
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "apples"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 75
-    niacin: 29
-    vitE: 21
+    niacin: 28
+    vitE: 17
     potassium: 17
     vitC: 13
     magnesium: 13
@@ -190,29 +190,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.696
-    estimatedShare: 0.03
+    load: 37.416
+    estimatedShare: 0
     ratios:
       oligos: 7.048
       fructose: 34.492
-      polyols: 2.204
+      polyols: 2.924
       lactose: 0
     perServing:
       fructan_g: 1.348
       gos_g: 0.071
       excessFructose_g: 5.174
       lactose_g: 0
-      sorbitol_g: 0.441
+      sorbitol_g: 0.585
       mannitol_g: 0
-      total_g: 7.034
+      total_g: 7.178
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

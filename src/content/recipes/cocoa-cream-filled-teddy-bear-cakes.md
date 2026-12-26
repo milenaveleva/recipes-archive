@@ -135,12 +135,12 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 107
-    energyKj: 446
+    energyKj: 449
     protein_g: 2.8
     fat_g: 5.8
     satFat_g: 1
-    carbs_g: 11.7
-    fiber_g: 1.5
+    carbs_g: 11.8
+    fiber_g: 1.6
     sugar_g: 4.1
     sodium_mg: 34
     availableCarb_g: 10.2
@@ -164,11 +164,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.2
-    nr: 30.7
-    lim: 11.6
+    nrf: 19.3
+    nr: 30.8
+    lim: 11.5
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 5.6
       sodium: 1.4
     coverage: 1
@@ -176,13 +176,13 @@ nutrition:
       - name: "rapeseed oil"
         pct: 29
       - name: "whole-grain spelt flour"
-        pct: 26
+        pct: 25
       - name: "egg yolks"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -191,21 +191,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.153
+    load: 1.159
     estimatedShare: 0
     ratios:
       oligos: 0.502
       fructose: 1.153
-      polyols: 0
+      polyols: 0.006
       lactose: 0.008
     perServing:
       fructan_g: 0.103
       gos_g: 0.033
       excessFructose_g: 0.173
       lactose_g: 0.008
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.317
+      total_g: 0.319
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -129,7 +129,7 @@ ingredients:
     milliliters: 100
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.35
+    eatenFraction: 0.532
     cooking: fried
   - raw: 200 g plant-based sour cream
     group: To serve
@@ -142,11 +142,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 543
-    energyKj: 2270
-    protein_g: 25.3
-    fat_g: 24.3
-    satFat_g: 8.1
+    energyKcal: 566
+    energyKj: 2367
+    protein_g: 25
+    fat_g: 28.5
+    satFat_g: 8.5
     carbs_g: 56.3
     fiber_g: 8
     sugar_g: 8.7
@@ -173,31 +173,31 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.8
-    nr: 44.8
-    lim: 14.9
+    nrf: 28.7
+    nr: 43.4
+    lim: 14.7
     penalties:
-      satFat: 7.4
-      freeSugar: 1.5
-      sodium: 6
+      satFat: 7.5
+      freeSugar: 1.4
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
-        pct: 35
+        pct: 32
+      - name: "sunflower oil"
+        pct: 19
       - name: "Trappist cheese"
-        pct: 18
-      - name: "whole-wheat breadcrumbs"
-        pct: 14
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 116
     selenium: 72
     vitK: 64
-    niacin: 58
-    vitE: 48
+    niacin: 57
+    vitE: 51
     copper: 42
-    thiamin: 40
+    thiamin: 39
     phosphorus: 37
     zinc: 32
     riboflavin: 31
@@ -213,8 +213,8 @@ nutrition:
     vitC: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 23.5
-    ultraProcessedPct: 71.3
+    minimallyProcessedPct: 29.3
+    ultraProcessedPct: 65.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -246,7 +246,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

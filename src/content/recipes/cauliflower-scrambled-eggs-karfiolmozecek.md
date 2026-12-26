@@ -77,18 +77,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1556
-    protein_g: 22.9
+    energyKcal: 361
+    energyKj: 1510
+    protein_g: 22.4
     fat_g: 24.8
     satFat_g: 5.6
-    carbs_g: 17.3
-    fiber_g: 5.9
-    sugar_g: 7.8
+    carbs_g: 16.3
+    fiber_g: 5.5
+    sugar_g: 7.3
     sodium_mg: 207
-    availableCarb_g: 7.9
+    availableCarb_g: 7.6
   glycemic:
-    gi: 5
+    gi: 6
     gl: 1
     giBand: low
     glBand: low
@@ -107,21 +107,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71.6
-    nr: 81.5
-    lim: 9.9
+    nrf: 72.6
+    nr: 82.8
+    lim: 10.2
     penalties:
-      satFat: 7.5
+      satFat: 7.7
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 48
       - name: "plant-based cooking cream"
-        pct: 20
+        pct: 21
       - name: "cauliflower"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -134,8 +134,8 @@ nutrition:
     folate: 39
     vitB12: 39
     vitK: 36
-    vitE: 35
-    niacin: 32
+    vitE: 33
+    niacin: 31
     phosphorus: 31
     copper: 28
     vitA: 26
@@ -148,8 +148,8 @@ nutrition:
     vitD: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 79.6
-    ultraProcessedPct: 20.4
+    minimallyProcessedPct: 78.7
+    ultraProcessedPct: 21.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -162,18 +162,18 @@ nutrition:
     load: 35.213
     estimatedShare: 0
     ratios:
-      oligos: 7.854
+      oligos: 7.872
       fructose: 1.491
       polyols: 35.213
       lactose: 0
     perServing:
-      fructan_g: 1.303
+      fructan_g: 1.306
       gos_g: 0.363
       excessFructose_g: 0.224
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 7.043
-      total_g: 8.931
+      total_g: 8.935
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

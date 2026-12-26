@@ -99,16 +99,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1456
-    protein_g: 16.6
+    energyKcal: 345
+    energyKj: 1442
+    protein_g: 16.5
     fat_g: 16.5
     satFat_g: 4.6
-    carbs_g: 34.6
+    carbs_g: 34.5
     fiber_g: 4
     sugar_g: 4.9
     sodium_mg: 399
-    availableCarb_g: 30.6
+    availableCarb_g: 30.5
   glycemic:
     gi: 71
     gl: 22
@@ -129,9 +129,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.2
-    nr: 59.8
-    lim: 13.6
+    nrf: 46.6
+    nr: 60.3
+    lim: 13.8
     penalties:
       satFat: 6.6
       freeSugar: 2.1
@@ -141,7 +141,7 @@ nutrition:
       - name: "whole-wheat rolls"
         pct: 51
       - name: "eggs"
-        pct: 21
+        pct: 20
       - name: "plant-based cooking cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -167,8 +167,8 @@ nutrition:
     potassium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 23.4
-    ultraProcessedPct: 65.6
+    minimallyProcessedPct: 23.1
+    ultraProcessedPct: 65.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,7 +199,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

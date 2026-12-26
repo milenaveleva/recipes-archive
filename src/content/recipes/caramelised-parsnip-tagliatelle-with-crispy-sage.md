@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 643
-    energyKj: 2690
-    protein_g: 19.4
+    energyKcal: 635
+    energyKj: 2655
+    protein_g: 19.3
     fat_g: 30.6
     satFat_g: 5.4
-    carbs_g: 79.9
+    carbs_g: 77.4
     fiber_g: 13.7
-    sugar_g: 9.6
+    sugar_g: 9.5
     sodium_mg: 171
-    availableCarb_g: 65.2
+    availableCarb_g: 63.7
   glycemic:
     gi: 50
-    gl: 32
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -143,8 +143,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.1
-    nr: 34.4
+    nrf: 28.4
+    nr: 33.8
     lim: 5.4
     penalties:
       satFat: 4.2
@@ -153,7 +153,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 25
       - name: "parsnips"
@@ -164,14 +164,14 @@ nutrition:
     manganese: 135
     selenium: 120
     copper: 71
-    niacin: 61
+    niacin: 60
     vitK: 36
     magnesium: 34
     phosphorus: 34
-    vitE: 31
     zinc: 31
     thiamin: 27
     folate: 27
+    vitE: 25
     pantothenicAcid: 23
     vitB6: 23
     riboflavin: 21
@@ -180,7 +180,7 @@ nutrition:
     potassium: 17
     vitC: 13
   processing:
-    minimallyProcessedPct: 92.4
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -80,7 +80,7 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 49
+    grams: 47.3
     milliliters: 51.7538
     fdcId: 92008112
     matchConfidence: high
@@ -113,10 +113,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 337
+    energyKcal: 79
+    energyKj: 331
     protein_g: 2.1
-    fat_g: 2.5
+    fat_g: 2.4
     satFat_g: 0.4
     carbs_g: 12.9
     fiber_g: 1.2
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.9
-    nr: 27.1
-    lim: 16.2
+    nrf: 11
+    nr: 27.5
+    lim: 16.5
     penalties:
       satFat: 2.6
-      freeSugar: 12.2
+      freeSugar: 12.4
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
       - name: "runny honey"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

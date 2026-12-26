@@ -78,8 +78,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2394
+    energyKcal: 561
+    energyKj: 2347
     protein_g: 19
     fat_g: 39.3
     satFat_g: 21.8
@@ -108,19 +108,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.4
-    nr: 43.6
-    lim: 26.2
+    nrf: 17.5
+    nr: 44.3
+    lim: 26.8
     penalties:
-      satFat: 19.1
+      satFat: 19.5
       freeSugar: 0.3
-      sodium: 6.9
+      sodium: 7
     coverage: 1
     energySources:
       - name: "plain cream cheese"
-        pct: 49
+        pct: 50
       - name: "whole-wheat tortillas"
-        pct: 27
+        pct: 26
       - name: "Parmesan cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -139,14 +139,14 @@ nutrition:
     zinc: 20
     vitK: 19
     vitB12: 18
-    vitE: 17
     magnesium: 17
+    vitE: 16
     pantothenicAcid: 16
     potassium: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 11.6
-    ultraProcessedPct: 75.7
+    minimallyProcessedPct: 11.7
+    ultraProcessedPct: 75.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -154,24 +154,24 @@ nutrition:
       - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.877
-    estimatedShare: 0
+    load: 3.903
+    estimatedShare: 1
     ratios:
-      oligos: 1.762
+      oligos: 1.77
       fructose: 0.297
-      polyols: 0.95
-      lactose: 2.877
+      polyols: 3.903
+      lactose: 3.009
     perServing:
-      fructan_g: 0.324
+      fructan_g: 0.325
       gos_g: 0.114
       excessFructose_g: 0.045
-      lactose_g: 2.877
-      sorbitol_g: 0
-      mannitol_g: 0.19
-      total_g: 3.55
+      lactose_g: 3.009
+      sorbitol_g: 0.081
+      mannitol_g: 0.781
+      total_g: 4.354
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

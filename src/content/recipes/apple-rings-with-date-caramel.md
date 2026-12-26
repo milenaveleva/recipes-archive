@@ -124,8 +124,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1363
+    energyKcal: 338
+    energyKj: 1412
     protein_g: 3.1
     fat_g: 3.8
     satFat_g: 2.9
@@ -148,25 +148,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30
-    nr: 44.4
-    lim: 14.4
+    nrf: 28.9
+    nr: 42.9
+    lim: 13.9
     penalties:
-      satFat: 4.5
-      freeSugar: 9.8
+      satFat: 4.3
+      freeSugar: 9.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 36
+        pct: 37
       - name: "red apples"
-        pct: 22
+        pct: 21
       - name: "shredded coconut"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,10 +175,10 @@ nutrition:
     vitC: 46
     copper: 32
     manganese: 24
+    magnesium: 14
     potassium: 14
     vitB6: 13
     iron: 13
-    magnesium: 13
     pantothenicAcid: 12
     niacin: 10
   processing:
@@ -191,21 +191,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.964
-    estimatedShare: 0.031
+    load: 42.889
+    estimatedShare: 0.03
     ratios:
       oligos: 0.6
-      fructose: 39.122
-      polyols: 2.842
+      fructose: 39.123
+      polyols: 3.766
       lactose: 0
     perServing:
       fructan_g: 0.099
       gos_g: 0.033
       excessFructose_g: 5.868
       lactose_g: 0
-      sorbitol_g: 0.568
+      sorbitol_g: 0.753
       mannitol_g: 0.031
-      total_g: 6.6
+      total_g: 6.785
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -214,6 +214,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

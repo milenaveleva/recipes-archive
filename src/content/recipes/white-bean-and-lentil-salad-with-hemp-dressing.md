@@ -221,26 +221,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2189
-    protein_g: 32.2
-    fat_g: 19.2
-    satFat_g: 2.1
-    carbs_g: 66.6
-    fiber_g: 18.8
-    sugar_g: 14.6
+    energyKcal: 518
+    energyKj: 2165
+    protein_g: 31.3
+    fat_g: 18.9
+    satFat_g: 2
+    carbs_g: 65
+    fiber_g: 18.6
+    sugar_g: 14.1
     sodium_mg: 374
-    availableCarb_g: 47.2
+    availableCarb_g: 45.9
   glycemic:
     gi: 30
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 63
   nutriScore:
     grade: A
-    points: -7
+    points: -6
     category: general
     version: "2023"
     coverage: 1
@@ -252,8 +252,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 97.1
-    nr: 102.3
+    nrf: 97.7
+    nr: 102.9
     lim: 5.2
     penalties:
       satFat: 2
@@ -262,11 +262,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "hemp hearts"
-        pct: 21
+        pct: 23
       - name: "white beans"
-        pct: 18
+        pct: 17
       - name: "French lentils"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -275,9 +275,9 @@ nutrition:
     manganese: 143
     copper: 113
     folate: 90
-    thiamin: 82
+    thiamin: 83
     magnesium: 72
-    niacin: 64
+    niacin: 63
     phosphorus: 54
     iron: 50
     zinc: 48
@@ -291,7 +291,7 @@ nutrition:
     choline: 16
     selenium: 10
   processing:
-    minimallyProcessedPct: 82.8
+    minimallyProcessedPct: 81.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -300,21 +300,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 63.185
-    estimatedShare: 0.577
+    load: 63.009
+    estimatedShare: 0.575
     ratios:
-      oligos: 63.185
+      oligos: 63.009
       fructose: 3.911
-      polyols: 0.335
+      polyols: 0.28
       lactose: 0.014
     perServing:
-      fructan_g: 10.306
+      fructan_g: 10.271
       gos_g: 2.76
       excessFructose_g: 0.587
       lactose_g: 0.014
-      sorbitol_g: 0.057
-      mannitol_g: 0.067
-      total_g: 13.791
+      sorbitol_g: 0.056
+      mannitol_g: 0.005
+      total_g: 13.692
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

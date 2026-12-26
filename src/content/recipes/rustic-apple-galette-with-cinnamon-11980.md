@@ -112,23 +112,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1457
+    energyKcal: 342
+    energyKj: 1431
     protein_g: 6.3
     fat_g: 15.8
     satFat_g: 2.3
-    carbs_g: 47.2
+    carbs_g: 47
     fiber_g: 5.8
     sugar_g: 17
     sodium_mg: 16
-    availableCarb_g: 40.7
+    availableCarb_g: 40.5
   glycemic:
     gi: 66
     gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 3
@@ -142,9 +142,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.9
-    nr: 26.7
-    lim: 7.8
+    nrf: 19.3
+    nr: 27.2
+    lim: 8
     penalties:
       satFat: 3.4
       freeSugar: 4.3
@@ -152,11 +152,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 32
       - name: "apples"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,8 +171,8 @@ nutrition:
     zinc: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 1.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -182,21 +182,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.279
+    load: 25.89
     estimatedShare: 0
     ratios:
       oligos: 1.589
       fructose: 23.929
-      polyols: 1.35
+      polyols: 1.961
       lactose: 0.023
     perServing:
       fructan_g: 0.337
       gos_g: 0.139
       excessFructose_g: 3.589
       lactose_g: 0.023
-      sorbitol_g: 0.27
+      sorbitol_g: 0.392
       mannitol_g: 0
-      total_g: 4.358
+      total_g: 4.48
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

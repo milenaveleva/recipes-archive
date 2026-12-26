@@ -126,18 +126,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1615
-    protein_g: 19.8
+    energyKcal: 385
+    energyKj: 1611
+    protein_g: 19.5
     fat_g: 29.5
     satFat_g: 8.8
-    carbs_g: 11.9
-    fiber_g: 3.6
+    carbs_g: 12.6
+    fiber_g: 4.3
     sugar_g: 5
     sodium_mg: 287
     availableCarb_g: 7.9
   glycemic:
-    gi: 30
+    gi: 29
     gl: 2
     giBand: low
     glBand: low
@@ -150,16 +150,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 7
     band: moderate
-    nrf: 53.3
-    nr: 67.9
-    lim: 14.6
+    nrf: 52.6
+    nr: 67.3
+    lim: 14.7
     penalties:
       satFat: 11.4
       freeSugar: 0
@@ -167,7 +167,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 37
+        pct: 36
       - name: "cheddar cheese"
         pct: 21
       - name: "avocado"
@@ -181,11 +181,11 @@ nutrition:
     vitK: 55
     choline: 49
     pantothenicAcid: 47
-    vitA: 39
-    vitE: 39
     copper: 39
+    vitA: 38
     vitB12: 38
-    niacin: 36
+    niacin: 35
+    vitE: 34
     phosphorus: 30
     vitB6: 29
     folate: 29
@@ -198,8 +198,8 @@ nutrition:
     magnesium: 12
     vitD: 10
   processing:
-    minimallyProcessedPct: 79.1
-    ultraProcessedPct: 20.9
+    minimallyProcessedPct: 79.2
+    ultraProcessedPct: 20.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -214,7 +214,7 @@ nutrition:
     ratios:
       oligos: 3.442
       fructose: 1.008
-      polyols: 2.099
+      polyols: 2.242
       lactose: 0.024
     perServing:
       fructan_g: 0.649
@@ -222,14 +222,13 @@ nutrition:
       excessFructose_g: 0.151
       lactose_g: 0.024
       sorbitol_g: 0.037
-      mannitol_g: 0.42
-      total_g: 1.321
+      mannitol_g: 0.448
+      total_g: 1.349
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

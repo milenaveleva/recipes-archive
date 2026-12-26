@@ -34,8 +34,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1152
+    energyKcal: 283
+    energyKj: 1184
     protein_g: 4.8
     fat_g: 1.2
     satFat_g: 0.8
@@ -64,19 +64,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.9
-    nr: 49.7
-    lim: 22.8
+    nrf: 26.2
+    nr: 48.4
+    lim: 22.1
     penalties:
       satFat: 1.4
-      freeSugar: 15.3
-      sodium: 6.1
+      freeSugar: 14.8
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "frozen grapes"
-        pct: 75
+        pct: 79
       - name: "coconut water"
-        pct: 25
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -123,6 +123,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

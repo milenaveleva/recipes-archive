@@ -67,7 +67,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp garlic powder
@@ -217,52 +217,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2721
-    protein_g: 41.1
-    fat_g: 21.5
+    energyKcal: 662
+    energyKj: 2771
+    protein_g: 40.1
+    fat_g: 21.1
     satFat_g: 2.9
-    carbs_g: 83.2
-    fiber_g: 18.6
-    sugar_g: 13.4
+    carbs_g: 87.4
+    fiber_g: 18.4
+    sugar_g: 12.6
     sodium_mg: 1111
-    availableCarb_g: 64.3
+    availableCarb_g: 68.6
   glycemic:
-    gi: 47
-    gl: 30
+    gi: 45
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 7
     band: moderate
-    nrf: 58.3
-    nr: 69
-    lim: 10.7
+    nrf: 56.9
+    nr: 67.4
+    lim: 10.5
     penalties:
       satFat: 2.2
       freeSugar: 1
-      sodium: 7.4
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 44
+        pct: 43
       - name: "tempeh"
-        pct: 25
+        pct: 27
       - name: "frozen shelled edamame"
-        pct: 15
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -270,25 +270,25 @@ nutrition:
     copper: 142
     vitC: 88
     folate: 82
-    niacin: 77
+    niacin: 76
     riboflavin: 71
     magnesium: 71
     phosphorus: 61
     vitB6: 56
-    thiamin: 54
+    thiamin: 55
     iron: 45
     zinc: 45
     vitK: 43
     vitE: 36
     potassium: 33
-    pantothenicAcid: 28
+    pantothenicAcid: 30
     choline: 19
     calcium: 16
     selenium: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 4.5
+    minimallyProcessedPct: 94.5
+    ultraProcessedPct: 4.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -312,9 +312,9 @@ nutrition:
       gos_g: 0.596
       excessFructose_g: 0.527
       lactose_g: 0
-      sorbitol_g: 0.061
+      sorbitol_g: 0.06
       mannitol_g: 0.075
-      total_g: 3.064
+      total_g: 3.063
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -322,7 +322,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -111,9 +111,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1472
-    protein_g: 46.1
+    energyKcal: 339
+    energyKj: 1418
+    protein_g: 43.9
     fat_g: 11.8
     satFat_g: 1.8
     carbs_g: 15.4
@@ -142,29 +142,29 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.3
-    nr: 64.7
-    lim: 7.5
+    nrf: 57
+    nr: 64.8
+    lim: 7.8
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 0.4
-      sodium: 4.5
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "hake fillets"
-        pct: 40
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "peeled prawns"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 95
-    niacin: 54
+    niacin: 52
     copper: 35
     manganese: 31
-    vitE: 30
+    vitE: 26
     magnesium: 23
     potassium: 22
     iron: 17
@@ -174,8 +174,8 @@ nutrition:
     vitB6: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 88.7
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 88.8
+    ultraProcessedPct: 11.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

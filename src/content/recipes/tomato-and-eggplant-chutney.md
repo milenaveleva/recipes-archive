@@ -62,11 +62,11 @@ ingredients:
     cooking: boiled
   - raw: 3 tbsp garlic-infused olive oil
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 40.5
-    milliliters: 44.3604
-    fdcId: 171413
+    grams: 54.8
+    milliliters: 60
+    fdcId: 84006177
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp dried chilli flakes (optional)
@@ -81,23 +81,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 38
-    energyKj: 160
-    protein_g: 0.4
-    fat_g: 1.2
+    energyKcal: 40
+    energyKj: 168
+    protein_g: 0.3
+    fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 6.8
-    fiber_g: 0.7
-    sugar_g: 6
+    carbs_g: 6.6
+    fiber_g: 0.6
+    sugar_g: 5.9
     sodium_mg: 3
-    availableCarb_g: 6.1
+    availableCarb_g: 6
   glycemic:
     gi: 59
     gl: 4
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: -2
@@ -111,21 +111,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.9
-    nr: 55.1
-    lim: 27.2
+    nrf: 26.3
+    nr: 53
+    lim: 26.7
     penalties:
-      satFat: 2.2
-      freeSugar: 24.6
+      satFat: 3
+      freeSugar: 23.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "soft brown sugar"
-        pct: 50
+        pct: 47
       - name: "garlic-infused olive oil"
-        pct: 23
+        pct: 31
       - name: "roma tomatoes"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -135,29 +135,30 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.594
+    load: 0.539
     estimatedShare: 0.002
     ratios:
       oligos: 0.056
       fructose: 0.538
-      polyols: 0.056
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.009
       gos_g: 0.002
       excessFructose_g: 0.081
       lactose_g: 0
-      sorbitol_g: 0.011
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.103
+      total_g: 0.092
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

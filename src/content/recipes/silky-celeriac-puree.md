@@ -55,19 +55,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1040
-    protein_g: 3.5
-    fat_g: 21.1
+    energyKcal: 240
+    energyKj: 1003
+    protein_g: 3.3
+    fat_g: 21
     satFat_g: 2.8
-    carbs_g: 12.5
-    fiber_g: 2.3
-    sugar_g: 2.8
+    carbs_g: 11.4
+    fiber_g: 2.1
+    sugar_g: 2.6
     sodium_mg: 131
-    availableCarb_g: 7.5
+    availableCarb_g: 6.9
   glycemic:
-    gi: 25
-    gl: 3
+    gi: 24
+    gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -85,33 +85,33 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.8
-    nr: 37.7
-    lim: 7.9
+    nrf: 28.4
+    nr: 36.6
+    lim: 8.2
     penalties:
-      satFat: 5.6
+      satFat: 5.8
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 48
+        pct: 50
       - name: "plant-based cooking cream"
-        pct: 31
+        pct: 32
       - name: "celeriac"
-        pct: 21
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 52
-    vitE: 41
+    vitE: 36
     copper: 15
     vitB6: 13
     phosphorus: 13
     manganese: 12
   processing:
-    minimallyProcessedPct: 69.4
-    ultraProcessedPct: 30.6
+    minimallyProcessedPct: 68
+    ultraProcessedPct: 32
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -122,28 +122,26 @@ nutrition:
     band: high
     lowFodmap: false
     load: 13.75
-    estimatedShare: 0
+    estimatedShare: 0.052
     ratios:
       oligos: 1.064
-      fructose: 0.833
+      fructose: 1.667
       polyols: 13.75
       lactose: 0
     perServing:
       fructan_g: 0.016
       gos_g: 0.292
-      excessFructose_g: 0.125
+      excessFructose_g: 0.25
       lactose_g: 0
-      sorbitol_g: 0.275
+      sorbitol_g: 0.151
       mannitol_g: 2.75
-      total_g: 3.457
+      total_g: 3.458
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

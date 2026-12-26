@@ -132,23 +132,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1273
-    protein_g: 19.4
-    fat_g: 10.8
-    satFat_g: 1.8
-    carbs_g: 40.1
-    fiber_g: 12.3
-    sugar_g: 14.9
+    energyKcal: 303
+    energyKj: 1268
+    protein_g: 18.7
+    fat_g: 10.5
+    satFat_g: 1.7
+    carbs_g: 39.4
+    fiber_g: 12.1
+    sugar_g: 14.7
     sodium_mg: 462
-    availableCarb_g: 27.8
+    availableCarb_g: 27.3
   glycemic:
-    gi: 47
+    gi: 48
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 55
   nutriScore:
     grade: A
     points: -5
@@ -163,8 +163,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 97.2
-    nr: 110.5
+    nrf: 96.9
+    nr: 110.2
     lim: 13.3
     penalties:
       satFat: 2.9
@@ -173,11 +173,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 26
+        pct: 28
       - name: "frozen shelled edamame"
-        pct: 21
+        pct: 19
       - name: "French green lentils"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -187,7 +187,7 @@ nutrition:
     copper: 66
     folate: 64
     magnesium: 47
-    niacin: 36
+    niacin: 35
     iron: 35
     phosphorus: 32
     vitB6: 30
@@ -201,7 +201,7 @@ nutrition:
     vitE: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 93.3
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -214,17 +214,17 @@ nutrition:
     estimatedShare: 0.287
     ratios:
       oligos: 4.967
-      fructose: 3.812
+      fructose: 3.779
       polyols: 0.392
       lactose: 0
     perServing:
       fructan_g: 0.732
       gos_g: 0.476
-      excessFructose_g: 0.572
+      excessFructose_g: 0.567
       lactose_g: 0
       sorbitol_g: 0.078
       mannitol_g: 0
-      total_g: 1.859
+      total_g: 1.854
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -131,9 +131,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1455
-    protein_g: 25.2
+    energyKcal: 342
+    energyKj: 1431
+    protein_g: 24.3
     fat_g: 8.7
     satFat_g: 1.5
     carbs_g: 44.3
@@ -150,21 +150,21 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 6
     band: moderate
-    nrf: 40.9
-    nr: 44.4
-    lim: 3.4
+    nrf: 41.1
+    nr: 44.6
+    lim: 3.5
     penalties:
       satFat: 2.2
       freeSugar: 0
@@ -174,13 +174,13 @@ nutrition:
       - name: "corn crumbs"
         pct: 25
       - name: "cod fillet"
-        pct: 22
+        pct: 21
       - name: "whole-grain spelt flour"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 35
+    niacin: 34
     magnesium: 22
     potassium: 16
     vitE: 15

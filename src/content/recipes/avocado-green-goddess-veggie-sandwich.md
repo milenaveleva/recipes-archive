@@ -29,7 +29,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 3 ml lime juice
@@ -119,12 +119,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1343
+    energyKcal: 320
+    energyKj: 1340
     protein_g: 10.8
     fat_g: 17.1
-    satFat_g: 2.8
-    carbs_g: 33.1
+    satFat_g: 2.9
+    carbs_g: 34.4
     fiber_g: 7.1
     sugar_g: 5
     sodium_mg: 302
@@ -149,17 +149,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.3
-    nr: 46.2
-    lim: 9.9
+    nrf: 36.5
+    nr: 46.6
+    lim: 10.2
     penalties:
-      satFat: 4.3
+      satFat: 4.5
       freeSugar: 1.5
       sodium: 4.1
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
-        pct: 50
+        pct: 48
       - name: "garlic-infused olive oil"
         pct: 25
       - name: "ripe avocado flesh"
@@ -171,9 +171,9 @@ nutrition:
     manganese: 69
     niacin: 31
     selenium: 31
-    copper: 28
+    copper: 29
+    vitE: 27
     thiamin: 26
-    vitE: 25
     magnesium: 20
     pantothenicAcid: 18
     riboflavin: 15
@@ -186,8 +186,8 @@ nutrition:
     calcium: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 49.8
-    ultraProcessedPct: 50.2
+    minimallyProcessedPct: 52
+    ultraProcessedPct: 48
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -202,7 +202,7 @@ nutrition:
     ratios:
       oligos: 1.069
       fructose: 5.775
-      polyols: 0.5
+      polyols: 0.036
       lactose: 0.006
     perServing:
       fructan_g: 0.176
@@ -210,17 +210,17 @@ nutrition:
       excessFructose_g: 0.866
       lactose_g: 0.006
       sorbitol_g: 0
-      mannitol_g: 0.1
-      total_g: 1.282
+      mannitol_g: 0.007
+      total_g: 1.189
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -167,13 +167,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 244
-    energyKj: 1022
+    energyKcal: 254
+    energyKj: 1064
     protein_g: 4.1
     fat_g: 6.6
     satFat_g: 0.5
     carbs_g: 46.9
-    fiber_g: 4.5
+    fiber_g: 4.4
     sugar_g: 11.9
     sodium_mg: 540
     availableCarb_g: 42.5
@@ -191,39 +191,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.008
   balance:
     score: 6
     band: moderate
-    nrf: 45.6
-    nr: 61.3
-    lim: 15.7
+    nrf: 44.5
+    nr: 59.9
+    lim: 15.5
     penalties:
       satFat: 1
-      freeSugar: 5.1
-      sodium: 9.6
+      freeSugar: 5.3
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "gluten-free hot-dog buns"
-        pct: 74
+        pct: 76
       - name: "carrots"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 74
-    vitC: 12
+    vitC: 14
     vitK: 12
+    magnesium: 12
     niacin: 11
-    magnesium: 11
+    potassium: 11
     vitB6: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 19.3
-    ultraProcessedPct: 74
+    minimallyProcessedPct: 18
+    ultraProcessedPct: 76.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -233,21 +233,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.615
-    estimatedShare: 0.063
+    load: 5.637
+    estimatedShare: 0.065
     ratios:
-      oligos: 5.615
+      oligos: 5.637
       fructose: 0.802
-      polyols: 0.817
+      polyols: 4.234
       lactose: 0
     perServing:
-      fructan_g: 1.061
-      gos_g: 0.171
+      fructan_g: 1.065
+      gos_g: 0.172
       excessFructose_g: 0.12
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.163
-      total_g: 1.517
+      sorbitol_g: 0.089
+      mannitol_g: 0.847
+      total_g: 2.293
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -255,7 +255,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

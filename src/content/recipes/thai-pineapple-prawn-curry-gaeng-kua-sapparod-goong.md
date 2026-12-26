@@ -61,7 +61,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -128,23 +128,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 812
-    energyKj: 3397
-    protein_g: 30.5
-    fat_g: 36.4
-    satFat_g: 18.2
-    carbs_g: 96.2
-    fiber_g: 5.5
-    sugar_g: 25.3
-    sodium_mg: 2460
-    availableCarb_g: 90.7
+    energyKcal: 759
+    energyKj: 3175
+    protein_g: 30.6
+    fat_g: 28.9
+    satFat_g: 17
+    carbs_g: 96.8
+    fiber_g: 5.6
+    sugar_g: 25.7
+    sodium_mg: 2494
+    availableCarb_g: 91.2
   glycemic:
     gi: 70
     gl: 62
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: C
     points: 7
@@ -152,52 +152,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: 0
+    band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 13.3
-    nr: 40
-    lim: 26.7
+    score: 5
+    band: moderate
+    nrf: 16.9
+    nr: 44.8
+    lim: 28
     penalties:
       satFat: 11.2
-      freeSugar: 2.3
-      sodium: 13.2
+      freeSugar: 2.5
+      sodium: 14.3
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 36
+        pct: 38
       - name: "reduced-fat coconut milk"
-        pct: 20
+        pct: 23
       - name: "prawns"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 180
-    niacin: 74
-    copper: 63
-    vitC: 59
-    magnesium: 56
-    vitE: 45
-    iron: 42
+    manganese: 181
+    niacin: 75
+    vitC: 70
+    copper: 64
+    magnesium: 59
+    iron: 44
+    vitE: 42
     thiamin: 38
-    vitB6: 36
+    vitB6: 38
     selenium: 28
     phosphorus: 27
+    pantothenicAcid: 25
+    vitK: 22
+    potassium: 22
     zinc: 22
-    vitK: 21
-    pantothenicAcid: 21
-    potassium: 19
-    calcium: 17
+    calcium: 18
     folate: 13
-    riboflavin: 10
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 67.2
-    ultraProcessedPct: 19.7
-    band: moderately-processed
+    minimallyProcessedPct: 72.3
+    ultraProcessedPct: 22.6
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
@@ -206,30 +206,29 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.38
-    estimatedShare: 0.04
+    load: 5.397
+    estimatedShare: 0.005
     ratios:
-      oligos: 4.163
-      fructose: 5.215
-      polyols: 0.165
+      oligos: 4.162
+      fructose: 5.377
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 0.805
       gos_g: 0.1
-      excessFructose_g: 0.782
+      excessFructose_g: 0.807
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 1.72
+      total_g: 1.715
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

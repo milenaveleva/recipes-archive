@@ -41,7 +41,7 @@ ingredients:
     quantity: 0.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 7.5
+    grams: 6.8
     milliliters: 7.3934
     fdcId: 92008112
     matchConfidence: high
@@ -68,19 +68,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1592
+    energyKcal: 365
+    energyKj: 1527
     protein_g: 8.3
-    fat_g: 11.3
-    satFat_g: 1.6
-    carbs_g: 63
+    fat_g: 10.7
+    satFat_g: 1.5
+    carbs_g: 61.8
     fiber_g: 5.7
     sugar_g: 21.8
     sodium_mg: 92
-    availableCarb_g: 57.3
+    availableCarb_g: 56.1
   glycemic:
     gi: 69
-    gl: 39
+    gl: 38
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -98,36 +98,36 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.8
-    nr: 24.5
-    lim: 9.7
+    nrf: 15.3
+    nr: 25.2
+    lim: 10
     penalties:
-      satFat: 2.2
-      freeSugar: 6.5
-      sodium: 1
+      satFat: 2.1
+      freeSugar: 6.8
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat semolina"
-        pct: 39
+        pct: 37
       - name: "oat milk"
-        pct: 30
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 97
     copper: 30
     niacin: 23
-    thiamin: 22
-    vitE: 20
+    thiamin: 21
+    vitE: 18
     selenium: 18
     phosphorus: 17
     magnesium: 16
     zinc: 15
     iron: 11
   processing:
-    minimallyProcessedPct: 70.1
+    minimallyProcessedPct: 68.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

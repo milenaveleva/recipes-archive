@@ -86,23 +86,23 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 619
-    energyKj: 2590
-    protein_g: 43.3
-    fat_g: 42.4
-    satFat_g: 8.3
-    carbs_g: 14.3
+    energyKcal: 554
+    energyKj: 2319
+    protein_g: 41.2
+    fat_g: 37.1
+    satFat_g: 7.1
+    carbs_g: 14.9
     fiber_g: 2
     sugar_g: 12.3
     sodium_mg: 472
-    availableCarb_g: 12.3
+    availableCarb_g: 12.9
   glycemic:
-    gi: 48
+    gi: 46
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 70
   nutriScore:
     grade: B
     points: 1
@@ -110,33 +110,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.7
-    nr: 42.6
-    lim: 12.9
+    nrf: 33.5
+    nr: 46.8
+    lim: 13.3
     penalties:
-      satFat: 6.7
-      freeSugar: 2.9
-      sodium: 3.3
+      satFat: 6.4
+      freeSugar: 3.2
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 67
+        pct: 63
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 22
       - name: "honey"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 202
-    niacin: 157
+    niacin: 155
     selenium: 89
     vitD: 88
     vitB6: 78
@@ -156,7 +156,7 @@ nutrition:
     vitK: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 95.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -168,7 +168,7 @@ nutrition:
     load: 5.811
     estimatedShare: 0
     ratios:
-      oligos: 0.742
+      oligos: 0.738
       fructose: 5.81
       polyols: 0.001
       lactose: 0
@@ -179,13 +179,14 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.02
+      total_g: 1.019
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -132,23 +132,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1365
-    protein_g: 5.7
-    fat_g: 21
+    energyKcal: 318
+    energyKj: 1332
+    protein_g: 5.5
+    fat_g: 20.9
     satFat_g: 3
-    carbs_g: 33.7
-    fiber_g: 12.6
-    sugar_g: 19
+    carbs_g: 33.3
+    fiber_g: 12.5
+    sugar_g: 18.6
     sodium_mg: 595
-    availableCarb_g: 20.8
+    availableCarb_g: 20.5
   glycemic:
     gi: 37
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 29
+    measuredGiPct: 27
   nutriScore:
     grade: A
     points: -3
@@ -161,21 +161,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 49.7
-    nr: 62.7
-    lim: 13.1
+    nrf: 48.3
+    nr: 61.7
+    lim: 13.4
     penalties:
-      satFat: 4.6
-      freeSugar: 0.5
-      sodium: 7.9
+      satFat: 4.7
+      freeSugar: 0.6
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 55
+        pct: 57
       - name: "aubergines"
-        pct: 23
+        pct: 22
       - name: "onions"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,8 +184,8 @@ nutrition:
     vitK: 95
     manganese: 45
     copper: 44
-    vitE: 43
     vitC: 38
+    vitE: 36
     vitB6: 29
     potassium: 26
     niacin: 24
@@ -211,16 +211,16 @@ nutrition:
     ratios:
       oligos: 18.05
       fructose: 1.342
-      polyols: 1.65
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 3.434
       gos_g: 0.176
       excessFructose_g: 0.201
       lactose_g: 0
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.141
+      total_g: 3.811
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

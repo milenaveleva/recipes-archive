@@ -110,8 +110,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 838
+    energyKcal: 205
+    energyKj: 857
     protein_g: 8
     fat_g: 16.3
     satFat_g: 1.8
@@ -140,20 +140,20 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.4
-    nr: 68.1
-    lim: 4.6
+    nrf: 61.9
+    nr: 66.5
+    lim: 4.5
     penalties:
-      satFat: 4.5
+      satFat: 4.4
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "sunflower seeds"
         pct: 34
-      - name: "pumpkin seeds"
-        pct: 14
       - name: "flaked almonds"
+        pct: 15
+      - name: "pumpkin seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

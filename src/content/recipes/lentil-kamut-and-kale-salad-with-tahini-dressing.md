@@ -190,16 +190,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 461
-    energyKj: 1931
+    energyKcal: 471
+    energyKj: 1972
     protein_g: 21.8
     fat_g: 19.1
     satFat_g: 2.7
-    carbs_g: 61.8
+    carbs_g: 61.7
     fiber_g: 17.3
     sugar_g: 10.7
     sodium_mg: 145
-    availableCarb_g: 44.6
+    availableCarb_g: 44.4
   glycemic:
     gi: 38
     gl: 16
@@ -209,7 +209,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -221,13 +221,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.9
-    nr: 69.2
-    lim: 5.3
+    nrf: 62.8
+    nr: 68
+    lim: 5.2
     penalties:
-      satFat: 2.9
+      satFat: 2.8
       freeSugar: 1
-      sodium: 1.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "tahini"
@@ -235,28 +235,29 @@ nutrition:
       - name: "khorasan wheat (kamut)"
         pct: 23
       - name: "French green lentils"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 166
     manganese: 124
-    copper: 104
+    copper: 106
     vitC: 72
     niacin: 55
-    thiamin: 49
+    thiamin: 50
     phosphorus: 47
-    zinc: 44
+    zinc: 45
     magnesium: 43
-    iron: 35
+    iron: 36
     vitB6: 34
     riboflavin: 26
     folate: 22
-    potassium: 20
+    potassium: 21
     calcium: 18
+    selenium: 17
+    pantothenicAcid: 16
     vitA: 14
-    pantothenicAcid: 14
-    vitE: 12
+    vitE: 11
   processing:
     minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
@@ -291,7 +292,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

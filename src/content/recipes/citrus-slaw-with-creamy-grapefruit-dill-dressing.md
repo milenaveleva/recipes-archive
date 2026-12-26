@@ -146,8 +146,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 94.5
-    nr: 102.2
+    nrf: 94.6
+    nr: 102.3
     lim: 7.7
     penalties:
       satFat: 4.4
@@ -160,7 +160,7 @@ nutrition:
       - name: "navel oranges"
         pct: 24
       - name: "red cabbage"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -180,28 +180,27 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.682
-    estimatedShare: 0
+    load: 0.723
+    estimatedShare: 0.071
     ratios:
-      oligos: 0.351
+      oligos: 0.352
       fructose: 0.595
-      polyols: 0.088
-      lactose: 0.105
+      polyols: 0.395
+      lactose: 0.157
     perServing:
       fructan_g: 0.056
       gos_g: 0.017
       excessFructose_g: 0.089
-      lactose_g: 0.105
-      sorbitol_g: 0.018
-      mannitol_g: 0.015
-      total_g: 0.3
+      lactose_g: 0.157
+      sorbitol_g: 0.026
+      mannitol_g: 0.079
+      total_g: 0.424
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

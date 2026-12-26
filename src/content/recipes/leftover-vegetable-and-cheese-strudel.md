@@ -131,26 +131,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2039
-    protein_g: 21.1
+    energyKcal: 479
+    energyKj: 2003
+    protein_g: 20.4
     fat_g: 28.9
     satFat_g: 11
-    carbs_g: 39.5
-    fiber_g: 8.1
-    sugar_g: 8
+    carbs_g: 38.3
+    fiber_g: 6.4
+    sugar_g: 7.4
     sodium_mg: 586
-    availableCarb_g: 29.6
+    availableCarb_g: 30.3
   glycemic:
     gi: 49
-    gl: 14
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 65
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -162,13 +162,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.7
-    nr: 48.5
-    lim: 16.8
+    nrf: 30.7
+    nr: 47.7
+    lim: 17.1
     penalties:
-      satFat: 11.3
+      satFat: 11.5
       freeSugar: 0.3
-      sodium: 5.2
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -201,8 +201,8 @@ nutrition:
     folate: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 42.8
-    ultraProcessedPct: 57.2
+    minimallyProcessedPct: 42.7
+    ultraProcessedPct: 57.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,26 +215,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.864
+    load: 8.882
     estimatedShare: 0
     ratios:
-      oligos: 8.864
+      oligos: 8.882
       fructose: 0.857
       polyols: 7.935
       lactose: 0.068
     perServing:
-      fructan_g: 1.626
+      fructan_g: 1.63
       gos_g: 0.247
       excessFructose_g: 0.128
       lactose_g: 0.068
       sorbitol_g: 0.173
       mannitol_g: 1.587
-      total_g: 3.83
+      total_g: 3.834
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -242,6 +241,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -136,19 +136,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1257
-    energyKj: 5261
-    protein_g: 54.9
+    energyKcal: 1233
+    energyKj: 5157
+    protein_g: 52.9
     fat_g: 79.1
     satFat_g: 40.2
-    carbs_g: 82.9
+    carbs_g: 80.1
     fiber_g: 5.9
-    sugar_g: 9.5
+    sugar_g: 9.4
     sodium_mg: 1391
-    availableCarb_g: 77
+    availableCarb_g: 74.2
   glycemic:
     gi: 54
-    gl: 41
+    gl: 40
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -166,17 +166,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.7
-    nr: 31.5
-    lim: 20.8
+    nrf: 10.6
+    nr: 31.8
+    lim: 21.2
     penalties:
-      satFat: 16
+      satFat: 16.3
       freeSugar: 0
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "whole-wheat macaroni"
-        pct: 23
+        pct: 22
       - name: "cheddar"
         pct: 20
       - name: "gouda"
@@ -188,8 +188,8 @@ nutrition:
     phosphorus: 74
     selenium: 69
     vitK: 63
-    niacin: 62
     vitA: 60
+    niacin: 60
     zinc: 55
     riboflavin: 54
     vitB12: 47
@@ -199,11 +199,11 @@ nutrition:
     manganese: 23
     copper: 18
     pantothenicAcid: 15
-    thiamin: 13
+    thiamin: 12
     vitB6: 10
   processing:
-    minimallyProcessedPct: 33.8
-    ultraProcessedPct: 51.7
+    minimallyProcessedPct: 33.2
+    ultraProcessedPct: 52.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

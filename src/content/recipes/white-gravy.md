@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 36 g brown rice flour
@@ -59,12 +59,12 @@ nutrition:
     energyKj: 495
     protein_g: 1.1
     fat_g: 7.8
-    satFat_g: 1.1
-    carbs_g: 11.3
+    satFat_g: 1.2
+    carbs_g: 11.1
     fiber_g: 0.3
     sugar_g: 3
     sodium_mg: 29
-    availableCarb_g: 11
+    availableCarb_g: 10.8
   glycemic:
     gi: 73
     gl: 8
@@ -86,25 +86,26 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.5
-    nr: 14.2
-    lim: 5.7
+    nrf: 8.7
+    nr: 14.9
+    lim: 6.2
     penalties:
-      satFat: 4.7
+      satFat: 5.1
       freeSugar: 0
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 50
+        pct: 51
       - name: "oat milk"
         pct: 31
       - name: "brown rice flour"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 16
+    vitE: 10
   processing:
     minimallyProcessedPct: 69.3
     ultraProcessedPct: 0
@@ -135,6 +136,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

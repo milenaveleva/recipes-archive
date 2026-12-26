@@ -117,8 +117,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1189
+    energyKcal: 291
+    energyKj: 1217
     protein_g: 5.2
     fat_g: 17.4
     satFat_g: 5.7
@@ -147,21 +147,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.2
-    nr: 41.9
-    lim: 19.7
+    nrf: 21.5
+    nr: 40.7
+    lim: 19.3
     penalties:
-      satFat: 10
-      freeSugar: 8.5
-      sodium: 1.2
+      satFat: 9.8
+      freeSugar: 8.3
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 29
+        pct: 28
       - name: "maple syrup"
         pct: 18
       - name: "coconut cream"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -176,7 +176,7 @@ nutrition:
     iron: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 83.7
+    minimallyProcessedPct: 84
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

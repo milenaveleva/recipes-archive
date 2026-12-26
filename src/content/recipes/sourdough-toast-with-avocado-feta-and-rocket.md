@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 30
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 10 g baby spinach
@@ -92,7 +92,7 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 9
+    grams: 10.1
     milliliters: 11.0901
     fdcId: 92008112
     matchConfidence: high
@@ -163,19 +163,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 796
-    energyKj: 3330
-    protein_g: 33.3
-    fat_g: 58.3
-    satFat_g: 20.3
-    carbs_g: 37.3
-    fiber_g: 9.3
-    sugar_g: 9
-    sodium_mg: 1306
-    availableCarb_g: 28
+    energyKcal: 804
+    energyKj: 3365
+    protein_g: 33.4
+    fat_g: 59.4
+    satFat_g: 20.4
+    carbs_g: 39.3
+    fiber_g: 10.5
+    sugar_g: 9.4
+    sodium_mg: 1305
+    availableCarb_g: 28.7
   glycemic:
-    gi: 63
-    gl: 16
+    gi: 62
+    gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -194,25 +194,25 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.4
-    nr: 40.8
-    lim: 20.3
+    nrf: 21
+    nr: 41.3
+    lim: 20.2
     penalties:
       satFat: 12.7
       freeSugar: 0.5
       sodium: 7.1
     coverage: 1
     energySources:
-      - name: "slice whole-grain sourdough bread"
-        pct: 16
       - name: "avocado"
+        pct: 15
+      - name: "slice whole-grain sourdough bread"
         pct: 15
       - name: "plain cream cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 85
+    vitK: 86
     manganese: 80
     selenium: 78
     riboflavin: 69
@@ -223,19 +223,19 @@ nutrition:
     phosphorus: 50
     folate: 45
     calcium: 45
-    vitE: 42
+    vitE: 41
     vitB6: 41
     zinc: 41
-    vitA: 37
+    vitA: 39
     thiamin: 36
     choline: 32
     magnesium: 31
-    vitC: 26
+    vitC: 28
     iron: 23
     potassium: 21
   processing:
-    minimallyProcessedPct: 50.5
-    ultraProcessedPct: 13.1
+    minimallyProcessedPct: 51.8
+    ultraProcessedPct: 13
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -248,18 +248,18 @@ nutrition:
     load: 1.836
     estimatedShare: 0
     ratios:
-      oligos: 1.367
+      oligos: 1.369
       fructose: 1.836
       polyols: 0
-      lactose: 1.374
+      lactose: 1.663
     perServing:
       fructan_g: 0.208
       gos_g: 0.156
       excessFructose_g: 0.275
-      lactose_g: 1.374
+      lactose_g: 1.663
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.013
+      total_g: 2.303
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

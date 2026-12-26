@@ -123,8 +123,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 93
-    energyKj: 388
+    energyKcal: 94
+    energyKj: 391
     protein_g: 1
     fat_g: 0.3
     satFat_g: 0
@@ -132,7 +132,7 @@ nutrition:
     fiber_g: 1
     sugar_g: 18.5
     sodium_mg: 332
-    availableCarb_g: 21.1
+    availableCarb_g: 21.2
   glycemic:
     gi: 53
     gl: 11
@@ -147,24 +147,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 1
     band: poor
-    nrf: -6.4
-    nr: 44.5
-    lim: 50.8
+    nrf: -10.2
+    nr: 40.2
+    lim: 50.3
     penalties:
       satFat: 0.2
-      freeSugar: 35.1
-      sodium: 15.6
+      freeSugar: 34.7
+      sodium: 15.4
     coverage: 1
     energySources:
       - name: "maple syrup"
-        pct: 46
+        pct: 47
       - name: "canned tomato sauce"
         pct: 23
       - name: "light brown sugar"
@@ -176,8 +176,8 @@ nutrition:
     riboflavin: 21
     copper: 12
   processing:
-    minimallyProcessedPct: 73
-    ultraProcessedPct: 25.2
+    minimallyProcessedPct: 72.1
+    ultraProcessedPct: 26.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -213,7 +213,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

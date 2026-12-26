@@ -62,12 +62,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1556
+    energyKcal: 362
+    energyKj: 1514
     protein_g: 9.5
     fat_g: 2.7
     satFat_g: 0.4
-    carbs_g: 79.8
+    carbs_g: 79.7
     fiber_g: 9.7
     sugar_g: 3.8
     sodium_mg: 29
@@ -93,9 +93,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.1
-    nr: 63
-    lim: 0.9
+    nrf: 63.8
+    nr: 64.7
+    lim: 1
     penalties:
       satFat: 0.6
       freeSugar: 0
@@ -105,7 +105,7 @@ nutrition:
       - name: "baby potatoes"
         pct: 93
       - name: "extra virgin olive oil"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -162,6 +162,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

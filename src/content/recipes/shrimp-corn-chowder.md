@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 32 g spring onion greens, chopped
@@ -134,15 +134,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 176
-    energyKj: 737
+    energyKcal: 182
+    energyKj: 761
     protein_g: 9.1
     fat_g: 5.8
-    satFat_g: 1
+    satFat_g: 1.1
     carbs_g: 24.9
     fiber_g: 3
     sugar_g: 7.6
-    sodium_mg: 706
+    sodium_mg: 715
     availableCarb_g: 21.9
   glycemic:
     gi: 57
@@ -158,45 +158,46 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.6
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
-    nr: 61.7
-    lim: 22.1
+    nrf: 40.7
+    nr: 62.5
+    lim: 21.8
     penalties:
-      satFat: 2.9
-      freeSugar: 1.8
-      sodium: 17.4
+      satFat: 3
+      freeSugar: 1.7
+      sodium: 17.1
     coverage: 1
     energySources:
-      - name: "waxy potatoes"
-        pct: 25
       - name: "fresh sweet corn"
-        pct: 24
-      - name: "olive oil"
+        pct: 26
+      - name: "waxy potatoes"
         pct: 23
+      - name: "olive oil"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 23
+    vitC: 24
     niacin: 22
     vitK: 18
     vitB6: 17
-    copper: 16
-    thiamin: 14
-    magnesium: 13
-    potassium: 13
-    manganese: 12
-    pantothenicAcid: 11
-    vitE: 10
+    copper: 17
+    thiamin: 15
+    pantothenicAcid: 14
+    magnesium: 14
+    potassium: 14
+    manganese: 13
+    vitE: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 93.8
-    ultraProcessedPct: 6.2
+    minimallyProcessedPct: 93.6
+    ultraProcessedPct: 6.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,28 +207,29 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2
-    estimatedShare: 0.644
+    load: 2.054
+    estimatedShare: 0.654
     ratios:
-      oligos: 0.448
+      oligos: 0.449
       fructose: 0.848
-      polyols: 1.152
+      polyols: 1.205
       lactose: 0
     perServing:
       fructan_g: 0.068
       gos_g: 0.021
       excessFructose_g: 0.127
       lactose_g: 0
-      sorbitol_g: 0.23
-      mannitol_g: 0.053
-      total_g: 0.501
+      sorbitol_g: 0.241
+      mannitol_g: 0.137
+      total_g: 0.595
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

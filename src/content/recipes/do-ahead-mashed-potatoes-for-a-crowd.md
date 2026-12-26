@@ -53,19 +53,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 821
-    protein_g: 4.1
+    energyKcal: 183
+    energyKj: 765
+    protein_g: 3.9
     fat_g: 5
     satFat_g: 0.7
-    carbs_g: 34.8
-    fiber_g: 2.3
-    sugar_g: 2.2
+    carbs_g: 31.7
+    fiber_g: 2.2
+    sugar_g: 2.1
     sodium_mg: 19
-    availableCarb_g: 32.5
+    availableCarb_g: 29.5
   glycemic:
     gi: 78
-    gl: 25
+    gl: 23
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -83,19 +83,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.9
-    nr: 34.2
-    lim: 2.3
+    nrf: 33.7
+    nr: 36.1
+    lim: 2.4
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 72
+        pct: 70
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "oat milk"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -103,13 +103,13 @@ nutrition:
   micronutrients:
     vitB6: 35
     copper: 20
-    niacin: 16
+    niacin: 15
     potassium: 15
     manganese: 13
-    thiamin: 11
+    thiamin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 93.3
+    minimallyProcessedPct: 92.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

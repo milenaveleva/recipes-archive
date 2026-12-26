@@ -103,23 +103,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 165
-    energyKj: 691
+    energyKcal: 170
+    energyKj: 709
     protein_g: 7.7
     fat_g: 1.4
     satFat_g: 0.3
-    carbs_g: 37.3
-    fiber_g: 10.1
+    carbs_g: 36.8
+    fiber_g: 10.2
     sugar_g: 22.8
     sodium_mg: 97
-    availableCarb_g: 26.4
+    availableCarb_g: 26
   glycemic:
-    gi: 40
+    gi: 41
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: -4
@@ -134,20 +134,20 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 195.8
-    nr: 203.9
-    lim: 8.2
+    nrf: 190.9
+    nr: 198.9
+    lim: 8
     penalties:
       satFat: 0.8
-      freeSugar: 4.8
-      sodium: 2.6
+      freeSugar: 4.7
+      sodium: 2.5
     coverage: 1
     energySources:
+      - name: "Medjool date, pitted and finely chopped"
+        pct: 21
       - name: "tomatoes"
         pct: 20
-      - name: "Medjool date, pitted and finely chopped"
-        pct: 20
-      - name: "kale"
+      - name: "cucumber"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -180,21 +180,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.358
-    estimatedShare: 0.457
+    load: 10.326
+    estimatedShare: 0.455
     ratios:
-      oligos: 10.358
+      oligos: 10.326
       fructose: 5.365
-      polyols: 3.976
+      polyols: 3.287
       lactose: 0
     perServing:
-      fructan_g: 1.999
+      fructan_g: 1.993
       gos_g: 0.072
       excessFructose_g: 0.805
       lactose_g: 0
       sorbitol_g: 0.111
-      mannitol_g: 0.795
-      total_g: 3.783
+      mannitol_g: 0.657
+      total_g: 3.638
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:
@@ -204,7 +204,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

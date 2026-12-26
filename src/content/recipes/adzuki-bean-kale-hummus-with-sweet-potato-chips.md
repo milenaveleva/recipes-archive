@@ -156,16 +156,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1567
+    energyKcal: 380
+    energyKj: 1590
     protein_g: 7.1
     fat_g: 26.2
     satFat_g: 3.7
-    carbs_g: 32.4
+    carbs_g: 32.3
     fiber_g: 6.8
     sugar_g: 4.9
     sodium_mg: 49
-    availableCarb_g: 25.6
+    availableCarb_g: 25.5
   glycemic:
     gi: 72
     gl: 17
@@ -175,40 +175,40 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
     score: 6
     band: moderate
-    nrf: 45.9
-    nr: 51.5
-    lim: 5.6
+    nrf: 45.2
+    nr: 50.8
+    lim: 5.5
     penalties:
-      satFat: 5
+      satFat: 4.9
       freeSugar: 0.1
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 43
       - name: "tahini"
         pct: 23
       - name: "sweet potatoes"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 54
+    copper: 55
     vitA: 46
     vitK: 45
-    vitE: 37
+    vitE: 36
     manganese: 36
     vitC: 27
     thiamin: 26
@@ -217,7 +217,7 @@ nutrition:
     vitB6: 20
     riboflavin: 17
     phosphorus: 17
-    folate: 15
+    folate: 16
     zinc: 15
     iron: 12
     magnesium: 12

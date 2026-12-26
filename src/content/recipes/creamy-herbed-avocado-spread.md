@@ -95,12 +95,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 169
-    energyKj: 705
+    energyKcal: 174
+    energyKj: 729
     protein_g: 2.9
     fat_g: 15.9
     satFat_g: 3
-    carbs_g: 3.8
+    carbs_g: 7.7
     fiber_g: 5.7
     sugar_g: 1.3
     sodium_mg: 12
@@ -119,19 +119,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
     score: 6
     band: moderate
-    nrf: 33.6
-    nr: 43.1
-    lim: 9.5
+    nrf: 32.5
+    nr: 41.7
+    lim: 9.2
     penalties:
-      satFat: 8.9
-      freeSugar: 0.3
+      satFat: 8.6
+      freeSugar: 0.2
       sodium: 0.3
     coverage: 1
     energySources:
@@ -161,15 +161,15 @@ nutrition:
       oligos: 3.801
       fructose: 0.094
       polyols: 0
-      lactose: 0.217
+      lactose: 0.333
     perServing:
       fructan_g: 0.733
       gos_g: 0.028
       excessFructose_g: 0.014
-      lactose_g: 0.217
+      lactose_g: 0.333
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.992
+      total_g: 1.108
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -180,6 +180,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

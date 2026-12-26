@@ -94,26 +94,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 644
-    energyKj: 2694
-    protein_g: 26
-    fat_g: 24.6
+    energyKcal: 610
+    energyKj: 2554
+    protein_g: 25.1
+    fat_g: 24.5
     satFat_g: 7.1
-    carbs_g: 84.9
-    fiber_g: 16.8
-    sugar_g: 12.3
+    carbs_g: 80.5
+    fiber_g: 16.2
+    sugar_g: 11.4
     sodium_mg: 562
-    availableCarb_g: 68.1
+    availableCarb_g: 64.2
   glycemic:
     gi: 47
-    gl: 30
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -125,28 +125,28 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.5
-    nr: 46.8
-    lim: 9.3
+    nrf: 38.1
+    nr: 47.9
+    lim: 9.8
     penalties:
-      satFat: 5.5
+      satFat: 5.8
       freeSugar: 0
-      sodium: 3.8
+      sodium: 4
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 44
-      - name: "frozen green peas"
-        pct: 19
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
+      - name: "frozen green peas"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 136
     selenium: 119
-    niacin: 74
     copper: 74
+    niacin: 73
     vitC: 56
     vitK: 53
     thiamin: 48
@@ -156,14 +156,14 @@ nutrition:
     vitB6: 31
     folate: 29
     iron: 26
-    vitE: 25
     riboflavin: 25
     calcium: 24
+    vitE: 20
     pantothenicAcid: 16
     potassium: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 84.7
+    minimallyProcessedPct: 84.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -198,6 +198,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

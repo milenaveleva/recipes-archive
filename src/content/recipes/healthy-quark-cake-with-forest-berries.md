@@ -57,7 +57,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 4
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 37 g cornflour
@@ -99,23 +99,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 960
-    protein_g: 13.1
+    energyKcal: 226
+    energyKj: 944
+    protein_g: 12.7
     fat_g: 10.3
     satFat_g: 5.8
-    carbs_g: 21.6
+    carbs_g: 21.4
     fiber_g: 2.5
     sugar_g: 12.3
     sodium_mg: 79
-    availableCarb_g: 19.1
+    availableCarb_g: 18.9
   glycemic:
-    gi: 57
+    gi: 56
     gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 55
   nutriScore:
     grade: B
     points: 2
@@ -129,27 +129,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23
-    nr: 38.7
-    lim: 15.7
+    nrf: 23.3
+    nr: 39.3
+    lim: 16
     penalties:
-      satFat: 12.6
+      satFat: 12.8
       freeSugar: 1.6
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 41
+        pct: 42
       - name: "eggs"
-        pct: 16
+        pct: 15
       - name: "plain yogurt"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 21
-    niacin: 16
     selenium: 16
+    niacin: 15
     riboflavin: 14
     vitC: 12
     pantothenicAcid: 12
@@ -169,24 +169,23 @@ nutrition:
     load: 2.983
     estimatedShare: 0.629
     ratios:
-      oligos: 0.455
-      fructose: 1.779
-      polyols: 0
+      oligos: 0.456
+      fructose: 1.782
+      polyols: 0.017
       lactose: 2.983
     perServing:
       fructan_g: 0.091
       gos_g: 0
       excessFructose_g: 0.267
       lactose_g: 2.983
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 3.341
+      total_g: 3.345
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

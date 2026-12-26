@@ -70,10 +70,10 @@ ingredients:
     cooking: fried
   - raw: ¾ tbsp extra virgin olive oil
     quantity: 0.75
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 10.1
-    milliliters: 11.0901
+    grams: 13.7
+    milliliters: 15
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -86,16 +86,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2373
+    energyKcal: 577
+    energyKj: 2414
     protein_g: 25.2
-    fat_g: 21.9
-    satFat_g: 4.8
-    carbs_g: 70.1
-    fiber_g: 7.4
+    fat_g: 23.7
+    satFat_g: 5
+    carbs_g: 69.5
+    fiber_g: 7.5
     sugar_g: 7
     sodium_mg: 515
-    availableCarb_g: 62.7
+    availableCarb_g: 62
   glycemic:
     gi: 60
     gl: 37
@@ -105,7 +105,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -117,21 +117,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 48.6
+    nrf: 39.5
+    nr: 47.9
     lim: 8.3
     penalties:
-      satFat: 4.2
+      satFat: 4.4
       freeSugar: 0.1
       sodium: 3.9
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 50
+        pct: 49
       - name: "eggs"
-        pct: 25
-      - name: "sweet potato"
-        pct: 11
+        pct: 24
+      - name: "extra virgin olive oil"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -141,7 +141,7 @@ nutrition:
     riboflavin: 58
     choline: 58
     vitA: 51
-    pantothenicAcid: 47
+    pantothenicAcid: 49
     phosphorus: 47
     magnesium: 43
     vitB6: 42
@@ -155,8 +155,8 @@ nutrition:
     potassium: 20
     vitC: 13
   processing:
-    minimallyProcessedPct: 99
-    ultraProcessedPct: 1
+    minimallyProcessedPct: 98.9
+    ultraProcessedPct: 1.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -187,7 +187,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

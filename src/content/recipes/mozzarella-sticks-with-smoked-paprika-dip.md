@@ -64,7 +64,7 @@ ingredients:
     milliliters: 500
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.1
+    eatenFraction: 0.061
     cooking: fried
   - raw: 200 g plant-based sour cream
     group: Dip
@@ -120,31 +120,31 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 514
-    energyKj: 2152
-    protein_g: 26.2
-    fat_g: 33
-    satFat_g: 10.1
-    carbs_g: 28.7
-    fiber_g: 4.6
-    sugar_g: 4.6
-    sodium_mg: 758
-    availableCarb_g: 24
+    energyKcal: 431
+    energyKj: 1805
+    protein_g: 25.5
+    fat_g: 24.8
+    satFat_g: 9.1
+    carbs_g: 29
+    fiber_g: 4.7
+    sugar_g: 4.8
+    sodium_mg: 759
+    availableCarb_g: 24.3
   glycemic:
-    gi: 63
+    gi: 62
     gl: 15
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -156,46 +156,48 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.5
-    nr: 48.4
-    lim: 16.9
+    nrf: 36.3
+    nr: 55.5
+    lim: 19.2
     penalties:
-      satFat: 9.8
-      freeSugar: 0.7
-      sodium: 6.4
+      satFat: 10.5
+      freeSugar: 1.1
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 36
+        pct: 42
       - name: "whole-wheat breadcrumbs"
-        pct: 23
+        pct: 26
       - name: "sunflower oil"
-        pct: 20
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 68
-    vitE: 53
-    manganese: 53
+    manganese: 54
     calcium: 44
     niacin: 42
     phosphorus: 42
-    riboflavin: 33
+    vitE: 35
+    riboflavin: 34
     zinc: 33
     vitB12: 32
     vitA: 26
     copper: 25
     iron: 22
-    vitK: 20
+    vitK: 21
     pantothenicAcid: 18
     magnesium: 18
     thiamin: 17
+    vitC: 15
+    vitB6: 15
     choline: 15
-    vitB6: 14
     folate: 14
+    potassium: 11
   processing:
-    minimallyProcessedPct: 29.3
-    ultraProcessedPct: 26.9
+    minimallyProcessedPct: 26.1
+    ultraProcessedPct: 30.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,21 +208,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.883
-    estimatedShare: 0.048
+    load: 1.897
+    estimatedShare: 0.054
     ratios:
-      oligos: 1.883
-      fructose: 0.194
-      polyols: 0.106
+      oligos: 1.897
+      fructose: 0.275
+      polyols: 0.033
       lactose: 0.79
     perServing:
-      fructan_g: 0.279
-      gos_g: 0.207
-      excessFructose_g: 0.029
+      fructan_g: 0.281
+      gos_g: 0.208
+      excessFructose_g: 0.041
       lactose_g: 0.79
-      sorbitol_g: 0.021
+      sorbitol_g: 0.007
       mannitol_g: 0
-      total_g: 1.326
+      total_g: 1.327
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

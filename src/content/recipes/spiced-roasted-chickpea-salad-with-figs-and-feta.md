@@ -116,23 +116,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 675
-    energyKj: 2826
-    protein_g: 21.2
+    energyKcal: 669
+    energyKj: 2800
+    protein_g: 21
     fat_g: 44.4
     satFat_g: 11.4
-    carbs_g: 51.8
+    carbs_g: 50.7
     fiber_g: 8.7
-    sugar_g: 22.5
+    sugar_g: 22.2
     sodium_mg: 966
-    availableCarb_g: 43
+    availableCarb_g: 41.9
   glycemic:
     gi: 46
-    gl: 19
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 5
@@ -147,19 +147,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.9
-    nr: 37.2
-    lim: 17.3
+    nrf: 20
+    nr: 37.5
+    lim: 17.5
     penalties:
-      satFat: 8.4
+      satFat: 8.5
       freeSugar: 2.7
-      sodium: 6.2
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "chickpeas"
-        pct: 24
+        pct: 23
       - name: "feta"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -187,7 +187,7 @@ nutrition:
     potassium: 15
     choline: 13
   processing:
-    minimallyProcessedPct: 80
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

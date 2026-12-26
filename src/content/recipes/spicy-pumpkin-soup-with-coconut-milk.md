@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 onion
@@ -71,11 +71,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 941
+    energyKcal: 239
+    energyKj: 1001
     protein_g: 3.7
     fat_g: 16.3
-    satFat_g: 8.8
+    satFat_g: 8.9
     carbs_g: 20.3
     fiber_g: 1.7
     sugar_g: 8.6
@@ -101,28 +101,28 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.8
-    nr: 88.3
-    lim: 36.5
+    nrf: 48.8
+    nr: 83.3
+    lim: 34.6
     penalties:
-      satFat: 19.5
-      freeSugar: 0.4
-      sodium: 16.7
+      satFat: 18.5
+      freeSugar: 0.3
+      sodium: 15.7
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
         pct: 36
       - name: "olive oil"
-        pct: 27
+        pct: 25
       - name: "pumpkin, trimmed weight"
-        pct: 22
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 90
     copper: 41
     manganese: 27
-    vitE: 22
+    vitE: 23
     vitC: 20
     iron: 19
     riboflavin: 18
@@ -134,8 +134,8 @@ nutrition:
     phosphorus: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 53.8
-    ultraProcessedPct: 38.9
+    minimallyProcessedPct: 54.1
+    ultraProcessedPct: 39.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -150,22 +150,22 @@ nutrition:
     estimatedShare: 0.472
     ratios:
       oligos: 9.074
-      fructose: 0
+      fructose: 2.583
       polyols: 7.709
       lactose: 0
     perServing:
       fructan_g: 1.727
       gos_g: 0.115
-      excessFructose_g: 0
+      excessFructose_g: 0.387
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 1.542
-      total_g: 3.384
+      total_g: 3.772
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

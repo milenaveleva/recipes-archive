@@ -113,7 +113,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -185,15 +185,15 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2323
+    energyKcal: 536
+    energyKj: 2242
     protein_g: 19
-    fat_g: 9.5
-    satFat_g: 1.5
+    fat_g: 9.1
+    satFat_g: 1.4
     carbs_g: 100.8
     fiber_g: 12
     sugar_g: 6.8
-    sodium_mg: 51
+    sodium_mg: 53
     availableCarb_g: 88.1
   glycemic:
     gi: 54
@@ -204,24 +204,24 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 46.9
-    nr: 48.7
+    nrf: 49.7
+    nr: 51.5
     lim: 1.8
     penalties:
-      satFat: 1.4
-      freeSugar: 0
+      satFat: 1.3
+      freeSugar: 0.1
       sodium: 0.4
     coverage: 1
     energySources:
@@ -230,27 +230,27 @@ nutrition:
       - name: "red lentils"
         pct: 24
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 157
-    vitK: 84
-    copper: 78
+    manganese: 159
+    vitK: 86
+    copper: 82
     niacin: 63
-    thiamin: 50
+    thiamin: 51
+    vitC: 44
     vitB6: 44
-    vitC: 41
-    vitA: 40
+    vitA: 41
     magnesium: 36
-    phosphorus: 33
-    zinc: 33
-    iron: 30
+    phosphorus: 34
+    zinc: 34
+    folate: 31
+    iron: 31
+    pantothenicAcid: 29
     selenium: 28
-    folate: 27
-    pantothenicAcid: 22
+    potassium: 20
     riboflavin: 18
-    potassium: 18
     vitE: 17
     choline: 10
   processing:
@@ -263,21 +263,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.509
+    load: 11.516
     estimatedShare: 0.279
     ratios:
-      oligos: 11.509
-      fructose: 0.897
-      polyols: 7.417
+      oligos: 11.516
+      fructose: 0.864
+      polyols: 8.987
       lactose: 0
     perServing:
-      fructan_g: 1.968
+      fructan_g: 1.97
       gos_g: 0.579
-      excessFructose_g: 0.135
+      excessFructose_g: 0.13
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 1.484
-      total_g: 4.165
+      sorbitol_g: 0.04
+      mannitol_g: 1.797
+      total_g: 4.516
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

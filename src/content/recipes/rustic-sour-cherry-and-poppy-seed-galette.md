@@ -112,16 +112,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1649
+    energyKcal: 389
+    energyKj: 1627
     protein_g: 9.1
     fat_g: 21
     satFat_g: 2.8
-    carbs_g: 44.5
+    carbs_g: 44.6
     fiber_g: 7.4
     sugar_g: 13.3
     sodium_mg: 12
-    availableCarb_g: 37.3
+    availableCarb_g: 37.2
   glycemic:
     gi: 66
     gl: 24
@@ -142,17 +142,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.2
-    nr: 37.1
-    lim: 7.9
+    nrf: 29.6
+    nr: 37.5
+    lim: 8
     penalties:
       satFat: 3.5
-      freeSugar: 4.2
+      freeSugar: 4.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 28
       - name: "ground poppy seeds"
@@ -178,24 +178,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.049
-    estimatedShare: 0.006
+    load: 6.582
+    estimatedShare: 0.537
     ratios:
       oligos: 2.747
       fructose: 3.518
-      polyols: 2.531
+      polyols: 3.064
       lactose: 0
     perServing:
       fructan_g: 0.587
       gos_g: 0.182
       excessFructose_g: 0.528
       lactose_g: 0
-      sorbitol_g: 0.506
+      sorbitol_g: 0.613
       mannitol_g: 0
-      total_g: 1.802
+      total_g: 1.909
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

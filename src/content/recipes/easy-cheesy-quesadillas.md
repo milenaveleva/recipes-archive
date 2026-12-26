@@ -46,9 +46,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 512
-    energyKj: 2144
-    protein_g: 22
+    energyKcal: 493
+    energyKj: 2065
+    protein_g: 21.3
     fat_g: 28
     satFat_g: 15.3
     carbs_g: 43.6
@@ -76,25 +76,25 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.3
-    nr: 38.7
-    lim: 23.4
+    nrf: 15.7
+    nr: 39.9
+    lim: 24.3
     penalties:
-      satFat: 14.9
+      satFat: 15.5
       freeSugar: 0.6
-      sodium: 7.9
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 54
+        pct: 53
       - name: "cheddar"
-        pct: 45
+        pct: 47
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 90
     thiamin: 63
-    niacin: 51
+    niacin: 50
     calcium: 49
     phosphorus: 46
     riboflavin: 39

@@ -40,7 +40,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp garlic-infused olive oil
@@ -49,7 +49,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 36 g leek greens, finely chopped
@@ -114,26 +114,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 70
-    energyKj: 295
+    energyKcal: 71
+    energyKj: 297
     protein_g: 1
     fat_g: 5.6
-    satFat_g: 0.8
-    carbs_g: 4.7
-    fiber_g: 0.7
+    satFat_g: 0.9
+    carbs_g: 4.5
+    fiber_g: 0.6
     sugar_g: 0.7
     sodium_mg: 220
-    availableCarb_g: 3.9
+    availableCarb_g: 3.8
   glycemic:
-    gi: 62
+    gi: 61
     gl: 2
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -144,26 +144,26 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.5
-    nr: 25.2
-    lim: 19.7
+    nrf: 3.4
+    nr: 23.6
+    lim: 20.2
     penalties:
-      satFat: 5.7
+      satFat: 6.3
       freeSugar: 0.5
-      sodium: 13.6
+      sodium: 13.5
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 51
       - name: "brown rice flour"
-        pct: 19
+        pct: 18
       - name: "garlic-infused olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 94.8
-    ultraProcessedPct: 4.6
+    minimallyProcessedPct: 94.5
+    ultraProcessedPct: 4.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -173,12 +173,12 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.621
+    load: 0.632
     estimatedShare: 0.018
     ratios:
       oligos: 0.332
       fructose: 0.105
-      polyols: 0.621
+      polyols: 0.632
       lactose: 0
     perServing:
       fructan_g: 0.062
@@ -186,13 +186,13 @@ nutrition:
       excessFructose_g: 0.016
       lactose_g: 0
       sorbitol_g: 0.007
-      mannitol_g: 0.124
-      total_g: 0.215
+      mannitol_g: 0.126
+      total_g: 0.217
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

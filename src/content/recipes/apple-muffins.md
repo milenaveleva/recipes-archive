@@ -186,8 +186,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1034
+    energyKcal: 248
+    energyKj: 1036
     protein_g: 2.8
     fat_g: 9.1
     satFat_g: 1
@@ -230,7 +230,7 @@ nutrition:
       - name: "canola oil"
         pct: 22
       - name: "light brown sugar"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

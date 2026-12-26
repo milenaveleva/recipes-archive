@@ -331,29 +331,29 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 611
-    energyKj: 2558
-    protein_g: 14.6
-    fat_g: 17.7
+    energyKcal: 598
+    energyKj: 2504
+    protein_g: 14.2
+    fat_g: 17.5
     satFat_g: 8.5
-    carbs_g: 104.2
-    fiber_g: 9.8
-    sugar_g: 19.5
-    sodium_mg: 455
-    availableCarb_g: 93.4
+    carbs_g: 101.2
+    fiber_g: 9.4
+    sugar_g: 19.2
+    sodium_mg: 456
+    availableCarb_g: 90.8
   glycemic:
     gi: 58
-    gl: 52
+    gl: 50
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.99
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -362,47 +362,47 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38
-    nr: 50.5
-    lim: 12.5
+    nrf: 39.7
+    nr: 52.5
+    lim: 12.8
     penalties:
-      satFat: 7
-      freeSugar: 2.3
-      sodium: 3.2
-    coverage: 1
+      satFat: 7.1
+      freeSugar: 2.4
+      sodium: 3.3
+    coverage: 0.98
     energySources:
       - name: "brown rice"
-        pct: 48
+        pct: 45
       - name: "reduced-fat coconut milk"
-        pct: 12
+        pct: 13
       - name: "peanut butter"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 175
-    vitC: 88
-    copper: 73
-    niacin: 68
+    manganese: 176
+    vitC: 92
+    copper: 74
+    niacin: 67
     vitB6: 58
     thiamin: 45
-    magnesium: 44
+    magnesium: 45
+    pantothenicAcid: 37
     iron: 35
     phosphorus: 35
-    pantothenicAcid: 34
+    zinc: 31
     selenium: 31
-    zinc: 30
-    vitA: 26
-    vitK: 25
-    potassium: 24
-    folate: 23
+    vitA: 29
+    vitK: 26
+    potassium: 25
+    folate: 24
     riboflavin: 21
-    vitE: 18
+    vitE: 17
     choline: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 85.5
-    ultraProcessedPct: 12.1
+    minimallyProcessedPct: 84.5
+    ultraProcessedPct: 13.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -413,21 +413,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.093
+    load: 29.097
     estimatedShare: 0.046
     ratios:
-      oligos: 29.093
-      fructose: 3.961
+      oligos: 29.097
+      fructose: 3.935
       polyols: 7.043
       lactose: 0
     perServing:
-      fructan_g: 5.676
+      fructan_g: 5.677
       gos_g: 0.219
-      excessFructose_g: 0.594
+      excessFructose_g: 0.59
       lactose_g: 0
       sorbitol_g: 0.019
       mannitol_g: 1.409
-      total_g: 7.916
+      total_g: 7.913
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -108,19 +108,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 545
-    energyKj: 2279
-    protein_g: 19.7
+    energyKcal: 534
+    energyKj: 2235
+    protein_g: 19
     fat_g: 26.4
     satFat_g: 11.6
-    carbs_g: 60.7
-    fiber_g: 6.1
-    sugar_g: 11.7
+    carbs_g: 58.1
+    fiber_g: 6
+    sugar_g: 11.2
     sodium_mg: 920
-    availableCarb_g: 54.6
+    availableCarb_g: 52.1
   glycemic:
     gi: 62
-    gl: 33
+    gl: 31
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -139,13 +139,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.2
+    nrf: 31.8
     nr: 50.1
-    lim: 18
+    lim: 18.3
     penalties:
-      satFat: 10.6
+      satFat: 10.8
       freeSugar: 0
-      sodium: 7.3
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -160,13 +160,13 @@ nutrition:
     vitC: 88
     calcium: 34
     vitB6: 32
-    niacin: 31
+    niacin: 30
     phosphorus: 30
     vitK: 28
     vitA: 26
-    vitE: 26
     copper: 25
     selenium: 23
+    vitE: 22
     zinc: 19
     riboflavin: 17
     manganese: 17
@@ -176,7 +176,7 @@ nutrition:
     thiamin: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 27.8
+    minimallyProcessedPct: 28.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

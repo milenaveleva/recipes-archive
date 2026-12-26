@@ -92,23 +92,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 64
-    energyKj: 269
+    energyKcal: 63
+    energyKj: 265
     protein_g: 3
     fat_g: 2.9
     satFat_g: 0.5
-    carbs_g: 7.4
+    carbs_g: 7.5
     fiber_g: 2.8
     sugar_g: 4
     sodium_mg: 75
-    availableCarb_g: 4.7
+    availableCarb_g: 4.8
   glycemic:
     gi: 39
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: -5
@@ -123,21 +123,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 141.3
-    nr: 151.7
-    lim: 10.4
+    nrf: 143.6
+    nr: 154.3
+    lim: 10.6
     penalties:
-      satFat: 3.7
-      freeSugar: 1.6
-      sodium: 5.1
+      satFat: 3.8
+      freeSugar: 1.7
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "sunflower seeds"
-        pct: 39
+        pct: 40
       - name: "cabbage"
         pct: 20
       - name: "carrots"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -149,37 +149,36 @@ nutrition:
     folate: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 95.6
+    minimallyProcessedPct: 95.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
-    band: low
-    lowFodmap: true
-    load: 0.481
-    estimatedShare: 0.339
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.426
+    estimatedShare: 0.916
     ratios:
-      oligos: 0.481
+      oligos: 0.484
       fructose: 0.008
-      polyols: 0.275
-      lactose: 0.261
+      polyols: 1.426
+      lactose: 0.4
     perServing:
-      fructan_g: 0.097
+      fructan_g: 0.098
       gos_g: 0.011
       excessFructose_g: 0.001
-      lactose_g: 0.261
-      sorbitol_g: 0.029
-      mannitol_g: 0.055
-      total_g: 0.454
+      lactose_g: 0.4
+      sorbitol_g: 0.058
+      mannitol_g: 0.285
+      total_g: 0.854
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

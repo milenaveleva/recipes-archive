@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 136
-    energyKj: 568
+    energyKcal: 133
+    energyKj: 558
     protein_g: 2.3
     fat_g: 9.4
     satFat_g: 1.4
@@ -103,26 +103,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 8
     band: high
-    nrf: 90.6
-    nr: 95.8
-    lim: 5.2
+    nrf: 92.1
+    nr: 97.4
+    lim: 5.3
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 59
+        pct: 60
       - name: "eggplant"
-        pct: 28
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -144,24 +144,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.44
-    estimatedShare: 0.03
+    load: 1.606
+    estimatedShare: 0.05
     ratios:
-      oligos: 0.328
+      oligos: 0.326
       fructose: 1.545
-      polyols: 0.896
+      polyols: 0.061
       lactose: 0
     perServing:
-      fructan_g: 0.066
+      fructan_g: 0.065
       gos_g: 0
       excessFructose_g: 0.232
       lactose_g: 0
-      sorbitol_g: 0.179
+      sorbitol_g: 0.012
       mannitol_g: 0
-      total_g: 0.477
+      total_g: 0.309
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

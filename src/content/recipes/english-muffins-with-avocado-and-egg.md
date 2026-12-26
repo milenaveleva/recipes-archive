@@ -116,7 +116,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 30
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 30 g lettuce
@@ -160,16 +160,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 885
+    energyKcal: 206
+    energyKj: 861
     protein_g: 6.8
     fat_g: 7.5
     satFat_g: 1.3
-    carbs_g: 30
-    fiber_g: 5
+    carbs_g: 30.5
+    fiber_g: 5.3
     sugar_g: 2
     sodium_mg: 19
-    availableCarb_g: 25.1
+    availableCarb_g: 25.2
   glycemic:
     gi: 70
     gl: 17
@@ -179,7 +179,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 0.99
@@ -190,21 +190,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.2
-    nr: 37.3
-    lim: 4.1
+    nrf: 34.4
+    nr: 38.6
+    lim: 4.2
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 58
+        pct: 56
       - name: "avocado"
-        pct: 15
+        pct: 16
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -221,7 +221,7 @@ nutrition:
     riboflavin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 95
+    minimallyProcessedPct: 94.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -235,23 +235,22 @@ nutrition:
     ratios:
       oligos: 1.649
       fructose: 0.323
-      polyols: 0.014
+      polyols: 0.012
       lactose: 0
     perServing:
       fructan_g: 0.367
       gos_g: 0.126
       excessFructose_g: 0.049
       lactose_g: 0
-      sorbitol_g: 0.003
+      sorbitol_g: 0.002
       mannitol_g: 0.002
-      total_g: 0.547
+      total_g: 0.546
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

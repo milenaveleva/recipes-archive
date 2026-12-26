@@ -95,19 +95,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 540
-    energyKj: 2258
-    protein_g: 22
+    energyKcal: 542
+    energyKj: 2266
+    protein_g: 21.8
     fat_g: 20.6
     satFat_g: 2.3
-    carbs_g: 76
+    carbs_g: 73.5
     fiber_g: 12.3
-    sugar_g: 7.4
+    sugar_g: 7.3
     sodium_mg: 388
-    availableCarb_g: 63.7
+    availableCarb_g: 61.1
   glycemic:
     gi: 45
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -126,8 +126,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.3
-    nr: 43.6
+    nrf: 36.3
+    nr: 41.7
     lim: 5.3
     penalties:
       satFat: 2.1
@@ -136,9 +136,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat linguine"
-        pct: 52
+        pct: 51
       - name: "sunflower oil"
-        pct: 22
+        pct: 23
       - name: "nutritional yeast flakes"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,17 +152,17 @@ nutrition:
     vitK: 72
     riboflavin: 69
     pantothenicAcid: 65
-    vitE: 49
     zinc: 48
     phosphorus: 47
     folate: 45
+    vitE: 40
     magnesium: 32
     vitB6: 31
     potassium: 23
     iron: 22
   processing:
-    minimallyProcessedPct: 91.9
-    ultraProcessedPct: 8.1
+    minimallyProcessedPct: 91.8
+    ultraProcessedPct: 8.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -178,24 +178,24 @@ nutrition:
     ratios:
       oligos: 11.439
       fructose: 0.72
-      polyols: 10.496
+      polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 2.181
       gos_g: 0.21
       excessFructose_g: 0.108
       lactose_g: 0
-      sorbitol_g: 0.123
-      mannitol_g: 2.099
-      total_g: 4.721
+      sorbitol_g: 0.115
+      mannitol_g: 2.242
+      total_g: 4.855
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

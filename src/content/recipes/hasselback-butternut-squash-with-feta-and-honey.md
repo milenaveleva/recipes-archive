@@ -95,8 +95,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1586
+    energyKcal: 390
+    energyKj: 1633
     protein_g: 8.4
     fat_g: 21
     satFat_g: 5.6
@@ -126,21 +126,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.8
-    nr: 107.1
-    lim: 17.4
+    nrf: 87.2
+    nr: 104.1
+    lim: 16.9
     penalties:
-      satFat: 7.4
-      freeSugar: 4.6
-      sodium: 5.4
+      satFat: 7.2
+      freeSugar: 4.5
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "butternut squash"
-        pct: 36
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 23
       - name: "feta"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -164,7 +164,7 @@ nutrition:
     zinc: 13
     selenium: 10
   processing:
-    minimallyProcessedPct: 82.2
+    minimallyProcessedPct: 82.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

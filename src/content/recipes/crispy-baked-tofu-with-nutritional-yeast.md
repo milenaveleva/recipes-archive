@@ -59,20 +59,20 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 688
+    energyKcal: 173
+    energyKj: 723
     protein_g: 15.2
     fat_g: 10.8
     satFat_g: 1.5
-    carbs_g: 4.8
+    carbs_g: 4.7
     fiber_g: 2.3
     sugar_g: 1.1
     sodium_mg: 14
-    availableCarb_g: 2.5
+    availableCarb_g: 2.4
   glycemic:
-    gi: 70
+    gi: 69
     gl: 2
-    giBand: high
+    giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
@@ -90,21 +90,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70.5
-    nr: 75.4
-    lim: 4.8
+    nrf: 67.1
+    nr: 71.7
+    lim: 4.6
     penalties:
-      satFat: 4.5
+      satFat: 4.3
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 74
+        pct: 76
       - name: "avocado oil"
         pct: 18
-      - name: "cornstarch"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -120,7 +118,7 @@ nutrition:
     magnesium: 12
     vitE: 10
   processing:
-    minimallyProcessedPct: 25.5
+    minimallyProcessedPct: 24.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -134,24 +132,24 @@ nutrition:
     ratios:
       oligos: 0.607
       fructose: 0
-      polyols: 0.003
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.037
       gos_g: 0.145
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.183
+      total_g: 0.182
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -229,9 +229,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 670
-    energyKj: 2802
-    protein_g: 18.7
+    energyKcal: 676
+    energyKj: 2827
+    protein_g: 18.6
     fat_g: 33.3
     satFat_g: 10.3
     carbs_g: 78.9
@@ -253,33 +253,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 6
     band: moderate
-    nrf: 32
-    nr: 44.2
-    lim: 12.2
+    nrf: 31.2
+    nr: 43.3
+    lim: 12.1
     penalties:
-      satFat: 7.7
+      satFat: 7.6
       freeSugar: 0.2
       sodium: 4.3
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 44
+        pct: 42
       - name: "canola oil"
         pct: 14
       - name: "reduced-fat coconut milk"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 155
-    vitC: 74
+    vitC: 77
     copper: 69
     niacin: 60
     vitK: 57
@@ -287,18 +287,18 @@ nutrition:
     vitB6: 43
     selenium: 43
     magnesium: 41
-    vitE: 40
     phosphorus: 35
+    vitE: 33
     calcium: 31
     zinc: 29
+    pantothenicAcid: 26
     iron: 26
-    pantothenicAcid: 22
     riboflavin: 20
-    folate: 18
+    folate: 19
     potassium: 16
   processing:
-    minimallyProcessedPct: 75.8
-    ultraProcessedPct: 12.5
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 13.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -313,22 +313,21 @@ nutrition:
     estimatedShare: 0.132
     ratios:
       oligos: 9.644
-      fructose: 0.945
+      fructose: 0.878
       polyols: 0.187
       lactose: 0
     perServing:
       fructan_g: 1.788
       gos_g: 0.233
-      excessFructose_g: 0.142
+      excessFructose_g: 0.132
       lactose_g: 0
       sorbitol_g: 0.037
       mannitol_g: 0
-      total_g: 2.2
+      total_g: 2.19
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

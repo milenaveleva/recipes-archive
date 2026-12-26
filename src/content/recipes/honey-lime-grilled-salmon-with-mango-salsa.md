@@ -99,13 +99,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 674
-    energyKj: 2818
-    protein_g: 33.7
-    fat_g: 45.4
-    satFat_g: 8.7
-    carbs_g: 35.8
-    fiber_g: 6.2
+    energyKcal: 635
+    energyKj: 2655
+    protein_g: 32.1
+    fat_g: 41.4
+    satFat_g: 7.8
+    carbs_g: 37.2
+    fiber_g: 7.5
     sugar_g: 25.5
     sodium_mg: 98
     availableCarb_g: 29.7
@@ -118,38 +118,38 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 34.7
-    nr: 44.5
-    lim: 9.8
+    nrf: 37.8
+    nr: 47.5
+    lim: 9.7
     penalties:
-      satFat: 6.5
-      freeSugar: 2.7
-      sodium: 0.6
+      satFat: 6.1
+      freeSugar: 2.9
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 46
+        pct: 41
       - name: "ripe avocado"
-        pct: 18
+        pct: 19
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 151
-    niacin: 130
+    niacin: 128
     vitB6: 74
     vitC: 70
     selenium: 68

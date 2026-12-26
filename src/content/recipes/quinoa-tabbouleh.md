@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g Kalamata olives, pitted and chopped
@@ -123,19 +123,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2042
-    protein_g: 13.3
-    fat_g: 22.5
+    energyKcal: 477
+    energyKj: 1996
+    protein_g: 12.9
+    fat_g: 22
     satFat_g: 2.9
-    carbs_g: 63.7
-    fiber_g: 10.2
-    sugar_g: 6.5
-    sodium_mg: 691
-    availableCarb_g: 53.5
+    carbs_g: 61.7
+    fiber_g: 9.8
+    sugar_g: 7
+    sodium_mg: 690
+    availableCarb_g: 51.9
   glycemic:
-    gi: 51
-    gl: 27
+    gi: 50
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -154,31 +154,31 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 51.7
-    lim: 9.3
+    nrf: 45.1
+    nr: 54.5
+    lim: 9.4
     penalties:
       satFat: 3
       freeSugar: 0.1
-      sodium: 6.2
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 58
+        pct: 56
       - name: "extra-virgin olive oil"
         pct: 20
       - name: "Kalamata olives"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 191
     manganese: 84
     copper: 67
-    vitC: 44
+    vitC: 48
     magnesium: 44
     folate: 38
-    vitE: 35
+    vitE: 37
     phosphorus: 33
     vitB6: 29
     iron: 29
@@ -186,12 +186,13 @@ nutrition:
     thiamin: 26
     niacin: 25
     riboflavin: 23
-    potassium: 20
+    potassium: 21
     pantothenicAcid: 18
+    vitA: 13
     selenium: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 85.7
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -200,21 +201,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.271
+    load: 3.275
     estimatedShare: 0.168
     ratios:
-      oligos: 3.271
+      oligos: 3.275
       fructose: 1.918
-      polyols: 0.775
+      polyols: 0.404
       lactose: 0
     perServing:
-      fructan_g: 0.526
+      fructan_g: 0.527
       gos_g: 0.24
       excessFructose_g: 0.288
       lactose_g: 0
       sorbitol_g: 0.029
-      mannitol_g: 0.155
-      total_g: 1.237
+      mannitol_g: 0.081
+      total_g: 1.163
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -222,11 +223,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

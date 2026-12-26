@@ -153,7 +153,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 50 g fresh raspberries
@@ -185,23 +185,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1085
+    energyKcal: 255
+    energyKj: 1067
     protein_g: 8.4
     fat_g: 14.9
     satFat_g: 3.9
-    carbs_g: 23.9
-    fiber_g: 3.5
-    sugar_g: 12.4
+    carbs_g: 23.1
+    fiber_g: 3.2
+    sugar_g: 11.9
     sodium_mg: 25
-    availableCarb_g: 20.5
+    availableCarb_g: 19.9
   glycemic:
-    gi: 59
+    gi: 60
     gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 82
   nutriScore:
     grade: C
     points: 4
@@ -215,21 +215,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20
-    nr: 33.8
-    lim: 13.8
+    nrf: 20.6
+    nr: 34.5
+    lim: 13.9
     penalties:
-      satFat: 7.5
-      freeSugar: 5.9
+      satFat: 7.6
+      freeSugar: 5.8
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "quark"
         pct: 21
       - name: "whole-wheat flour"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -238,9 +238,10 @@ nutrition:
     copper: 16
     niacin: 15
     vitK: 11
+    vitC: 10
   processing:
-    minimallyProcessedPct: 85.2
-    ultraProcessedPct: 14.8
+    minimallyProcessedPct: 85
+    ultraProcessedPct: 15
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -251,21 +252,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.912
-    estimatedShare: 0.736
+    load: 10.746
+    estimatedShare: 0.745
     ratios:
       oligos: 1.118
-      fructose: 3.533
+      fructose: 3.366
       polyols: 7.38
       lactose: 1.095
     perServing:
       fructan_g: 0.146
       gos_g: 0.189
-      excessFructose_g: 0.53
+      excessFructose_g: 0.505
       lactose_g: 1.095
       sorbitol_g: 1.476
       mannitol_g: 0.004
-      total_g: 3.44
+      total_g: 3.415
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

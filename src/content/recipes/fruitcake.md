@@ -139,23 +139,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 104
-    energyKj: 437
+    energyKcal: 105
+    energyKj: 441
     protein_g: 0.8
     fat_g: 3.6
     satFat_g: 0.5
-    carbs_g: 18.1
-    fiber_g: 0.9
-    sugar_g: 14.1
+    carbs_g: 18
+    fiber_g: 1.4
+    sugar_g: 13.6
     sodium_mg: 8
-    availableCarb_g: 17.1
+    availableCarb_g: 16.7
   glycemic:
     gi: 63
     gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 92
   nutriScore:
     grade: D
     points: 18
@@ -169,19 +169,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.3
-    nr: 16.3
-    lim: 21.6
+    nrf: -3.9
+    nr: 17.6
+    lim: 21.5
     penalties:
       satFat: 2.2
-      freeSugar: 19.1
+      freeSugar: 18.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "candied mixed citrus peel"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 15
       - name: "pecans"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,7 +189,7 @@ nutrition:
   micronutrients:
     manganese: 12
   processing:
-    minimallyProcessedPct: 77.4
+    minimallyProcessedPct: 77.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

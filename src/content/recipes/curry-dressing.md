@@ -29,9 +29,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp curry powder
@@ -67,7 +67,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic, pressed
@@ -90,14 +90,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 106
-    energyKj: 442
+    energyKcal: 108
+    energyKj: 453
     protein_g: 0.4
     fat_g: 10.3
-    satFat_g: 1.4
-    carbs_g: 4
+    satFat_g: 1.6
+    carbs_g: 3.9
     fiber_g: 0.8
-    sugar_g: 2
+    sugar_g: 1.9
     sodium_mg: 1
     availableCarb_g: 3.1
   glycemic:
@@ -109,7 +109,7 @@ nutrition:
     measuredGiPct: 72
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -119,25 +119,25 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
-    score: 5
-    band: moderate
-    nrf: 16.9
-    nr: 27.2
-    lim: 10.3
+    score: 4
+    band: low
+    nrf: 16.1
+    nr: 27
+    lim: 10.9
     penalties:
-      satFat: 6.8
-      freeSugar: 3.5
+      satFat: 7.4
+      freeSugar: 3.4
       sodium: 0
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 85
+        pct: 84
       - name: "honey"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 12
+    vitE: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -148,21 +148,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.374
+    load: 1.372
     estimatedShare: 0
     ratios:
-      oligos: 1.374
-      fructose: 0.757
+      oligos: 1.372
+      fructose: 0.751
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.27
+      fructan_g: 0.269
       gos_g: 0.005
-      excessFructose_g: 0.114
+      excessFructose_g: 0.113
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.388
+      total_g: 0.387
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -172,7 +172,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

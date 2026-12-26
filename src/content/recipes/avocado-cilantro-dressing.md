@@ -79,16 +79,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2105
+    energyKcal: 524
+    energyKj: 2194
     protein_g: 7.7
     fat_g: 31.4
     satFat_g: 5.9
-    carbs_g: 58.3
-    fiber_g: 15
-    sugar_g: 40
+    carbs_g: 61.9
+    fiber_g: 18.5
+    sugar_g: 40.1
     sodium_mg: 28
-    availableCarb_g: 43.2
+    availableCarb_g: 43.3
   glycemic:
     gi: 44
     gl: 18
@@ -98,7 +98,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -110,21 +110,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.6
-    nr: 56
-    lim: 6.4
+    nrf: 50
+    nr: 56.1
+    lim: 6.1
     penalties:
-      satFat: 5.9
+      satFat: 5.7
       freeSugar: 0.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 64
+        pct: 62
       - name: "Medjool dates"
-        pct: 26
+        pct: 27
       - name: "zucchini"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -158,18 +158,18 @@ nutrition:
     load: 6.25
     estimatedShare: 0.183
     ratios:
-      oligos: 2.141
+      oligos: 2.131
       fructose: 5.349
       polyols: 0.901
       lactose: 0
     perServing:
-      fructan_g: 0.404
+      fructan_g: 0.402
       gos_g: 0.025
       excessFructose_g: 0.802
       lactose_g: 0
       sorbitol_g: 0.18
       mannitol_g: 0
-      total_g: 1.411
+      total_g: 1.409
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

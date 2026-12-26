@@ -108,8 +108,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1918
-    energyKj: 8023
+    energyKcal: 1895
+    energyKj: 7929
     protein_g: 46.3
     fat_g: 116.4
     satFat_g: 19.1
@@ -138,9 +138,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.6
-    nr: 29.2
-    lim: 9.6
+    nrf: 19.8
+    nr: 29.5
+    lim: 9.7
     penalties:
       satFat: 5
       freeSugar: 4.3
@@ -148,7 +148,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 27
       - name: "plant-based cooking cream"
@@ -163,7 +163,7 @@ nutrition:
     niacin: 106
     choline: 86
     phosphorus: 84
-    thiamin: 81
+    thiamin: 80
     zinc: 80
     magnesium: 68
     pantothenicAcid: 63
@@ -178,9 +178,9 @@ nutrition:
     vitD: 16
     calcium: 15
   processing:
-    minimallyProcessedPct: 78.2
-    ultraProcessedPct: 19.8
-    band: moderately-processed
+    minimallyProcessedPct: 77.7
+    ultraProcessedPct: 20.2
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
@@ -189,21 +189,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.306
+    load: 17.3
     estimatedShare: 0
     ratios:
       oligos: 12.728
       fructose: 17.3
-      polyols: 0.006
+      polyols: 0
       lactose: 0.039
     perServing:
       fructan_g: 1.872
       gos_g: 1.946
       excessFructose_g: 2.595
       lactose_g: 0.039
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.453
+      total_g: 6.452
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

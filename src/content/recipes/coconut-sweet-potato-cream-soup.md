@@ -113,15 +113,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1105
+    energyKcal: 270
+    energyKj: 1132
     protein_g: 3.9
     fat_g: 12.4
     satFat_g: 8.2
     carbs_g: 38
     fiber_g: 4.5
     sugar_g: 9.7
-    sodium_mg: 402
+    sodium_mg: 405
     availableCarb_g: 33.4
   glycemic:
     gi: 42
@@ -144,40 +144,40 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37
-    nr: 59.3
-    lim: 22.3
+    nrf: 39.7
+    nr: 61.5
+    lim: 21.8
     penalties:
-      satFat: 15.5
+      satFat: 15.1
       freeSugar: 0.2
-      sodium: 6.6
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 49
+        pct: 48
       - name: "reduced-fat coconut milk"
-        pct: 30
+        pct: 31
       - name: "vegetable oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 56
-    manganese: 40
-    copper: 38
-    vitC: 27
+    vitA: 62
+    manganese: 42
+    copper: 40
+    vitC: 29
+    pantothenicAcid: 25
     vitB6: 23
-    pantothenicAcid: 20
+    potassium: 14
+    thiamin: 13
     iron: 13
-    potassium: 13
-    thiamin: 12
     niacin: 12
     magnesium: 12
     riboflavin: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 68
-    ultraProcessedPct: 32
+    minimallyProcessedPct: 66.5
+    ultraProcessedPct: 33.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

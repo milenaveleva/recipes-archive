@@ -95,39 +95,39 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1962
-    protein_g: 17.9
+    energyKcal: 464
+    energyKj: 1943
+    protein_g: 17.7
     fat_g: 15.4
     satFat_g: 3.3
-    carbs_g: 71.7
+    carbs_g: 69.1
     fiber_g: 10.9
-    sugar_g: 9.3
+    sugar_g: 9.2
     sodium_mg: 154
-    availableCarb_g: 60.7
+    availableCarb_g: 58.2
   glycemic:
-    gi: 48
-    gl: 28
+    gi: 47
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 37.5
-    nr: 42.5
+    nrf: 36.9
+    nr: 41.9
     lim: 5
     penalties:
       satFat: 3.6
@@ -136,11 +136,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 60
+        pct: 59
       - name: "extra virgin olive oil"
         pct: 19
       - name: "sun-dried tomatoes"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,22 +148,22 @@ nutrition:
     selenium: 120
     vitK: 78
     copper: 70
-    niacin: 58
+    niacin: 57
     magnesium: 31
     phosphorus: 31
     zinc: 29
     thiamin: 25
     pantothenicAcid: 22
     iron: 22
-    vitE: 20
     riboflavin: 20
     vitB6: 18
     potassium: 18
+    vitE: 16
     folate: 16
-    vitC: 15
+    vitC: 14
     calcium: 14
   processing:
-    minimallyProcessedPct: 91.6
+    minimallyProcessedPct: 91.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -191,7 +191,6 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

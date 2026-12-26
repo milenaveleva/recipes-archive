@@ -80,7 +80,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 77
-    energyKj: 322
+    energyKj: 320
     protein_g: 1.5
     fat_g: 3.6
     satFat_g: 0.4
@@ -109,21 +109,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 101.8
-    nr: 118
-    lim: 16.1
+    nrf: 102.5
+    nr: 118.8
+    lim: 16.2
     penalties:
       satFat: 2.5
       freeSugar: 10.7
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 39
+        pct: 40
       - name: "white cabbage"
         pct: 32
       - name: "honey"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -132,8 +132,8 @@ nutrition:
     folate: 13
     vitE: 11
   processing:
-    minimallyProcessedPct: 95.3
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 4.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -164,8 +164,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

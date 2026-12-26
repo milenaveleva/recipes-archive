@@ -206,23 +206,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1492
-    protein_g: 11.2
+    energyKcal: 358
+    energyKj: 1497
+    protein_g: 11.1
     fat_g: 0.9
     satFat_g: 0.2
     carbs_g: 82.1
     fiber_g: 11.2
-    sugar_g: 22.2
+    sugar_g: 22.4
     sodium_mg: 66
-    availableCarb_g: 70.7
+    availableCarb_g: 70.5
   glycemic:
     gi: 70
     gl: 48
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: 0
@@ -237,8 +237,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.3
-    nr: 90.4
+    nrf: 83.1
+    nr: 90.1
     lim: 7.1
     penalties:
       satFat: 0.3
@@ -247,11 +247,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "gold potatoes"
-        pct: 65
+        pct: 63
       - name: "tomato paste"
-        pct: 15
+        pct: 16
       - name: "raw honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -289,7 +289,7 @@ nutrition:
     ratios:
       oligos: 11.657
       fructose: 4.879
-      polyols: 1.051
+      polyols: 0.83
       lactose: 0
     perServing:
       fructan_g: 2.221
@@ -297,15 +297,15 @@ nutrition:
       excessFructose_g: 0.732
       lactose_g: 0
       sorbitol_g: 0.017
-      mannitol_g: 0.21
-      total_g: 3.291
+      mannitol_g: 0.166
+      total_g: 3.246
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

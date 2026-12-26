@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 1/2 tbsp olive oil, to finish
@@ -42,7 +42,7 @@ ingredients:
     note: to finish
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
@@ -154,16 +154,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 963
-    protein_g: 6.9
+    energyKcal: 232
+    energyKj: 971
+    protein_g: 6.8
     fat_g: 11.2
-    satFat_g: 1.7
-    carbs_g: 29
+    satFat_g: 1.8
+    carbs_g: 28.4
     fiber_g: 4.7
     sugar_g: 2.2
     sodium_mg: 131
-    availableCarb_g: 24.1
+    availableCarb_g: 23.6
   glycemic:
     gi: 46
     gl: 11
@@ -172,8 +172,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -183,21 +183,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.3
-    nr: 36.5
-    lim: 6.2
+    nrf: 29.1
+    nr: 35.5
+    lim: 6.4
     penalties:
-      satFat: 3.6
+      satFat: 3.9
       freeSugar: 0.1
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 32
+        pct: 33
       - name: "whole-wheat farfalle"
-        pct: 29
+        pct: 28
       - name: "coarse toasted buckwheat groats"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -214,12 +214,12 @@ nutrition:
     phosphorus: 14
     thiamin: 13
     zinc: 13
-    vitE: 11
     iron: 11
+    vitE: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 99.2
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 99.1
+    ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -234,7 +234,7 @@ nutrition:
     ratios:
       oligos: 1.395
       fructose: 0.32
-      polyols: 0.523
+      polyols: 0.637
       lactose: 0
     perServing:
       fructan_g: 0.284
@@ -242,8 +242,8 @@ nutrition:
       excessFructose_g: 0.048
       lactose_g: 0
       sorbitol_g: 0.029
-      mannitol_g: 0.105
-      total_g: 0.482
+      mannitol_g: 0.127
+      total_g: 0.505
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -254,6 +254,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

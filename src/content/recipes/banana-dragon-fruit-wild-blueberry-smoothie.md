@@ -54,8 +54,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 422
-    energyKj: 1764
+    energyKcal: 407
+    energyKj: 1702
     protein_g: 4
     fat_g: 1.5
     satFat_g: 0.4
@@ -84,21 +84,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
-    nr: 49.1
-    lim: 7.2
+    nrf: 43.4
+    nr: 50.9
+    lim: 7.5
     penalties:
       satFat: 0.4
-      freeSugar: 6.7
+      freeSugar: 6.9
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 50
+        pct: 54
       - name: "wild blueberries"
-        pct: 38
+        pct: 33
       - name: "red dragon fruit"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -125,27 +125,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.853
-    estimatedShare: 0.28
+    load: 10.021
+    estimatedShare: 0.274
     ratios:
       oligos: 4.113
       fructose: 9.853
-      polyols: 0
+      polyols: 0.169
       lactose: 0
     perServing:
       fructan_g: 0.823
       gos_g: 0
       excessFructose_g: 1.478
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.034
       mannitol_g: 0
-      total_g: 2.301
+      total_g: 2.334
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

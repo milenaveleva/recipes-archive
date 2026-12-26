@@ -140,9 +140,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1812
-    protein_g: 14.4
+    energyKcal: 427
+    energyKj: 1787
+    protein_g: 14.2
     fat_g: 21.3
     satFat_g: 4.2
     carbs_g: 47.1
@@ -171,19 +171,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.1
-    nr: 32.5
-    lim: 15.4
+    nrf: 17.3
+    nr: 32.9
+    lim: 15.6
     penalties:
       satFat: 4.9
       freeSugar: 0.3
-      sodium: 10.3
+      sodium: 10.4
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
         pct: 34
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "plant-based whipping cream"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -205,8 +205,8 @@ nutrition:
     vitK: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 38.6
-    ultraProcessedPct: 15.6
+    minimallyProcessedPct: 39.2
+    ultraProcessedPct: 16.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -238,7 +238,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

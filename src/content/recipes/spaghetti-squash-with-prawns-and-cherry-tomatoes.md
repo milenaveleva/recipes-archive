@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 14 g garlic
@@ -55,7 +55,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1½ tsp extra virgin olive oil
@@ -106,18 +106,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 958
-    protein_g: 12.5
-    fat_g: 11.7
-    satFat_g: 1.9
-    carbs_g: 21.6
-    fiber_g: 4.3
-    sugar_g: 9.9
-    sodium_mg: 147
-    availableCarb_g: 17.3
+    energyKcal: 236
+    energyKj: 989
+    protein_g: 12.1
+    fat_g: 11.8
+    satFat_g: 2
+    carbs_g: 22.6
+    fiber_g: 4.1
+    sugar_g: 10.5
+    sodium_mg: 146
+    availableCarb_g: 18.5
   glycemic:
-    gi: 53
+    gi: 51
     gl: 8
     giBand: low
     glBand: low
@@ -130,20 +130,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.7
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 7
     band: moderate
-    nrf: 54
-    nr: 63.2
-    lim: 9.2
+    nrf: 55.5
+    nr: 64.6
+    lim: 9.1
     penalties:
-      satFat: 4.1
+      satFat: 4.3
       freeSugar: 2.2
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "spaghetti squash"
@@ -151,20 +151,20 @@ nutrition:
       - name: "olive oil"
         pct: 26
       - name: "prawns"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 27
+    vitC: 30
+    vitE: 26
     niacin: 26
-    vitE: 22
     manganese: 21
     vitB6: 18
     pantothenicAcid: 16
     copper: 16
     vitK: 15
     magnesium: 15
-    iron: 14
+    iron: 13
     potassium: 13
     calcium: 11
   processing:
@@ -180,12 +180,12 @@ nutrition:
     load: 7.958
     estimatedShare: 1
     ratios:
-      oligos: 7.626
+      oligos: 7.629
       fructose: 1.207
       polyols: 7.958
       lactose: 0
     perServing:
-      fructan_g: 1.473
+      fructan_g: 1.474
       gos_g: 0.052
       excessFructose_g: 0.181
       lactose_g: 0
@@ -196,14 +196,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -48,7 +48,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: boiled
   - raw: ⅓ cup raw honey
@@ -81,23 +81,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 587
-    protein_g: 1.3
+    energyKcal: 131
+    energyKj: 550
+    protein_g: 1.2
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 36.3
-    fiber_g: 2.6
-    sugar_g: 30.1
+    carbs_g: 32.5
+    fiber_g: 2.2
+    sugar_g: 27.2
     sodium_mg: 1
-    availableCarb_g: 31.8
+    availableCarb_g: 28.8
   glycemic:
     gi: 62
-    gl: 19
+    gl: 18
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 100
   nutriScore:
     grade: B
     points: 2
@@ -105,25 +105,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 1.6
-    nr: 23.9
-    lim: 22.4
+    score: 2
+    band: poor
+    nrf: 0.3
+    nr: 24.1
+    lim: 23.8
     penalties:
       satFat: 0.2
-      freeSugar: 22.2
+      freeSugar: 23.6
       sodium: 0
     coverage: 1
     energySources:
-      - name: "pitted sweet cherries"
-        pct: 51
       - name: "raw honey"
-        pct: 41
+        pct: 47
+      - name: "pitted sweet cherries"
+        pct: 44
       - name: "arrowroot flour"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -138,28 +138,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.354
-    estimatedShare: 0
+    load: 15.273
+    estimatedShare: 0.64
     ratios:
-      oligos: 1.65
-      fructose: 6.542
-      polyols: 11.813
+      oligos: 1.649
+      fructose: 6.54
+      polyols: 8.733
       lactose: 0
     perServing:
       fructan_g: 0.332
       gos_g: 0.002
       excessFructose_g: 0.981
       lactose_g: 0
-      sorbitol_g: 2.363
+      sorbitol_g: 1.747
       mannitol_g: 0
-      total_g: 3.677
+      total_g: 3.061
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

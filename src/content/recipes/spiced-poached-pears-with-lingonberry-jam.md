@@ -89,19 +89,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 99
-    energyKj: 416
+    energyKcal: 87
+    energyKj: 366
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 26.2
-    fiber_g: 2.9
-    sugar_g: 19.3
+    carbs_g: 23.4
+    fiber_g: 2.4
+    sugar_g: 17.5
     sodium_mg: 4
-    availableCarb_g: 21.5
+    availableCarb_g: 18.9
   glycemic:
-    gi: 47
-    gl: 10
+    gi: 49
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -117,28 +117,28 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 2.7
-    nr: 24.2
-    lim: 21.4
+    score: 2
+    band: poor
+    nrf: 0.8
+    nr: 25.2
+    lim: 24.4
     penalties:
       satFat: 0.1
-      freeSugar: 21.2
+      freeSugar: 24
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "pears"
-        pct: 52
-      - name: "lingonberry jam"
-        pct: 24
+        pct: 43
       - name: "honey"
-        pct: 23
+        pct: 28
+      - name: "lingonberry jam"
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 75.5
-    ultraProcessedPct: 24.5
+    minimallyProcessedPct: 72.4
+    ultraProcessedPct: 27.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -148,29 +148,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.899
+    load: 35.618
     estimatedShare: 0
     ratios:
       oligos: 0.008
       fructose: 25.549
-      polyols: 10.35
+      polyols: 10.069
       lactose: 0
     perServing:
       fructan_g: 0.002
       gos_g: 0
       excessFructose_g: 3.832
       lactose_g: 0
-      sorbitol_g: 2.07
+      sorbitol_g: 2.014
       mannitol_g: 0
-      total_g: 5.904
+      total_g: 5.848
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

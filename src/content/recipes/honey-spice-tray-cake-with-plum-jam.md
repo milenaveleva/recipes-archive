@@ -106,8 +106,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1187
+    energyKcal: 281
+    energyKj: 1177
     protein_g: 4.7
     fat_g: 10.6
     satFat_g: 1.7
@@ -137,16 +137,16 @@ nutrition:
     score: 3
     band: low
     nrf: 5.5
-    nr: 23.3
-    lim: 17.8
+    nr: 23.4
+    lim: 17.9
     penalties:
-      satFat: 2.9
-      freeSugar: 13.6
+      satFat: 3
+      freeSugar: 13.8
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 29
       - name: "plum jam"
@@ -163,7 +163,7 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 79.1
-    ultraProcessedPct: 18.4
+    ultraProcessedPct: 18.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

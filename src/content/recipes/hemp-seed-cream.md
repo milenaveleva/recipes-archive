@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 61
-    energyKj: 257
+    energyKcal: 66
+    energyKj: 274
     protein_g: 3.4
     fat_g: 5
     satFat_g: 0.5
@@ -92,21 +92,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 50.8
-    nr: 58.8
-    lim: 7.9
+    nrf: 47.7
+    nr: 55.1
+    lim: 7.4
     penalties:
-      satFat: 3.8
+      satFat: 3.6
       freeSugar: 0.2
-      sodium: 3.9
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "hemp hearts"
         pct: 90
       - name: "white miso"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -117,7 +117,7 @@ nutrition:
     thiamin: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 92.5
+    minimallyProcessedPct: 92.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

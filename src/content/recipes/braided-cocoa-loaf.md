@@ -101,14 +101,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 870
+    energyKcal: 205
+    energyKj: 857
     protein_g: 5.6
     fat_g: 7.1
     satFat_g: 1.4
     carbs_g: 31.7
     fiber_g: 4.3
-    sugar_g: 6
+    sugar_g: 5.9
     sodium_mg: 6
     availableCarb_g: 27.4
   glycemic:
@@ -131,21 +131,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.9
-    nr: 31.6
-    lim: 8.7
+    nrf: 23.2
+    nr: 32.1
+    lim: 8.8
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 5.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "whole spelt flour"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,12 +166,12 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.308
-    estimatedShare: 0.001
+    load: 2.307
+    estimatedShare: 0
     ratios:
       oligos: 1.566
       fructose: 2.307
-      polyols: 0.001
+      polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.342

@@ -189,8 +189,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 102
-    energyKj: 428
+    energyKcal: 105
+    energyKj: 439
     protein_g: 7.2
     fat_g: 3.9
     satFat_g: 0.7
@@ -198,7 +198,7 @@ nutrition:
     fiber_g: 2.7
     sugar_g: 2.5
     sodium_mg: 799
-    availableCarb_g: 8.6
+    availableCarb_g: 8.7
   glycemic:
     gi: 54
     gl: 4
@@ -219,35 +219,35 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.7
-    nr: 70.5
-    lim: 38.8
+    nrf: 31.4
+    nr: 69.3
+    lim: 37.9
     penalties:
-      satFat: 3.6
-      freeSugar: 1.3
-      sodium: 34
+      satFat: 3.5
+      freeSugar: 1.2
+      sodium: 33.1
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 40
+        pct: 41
       - name: "cornstarch"
-        pct: 15
+        pct: 14
       - name: "low-FODMAP vegetable stock"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 32
     manganese: 20
-    calcium: 16
+    calcium: 17
+    pantothenicAcid: 16
     selenium: 15
-    pantothenicAcid: 13
     niacin: 12
     riboflavin: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 47.6
-    ultraProcessedPct: 11.4
+    minimallyProcessedPct: 45.4
+    ultraProcessedPct: 11.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -262,7 +262,7 @@ nutrition:
     ratios:
       oligos: 0.297
       fructose: 0.077
-      polyols: 0.284
+      polyols: 0.222
       lactose: 0
     perServing:
       fructan_g: 0.03
@@ -270,18 +270,15 @@ nutrition:
       excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0.017
-      mannitol_g: 0.057
-      total_g: 0.167
+      mannitol_g: 0.044
+      total_g: 0.155
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -177,8 +177,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1239
+    energyKcal: 301
+    energyKj: 1260
     protein_g: 4.3
     fat_g: 19.7
     satFat_g: 3.6
@@ -207,12 +207,12 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.5
-    nr: 25.6
-    lim: 13.1
+    nrf: 12.3
+    nr: 25.2
+    lim: 12.9
     penalties:
-      satFat: 6.1
-      freeSugar: 6.7
+      satFat: 6
+      freeSugar: 6.6
       sodium: 0.3
     coverage: 1
     energySources:
@@ -221,7 +221,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 22
       - name: "brown rice flour"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -231,8 +231,8 @@ nutrition:
     magnesium: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 56.2
-    ultraProcessedPct: 43.8
+    minimallyProcessedPct: 55.4
+    ultraProcessedPct: 44.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

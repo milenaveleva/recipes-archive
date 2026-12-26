@@ -64,8 +64,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1173
+    energyKcal: 306
+    energyKj: 1281
     protein_g: 1.3
     fat_g: 0.1
     satFat_g: 0
@@ -88,25 +88,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -30.9
-    nr: 21
-    lim: 51.8
+    nrf: -28.3
+    nr: 19.2
+    lim: 47.5
     penalties:
       satFat: 0
-      freeSugar: 51.3
+      freeSugar: 46.9
       sodium: 0.5
-    coverage: 0.97
+    coverage: 0.98
     energySources:
       - name: "raw honey"
         pct: 92
       - name: "fresh lemon juice"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

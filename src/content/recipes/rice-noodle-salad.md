@@ -162,19 +162,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 640
-    energyKj: 2676
-    protein_g: 24.8
-    fat_g: 18.9
-    satFat_g: 2.7
-    carbs_g: 102.3
+    energyKcal: 627
+    energyKj: 2623
+    protein_g: 23.5
+    fat_g: 18.4
+    satFat_g: 2.6
+    carbs_g: 99
     fiber_g: 14
-    sugar_g: 23.5
+    sugar_g: 23.3
     sodium_mg: 208
-    availableCarb_g: 87.9
+    availableCarb_g: 84.5
   glycemic:
     gi: 48
-    gl: 42
+    gl: 40
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -192,8 +192,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.6
-    nr: 64
+    nrf: 59.4
+    nr: 64.8
     lim: 5.4
     penalties:
       satFat: 2.1
@@ -202,11 +202,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
-        pct: 45
+        pct: 44
       - name: "shelled edamame"
-        pct: 20
+        pct: 18
       - name: "avocado"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -216,7 +216,7 @@ nutrition:
     copper: 66
     manganese: 61
     vitA: 54
-    niacin: 48
+    niacin: 47
     magnesium: 47
     riboflavin: 36
     vitB6: 32
@@ -239,33 +239,31 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.281
-    estimatedShare: 0.006
+    load: 17.495
+    estimatedShare: 0.023
     ratios:
-      oligos: 3.698
+      oligos: 3.702
       fructose: 17.197
-      polyols: 0.733
+      polyols: 2.098
       lactose: 0
     perServing:
-      fructan_g: 0.478
+      fructan_g: 0.479
       gos_g: 0.421
       excessFructose_g: 2.58
       lactose_g: 0
-      sorbitol_g: 0.017
-      mannitol_g: 0.147
-      total_g: 3.642
+      sorbitol_g: 0.06
+      mannitol_g: 0.42
+      total_g: 3.959
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -56,8 +56,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 180
-    energyKj: 752
+    energyKcal: 191
+    energyKj: 797
     protein_g: 1.2
     fat_g: 0.3
     satFat_g: 0
@@ -86,21 +86,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.4
-    nr: 70.4
-    lim: 30.9
+    nrf: 37.2
+    nr: 66.4
+    lim: 29.2
     penalties:
       satFat: 0.1
-      freeSugar: 30.8
+      freeSugar: 29
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "frozen pineapple chunks"
         pct: 46
       - name: "raw honey"
-        pct: 36
+        pct: 37
       - name: "fresh pineapple juice"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

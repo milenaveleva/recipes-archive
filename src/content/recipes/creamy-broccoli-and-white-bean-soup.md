@@ -123,7 +123,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -170,23 +170,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 306
-    energyKj: 1280
-    protein_g: 23.9
+    energyKcal: 315
+    energyKj: 1316
+    protein_g: 23.7
     fat_g: 7.3
     satFat_g: 1.2
-    carbs_g: 48.5
+    carbs_g: 47.5
     fiber_g: 18
-    sugar_g: 8.9
-    sodium_mg: 255
-    availableCarb_g: 30.4
+    sugar_g: 8.4
+    sodium_mg: 256
+    availableCarb_g: 29.5
   glycemic:
     gi: 29
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 63
   nutriScore:
     grade: A
     points: -2
@@ -194,51 +194,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
     score: 9
     band: high
-    nrf: 161.5
-    nr: 168.5
-    lim: 7.1
+    nrf: 162.5
+    nr: 169.4
+    lim: 6.9
     penalties:
-      satFat: 2
+      satFat: 1.9
       freeSugar: 1.4
-      sodium: 3.6
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 42
+        pct: 39
       - name: "broccoli"
-        pct: 21
+        pct: 23
       - name: "pumpkin seeds"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 226
+    vitC: 239
     vitK: 73
     manganese: 63
     copper: 53
-    magnesium: 43
+    magnesium: 44
     vitE: 38
     thiamin: 38
     iron: 36
     niacin: 33
-    potassium: 31
+    potassium: 33
     folate: 27
     phosphorus: 24
     zinc: 24
     vitA: 16
-    calcium: 14
+    calcium: 15
     selenium: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 94
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 94.7
+    ultraProcessedPct: 2.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -248,26 +248,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.002
-    estimatedShare: 0.276
+    load: 15.996
+    estimatedShare: 0.275
     ratios:
-      oligos: 16.002
-      fructose: 5.822
-      polyols: 4.057
+      oligos: 15.996
+      fructose: 5.818
+      polyols: 4.05
       lactose: 0
     perServing:
       fructan_g: 2.597
       gos_g: 0.878
       excessFructose_g: 0.873
       lactose_g: 0
-      sorbitol_g: 0.811
+      sorbitol_g: 0.81
       mannitol_g: 0
-      total_g: 5.161
+      total_g: 5.158
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

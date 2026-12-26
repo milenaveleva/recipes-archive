@@ -126,7 +126,7 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 34
+    energyKcal: 33
     energyKj: 140
     protein_g: 1.9
     fat_g: 1.2
@@ -142,7 +142,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 44
   nutriScore:
     grade: A
     points: 0
@@ -156,26 +156,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.2
-    nr: 73.5
-    lim: 25.4
+    nrf: 48.3
+    nr: 73.8
+    lim: 25.5
     penalties:
       satFat: 7.9
       freeSugar: 2.6
-      sodium: 14.9
+      sodium: 15
     coverage: 1
     energySources:
       - name: "lactose-free plain yogurt"
-        pct: 43
+        pct: 44
       - name: "plant-based sour cream"
-        pct: 27
+        pct: 25
       - name: "Persian cucumbers (3 small)"
-        pct: 19
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 73.3
-    ultraProcessedPct: 26.7
+    minimallyProcessedPct: 74.9
+    ultraProcessedPct: 25.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,7 +190,7 @@ nutrition:
     ratios:
       oligos: 0.325
       fructose: 0.397
-      polyols: 0.213
+      polyols: 0.015
       lactose: 0.036
     perServing:
       fructan_g: 0.034
@@ -198,8 +198,8 @@ nutrition:
       excessFructose_g: 0.06
       lactose_g: 0.036
       sorbitol_g: 0
-      mannitol_g: 0.043
-      total_g: 0.219
+      mannitol_g: 0.003
+      total_g: 0.18
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -207,7 +207,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

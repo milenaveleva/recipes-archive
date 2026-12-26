@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 600
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 1 yellow onion, cut into wedges
@@ -133,18 +133,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 470
-    energyKj: 1965
-    protein_g: 19.7
-    fat_g: 8.1
+    energyKj: 1968
+    protein_g: 19.9
+    fat_g: 8.2
     satFat_g: 1.2
-    carbs_g: 85.6
-    fiber_g: 12.8
-    sugar_g: 11.7
-    sodium_mg: 197
-    availableCarb_g: 72.8
+    carbs_g: 85.4
+    fiber_g: 12.5
+    sugar_g: 12.9
+    sodium_mg: 199
+    availableCarb_g: 73
   glycemic:
-    gi: 54
-    gl: 39
+    gi: 53
+    gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -156,16 +156,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 7
     band: moderate
-    nrf: 52.2
-    nr: 55.3
-    lim: 3.1
+    nrf: 56
+    nr: 59.2
+    lim: 3.2
     penalties:
       satFat: 1.3
       freeSugar: 0
@@ -173,7 +173,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 60
+        pct: 59
       - name: "sweet potato"
         pct: 10
       - name: "silken tofu"
@@ -186,21 +186,21 @@ nutrition:
     copper: 81
     thiamin: 58
     niacin: 58
-    vitC: 45
-    magnesium: 44
+    vitC: 52
+    magnesium: 43
     phosphorus: 33
     zinc: 33
     pantothenicAcid: 32
+    vitA: 31
     vitB6: 28
     folate: 28
-    iron: 24
-    vitA: 23
-    potassium: 20
+    iron: 22
+    potassium: 21
+    vitE: 18
     riboflavin: 18
     vitK: 16
-    vitE: 12
   processing:
-    minimallyProcessedPct: 86.5
+    minimallyProcessedPct: 87
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -209,19 +209,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.827
+    load: 9.835
     estimatedShare: 0.066
     ratios:
-      oligos: 9.827
+      oligos: 9.835
       fructose: 2.782
-      polyols: 0.01
+      polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 1.771
+      fructan_g: 1.772
       gos_g: 0.335
       excessFructose_g: 0.417
       lactose_g: 0
-      sorbitol_g: 0.002
+      sorbitol_g: 0
       mannitol_g: 0
       total_g: 2.525
     method: FODMAP v2 (Varney 2017 cut-offs)
@@ -237,6 +237,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

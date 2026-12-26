@@ -61,7 +61,7 @@ ingredients:
   - raw: zest of 1 organic lemon
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 1 bunch fresh parsley
@@ -101,19 +101,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2575
-    protein_g: 23
+    energyKcal: 606
+    energyKj: 2535
+    protein_g: 22.7
     fat_g: 22.8
     satFat_g: 5.9
-    carbs_g: 87.4
-    fiber_g: 13.6
-    sugar_g: 10.9
+    carbs_g: 84.3
+    fiber_g: 13.5
+    sugar_g: 10.3
     sodium_mg: 222
-    availableCarb_g: 73.8
+    availableCarb_g: 70.7
   glycemic:
     gi: 50
-    gl: 36
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -132,9 +132,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47
-    nr: 53.7
-    lim: 6.7
+    nrf: 46.7
+    nr: 53.5
+    lim: 6.8
     penalties:
       satFat: 4.8
       freeSugar: 0.4
@@ -142,7 +142,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 20
       - name: "ricotta cheese"
@@ -162,17 +162,17 @@ nutrition:
     thiamin: 40
     phosphorus: 39
     zinc: 38
-    vitE: 33
     pantothenicAcid: 32
     folate: 31
     iron: 31
+    vitE: 28
     potassium: 22
     calcium: 21
     vitA: 20
     vitB12: 18
   processing:
-    minimallyProcessedPct: 75.5
-    ultraProcessedPct: 24.5
+    minimallyProcessedPct: 75.7
+    ultraProcessedPct: 24.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -183,26 +183,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.183
+    load: 7.162
     estimatedShare: 0.07
     ratios:
-      oligos: 4.213
-      fructose: 6.8
+      oligos: 4.2
+      fructose: 6.779
       polyols: 0.382
       lactose: 2.148
     perServing:
-      fructan_g: 0.85
+      fructan_g: 0.847
       gos_g: 0.093
-      excessFructose_g: 1.02
+      excessFructose_g: 1.017
       lactose_g: 2.148
       sorbitol_g: 0.077
       mannitol_g: 0.051
-      total_g: 4.238
+      total_g: 4.233
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -210,6 +209,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

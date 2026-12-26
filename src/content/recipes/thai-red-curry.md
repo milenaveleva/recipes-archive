@@ -150,14 +150,14 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 792
-    protein_g: 5.1
+    energyKcal: 195
+    energyKj: 814
+    protein_g: 5
     fat_g: 12.1
     satFat_g: 7.4
-    carbs_g: 19.4
-    fiber_g: 4.2
-    sugar_g: 10.2
+    carbs_g: 19.1
+    fiber_g: 4.1
+    sugar_g: 10.1
     sodium_mg: 597
     availableCarb_g: 13.6
   glycemic:
@@ -181,42 +181,42 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
-    nr: 81.8
-    lim: 36.4
+    nrf: 44.1
+    nr: 79.5
+    lim: 35.4
     penalties:
-      satFat: 19.6
-      freeSugar: 3.1
-      sodium: 13.7
+      satFat: 19.1
+      freeSugar: 3
+      sodium: 13.3
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 37
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 15
       - name: "cauliflower rice"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 70
-    manganese: 30
+    vitC: 71
+    manganese: 31
     vitB6: 24
     vitK: 23
-    copper: 22
-    folate: 20
+    copper: 23
+    folate: 21
     pantothenicAcid: 18
+    potassium: 16
     iron: 15
-    potassium: 15
     magnesium: 14
     niacin: 13
     riboflavin: 12
     choline: 11
+    phosphorus: 11
     thiamin: 10
-    phosphorus: 10
   processing:
-    minimallyProcessedPct: 50.1
-    ultraProcessedPct: 38.2
+    minimallyProcessedPct: 49.2
+    ultraProcessedPct: 39.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -230,18 +230,18 @@ nutrition:
     load: 15.141
     estimatedShare: 0
     ratios:
-      oligos: 14.006
+      oligos: 14.01
       fructose: 3.58
       polyols: 15.141
       lactose: 0
     perServing:
-      fructan_g: 2.745
+      fructan_g: 2.746
       gos_g: 0.084
       excessFructose_g: 0.537
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 3.028
-      total_g: 6.394
+      total_g: 6.395
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

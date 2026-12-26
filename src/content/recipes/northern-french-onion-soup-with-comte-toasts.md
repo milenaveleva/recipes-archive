@@ -125,9 +125,9 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2188
-    protein_g: 19.9
+    energyKcal: 515
+    energyKj: 2153
+    protein_g: 19.3
     fat_g: 23.2
     satFat_g: 9.7
     carbs_g: 60.9
@@ -156,19 +156,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.5
-    nr: 37.9
-    lim: 20.4
+    nrf: 16.8
+    nr: 37.6
+    lim: 20.8
     penalties:
-      satFat: 9.3
+      satFat: 9.4
       freeSugar: 0.3
-      sodium: 10.9
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "Comté cheese"
         pct: 30
       - name: "whole-wheat baguette"
-        pct: 29
+        pct: 28
       - name: "onions"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -187,16 +187,16 @@ nutrition:
     zinc: 26
     vitB12: 22
     magnesium: 20
-    vitE: 18
     vitC: 17
     vitA: 16
     vitK: 16
+    vitE: 15
     iron: 13
     potassium: 13
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 38.9
-    ultraProcessedPct: 3
+    ultraProcessedPct: 3.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -225,7 +225,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

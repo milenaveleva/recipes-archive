@@ -54,8 +54,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 83
-    energyKj: 347
+    energyKcal: 79
+    energyKj: 329
     protein_g: 1.9
     fat_g: 0.6
     satFat_g: 0.1
@@ -78,32 +78,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 6
     band: moderate
-    nrf: 47
-    nr: 90.2
-    lim: 43.2
+    nrf: 39.9
+    nr: 85.4
+    lim: 45.5
     penalties:
       satFat: 0.7
-      freeSugar: 35.7
-      sodium: 6.8
-    coverage: 1
+      freeSugar: 37.6
+      sodium: 7.2
+    coverage: 0
     energySources:
       - name: "apples"
-        pct: 70
+        pct: 73
       - name: "celery"
-        pct: 20
+        pct: 16
       - name: "fresh ginger"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 90
     vitC: 18
     folate: 18
     copper: 17
@@ -123,29 +122,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.752
+    load: 30.526
     estimatedShare: 0
     ratios:
       oligos: 0.06
-      fructose: 27.943
+      fructose: 27.899
       polyols: 7.425
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.012
-      excessFructose_g: 4.191
+      excessFructose_g: 4.185
       lactose_g: 0
-      sorbitol_g: 0.362
+      sorbitol_g: 0.525
       mannitol_g: 1.485
-      total_g: 6.05
+      total_g: 6.207
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

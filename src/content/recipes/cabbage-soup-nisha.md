@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 medium yellow onion, diced
@@ -173,15 +173,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1382
-    protein_g: 16.4
+    energyKcal: 319
+    energyKj: 1336
+    protein_g: 16.3
     fat_g: 5.5
-    satFat_g: 0.8
+    satFat_g: 0.9
     carbs_g: 58.7
     fiber_g: 14.8
     sugar_g: 17.6
-    sodium_mg: 420
+    sodium_mg: 422
     availableCarb_g: 43.6
   glycemic:
     gi: 20
@@ -204,13 +204,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.8
-    nr: 92.6
-    lim: 8.8
+    nrf: 89.6
+    nr: 98.8
+    lim: 9.2
     penalties:
-      satFat: 1.2
+      satFat: 1.3
       freeSugar: 2.1
-      sodium: 5.5
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -218,31 +218,31 @@ nutrition:
       - name: "green cabbage"
         pct: 13
       - name: "olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 199
-    vitC: 74
-    copper: 66
-    manganese: 61
+    vitC: 82
+    copper: 69
+    manganese: 62
     vitA: 44
-    iron: 30
-    folate: 29
+    folate: 32
+    iron: 31
     niacin: 28
-    vitB6: 27
-    potassium: 25
-    thiamin: 24
-    zinc: 21
-    magnesium: 18
-    phosphorus: 18
+    vitB6: 28
+    potassium: 26
+    thiamin: 25
+    zinc: 22
+    magnesium: 19
+    phosphorus: 19
     vitE: 16
-    riboflavin: 13
-    calcium: 13
-    pantothenicAcid: 12
+    riboflavin: 14
+    pantothenicAcid: 14
+    calcium: 14
   processing:
-    minimallyProcessedPct: 90.1
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 90.8
+    ultraProcessedPct: 3.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -252,26 +252,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.789
-    estimatedShare: 0.492
+    load: 15.787
+    estimatedShare: 0.491
     ratios:
-      oligos: 15.789
+      oligos: 15.787
       fructose: 0.2
-      polyols: 1.958
+      polyols: 3.872
       lactose: 0
     perServing:
       fructan_g: 2.697
       gos_g: 0.753
       excessFructose_g: 0.03
       lactose_g: 0
-      sorbitol_g: 0.097
-      mannitol_g: 0.392
-      total_g: 3.969
+      sorbitol_g: 0.146
+      mannitol_g: 0.774
+      total_g: 4.4
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

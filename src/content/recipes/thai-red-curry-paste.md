@@ -90,52 +90,51 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 105
-    energyKj: 441
+    energyKcal: 107
+    energyKj: 448
     protein_g: 3.7
     fat_g: 1.1
     satFat_g: 0.2
     carbs_g: 23.4
-    fiber_g: 6.3
-    sugar_g: 9.1
+    fiber_g: 5.7
+    sugar_g: 8.6
     sodium_mg: 463
-    availableCarb_g: 17.1
+    availableCarb_g: 17.7
   glycemic:
-    gi: 27
+    gi: 26
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 4
   nutriScore:
-    grade: B
-    points: 1
+    withheld: true
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.75
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 8
     band: high
-    nrf: 83.6
-    nr: 104.3
-    lim: 20.7
+    nrf: 80.1
+    nr: 100.7
+    lim: 20.6
     penalties:
       satFat: 0.8
-      freeSugar: 0.8
-      sodium: 19.1
-    coverage: 1
+      freeSugar: 1
+      sodium: 18.8
+    coverage: 0.79
     energySources:
       - name: "dried red chillies"
-        pct: 46
+        pct: 44
       - name: "lemongrass"
-        pct: 19
+        pct: 21
       - name: "shallot"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -151,7 +150,7 @@ nutrition:
     vitC: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 96.1
+    minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -164,29 +163,26 @@ nutrition:
     estimatedShare: 0.002
     ratios:
       oligos: 17.581
-      fructose: 3.07
+      fructose: 3.03
       polyols: 0.307
       lactose: 0
     perServing:
       fructan_g: 3.441
       gos_g: 0.075
-      excessFructose_g: 0.461
+      excessFructose_g: 0.455
       lactose_g: 0
       sorbitol_g: 0.061
       mannitol_g: 0
-      total_g: 4.038
+      total_g: 4.032
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

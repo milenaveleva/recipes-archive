@@ -87,7 +87,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
@@ -132,15 +132,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1884
+    energyKcal: 445
+    energyKj: 1861
     protein_g: 12
-    fat_g: 18.1
-    satFat_g: 2.5
+    fat_g: 17.4
+    satFat_g: 2.4
     carbs_g: 63.6
     fiber_g: 6.7
     sugar_g: 8.1
-    sodium_mg: 908
+    sodium_mg: 909
     availableCarb_g: 56.9
   glycemic:
     gi: 58
@@ -156,50 +156,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
     score: 5
     band: moderate
-    nrf: 26.4
-    nr: 38.1
+    nrf: 27.1
+    nr: 38.8
     lim: 11.7
     penalties:
       satFat: 2.7
       freeSugar: 0.2
-      sodium: 8.8
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "crusty whole-wheat baguette"
-        pct: 33
-      - name: "extra virgin olive oil"
-        pct: 21
+        pct: 32
       - name: "cooked chestnuts"
+        pct: 20
+      - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    selenium: 90
-    copper: 89
+    selenium: 96
+    copper: 93
     riboflavin: 64
-    niacin: 62
-    thiamin: 41
-    folate: 38
-    pantothenicAcid: 36
-    vitE: 32
+    niacin: 64
+    pantothenicAcid: 44
+    thiamin: 42
+    folate: 39
+    vitE: 31
     vitB6: 29
+    phosphorus: 26
     vitC: 25
-    phosphorus: 25
-    potassium: 21
-    zinc: 21
-    magnesium: 17
+    potassium: 23
+    zinc: 22
+    magnesium: 18
     iron: 16
-    manganese: 15
+    manganese: 16
   processing:
-    minimallyProcessedPct: 31.7
-    ultraProcessedPct: 15
+    minimallyProcessedPct: 32
+    ultraProcessedPct: 15.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -210,21 +210,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.199
-    estimatedShare: 0.172
+    load: 16.268
+    estimatedShare: 0.177
     ratios:
-      oligos: 16.199
+      oligos: 16.268
       fructose: 0.47
-      polyols: 10.496
+      polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 2.987
-      gos_g: 0.505
+      gos_g: 0.526
       excessFructose_g: 0.071
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
-      total_g: 5.777
+      mannitol_g: 2.242
+      total_g: 5.94
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

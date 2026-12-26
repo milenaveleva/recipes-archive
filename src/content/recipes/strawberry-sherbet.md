@@ -23,7 +23,7 @@ ingredients:
     item: strawberries
     note: hulled
     grams: 280
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 100 g buttermilk
@@ -110,14 +110,14 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 224
-    energyKj: 938
+    energyKcal: 227
+    energyKj: 952
     protein_g: 1.9
     fat_g: 3.3
     satFat_g: 0.5
     carbs_g: 48.1
     fiber_g: 1
-    sugar_g: 43
+    sugar_g: 43.3
     sodium_mg: 60
     availableCarb_g: 47.1
   glycemic:
@@ -129,28 +129,28 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -7.6
-    nr: 28.3
-    lim: 35.9
+    nrf: -3.4
+    nr: 31.9
+    lim: 35.4
     penalties:
-      satFat: 1.1
-      freeSugar: 33.7
-      sodium: 1.2
+      satFat: 1
+      freeSugar: 33.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 43
+        pct: 44
       - name: "glucose syrup"
         pct: 23
       - name: "plant-based cream"
@@ -158,10 +158,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 31
+    vitC: 40
     manganese: 12
   processing:
-    minimallyProcessedPct: 75.6
+    minimallyProcessedPct: 75.7
     ultraProcessedPct: 14.3
     band: moderately-processed
     containsUltraProcessed: true
@@ -170,24 +170,24 @@ nutrition:
       - "plant-based cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.406
-    estimatedShare: 0
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.893
+    estimatedShare: 1
     ratios:
       oligos: 0.432
-      fructose: 1.406
+      fructose: 0.317
       polyols: 0
       lactose: 0.893
     perServing:
       fructan_g: 0.024
       gos_g: 0.106
-      excessFructose_g: 0.211
+      excessFructose_g: 0.048
       lactose_g: 0.893
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.234
+      total_g: 1.071
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

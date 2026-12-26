@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 340 g artichoke hearts, canned in brine, drained
@@ -141,23 +141,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1456
-    protein_g: 22.9
+    energyKcal: 359
+    energyKj: 1504
+    protein_g: 22.6
     fat_g: 19.2
     satFat_g: 3
     carbs_g: 33.9
     fiber_g: 19.7
-    sugar_g: 9.4
+    sugar_g: 9.3
     sodium_mg: 413
-    availableCarb_g: 14.1
+    availableCarb_g: 14
   glycemic:
     gi: 26
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 22
   nutriScore:
     grade: A
     points: -7
@@ -165,26 +165,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 7
     band: moderate
-    nrf: 70.7
-    nr: 80.4
-    lim: 9.7
+    nrf: 68.3
+    nr: 77.7
+    lim: 9.4
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 0.2
-      sodium: 5.2
+      sodium: 5
     coverage: 1
     energySources:
       - name: "black soybeans"
-        pct: 33
+        pct: 34
       - name: "pumpkin seeds"
-        pct: 23
+        pct: 24
       - name: "tahini"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -208,7 +208,7 @@ nutrition:
     vitB6: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 90.2
+    minimallyProcessedPct: 90.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -217,32 +217,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 52.29
-    estimatedShare: 0.683
+    load: 52.104
+    estimatedShare: 0.682
     ratios:
-      oligos: 52.29
+      oligos: 52.104
       fructose: 0.849
-      polyols: 0.84
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 7.965
+      fructan_g: 7.928
       gos_g: 3.02
       excessFructose_g: 0.127
       lactose_g: 0
-      sorbitol_g: 0.168
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 11.281
+      total_g: 11.076
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

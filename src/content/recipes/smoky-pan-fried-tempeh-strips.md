@@ -83,23 +83,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1161
+    energyKcal: 303
+    energyKj: 1267
     protein_g: 20.1
     fat_g: 15.7
     satFat_g: 2
-    carbs_g: 18.1
+    carbs_g: 24
     fiber_g: 7.3
-    sugar_g: 7.1
+    sugar_g: 6.5
     sodium_mg: 504
-    availableCarb_g: 10.8
+    availableCarb_g: 16.6
   glycemic:
-    gi: 45
-    gl: 5
+    gi: 35
+    gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: -3
@@ -107,25 +107,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
-    nr: 57.4
-    lim: 15.8
+    nrf: 36.4
+    nr: 50.9
+    lim: 14.5
     penalties:
-      satFat: 3.5
-      freeSugar: 4.4
-      sodium: 7.9
+      satFat: 3.2
+      freeSugar: 4
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 64
+        pct: 66
       - name: "avocado oil"
-        pct: 21
+        pct: 20
       - name: "maple syrup"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -135,7 +135,7 @@ nutrition:
     copper: 65
     riboflavin: 41
     niacin: 39
-    vitE: 31
+    vitE: 26
     phosphorus: 24
     magnesium: 22
     iron: 18
@@ -145,7 +145,7 @@ nutrition:
     calcium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 97.2
+    minimallyProcessedPct: 97.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -175,7 +175,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -183,6 +182,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

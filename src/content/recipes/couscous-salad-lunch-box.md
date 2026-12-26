@@ -29,7 +29,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: extra virgin olive oil
-    grams: 5
+    grams: 4.5
     milliliters: 4.92892
     fdcId: 92008112
     matchConfidence: high
@@ -117,16 +117,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 672
-    energyKj: 2811
-    protein_g: 31.9
-    fat_g: 24.1
+    energyKcal: 670
+    energyKj: 2805
+    protein_g: 31.8
+    fat_g: 23.6
     satFat_g: 12
-    carbs_g: 86.6
-    fiber_g: 9.1
+    carbs_g: 87.5
+    fiber_g: 9.5
     sugar_g: 8.7
     sodium_mg: 1123
-    availableCarb_g: 77.5
+    availableCarb_g: 78
   glycemic:
     gi: 59
     gl: 45
@@ -148,17 +148,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.5
-    nr: 36.7
+    nrf: 20.7
+    nr: 36.9
     lim: 16.2
     penalties:
-      satFat: 9
+      satFat: 8.9
       freeSugar: 0
       sodium: 7.3
     coverage: 1
     energySources:
       - name: "whole-wheat couscous"
-        pct: 42
+        pct: 43
       - name: "feta"
         pct: 16
       - name: "sliced Edam"
@@ -172,8 +172,8 @@ nutrition:
     manganese: 47
     copper: 46
     phosphorus: 45
+    pantothenicAcid: 39
     calcium: 36
-    pantothenicAcid: 35
     zinc: 35
     thiamin: 28
     selenium: 28
@@ -185,10 +185,10 @@ nutrition:
     iron: 20
     vitA: 18
     potassium: 18
-    vitE: 14
+    vitE: 13
   processing:
-    minimallyProcessedPct: 62.9
-    ultraProcessedPct: 16.1
+    minimallyProcessedPct: 62.5
+    ultraProcessedPct: 15.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -211,8 +211,8 @@ nutrition:
       excessFructose_g: 0.23
       lactose_g: 0.012
       sorbitol_g: 0.179
-      mannitol_g: 0.1
-      total_g: 1.952
+      mannitol_g: 0.007
+      total_g: 1.859
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

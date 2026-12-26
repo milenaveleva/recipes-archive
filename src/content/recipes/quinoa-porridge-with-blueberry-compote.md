@@ -112,25 +112,25 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 402
-    energyKj: 1681
+    energyKj: 1682
     protein_g: 12.6
     fat_g: 7.6
     satFat_g: 0.8
-    carbs_g: 73.9
-    fiber_g: 7.4
+    carbs_g: 73.3
+    fiber_g: 7.5
     sugar_g: 19.5
     sodium_mg: 195
-    availableCarb_g: 66.5
+    availableCarb_g: 65.8
   glycemic:
     gi: 51
-    gl: 34
+    gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -142,7 +142,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 32.6
-    nr: 40.2
+    nr: 40.3
     lim: 7.6
     penalties:
       satFat: 1
@@ -151,7 +151,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 71
+        pct: 70
       - name: "almond milk"
         pct: 10
       - name: "maple syrup"
@@ -171,12 +171,12 @@ nutrition:
     vitB6: 23
     thiamin: 22
     iron: 22
+    pantothenicAcid: 14
     potassium: 13
     selenium: 13
     choline: 12
-    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 90.1
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -206,7 +206,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

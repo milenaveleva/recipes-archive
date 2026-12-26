@@ -98,7 +98,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -112,8 +112,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 759
+    energyKcal: 183
+    energyKj: 767
     protein_g: 2.5
     fat_g: 5
     satFat_g: 1
@@ -142,28 +142,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.7
-    nr: 18.9
-    lim: 27.6
+    nrf: -8.6
+    nr: 18.6
+    lim: 27.3
     penalties:
       satFat: 2.6
-      freeSugar: 24
+      freeSugar: 23.7
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 47
+        pct: 48
       - name: "brown rice flour"
         pct: 21
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 22
   processing:
-    minimallyProcessedPct: 98.7
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 98.8
+    ultraProcessedPct: 1.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -173,28 +173,27 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.079
-    estimatedShare: 0.129
+    load: 0.19
+    estimatedShare: 0
     ratios:
       oligos: 0.079
-      fructose: 0.002
+      fructose: 0.19
       polyols: 0
       lactose: 0.01
     perServing:
       fructan_g: 0.004
       gos_g: 0.018
-      excessFructose_g: 0
+      excessFructose_g: 0.028
       lactose_g: 0.01
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.033
+      total_g: 0.061
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

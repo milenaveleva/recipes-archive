@@ -125,7 +125,7 @@ ingredients:
     group: Light Smoky Lemon Tahini Dressing
     item: zest of 1 medium lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -195,23 +195,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1297
-    protein_g: 17.3
+    energyKcal: 304
+    energyKj: 1271
+    protein_g: 17
     fat_g: 6
     satFat_g: 0.8
-    carbs_g: 52.2
-    fiber_g: 10.7
-    sugar_g: 9.8
+    carbs_g: 50.9
+    fiber_g: 10.8
+    sugar_g: 9.4
     sodium_mg: 181
-    availableCarb_g: 41.5
+    availableCarb_g: 40.1
   glycemic:
     gi: 31
-    gl: 12
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -7
@@ -219,35 +219,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: moderate
-    nrf: 71.7
-    nr: 77.7
-    lim: 6
+    nrf: 73.4
+    nr: 79.5
+    lim: 6.1
     penalties:
-      satFat: 1.3
-      freeSugar: 2.1
-      sodium: 2.5
+      satFat: 1.4
+      freeSugar: 2.2
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "green lentils"
-        pct: 25
-      - name: "chickpeas"
         pct: 24
+      - name: "chickpeas"
+        pct: 23
       - name: "cannellini beans"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 148
-    vitC: 84
+    vitC: 85
     manganese: 78
-    copper: 60
+    copper: 61
     folate: 46
     thiamin: 41
     niacin: 30
@@ -261,7 +261,7 @@ nutrition:
     potassium: 16
     choline: 11
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -270,21 +270,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.431
+    load: 8.43
     estimatedShare: 0.176
     ratios:
-      oligos: 8.431
-      fructose: 2.689
-      polyols: 0.222
+      oligos: 8.43
+      fructose: 2.693
+      polyols: 0.077
       lactose: 0
     perServing:
-      fructan_g: 1.431
+      fructan_g: 1.43
       gos_g: 0.61
-      excessFructose_g: 0.403
+      excessFructose_g: 0.404
       lactose_g: 0
-      sorbitol_g: 0.016
-      mannitol_g: 0.044
-      total_g: 2.504
+      sorbitol_g: 0.015
+      mannitol_g: 0.003
+      total_g: 2.463
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

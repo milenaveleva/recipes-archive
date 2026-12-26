@@ -233,8 +233,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 80
-    energyKj: 334
+    energyKcal: 88
+    energyKj: 366
     protein_g: 2.7
     fat_g: 0.7
     satFat_g: 0.2
@@ -263,36 +263,36 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -18.1
-    nr: 84.9
-    lim: 102.9
+    nrf: -16.1
+    nr: 77.8
+    lim: 93.9
     penalties:
-      satFat: 1.1
-      freeSugar: 24.7
-      sodium: 77.1
-    coverage: 1
+      satFat: 1
+      freeSugar: 22.5
+      sodium: 70.4
+    coverage: 0.99
     energySources:
       - name: "raw honey"
         pct: 40
       - name: "vegetable broth"
-        pct: 30
+        pct: 29
       - name: "zucchini"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 23
+    pantothenicAcid: 19
     riboflavin: 18
-    pantothenicAcid: 17
+    niacin: 17
     copper: 17
-    niacin: 16
     vitB6: 14
-    vitK: 12
-    manganese: 12
+    vitK: 13
+    manganese: 13
     thiamin: 11
   processing:
-    minimallyProcessedPct: 70.3
-    ultraProcessedPct: 29.7
+    minimallyProcessedPct: 71.2
+    ultraProcessedPct: 28.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -302,28 +302,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.869
+    load: 16.867
     estimatedShare: 0.225
     ratios:
-      oligos: 16.869
-      fructose: 4.82
-      polyols: 0.291
+      oligos: 16.867
+      fructose: 4.778
+      polyols: 0.227
       lactose: 0
     perServing:
-      fructan_g: 3.21
+      fructan_g: 3.209
       gos_g: 0.164
-      excessFructose_g: 0.723
+      excessFructose_g: 0.717
       lactose_g: 0
       sorbitol_g: 0.009
-      mannitol_g: 0.058
-      total_g: 4.165
+      mannitol_g: 0.045
+      total_g: 4.145
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

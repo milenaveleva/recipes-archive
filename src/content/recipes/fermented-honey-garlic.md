@@ -34,8 +34,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 75
-    energyKj: 314
+    energyKcal: 81
+    energyKj: 337
     protein_g: 0.6
     fat_g: 0
     satFat_g: 0
@@ -58,26 +58,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 1
     band: poor
-    nrf: -37.8
-    nr: 8.8
-    lim: 46.6
+    nrf: -35.2
+    nr: 8.2
+    lim: 43.3
     penalties:
       satFat: 0.1
-      freeSugar: 46.4
+      freeSugar: 43.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 86
+        pct: 87
       - name: "whole garlic cloves"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

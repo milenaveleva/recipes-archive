@@ -147,15 +147,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1044
+    energyKcal: 253
+    energyKj: 1057
     protein_g: 7.5
     fat_g: 1.6
     satFat_g: 0.3
     carbs_g: 56.6
     fiber_g: 9.2
     sugar_g: 19.4
-    sodium_mg: 88
+    sodium_mg: 92
     availableCarb_g: 47.4
   glycemic:
     gi: 40
@@ -178,41 +178,41 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 113.2
-    nr: 115.8
-    lim: 2.5
+    nrf: 117.5
+    nr: 120
+    lim: 2.6
     penalties:
       satFat: 0.6
       freeSugar: 0.4
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 57
+        pct: 56
       - name: "onion"
-        pct: 13
+        pct: 12
       - name: "zucchini"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 75
-    vitA: 70
-    copper: 57
-    manganese: 51
+    vitC: 79
+    vitA: 77
+    copper: 59
+    manganese: 55
     vitB6: 49
-    potassium: 30
-    pantothenicAcid: 27
-    vitK: 26
+    pantothenicAcid: 35
+    potassium: 33
+    vitK: 27
     niacin: 26
     riboflavin: 25
-    thiamin: 23
-    magnesium: 21
-    iron: 20
-    folate: 16
-    phosphorus: 16
+    thiamin: 24
+    magnesium: 22
+    iron: 21
+    folate: 19
+    phosphorus: 17
     vitE: 15
-    zinc: 14
+    zinc: 15
     choline: 10
   processing:
     minimallyProcessedPct: 100
@@ -224,21 +224,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.647
+    load: 19.641
     estimatedShare: 0.002
     ratios:
-      oligos: 19.647
+      oligos: 19.641
       fructose: 4.417
       polyols: 0.024
       lactose: 0
     perServing:
-      fructan_g: 3.75
+      fructan_g: 3.748
       gos_g: 0.18
       excessFructose_g: 0.663
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0
-      total_g: 4.597
+      total_g: 4.596
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

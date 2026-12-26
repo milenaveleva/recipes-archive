@@ -174,16 +174,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 171
-    energyKj: 716
-    protein_g: 5.2
+    energyKcal: 177
+    energyKj: 741
+    protein_g: 5.1
     fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 40.6
+    carbs_g: 40.5
     fiber_g: 5.8
-    sugar_g: 28.5
-    sodium_mg: 28
-    availableCarb_g: 34.4
+    sugar_g: 29.2
+    sodium_mg: 27
+    availableCarb_g: 33.6
   glycemic:
     gi: 57
     gl: 19
@@ -205,20 +205,20 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 140.4
-    nr: 153
-    lim: 12.5
+    nrf: 135.8
+    nr: 147.9
+    lim: 12.1
     penalties:
       satFat: 0.5
-      freeSugar: 11.4
+      freeSugar: 11
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "pineapple"
-        pct: 32
+        pct: 33
       - name: "raw honey"
-        pct: 12
-      - name: "cherry tomatoes"
+        pct: 13
+      - name: "fresh orange juice"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -226,7 +226,7 @@ nutrition:
     vitC: 151
     manganese: 63
     copper: 50
-    niacin: 30
+    niacin: 29
     vitB6: 29
     riboflavin: 28
     pantothenicAcid: 26
@@ -237,7 +237,7 @@ nutrition:
     vitK: 15
     magnesium: 14
     vitE: 13
-    iron: 11
+    iron: 12
     phosphorus: 11
     selenium: 10
   processing:
@@ -250,28 +250,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.274
+    load: 10.273
     estimatedShare: 0
     ratios:
-      oligos: 10.274
+      oligos: 10.273
       fructose: 8.874
-      polyols: 3.643
+      polyols: 3.078
       lactose: 0
     perServing:
       fructan_g: 1.951
       gos_g: 0.104
       excessFructose_g: 1.331
       lactose_g: 0
-      sorbitol_g: 0.056
-      mannitol_g: 0.729
-      total_g: 4.17
+      sorbitol_g: 0.055
+      mannitol_g: 0.616
+      total_g: 4.056
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

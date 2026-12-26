@@ -36,7 +36,7 @@ ingredients:
     milliliters: 66.5406
     fdcId: 92008112
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.133
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil, for basting
     group: Fish
@@ -92,23 +92,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 673
-    energyKj: 2816
-    protein_g: 39.5
-    fat_g: 49
-    satFat_g: 7
-    carbs_g: 19.7
-    fiber_g: 5.3
-    sugar_g: 9.9
+    energyKcal: 603
+    energyKj: 2523
+    protein_g: 37.5
+    fat_g: 43.4
+    satFat_g: 6.2
+    carbs_g: 18.1
+    fiber_g: 5
+    sugar_g: 9
     sodium_mg: 735
-    availableCarb_g: 14.4
+    availableCarb_g: 13.1
   glycemic:
     gi: 29
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 1
@@ -116,35 +116,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 7
     band: moderate
-    nrf: 54.3
-    nr: 64.4
-    lim: 10
+    nrf: 58.7
+    nr: 69.3
+    lim: 10.6
     penalties:
-      satFat: 5.2
+      satFat: 5.1
       freeSugar: 0.1
-      sodium: 4.7
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 64
+        pct: 63
       - name: "pike-perch fillet"
-        pct: 24
+        pct: 25
       - name: "carrots"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 160
-    vitE: 97
-    niacin: 53
-    vitK: 45
+    vitE: 86
+    niacin: 51
+    vitK: 42
     potassium: 27
     magnesium: 19
     vitB6: 16
@@ -155,32 +155,32 @@ nutrition:
     riboflavin: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 98.7
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 1.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 10
     band: high
     lowFodmap: false
-    load: 3.65
-    estimatedShare: 0.379
+    load: 9.722
+    estimatedShare: 1
     ratios:
-      oligos: 3.65
+      oligos: 3.671
       fructose: 0
-      polyols: 1.875
+      polyols: 9.722
       lactose: 0
     perServing:
-      fructan_g: 0.701
+      fructan_g: 0.705
       gos_g: 0.029
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.375
-      total_g: 1.105
+      sorbitol_g: 0.201
+      mannitol_g: 1.944
+      total_g: 2.88
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -188,7 +188,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 100 g feta
@@ -112,23 +112,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2473
-    protein_g: 22.1
-    fat_g: 30
-    satFat_g: 9.9
-    carbs_g: 63.2
-    fiber_g: 8.7
-    sugar_g: 9.2
-    sodium_mg: 941
-    availableCarb_g: 54.5
+    energyKcal: 582
+    energyKj: 2436
+    protein_g: 21.6
+    fat_g: 29.5
+    satFat_g: 9.8
+    carbs_g: 61.6
+    fiber_g: 8.2
+    sugar_g: 9.9
+    sodium_mg: 939
+    availableCarb_g: 53.3
   glycemic:
-    gi: 49
-    gl: 26
+    gi: 48
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: C
     points: 3
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.8
-    nr: 51.1
-    lim: 15.3
+    nrf: 37.1
+    nr: 52.7
+    lim: 15.5
     penalties:
       satFat: 8.4
       freeSugar: 0.1
-      sodium: 6.9
+      sodium: 7
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 48
+        pct: 46
       - name: "feta"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -165,25 +165,25 @@ nutrition:
     manganese: 88
     copper: 66
     riboflavin: 60
-    vitC: 54
+    vitC: 59
     vitB6: 48
-    magnesium: 48
     phosphorus: 48
+    magnesium: 47
     folate: 42
     zinc: 42
     niacin: 39
-    vitE: 37
+    vitE: 35
     thiamin: 35
     vitB12: 35
     pantothenicAcid: 30
-    iron: 28
+    iron: 27
     selenium: 27
-    potassium: 24
-    calcium: 23
-    vitA: 14
+    potassium: 25
+    calcium: 22
+    vitA: 18
     choline: 14
   processing:
-    minimallyProcessedPct: 77.2
+    minimallyProcessedPct: 76.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -197,7 +197,7 @@ nutrition:
     ratios:
       oligos: 1.828
       fructose: 4.173
-      polyols: 0.75
+      polyols: 0.402
       lactose: 0.015
     perServing:
       fructan_g: 0.253
@@ -205,20 +205,20 @@ nutrition:
       excessFructose_g: 0.626
       lactose_g: 0.015
       sorbitol_g: 0.029
-      mannitol_g: 0.15
-      total_g: 1.297
+      mannitol_g: 0.08
+      total_g: 1.227
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

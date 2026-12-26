@@ -113,7 +113,7 @@ ingredients:
     unit: tbsp
     item: olive oil
     grams: 13.7
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 320 g brown rice, dry
@@ -129,8 +129,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2305
+    energyKcal: 546
+    energyKj: 2284
     protein_g: 20.8
     fat_g: 17.1
     satFat_g: 5.3
@@ -147,8 +147,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -160,17 +160,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.1
-    nr: 42.4
-    lim: 7.3
+    nrf: 35.4
+    nr: 42.8
+    lim: 7.4
     penalties:
-      satFat: 4.8
+      satFat: 4.9
       freeSugar: 0.1
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 53
+        pct: 52
       - name: "smoked tofu"
         pct: 20
       - name: "Hokkaido pumpkin"
@@ -187,18 +187,18 @@ nutrition:
     thiamin: 35
     zinc: 31
     selenium: 30
+    pantothenicAcid: 27
     vitC: 23
-    pantothenicAcid: 23
-    iron: 23
     vitK: 22
+    iron: 22
     potassium: 21
-    vitE: 19
+    vitE: 18
     riboflavin: 15
     folate: 15
     vitA: 14
   processing:
-    minimallyProcessedPct: 73.6
-    ultraProcessedPct: 5.7
+    minimallyProcessedPct: 73
+    ultraProcessedPct: 6.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

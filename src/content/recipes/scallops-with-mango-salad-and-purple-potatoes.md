@@ -47,14 +47,14 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37.5
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
@@ -137,23 +137,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1542
-    protein_g: 18.8
-    fat_g: 22.1
-    satFat_g: 3.3
-    carbs_g: 26
-    fiber_g: 3.6
-    sugar_g: 8
+    energyKcal: 343
+    energyKj: 1435
+    protein_g: 18.2
+    fat_g: 19.1
+    satFat_g: 2.8
+    carbs_g: 26.3
+    fiber_g: 3.7
+    sugar_g: 8.2
     sodium_mg: 127
-    availableCarb_g: 22.4
+    availableCarb_g: 22.6
   glycemic:
     gi: 59
     gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: B
     points: 1
@@ -166,41 +166,41 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 46.1
-    nr: 52.1
-    lim: 6
+    nrf: 49.9
+    nr: 55.7
+    lim: 5.7
     penalties:
-      satFat: 4.5
+      satFat: 4.1
       freeSugar: 0.1
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 35
       - name: "small purple potatoes"
-        pct: 19
+        pct: 20
       - name: "scallops"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 40
-    vitE: 40
+    vitC: 45
     copper: 38
-    niacin: 30
-    vitB6: 22
+    vitE: 35
+    niacin: 29
+    vitB6: 23
     magnesium: 22
     manganese: 22
-    vitK: 19
+    vitK: 20
     potassium: 17
     iron: 15
     thiamin: 12
+    folate: 12
     phosphorus: 12
-    folate: 11
   processing:
-    minimallyProcessedPct: 90.9
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -209,21 +209,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.003
-    estimatedShare: 0.012
+    load: 9.011
+    estimatedShare: 0.001
     ratios:
       oligos: 1.285
-      fructose: 8.92
-      polyols: 0.083
+      fructose: 9.001
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 0.206
       gos_g: 0.11
-      excessFructose_g: 1.338
+      excessFructose_g: 1.35
       lactose_g: 0
-      sorbitol_g: 0.017
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 1.671
+      total_g: 1.669
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

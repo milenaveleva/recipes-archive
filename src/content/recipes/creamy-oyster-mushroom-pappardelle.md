@@ -116,19 +116,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 538
-    energyKj: 2250
-    protein_g: 20.9
+    energyKcal: 535
+    energyKj: 2237
+    protein_g: 20.7
     fat_g: 23.5
     satFat_g: 4.9
-    carbs_g: 67.9
+    carbs_g: 65.3
     fiber_g: 10.1
-    sugar_g: 4.4
+    sugar_g: 4.2
     sodium_mg: 320
-    availableCarb_g: 57.4
+    availableCarb_g: 55
   glycemic:
     gi: 48
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -147,17 +147,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.3
-    nr: 40.4
+    nrf: 32.6
+    nr: 39.8
     lim: 7.2
     penalties:
       satFat: 4.5
-      freeSugar: 0.1
+      freeSugar: 0
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat pappardelle"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
         pct: 20
       - name: "plant-based cooking cream"
@@ -174,7 +174,7 @@ nutrition:
     pantothenicAcid: 40
     phosphorus: 38
     zinc: 35
-    vitE: 34
+    vitE: 30
     thiamin: 30
     magnesium: 29
     iron: 24
@@ -185,8 +185,8 @@ nutrition:
     vitC: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 79.5
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 79.4
+    ultraProcessedPct: 11
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -202,21 +202,20 @@ nutrition:
     ratios:
       oligos: 4.158
       fructose: 0.388
-      polyols: 0.8
-      lactose: 0.019
+      polyols: 1
+      lactose: 0.113
     perServing:
       fructan_g: 0.718
       gos_g: 0.24
       excessFructose_g: 0.058
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0.041
-      mannitol_g: 0.16
-      total_g: 1.236
+      mannitol_g: 0.2
+      total_g: 1.37
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -224,6 +223,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

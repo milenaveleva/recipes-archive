@@ -125,16 +125,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 916
-    protein_g: 12.7
+    energyKcal: 225
+    energyKj: 942
+    protein_g: 12.6
     fat_g: 11.9
     satFat_g: 1.1
-    carbs_g: 20.9
+    carbs_g: 20.6
     fiber_g: 7.2
-    sugar_g: 3.6
+    sugar_g: 3.5
     sodium_mg: 313
-    availableCarb_g: 13.7
+    availableCarb_g: 13.4
   glycemic:
     gi: 43
     gl: 5
@@ -149,26 +149,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 7
     band: moderate
-    nrf: 74.4
-    nr: 83.3
-    lim: 8.9
+    nrf: 72.1
+    nr: 80.8
+    lim: 8.6
     penalties:
-      satFat: 2.6
+      satFat: 2.5
       freeSugar: 0.1
-      sodium: 6.2
+      sodium: 6
     coverage: 1
     energySources:
       - name: "hemp hearts"
-        pct: 51
+        pct: 53
       - name: "white beans"
-        pct: 17
+        pct: 16
       - name: "artichoke hearts in brine"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,7 +190,7 @@ nutrition:
     vitC: 14
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 82.7
+    minimallyProcessedPct: 83.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -199,28 +199,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.618
-    estimatedShare: 0.616
+    load: 30.519
+    estimatedShare: 0.614
     ratios:
-      oligos: 30.618
+      oligos: 30.519
       fructose: 0.316
-      polyols: 0.003
+      polyols: 0
       lactose: 0.014
     perServing:
-      fructan_g: 4.962
+      fructan_g: 4.943
       gos_g: 1.343
       excessFructose_g: 0.047
       lactose_g: 0.014
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.367
+      total_g: 6.347
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

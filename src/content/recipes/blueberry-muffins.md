@@ -39,7 +39,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 223 g sugar, divided
@@ -89,11 +89,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1087
+    energyKcal: 264
+    energyKj: 1105
     protein_g: 3.1
     fat_g: 8.7
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 43.7
     fiber_g: 1.7
     sugar_g: 22.2
@@ -119,12 +119,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -0.5
+    nrf: -0.4
     nr: 17.8
-    lim: 18.3
+    lim: 18.2
     penalties:
-      satFat: 2.7
-      freeSugar: 14.3
+      satFat: 2.9
+      freeSugar: 14
       sodium: 1.3
     coverage: 1
     energySources:
@@ -140,7 +140,7 @@ nutrition:
     manganese: 48
     phosphorus: 14
     niacin: 13
-    vitE: 11
+    vitE: 12
     vitB6: 11
   processing:
     minimallyProcessedPct: 98.3
@@ -172,6 +172,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

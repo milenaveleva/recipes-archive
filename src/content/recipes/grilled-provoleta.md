@@ -84,9 +84,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 616
-    energyKj: 2578
-    protein_g: 29.4
+    energyKcal: 602
+    energyKj: 2517
+    protein_g: 28.5
     fat_g: 25.9
     satFat_g: 12.6
     carbs_g: 66.5
@@ -115,13 +115,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16.6
-    nr: 33.4
-    lim: 16.8
+    nrf: 16.7
+    nr: 33.9
+    lim: 17.2
     penalties:
-      satFat: 10.2
+      satFat: 10.5
       freeSugar: 0
-      sodium: 6.6
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -134,7 +134,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 92
-    niacin: 63
+    niacin: 62
     thiamin: 56
     calcium: 49
     phosphorus: 46
@@ -149,7 +149,7 @@ nutrition:
     vitE: 16
     iron: 10
   processing:
-    minimallyProcessedPct: 11.4
+    minimallyProcessedPct: 11.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

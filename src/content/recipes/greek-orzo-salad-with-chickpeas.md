@@ -44,7 +44,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 English cucumber, finely diced
@@ -173,19 +173,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2598
+    energyKcal: 615
+    energyKj: 2575
     protein_g: 26.8
-    fat_g: 19.3
+    fat_g: 19.4
     satFat_g: 4
-    carbs_g: 92.9
-    fiber_g: 14.7
-    sugar_g: 13.8
-    sodium_mg: 579
-    availableCarb_g: 78.2
+    carbs_g: 90.8
+    fiber_g: 14.6
+    sugar_g: 14.1
+    sodium_mg: 578
+    availableCarb_g: 76.2
   glycemic:
     gi: 45
-    gl: 34
+    gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -204,9 +204,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.5
-    nr: 44
-    lim: 7.5
+    nrf: 38.1
+    nr: 45.7
+    lim: 7.6
     penalties:
       satFat: 3.2
       freeSugar: 0.3
@@ -216,7 +216,7 @@ nutrition:
       - name: "whole-wheat orzo"
         pct: 45
       - name: "chickpeas"
-        pct: 17
+        pct: 16
       - name: "Greek yogurt"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -227,7 +227,7 @@ nutrition:
     selenium: 129
     copper: 71
     niacin: 63
-    vitC: 45
+    vitC: 48
     folate: 40
     phosphorus: 38
     riboflavin: 37
@@ -236,11 +236,12 @@ nutrition:
     thiamin: 34
     pantothenicAcid: 33
     vitB6: 28
-    iron: 28
+    iron: 27
     vitB12: 26
-    vitE: 19
+    vitE: 21
     potassium: 18
     calcium: 14
+    vitA: 11
   processing:
     minimallyProcessedPct: 92.3
     ultraProcessedPct: 0.5
@@ -253,26 +254,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.702
+    load: 7.705
     estimatedShare: 0.101
     ratios:
-      oligos: 7.702
+      oligos: 7.705
       fructose: 2.558
-      polyols: 0.502
-      lactose: 2.13
+      polyols: 0.036
+      lactose: 3.267
     perServing:
-      fructan_g: 1.459
+      fructan_g: 1.46
       gos_g: 0.289
       excessFructose_g: 0.384
-      lactose_g: 2.13
+      lactose_g: 3.267
       sorbitol_g: 0
-      mannitol_g: 0.1
-      total_g: 4.362
+      mannitol_g: 0.007
+      total_g: 5.406
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

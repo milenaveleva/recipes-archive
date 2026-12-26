@@ -205,16 +205,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 633
-    energyKj: 2648
-    protein_g: 20.2
+    energyKcal: 613
+    energyKj: 2565
+    protein_g: 20.1
     fat_g: 2.6
     satFat_g: 0.4
-    carbs_g: 137.5
+    carbs_g: 136.7
     fiber_g: 19.1
-    sugar_g: 13
+    sugar_g: 12.9
     sodium_mg: 458
-    availableCarb_g: 118.3
+    availableCarb_g: 117.7
   glycemic:
     gi: 74
     gl: 84
@@ -229,26 +229,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: moderate
-    nrf: 60.1
-    nr: 64.5
-    lim: 4.4
+    nrf: 62.3
+    nr: 66.8
+    lim: 4.5
     penalties:
       satFat: 0.3
       freeSugar: 0.9
-      sodium: 3.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "russet potatoes"
         pct: 67
       - name: "kidney beans"
-        pct: 15
+        pct: 14
       - name: "arrowroot flour"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -256,24 +256,24 @@ nutrition:
   micronutrients:
     vitC: 112
     vitB6: 108
-    copper: 103
+    copper: 104
     manganese: 68
     niacin: 65
     potassium: 64
-    iron: 47
-    thiamin: 46
-    magnesium: 45
+    iron: 48
+    thiamin: 47
+    magnesium: 46
     vitK: 44
-    pantothenicAcid: 37
-    phosphorus: 37
-    folate: 35
+    pantothenicAcid: 38
+    phosphorus: 38
+    folate: 37
     zinc: 26
-    riboflavin: 21
-    choline: 19
+    riboflavin: 22
+    choline: 18
     vitE: 14
     calcium: 12
   processing:
-    minimallyProcessedPct: 92.3
+    minimallyProcessedPct: 92.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -301,7 +301,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

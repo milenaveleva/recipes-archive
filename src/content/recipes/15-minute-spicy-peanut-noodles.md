@@ -127,19 +127,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 756
-    energyKj: 3162
+    energyKcal: 766
+    energyKj: 3204
     protein_g: 22
     fat_g: 39.8
     satFat_g: 7.2
-    carbs_g: 86.2
+    carbs_g: 83.2
     fiber_g: 6.5
     sugar_g: 13
     sodium_mg: 810
-    availableCarb_g: 79.7
+    availableCarb_g: 76.7
   glycemic:
     gi: 47
-    gl: 37
+    gl: 35
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -158,19 +158,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.3
-    nr: 25.5
-    lim: 11.1
+    nrf: 13.9
+    nr: 24.9
+    lim: 11
     penalties:
       satFat: 4.7
       freeSugar: 1.7
-      sodium: 4.7
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
-        pct: 45
+        pct: 47
       - name: "brown rice noodles"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,7 +178,7 @@ nutrition:
   micronutrients:
     niacin: 72
     manganese: 55
-    vitE: 47
+    vitE: 45
     magnesium: 45
     copper: 31
     vitB6: 24
@@ -191,7 +191,7 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 97.8
-    ultraProcessedPct: 0.8
+    ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -205,7 +205,7 @@ nutrition:
     estimatedShare: 0.26
     ratios:
       oligos: 7.925
-      fructose: 3.282
+      fructose: 3.277
       polyols: 0.012
       lactose: 0
     perServing:
@@ -215,7 +215,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.25
+      total_g: 2.249
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

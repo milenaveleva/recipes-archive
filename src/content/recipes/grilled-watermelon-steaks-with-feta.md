@@ -80,14 +80,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2198
+    energyKcal: 532
+    energyKj: 2227
     protein_g: 17.7
     fat_g: 38.2
     satFat_g: 13.7
     carbs_g: 31.1
     fiber_g: 2.9
-    sugar_g: 23.8
+    sugar_g: 23.9
     sodium_mg: 1387
     availableCarb_g: 27.5
   glycemic:
@@ -111,21 +111,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 7.4
-    nr: 33.4
-    lim: 26.1
+    nrf: 7.2
+    nr: 33
+    lim: 25.7
     penalties:
-      satFat: 13.1
+      satFat: 12.9
       freeSugar: 1.5
-      sodium: 11.5
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "feta"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 23
       - name: "thick slices watermelon"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,8 +150,8 @@ nutrition:
     folate: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 57.3
-    ultraProcessedPct: 4.1
+    minimallyProcessedPct: 58.1
+    ultraProcessedPct: 3.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,7 +166,7 @@ nutrition:
     ratios:
       oligos: 7.078
       fructose: 35.801
-      polyols: 3.6
+      polyols: 0.017
       lactose: 0.023
     perServing:
       fructan_g: 1.007
@@ -174,8 +174,8 @@ nutrition:
       excessFructose_g: 5.37
       lactose_g: 0.023
       sorbitol_g: 0.003
-      mannitol_g: 0.72
-      total_g: 7.78
+      mannitol_g: 0
+      total_g: 7.06
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

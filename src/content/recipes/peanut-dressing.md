@@ -90,8 +90,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1064
+    energyKcal: 266
+    energyKj: 1113
     protein_g: 7.8
     fat_g: 16.6
     satFat_g: 3.3
@@ -121,13 +121,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.9
-    nr: 30.4
-    lim: 8.5
+    nrf: 21
+    nr: 29.1
+    lim: 8.1
     penalties:
-      satFat: 6.6
+      satFat: 6.3
       freeSugar: 0.1
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -161,24 +161,24 @@ nutrition:
     estimatedShare: 0.887
     ratios:
       oligos: 0.991
-      fructose: 0.1
+      fructose: 0.084
       polyols: 0.338
       lactose: 0
     perServing:
       fructan_g: 0.236
       gos_g: 0.042
-      excessFructose_g: 0.015
+      excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0.068
       mannitol_g: 0
-      total_g: 0.36
+      total_g: 0.358
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

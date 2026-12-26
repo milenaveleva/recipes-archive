@@ -125,19 +125,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1639
-    protein_g: 15.6
-    fat_g: 19.3
+    energyKcal: 387
+    energyKj: 1621
+    protein_g: 15.3
+    fat_g: 19.2
     satFat_g: 2.3
-    carbs_g: 43.9
+    carbs_g: 42.4
     fiber_g: 8
-    sugar_g: 9.4
+    sugar_g: 9.2
     sodium_mg: 242
-    availableCarb_g: 35.9
+    availableCarb_g: 34.4
   glycemic:
     gi: 42
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -149,28 +149,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
-    nr: 50.7
-    lim: 5.9
+    nrf: 45.2
+    nr: 51.1
+    lim: 6
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0.3
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 33
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "hulled hemp seeds"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -205,7 +205,7 @@ nutrition:
     ratios:
       oligos: 13.767
       fructose: 1.459
-      polyols: 0.36
+      polyols: 0.1
       lactose: 0.01
     perServing:
       fructan_g: 2.483
@@ -213,8 +213,8 @@ nutrition:
       excessFructose_g: 0.219
       lactose_g: 0.01
       sorbitol_g: 0.006
-      mannitol_g: 0.072
-      total_g: 3.344
+      mannitol_g: 0.02
+      total_g: 3.292
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -222,11 +222,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -126,16 +126,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1468
-    protein_g: 11.5
-    fat_g: 3
+    energyKcal: 350
+    energyKj: 1463
+    protein_g: 11.4
+    fat_g: 2.9
     satFat_g: 0.6
-    carbs_g: 71.9
+    carbs_g: 71.7
     fiber_g: 4.7
-    sugar_g: 6.6
-    sodium_mg: 671
-    availableCarb_g: 67.2
+    sugar_g: 6.4
+    sodium_mg: 670
+    availableCarb_g: 67
   glycemic:
     gi: 76
     gl: 50
@@ -145,7 +145,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -157,40 +157,40 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24
-    nr: 33.4
-    lim: 9.4
+    nrf: 24.2
+    nr: 34.1
+    lim: 9.8
     penalties:
       satFat: 0.8
-      freeSugar: 0.3
+      freeSugar: 0.7
       sodium: 8.3
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 80
+        pct: 81
       - name: "potato starch"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 78
+    copper: 77
     manganese: 67
     niacin: 43
     thiamin: 25
     magnesium: 23
     zinc: 23
     selenium: 20
+    pantothenicAcid: 19
     folate: 19
     phosphorus: 18
     vitK: 17
     vitB6: 17
     iron: 17
-    pantothenicAcid: 16
-    vitC: 11
-    potassium: 11
+    vitC: 13
+    potassium: 13
   processing:
-    minimallyProcessedPct: 94.5
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 94.9
+    ultraProcessedPct: 2.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -200,31 +200,33 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.851
-    estimatedShare: 0.454
+    load: 7.87
+    estimatedShare: 0.455
     ratios:
-      oligos: 7.851
+      oligos: 7.87
       fructose: 2.375
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 1.622
-      gos_g: 0.104
+      fructan_g: 1.625
+      gos_g: 0.105
       excessFructose_g: 0.356
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 2.084
+      total_g: 2.088
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

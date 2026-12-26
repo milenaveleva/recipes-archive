@@ -78,49 +78,49 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1473
+    energyKcal: 311
+    energyKj: 1301
     protein_g: 1.4
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 94.7
-    fiber_g: 11
-    sugar_g: 75.2
+    carbs_g: 84
+    fiber_g: 8.8
+    sugar_g: 68.4
     sodium_mg: 6
-    availableCarb_g: 76.7
+    availableCarb_g: 66.6
   glycemic:
-    gi: 46
-    gl: 35
+    gi: 48
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: -0.9
-    nr: 22.7
-    lim: 23.5
+    nrf: -3.5
+    nr: 23.1
+    lim: 26.6
     penalties:
       satFat: 0.1
-      freeSugar: 23.4
+      freeSugar: 26.4
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "pears"
-        pct: 57
       - name: "honey"
-        pct: 43
+        pct: 53
+      - name: "pears"
+        pct: 47
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -137,29 +137,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 146.702
+    load: 145.608
     estimatedShare: 0
     ratios:
       oligos: 0.004
       fructose: 106.452
-      polyols: 40.25
+      polyols: 39.156
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0
       excessFructose_g: 15.968
       lactose_g: 0
-      sorbitol_g: 8.05
+      sorbitol_g: 7.831
       mannitol_g: 0
-      total_g: 24.019
+      total_g: 23.8
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

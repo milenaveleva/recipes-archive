@@ -53,7 +53,7 @@ ingredients:
     milliliters: 96.1142
     fdcId: 92008112
     matchConfidence: high
-    eatenFraction: 0.3
+    eatenFraction: 0.624
     cooking: fried
   - raw: 1 tsp ground black pepper
     group: Frying and seasoning
@@ -104,11 +104,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1203
-    protein_g: 33.3
-    fat_g: 11.7
-    satFat_g: 2.8
+    energyKcal: 341
+    energyKj: 1426
+    protein_g: 32.1
+    fat_g: 18.8
+    satFat_g: 3.8
     carbs_g: 11.7
     fiber_g: 1.6
     sugar_g: 1.9
@@ -128,38 +128,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 53.2
-    lim: 7.5
+    nrf: 38
+    nr: 45.7
+    lim: 7.8
     penalties:
-      satFat: 4.9
+      satFat: 5.6
       freeSugar: 0.1
-      sodium: 2.4
+      sodium: 2.1
     coverage: 1
     energySources:
-      - name: "hake fillets"
-        pct: 37
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 36
+      - name: "hake fillets"
+        pct: 29
       - name: "whole-wheat flour"
-        pct: 15
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 39
-    vitK: 38
+    vitK: 42
+    niacin: 38
     selenium: 26
     manganese: 24
+    vitE: 22
     vitB12: 20
     riboflavin: 18
-    vitE: 16
     magnesium: 15
     potassium: 15
     choline: 13
@@ -184,20 +184,19 @@ nutrition:
       oligos: 1.926
       fructose: 0.075
       polyols: 0
-      lactose: 0.978
+      lactose: 1.5
     perServing:
       fructan_g: 0.394
       gos_g: 0.048
       excessFructose_g: 0.011
-      lactose_g: 0.978
+      lactose_g: 1.5
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.431
+      total_g: 1.953
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

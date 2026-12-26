@@ -31,54 +31,54 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1181
+    energyKcal: 279
+    energyKj: 1168
     protein_g: 5.1
     fat_g: 9.7
-    satFat_g: 1.5
+    satFat_g: 1.6
     carbs_g: 45.2
-    fiber_g: 39.2
+    fiber_g: 4.9
     sugar_g: 1.8
-    sodium_mg: 7
-    availableCarb_g: 6
+    sodium_mg: 6
+    availableCarb_g: 40.4
   glycemic:
-    gi: 0
-    gl: 0
-    giBand: low
-    glBand: low
+    gi: 83
+    gl: 34
+    giBand: high
+    glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: -4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
-    nrf: 92
-    nr: 94.7
-    lim: 2.7
+    score: 7
+    band: moderate
+    nrf: 49.3
+    nr: 52.2
+    lim: 3
     penalties:
-      satFat: 2.6
+      satFat: 2.9
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "Yukon Gold potatoes"
-        pct: 72
+        pct: 71
       - name: "olive oil"
-        pct: 28
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -90,6 +90,7 @@ nutrition:
     manganese: 20
     magnesium: 15
     phosphorus: 13
+    vitE: 11
     thiamin: 10
     zinc: 10
   processing:
@@ -121,6 +122,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

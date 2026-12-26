@@ -39,7 +39,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 3 tbsp spring onion greens, finely chopped
@@ -83,11 +83,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 32
-    energyKj: 134
+    energyKcal: 33
+    energyKj: 139
     protein_g: 0.2
     fat_g: 1.8
-    satFat_g: 0.2
+    satFat_g: 0.3
     carbs_g: 4.3
     fiber_g: 0.7
     sugar_g: 3.1
@@ -113,21 +113,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 87.2
-    nr: 91.3
-    lim: 4.1
+    nrf: 84.8
+    nr: 89.2
+    lim: 4.4
     penalties:
-      satFat: 3.7
+      satFat: 4
       freeSugar: 0.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 47
+        pct: 46
       - name: "fresh pineapple"
-        pct: 29
+        pct: 30
       - name: "green kiwis"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -161,6 +161,7 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

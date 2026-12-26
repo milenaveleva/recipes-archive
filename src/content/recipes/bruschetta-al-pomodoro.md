@@ -93,8 +93,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 473
-    energyKj: 1980
+    energyKcal: 467
+    energyKj: 1954
     protein_g: 13.9
     fat_g: 33.3
     satFat_g: 6.8
@@ -124,19 +124,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.7
-    nr: 45.2
-    lim: 12.5
+    nrf: 33.1
+    nr: 45.8
+    lim: 12.7
     penalties:
-      satFat: 7.2
+      satFat: 7.3
       freeSugar: 0.8
-      sodium: 4.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 52
       - name: "slices whole-wheat bread"
-        pct: 27
+        pct: 26
       - name: "parmesan cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,8 +162,8 @@ nutrition:
     pantothenicAcid: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 60.2
-    ultraProcessedPct: 26.6
+    minimallyProcessedPct: 61.1
+    ultraProcessedPct: 25.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -179,22 +179,21 @@ nutrition:
       oligos: 3.61
       fructose: 5.427
       polyols: 0
-      lactose: 0.028
+      lactose: 0.14
     perServing:
       fructan_g: 0.684
       gos_g: 0.113
       excessFructose_g: 0.814
-      lactose_g: 0.028
+      lactose_g: 0.14
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.638
+      total_g: 1.751
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

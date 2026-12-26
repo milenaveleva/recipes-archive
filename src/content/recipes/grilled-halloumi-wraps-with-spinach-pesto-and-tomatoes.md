@@ -107,28 +107,28 @@ ingredients:
     quantity: 16
     item: cherry tomatoes
     grams: 272
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 721
-    energyKj: 3016
-    protein_g: 34
-    fat_g: 53.1
+    energyKcal: 716
+    energyKj: 2997
+    protein_g: 33.1
+    fat_g: 53.2
     satFat_g: 23.6
-    carbs_g: 28.9
-    fiber_g: 8.2
-    sugar_g: 5.2
-    sodium_mg: 1561
-    availableCarb_g: 20.7
+    carbs_g: 30.3
+    fiber_g: 8
+    sugar_g: 5.9
+    sodium_mg: 1560
+    availableCarb_g: 22.3
   glycemic:
     gi: 42
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: D
     points: 14
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.4
-    nr: 54.4
-    lim: 26
+    nrf: 29.8
+    nr: 56
+    lim: 26.2
     penalties:
-      satFat: 16.4
+      satFat: 16.5
       freeSugar: 0.2
-      sodium: 9.4
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 19
       - name: "whole-wheat tortillas"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -165,24 +165,24 @@ nutrition:
     calcium: 81
     selenium: 73
     phosphorus: 71
-    niacin: 54
-    vitE: 53
-    vitA: 51
+    vitE: 57
+    vitA: 55
+    niacin: 53
     riboflavin: 49
     copper: 43
     zinc: 42
     folate: 41
     magnesium: 39
+    vitC: 38
     thiamin: 37
     manganese: 37
-    vitC: 33
     vitB12: 25
-    iron: 21
+    iron: 20
     vitB6: 18
     potassium: 17
   processing:
-    minimallyProcessedPct: 32.9
-    ultraProcessedPct: 17.6
+    minimallyProcessedPct: 34.4
+    ultraProcessedPct: 16.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,15 +192,15 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.855
-    estimatedShare: 0.254
+    load: 1.859
+    estimatedShare: 0.253
     ratios:
-      oligos: 1.855
+      oligos: 1.859
       fructose: 1.473
       polyols: 0
       lactose: 1.014
     perServing:
-      fructan_g: 0.364
+      fructan_g: 0.365
       gos_g: 0.107
       excessFructose_g: 0.221
       lactose_g: 1.014
@@ -211,10 +211,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

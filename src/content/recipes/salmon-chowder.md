@@ -131,15 +131,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2256
+    energyKcal: 524
+    energyKj: 2193
     protein_g: 31
     fat_g: 27.4
     satFat_g: 8.3
     carbs_g: 42.6
     fiber_g: 6.3
     sugar_g: 8.4
-    sodium_mg: 567
+    sodium_mg: 581
     availableCarb_g: 33.8
   glycemic:
     gi: 46
@@ -162,49 +162,49 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    nr: 52.1
-    lim: 12.2
+    nrf: 43.6
+    nr: 56.3
+    lim: 12.7
     penalties:
-      satFat: 7.7
+      satFat: 7.9
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "skinless salmon fillet"
         pct: 44
       - name: "yellow potatoes"
         pct: 16
-      - name: "extra-virgin olive oil"
-        pct: 11
+      - name: "coconut milk beverage"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitB12: 135
-    niacin: 110
+    vitB12: 151
+    niacin: 116
+    vitB6: 74
     vitK: 72
-    vitB6: 69
-    selenium: 49
+    vitD: 56
+    selenium: 54
     vitA: 48
-    vitD: 44
-    copper: 43
-    phosphorus: 40
-    pantothenicAcid: 36
-    vitE: 35
-    vitC: 34
-    potassium: 31
-    thiamin: 29
+    pantothenicAcid: 46
+    copper: 45
+    phosphorus: 44
+    vitE: 41
+    vitC: 36
+    potassium: 34
+    thiamin: 31
+    riboflavin: 27
     folate: 26
-    riboflavin: 25
+    manganese: 25
     choline: 24
-    manganese: 23
-    magnesium: 22
-    iron: 15
+    magnesium: 24
+    iron: 16
     zinc: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 85
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 84.8
+    ultraProcessedPct: 11.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -214,32 +214,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.97
-    estimatedShare: 0
+    load: 14.885
+    estimatedShare: 0.209
     ratios:
-      oligos: 2.527
-      fructose: 1.51
-      polyols: 12.97
+      oligos: 2.532
+      fructose: 2.269
+      polyols: 14.885
       lactose: 0
     perServing:
-      fructan_g: 0.464
+      fructan_g: 0.465
       gos_g: 0.055
-      excessFructose_g: 0.227
+      excessFructose_g: 0.34
       lactose_g: 0
-      sorbitol_g: 0.25
-      mannitol_g: 2.594
-      total_g: 3.59
+      sorbitol_g: 0.187
+      mannitol_g: 2.977
+      total_g: 4.024
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

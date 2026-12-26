@@ -99,12 +99,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2324
-    protein_g: 19.2
+    energyKcal: 546
+    energyKj: 2285
+    protein_g: 18.8
     fat_g: 30.2
     satFat_g: 7.6
-    carbs_g: 52.5
+    carbs_g: 52.8
     fiber_g: 7.4
     sugar_g: 15.5
     sodium_mg: 45
@@ -129,17 +129,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.5
-    nr: 32.9
-    lim: 9.4
+    nrf: 23.8
+    nr: 33.3
+    lim: 9.5
     penalties:
-      satFat: 6.8
-      freeSugar: 2.2
+      satFat: 6.9
+      freeSugar: 2.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 30
       - name: "quark"

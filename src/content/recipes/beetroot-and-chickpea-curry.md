@@ -155,16 +155,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 610
-    energyKj: 2552
-    protein_g: 16.6
+    energyKcal: 611
+    energyKj: 2554
+    protein_g: 16.5
     fat_g: 19.8
     satFat_g: 9.3
-    carbs_g: 97.7
+    carbs_g: 97.2
     fiber_g: 11.3
-    sugar_g: 17
-    sodium_mg: 277
-    availableCarb_g: 86.4
+    sugar_g: 16.9
+    sodium_mg: 281
+    availableCarb_g: 85.9
   glycemic:
     gi: 64
     gl: 53
@@ -186,8 +186,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.7
-    nr: 39.4
+    nrf: 29.5
+    nr: 39.2
     lim: 9.7
     penalties:
       satFat: 7.6
@@ -197,33 +197,33 @@ nutrition:
     energySources:
       - name: "brown basmati rice"
         pct: 46
-      - name: "chickpeas"
-        pct: 13
       - name: "reduced-fat coconut milk"
-        pct: 13
+        pct: 14
+      - name: "chickpeas"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 142
+    manganese: 144
     copper: 89
-    niacin: 66
-    folate: 44
-    magnesium: 43
-    iron: 42
+    niacin: 65
+    folate: 46
+    magnesium: 44
+    iron: 43
     thiamin: 38
+    pantothenicAcid: 33
     phosphorus: 33
     vitB6: 29
-    pantothenicAcid: 28
     zinc: 28
     selenium: 28
-    vitE: 25
     potassium: 24
     vitC: 23
+    vitE: 22
     vitK: 20
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 81.6
-    ultraProcessedPct: 13.1
+    minimallyProcessedPct: 80.3
+    ultraProcessedPct: 14
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -237,17 +237,17 @@ nutrition:
     estimatedShare: 0.026
     ratios:
       oligos: 12.95
-      fructose: 3.488
+      fructose: 3.454
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.369
       gos_g: 0.38
-      excessFructose_g: 0.523
+      excessFructose_g: 0.518
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.272
+      total_g: 3.267
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

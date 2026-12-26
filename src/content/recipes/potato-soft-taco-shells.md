@@ -53,8 +53,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 131
-    energyKj: 547
+    energyKcal: 128
+    energyKj: 537
     protein_g: 3.3
     fat_g: 0.1
     satFat_g: 0
@@ -84,19 +84,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.4
-    nr: 58.3
-    lim: 4.9
+    nrf: 54.4
+    nr: 59.4
+    lim: 5
     penalties:
       satFat: 0.2
-      freeSugar: 4.4
+      freeSugar: 4.5
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "gold potatoes"
-        pct: 88
+        pct: 87
       - name: "raw honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -138,7 +138,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

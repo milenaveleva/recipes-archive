@@ -106,8 +106,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 97
-    energyKj: 407
+    energyKcal: 101
+    energyKj: 421
     protein_g: 1.4
     fat_g: 5.3
     satFat_g: 2.6
@@ -130,32 +130,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -7.7
-    nr: 23.7
-    lim: 31.4
+    nrf: -7.5
+    nr: 22.9
+    lim: 30.4
     penalties:
-      satFat: 13.4
-      freeSugar: 17.7
+      satFat: 12.9
+      freeSugar: 17.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "bittersweet chocolate (60–70 %)"
-        pct: 34
+        pct: 33
       - name: "semisweet chocolate (50–55 %)"
-        pct: 28
+        pct: 30
       - name: "light brown sugar"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 38.3
-    ultraProcessedPct: 61.7
+    minimallyProcessedPct: 37.3
+    ultraProcessedPct: 62.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -188,7 +188,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

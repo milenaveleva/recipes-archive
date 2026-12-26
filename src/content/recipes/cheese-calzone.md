@@ -124,9 +124,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 842
-    energyKj: 3523
-    protein_g: 41.2
+    energyKcal: 812
+    energyKj: 3395
+    protein_g: 40.2
     fat_g: 31.9
     satFat_g: 15.5
     carbs_g: 98.4
@@ -142,39 +142,39 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 5
     band: moderate
-    nrf: 28
-    nr: 40.3
-    lim: 12.4
+    nrf: 28.8
+    nr: 41.6
+    lim: 12.8
     penalties:
-      satFat: 9.2
+      satFat: 9.6
       freeSugar: 0.2
-      sodium: 3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 55
+        pct: 54
       - name: "mozzarella"
-        pct: 19
+        pct: 20
       - name: "ricotta"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 200
-    niacin: 89
+    niacin: 88
     copper: 76
     selenium: 73
     phosphorus: 66
@@ -193,8 +193,8 @@ nutrition:
     vitK: 18
     potassium: 17
   processing:
-    minimallyProcessedPct: 63.1
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 62.3
+    ultraProcessedPct: 9.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -209,25 +209,23 @@ nutrition:
     ratios:
       oligos: 5.947
       fructose: 1.301
-      polyols: 0.005
+      polyols: 0
       lactose: 2.383
     perServing:
       fructan_g: 1.341
       gos_g: 0.44
       excessFructose_g: 0.195
       lactose_g: 2.383
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.36
+      total_g: 4.359
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

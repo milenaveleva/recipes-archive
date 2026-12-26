@@ -61,8 +61,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1286
+    energyKcal: 305
+    energyKj: 1276
     protein_g: 8.5
     fat_g: 29.6
     satFat_g: 7.2
@@ -92,9 +92,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.4
-    nr: 31.4
-    lim: 17
+    nrf: 14.5
+    nr: 31.7
+    lim: 17.1
     penalties:
       satFat: 11.8
       freeSugar: 0
@@ -106,7 +106,7 @@ nutrition:
       - name: "Parmigiano Reggiano"
         pct: 22
       - name: "pecorino"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -116,7 +116,7 @@ nutrition:
     niacin: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 68.1
+    minimallyProcessedPct: 68.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -146,7 +146,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -79,23 +79,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1297
-    protein_g: 22.3
-    fat_g: 18.3
-    satFat_g: 10.6
-    carbs_g: 16.9
-    fiber_g: 5.2
-    sugar_g: 4.6
+    energyKcal: 299
+    energyKj: 1253
+    protein_g: 21
+    fat_g: 18.2
+    satFat_g: 10.5
+    carbs_g: 15.7
+    fiber_g: 4.9
+    sugar_g: 4.2
     sodium_mg: 737
-    availableCarb_g: 10.8
+    availableCarb_g: 10.1
   glycemic:
     gi: 45
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 31
+    measuredGiPct: 33
   nutriScore:
     grade: B
     points: 2
@@ -110,21 +110,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.4
-    nr: 109.8
-    lim: 27.4
+    nrf: 84
+    nr: 112.3
+    lim: 28.3
     penalties:
-      satFat: 17
+      satFat: 17.6
       freeSugar: 0
-      sodium: 10.3
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "blue cheese"
-        pct: 33
+        pct: 34
       - name: "Parmesan"
-        pct: 32
+        pct: 31
       - name: "broccoli florets"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -133,7 +133,7 @@ nutrition:
     calcium: 42
     riboflavin: 37
     phosphorus: 35
-    niacin: 32
+    niacin: 31
     selenium: 31
     folate: 27
     vitA: 24
@@ -150,37 +150,36 @@ nutrition:
     copper: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 30.9
+    minimallyProcessedPct: 30.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.533
-    estimatedShare: 0
+    load: 6.223
+    estimatedShare: 0.66
     ratios:
       oligos: 1.646
       fructose: 2.533
-      polyols: 4
+      polyols: 3.69
       lactose: 0.453
     perServing:
       fructan_g: 0.028
       gos_g: 0.309
       excessFructose_g: 0.38
       lactose_g: 0.453
-      sorbitol_g: 0.8
+      sorbitol_g: 0.738
       mannitol_g: 0
-      total_g: 1.97
+      total_g: 1.908
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

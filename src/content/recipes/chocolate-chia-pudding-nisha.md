@@ -94,23 +94,23 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 963
+    energyKcal: 233
+    energyKj: 975
     protein_g: 6.3
     fat_g: 10
     satFat_g: 1.2
-    carbs_g: 34
-    fiber_g: 10.5
-    sugar_g: 21
+    carbs_g: 33.9
+    fiber_g: 11.3
+    sugar_g: 19.8
     sodium_mg: 97
-    availableCarb_g: 23.5
+    availableCarb_g: 22.6
   glycemic:
     gi: 48
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: 0
@@ -118,25 +118,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 45.3
-    nr: 53.4
-    lim: 8.1
+    nrf: 46
+    nr: 54
+    lim: 8
     penalties:
       satFat: 2.5
-      freeSugar: 3.7
+      freeSugar: 3.6
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 40
+        pct: 39
       - name: "Medjool dates"
-        pct: 29
+        pct: 30
       - name: "almond milk"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -151,7 +151,7 @@ nutrition:
     iron: 15
     calcium: 11
   processing:
-    minimallyProcessedPct: 91.3
+    minimallyProcessedPct: 91.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -76,8 +76,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 131
-    energyKj: 549
+    energyKcal: 130
+    energyKj: 543
     protein_g: 0.6
     fat_g: 1.3
     satFat_g: 0.1
@@ -107,18 +107,18 @@ nutrition:
     score: 2
     band: poor
     nrf: -0.3
-    nr: 31.7
-    lim: 32
+    nr: 32.1
+    lim: 32.3
     penalties:
       satFat: 0.5
-      freeSugar: 28.4
+      freeSugar: 28.7
       sodium: 3.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 49
+        pct: 53
       - name: "wild blueberries"
-        pct: 34
+        pct: 29
       - name: "almond milk"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -126,7 +126,7 @@ nutrition:
   micronutrients:
     manganese: 116
   processing:
-    minimallyProcessedPct: 86.3
+    minimallyProcessedPct: 86
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

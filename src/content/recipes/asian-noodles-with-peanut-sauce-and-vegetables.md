@@ -169,19 +169,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 792
-    energyKj: 3314
-    protein_g: 24.4
+    energyKcal: 793
+    energyKj: 3316
+    protein_g: 24.3
     fat_g: 35.6
     satFat_g: 5.9
-    carbs_g: 102
+    carbs_g: 99
     fiber_g: 10.4
     sugar_g: 23.3
     sodium_mg: 888
-    availableCarb_g: 91.6
+    availableCarb_g: 88.6
   glycemic:
     gi: 49
-    gl: 43
+    gl: 41
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -200,8 +200,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.7
-    nr: 43.6
+    nrf: 31.3
+    nr: 43.2
     lim: 11.9
     penalties:
       satFat: 3.7
@@ -210,9 +210,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "wide brown rice noodles"
-        pct: 36
+        pct: 35
       - name: "peanut butter"
-        pct: 9
+        pct: 10
       - name: "eggs"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -223,8 +223,8 @@ nutrition:
     niacin: 55
     manganese: 51
     copper: 49
-    vitE: 45
     magnesium: 44
+    vitE: 43
     selenium: 37
     riboflavin: 32
     pantothenicAcid: 29
@@ -249,21 +249,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.607
+    load: 17.618
     estimatedShare: 0.057
     ratios:
-      oligos: 17.607
+      oligos: 17.618
       fructose: 5.824
-      polyols: 1
+      polyols: 5.185
       lactose: 0
     perServing:
-      fructan_g: 3.342
+      fructan_g: 3.344
       gos_g: 0.308
       excessFructose_g: 0.874
       lactose_g: 0
-      sorbitol_g: 0.002
-      mannitol_g: 0.2
-      total_g: 4.726
+      sorbitol_g: 0.109
+      mannitol_g: 1.037
+      total_g: 5.673
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -271,7 +271,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

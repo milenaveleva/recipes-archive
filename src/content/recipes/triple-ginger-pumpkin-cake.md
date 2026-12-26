@@ -122,8 +122,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1136
+    energyKcal: 272
+    energyKj: 1137
     protein_g: 3.2
     fat_g: 12.4
     satFat_g: 1.3
@@ -146,26 +146,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
     score: 4
     band: low
     nrf: 8.8
-    nr: 28.4
+    nr: 28.3
     lim: 19.5
     penalties:
       satFat: 2.4
-      freeSugar: 14.8
+      freeSugar: 14.7
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "canola oil"
         pct: 35
       - name: "brown rice flour"
-        pct: 25
+        pct: 24
       - name: "light brown sugar"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,7 +179,7 @@ nutrition:
     vitK: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 94.6
+    minimallyProcessedPct: 94.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -192,7 +192,7 @@ nutrition:
     estimatedShare: 1
     ratios:
       oligos: 0.246
-      fructose: 0.009
+      fructose: 0.006
       polyols: 1.262
       lactose: 0
     perServing:
@@ -202,19 +202,20 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.252
-      total_g: 0.307
+      total_g: 0.306
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -48,7 +48,7 @@ ingredients:
     group: Pastry
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp ice-cold water
@@ -152,18 +152,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1544
-    protein_g: 11
+    energyKcal: 364
+    energyKj: 1523
+    protein_g: 10.7
     fat_g: 17.1
     satFat_g: 4.7
-    carbs_g: 44.9
+    carbs_g: 44.8
     fiber_g: 4.5
     sugar_g: 23
     sodium_mg: 41
-    availableCarb_g: 39
+    availableCarb_g: 38.1
   glycemic:
-    gi: 60
+    gi: 61
     gl: 23
     giBand: medium
     glBand: high
@@ -182,17 +182,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.5
-    nr: 26.2
-    lim: 14.7
+    nrf: 11.8
+    nr: 26.7
+    lim: 14.9
     penalties:
-      satFat: 6.4
-      freeSugar: 7.8
+      satFat: 6.5
+      freeSugar: 7.9
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 20
       - name: "quark"
@@ -208,8 +208,8 @@ nutrition:
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.4
-    ultraProcessedPct: 8.6
+    minimallyProcessedPct: 91.2
+    ultraProcessedPct: 8.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -219,21 +219,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.249
+    load: 32.031
     estimatedShare: 0
     ratios:
-      oligos: 1.385
-      fructose: 24.103
-      polyols: 8.146
+      oligos: 1.384
+      fructose: 24.106
+      polyols: 7.924
       lactose: 1.25
     perServing:
       fructan_g: 0.23
       gos_g: 0.185
-      excessFructose_g: 3.615
+      excessFructose_g: 3.616
       lactose_g: 1.25
-      sorbitol_g: 1.629
+      sorbitol_g: 1.585
       mannitol_g: 0
-      total_g: 6.91
+      total_g: 6.866
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -54,11 +54,11 @@ ingredients:
     cooking: microwaved
   - raw: 1 tbsp cocoa powder, unsweetened
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: cocoa powder
     note: unsweetened
-    grams: 5.4
-    milliliters: 14.7868
+    grams: 7.3
+    milliliters: 20
     fdcId: 169593
     matchConfidence: medium
     cooking: microwaved
@@ -109,23 +109,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1190
+    energyKcal: 281
+    energyKj: 1175
     protein_g: 9.2
-    fat_g: 13.1
-    satFat_g: 5.7
-    carbs_g: 33.5
-    fiber_g: 4
-    sugar_g: 16.3
+    fat_g: 13.2
+    satFat_g: 5.8
+    carbs_g: 33.4
+    fiber_g: 4.2
+    sugar_g: 16.2
     sodium_mg: 72
-    availableCarb_g: 29.4
+    availableCarb_g: 29.2
   glycemic:
-    gi: 58
+    gi: 57
     gl: 16
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: C
     points: 3
@@ -139,26 +139,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.2
-    nr: 37.1
-    lim: 18.9
+    nrf: 18.9
+    nr: 38.2
+    lim: 19.3
     penalties:
-      satFat: 10
-      freeSugar: 7.8
+      satFat: 10.3
+      freeSugar: 7.9
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 42
+        pct: 41
       - name: "soy milk"
         pct: 26
-      - name: "cornstarch"
+      - name: "banana"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 73
-    manganese: 44
+    copper: 75
+    manganese: 45
     magnesium: 25
     iron: 21
     phosphorus: 17
@@ -167,13 +167,13 @@ nutrition:
     vitB6: 14
     potassium: 13
     zinc: 13
-    folate: 12
-    thiamin: 11
     selenium: 11
     vitK: 10
+    thiamin: 10
+    folate: 10
   processing:
-    minimallyProcessedPct: 31.8
-    ultraProcessedPct: 42.1
+    minimallyProcessedPct: 32.5
+    ultraProcessedPct: 41.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -195,9 +195,9 @@ nutrition:
       gos_g: 1.018
       excessFructose_g: 0.049
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0.01
-      total_g: 1.449
+      total_g: 1.453
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -194,19 +194,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 416
-    energyKj: 1742
-    protein_g: 15.4
-    fat_g: 16.2
-    satFat_g: 2.5
-    carbs_g: 56
-    fiber_g: 8.1
-    sugar_g: 14.8
+    energyKcal: 402
+    energyKj: 1682
+    protein_g: 15
+    fat_g: 16.1
+    satFat_g: 2.4
+    carbs_g: 53.5
+    fiber_g: 7.9
+    sugar_g: 13.9
     sodium_mg: 381
-    availableCarb_g: 47
+    availableCarb_g: 44.9
   glycemic:
     gi: 61
-    gl: 28
+    gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -225,29 +225,29 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.7
-    nr: 86.3
-    lim: 8.7
+    nrf: 78.3
+    nr: 87.3
+    lim: 9
     penalties:
-      satFat: 2.9
-      freeSugar: 1.7
-      sodium: 4
+      satFat: 3
+      freeSugar: 1.8
+      sodium: 4.1
     coverage: 1
     energySources:
-      - name: "whole-wheat bread rolls"
-        pct: 23
       - name: "sunflower oil"
+        pct: 23
+      - name: "whole-wheat bread rolls"
         pct: 22
-      - name: "whole-wheat flour"
-        pct: 11
+      - name: "pumpkin"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 112
     manganese: 76
     vitK: 66
-    vitE: 56
     copper: 51
+    vitE: 49
     vitC: 44
     selenium: 44
     niacin: 40
@@ -256,16 +256,16 @@ nutrition:
     phosphorus: 26
     magnesium: 25
     potassium: 25
-    pantothenicAcid: 24
     vitB6: 24
     iron: 24
+    pantothenicAcid: 23
     zinc: 21
     folate: 18
     choline: 18
     calcium: 14
   processing:
-    minimallyProcessedPct: 69.4
-    ultraProcessedPct: 26.7
+    minimallyProcessedPct: 69.7
+    ultraProcessedPct: 26.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -276,21 +276,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.756
-    estimatedShare: 0.541
+    load: 11.311
+    estimatedShare: 0.766
     ratios:
-      oligos: 9.161
-      fructose: 4.182
-      polyols: 10.756
+      oligos: 9.167
+      fructose: 6.362
+      polyols: 11.311
       lactose: 0.071
     perServing:
-      fructan_g: 1.683
+      fructan_g: 1.684
       gos_g: 0.301
-      excessFructose_g: 0.627
+      excessFructose_g: 0.954
       lactose_g: 0.071
-      sorbitol_g: 0.055
-      mannitol_g: 2.151
-      total_g: 4.889
+      sorbitol_g: 0.084
+      mannitol_g: 2.262
+      total_g: 5.357
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -298,7 +298,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

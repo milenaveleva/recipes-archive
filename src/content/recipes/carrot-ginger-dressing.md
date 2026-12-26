@@ -82,8 +82,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 880
+    energyKcal: 209
+    energyKj: 875
     protein_g: 0.4
     fat_g: 19.1
     satFat_g: 2.7
@@ -113,8 +113,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
-    nr: 31.7
+    nrf: 20.7
+    nr: 31.9
     lim: 11.2
     penalties:
       satFat: 6.4
@@ -123,7 +123,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 71
+        pct: 72
       - name: "toasted sesame oil"
         pct: 10
       - name: "honey"
@@ -144,30 +144,30 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.907
-    estimatedShare: 0
+    load: 2.038
+    estimatedShare: 0.094
     ratios:
-      oligos: 0.353
-      fructose: 1.907
-      polyols: 0.275
+      oligos: 0.356
+      fructose: 1.89
+      polyols: 1.426
       lactose: 0
     perServing:
-      fructan_g: 0.067
+      fructan_g: 0.068
       gos_g: 0.004
-      excessFructose_g: 0.286
+      excessFructose_g: 0.284
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.055
-      total_g: 0.412
+      sorbitol_g: 0.03
+      mannitol_g: 0.285
+      total_g: 0.67
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

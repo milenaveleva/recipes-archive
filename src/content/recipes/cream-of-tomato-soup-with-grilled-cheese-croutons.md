@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 64 g spring onion greens, chopped
@@ -73,7 +73,7 @@ ingredients:
     quantity: 4
     item: slices whole-wheat bread
     grams: 128
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: fried
   - raw: 56 g Greek yogurt
@@ -107,26 +107,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2395
-    protein_g: 21.1
-    fat_g: 33.9
-    satFat_g: 10.5
-    carbs_g: 48.6
-    fiber_g: 8.4
-    sugar_g: 19.7
-    sodium_mg: 691
-    availableCarb_g: 40.2
+    energyKcal: 553
+    energyKj: 2312
+    protein_g: 21
+    fat_g: 34.7
+    satFat_g: 10.8
+    carbs_g: 43.3
+    fiber_g: 8.3
+    sugar_g: 19.9
+    sodium_mg: 736
+    availableCarb_g: 35
   glycemic:
-    gi: 44
-    gl: 17
+    gi: 50
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -138,46 +138,46 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38
-    nr: 58.4
-    lim: 20.4
+    nrf: 39.3
+    nr: 61.1
+    lim: 21.9
     penalties:
-      satFat: 9.2
-      freeSugar: 6
-      sodium: 5.2
+      satFat: 9.8
+      freeSugar: 6.3
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "cheddar cheese"
-        pct: 27
+        pct: 28
       - name: "slices whole-wheat bread"
-        pct: 20
+        pct: 19
       - name: "canned whole peeled tomatoes in juice"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 70
-    copper: 69
-    selenium: 58
-    manganese: 58
-    niacin: 40
+    vitE: 72
+    copper: 67
+    manganese: 66
+    niacin: 44
+    selenium: 43
+    vitK: 40
     vitA: 38
-    vitK: 38
-    calcium: 35
-    iron: 33
+    calcium: 37
+    phosphorus: 33
     vitC: 32
-    phosphorus: 32
-    potassium: 29
-    zinc: 27
-    magnesium: 25
-    riboflavin: 24
-    thiamin: 18
-    vitB6: 17
-    pantothenicAcid: 16
+    iron: 31
+    potassium: 30
+    zinc: 28
+    riboflavin: 27
+    magnesium: 26
+    thiamin: 20
+    vitB6: 15
+    pantothenicAcid: 14
     vitB12: 14
   processing:
-    minimallyProcessedPct: 28.7
-    ultraProcessedPct: 53.4
+    minimallyProcessedPct: 29.9
+    ultraProcessedPct: 53.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -189,21 +189,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.978
+    load: 10.983
     estimatedShare: 0
     ratios:
-      oligos: 1.763
-      fructose: 8.978
+      oligos: 1.668
+      fructose: 10.983
       polyols: 0
-      lactose: 0.538
+      lactose: 0.797
     perServing:
-      fructan_g: 0.231
-      gos_g: 0.242
-      excessFructose_g: 1.347
-      lactose_g: 0.538
+      fructan_g: 0.214
+      gos_g: 0.23
+      excessFructose_g: 1.647
+      lactose_g: 0.797
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.358
+      total_g: 2.889
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -211,7 +211,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

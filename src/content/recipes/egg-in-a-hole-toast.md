@@ -29,7 +29,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -82,11 +82,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1292
-    protein_g: 15.4
-    fat_g: 21.6
-    satFat_g: 6.7
+    energyKcal: 298
+    energyKj: 1248
+    protein_g: 15.1
+    fat_g: 21.2
+    satFat_g: 6.6
     carbs_g: 12.6
     fiber_g: 1.8
     sugar_g: 1.5
@@ -113,13 +113,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18
-    nr: 38.8
-    lim: 20.8
+    nrf: 17.1
+    nr: 38.6
+    lim: 21.5
     penalties:
-      satFat: 10.8
+      satFat: 11.1
       freeSugar: 0.7
-      sodium: 9.3
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -135,10 +135,10 @@ nutrition:
     manganese: 28
     riboflavin: 27
     choline: 25
-    vitE: 24
     niacin: 24
     vitB12: 23
     phosphorus: 21
+    vitE: 20
     calcium: 18
     pantothenicAcid: 17
     zinc: 17
@@ -147,8 +147,8 @@ nutrition:
     copper: 13
     thiamin: 11
   processing:
-    minimallyProcessedPct: 53.9
-    ultraProcessedPct: 46.1
+    minimallyProcessedPct: 54
+    ultraProcessedPct: 46
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -162,7 +162,7 @@ nutrition:
     load: 2.176
     estimatedShare: 0
     ratios:
-      oligos: 1.879
+      oligos: 1.878
       fructose: 2.176
       polyols: 0
       lactose: 0.003

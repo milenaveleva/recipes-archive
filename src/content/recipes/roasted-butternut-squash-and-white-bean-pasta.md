@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 1/2 large onion, quartered
@@ -181,25 +181,25 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 579
-    energyKj: 2421
+    energyKj: 2422
     protein_g: 25.5
     fat_g: 3.4
-    satFat_g: 0.5
-    carbs_g: 123.6
-    fiber_g: 20.6
-    sugar_g: 13.2
-    sodium_mg: 182
-    availableCarb_g: 103
+    satFat_g: 0.6
+    carbs_g: 121.6
+    fiber_g: 20.4
+    sugar_g: 13.7
+    sodium_mg: 180
+    availableCarb_g: 101.2
   glycemic:
     gi: 47
-    gl: 46
+    gl: 45
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -211,8 +211,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 86.9
-    nr: 89
+    nrf: 88.9
+    nr: 90.9
     lim: 2
     penalties:
       satFat: 0.5
@@ -221,35 +221,35 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 49
+        pct: 48
       - name: "butternut squash"
-        pct: 19
+        pct: 21
       - name: "cannellini beans"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 169
-    vitA: 144
+    vitA: 149
     selenium: 124
     copper: 95
     thiamin: 85
     niacin: 82
-    vitC: 74
+    vitC: 79
     magnesium: 54
     vitB6: 53
     folate: 52
     pantothenicAcid: 44
     zinc: 41
     phosphorus: 40
-    iron: 38
-    potassium: 35
-    vitE: 30
+    iron: 37
+    potassium: 36
+    vitE: 33
     riboflavin: 23
     calcium: 16
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -260,21 +260,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.963
+    load: 18.967
     estimatedShare: 0.188
     ratios:
-      oligos: 18.963
+      oligos: 18.967
       fructose: 2.403
       polyols: 16.094
       lactose: 0
     perServing:
-      fructan_g: 3.569
+      fructan_g: 3.57
       gos_g: 0.463
       excessFructose_g: 0.36
       lactose_g: 0
-      sorbitol_g: 0.004
+      sorbitol_g: 0.002
       mannitol_g: 3.219
-      total_g: 7.615
+      total_g: 7.614
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

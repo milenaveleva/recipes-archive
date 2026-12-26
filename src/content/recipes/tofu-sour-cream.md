@@ -90,8 +90,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 560
+    energyKcal: 143
+    energyKj: 598
     protein_g: 15
     fat_g: 7.5
     satFat_g: 1.1
@@ -119,15 +119,15 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 8
-    band: high
-    nrf: 79.6
-    nr: 87.2
-    lim: 7.6
+    score: 7
+    band: moderate
+    nrf: 74.7
+    nr: 81.7
+    lim: 7.1
     penalties:
-      satFat: 4
+      satFat: 3.8
       freeSugar: 0.3
-      sodium: 3.2
+      sodium: 3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -148,7 +148,7 @@ nutrition:
     magnesium: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 5.2
+    minimallyProcessedPct: 5.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -162,7 +162,7 @@ nutrition:
     ratios:
       oligos: 1.905
       fructose: 0.097
-      polyols: 0.002
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.255
@@ -171,7 +171,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.481
+      total_g: 0.48
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

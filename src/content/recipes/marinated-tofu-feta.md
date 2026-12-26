@@ -46,7 +46,7 @@ ingredients:
     quantity: 2
     item: strips lemon peel
     grams: 4
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 130
-    energyKj: 542
+    energyKcal: 135
+    energyKj: 564
     protein_g: 10.4
     fat_g: 9.5
     satFat_g: 1.4
@@ -120,19 +120,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.6
-    nr: 68.5
-    lim: 5.8
+    nrf: 60.2
+    nr: 65.8
+    lim: 5.6
     penalties:
-      satFat: 5.2
+      satFat: 5
       freeSugar: 0.3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 63
+        pct: 65
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -144,7 +144,7 @@ nutrition:
     niacin: 14
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 37
+    minimallyProcessedPct: 35.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -158,14 +158,14 @@ nutrition:
     ratios:
       oligos: 0.417
       fructose: 0.145
-      polyols: 0.004
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.027
       gos_g: 0.097
       excessFructose_g: 0.022
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
       total_g: 0.146
     method: FODMAP v2 (Varney 2017 cut-offs)

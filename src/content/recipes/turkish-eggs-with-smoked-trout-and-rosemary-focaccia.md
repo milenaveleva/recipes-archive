@@ -132,14 +132,14 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 991
-    energyKj: 4148
+    energyKcal: 978
+    energyKj: 4094
     protein_g: 43.3
     fat_g: 71.7
     satFat_g: 13.9
     carbs_g: 42.6
     fiber_g: 5.5
-    sugar_g: 8.5
+    sugar_g: 8.1
     sodium_mg: 1198
     availableCarb_g: 37.2
   glycemic:
@@ -163,11 +163,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.5
-    nr: 34.3
-    lim: 12.9
+    nrf: 20.3
+    nr: 33.4
+    lim: 13
     penalties:
-      satFat: 7
+      satFat: 7.1
       freeSugar: 0.6
       sodium: 5.3
     coverage: 1
@@ -183,8 +183,8 @@ nutrition:
   micronutrients:
     selenium: 133
     vitB12: 129
-    vitE: 106
     niacin: 93
+    vitE: 92
     manganese: 88
     riboflavin: 72
     pantothenicAcid: 63
@@ -204,9 +204,9 @@ nutrition:
     potassium: 17
     vitC: 10
   processing:
-    minimallyProcessedPct: 71
-    ultraProcessedPct: 20.3
-    band: highly-processed
+    minimallyProcessedPct: 71.6
+    ultraProcessedPct: 19.6
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat rosemary focaccia"
@@ -221,15 +221,15 @@ nutrition:
       oligos: 4.779
       fructose: 6.162
       polyols: 0.002
-      lactose: 2.616
+      lactose: 4.008
     perServing:
       fructan_g: 0.91
       gos_g: 0.165
       excessFructose_g: 0.924
-      lactose_g: 2.616
+      lactose_g: 4.008
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.616
+      total_g: 6.008
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

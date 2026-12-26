@@ -48,7 +48,7 @@ ingredients:
     unit: g
     item: quick oats
     grams: 90
-    fdcId: 82032140
+    fdcId: 84006143
     matchConfidence: medium
     cooking: baked
     starchForm: biscuit
@@ -65,17 +65,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 112
-    energyKj: 468
-    protein_g: 1.4
-    fat_g: 7.9
+    energyKj: 467
+    protein_g: 1.5
+    fat_g: 7.8
     satFat_g: 4.4
-    carbs_g: 10.1
-    fiber_g: 2.3
+    carbs_g: 9.9
+    fiber_g: 2.2
     sugar_g: 2.9
     sodium_mg: 3
-    availableCarb_g: 7.8
+    availableCarb_g: 7.7
   glycemic:
-    gi: 48
+    gi: 47
     gl: 4
     giBand: low
     glBand: low
@@ -94,8 +94,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.3
-    nr: 25.9
+    nrf: 5.7
+    nr: 26.3
     lim: 20.6
     penalties:
       satFat: 19.6
@@ -104,19 +104,19 @@ nutrition:
     coverage: 1
     energySources:
       - name: "desiccated coconut"
-        pct: 35
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "quick oats"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 18
     copper: 13
   processing:
-    minimallyProcessedPct: 89.3
-    ultraProcessedPct: 10.7
+    minimallyProcessedPct: 89.7
+    ultraProcessedPct: 10.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -126,28 +126,35 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.546
-    estimatedShare: 0.267
+    load: 0.559
+    estimatedShare: 0.26
     ratios:
-      oligos: 0.546
+      oligos: 0.559
       fructose: 0.198
-      polyols: 0
+      polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 0.111
+      fructan_g: 0.115
       gos_g: 0.026
       excessFructose_g: 0.03
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.166
+      total_g: 0.173
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

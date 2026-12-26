@@ -116,19 +116,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 600
-    energyKj: 2512
+    energyKcal: 614
+    energyKj: 2570
     protein_g: 25.6
     fat_g: 41.9
     satFat_g: 5.5
-    carbs_g: 37.3
-    fiber_g: 4.8
+    carbs_g: 36.1
+    fiber_g: 4.7
     sugar_g: 6
-    sodium_mg: 2191
-    availableCarb_g: 32.5
+    sodium_mg: 2192
+    availableCarb_g: 31.4
   glycemic:
-    gi: 75
-    gl: 23
+    gi: 74
+    gl: 22
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -147,47 +147,47 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33
-    nr: 53.7
-    lim: 20.7
+    nrf: 30.4
+    nr: 50.7
+    lim: 20.3
     penalties:
-      satFat: 4.5
+      satFat: 4.4
       freeSugar: 0.3
-      sodium: 15.9
+      sodium: 15.5
     coverage: 1
     energySources:
       - name: "sunflower oil"
         pct: 34
       - name: "tofu"
-        pct: 28
+        pct: 29
       - name: "cornstarch"
-        pct: 16
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 83
-    vitE: 66
-    copper: 66
+    manganese: 84
+    copper: 67
     selenium: 52
     calcium: 51
+    vitE: 50
     pantothenicAcid: 42
+    vitB6: 39
     niacin: 37
     vitK: 35
     vitA: 34
     iron: 32
     magnesium: 30
+    vitC: 29
+    thiamin: 29
+    riboflavin: 29
     zinc: 29
-    phosphorus: 27
-    vitC: 26
-    folate: 22
-    thiamin: 21
-    riboflavin: 20
-    vitB6: 17
-    potassium: 15
+    phosphorus: 28
+    folate: 24
+    potassium: 16
     choline: 14
   processing:
-    minimallyProcessedPct: 66.4
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 64.6
+    ultraProcessedPct: 4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,25 +201,26 @@ nutrition:
     estimatedShare: 0.602
     ratios:
       oligos: 7.44
-      fructose: 0.168
+      fructose: 0.118
       polyols: 0.191
       lactose: 0
     perServing:
       fructan_g: 1.303
       gos_g: 0.32
-      excessFructose_g: 0.025
+      excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0.038
       mannitol_g: 0
-      total_g: 1.686
+      total_g: 1.678
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

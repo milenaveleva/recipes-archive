@@ -120,13 +120,13 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1094
+    energyKcal: 269
+    energyKj: 1124
     protein_g: 10.2
     fat_g: 12.6
     satFat_g: 2.4
-    carbs_g: 36.4
-    fiber_g: 12.6
+    carbs_g: 37.7
+    fiber_g: 13.9
     sugar_g: 17.8
     sodium_mg: 64
     availableCarb_g: 18.1
@@ -144,28 +144,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 9
     band: high
-    nrf: 125.6
-    nr: 138.1
-    lim: 12.5
+    nrf: 124
+    nr: 136.1
+    lim: 12.1
     penalties:
-      satFat: 4.6
-      freeSugar: 6.9
-      sodium: 1.1
+      satFat: 4.4
+      freeSugar: 6.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "avocados"
         pct: 46
       - name: "cauliflowers"
-        pct: 36
+        pct: 35
       - name: "raw honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -199,18 +199,18 @@ nutrition:
     load: 56.34
     estimatedShare: 0
     ratios:
-      oligos: 4.841
+      oligos: 4.869
       fructose: 6.29
       polyols: 56.34
       lactose: 0
     perServing:
-      fructan_g: 0.897
+      fructan_g: 0.902
       gos_g: 0.071
       excessFructose_g: 0.943
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 11.268
-      total_g: 13.185
+      total_g: 13.19
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 227 g tempeh, crumbled
@@ -215,23 +215,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2040
-    protein_g: 26.6
+    energyKcal: 501
+    energyKj: 2098
+    protein_g: 26.3
     fat_g: 15.4
     satFat_g: 7.4
-    carbs_g: 69.1
+    carbs_g: 72
     fiber_g: 15.1
-    sugar_g: 11.3
-    sodium_mg: 1123
-    availableCarb_g: 54
+    sugar_g: 10.7
+    sodium_mg: 1125
+    availableCarb_g: 56.9
   glycemic:
-    gi: 53
-    gl: 26
+    gi: 51
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: 0
@@ -246,47 +246,47 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.4
-    nr: 66.3
-    lim: 17.9
+    nrf: 47.7
+    nr: 65.2
+    lim: 17.5
     penalties:
-      satFat: 7.6
+      satFat: 7.4
       freeSugar: 0.3
-      sodium: 10
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 21
+        pct: 23
       - name: "baby potatoes"
-        pct: 18
-      - name: "cannellini beans"
-        pct: 13
+        pct: 17
+      - name: "reduced-fat coconut milk"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 155
-    manganese: 111
+    copper: 156
+    manganese: 113
     niacin: 83
     vitK: 78
     riboflavin: 73
     selenium: 68
+    pantothenicAcid: 52
     vitB6: 51
-    pantothenicAcid: 50
-    phosphorus: 44
-    vitC: 41
+    phosphorus: 45
+    vitC: 43
     thiamin: 41
-    magnesium: 39
-    potassium: 39
+    magnesium: 40
+    potassium: 40
     zinc: 38
     vitA: 36
     iron: 36
-    folate: 30
+    folate: 32
     calcium: 14
     choline: 13
     vitE: 11
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 16
+    minimallyProcessedPct: 82.6
+    ultraProcessedPct: 16.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -297,21 +297,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.772
+    load: 14.776
     estimatedShare: 0.167
     ratios:
-      oligos: 14.772
+      oligos: 14.776
       fructose: 0.502
-      polyols: 9.89
+      polyols: 12.043
       lactose: 0
     perServing:
-      fructan_g: 2.824
+      fructan_g: 2.825
       gos_g: 0.352
       excessFructose_g: 0.075
       lactose_g: 0
-      sorbitol_g: 0.104
-      mannitol_g: 1.978
-      total_g: 5.334
+      sorbitol_g: 0.143
+      mannitol_g: 2.409
+      total_g: 5.804
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

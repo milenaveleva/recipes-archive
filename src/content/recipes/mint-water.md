@@ -56,8 +56,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 176
+    energyKcal: 52
+    energyKj: 217
     protein_g: 0.3
     fat_g: 0.2
     satFat_g: 0
@@ -80,25 +80,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 98.9
-    nr: 140.4
-    lim: 41.4
+    nrf: 80.1
+    nr: 113.7
+    lim: 33.6
     penalties:
       satFat: 0.4
-      freeSugar: 38.9
-      sodium: 2.1
+      freeSugar: 31.5
+      sodium: 1.7
     coverage: 1
     energySources:
-      - name: "raw honey"
-        pct: 51
       - name: "lemon juice"
-        pct: 49
+        pct: 55
+      - name: "raw honey"
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

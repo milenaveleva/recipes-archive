@@ -26,19 +26,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 56
-    energyKj: 234
+    energyKcal: 51
+    energyKj: 212
     protein_g: 0.9
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 13.5
+    carbs_g: 12.2
     fiber_g: 1.2
-    sugar_g: 3
+    sugar_g: 2.7
     sodium_mg: 21
-    availableCarb_g: 12.3
+    availableCarb_g: 11
   glycemic:
     gi: 46
-    gl: 6
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -56,13 +56,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 86.8
-    nr: 88.6
-    lim: 1.8
+    nrf: 95.1
+    nr: 97.1
+    lim: 1.9
     penalties:
       satFat: 0.1
       freeSugar: 0
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "sweet potatoes"

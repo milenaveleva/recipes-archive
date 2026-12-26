@@ -117,9 +117,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 636
-    energyKj: 2660
-    protein_g: 26.6
+    energyKcal: 618
+    energyKj: 2584
+    protein_g: 25.9
     fat_g: 33.7
     satFat_g: 14.7
     carbs_g: 56.7
@@ -136,7 +136,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -149,18 +149,18 @@ nutrition:
     score: 5
     band: moderate
     nrf: 20.8
-    nr: 35.8
-    lim: 15
+    nr: 36.3
+    lim: 15.4
     penalties:
-      satFat: 11.5
+      satFat: 11.9
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 44
+        pct: 42
       - name: "trappista cheese"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,7 +168,7 @@ nutrition:
   micronutrients:
     manganese: 118
     phosphorus: 56
-    niacin: 52
+    niacin: 51
     selenium: 47
     zinc: 44
     vitK: 42
@@ -178,15 +178,15 @@ nutrition:
     riboflavin: 29
     vitB12: 29
     thiamin: 26
-    vitE: 24
+    vitE: 22
     iron: 20
     vitA: 17
     vitB6: 15
     pantothenicAcid: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 66.7
-    ultraProcessedPct: 23.2
+    minimallyProcessedPct: 66.1
+    ultraProcessedPct: 23.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

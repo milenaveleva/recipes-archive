@@ -214,19 +214,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 847
-    energyKj: 3544
-    protein_g: 30.6
-    fat_g: 35.5
+    energyKcal: 840
+    energyKj: 3513
+    protein_g: 30
+    fat_g: 35.3
     satFat_g: 6
-    carbs_g: 113.1
-    fiber_g: 20.4
+    carbs_g: 111.4
+    fiber_g: 21.6
     sugar_g: 25.2
     sodium_mg: 663
-    availableCarb_g: 92.2
+    availableCarb_g: 89.4
   glycemic:
-    gi: 62
-    gl: 56
+    gi: 61
+    gl: 54
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -245,19 +245,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.8
-    nr: 41.5
+    nrf: 32.4
+    nr: 42.2
     lim: 9.8
     penalties:
       satFat: 3.6
-      freeSugar: 2.8
+      freeSugar: 2.9
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 35
+        pct: 32
       - name: "avocado"
-        pct: 14
+        pct: 15
       - name: "shelled frozen edamame"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -283,8 +283,8 @@ nutrition:
     choline: 18
     calcium: 10
   processing:
-    minimallyProcessedPct: 88.7
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 88.6
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -294,21 +294,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.254
+    load: 7.234
     estimatedShare: 0.069
     ratios:
       oligos: 4.391
-      fructose: 6.871
-      polyols: 4.023
+      fructose: 6.851
+      polyols: 2.98
       lactose: 0
     perServing:
       fructan_g: 0.596
       gos_g: 0.494
-      excessFructose_g: 1.031
+      excessFructose_g: 1.028
       lactose_g: 0
       sorbitol_g: 0.076
-      mannitol_g: 0.805
-      total_g: 3.001
+      mannitol_g: 0.596
+      total_g: 2.79
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-06-30"
   dataSources:
@@ -316,7 +316,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

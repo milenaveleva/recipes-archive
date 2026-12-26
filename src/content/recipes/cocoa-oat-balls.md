@@ -56,8 +56,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 141
-    energyKj: 588
+    energyKcal: 139
+    energyKj: 583
     protein_g: 2.3
     fat_g: 8.7
     satFat_g: 1.4
@@ -80,15 +80,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
     nrf: 23.7
-    nr: 29.3
-    lim: 5.6
+    nr: 29.4
+    lim: 5.7
     penalties:
       satFat: 4.9
       freeSugar: 0.7
@@ -96,9 +96,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "fine rolled oats"
-        pct: 42
+        pct: 43
       - name: "dates"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -106,7 +106,7 @@ nutrition:
   micronutrients:
     manganese: 35
     copper: 16
-    vitE: 12
+    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -121,24 +121,23 @@ nutrition:
     estimatedShare: 0.011
     ratios:
       oligos: 0.447
-      fructose: 0.263
+      fructose: 0.253
       polyols: 0.055
       lactose: 0
     perServing:
       fructan_g: 0.082
       gos_g: 0.05
-      excessFructose_g: 0.04
+      excessFructose_g: 0.038
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
-      total_g: 0.182
+      total_g: 0.181
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

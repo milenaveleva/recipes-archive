@@ -36,10 +36,10 @@ ingredients:
     cooking: fried
   - raw: 1 tbsp low-sodium soy sauce
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: low-sodium soy sauce
-    grams: 13.5
-    milliliters: 14.7868
+    grams: 18.3
+    milliliters: 20
     fdcId: 172473
     matchConfidence: medium
     cooking: fried
@@ -116,26 +116,26 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 586
-    energyKj: 2452
-    protein_g: 25.7
-    fat_g: 20.9
+    energyKcal: 577
+    energyKj: 2413
+    protein_g: 25.6
+    fat_g: 20.7
     satFat_g: 3.1
-    carbs_g: 78.2
-    fiber_g: 6.6
-    sugar_g: 11.2
-    sodium_mg: 273
-    availableCarb_g: 71.6
+    carbs_g: 75.2
+    fiber_g: 6.5
+    sugar_g: 11
+    sodium_mg: 360
+    availableCarb_g: 68.8
   glycemic:
-    gi: 67
-    gl: 48
+    gi: 66
+    gl: 46
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -147,44 +147,44 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
-    nr: 52.3
-    lim: 7.5
+    nrf: 44.5
+    nr: 52.7
+    lim: 8.2
     penalties:
       satFat: 2.7
       freeSugar: 2.8
-      sodium: 2
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 49
+        pct: 46
       - name: "firm tofu"
-        pct: 25
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 194
+    manganese: 195
     copper: 77
     calcium: 59
     niacin: 54
     magnesium: 49
+    vitB6: 48
+    thiamin: 47
     vitC: 44
-    thiamin: 40
-    phosphorus: 36
+    phosphorus: 37
     zinc: 34
     selenium: 34
-    vitB6: 31
     iron: 27
     folate: 25
     pantothenicAcid: 23
     vitA: 20
-    vitE: 17
+    riboflavin: 19
     potassium: 16
-    riboflavin: 12
+    vitE: 15
   processing:
-    minimallyProcessedPct: 74.8
+    minimallyProcessedPct: 72.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -194,20 +194,20 @@ nutrition:
     band: moderate
     lowFodmap: false
     load: 1.295
-    estimatedShare: 0
+    estimatedShare: 0.521
     ratios:
-      oligos: 1.272
-      fructose: 1.152
+      oligos: 1.295
+      fructose: 1.119
       polyols: 0.143
       lactose: 0
     perServing:
-      fructan_g: 0.11
+      fructan_g: 0.117
       gos_g: 0.258
-      excessFructose_g: 0.173
+      excessFructose_g: 0.168
       lactose_g: 0
       sorbitol_g: 0.029
       mannitol_g: 0
-      total_g: 0.569
+      total_g: 0.571
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -217,8 +217,10 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

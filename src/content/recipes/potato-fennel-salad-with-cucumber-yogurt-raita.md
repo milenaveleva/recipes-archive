@@ -39,7 +39,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 340 g English cucumber
@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 491
+    energyKcal: 118
+    energyKj: 492
     protein_g: 3.4
-    fat_g: 5.1
+    fat_g: 5
     satFat_g: 1.4
     carbs_g: 15.8
     fiber_g: 2.4
     sugar_g: 3.7
     sodium_mg: 32
-    availableCarb_g: 13.4
+    availableCarb_g: 13.5
   glycemic:
     gi: 66
     gl: 9
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.2
-    nr: 56.4
-    lim: 7.3
+    nrf: 49.1
+    nr: 56.5
+    lim: 7.5
     penalties:
-      satFat: 5.9
+      satFat: 6.1
       freeSugar: 0.2
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "small waxy potatoes"
-        pct: 37
+        pct: 36
       - name: "olive oil"
-        pct: 25
+        pct: 26
       - name: "lactose-free plain yogurt"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,21 +170,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.347
+    load: 0.34
     estimatedShare: 0
     ratios:
       oligos: 0.091
-      fructose: 0.347
-      polyols: 0.292
+      fructose: 0.34
+      polyols: 0.094
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0.017
-      excessFructose_g: 0.052
+      excessFructose_g: 0.051
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.058
-      total_g: 0.128
+      mannitol_g: 0.019
+      total_g: 0.088
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -196,6 +196,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -64,8 +64,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 338
+    energyKcal: 87
+    energyKj: 366
     protein_g: 0.5
     fat_g: 0.2
     satFat_g: 0.1
@@ -88,27 +88,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 1
     band: poor
-    nrf: -14.2
-    nr: 30.5
-    lim: 44.6
+    nrf: -13.1
+    nr: 28.2
+    lim: 41.3
     penalties:
       satFat: 0.4
-      freeSugar: 44.1
-      sodium: 0.2
+      freeSugar: 40.8
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
         pct: 80
-      - name: "ground turmeric"
-        pct: 9
       - name: "fresh ginger"
+        pct: 7
+      - name: "ground turmeric"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -124,27 +124,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.51
+    load: 7.46
     estimatedShare: 0
     ratios:
       oligos: 0.03
-      fructose: 7.509
+      fructose: 7.459
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0.001
-      excessFructose_g: 1.126
+      excessFructose_g: 1.119
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.133
+      total_g: 1.125
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -153,7 +153,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 288
-    energyKj: 1203
+    energyKj: 1205
     protein_g: 8.8
     fat_g: 12.5
     satFat_g: 5.6
@@ -183,11 +183,11 @@ nutrition:
     score: 4
     band: low
     nrf: 8.7
-    nr: 26.3
-    lim: 17.6
+    nr: 26.2
+    lim: 17.5
     penalties:
       satFat: 9.8
-      freeSugar: 5.8
+      freeSugar: 5.7
       sodium: 2
     coverage: 1
     energySources:
@@ -207,8 +207,8 @@ nutrition:
     magnesium: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 78.9
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 79.2
+    ultraProcessedPct: 8.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -84,7 +84,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -153,23 +153,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 587
-    energyKj: 2455
-    protein_g: 19.5
-    fat_g: 11.4
-    satFat_g: 1.7
-    carbs_g: 107.1
-    fiber_g: 12.5
-    sugar_g: 15.5
+    energyKcal: 558
+    energyKj: 2334
+    protein_g: 18.9
+    fat_g: 10.6
+    satFat_g: 1.5
+    carbs_g: 103.1
+    fiber_g: 12.4
+    sugar_g: 15.3
     sodium_mg: 202
-    availableCarb_g: 94.2
+    availableCarb_g: 90.3
   glycemic:
     gi: 60
-    gl: 54
+    gl: 52
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -1
@@ -184,44 +184,44 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.1
-    nr: 60
+    nrf: 59.3
+    nr: 62.3
     lim: 2.9
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
         pct: 48
       - name: "chickpeas"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 162
     vitC: 122
     copper: 86
-    niacin: 71
+    niacin: 70
     thiamin: 43
     vitB6: 42
     folate: 42
     magnesium: 39
     iron: 37
     phosphorus: 33
-    vitE: 32
     pantothenicAcid: 32
+    vitE: 29
     zinc: 29
     selenium: 28
     potassium: 22
-    vitK: 20
+    vitK: 19
     riboflavin: 18
     choline: 12
   processing:
-    minimallyProcessedPct: 94.5
+    minimallyProcessedPct: 93.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -234,17 +234,17 @@ nutrition:
     estimatedShare: 0.002
     ratios:
       oligos: 14.535
-      fructose: 3.296
+      fructose: 3.263
       polyols: 0.141
       lactose: 0
     perServing:
       fructan_g: 2.66
       gos_g: 0.492
-      excessFructose_g: 0.494
+      excessFructose_g: 0.489
       lactose_g: 0
       sorbitol_g: 0.028
       mannitol_g: 0
-      total_g: 3.675
+      total_g: 3.67
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

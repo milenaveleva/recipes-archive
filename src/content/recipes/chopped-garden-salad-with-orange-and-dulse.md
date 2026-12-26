@@ -104,23 +104,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1845
+    energyKcal: 463
+    energyKj: 1939
     protein_g: 11.6
     fat_g: 12.2
     satFat_g: 2.3
-    carbs_g: 84.7
-    fiber_g: 17.1
-    sugar_g: 57.9
+    carbs_g: 86
+    fiber_g: 18.3
+    sugar_g: 57.8
     sodium_mg: 132
-    availableCarb_g: 67.5
+    availableCarb_g: 67.7
   glycemic:
     gi: 45
     gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: -4
@@ -128,27 +128,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 9
     band: high
-    nrf: 148.9
-    nr: 154.6
-    lim: 5.7
+    nrf: 142.6
+    nr: 148
+    lim: 5.4
     penalties:
-      satFat: 2.6
-      freeSugar: 1.8
-      sodium: 1.3
+      satFat: 2.5
+      freeSugar: 1.7
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "Medjool dates, finely chopped"
-        pct: 30
+        pct: 31
       - name: "avocado"
         pct: 25
       - name: "tomatoes"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -186,7 +186,7 @@ nutrition:
     ratios:
       oligos: 8.569
       fructose: 8.58
-      polyols: 1.3
+      polyols: 1.163
       lactose: 0
     perServing:
       fructan_g: 1.596
@@ -194,8 +194,8 @@ nutrition:
       excessFructose_g: 1.287
       lactose_g: 0
       sorbitol_g: 0.233
-      mannitol_g: 0.26
-      total_g: 3.494
+      mannitol_g: 0.018
+      total_g: 3.252
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

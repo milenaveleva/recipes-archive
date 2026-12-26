@@ -82,8 +82,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1225
+    energyKcal: 290
+    energyKj: 1215
     protein_g: 6.8
     fat_g: 13
     satFat_g: 1.9
@@ -113,13 +113,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.3
-    nr: 66.6
-    lim: 18.3
+    nrf: 47.4
+    nr: 65.9
+    lim: 18.4
     penalties:
       satFat: 3.3
       freeSugar: 3.2
-      sodium: 11.8
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "stale whole-wheat crescent rolls"
@@ -133,7 +133,7 @@ nutrition:
   micronutrients:
     vitK: 132
     vitC: 71
-    vitE: 31
+    vitE: 27
     folate: 19
     manganese: 19
     vitB6: 15
@@ -144,8 +144,8 @@ nutrition:
     thiamin: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 54.5
-    ultraProcessedPct: 45.5
+    minimallyProcessedPct: 54.6
+    ultraProcessedPct: 45.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

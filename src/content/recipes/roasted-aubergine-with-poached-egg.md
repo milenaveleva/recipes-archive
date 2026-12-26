@@ -86,8 +86,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1195
+    energyKcal: 282
+    energyKj: 1178
     protein_g: 9.3
     fat_g: 21.5
     satFat_g: 3.8
@@ -116,11 +116,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.8
-    nr: 61.6
-    lim: 7.8
+    nrf: 53
+    nr: 61
+    lim: 8
     penalties:
-      satFat: 6.6
+      satFat: 6.7
       freeSugar: 0
       sodium: 1.3
     coverage: 1
@@ -129,13 +129,13 @@ nutrition:
         pct: 37
       - name: "eggs"
         pct: 25
-      - name: "aubergines"
-        pct: 14
+      - name: "sunflower oil"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 51
-    vitE: 42
+    vitE: 38
     vitC: 30
     selenium: 29
     copper: 29
@@ -161,24 +161,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 2.122
+    load: 1.215
     estimatedShare: 0
     ratios:
       oligos: 0.472
       fructose: 1.215
-      polyols: 0.908
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.094
       gos_g: 0
       excessFructose_g: 0.182
       lactose_g: 0
-      sorbitol_g: 0.182
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.458
+      total_g: 0.277
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

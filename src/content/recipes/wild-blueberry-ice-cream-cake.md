@@ -163,8 +163,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 489
-    energyKj: 2046
+    energyKcal: 513
+    energyKj: 2148
     protein_g: 4.9
     fat_g: 6.5
     satFat_g: 5.3
@@ -187,27 +187,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
-    nr: 41.1
-    lim: 20.5
+    nrf: 19.6
+    nr: 39.2
+    lim: 19.5
     penalties:
-      satFat: 5.4
-      freeSugar: 14.9
+      satFat: 5.2
+      freeSugar: 14.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "frozen bananas"
         pct: 27
       - name: "raw honey"
-        pct: 23
+        pct: 24
       - name: "pitted Medjool dates"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -224,8 +224,8 @@ nutrition:
     vitE: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 95.2
-    ultraProcessedPct: 4.8
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 4.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -235,29 +235,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.958
+    load: 15.064
     estimatedShare: 0.095
     ratios:
       oligos: 3.058
-      fructose: 14.253
-      polyols: 0.704
+      fructose: 14.254
+      polyols: 0.809
       lactose: 0
     perServing:
       fructan_g: 0.602
       gos_g: 0.03
       excessFructose_g: 2.138
       lactose_g: 0
-      sorbitol_g: 0.141
+      sorbitol_g: 0.162
       mannitol_g: 0
-      total_g: 2.911
+      total_g: 2.932
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

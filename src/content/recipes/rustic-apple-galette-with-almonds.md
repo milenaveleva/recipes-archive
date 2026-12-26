@@ -68,7 +68,7 @@ ingredients:
   - raw: zest of ½ lemon
     item: zest of ½ lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 20 g sliced almonds
@@ -101,12 +101,12 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2175
+    energyKcal: 522
+    energyKj: 2186
     protein_g: 9
     fat_g: 24.1
     satFat_g: 3.4
-    carbs_g: 71.5
+    carbs_g: 71.6
     fiber_g: 8.8
     sugar_g: 29.5
     sodium_mg: 21
@@ -136,12 +136,12 @@ nutrition:
     lim: 8.5
     penalties:
       satFat: 3.3
-      freeSugar: 5.1
+      freeSugar: 5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 32
       - name: "ripe apples"
@@ -166,32 +166,31 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 42.495
+    load: 43.515
     estimatedShare: 0
     ratios:
-      oligos: 2.384
-      fructose: 40.245
-      polyols: 2.25
+      oligos: 2.383
+      fructose: 40.247
+      polyols: 3.268
       lactose: 0
     perServing:
       fructan_g: 0.503
       gos_g: 0.212
       excessFructose_g: 6.037
       lactose_g: 0
-      sorbitol_g: 0.45
+      sorbitol_g: 0.654
       mannitol_g: 0
-      total_g: 7.202
+      total_g: 7.406
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

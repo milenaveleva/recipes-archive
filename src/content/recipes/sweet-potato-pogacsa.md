@@ -83,8 +83,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1300
+    energyKcal: 302
+    energyKj: 1265
     protein_g: 6.9
     fat_g: 16.5
     satFat_g: 2.4
@@ -107,25 +107,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 27.3
-    nr: 31.6
-    lim: 4.3
+    nrf: 28.1
+    nr: 32.4
+    lim: 4.4
     penalties:
-      satFat: 3.9
+      satFat: 4
       freeSugar: 0.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 46
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 44
       - name: "sweet potato"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,7 +157,7 @@ nutrition:
     ratios:
       oligos: 2.025
       fructose: 0.104
-      polyols: 0.002
+      polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.453

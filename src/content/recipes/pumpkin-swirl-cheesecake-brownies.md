@@ -33,7 +33,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 96 g brown rice flour
@@ -144,10 +144,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 153
-    energyKj: 639
+    energyKj: 642
     protein_g: 2
     fat_g: 8.6
-    satFat_g: 3.5
+    satFat_g: 3.6
     carbs_g: 17.2
     fiber_g: 0.8
     sugar_g: 12.5
@@ -173,17 +173,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.2
-    nr: 18.6
-    lim: 27.8
+    nrf: -9.1
+    nr: 18.7
+    lim: 27.9
     penalties:
-      satFat: 11.5
+      satFat: 11.6
       freeSugar: 15.1
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 29
+        pct: 30
       - name: "olive oil"
         pct: 20
       - name: "lactose-free cream cheese"
@@ -194,8 +194,8 @@ nutrition:
     copper: 14
     manganese: 14
   processing:
-    minimallyProcessedPct: 77.9
-    ultraProcessedPct: 20.5
+    minimallyProcessedPct: 78.1
+    ultraProcessedPct: 20.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -224,9 +224,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

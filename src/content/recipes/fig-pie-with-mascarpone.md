@@ -136,7 +136,7 @@ nutrition:
     score: 3
     band: low
     nrf: 5.9
-    nr: 26.2
+    nr: 26.1
     lim: 20.2
     penalties:
       satFat: 12.8
@@ -145,11 +145,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "mascarpone"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
         pct: 19
       - name: "whole-wheat flour"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -198,6 +198,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

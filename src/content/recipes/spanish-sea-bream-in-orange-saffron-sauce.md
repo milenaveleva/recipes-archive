@@ -121,23 +121,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 594
-    energyKj: 2486
-    protein_g: 42.7
+    energyKcal: 580
+    energyKj: 2426
+    protein_g: 40.6
     fat_g: 40.4
     satFat_g: 6.3
-    carbs_g: 16.2
-    fiber_g: 1.6
-    sugar_g: 10.1
+    carbs_g: 14.3
+    fiber_g: 1.5
+    sugar_g: 8.6
     sodium_mg: 266
-    availableCarb_g: 14.6
+    availableCarb_g: 12.8
   glycemic:
-    gi: 45
-    gl: 5
+    gi: 44
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: -1
@@ -152,30 +152,30 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.2
-    nr: 46
-    lim: 9.8
+    nrf: 36
+    nr: 45.5
+    lim: 9.5
     penalties:
-      satFat: 5.3
-      freeSugar: 2.5
-      sodium: 1.9
+      satFat: 5.5
+      freeSugar: 2.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "sea bream fillets"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 41
       - name: "oranges, zest and juice"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 198
-    niacin: 141
+    niacin: 138
     vitK: 116
     vitC: 62
     vitB6: 56
-    vitE: 52
+    vitE: 47
     phosphorus: 43
     potassium: 28
     vitD: 25
@@ -189,8 +189,8 @@ nutrition:
     zinc: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 99.6
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 99.5
+    ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -226,6 +226,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

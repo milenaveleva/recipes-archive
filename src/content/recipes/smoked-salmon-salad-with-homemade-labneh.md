@@ -79,16 +79,16 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45.6
+    grams: 47.3
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1017
+    energyKcal: 244
+    energyKj: 1022
     protein_g: 17
-    fat_g: 17
+    fat_g: 17.4
     satFat_g: 3.4
     carbs_g: 5.8
     fiber_g: 1.7
@@ -115,19 +115,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.2
-    nr: 53.6
+    nrf: 37.1
+    nr: 53.5
     lim: 16.4
     penalties:
-      satFat: 6.9
+      satFat: 7
       freeSugar: 0.2
-      sodium: 9.3
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 43
       - name: "smoked salmon"
-        pct: 24
+        pct: 23
       - name: "Greek yogurt"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -138,7 +138,7 @@ nutrition:
     selenium: 39
     niacin: 34
     copper: 26
-    vitE: 24
+    vitE: 25
     riboflavin: 19
     vitK: 18
     phosphorus: 16
@@ -151,8 +151,8 @@ nutrition:
     folate: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 66.1
-    ultraProcessedPct: 9.5
+    minimallyProcessedPct: 67.7
+    ultraProcessedPct: 8.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -162,21 +162,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.884
-    estimatedShare: 0.688
+    load: 2.093
+    estimatedShare: 0.956
     ratios:
       oligos: 1.884
       fructose: 0.056
       polyols: 0
-      lactose: 1.397
+      lactose: 2.093
     perServing:
       fructan_g: 0.299
       gos_g: 0.12
       excessFructose_g: 0.008
-      lactose_g: 1.397
+      lactose_g: 2.093
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.824
+      total_g: 2.52
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

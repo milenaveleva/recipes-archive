@@ -118,15 +118,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1178
+    energyKcal: 291
+    energyKj: 1216
     protein_g: 4.7
     fat_g: 16.9
     satFat_g: 4.9
     carbs_g: 32.7
     fiber_g: 5.6
     sugar_g: 7.9
-    sodium_mg: 480
+    sodium_mg: 482
     availableCarb_g: 27.1
   glycemic:
     gi: 50
@@ -149,42 +149,42 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 94.7
-    nr: 111.1
-    lim: 16.4
+    nrf: 94.4
+    nr: 110.3
+    lim: 15.9
     penalties:
-      satFat: 8.8
+      satFat: 8.5
       freeSugar: 0.2
-      sodium: 7.4
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "butternut squash"
-        pct: 32
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 31
       - name: "cashews"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 140
-    copper: 43
-    vitC: 41
-    vitE: 37
-    manganese: 32
+    vitA: 146
+    copper: 44
+    vitC: 43
+    manganese: 34
+    vitE: 33
     vitB6: 25
-    magnesium: 24
-    niacin: 23
-    thiamin: 22
-    potassium: 19
-    pantothenicAcid: 17
+    magnesium: 25
+    niacin: 24
+    thiamin: 23
+    potassium: 21
+    pantothenicAcid: 20
     vitK: 15
-    iron: 14
-    folate: 12
-    phosphorus: 11
+    iron: 15
+    folate: 14
+    phosphorus: 12
   processing:
-    minimallyProcessedPct: 86.8
-    ultraProcessedPct: 13.2
+    minimallyProcessedPct: 86.4
+    ultraProcessedPct: 13.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -195,26 +195,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.25
-    estimatedShare: 0.972
+    load: 14.819
+    estimatedShare: 1
     ratios:
-      oligos: 6.803
-      fructose: 0.072
-      polyols: 13.25
+      oligos: 6.808
+      fructose: 0.047
+      polyols: 14.819
       lactose: 0
     perServing:
-      fructan_g: 1.179
+      fructan_g: 1.18
       gos_g: 0.277
-      excessFructose_g: 0.011
+      excessFructose_g: 0.007
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 2.65
-      total_g: 4.117
+      sorbitol_g: 0.04
+      mannitol_g: 2.964
+      total_g: 4.468
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -94,9 +94,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 667
-    energyKj: 2790
-    protein_g: 41.4
+    energyKcal: 654
+    energyKj: 2736
+    protein_g: 39.8
     fat_g: 40.9
     satFat_g: 22.8
     carbs_g: 37.6
@@ -113,7 +113,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -124,25 +124,25 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.7
-    nr: 57.4
-    lim: 25.6
+    nrf: 31.9
+    nr: 58
+    lim: 26.1
     penalties:
-      satFat: 17.1
+      satFat: 17.5
       freeSugar: 0.3
-      sodium: 8.2
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "balls mozzarella"
         pct: 48
       - name: "grated Parmesan"
-        pct: 16
+        pct: 15
       - name: "whole-wheat breadcrumbs"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 73
+    niacin: 71
     manganese: 70
     calcium: 69
     vitK: 65
@@ -163,42 +163,40 @@ nutrition:
     potassium: 25
     iron: 19
   processing:
-    minimallyProcessedPct: 19.9
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 19.6
+    ultraProcessedPct: 11.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.917
+    load: 2.707
     estimatedShare: 0
     ratios:
       oligos: 0.532
       fructose: 2.707
-      polyols: 1.21
-      lactose: 0.48
+      polyols: 0
+      lactose: 0.668
     perServing:
       fructan_g: 0.094
       gos_g: 0.058
       excessFructose_g: 0.406
-      lactose_g: 0.48
-      sorbitol_g: 0.242
+      lactose_g: 0.668
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.28
+      total_g: 1.226
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

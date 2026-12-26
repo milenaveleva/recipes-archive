@@ -130,26 +130,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 702
-    energyKj: 2935
+    energyKcal: 700
+    energyKj: 2929
     protein_g: 21.7
     fat_g: 29.6
     satFat_g: 8
-    carbs_g: 95
+    carbs_g: 92.4
     fiber_g: 11.4
-    sugar_g: 14.2
+    sugar_g: 14.1
     sodium_mg: 760
-    availableCarb_g: 83.6
+    availableCarb_g: 81
   glycemic:
     gi: 61
-    gl: 50
+    gl: 48
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -161,8 +161,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33
-    nr: 44.3
+    nrf: 33.1
+    nr: 44.4
     lim: 11.3
     penalties:
       satFat: 5.7
@@ -171,10 +171,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 40
+        pct: 39
       - name: "sweet potatoes"
         pct: 15
-      - name: "extra virgin olive oil"
+      - name: "feta"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -200,7 +200,7 @@ nutrition:
     calcium: 19
     potassium: 17
   processing:
-    minimallyProcessedPct: 85.6
+    minimallyProcessedPct: 85.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -237,6 +237,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

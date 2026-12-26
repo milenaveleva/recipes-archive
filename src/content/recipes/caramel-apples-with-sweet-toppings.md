@@ -103,8 +103,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 494
-    energyKj: 2069
+    energyKcal: 502
+    energyKj: 2102
     protein_g: 6.8
     fat_g: 18.7
     satFat_g: 4.9
@@ -133,20 +133,20 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.5
-    nr: 27.8
-    lim: 21.3
+    nrf: 6.3
+    nr: 27.3
+    lim: 21
     penalties:
-      satFat: 4.9
-      freeSugar: 15.8
+      satFat: 4.8
+      freeSugar: 15.5
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 27
+        pct: 28
       - name: "apples"
         pct: 19
-      - name: "dark chocolate"
+      - name: "unsalted roasted peanuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -155,14 +155,14 @@ nutrition:
     manganese: 26
     vitE: 22
     niacin: 19
-    magnesium: 19
+    magnesium: 18
     iron: 17
     vitC: 16
     thiamin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 72.7
-    ultraProcessedPct: 27.3
+    minimallyProcessedPct: 73.8
+    ultraProcessedPct: 26.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,31 +174,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 60.432
+    load: 61.625
     estimatedShare: 0
     ratios:
       oligos: 0.718
-      fructose: 57.732
-      polyols: 2.7
+      fructose: 57.704
+      polyols: 3.921
       lactose: 0
     perServing:
       fructan_g: 0.127
       gos_g: 0.089
-      excessFructose_g: 8.66
+      excessFructose_g: 8.656
       lactose_g: 0
-      sorbitol_g: 0.54
+      sorbitol_g: 0.784
       mannitol_g: 0
-      total_g: 9.415
+      total_g: 9.655
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

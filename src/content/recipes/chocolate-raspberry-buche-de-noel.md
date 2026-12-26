@@ -159,8 +159,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1687
+    energyKcal: 397
+    energyKj: 1660
     protein_g: 6
     fat_g: 29.2
     satFat_g: 9.9
@@ -189,17 +189,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.5
-    nr: 30.5
-    lim: 19.9
+    nrf: 10.7
+    nr: 30.9
+    lim: 20.3
     penalties:
-      satFat: 12.3
-      freeSugar: 7
+      satFat: 12.5
+      freeSugar: 7.1
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "dark chocolate (about 66 %)"
-        pct: 49
+        pct: 48
       - name: "plant-based cooking cream"
         pct: 17
       - name: "canola oil"
@@ -217,8 +217,8 @@ nutrition:
     niacin: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 33.9
-    ultraProcessedPct: 66.1
+    minimallyProcessedPct: 34.5
+    ultraProcessedPct: 65.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -251,7 +251,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

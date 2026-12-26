@@ -78,8 +78,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 107
-    energyKj: 446
+    energyKcal: 111
+    energyKj: 463
     protein_g: 1.8
     fat_g: 6.8
     satFat_g: 1.6
@@ -109,18 +109,18 @@ nutrition:
     score: 2
     band: poor
     nrf: -0.2
-    nr: 24.7
-    lim: 24.9
+    nr: 23.8
+    lim: 23.9
     penalties:
-      satFat: 7.7
-      freeSugar: 16.8
+      satFat: 7.4
+      freeSugar: 16.2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 38
+        pct: 37
       - name: "semisweet chocolate"
-        pct: 28
+        pct: 31
       - name: "sugar"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -128,8 +128,8 @@ nutrition:
   micronutrients:
     vitE: 10
   processing:
-    minimallyProcessedPct: 33.5
-    ultraProcessedPct: 66.5
+    minimallyProcessedPct: 32.5
+    ultraProcessedPct: 67.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -92,23 +92,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1565
-    protein_g: 11.1
+    energyKcal: 368
+    energyKj: 1539
+    protein_g: 10.7
     fat_g: 25.6
     satFat_g: 7.9
     carbs_g: 29
     fiber_g: 8.5
     sugar_g: 18.5
     sodium_mg: 271
-    availableCarb_g: 18.6
+    availableCarb_g: 17.6
   glycemic:
-    gi: 37
+    gi: 38
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 69
   nutriScore:
     grade: B
     points: 2
@@ -123,13 +123,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.1
-    nr: 36.1
-    lim: 16
+    nrf: 20.3
+    nr: 36.5
+    lim: 16.2
     penalties:
-      satFat: 10.6
+      satFat: 10.8
       freeSugar: 2.2
-      sodium: 3.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "gorgonzola or other blue cheese"
@@ -158,7 +158,7 @@ nutrition:
     potassium: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 68.1
+    minimallyProcessedPct: 67.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -167,21 +167,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.825
+    load: 34.719
     estimatedShare: 0
     ratios:
       oligos: 0.209
       fructose: 24.65
-      polyols: 11.175
+      polyols: 10.069
       lactose: 0
     perServing:
       fructan_g: 0.046
       gos_g: 0.017
       excessFructose_g: 3.698
       lactose_g: 0
-      sorbitol_g: 2.235
+      sorbitol_g: 2.014
       mannitol_g: 0
-      total_g: 5.995
+      total_g: 5.774
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -189,7 +189,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -135,23 +135,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 223
-    energyKj: 932
+    energyKcal: 228
+    energyKj: 953
     protein_g: 9.7
     fat_g: 8.6
     satFat_g: 1.4
-    carbs_g: 31.2
+    carbs_g: 31.1
     fiber_g: 6.4
-    sugar_g: 17.4
+    sugar_g: 17.3
     sodium_mg: 341
-    availableCarb_g: 24.8
+    availableCarb_g: 24.6
   glycemic:
     gi: 50
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: 0
@@ -159,27 +159,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 7
     band: moderate
-    nrf: 50.5
-    nr: 60.7
-    lim: 10.2
+    nrf: 49.3
+    nr: 59.3
+    lim: 10
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 0.3
-      sodium: 6.7
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 36
-      - name: "chickpeas"
-        pct: 22
+        pct: 37
       - name: "Medjool dates"
+        pct: 21
+      - name: "chickpeas"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -199,7 +199,7 @@ nutrition:
     pantothenicAcid: 12
     vitB6: 12
   processing:
-    minimallyProcessedPct: 96.5
+    minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -213,21 +213,20 @@ nutrition:
     ratios:
       oligos: 5.373
       fructose: 1.057
-      polyols: 0.305
+      polyols: 0.301
       lactose: 0
     perServing:
       fructan_g: 0.934
       gos_g: 0.289
       excessFructose_g: 0.159
       lactose_g: 0
-      sorbitol_g: 0.061
+      sorbitol_g: 0.06
       mannitol_g: 0
-      total_g: 1.442
+      total_g: 1.441
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

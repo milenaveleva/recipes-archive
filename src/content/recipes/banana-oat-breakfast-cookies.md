@@ -53,16 +53,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 69
-    energyKj: 288
-    protein_g: 1.7
-    fat_g: 0.7
+    energyKcal: 67
+    energyKj: 280
+    protein_g: 1.6
+    fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 15
-    fiber_g: 1.9
+    carbs_g: 14.6
+    fiber_g: 1.8
     sugar_g: 5.4
     sodium_mg: 2
-    availableCarb_g: 13.1
+    availableCarb_g: 12.8
   glycemic:
     gi: 52
     gl: 7
@@ -83,21 +83,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.1
-    nr: 34.2
-    lim: 1.2
+    nrf: 33.6
+    nr: 34.7
+    lim: 1.1
     penalties:
-      satFat: 1.1
+      satFat: 1
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "gluten-free rolled oats"
-        pct: 55
+        pct: 51
       - name: "ripe banana"
-        pct: 22
+        pct: 24
       - name: "raisins"
-        pct: 22
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -112,21 +112,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.388
+    load: 1.4
     estimatedShare: 0
     ratios:
       oligos: 0.549
       fructose: 1.388
-      polyols: 0
+      polyols: 0.012
       lactose: 0
     perServing:
       fructan_g: 0.098
       gos_g: 0.033
       excessFructose_g: 0.208
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.339
+      total_g: 0.342
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -134,6 +134,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

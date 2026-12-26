@@ -33,8 +33,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 236
-    energyKj: 986
+    energyKcal: 235
+    energyKj: 982
     protein_g: 1.4
     fat_g: 0.9
     satFat_g: 0.1
@@ -57,21 +57,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 1
     band: poor
-    nrf: -15.8
-    nr: 27.3
-    lim: 43.1
+    nrf: -18.4
+    nr: 24.9
+    lim: 43.2
     penalties:
       satFat: 0.3
-      freeSugar: 42.6
+      freeSugar: 42.8
       sodium: 0.1
-    coverage: 1
+    coverage: 0
     energySources:
       - name: "red apples"
         pct: 98
@@ -93,28 +93,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 118.875
+    load: 122.105
     estimatedShare: 0
     ratios:
       oligos: 0.003
-      fructose: 111.639
-      polyols: 7.236
+      fructose: 111.595
+      polyols: 10.509
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.001
-      excessFructose_g: 16.746
+      excessFructose_g: 16.739
       lactose_g: 0
-      sorbitol_g: 1.447
+      sorbitol_g: 2.102
       mannitol_g: 0
-      total_g: 18.194
+      total_g: 18.842
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

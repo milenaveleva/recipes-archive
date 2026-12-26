@@ -115,14 +115,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 571
-    energyKj: 2387
+    energyKcal: 592
+    energyKj: 2476
     protein_g: 10.4
     fat_g: 25.6
     satFat_g: 4.8
-    carbs_g: 88
-    fiber_g: 18.6
-    sugar_g: 62.4
+    carbs_g: 90.7
+    fiber_g: 21.3
+    sugar_g: 62.5
     sodium_mg: 35
     availableCarb_g: 69.4
   glycemic:
@@ -146,17 +146,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 91.5
-    nr: 97.1
-    lim: 5.6
+    nrf: 89.8
+    nr: 95.2
+    lim: 5.4
     penalties:
-      satFat: 4.2
+      satFat: 4
       freeSugar: 1.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 42
+        pct: 41
       - name: "mango"
         pct: 35
       - name: "tomatoes"

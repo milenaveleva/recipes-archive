@@ -80,7 +80,7 @@ ingredients:
     item: grated lemon zest
     grams: 3
     milliliters: 7.3934
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: fried
   - raw: 1 pinch ground mace
@@ -125,14 +125,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2289
-    protein_g: 20.5
+    energyKcal: 533
+    energyKj: 2230
+    protein_g: 20.4
     fat_g: 12.3
     satFat_g: 3.9
-    carbs_g: 89.9
+    carbs_g: 89.8
     fiber_g: 9.4
-    sugar_g: 22.4
+    sugar_g: 22.3
     sodium_mg: 95
     availableCarb_g: 80.4
   glycemic:
@@ -143,8 +143,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -155,21 +155,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.1
-    nr: 32.1
-    lim: 7
+    nrf: 25.5
+    nr: 32.7
+    lim: 7.2
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 2.7
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 51
+        pct: 49
       - name: "thick plum purée (lekvár)"
-        pct: 14
+        pct: 15
       - name: "oat milk"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -185,12 +185,12 @@ nutrition:
     pantothenicAcid: 17
     potassium: 15
     riboflavin: 14
-    vitE: 13
     vitB6: 13
     folate: 13
+    vitE: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 87.6
+    minimallyProcessedPct: 87.4
     ultraProcessedPct: 2
     band: minimally-processed
     containsUltraProcessed: true
@@ -201,21 +201,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.977
+    load: 21.97
     estimatedShare: 0
     ratios:
-      oligos: 4.682
-      fructose: 1.844
-      polyols: 20.134
+      oligos: 4.68
+      fructose: 1.839
+      polyols: 20.132
       lactose: 1.17
     perServing:
       fructan_g: 0.978
       gos_g: 0.363
-      excessFructose_g: 0.277
+      excessFructose_g: 0.276
       lactose_g: 1.17
-      sorbitol_g: 4.027
+      sorbitol_g: 4.026
       mannitol_g: 0
-      total_g: 6.814
+      total_g: 6.813
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

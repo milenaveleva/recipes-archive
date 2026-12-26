@@ -110,19 +110,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1685
-    protein_g: 14.6
+    energyKcal: 398
+    energyKj: 1663
+    protein_g: 14.3
     fat_g: 9.7
     satFat_g: 1.4
-    carbs_g: 71.8
-    fiber_g: 10.3
-    sugar_g: 8.2
+    carbs_g: 68.4
+    fiber_g: 10.2
+    sugar_g: 7.6
     sodium_mg: 14
-    availableCarb_g: 61.5
+    availableCarb_g: 58.2
   glycemic:
     gi: 48
-    gl: 29
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -141,8 +141,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.6
-    nr: 54.4
+    nrf: 52.4
+    nr: 54.3
     lim: 1.9
     penalties:
       satFat: 1.7
@@ -151,9 +151,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 70
+        pct: 69
       - name: "extra virgin olive oil"
         pct: 15
+      - name: "cremini mushrooms"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,8 +173,8 @@ nutrition:
     phosphorus: 29
     magnesium: 27
     folate: 21
-    vitE: 20
     iron: 19
+    vitE: 17
     potassium: 16
     vitA: 11
   processing:
@@ -185,12 +187,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.577
-    estimatedShare: 0.102
+    load: 6.725
+    estimatedShare: 0.065
     ratios:
       oligos: 6.577
       fructose: 2.048
-      polyols: 6.297
+      polyols: 6.725
       lactose: 0
     perServing:
       fructan_g: 1.285
@@ -198,13 +200,12 @@ nutrition:
       excessFructose_g: 0.307
       lactose_g: 0
       sorbitol_g: 0.094
-      mannitol_g: 1.259
-      total_g: 3.032
+      mannitol_g: 1.345
+      total_g: 3.117
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -212,6 +213,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

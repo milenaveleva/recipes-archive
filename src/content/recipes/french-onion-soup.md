@@ -190,9 +190,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 277
+    energyKcal: 276
     energyKj: 1157
-    protein_g: 7.2
+    protein_g: 7.1
     fat_g: 10.7
     satFat_g: 1.6
     carbs_g: 39.9
@@ -231,16 +231,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 35
+        pct: 37
       - name: "slices whole-grain gluten-free bread"
-        pct: 31
+        pct: 30
       - name: "white onions"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 56
-    manganese: 28
+    manganese: 29
     magnesium: 18
     thiamin: 14
     phosphorus: 14
@@ -251,8 +251,8 @@ nutrition:
     iron: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 58.2
-    ultraProcessedPct: 35.5
+    minimallyProcessedPct: 59.4
+    ultraProcessedPct: 34.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -285,6 +285,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

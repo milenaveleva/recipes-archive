@@ -115,19 +115,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 899
-    energyKj: 3760
-    protein_g: 25.7
-    fat_g: 47.5
-    satFat_g: 13.6
-    carbs_g: 99.2
-    fiber_g: 11.4
+    energyKcal: 881
+    energyKj: 3684
+    protein_g: 25.2
+    fat_g: 47.3
+    satFat_g: 13.5
+    carbs_g: 96.4
+    fiber_g: 11.3
     sugar_g: 29
     sodium_mg: 273
-    availableCarb_g: 84.2
+    availableCarb_g: 79.6
   glycemic:
     gi: 65
-    gl: 54
+    gl: 52
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -146,21 +146,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22
-    nr: 32.2
-    lim: 10.2
+    nrf: 22.3
+    nr: 32.7
+    lim: 10.4
     penalties:
-      satFat: 7.5
+      satFat: 7.7
       freeSugar: 1.4
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "goat cheese"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -184,7 +184,7 @@ nutrition:
     vitC: 14
     calcium: 14
   processing:
-    minimallyProcessedPct: 80.8
+    minimallyProcessedPct: 80.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -193,21 +193,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 69.827
+    load: 69.264
     estimatedShare: 0
     ratios:
       oligos: 2.233
       fructose: 49.126
-      polyols: 20.701
+      polyols: 20.138
       lactose: 0.924
     perServing:
       fructan_g: 0.578
       gos_g: 0.073
       excessFructose_g: 7.369
       lactose_g: 0.924
-      sorbitol_g: 4.14
+      sorbitol_g: 4.028
       mannitol_g: 0
-      total_g: 13.084
+      total_g: 12.972
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -218,8 +218,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

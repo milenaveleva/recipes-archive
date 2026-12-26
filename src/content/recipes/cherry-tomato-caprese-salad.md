@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 80 g bocconcini, sliced
@@ -69,19 +69,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 100
-    energyKj: 418
-    protein_g: 4.3
-    fat_g: 7.4
+    energyKcal: 105
+    energyKj: 439
+    protein_g: 4.5
+    fat_g: 7.5
     satFat_g: 3.2
-    carbs_g: 4.2
-    fiber_g: 1.1
-    sugar_g: 3
-    sodium_mg: 84
-    availableCarb_g: 3.1
+    carbs_g: 5.4
+    fiber_g: 0.9
+    sugar_g: 3.7
+    sodium_mg: 82
+    availableCarb_g: 4.5
   glycemic:
-    gi: 38
-    gl: 1
+    gi: 36
+    gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -93,37 +93,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 41.5
-    nr: 61.2
-    lim: 19.8
+    nrf: 49.1
+    nr: 68
+    lim: 18.8
     penalties:
-      satFat: 16.1
+      satFat: 15.4
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "bocconcini"
-        pct: 51
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 29
       - name: "cherry tomatoes"
-        pct: 14
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 18
+    vitC: 22
     vitB12: 14
+    vitA: 12
   processing:
-    minimallyProcessedPct: 48.5
+    minimallyProcessedPct: 51
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
@@ -133,12 +134,12 @@ nutrition:
     load: 1.506
     estimatedShare: 0
     ratios:
-      oligos: 0.024
+      oligos: 0.028
       fructose: 1.506
       polyols: 0
       lactose: 0.071
     perServing:
-      fructan_g: 0.005
+      fructan_g: 0.006
       gos_g: 0
       excessFructose_g: 0.226
       lactose_g: 0.071
@@ -151,8 +152,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

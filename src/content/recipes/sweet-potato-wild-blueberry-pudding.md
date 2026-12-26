@@ -78,19 +78,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1830
-    protein_g: 5.5
+    energyKcal: 430
+    energyKj: 1800
+    protein_g: 5.3
     fat_g: 7.2
     satFat_g: 6.2
-    carbs_g: 93.4
-    fiber_g: 8.9
-    sugar_g: 41
+    carbs_g: 90.2
+    fiber_g: 8.5
+    sugar_g: 40.3
     sodium_mg: 101
-    availableCarb_g: 84.5
+    availableCarb_g: 81.7
   glycemic:
     gi: 50
-    gl: 42
+    gl: 41
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -108,21 +108,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 60.5
-    lim: 19.1
+    nrf: 41.5
+    nr: 60.9
+    lim: 19.4
     penalties:
-      satFat: 7.1
-      freeSugar: 11
+      satFat: 7.2
+      freeSugar: 11.2
       sodium: 1
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 59
+        pct: 57
       - name: "raw honey"
-        pct: 20
+        pct: 22
       - name: "coconut whipped cream, to serve"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,21 +150,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.789
+    load: 10.749
     estimatedShare: 0
     ratios:
       oligos: 1.946
-      fructose: 10.789
+      fructose: 10.749
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.4
       gos_g: 0.012
-      excessFructose_g: 1.618
+      excessFructose_g: 1.612
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.031
+      total_g: 2.025
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

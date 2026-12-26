@@ -54,26 +54,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 31
-    energyKj: 128
+    energyKcal: 30
+    energyKj: 125
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 7.7
-    fiber_g: 0.6
-    sugar_g: 7.1
+    carbs_g: 7.4
+    fiber_g: 0.5
+    sugar_g: 6.9
     sodium_mg: 1
-    availableCarb_g: 7.1
+    availableCarb_g: 6.9
   glycemic:
     gi: 64
-    gl: 5
+    gl: 4
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -84,19 +84,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -13.5
-    nr: 27.7
-    lim: 41.2
+    nrf: -15.1
+    nr: 26.8
+    lim: 41.9
     penalties:
-      satFat: 0.1
-      freeSugar: 40.9
+      satFat: 0.2
+      freeSugar: 41.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 79
+        pct: 83
       - name: "kumquats"
-        pct: 20
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -109,27 +109,29 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.039
+    load: 0.059
     estimatedShare: 0
     ratios:
       oligos: 0.039
-      fructose: 0
+      fructose: 0.059
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.008
       gos_g: 0
-      excessFructose_g: 0
+      excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.008
+      total_g: 0.017
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

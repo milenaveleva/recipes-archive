@@ -94,8 +94,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1319
+    energyKcal: 307
+    energyKj: 1286
     protein_g: 8.8
     fat_g: 18.5
     satFat_g: 2.7
@@ -125,25 +125,25 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.3
-    nr: 36.2
-    lim: 9.9
+    nrf: 26.1
+    nr: 36.3
+    lim: 10.2
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 1.5
-      sodium: 4
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 47
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 64
     manganese: 63
-    vitE: 36
+    vitE: 33
     selenium: 30
     niacin: 27
     thiamin: 21
@@ -154,8 +154,8 @@ nutrition:
     zinc: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 47.2
-    ultraProcessedPct: 52.8
+    minimallyProcessedPct: 48.5
+    ultraProcessedPct: 51.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -185,13 +185,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

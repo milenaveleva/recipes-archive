@@ -73,7 +73,7 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45
+    grams: 47.3
     milliliters: 51.7538
     fdcId: 92008112
     matchConfidence: high
@@ -137,23 +137,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 948
-    energyKj: 3966
-    protein_g: 38.8
-    fat_g: 55.6
-    satFat_g: 15.7
-    carbs_g: 79.6
-    fiber_g: 21.7
-    sugar_g: 20.1
+    energyKcal: 933
+    energyKj: 3905
+    protein_g: 37.7
+    fat_g: 56.7
+    satFat_g: 15.9
+    carbs_g: 78.6
+    fiber_g: 20.9
+    sugar_g: 19
     sodium_mg: 1634
-    availableCarb_g: 59.4
+    availableCarb_g: 57.7
   glycemic:
     gi: 47
     gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: B
     points: 1
@@ -168,31 +168,31 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 57
-    lim: 16.3
+    nrf: 40.9
+    nr: 57.5
+    lim: 16.7
     penalties:
-      satFat: 8.3
+      satFat: 8.5
       freeSugar: 0.5
-      sodium: 7.5
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
       - name: "feta cheese"
-        pct: 21
+        pct: 22
       - name: "whole-wheat pitas"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 207
+    vitK: 208
     manganese: 117
     vitC: 106
     copper: 106
     riboflavin: 91
-    niacin: 88
-    vitE: 80
+    niacin: 87
+    vitE: 81
     selenium: 80
     thiamin: 77
     zinc: 63
@@ -208,8 +208,8 @@ nutrition:
     vitA: 26
     choline: 18
   processing:
-    minimallyProcessedPct: 60.7
-    ultraProcessedPct: 17.9
+    minimallyProcessedPct: 59.8
+    ultraProcessedPct: 18.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -224,7 +224,7 @@ nutrition:
     ratios:
       oligos: 21.855
       fructose: 6.746
-      polyols: 0.75
+      polyols: 0.053
       lactose: 0.031
     perServing:
       fructan_g: 4.122
@@ -232,8 +232,8 @@ nutrition:
       excessFructose_g: 1.012
       lactose_g: 0.031
       sorbitol_g: 0
-      mannitol_g: 0.15
-      total_g: 5.734
+      mannitol_g: 0.011
+      total_g: 5.594
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

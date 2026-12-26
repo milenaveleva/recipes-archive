@@ -120,11 +120,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 859
-    energyKj: 3595
-    protein_g: 52.3
-    fat_g: 41.9
-    satFat_g: 6.7
+    energyKcal: 820
+    energyKj: 3433
+    protein_g: 50.3
+    fat_g: 39.2
+    satFat_g: 6.2
     carbs_g: 71.2
     fiber_g: 9.5
     sugar_g: 7.4
@@ -144,33 +144,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 47.4
+    nrf: 42.4
+    nr: 49.2
     lim: 6.8
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 0.6
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "gilthead sea bream (about 400 g each)"
-        pct: 33
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "potatoes"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 224
-    niacin: 175
+    niacin: 173
     vitK: 159
     vitB6: 102
     vitC: 76
@@ -221,13 +221,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

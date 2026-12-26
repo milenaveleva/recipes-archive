@@ -79,7 +79,7 @@ ingredients:
     group: Cake
     item: zest of 2 medium lemons
     grams: 8
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     prep: blended
@@ -170,16 +170,16 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 906
-    energyKj: 3792
+    energyKcal: 932
+    energyKj: 3901
     protein_g: 11.8
     fat_g: 41.3
     satFat_g: 6.3
-    carbs_g: 129.9
+    carbs_g: 129.7
     fiber_g: 4.9
-    sugar_g: 72.9
+    sugar_g: 72.7
     sodium_mg: 75
-    availableCarb_g: 125
+    availableCarb_g: 124.8
   glycemic:
     gi: 62
     gl: 76
@@ -201,20 +201,20 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.4
-    nr: 19.8
-    lim: 19.5
+    nr: 19.3
+    lim: 18.9
     penalties:
-      satFat: 3.5
-      freeSugar: 15.6
+      satFat: 3.4
+      freeSugar: 15.2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 29
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 26
       - name: "gluten-free oat flour"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -232,7 +232,6 @@ nutrition:
     vitB6: 19
     vitC: 18
     pantothenicAcid: 12
-    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -243,31 +242,31 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.692
+    load: 29.678
     estimatedShare: 0
     ratios:
-      oligos: 3.561
-      fructose: 29.692
+      oligos: 3.558
+      fructose: 29.678
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.291
+      fructan_g: 0.29
       gos_g: 0.77
-      excessFructose_g: 4.454
+      excessFructose_g: 4.452
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.515
+      total_g: 5.512
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -140,19 +140,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2587
-    protein_g: 26.5
+    energyKcal: 600
+    energyKj: 2510
+    protein_g: 26.4
     fat_g: 20.3
     satFat_g: 8.7
-    carbs_g: 88.4
-    fiber_g: 11.8
-    sugar_g: 6.8
+    carbs_g: 83.7
+    fiber_g: 11.6
+    sugar_g: 6.6
     sodium_mg: 399
-    availableCarb_g: 76.5
+    availableCarb_g: 72
   glycemic:
     gi: 55
-    gl: 41
+    gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -171,21 +171,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.6
-    nr: 43.5
-    lim: 9.9
+    nrf: 34.1
+    nr: 44.3
+    lim: 10.2
     penalties:
-      satFat: 7
+      satFat: 7.2
       freeSugar: 0.1
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 46
-      - name: "floury potatoes"
-        pct: 16
       - name: "mozzarella"
         pct: 16
+      - name: "floury potatoes"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -205,12 +205,12 @@ nutrition:
     vitC: 26
     pantothenicAcid: 24
     iron: 21
-    vitE: 18
     folate: 18
     potassium: 18
+    vitE: 15
     vitK: 13
   processing:
-    minimallyProcessedPct: 76
+    minimallyProcessedPct: 75.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -219,21 +219,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.812
+    load: 6.814
     estimatedShare: 0.099
     ratios:
-      oligos: 6.812
+      oligos: 6.814
       fructose: 0.407
-      polyols: 0.7
-      lactose: 0.151
+      polyols: 1.537
+      lactose: 0.245
     perServing:
       fructan_g: 1.33
       gos_g: 0.088
       excessFructose_g: 0.061
-      lactose_g: 0.151
-      sorbitol_g: 0
-      mannitol_g: 0.14
-      total_g: 1.771
+      lactose_g: 0.245
+      sorbitol_g: 0.021
+      mannitol_g: 0.307
+      total_g: 2.054
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -246,6 +246,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

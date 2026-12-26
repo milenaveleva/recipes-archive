@@ -110,9 +110,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 750
-    energyKj: 3140
-    protein_g: 43
+    energyKcal: 731
+    energyKj: 3057
+    protein_g: 42.3
     fat_g: 45.6
     satFat_g: 17.8
     carbs_g: 41.3
@@ -142,20 +142,20 @@ nutrition:
     score: 5
     band: moderate
     nrf: 28
-    nr: 52.1
-    lim: 24.1
+    nr: 52.7
+    lim: 24.7
     penalties:
-      satFat: 11.9
+      satFat: 12.2
       freeSugar: 0.8
-      sodium: 11.4
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 29
+        pct: 28
       - name: "sheep's curd cheese"
         pct: 27
       - name: "slices whole-grain sourdough bread"
-        pct: 27
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -164,14 +164,14 @@ nutrition:
     manganese: 83
     vitC: 80
     vitB12: 76
-    niacin: 74
     choline: 74
+    niacin: 73
     pantothenicAcid: 59
     phosphorus: 59
     vitK: 52
     zinc: 52
-    vitE: 45
     vitA: 43
+    vitE: 41
     vitB6: 41
     calcium: 41
     thiamin: 39
@@ -182,7 +182,7 @@ nutrition:
     vitD: 16
     potassium: 14
   processing:
-    minimallyProcessedPct: 45.3
+    minimallyProcessedPct: 45.4
     ultraProcessedPct: 0.9
     band: moderately-processed
     containsUltraProcessed: true

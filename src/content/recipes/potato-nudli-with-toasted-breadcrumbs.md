@@ -67,29 +67,30 @@ ingredients:
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
+    eatenFraction: 0.185
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1958
-    protein_g: 16.6
-    fat_g: 10.9
-    satFat_g: 2
-    carbs_g: 76.6
-    fiber_g: 10.2
-    sugar_g: 3.3
+    energyKcal: 384
+    energyKj: 1608
+    protein_g: 16.4
+    fat_g: 5.4
+    satFat_g: 1.2
+    carbs_g: 72.4
+    fiber_g: 10
+    sugar_g: 3.1
     sodium_mg: 209
-    availableCarb_g: 66.3
+    availableCarb_g: 62.5
   glycemic:
     gi: 75
-    gl: 49
+    gl: 46
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -100,21 +101,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.1
-    nr: 42.8
-    lim: 4.6
+    nrf: 44.9
+    nr: 49.5
+    lim: 4.7
     penalties:
-      satFat: 2.1
-      freeSugar: 0.6
-      sodium: 1.9
+      satFat: 1.5
+      freeSugar: 0.7
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 36
       - name: "floury potatoes"
-        pct: 27
+        pct: 29
       - name: "whole-wheat breadcrumbs"
-        pct: 21
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -130,14 +131,14 @@ nutrition:
     zinc: 25
     iron: 23
     pantothenicAcid: 21
-    vitE: 20
     potassium: 19
     riboflavin: 18
     choline: 15
     folate: 14
+    vitE: 11
   processing:
-    minimallyProcessedPct: 79.4
-    ultraProcessedPct: 20.6
+    minimallyProcessedPct: 76.1
+    ultraProcessedPct: 23.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -167,10 +168,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

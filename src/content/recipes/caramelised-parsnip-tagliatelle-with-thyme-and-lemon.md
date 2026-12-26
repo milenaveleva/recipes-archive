@@ -45,7 +45,7 @@ ingredients:
     quantity: 1.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 23.6
     milliliters: 25.8769
     fdcId: 92008112
     matchConfidence: high
@@ -102,19 +102,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 592
-    energyKj: 2476
-    protein_g: 19.2
-    fat_g: 25
-    satFat_g: 4.5
-    carbs_g: 79.6
+    energyKcal: 585
+    energyKj: 2447
+    protein_g: 19.1
+    fat_g: 25.2
+    satFat_g: 4.6
+    carbs_g: 77
     fiber_g: 13.5
-    sugar_g: 9.6
+    sugar_g: 9.5
     sodium_mg: 171
-    availableCarb_g: 65.1
+    availableCarb_g: 63.6
   glycemic:
     gi: 50
-    gl: 32
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -126,24 +126,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 30.8
-    nr: 35.9
-    lim: 5.1
+    nrf: 30.3
+    nr: 35.5
+    lim: 5.2
     penalties:
-      satFat: 3.8
+      satFat: 3.9
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
         pct: 19
       - name: "parsnips"
@@ -154,23 +154,23 @@ nutrition:
     manganese: 129
     selenium: 119
     copper: 70
-    niacin: 61
+    niacin: 60
     phosphorus: 34
     magnesium: 33
     vitK: 31
     zinc: 31
     thiamin: 27
     folate: 27
-    vitE: 23
     vitB6: 23
     riboflavin: 22
     pantothenicAcid: 22
+    vitE: 19
     calcium: 18
     iron: 17
     potassium: 16
     vitC: 15
   processing:
-    minimallyProcessedPct: 91.7
+    minimallyProcessedPct: 91.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

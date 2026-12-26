@@ -103,8 +103,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 978
+    energyKcal: 243
+    energyKj: 1017
     protein_g: 5.3
     fat_g: 9
     satFat_g: 1.1
@@ -134,17 +134,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.2
-    nr: 91.2
-    lim: 18
+    nrf: 70.5
+    nr: 87.8
+    lim: 17.3
     penalties:
-      satFat: 2.4
-      freeSugar: 13.3
-      sodium: 2.3
+      satFat: 2.3
+      freeSugar: 12.8
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "papaya flesh"
-        pct: 27
+        pct: 26
       - name: "hemp hearts"
         pct: 24
       - name: "maple syrup"
@@ -165,8 +165,8 @@ nutrition:
     iron: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 82.3
-    ultraProcessedPct: 17.7
+    minimallyProcessedPct: 83.5
+    ultraProcessedPct: 16.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -180,27 +180,28 @@ nutrition:
     estimatedShare: 0.609
     ratios:
       oligos: 1.542
-      fructose: 0.174
+      fructose: 0.103
       polyols: 0
       lactose: 0.007
     perServing:
       fructan_g: 0.309
       gos_g: 0.132
-      excessFructose_g: 0.026
+      excessFructose_g: 0.016
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.474
+      total_g: 0.464
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

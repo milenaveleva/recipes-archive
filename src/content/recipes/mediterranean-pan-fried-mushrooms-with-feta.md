@@ -18,7 +18,7 @@ ingredients:
     unit: g
     item: white mushrooms
     grams: 400
-    fdcId: 88680485
+    fdcId: 169251
     matchConfidence: medium
     cooking: fried
   - raw: 1 zucchini
@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -88,26 +88,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 419
-    energyKj: 1754
-    protein_g: 19.3
-    fat_g: 30.5
-    satFat_g: 12.9
-    carbs_g: 22.6
-    fiber_g: 7.9
-    sugar_g: 6.6
-    sodium_mg: 1399
-    availableCarb_g: 14.7
+    energyKcal: 415
+    energyKj: 1738
+    protein_g: 19.7
+    fat_g: 31
+    satFat_g: 13
+    carbs_g: 17.8
+    fiber_g: 4.6
+    sugar_g: 11
+    sodium_mg: 1403
+    availableCarb_g: 10.2
   glycemic:
-    gi: 30
-    gl: 4
+    gi: 15
+    gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 25
+    measuredGiPct: 47
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -119,69 +119,69 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.5
-    nr: 55.4
-    lim: 29.9
+    nrf: 25.6
+    nr: 55.9
+    lim: 30.4
     penalties:
-      satFat: 15.4
+      satFat: 15.7
       freeSugar: 0
-      sodium: 14.5
+      sodium: 14.7
     coverage: 1
     energySources:
       - name: "feta cheese"
-        pct: 48
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 29
       - name: "white mushrooms"
-        pct: 12
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    riboflavin: 57
-    vitB12: 53
-    vitC: 45
-    vitB6: 33
-    niacin: 30
+    riboflavin: 115
+    copper: 86
+    pantothenicAcid: 76
+    niacin: 71
+    vitB12: 56
+    selenium: 55
+    vitC: 53
+    vitB6: 43
+    phosphorus: 40
+    zinc: 34
+    thiamin: 29
     potassium: 28
     calcium: 26
-    phosphorus: 26
-    zinc: 25
-    vitE: 24
-    pantothenicAcid: 22
-    selenium: 22
-    manganese: 18
-    thiamin: 17
-    folate: 15
-    iron: 15
-    copper: 15
+    vitE: 23
+    manganese: 22
+    folate: 21
+    vitA: 19
     vitK: 14
     magnesium: 14
-    vitA: 13
+    iron: 12
   processing:
-    minimallyProcessedPct: 51.7
+    minimallyProcessedPct: 51.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 10
     band: high
     lowFodmap: false
-    load: 4.465
-    estimatedShare: 0.104
+    load: 13.19
+    estimatedShare: 0
     ratios:
-      oligos: 3.397
+      oligos: 3.399
       fructose: 4.107
-      polyols: 2.36
+      polyols: 13.19
       lactose: 0.023
     perServing:
       fructan_g: 0.669
       gos_g: 0.01
       excessFructose_g: 0.616
       lactose_g: 0.023
-      sorbitol_g: 0.072
-      mannitol_g: 0.472
-      total_g: 1.862
+      sorbitol_g: 0.168
+      mannitol_g: 2.638
+      total_g: 4.124
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -194,6 +194,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

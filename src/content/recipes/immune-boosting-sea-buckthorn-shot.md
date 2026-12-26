@@ -64,8 +64,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 139
-    energyKj: 580
+    energyKcal: 133
+    energyKj: 557
     protein_g: 2.6
     fat_g: 2.3
     satFat_g: 0.5
@@ -88,36 +88,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 9
     band: high
-    nrf: 127.9
-    nr: 158.7
-    lim: 30.9
+    nrf: 121
+    nr: 153.1
+    lim: 32.1
     penalties:
-      satFat: 1.9
-      freeSugar: 26.1
-      sodium: 2.8
-    coverage: 1
+      satFat: 2
+      freeSugar: 27.2
+      sodium: 2.9
+    coverage: 0
     energySources:
       - name: "apples"
-        pct: 42
-      - name: "carrots"
-        pct: 19
+        pct: 43
       - name: "ginger root"
+        pct: 19
+      - name: "carrots"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 91
     vitA: 73
-    vitK: 20
     copper: 18
-    vitE: 16
     vitB6: 14
     potassium: 14
     manganese: 12
@@ -132,30 +130,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.928
-    estimatedShare: 0
+    load: 30.917
+    estimatedShare: 0.016
     ratios:
-      oligos: 0.965
-      fructose: 28.119
-      polyols: 2.708
+      oligos: 0.973
+      fructose: 27.899
+      polyols: 5.755
       lactose: 0
     perServing:
-      fructan_g: 0.181
+      fructan_g: 0.183
       gos_g: 0.012
-      excessFructose_g: 4.218
+      excessFructose_g: 4.185
       lactose_g: 0
-      sorbitol_g: 0.362
-      mannitol_g: 0.542
-      total_g: 5.314
+      sorbitol_g: 0.604
+      mannitol_g: 1.151
+      total_g: 6.134
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

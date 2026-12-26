@@ -158,8 +158,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1410
+    energyKcal: 345
+    energyKj: 1442
     protein_g: 4.5
     fat_g: 18.4
     satFat_g: 5.1
@@ -177,7 +177,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -188,19 +188,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -3.2
-    nr: 18.9
-    lim: 22.1
+    nrf: -3.1
+    nr: 18.4
+    lim: 21.6
     penalties:
-      satFat: 7.6
-      freeSugar: 12.4
-      sodium: 2.2
+      satFat: 7.4
+      freeSugar: 12.1
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "crunchy chocolate chip cookies"
         pct: 35
       - name: "semisweet chocolate"
-        pct: 17
+        pct: 19
       - name: "plant-based cooking cream"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -208,8 +208,8 @@ nutrition:
   micronutrients:
     vitE: 21
   processing:
-    minimallyProcessedPct: 27.5
-    ultraProcessedPct: 68.4
+    minimallyProcessedPct: 27.2
+    ultraProcessedPct: 68.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

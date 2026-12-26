@@ -211,23 +211,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 169
-    energyKj: 708
+    energyKcal: 175
+    energyKj: 730
     protein_g: 3.7
     fat_g: 8.1
     satFat_g: 1.1
     carbs_g: 23.4
-    fiber_g: 3.3
-    sugar_g: 17.7
+    fiber_g: 3.6
+    sugar_g: 17.3
     sodium_mg: 1
-    availableCarb_g: 20.2
+    availableCarb_g: 19.8
   glycemic:
     gi: 52
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 92
   nutriScore:
     grade: D
     points: 11
@@ -242,19 +242,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.6
-    nr: 34.9
-    lim: 3.2
+    nrf: 31.3
+    nr: 34.5
+    lim: 3.1
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 0
       sodium: 0
     coverage: 1
     energySources:
       - name: "Medjool date"
-        pct: 39
+        pct: 41
       - name: "raw walnut pieces"
-        pct: 16
+        pct: 15
       - name: "cashews"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -278,13 +278,13 @@ nutrition:
     estimatedShare: 0.872
     ratios:
       oligos: 1.404
-      fructose: 0.06
+      fructose: 0.056
       polyols: 0.454
       lactose: 0
     perServing:
       fructan_g: 0.12
       gos_g: 0.279
-      excessFructose_g: 0.009
+      excessFructose_g: 0.008
       lactose_g: 0
       sorbitol_g: 0.091
       mannitol_g: 0

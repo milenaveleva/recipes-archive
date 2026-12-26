@@ -77,7 +77,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1/2 tsp paprika
@@ -162,23 +162,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1127
-    protein_g: 10
+    energyKcal: 275
+    energyKj: 1149
+    protein_g: 9.9
     fat_g: 11.5
     satFat_g: 2
-    carbs_g: 36.6
+    carbs_g: 36.2
     fiber_g: 6.4
-    sugar_g: 9.6
+    sugar_g: 9.5
     sodium_mg: 478
-    availableCarb_g: 29.8
+    availableCarb_g: 29.4
   glycemic:
     gi: 48
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -1
@@ -193,19 +193,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.6
-    nr: 81.5
-    lim: 11.9
+    nrf: 68.3
+    nr: 80.1
+    lim: 11.7
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 0.5
-      sodium: 7.7
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 38
+        pct: 39
       - name: "cannellini beans"
-        pct: 18
+        pct: 17
       - name: "sweet potato (1 large)"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -247,16 +247,16 @@ nutrition:
     ratios:
       oligos: 13.334
       fructose: 1.496
-      polyols: 0.074
+      polyols: 0.07
       lactose: 0
     perServing:
       fructan_g: 2.234
       gos_g: 0.727
       excessFructose_g: 0.224
       lactose_g: 0
-      sorbitol_g: 0.015
+      sorbitol_g: 0.014
       mannitol_g: 0
-      total_g: 3.201
+      total_g: 3.2
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -264,6 +264,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

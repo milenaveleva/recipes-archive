@@ -101,23 +101,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1920
-    protein_g: 14.2
+    energyKcal: 455
+    energyKj: 1903
+    protein_g: 14.1
     fat_g: 16.8
     satFat_g: 2.2
-    carbs_g: 69
+    carbs_g: 66.5
     fiber_g: 9.5
-    sugar_g: 7.6
+    sugar_g: 7.5
     sodium_mg: 20
-    availableCarb_g: 59.6
+    availableCarb_g: 57
   glycemic:
     gi: 48
-    gl: 28
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: 0
@@ -132,8 +132,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.3
-    nr: 47.9
+    nrf: 45.2
+    nr: 47.8
     lim: 2.6
     penalties:
       satFat: 2.4
@@ -155,7 +155,7 @@ nutrition:
     copper: 60
     vitC: 54
     niacin: 49
-    vitE: 35
+    vitE: 33
     vitB6: 32
     magnesium: 28
     zinc: 26
@@ -168,8 +168,8 @@ nutrition:
     riboflavin: 15
     potassium: 10
   processing:
-    minimallyProcessedPct: 83.4
-    ultraProcessedPct: 16.6
+    minimallyProcessedPct: 83.1
+    ultraProcessedPct: 16.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -205,6 +205,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -76,7 +76,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 tsp low-sodium soy sauce
@@ -99,11 +99,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2328
-    protein_g: 26
+    energyKcal: 549
+    energyKj: 2298
+    protein_g: 25.8
     fat_g: 24.2
-    satFat_g: 4.7
+    satFat_g: 4.8
     carbs_g: 60.3
     fiber_g: 6.5
     sugar_g: 4
@@ -131,18 +131,18 @@ nutrition:
     score: 5
     band: moderate
     nrf: 27.2
-    nr: 36.2
-    lim: 9
+    nr: 36.4
+    lim: 9.2
     penalties:
-      satFat: 4.2
+      satFat: 4.4
       freeSugar: 0
       sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 43
+        pct: 42
       - name: "eggs"
-        pct: 26
+        pct: 25
       - name: "walnuts"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,12 +166,12 @@ nutrition:
     iron: 22
     vitA: 21
     potassium: 20
-    vitE: 16
+    vitE: 15
     vitC: 13
     calcium: 11
     vitD: 10
   processing:
-    minimallyProcessedPct: 56.8
+    minimallyProcessedPct: 57.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -185,7 +185,7 @@ nutrition:
     ratios:
       oligos: 13.838
       fructose: 0.44
-      polyols: 8.397
+      polyols: 8.966
       lactose: 0
     perServing:
       fructan_g: 2.684
@@ -193,8 +193,8 @@ nutrition:
       excessFructose_g: 0.066
       lactose_g: 0
       sorbitol_g: 0.092
-      mannitol_g: 1.679
-      total_g: 4.771
+      mannitol_g: 1.793
+      total_g: 4.885
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

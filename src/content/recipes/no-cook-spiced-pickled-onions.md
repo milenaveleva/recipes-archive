@@ -88,8 +88,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 16
-    energyKj: 66
+    energyKcal: 9
+    energyKj: 39
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
@@ -112,28 +112,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 7
-    band: moderate
-    nrf: 71.3
-    nr: 72.1
-    lim: 0.9
+    score: 9
+    band: high
+    nrf: 122
+    nr: 123.5
+    lim: 1.5
     penalties:
-      satFat: 0.4
+      satFat: 0.6
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "red onions"
-        pct: 47
-      - name: "white vinegar"
-        pct: 41
+        pct: 78
       - name: "red chili pepper"
-        pct: 5
+        pct: 9
+      - name: "freeze-dried ginger"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -151,7 +151,7 @@ nutrition:
     ratios:
       oligos: 4.479
       fructose: 0.05
-      polyols: 0.005
+      polyols: 0.006
       lactose: 0
     perServing:
       fructan_g: 0.844
@@ -166,7 +166,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

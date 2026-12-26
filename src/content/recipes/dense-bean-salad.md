@@ -233,23 +233,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1402
-    protein_g: 17.6
+    energyKcal: 333
+    energyKj: 1392
+    protein_g: 17.4
     fat_g: 13.4
     satFat_g: 1.6
-    carbs_g: 41.6
+    carbs_g: 40.7
     fiber_g: 10
     sugar_g: 10.8
     sodium_mg: 217
-    availableCarb_g: 31.3
+    availableCarb_g: 30.4
   glycemic:
     gi: 33
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -3
@@ -264,9 +264,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.7
-    nr: 91
-    lim: 7.3
+    nrf: 84.2
+    nr: 91.6
+    lim: 7.4
     penalties:
       satFat: 2.4
       freeSugar: 2.2
@@ -274,11 +274,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "hemp seeds"
-        pct: 20
+        pct: 21
       - name: "French lentils"
-        pct: 14
-      - name: "kidney beans"
         pct: 13
+      - name: "kidney beans"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -300,7 +300,7 @@ nutrition:
     vitE: 15
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 83.5
+    minimallyProcessedPct: 82.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -309,21 +309,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.882
-    estimatedShare: 0.661
+    load: 37.755
+    estimatedShare: 0.659
     ratios:
-      oligos: 37.882
+      oligos: 37.755
       fructose: 3.946
-      polyols: 0.063
+      polyols: 0.059
       lactose: 0.008
     perServing:
-      fructan_g: 6.052
+      fructan_g: 6.027
       gos_g: 1.858
       excessFructose_g: 0.592
       lactose_g: 0.008
-      sorbitol_g: 0.013
+      sorbitol_g: 0.012
       mannitol_g: 0
-      total_g: 8.523
+      total_g: 8.497
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

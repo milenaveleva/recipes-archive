@@ -125,23 +125,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 548
-    energyKj: 2292
-    protein_g: 27.5
+    energyKcal: 526
+    energyKj: 2202
+    protein_g: 27.1
     fat_g: 13.8
     satFat_g: 2.7
-    carbs_g: 81.9
-    fiber_g: 10.1
-    sugar_g: 7.1
-    sodium_mg: 675
-    availableCarb_g: 70.9
+    carbs_g: 78.5
+    fiber_g: 9.9
+    sugar_g: 6.6
+    sodium_mg: 676
+    availableCarb_g: 68.5
   glycemic:
     gi: 48
-    gl: 34
+    gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: 0
@@ -155,17 +155,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 51.5
-    lim: 7.8
+    nrf: 45.3
+    nr: 53.5
+    lim: 8.1
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "brown rice ramen noodles"
-        pct: 50
+        pct: 49
       - name: "plain tofu"
         pct: 14
       - name: "eggs"
@@ -173,21 +173,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 113
+    copper: 117
     vitK: 92
-    pantothenicAcid: 61
+    pantothenicAcid: 72
     magnesium: 51
     riboflavin: 50
     niacin: 50
-    selenium: 47
+    selenium: 48
     iron: 42
     vitB12: 40
     vitC: 33
     choline: 33
-    manganese: 29
+    manganese: 30
     folate: 28
     zinc: 27
-    thiamin: 24
+    thiamin: 25
     vitB6: 24
     phosphorus: 21
     vitE: 20
@@ -195,7 +195,7 @@ nutrition:
     potassium: 16
     calcium: 11
   processing:
-    minimallyProcessedPct: 82.1
+    minimallyProcessedPct: 81.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -204,26 +204,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.691
-    estimatedShare: 0.738
+    load: 16.611
+    estimatedShare: 0.737
     ratios:
-      oligos: 16.691
+      oligos: 16.611
       fructose: 7.614
-      polyols: 1.983
+      polyols: 1.69
       lactose: 0
     perServing:
-      fructan_g: 3.201
+      fructan_g: 3.185
       gos_g: 0.2
       excessFructose_g: 1.142
       lactose_g: 0
       sorbitol_g: 0.043
-      mannitol_g: 0.397
-      total_g: 4.982
+      mannitol_g: 0.338
+      total_g: 4.908
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

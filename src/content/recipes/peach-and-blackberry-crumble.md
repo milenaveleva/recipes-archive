@@ -89,7 +89,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 80 g hulled hemp seeds
@@ -153,19 +153,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1497
-    protein_g: 8.2
-    fat_g: 20.2
+    energyKcal: 360
+    energyKj: 1504
+    protein_g: 8
+    fat_g: 20.1
     satFat_g: 2.4
-    carbs_g: 40.6
-    fiber_g: 5.8
+    carbs_g: 39.8
+    fiber_g: 5.7
     sugar_g: 22.9
     sodium_mg: 3
-    availableCarb_g: 33.5
+    availableCarb_g: 32.8
   glycemic:
     gi: 60
-    gl: 21
+    gl: 20
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -184,33 +184,33 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.2
-    nr: 37.5
-    lim: 10.3
+    nrf: 26.4
+    nr: 36.6
+    lim: 10.2
     penalties:
       satFat: 3.3
       freeSugar: 6.9
       sodium: 0
     coverage: 1
     energySources:
+      - name: "hulled hemp seeds"
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 22
-      - name: "hulled hemp seeds"
-        pct: 21
       - name: "rolled oats"
-        pct: 18
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 83
-    copper: 42
+    manganese: 103
+    copper: 48
     magnesium: 33
+    niacin: 23
     vitE: 22
-    niacin: 22
+    zinc: 22
+    thiamin: 21
+    phosphorus: 21
     riboflavin: 19
-    zinc: 19
-    thiamin: 17
-    phosphorus: 17
     iron: 13
     vitC: 12
     vitK: 11
@@ -222,24 +222,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.568
-    estimatedShare: 0
+    load: 6.191
+    estimatedShare: 0.715
     ratios:
-      oligos: 3.135
-      fructose: 0.266
-      polyols: 7.302
+      oligos: 3.159
+      fructose: 0.264
+      polyols: 5.927
       lactose: 0.009
     perServing:
-      fructan_g: 0.571
-      gos_g: 0.179
+      fructan_g: 0.579
+      gos_g: 0.178
       excessFructose_g: 0.04
       lactose_g: 0.009
-      sorbitol_g: 1.46
+      sorbitol_g: 1.185
       mannitol_g: 0.128
-      total_g: 2.387
+      total_g: 2.119
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -250,8 +250,12 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

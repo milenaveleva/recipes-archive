@@ -192,16 +192,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2126
-    protein_g: 22
+    energyKcal: 506
+    energyKj: 2119
+    protein_g: 21.8
     fat_g: 21.5
     satFat_g: 3.4
-    carbs_g: 65.1
+    carbs_g: 63.8
     fiber_g: 14.8
-    sugar_g: 16.9
+    sugar_g: 16.6
     sodium_mg: 290
-    availableCarb_g: 50.3
+    availableCarb_g: 49.1
   glycemic:
     gi: 34
     gl: 15
@@ -233,11 +233,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 38
+        pct: 40
       - name: "chickpeas"
-        pct: 37
+        pct: 35
       - name: "green beans"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -249,7 +249,7 @@ nutrition:
     vitB6: 41
     iron: 41
     thiamin: 39
-    niacin: 39
+    niacin: 38
     zinc: 38
     phosphorus: 32
     vitC: 28
@@ -298,6 +298,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

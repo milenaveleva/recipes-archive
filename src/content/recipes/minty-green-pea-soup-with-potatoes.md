@@ -112,15 +112,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1151
-    protein_g: 8
+    energyKcal: 265
+    energyKj: 1110
+    protein_g: 7.9
     fat_g: 11.1
     satFat_g: 1.4
     carbs_g: 37.5
     fiber_g: 8.1
     sugar_g: 9.2
-    sodium_mg: 505
+    sodium_mg: 506
     availableCarb_g: 29.5
   glycemic:
     gi: 58
@@ -142,42 +142,43 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.4
-    nr: 63.2
-    lim: 10.9
+    nrf: 54.4
+    nr: 65.7
+    lim: 11.3
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 0.3
-      sodium: 8
-    coverage: 1
+      sodium: 8.3
+    coverage: 0.99
     energySources:
       - name: "floury potatoes"
         pct: 28
       - name: "frozen green peas"
-        pct: 26
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 51
-    copper: 34
+    vitC: 54
+    copper: 35
     vitB6: 29
-    thiamin: 27
+    manganese: 29
+    thiamin: 28
     niacin: 27
-    manganese: 27
-    vitE: 23
-    vitK: 22
+    vitK: 24
+    folate: 18
+    vitE: 17
+    iron: 16
+    potassium: 16
     riboflavin: 15
-    folate: 15
-    iron: 15
-    potassium: 15
-    magnesium: 14
+    magnesium: 15
+    phosphorus: 14
     zinc: 14
-    phosphorus: 13
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 93
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 3.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -208,14 +209,12 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

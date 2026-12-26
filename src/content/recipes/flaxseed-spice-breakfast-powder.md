@@ -115,41 +115,41 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 122
-    energyKj: 509
+    energyKcal: 117
+    energyKj: 491
     protein_g: 4.3
     fat_g: 4.5
     satFat_g: 0.9
-    carbs_g: 20.4
-    fiber_g: 9.8
-    sugar_g: 5.5
+    carbs_g: 20.3
+    fiber_g: 10.7
+    sugar_g: 4.3
     sodium_mg: 9
-    availableCarb_g: 10.6
+    availableCarb_g: 9.6
   glycemic:
     gi: 41
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 31
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 80.5
-    nr: 84.5
-    lim: 4
+    nrf: 86
+    nr: 90.1
+    lim: 4.2
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 0
       sodium: 0.3
     coverage: 1
@@ -157,7 +157,7 @@ nutrition:
       - name: "flaxseed meal"
         pct: 30
       - name: "wheat germ"
-        pct: 21
+        pct: 22
       - name: "cocoa powder"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)

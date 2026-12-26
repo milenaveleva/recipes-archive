@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 180
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -138,19 +138,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 538
-    energyKj: 2253
-    protein_g: 69.9
-    fat_g: 22.9
+    energyKcal: 544
+    energyKj: 2277
+    protein_g: 70.1
+    fat_g: 23
     satFat_g: 3.7
-    carbs_g: 13.3
-    fiber_g: 2.1
-    sugar_g: 8.5
-    sodium_mg: 465
-    availableCarb_g: 11.2
+    carbs_g: 15.1
+    fiber_g: 1.8
+    sugar_g: 9.5
+    sodium_mg: 493
+    availableCarb_g: 13.3
   glycemic:
-    gi: 65
-    gl: 7
+    gi: 60
+    gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -162,20 +162,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 7
     band: moderate
-    nrf: 58.2
-    nr: 67.1
-    lim: 8.9
+    nrf: 60.5
+    nr: 69.5
+    lim: 9
     penalties:
       satFat: 3.4
       freeSugar: 1.7
-      sodium: 3.8
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "white sea fish fillet"
@@ -187,21 +187,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitB12: 94
-    niacin: 80
-    vitE: 62
-    manganese: 48
-    potassium: 34
-    vitC: 33
-    magnesium: 33
-    iron: 28
-    selenium: 23
-    vitK: 20
+    vitB12: 141
+    niacin: 81
+    vitE: 64
+    manganese: 54
+    vitC: 39
+    potassium: 37
+    magnesium: 34
+    iron: 29
+    selenium: 26
+    vitK: 21
     calcium: 17
     copper: 13
+    vitA: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 97.3
+    minimallyProcessedPct: 97.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -213,30 +214,32 @@ nutrition:
     load: 1.82
     estimatedShare: 0
     ratios:
-      oligos: 1.397
+      oligos: 1.403
       fructose: 1.82
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.274
+      fructan_g: 0.275
       gos_g: 0.005
       excessFructose_g: 0.273
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.553
+      total_g: 0.554
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

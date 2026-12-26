@@ -79,7 +79,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -95,19 +95,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2125
-    protein_g: 18.7
-    fat_g: 22
-    satFat_g: 4.8
-    carbs_g: 64.8
+    energyKcal: 499
+    energyKj: 2089
+    protein_g: 18.6
+    fat_g: 21.4
+    satFat_g: 4.7
+    carbs_g: 62.2
     fiber_g: 8.4
-    sugar_g: 3.8
+    sugar_g: 3.7
     sodium_mg: 184
-    availableCarb_g: 56.4
+    availableCarb_g: 53.8
   glycemic:
     gi: 49
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -126,9 +126,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.6
-    nr: 35
-    lim: 6.4
+    nrf: 27.8
+    nr: 34.2
+    lim: 6.5
     penalties:
       satFat: 4.7
       freeSugar: 0.1
@@ -138,23 +138,23 @@ nutrition:
       - name: "whole-wheat rigatoni"
         pct: 55
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 27
       - name: "Parmesan"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 155
     manganese: 114
     copper: 85
-    niacin: 65
+    niacin: 64
     riboflavin: 42
     pantothenicAcid: 35
     phosphorus: 35
     zinc: 34
-    vitE: 27
     magnesium: 25
     thiamin: 24
+    vitE: 20
     vitB6: 19
     calcium: 17
     iron: 17
@@ -162,21 +162,21 @@ nutrition:
     vitB12: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 88.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.297
-    estimatedShare: 0.052
+    load: 6.725
+    estimatedShare: 0.049
     ratios:
       oligos: 3.264
       fructose: 0.443
-      polyols: 6.297
+      polyols: 6.725
       lactose: 0.017
     perServing:
       fructan_g: 0.671
@@ -184,8 +184,8 @@ nutrition:
       excessFructose_g: 0.066
       lactose_g: 0.017
       sorbitol_g: 0.069
-      mannitol_g: 1.259
-      total_g: 2.12
+      mannitol_g: 1.345
+      total_g: 2.205
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
@@ -198,6 +198,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 200
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 2 medium bananas (about 160 g)
@@ -65,14 +65,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 337
-    protein_g: 1.3
-    fat_g: 4.5
+    energyKcal: 82
+    energyKj: 341
+    protein_g: 1.4
+    fat_g: 4.4
     satFat_g: 1.1
-    carbs_g: 9.6
+    carbs_g: 9.7
     fiber_g: 1.2
-    sugar_g: 6.4
+    sugar_g: 6.6
     sodium_mg: 9
     availableCarb_g: 8.4
   glycemic:
@@ -95,12 +95,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 56.8
-    lim: 14.3
+    nrf: 48
+    nr: 62.1
+    lim: 14.1
     penalties:
-      satFat: 6.9
-      freeSugar: 7
+      satFat: 6.7
+      freeSugar: 6.9
       sodium: 0.5
     coverage: 1
     energySources:
@@ -109,14 +109,14 @@ nutrition:
       - name: "white chocolate"
         pct: 25
       - name: "bananas"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 19
+    vitC: 24
   processing:
-    minimallyProcessedPct: 34.9
-    ultraProcessedPct: 65.1
+    minimallyProcessedPct: 34.8
+    ultraProcessedPct: 65.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -127,21 +127,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.838
+    load: 0.74
     estimatedShare: 0
     ratios:
       oligos: 0.74
-      fructose: 0.838
-      polyols: 0
+      fructose: 0.251
+      polyols: 0.014
       lactose: 0
     perServing:
       fructan_g: 0.074
       gos_g: 0.114
-      excessFructose_g: 0.126
+      excessFructose_g: 0.038
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.314
+      total_g: 0.229
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -149,6 +149,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

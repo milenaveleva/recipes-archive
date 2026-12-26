@@ -125,76 +125,76 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 845
-    energyKj: 3534
-    protein_g: 54.7
-    fat_g: 46.9
-    satFat_g: 13.1
-    carbs_g: 51.1
-    fiber_g: 10
-    sugar_g: 8.8
-    sodium_mg: 701
-    availableCarb_g: 41
+    energyKcal: 753
+    energyKj: 3150
+    protein_g: 52.9
+    fat_g: 39.4
+    satFat_g: 11.9
+    carbs_g: 51.7
+    fiber_g: 10.2
+    sugar_g: 9.2
+    sodium_mg: 702
+    availableCarb_g: 41.6
   glycemic:
     gi: 47
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
     score: 6
     band: moderate
-    nrf: 32.4
-    nr: 44.2
-    lim: 11.8
+    nrf: 37.8
+    nr: 50.2
+    lim: 12.4
     penalties:
-      satFat: 7.7
-      freeSugar: 0.4
-      sodium: 3.6
+      satFat: 7.9
+      freeSugar: 0.5
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "skin-on salmon fillet"
-        pct: 46
+        pct: 49
       - name: "whole-wheat tortillas"
-        pct: 29
+        pct: 31
       - name: "Greek yogurt"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 212
-    niacin: 187
+    niacin: 185
     selenium: 150
-    vitB6: 91
+    vitB6: 93
     thiamin: 89
     vitD: 81
     phosphorus: 70
     riboflavin: 65
+    vitC: 64
     pantothenicAcid: 56
-    vitC: 52
-    vitE: 51
-    vitK: 47
+    vitK: 48
     folate: 47
-    copper: 43
+    vitE: 46
+    copper: 44
     choline: 35
-    magnesium: 34
+    magnesium: 35
     potassium: 27
     zinc: 27
     calcium: 25
@@ -202,8 +202,8 @@ nutrition:
     vitA: 19
     manganese: 11
   processing:
-    minimallyProcessedPct: 60.7
-    ultraProcessedPct: 29.4
+    minimallyProcessedPct: 66.7
+    ultraProcessedPct: 30.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -217,17 +217,17 @@ nutrition:
     estimatedShare: 0.006
     ratios:
       oligos: 4.134
-      fructose: 0.113
-      polyols: 0.788
-      lactose: 2.086
+      fructose: 0.275
+      polyols: 0.642
+      lactose: 3.2
     perServing:
       fructan_g: 0.769
       gos_g: 0.195
-      excessFructose_g: 0.017
-      lactose_g: 2.086
-      sorbitol_g: 0.158
+      excessFructose_g: 0.041
+      lactose_g: 3.2
+      sorbitol_g: 0.128
       mannitol_g: 0
-      total_g: 3.224
+      total_g: 4.333
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

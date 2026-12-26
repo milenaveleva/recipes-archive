@@ -105,16 +105,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 306
-    energyKj: 1281
-    protein_g: 25.1
+    energyKcal: 315
+    energyKj: 1319
+    protein_g: 25
     fat_g: 19.6
     satFat_g: 3.8
-    carbs_g: 11.3
-    fiber_g: 2.2
-    sugar_g: 3.8
+    carbs_g: 11.2
+    fiber_g: 2.3
+    sugar_g: 4.9
     sodium_mg: 1271
-    availableCarb_g: 9.1
+    availableCarb_g: 7.8
   glycemic:
     gi: 9
     gl: 1
@@ -136,37 +136,37 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.9
-    nr: 55.4
-    lim: 24.5
+    nrf: 30.3
+    nr: 54.1
+    lim: 23.8
     penalties:
-      satFat: 6.1
+      satFat: 6
       freeSugar: 0.3
-      sodium: 18
+      sodium: 17.5
     coverage: 1
     energySources:
       - name: "soft tofu"
-        pct: 40
+        pct: 42
       - name: "eggs"
-        pct: 23
+        pct: 22
       - name: "sesame oil"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    selenium: 73
-    copper: 72
+    selenium: 75
+    copper: 73
     riboflavin: 53
     niacin: 53
     manganese: 49
-    pantothenicAcid: 35
+    pantothenicAcid: 39
     choline: 35
     vitK: 33
-    folate: 32
-    phosphorus: 31
+    folate: 33
+    phosphorus: 32
     zinc: 24
     vitB6: 23
-    iron: 22
+    iron: 23
     calcium: 21
     thiamin: 20
     magnesium: 20
@@ -174,8 +174,8 @@ nutrition:
     vitB12: 17
     potassium: 16
   processing:
-    minimallyProcessedPct: 53.8
-    ultraProcessedPct: 3.8
+    minimallyProcessedPct: 51.5
+    ultraProcessedPct: 3.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,16 +190,16 @@ nutrition:
     ratios:
       oligos: 10.616
       fructose: 0.468
-      polyols: 5.854
+      polyols: 4.946
       lactose: 0
     perServing:
       fructan_g: 1.666
       gos_g: 0.694
       excessFructose_g: 0.07
       lactose_g: 0
-      sorbitol_g: 0.071
-      mannitol_g: 1.171
-      total_g: 3.672
+      sorbitol_g: 0.07
+      mannitol_g: 0.989
+      total_g: 3.49
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

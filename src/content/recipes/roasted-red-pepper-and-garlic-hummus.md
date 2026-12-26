@@ -107,23 +107,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 953
-    protein_g: 6.9
+    energyKcal: 224
+    energyKj: 936
+    protein_g: 6.8
     fat_g: 13.9
     satFat_g: 2
-    carbs_g: 20.5
+    carbs_g: 19.9
     fiber_g: 3.9
-    sugar_g: 4.5
+    sugar_g: 4.4
     sodium_mg: 13
-    availableCarb_g: 16.2
+    availableCarb_g: 15.6
   glycemic:
     gi: 35
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: -4
@@ -138,11 +138,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.7
-    nr: 60.6
-    lim: 4.9
+    nrf: 56.6
+    nr: 61.6
+    lim: 5
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
@@ -150,9 +150,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 40
       - name: "chickpeas"
-        pct: 36
+        pct: 34
       - name: "tahini"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,15 +182,15 @@ nutrition:
       oligos: 8.127
       fructose: 0.702
       polyols: 0.067
-      lactose: 0.196
+      lactose: 0.3
     perServing:
       fructan_g: 1.532
       gos_g: 0.23
       excessFructose_g: 0.105
-      lactose_g: 0.196
+      lactose_g: 0.3
       sorbitol_g: 0.013
       mannitol_g: 0
-      total_g: 2.076
+      total_g: 2.18
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

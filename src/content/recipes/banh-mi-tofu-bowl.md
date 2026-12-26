@@ -90,7 +90,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 120 ml rice vinegar
@@ -187,19 +187,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 806
-    energyKj: 3370
-    protein_g: 45.9
-    fat_g: 30.8
+    energyKcal: 801
+    energyKj: 3353
+    protein_g: 45.5
+    fat_g: 30.6
     satFat_g: 5
-    carbs_g: 94.7
-    fiber_g: 11.5
+    carbs_g: 91.6
+    fiber_g: 11.3
     sugar_g: 23.2
     sodium_mg: 1469
-    availableCarb_g: 83.2
+    availableCarb_g: 80.3
   glycemic:
-    gi: 66
-    gl: 54
+    gi: 65
+    gl: 52
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -217,21 +217,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.4
-    nr: 61.4
+    nrf: 47.6
+    nr: 61.6
     lim: 14
     penalties:
       satFat: 3.1
-      freeSugar: 2.9
-      sodium: 7.9
+      freeSugar: 3
+      sodium: 8
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 36
+        pct: 38
       - name: "brown rice"
-        pct: 36
+        pct: 34
       - name: "toasted sesame oil"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -253,10 +253,10 @@ nutrition:
     pantothenicAcid: 26
     folate: 26
     potassium: 26
-    vitE: 11
+    vitE: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 63.1
+    minimallyProcessedPct: 60.4
     ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -267,26 +267,26 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.706
-    estimatedShare: 0.551
+    load: 3.163
+    estimatedShare: 0.901
     ratios:
-      oligos: 2.706
+      oligos: 2.713
       fructose: 0.568
-      polyols: 0.61
-      lactose: 0.73
+      polyols: 3.163
+      lactose: 1.12
     perServing:
-      fructan_g: 0.294
+      fructan_g: 0.295
       gos_g: 0.414
       excessFructose_g: 0.085
-      lactose_g: 0.73
-      sorbitol_g: 0.078
-      mannitol_g: 0.122
-      total_g: 1.724
+      lactose_g: 1.12
+      sorbitol_g: 0.144
+      mannitol_g: 0.633
+      total_g: 2.691
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

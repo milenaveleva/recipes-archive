@@ -54,7 +54,7 @@ ingredients:
     item: cherry tomatoes
     note: about 2
     grams: 15
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 10 g celery
@@ -67,23 +67,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 747
+    energyKcal: 181
+    energyKj: 755
     protein_g: 13.2
     fat_g: 11.7
     satFat_g: 4.5
-    carbs_g: 5.9
-    fiber_g: 1.4
-    sugar_g: 1.8
+    carbs_g: 6.2
+    fiber_g: 1.3
+    sugar_g: 1.9
     sodium_mg: 625
-    availableCarb_g: 4.4
+    availableCarb_g: 4.7
   glycemic:
-    gi: 54
+    gi: 51
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 50
   nutriScore:
     grade: C
     points: 4
@@ -97,21 +97,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.7
-    nr: 51.6
-    lim: 27.9
+    nrf: 24.8
+    nr: 52.3
+    lim: 27.5
     penalties:
-      satFat: 12.6
+      satFat: 12.5
       freeSugar: 0
-      sodium: 15.2
+      sodium: 15
     coverage: 1
     energySources:
       - name: "salmon tartare"
-        pct: 58
+        pct: 56
       - name: "plain cream cheese"
         pct: 29
-      - name: "low-sodium soy sauce"
-        pct: 5
+      - name: "lime (50 g)"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -121,14 +121,15 @@ nutrition:
     selenium: 25
     vitB6: 22
     pantothenicAcid: 21
-    vitC: 17
-    vitE: 14
+    vitC: 18
+    vitE: 15
     phosphorus: 14
     riboflavin: 13
     thiamin: 11
+    vitA: 10
   processing:
-    minimallyProcessedPct: 66
-    ultraProcessedPct: 29.2
+    minimallyProcessedPct: 66.2
+    ultraProcessedPct: 28.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -141,7 +142,7 @@ nutrition:
     load: 0.535
     estimatedShare: 0
     ratios:
-      oligos: 0.237
+      oligos: 0.238
       fructose: 0.3
       polyols: 0.5
       lactose: 0.535
@@ -157,10 +158,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

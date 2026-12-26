@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 300 g kabocha squash, grated
@@ -107,7 +107,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 62 g reduced-fat cheddar, grated
@@ -131,19 +131,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 913
-    protein_g: 12.4
-    fat_g: 9.1
+    energyKcal: 221
+    energyKj: 927
+    protein_g: 12.3
+    fat_g: 9.2
     satFat_g: 3.6
-    carbs_g: 23.1
-    fiber_g: 3.2
-    sugar_g: 8.7
+    carbs_g: 24
+    fiber_g: 3.1
+    sugar_g: 9.1
     sodium_mg: 161
-    availableCarb_g: 19.9
+    availableCarb_g: 20.9
   glycemic:
-    gi: 57
-    gl: 11
+    gi: 56
+    gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -161,30 +161,30 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.8
-    nr: 75.2
-    lim: 13.4
+    nrf: 63.5
+    nr: 76.7
+    lim: 13.2
     penalties:
-      satFat: 8.2
-      freeSugar: 2
+      satFat: 8.1
+      freeSugar: 1.9
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 27
+        pct: 26
       - name: "kabocha squash"
-        pct: 18
+        pct: 19
       - name: "reduced-fat cheddar"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 41
+    vitC: 44
     selenium: 35
+    vitA: 27
     riboflavin: 27
     vitK: 25
-    vitA: 24
-    vitE: 19
+    vitE: 21
     choline: 19
     niacin: 18
     vitB12: 18
@@ -198,8 +198,8 @@ nutrition:
     magnesium: 11
     copper: 11
   processing:
-    minimallyProcessedPct: 72.6
-    ultraProcessedPct: 27.4
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 25.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -214,12 +214,12 @@ nutrition:
     load: 4.5
     estimatedShare: 1
     ratios:
-      oligos: 1.21
+      oligos: 1.211
       fructose: 1.75
       polyols: 4.5
       lactose: 0.47
     perServing:
-      fructan_g: 0.227
+      fructan_g: 0.228
       gos_g: 0.016
       excessFructose_g: 0.262
       lactose_g: 0.47

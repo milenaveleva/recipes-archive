@@ -104,23 +104,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 566
-    energyKj: 2367
-    protein_g: 19
+    energyKcal: 561
+    energyKj: 2347
+    protein_g: 18.9
     fat_g: 20.6
     satFat_g: 4.8
-    carbs_g: 85.7
+    carbs_g: 83.1
     fiber_g: 15.9
-    sugar_g: 16.4
+    sugar_g: 16.3
     sodium_mg: 1001
-    availableCarb_g: 69.7
+    availableCarb_g: 67.1
   glycemic:
     gi: 46
-    gl: 31
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 1
@@ -128,28 +128,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 36.8
-    nr: 48.8
-    lim: 11.9
+    nrf: 36.2
+    nr: 48.2
+    lim: 12
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 0
-      sodium: 7.7
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 22
       - name: "canned chopped tomatoes"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -157,8 +157,8 @@ nutrition:
     selenium: 121
     copper: 96
     niacin: 69
-    vitE: 43
     vitB6: 39
+    vitE: 38
     magnesium: 38
     thiamin: 36
     pantothenicAcid: 35
@@ -173,32 +173,32 @@ nutrition:
     calcium: 14
     vitB12: 13
   processing:
-    minimallyProcessedPct: 78.7
-    ultraProcessedPct: 9.9
-    band: minimally-processed
+    minimallyProcessedPct: 77.7
+    ultraProcessedPct: 10.1
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.323
+    load: 4.498
     estimatedShare: 0
     ratios:
       oligos: 3.35
       fructose: 4.498
-      polyols: 0.826
+      polyols: 0.001
       lactose: 1.609
     perServing:
       fructan_g: 0.688
       gos_g: 0.038
       excessFructose_g: 0.675
       lactose_g: 1.609
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.174
+      total_g: 3.009
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
@@ -210,6 +210,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

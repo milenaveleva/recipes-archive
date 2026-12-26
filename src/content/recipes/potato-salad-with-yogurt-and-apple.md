@@ -102,19 +102,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1126
-    protein_g: 9.7
+    energyKcal: 252
+    energyKj: 1055
+    protein_g: 9.5
     fat_g: 7.8
     satFat_g: 4.2
-    carbs_g: 41.8
-    fiber_g: 7.2
-    sugar_g: 13.6
+    carbs_g: 39.4
+    fiber_g: 7
+    sugar_g: 13.4
     sodium_mg: 233
-    availableCarb_g: 34.1
+    availableCarb_g: 32
   glycemic:
-    gi: 58
-    gl: 19
+    gi: 57
+    gl: 18
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -132,21 +132,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.5
-    nr: 72.2
-    lim: 11.7
+    nrf: 63.9
+    nr: 76.4
+    lim: 12.5
     penalties:
-      satFat: 7.9
+      satFat: 8.4
       freeSugar: 0.1
-      sodium: 3.8
+      sodium: 4
     coverage: 1
     energySources:
       - name: "waxy potatoes"
-        pct: 36
+        pct: 34
       - name: "fat-free Greek yogurt"
-        pct: 23
+        pct: 24
       - name: "eggs"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -170,8 +170,8 @@ nutrition:
     zinc: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 98.8
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 98.7
+    ultraProcessedPct: 1.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -181,31 +181,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.016
-    estimatedShare: 0
+    load: 16.642
+    estimatedShare: 0.016
     ratios:
-      oligos: 3.382
+      oligos: 3.387
       fructose: 15.079
-      polyols: 0.938
+      polyols: 1.954
       lactose: 0
     perServing:
-      fructan_g: 0.637
+      fructan_g: 0.638
       gos_g: 0.04
       excessFructose_g: 2.262
       lactose_g: 0
-      sorbitol_g: 0.188
-      mannitol_g: 0.077
-      total_g: 3.203
+      sorbitol_g: 0.313
+      mannitol_g: 0.391
+      total_g: 3.643
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

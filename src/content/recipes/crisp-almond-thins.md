@@ -69,8 +69,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 565
+    energyKcal: 137
+    energyKj: 572
     protein_g: 5.1
     fat_g: 5.5
     satFat_g: 0.5
@@ -99,21 +99,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.5
-    nr: 42.1
-    lim: 14.6
+    nrf: 27.2
+    nr: 41.6
+    lim: 14.4
     penalties:
       satFat: 1.7
-      freeSugar: 12.2
+      freeSugar: 12
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole almonds"
-        pct: 43
+        pct: 44
       - name: "whole-wheat flour"
-        pct: 28
+        pct: 26
       - name: "honey"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -156,7 +156,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

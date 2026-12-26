@@ -149,23 +149,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 476
-    energyKj: 1992
-    protein_g: 21.4
+    energyKcal: 475
+    energyKj: 1988
+    protein_g: 20.6
     fat_g: 15.4
     satFat_g: 1.7
-    carbs_g: 66.6
+    carbs_g: 66.2
     fiber_g: 5.4
-    sugar_g: 12.5
+    sugar_g: 12.6
     sodium_mg: 1587
-    availableCarb_g: 61.2
+    availableCarb_g: 60.8
   glycemic:
     gi: 74
-    gl: 45
+    gl: 44
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
     grade: C
     points: 5
@@ -173,21 +173,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 6
     band: moderate
-    nrf: 44.3
-    nr: 63.3
+    nrf: 42
+    nr: 61
     lim: 19
     penalties:
       satFat: 1.8
       freeSugar: 2.7
       sodium: 14.5
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "sunflower oil"
         pct: 26
@@ -202,8 +202,8 @@ nutrition:
     manganese: 92
     vitA: 69
     copper: 68
-    vitE: 50
-    niacin: 42
+    vitE: 41
+    niacin: 41
     vitC: 37
     vitB6: 35
     magnesium: 31

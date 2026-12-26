@@ -102,23 +102,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 588
-    energyKj: 2459
-    protein_g: 21.4
+    energyKcal: 591
+    energyKj: 2474
+    protein_g: 21.2
     fat_g: 28.5
     satFat_g: 3.2
-    carbs_g: 74.6
+    carbs_g: 73.7
     fiber_g: 22.5
-    sugar_g: 29
+    sugar_g: 28.7
     sodium_mg: 103
-    availableCarb_g: 52.1
+    availableCarb_g: 51.2
   glycemic:
     gi: 39
     gl: 19
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: -5
@@ -126,25 +126,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 80.9
-    nr: 84.8
+    nrf: 80.2
+    nr: 84.1
     lim: 3.9
     penalties:
       satFat: 2.7
       freeSugar: 0.4
       sodium: 0.8
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "slivered almonds"
         pct: 27
       - name: "white beans"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,7 +154,7 @@ nutrition:
     vitC: 132
     copper: 103
     manganese: 95
-    vitE: 79
+    vitE: 78
     folate: 60
     magnesium: 49
     potassium: 44
@@ -202,7 +202,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

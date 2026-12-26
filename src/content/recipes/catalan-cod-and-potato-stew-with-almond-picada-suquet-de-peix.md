@@ -147,15 +147,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 401
-    energyKj: 1677
+    energyKcal: 402
+    energyKj: 1681
     protein_g: 33.5
     fat_g: 15.1
     satFat_g: 2
     carbs_g: 36.1
     fiber_g: 6.5
     sugar_g: 7.8
-    sodium_mg: 636
+    sodium_mg: 627
     availableCarb_g: 29.7
   glycemic:
     gi: 59
@@ -171,26 +171,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 7
     band: moderate
-    nrf: 57.4
-    nr: 67
-    lim: 9.5
+    nrf: 56.7
+    nr: 66.1
+    lim: 9.4
     penalties:
       satFat: 2.5
       freeSugar: 0.2
-      sodium: 6.9
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "cod fillet"
         pct: 28
       - name: "potatoes"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -198,23 +198,23 @@ nutrition:
   micronutrients:
     vitK: 81
     niacin: 54
-    copper: 48
-    vitE: 44
-    vitC: 42
+    copper: 49
+    vitC: 44
+    vitE: 40
     vitB6: 36
     potassium: 30
-    manganese: 27
+    manganese: 28
     magnesium: 26
     iron: 20
     thiamin: 18
     riboflavin: 16
-    pantothenicAcid: 15
+    pantothenicAcid: 16
     phosphorus: 12
-    folate: 10
+    folate: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 90.5
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 89.9
+    ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -243,13 +243,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

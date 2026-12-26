@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 72 g leek greens, chopped
@@ -123,14 +123,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 103
-    energyKj: 431
-    protein_g: 0.7
-    fat_g: 2.3
+    energyKj: 430
+    protein_g: 0.6
+    fat_g: 2.2
     satFat_g: 0.3
-    carbs_g: 20.6
-    fiber_g: 1
+    carbs_g: 20.5
+    fiber_g: 0.9
     sugar_g: 17.6
-    sodium_mg: 187
+    sodium_mg: 207
     availableCarb_g: 19.6
   glycemic:
     gi: 64
@@ -138,7 +138,7 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 9
@@ -146,19 +146,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -13
-    nr: 28.2
-    lim: 41.2
+    nrf: -15.3
+    nr: 27.3
+    lim: 42.5
     penalties:
-      satFat: 1.5
-      freeSugar: 31.8
-      sodium: 7.9
+      satFat: 1.7
+      freeSugar: 32.1
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "low-FODMAP barbecue sauce"
@@ -169,35 +169,33 @@ nutrition:
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
-  micronutrients:
-    vitK: 10
   processing:
-    minimallyProcessedPct: 65.1
-    ultraProcessedPct: 34.9
+    minimallyProcessedPct: 64.8
+    ultraProcessedPct: 35.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "low-FODMAP barbecue sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.223
-    estimatedShare: 0.116
+    load: 1.454
+    estimatedShare: 0.097
     ratios:
-      oligos: 0.886
-      fructose: 1.22
+      oligos: 0.887
+      fructose: 1.451
       polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.167
       gos_g: 0.01
-      excessFructose_g: 0.183
+      excessFructose_g: 0.218
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.361
+      total_g: 0.396
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -207,7 +205,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

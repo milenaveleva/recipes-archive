@@ -49,7 +49,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml fresh lime juice
@@ -78,19 +78,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 780
-    protein_g: 2.7
-    fat_g: 7.9
-    satFat_g: 1.1
-    carbs_g: 26.4
+    energyKcal: 178
+    energyKj: 744
+    protein_g: 2.6
+    fat_g: 7.8
+    satFat_g: 1.2
+    carbs_g: 25.1
     fiber_g: 1.4
     sugar_g: 0.5
     sodium_mg: 4
-    availableCarb_g: 25
+    availableCarb_g: 23.8
   glycemic:
     gi: 70
-    gl: 17
+    gl: 16
     giBand: high
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -109,28 +109,29 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.6
-    nr: 21.8
-    lim: 3.2
+    nrf: 19.4
+    nr: 23
+    lim: 3.6
     penalties:
-      satFat: 3.1
+      satFat: 3.5
       freeSugar: 0.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 66
+        pct: 64
       - name: "garlic-infused olive oil"
-        pct: 32
+        pct: 34
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 43
-    vitK: 19
+    vitK: 18
     niacin: 17
     thiamin: 13
     copper: 12
     selenium: 11
+    vitE: 10
     vitB6: 10
     magnesium: 10
   processing:
@@ -147,7 +148,7 @@ nutrition:
     estimatedShare: 0.316
     ratios:
       oligos: 0.156
-      fructose: 0.134
+      fructose: 0.133
       polyols: 0
       lactose: 0
     perServing:
@@ -162,6 +163,7 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

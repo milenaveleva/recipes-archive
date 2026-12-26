@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
     starchForm: biscuit
@@ -126,16 +126,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 959
-    protein_g: 3.2
-    fat_g: 12.4
+    energyKcal: 227
+    energyKj: 951
+    protein_g: 3.1
+    fat_g: 12.3
     satFat_g: 2.9
-    carbs_g: 28.1
-    fiber_g: 3.7
-    sugar_g: 8.4
+    carbs_g: 27.6
+    fiber_g: 3.6
+    sugar_g: 8.3
     sodium_mg: 22
-    availableCarb_g: 24.4
+    availableCarb_g: 24
   glycemic:
     gi: 51
     gl: 12
@@ -156,9 +156,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.6
-    nr: 24.6
-    lim: 11
+    nrf: 13.2
+    nr: 24.2
+    lim: 11.1
     penalties:
       satFat: 6.3
       freeSugar: 4.3
@@ -170,17 +170,17 @@ nutrition:
       - name: "dried banana chips"
         pct: 18
       - name: "rolled oats"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 36
-    copper: 13
+    manganese: 47
+    copper: 16
     magnesium: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 82.1
-    ultraProcessedPct: 17.9
+    minimallyProcessedPct: 81.9
+    ultraProcessedPct: 18.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,21 +190,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.203
-    estimatedShare: 0.204
+    load: 1.217
+    estimatedShare: 0.201
     ratios:
-      oligos: 1.203
+      oligos: 1.217
       fructose: 0.207
-      polyols: 0
+      polyols: 0.007
       lactose: 0
     perServing:
-      fructan_g: 0.223
+      fructan_g: 0.228
       gos_g: 0.068
       excessFructose_g: 0.031
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.322
+      total_g: 0.328
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -219,8 +219,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

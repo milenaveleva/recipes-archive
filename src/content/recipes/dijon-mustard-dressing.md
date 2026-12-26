@@ -47,23 +47,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1760
+    energyKcal: 427
+    energyKj: 1786
     protein_g: 0.3
     fat_g: 46.5
     satFat_g: 4.7
-    carbs_g: 1.8
+    carbs_g: 1.9
     fiber_g: 0.2
     sugar_g: 1.7
     sodium_mg: 88
-    availableCarb_g: 1.6
+    availableCarb_g: 1.8
   glycemic:
-    gi: 58
+    gi: 53
     gl: 1
-    giBand: medium
+    giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 91
   nutriScore:
     grade: D
     points: 18
@@ -77,11 +77,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.5
-    nr: 31
-    lim: 6.5
+    nrf: 24.2
+    nr: 30.6
+    lim: 6.4
     penalties:
-      satFat: 5.6
+      satFat: 5.5
       freeSugar: 0
       sodium: 0.9
     coverage: 1
@@ -93,7 +93,7 @@ nutrition:
   micronutrients:
     vitE: 126
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -123,7 +123,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

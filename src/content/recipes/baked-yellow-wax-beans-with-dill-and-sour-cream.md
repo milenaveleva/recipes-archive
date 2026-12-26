@@ -131,19 +131,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 614
-    energyKj: 2568
-    protein_g: 23.2
-    fat_g: 23.2
-    satFat_g: 10
-    carbs_g: 79.9
-    fiber_g: 9.7
-    sugar_g: 7.7
+    energyKcal: 580
+    energyKj: 2426
+    protein_g: 22.2
+    fat_g: 22.9
+    satFat_g: 9.9
+    carbs_g: 75.9
+    fiber_g: 9.2
+    sugar_g: 7
     sodium_mg: 374
-    availableCarb_g: 70.2
+    availableCarb_g: 66.7
   glycemic:
     gi: 65
-    gl: 45
+    gl: 42
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -162,26 +162,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.3
-    nr: 41.2
-    lim: 10.9
+    nrf: 31.5
+    nr: 42.9
+    lim: 11.5
     penalties:
-      satFat: 8.1
+      satFat: 8.6
       freeSugar: 0.1
-      sodium: 2.6
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 48
+        pct: 47
       - name: "trappista cheese"
-        pct: 24
-      - name: "yellow wax beans"
+        pct: 25
+      - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 129
-    niacin: 66
+    niacin: 65
     vitK: 56
     copper: 51
     selenium: 48
@@ -202,8 +202,8 @@ nutrition:
     choline: 14
     vitA: 13
   processing:
-    minimallyProcessedPct: 68.3
-    ultraProcessedPct: 31.7
+    minimallyProcessedPct: 67.2
+    ultraProcessedPct: 32.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

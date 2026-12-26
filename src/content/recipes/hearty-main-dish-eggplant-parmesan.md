@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 36 g leek greens, finely chopped
@@ -231,9 +231,9 @@ ingredients:
     note: for frying
     grams: 270
     milliliters: 295.736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.46
     cooking: fried
   - raw: 280 g low-moisture mozzarella, shredded
     group: Eggplant & Assembly
@@ -277,11 +277,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1172
-    protein_g: 13
-    fat_g: 16.1
-    satFat_g: 5.5
+    energyKcal: 276
+    energyKj: 1155
+    protein_g: 12.6
+    fat_g: 15.6
+    satFat_g: 5.6
     carbs_g: 23.5
     fiber_g: 4.6
     sugar_g: 6.2
@@ -295,57 +295,56 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 5
     band: moderate
-    nrf: 27.5
-    nr: 45.6
-    lim: 18.1
+    nrf: 27
+    nr: 45.5
+    lim: 18.5
     penalties:
-      satFat: 9.8
+      satFat: 10.1
       freeSugar: 0
-      sodium: 8.3
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "whole-wheat panko breadcrumbs"
-        pct: 19
+        pct: 20
       - name: "olive oil"
-        pct: 18
+        pct: 17
       - name: "low-moisture mozzarella"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 24
+    niacin: 23
     copper: 23
     manganese: 20
     calcium: 18
     selenium: 18
-    vitE: 17
     vitK: 17
     riboflavin: 17
     phosphorus: 17
+    vitE: 16
     vitB12: 14
     pantothenicAcid: 13
     vitB6: 13
     zinc: 13
     vitA: 11
-    iron: 10
     magnesium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 42.7
-    ultraProcessedPct: 19.2
+    minimallyProcessedPct: 41.6
+    ultraProcessedPct: 19.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -353,33 +352,34 @@ nutrition:
       - "whole-wheat panko breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.933
-    estimatedShare: 0.02
+    load: 1.566
+    estimatedShare: 0.026
     ratios:
       oligos: 0.652
       fructose: 1.566
-      polyols: 0.367
-      lactose: 0.173
+      polyols: 0.001
+      lactose: 0.22
     perServing:
       fructan_g: 0.118
       gos_g: 0.047
       excessFructose_g: 0.235
-      lactose_g: 0.173
-      sorbitol_g: 0.073
+      lactose_g: 0.22
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.646
+      total_g: 0.619
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

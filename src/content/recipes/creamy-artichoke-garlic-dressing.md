@@ -90,23 +90,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 482
+    energyKcal: 119
+    energyKj: 499
     protein_g: 5.5
     fat_g: 5.7
     satFat_g: 0.6
-    carbs_g: 13.4
+    carbs_g: 13.6
     fiber_g: 4.1
     sugar_g: 7.3
     sodium_mg: 396
-    availableCarb_g: 9.3
+    availableCarb_g: 9.5
   glycemic:
-    gi: 42
+    gi: 41
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 67
   nutriScore:
     grade: B
     points: 1
@@ -121,21 +121,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.2
-    nr: 80.6
-    lim: 27.5
+    nrf: 51.3
+    nr: 77.8
+    lim: 26.5
     penalties:
       satFat: 2.4
-      freeSugar: 10.1
-      sodium: 15
+      freeSugar: 9.7
+      sodium: 14.4
     coverage: 1
     energySources:
       - name: "hemp seeds"
-        pct: 48
-      - name: "canned artichoke hearts"
-        pct: 19
+        pct: 50
       - name: "honey"
-        pct: 19
+        pct: 20
+      - name: "canned artichoke hearts"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,7 +150,7 @@ nutrition:
     zinc: 13
     vitE: 10
   processing:
-    minimallyProcessedPct: 74.5
+    minimallyProcessedPct: 75.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -159,21 +159,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.928
-    estimatedShare: 0.72
+    load: 36.787
+    estimatedShare: 0.719
     ratios:
-      oligos: 36.928
+      oligos: 36.787
       fructose: 3
       polyols: 0.023
       lactose: 0.007
     perServing:
-      fructan_g: 5.882
+      fructan_g: 5.854
       gos_g: 1.559
       excessFructose_g: 0.45
       lactose_g: 0.007
       sorbitol_g: 0.005
       mannitol_g: 0
-      total_g: 7.902
+      total_g: 7.874
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -181,7 +181,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

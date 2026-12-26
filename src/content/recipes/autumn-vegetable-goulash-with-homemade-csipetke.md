@@ -131,15 +131,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1635
+    energyKcal: 381
+    energyKj: 1595
     protein_g: 11.2
     fat_g: 13.3
     satFat_g: 1.8
     carbs_g: 60.1
     fiber_g: 10.7
     sugar_g: 9.7
-    sodium_mg: 123
+    sodium_mg: 128
     availableCarb_g: 48.2
   glycemic:
     gi: 53
@@ -155,25 +155,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 8
     band: high
-    nrf: 76.3
-    nr: 79.9
-    lim: 3.6
+    nrf: 80
+    nr: 83.8
+    lim: 3.8
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 24
       - name: "sunflower oil"
+        pct: 24
+      - name: "whole-wheat flour"
         pct: 23
       - name: "potatoes"
         pct: 20
@@ -182,22 +182,22 @@ nutrition:
   micronutrients:
     vitA: 75
     vitK: 60
-    manganese: 58
-    vitC: 48
+    manganese: 60
+    vitC: 50
     vitE: 47
     vitB6: 41
-    copper: 38
+    copper: 39
     niacin: 35
-    potassium: 26
+    potassium: 29
     magnesium: 25
     thiamin: 23
-    iron: 22
-    phosphorus: 21
-    selenium: 20
+    iron: 23
+    phosphorus: 22
+    pantothenicAcid: 21
+    selenium: 21
     riboflavin: 18
-    pantothenicAcid: 17
     zinc: 17
-    folate: 12
+    folate: 13
     choline: 12
   processing:
     minimallyProcessedPct: 100
@@ -209,33 +209,31 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.151
+    load: 14.159
     estimatedShare: 0.001
     ratios:
-      oligos: 14.151
-      fructose: 1.548
-      polyols: 6.925
+      oligos: 14.159
+      fructose: 1.816
+      polyols: 8.014
       lactose: 0
     perServing:
-      fructan_g: 2.726
+      fructan_g: 2.728
       gos_g: 0.222
-      excessFructose_g: 0.232
+      excessFructose_g: 0.272
       lactose_g: 0
-      sorbitol_g: 0.096
-      mannitol_g: 1.385
-      total_g: 4.662
+      sorbitol_g: 0.139
+      mannitol_g: 1.603
+      total_g: 4.965
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -80,24 +80,24 @@ ingredients:
     unit: tsp
     item: olive oil
     grams: 4.6
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 2001
-    protein_g: 16.2
-    fat_g: 10.9
+    energyKcal: 458
+    energyKj: 1917
+    protein_g: 15.6
+    fat_g: 10.6
     satFat_g: 1.9
-    carbs_g: 83
-    fiber_g: 10.1
-    sugar_g: 9.9
+    carbs_g: 80.3
+    fiber_g: 10.7
+    sugar_g: 9.7
     sodium_mg: 52
-    availableCarb_g: 72.9
+    availableCarb_g: 69.7
   glycemic:
     gi: 71
-    gl: 51
+    gl: 49
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -115,9 +115,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.8
-    nr: 37.3
-    lim: 2.4
+    nrf: 36.6
+    nr: 39.1
+    lim: 2.5
     penalties:
       satFat: 2
       freeSugar: 0
@@ -125,7 +125,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 59
+        pct: 58
       - name: "chickpeas"
         pct: 17
       - name: "avocado"
@@ -137,7 +137,7 @@ nutrition:
     copper: 91
     niacin: 51
     folate: 47
-    vitK: 36
+    vitK: 35
     vitC: 30
     pantothenicAcid: 29
     zinc: 29
@@ -149,6 +149,7 @@ nutrition:
     iron: 20
     potassium: 17
     riboflavin: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -164,16 +165,16 @@ nutrition:
     ratios:
       oligos: 4.034
       fructose: 0.938
-      polyols: 0.164
+      polyols: 0.127
       lactose: 0
     perServing:
       fructan_g: 0.854
       gos_g: 0.225
       excessFructose_g: 0.141
       lactose_g: 0
-      sorbitol_g: 0.011
-      mannitol_g: 0.033
-      total_g: 1.263
+      sorbitol_g: 0.005
+      mannitol_g: 0.025
+      total_g: 1.25
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

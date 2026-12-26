@@ -77,26 +77,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 792
+    energyKcal: 187
+    energyKj: 784
     protein_g: 4.7
     fat_g: 4.4
     satFat_g: 2.3
-    carbs_g: 35
-    fiber_g: 2.6
-    sugar_g: 28.2
+    carbs_g: 33.2
+    fiber_g: 2.1
+    sugar_g: 27.2
     sodium_mg: 64
-    availableCarb_g: 32.4
+    availableCarb_g: 31.1
   glycemic:
     gi: 53
     gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -107,21 +107,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.6
-    nr: 37.5
-    lim: 26
+    nrf: 10.7
+    nr: 36.9
+    lim: 26.2
     penalties:
-      satFat: 6.1
-      freeSugar: 18.4
+      satFat: 6.2
+      freeSugar: 18.6
       sodium: 1.5
     coverage: 1
     energySources:
+      - name: "honey"
+        pct: 37
       - name: "plain yogurt"
         pct: 37
-      - name: "honey"
-        pct: 34
       - name: "frozen mixed berries"
-        pct: 18
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -133,7 +133,7 @@ nutrition:
     vitC: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 92
+    minimallyProcessedPct: 91.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -131,26 +131,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2317
-    protein_g: 17.2
+    energyKcal: 548
+    energyKj: 2292
+    protein_g: 16.9
     fat_g: 21.6
     satFat_g: 2.8
-    carbs_g: 81.3
-    fiber_g: 12.2
-    sugar_g: 12.1
+    carbs_g: 78.2
+    fiber_g: 12
+    sugar_g: 11.7
     sodium_mg: 73
-    availableCarb_g: 67.3
+    availableCarb_g: 64.6
   glycemic:
     gi: 49
-    gl: 33
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -162,9 +162,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
-    nr: 44.9
-    lim: 3.2
+    nrf: 40.9
+    nr: 44.2
+    lim: 3.3
     penalties:
       satFat: 2.5
       freeSugar: 0.2
@@ -172,11 +172,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 51
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 22
       - name: "pine nuts"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -188,19 +188,19 @@ nutrition:
     niacin: 56
     magnesium: 33
     zinc: 32
-    vitE: 31
     thiamin: 31
     vitB6: 29
     phosphorus: 29
     pantothenicAcid: 28
     folate: 27
+    vitE: 25
     iron: 21
     riboflavin: 20
     potassium: 14
     choline: 12
   processing:
-    minimallyProcessedPct: 94.3
-    ultraProcessedPct: 5.7
+    minimallyProcessedPct: 94.5
+    ultraProcessedPct: 5.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -213,18 +213,18 @@ nutrition:
     load: 17.606
     estimatedShare: 0
     ratios:
-      oligos: 9.292
+      oligos: 9.301
       fructose: 4.116
       polyols: 17.606
       lactose: 0.001
     perServing:
-      fructan_g: 1.793
+      fructan_g: 1.794
       gos_g: 0.159
       excessFructose_g: 0.617
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 3.521
-      total_g: 6.091
+      total_g: 6.093
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -237,6 +237,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

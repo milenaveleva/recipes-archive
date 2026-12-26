@@ -94,8 +94,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 78
-    energyKj: 324
+    energyKcal: 80
+    energyKj: 335
     protein_g: 0.8
     fat_g: 0.2
     satFat_g: 0
@@ -124,21 +124,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71.1
-    nr: 97.8
-    lim: 26.7
+    nrf: 68.9
+    nr: 94.7
+    lim: 25.9
     penalties:
       satFat: 0.2
-      freeSugar: 26.1
+      freeSugar: 25.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "orange juice"
-        pct: 35
-      - name: "apple"
-        pct: 24
+        pct: 34
       - name: "honey"
-        pct: 24
+        pct: 25
+      - name: "apple"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -154,28 +154,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.935
+    load: 13.179
     estimatedShare: 0
     ratios:
       oligos: 0.266
       fructose: 12.395
-      polyols: 0.54
+      polyols: 0.784
       lactose: 0
     perServing:
       fructan_g: 0.053
       gos_g: 0.001
       excessFructose_g: 1.859
       lactose_g: 0
-      sorbitol_g: 0.108
+      sorbitol_g: 0.157
       mannitol_g: 0
-      total_g: 2.02
+      total_g: 2.069
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

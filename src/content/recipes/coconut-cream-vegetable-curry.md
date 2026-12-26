@@ -93,7 +93,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -185,15 +185,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1084
+    energyKcal: 266
+    energyKj: 1113
     protein_g: 6
     fat_g: 15
     satFat_g: 10.6
     carbs_g: 29.7
     fiber_g: 5.5
     sugar_g: 9.6
-    sodium_mg: 230
+    sodium_mg: 233
     availableCarb_g: 23.8
   glycemic:
     gi: 42
@@ -204,7 +204,7 @@ nutrition:
     measuredGiPct: 68
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -216,44 +216,44 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.1
-    nr: 80.9
-    lim: 25.8
+    nrf: 56.8
+    nr: 82.1
+    lim: 25.3
     penalties:
-      satFat: 20.4
-      freeSugar: 1.6
-      sodium: 3.9
+      satFat: 19.9
+      freeSugar: 1.5
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 41
+        pct: 42
       - name: "sweet potatoes"
-        pct: 14
+        pct: 13
       - name: "chickpeas"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 72
-    vitC: 68
-    manganese: 57
-    vitA: 42
-    copper: 34
+    vitK: 75
+    vitC: 73
+    manganese: 58
+    vitA: 44
+    copper: 35
+    folate: 21
     iron: 20
     vitB6: 19
-    folate: 19
+    pantothenicAcid: 17
+    magnesium: 16
     vitE: 15
     niacin: 15
-    magnesium: 15
-    pantothenicAcid: 13
-    potassium: 13
+    potassium: 14
+    phosphorus: 12
+    thiamin: 11
     riboflavin: 11
-    phosphorus: 11
-    thiamin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 56.7
-    ultraProcessedPct: 40.5
+    minimallyProcessedPct: 55.1
+    ultraProcessedPct: 42.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -263,21 +263,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.265
+    load: 7.267
     estimatedShare: 0.186
     ratios:
-      oligos: 7.265
-      fructose: 1.603
-      polyols: 0.632
+      oligos: 7.267
+      fructose: 1.596
+      polyols: 1.037
       lactose: 0.062
     perServing:
       fructan_g: 1.354
       gos_g: 0.185
-      excessFructose_g: 0.24
+      excessFructose_g: 0.239
       lactose_g: 0.062
-      sorbitol_g: 0.126
-      mannitol_g: 0.04
-      total_g: 2.007
+      sorbitol_g: 0.139
+      mannitol_g: 0.207
+      total_g: 2.187
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -101,8 +101,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1703
+    energyKcal: 397
+    energyKj: 1659
     protein_g: 11.5
     fat_g: 10.5
     satFat_g: 1.6
@@ -131,21 +131,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.1
-    nr: 32.9
-    lim: 6.8
+    nrf: 26.8
+    nr: 33.7
+    lim: 6.9
     penalties:
       satFat: 2
-      freeSugar: 4.5
+      freeSugar: 4.7
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 57
+        pct: 55
       - name: "extra virgin olive oil"
         pct: 17
       - name: "plums"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -159,13 +159,13 @@ nutrition:
     phosphorus: 21
     vitE: 17
     iron: 16
-    pantothenicAcid: 14
     riboflavin: 13
+    pantothenicAcid: 13
     vitB6: 12
     folate: 12
     vitK: 10
   processing:
-    minimallyProcessedPct: 96.5
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -174,21 +174,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.398
+    load: 10.396
     estimatedShare: 0
     ratios:
       oligos: 3.033
       fructose: 3.896
-      polyols: 6.503
+      polyols: 6.5
       lactose: 0
     perServing:
       fructan_g: 0.679
       gos_g: 0.23
       excessFructose_g: 0.584
       lactose_g: 0
-      sorbitol_g: 1.301
+      sorbitol_g: 1.3
       mannitol_g: 0
-      total_g: 2.795
+      total_g: 2.794
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

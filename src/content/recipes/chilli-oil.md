@@ -35,8 +35,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 122
-    energyKj: 511
+    energyKcal: 123
+    energyKj: 513
     protein_g: 0.1
     fat_g: 13.5
     satFat_g: 1.9
@@ -59,17 +59,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 12.8
-    nr: 20.6
+    nrf: 8.7
+    nr: 16.4
     lim: 7.8
     penalties:
-      satFat: 7.8
+      satFat: 7.7
       freeSugar: 0
       sodium: 0
     coverage: 1
@@ -79,7 +79,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 21
+    vitE: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -112,6 +112,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -92,18 +92,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 682
-    energyKj: 2852
-    protein_g: 44.6
+    energyKcal: 666
+    energyKj: 2788
+    protein_g: 42.4
     fat_g: 51.2
     satFat_g: 9.6
-    carbs_g: 10.9
+    carbs_g: 10.6
     fiber_g: 3.2
-    sugar_g: 6.9
+    sugar_g: 6.8
     sodium_mg: 342
-    availableCarb_g: 7.6
+    availableCarb_g: 7.4
   glycemic:
-    gi: 4
+    gi: 3
     gl: 0
     giBand: low
     glBand: low
@@ -123,32 +123,32 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
-    nr: 49.5
-    lim: 9.4
+    nrf: 39.1
+    nr: 48.7
+    lim: 9.6
     penalties:
-      satFat: 7.1
+      satFat: 7.2
       freeSugar: 0.1
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 61
+        pct: 60
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "zucchini"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 202
-    niacin: 162
+    niacin: 160
     vitK: 125
     vitB6: 92
     selenium: 89
     vitD: 88
-    vitE: 76
     vitC: 69
+    vitE: 67
     pantothenicAcid: 60
     phosphorus: 47
     riboflavin: 43
@@ -163,7 +163,7 @@ nutrition:
     zinc: 15
     iron: 13
   processing:
-    minimallyProcessedPct: 99.7
+    minimallyProcessedPct: 99.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -175,23 +175,22 @@ nutrition:
     load: 5.354
     estimatedShare: 0
     ratios:
-      oligos: 4.401
+      oligos: 4.391
       fructose: 5.354
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.869
+      fructan_g: 0.867
       gos_g: 0.011
       excessFructose_g: 0.803
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.683
+      total_g: 1.681
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -199,6 +198,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

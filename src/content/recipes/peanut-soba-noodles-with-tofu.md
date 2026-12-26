@@ -191,26 +191,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 738
-    energyKj: 3090
+    energyKcal: 767
+    energyKj: 3211
     protein_g: 47.4
     fat_g: 29.5
     satFat_g: 5.1
-    carbs_g: 86.6
+    carbs_g: 83.8
     fiber_g: 11.5
     sugar_g: 14.5
     sodium_mg: 1066
-    availableCarb_g: 75.1
+    availableCarb_g: 72.3
   glycemic:
     gi: 53
-    gl: 39
+    gl: 37
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -222,21 +222,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.6
-    nr: 57.2
-    lim: 11.6
+    nrf: 43.9
+    nr: 55.1
+    lim: 11.2
     penalties:
-      satFat: 3.5
-      freeSugar: 1.9
-      sodium: 6.3
+      satFat: 3.3
+      freeSugar: 1.8
+      sodium: 6
     coverage: 1
     energySources:
       - name: "soba noodles"
-        pct: 36
+        pct: 35
       - name: "extra-firm tofu"
         pct: 30
       - name: "creamy peanut butter"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -245,22 +245,22 @@ nutrition:
     niacin: 90
     calcium: 89
     magnesium: 56
+    thiamin: 53
     selenium: 53
     phosphorus: 51
-    thiamin: 48
     iron: 48
+    vitB6: 47
     zinc: 46
     folate: 38
-    vitB6: 31
+    riboflavin: 33
     vitE: 28
-    riboflavin: 27
     pantothenicAcid: 27
     vitC: 25
     vitA: 22
     potassium: 20
   processing:
-    minimallyProcessedPct: 31.8
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 32
+    ultraProcessedPct: 1.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -293,7 +293,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

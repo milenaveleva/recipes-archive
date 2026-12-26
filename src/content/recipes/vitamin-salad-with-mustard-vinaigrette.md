@@ -43,7 +43,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: raw
   - raw: 100 g arugula
@@ -66,7 +66,7 @@ ingredients:
     quantity: 6.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 91.3
+    grams: 87.8
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
@@ -97,23 +97,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1117
-    protein_g: 4.4
-    fat_g: 23
-    satFat_g: 3.2
-    carbs_g: 12.1
-    fiber_g: 5.1
-    sugar_g: 5.3
-    sodium_mg: 133
-    availableCarb_g: 7
+    energyKcal: 260
+    energyKj: 1090
+    protein_g: 4.5
+    fat_g: 22.2
+    satFat_g: 3.1
+    carbs_g: 13.1
+    fiber_g: 5
+    sugar_g: 5.9
+    sodium_mg: 132
+    availableCarb_g: 8.1
   glycemic:
     gi: 31
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -3
@@ -128,36 +128,36 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.6
-    nr: 75.9
+    nrf: 72.2
+    nr: 80.4
     lim: 8.2
     penalties:
-      satFat: 6.1
+      satFat: 6
       freeSugar: 0
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 76
+        pct: 75
       - name: "blanched green peas"
-        pct: 8
-      - name: "carrots"
-        pct: 5
+        pct: 7
+      - name: "cherry tomatoes"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 55
-    vitA: 45
-    vitE: 39
-    vitC: 35
+    vitA: 49
+    vitE: 40
+    vitC: 38
     manganese: 26
     folate: 23
     magnesium: 19
     copper: 18
     potassium: 14
-    iron: 13
     thiamin: 12
     niacin: 12
+    iron: 12
     riboflavin: 11
     vitB6: 10
     calcium: 10
@@ -171,21 +171,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.637
+    load: 2.644
     estimatedShare: 0.029
     ratios:
-      oligos: 2.637
+      oligos: 2.644
       fructose: 1.509
-      polyols: 0.3
+      polyols: 1.555
       lactose: 0
     perServing:
-      fructan_g: 0.473
+      fructan_g: 0.474
       gos_g: 0.055
       excessFructose_g: 0.226
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.06
-      total_g: 0.814
+      sorbitol_g: 0.032
+      mannitol_g: 0.311
+      total_g: 1.099
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -193,10 +193,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

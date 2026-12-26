@@ -104,19 +104,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2449
-    protein_g: 36.8
+    energyKcal: 557
+    energyKj: 2331
+    protein_g: 35
     fat_g: 26.6
     satFat_g: 5.4
-    carbs_g: 52
-    fiber_g: 7
-    sugar_g: 2.8
+    carbs_g: 47.7
+    fiber_g: 6.6
+    sugar_g: 2.5
     sodium_mg: 223
-    availableCarb_g: 45
+    availableCarb_g: 41.1
   glycemic:
     gi: 71
-    gl: 29
+    gl: 26
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -135,21 +135,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 49.8
-    lim: 6.3
+    nrf: 44.8
+    nr: 51.4
+    lim: 6.6
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0.1
       sodium: 1.7
     coverage: 1
     energySources:
-      - name: "new potatoes"
-        pct: 33
       - name: "sea bream fillets"
         pct: 32
+      - name: "new potatoes"
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -157,7 +157,7 @@ nutrition:
     vitK: 103
     vitB6: 96
     vitB12: 94
-    niacin: 87
+    niacin: 85
     vitC: 57
     phosphorus: 57
     copper: 41

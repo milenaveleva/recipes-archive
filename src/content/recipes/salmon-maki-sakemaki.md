@@ -69,19 +69,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1187
-    protein_g: 15.1
-    fat_g: 8.2
+    energyKcal: 272
+    energyKj: 1139
+    protein_g: 15
+    fat_g: 8.1
     satFat_g: 1.8
-    carbs_g: 38.1
+    carbs_g: 36.4
     fiber_g: 3
     sugar_g: 0.4
     sodium_mg: 348
-    availableCarb_g: 35.1
+    availableCarb_g: 33.4
   glycemic:
     gi: 68
-    gl: 24
+    gl: 23
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -99,17 +99,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.5
-    nr: 44.1
-    lim: 8.5
+    nrf: 36.9
+    nr: 45.7
+    lim: 8.8
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 56
+        pct: 55
       - name: "salmon fillet"
         pct: 37
       - name: "nori sheets"
@@ -132,7 +132,7 @@ nutrition:
     thiamin: 11
     manganese: 10
   processing:
-    minimallyProcessedPct: 97.1
+    minimallyProcessedPct: 97
     ultraProcessedPct: 2.2
     band: minimally-processed
     containsUltraProcessed: true

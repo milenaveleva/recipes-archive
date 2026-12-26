@@ -112,11 +112,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1587
-    protein_g: 28.8
-    fat_g: 18.4
-    satFat_g: 3
+    energyKcal: 365
+    energyKj: 1527
+    protein_g: 27.4
+    fat_g: 18.3
+    satFat_g: 2.9
     carbs_g: 24.4
     fiber_g: 2.9
     sugar_g: 15.8
@@ -143,30 +143,30 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.2
+    nrf: 35.9
     nr: 46
-    lim: 9.8
+    lim: 10.1
     penalties:
-      satFat: 3.9
-      freeSugar: 3.4
-      sodium: 2.5
+      satFat: 4
+      freeSugar: 3.5
+      sodium: 2.6
     coverage: 1
     energySources:
-      - name: "sea bass fillets"
-        pct: 38
       - name: "extra virgin olive oil"
+        pct: 37
+      - name: "sea bass fillets"
         pct: 36
       - name: "apples"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 101
     vitK: 75
-    niacin: 47
+    niacin: 45
     vitB6: 41
     vitD: 38
-    vitE: 34
+    vitE: 31
     phosphorus: 26
     pantothenicAcid: 22
     magnesium: 20
@@ -191,21 +191,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.901
-    estimatedShare: 0.033
+    load: 34.519
+    estimatedShare: 0
     ratios:
       oligos: 13.005
       fructose: 31.922
-      polyols: 1.979
+      polyols: 2.597
       lactose: 0
     perServing:
       fructan_g: 2.527
       gos_g: 0.074
       excessFructose_g: 4.788
       lactose_g: 0
-      sorbitol_g: 0.396
+      sorbitol_g: 0.519
       mannitol_g: 0
-      total_g: 7.785
+      total_g: 7.909
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -218,6 +218,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

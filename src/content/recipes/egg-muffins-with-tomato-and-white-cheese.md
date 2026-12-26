@@ -74,9 +74,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 244
-    energyKj: 1019
-    protein_g: 18.7
+    energyKcal: 239
+    energyKj: 998
+    protein_g: 18.4
     fat_g: 17.1
     satFat_g: 8
     carbs_g: 3.2
@@ -105,17 +105,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.2
-    nr: 50.2
-    lim: 30
+    nrf: 20.3
+    nr: 51
+    lim: 30.6
     penalties:
-      satFat: 16.5
+      satFat: 16.8
       freeSugar: 0
-      sodium: 13.6
+      sodium: 13.8
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 59
+        pct: 58
       - name: "brined white cheese"
         pct: 37
     version: NRF9.3 (vitamin E, free sugars)
@@ -137,7 +137,7 @@ nutrition:
     copper: 13
     vitD: 10
   processing:
-    minimallyProcessedPct: 63
+    minimallyProcessedPct: 62.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

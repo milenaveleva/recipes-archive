@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper to taste
@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2072
-    protein_g: 11.3
+    energyKcal: 526
+    energyKj: 2200
+    protein_g: 11.2
     fat_g: 12.6
     satFat_g: 1.8
-    carbs_g: 100.5
-    fiber_g: 16
+    carbs_g: 99.9
+    fiber_g: 15.9
     sugar_g: 31.5
     sodium_mg: 16
-    availableCarb_g: 84.5
+    availableCarb_g: 84
   glycemic:
     gi: 60
     gl: 50
@@ -134,16 +134,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
     score: 8
     band: high
-    nrf: 106.7
-    nr: 109.5
-    lim: 2.8
+    nrf: 100.5
+    nr: 103.2
+    lim: 2.7
     penalties:
       satFat: 1.8
       freeSugar: 0.8
@@ -151,16 +151,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 63
+        pct: 65
       - name: "tahini"
         pct: 15
       - name: "brown rice"
-        pct: 12
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 168
-    vitE: 109
+    vitE: 110
     vitA: 90
     potassium: 39
     vitK: 37
@@ -172,6 +172,7 @@ nutrition:
     iron: 13
     calcium: 12
     phosphorus: 12
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -208,6 +209,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

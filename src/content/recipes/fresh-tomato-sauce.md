@@ -120,14 +120,14 @@ nutrition:
   perServing:
     energyKcal: 91
     energyKj: 381
-    protein_g: 3.7
-    fat_g: 1.5
+    protein_g: 3.6
+    fat_g: 1.4
     satFat_g: 0.2
-    carbs_g: 18.5
-    fiber_g: 4
-    sugar_g: 11.4
+    carbs_g: 17.9
+    fiber_g: 3.8
+    sugar_g: 11
     sodium_mg: 190
-    availableCarb_g: 14.5
+    availableCarb_g: 14.1
   glycemic:
     gi: 37
     gl: 5
@@ -149,11 +149,11 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 136.8
-    nr: 153.9
-    lim: 17.1
+    nrf: 136.2
+    nr: 153.2
+    lim: 17
     penalties:
-      satFat: 1.2
+      satFat: 1.1
       freeSugar: 6.8
       sodium: 9.1
     coverage: 1
@@ -163,7 +163,7 @@ nutrition:
       - name: "nutritional yeast"
         pct: 11
       - name: "coconut aminos"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -177,7 +177,7 @@ nutrition:
     manganese: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 89.6
+    minimallyProcessedPct: 90.4
     ultraProcessedPct: 0.8
     band: minimally-processed
     containsUltraProcessed: true
@@ -188,21 +188,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.479
-    estimatedShare: 0.004
+    load: 4.471
+    estimatedShare: 0.001
     ratios:
       oligos: 2.959
       fructose: 4.466
-      polyols: 0.013
+      polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 0.575
       gos_g: 0.02
       excessFructose_g: 0.67
       lactose_g: 0
-      sorbitol_g: 0.003
+      sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.268
+      total_g: 1.266
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -211,7 +211,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

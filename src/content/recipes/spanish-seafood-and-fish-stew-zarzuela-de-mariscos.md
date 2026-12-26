@@ -169,15 +169,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 426
-    energyKj: 1783
-    protein_g: 42.6
+    energyKcal: 422
+    energyKj: 1764
+    protein_g: 42.1
     fat_g: 22.1
     satFat_g: 3.1
     carbs_g: 15.8
     fiber_g: 4.2
     sugar_g: 6.9
-    sodium_mg: 717
+    sodium_mg: 720
     availableCarb_g: 11.5
   glycemic:
     gi: 33
@@ -200,49 +200,49 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.6
-    nr: 64.8
-    lim: 11.2
+    nrf: 52.9
+    nr: 64.2
+    lim: 11.3
     penalties:
       satFat: 3.7
       freeSugar: 0.2
-      sodium: 7.3
+      sodium: 7.4
     coverage: 1
     energySources:
-      - name: "sea bass fillets"
-        pct: 28
       - name: "extra virgin olive oil"
         pct: 28
+      - name: "sea bass fillets"
+        pct: 27
       - name: "almonds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitB12: 98
-    selenium: 91
+    selenium: 100
+    vitB12: 99
     vitK: 81
-    niacin: 68
-    copper: 63
-    vitE: 59
+    niacin: 69
+    copper: 66
+    vitE: 54
     manganese: 51
-    vitB6: 39
-    phosphorus: 35
+    vitB6: 42
+    phosphorus: 36
     vitD: 32
+    riboflavin: 30
     magnesium: 30
-    riboflavin: 29
+    pantothenicAcid: 27
+    thiamin: 25
     vitC: 24
-    thiamin: 24
-    pantothenicAcid: 24
-    zinc: 22
+    potassium: 21
+    zinc: 21
     choline: 20
     iron: 20
-    potassium: 20
     vitA: 13
     folate: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 91.2
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 90.4
+    ultraProcessedPct: 1.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -271,7 +271,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -279,6 +278,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

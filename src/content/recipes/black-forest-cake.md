@@ -181,7 +181,7 @@ ingredients:
     unit: g
     item: sour cherry jam
     grams: 100
-    fdcId: 171719
+    fdcId: 169641
     matchConfidence: medium
     cooking: raw
   - raw: 10 fresh sour cherries
@@ -194,23 +194,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2237
-    protein_g: 9.7
+    energyKcal: 546
+    energyKj: 2286
+    protein_g: 9.6
     fat_g: 29.4
     satFat_g: 10.8
-    carbs_g: 60.8
-    fiber_g: 6.5
-    sugar_g: 38.7
-    sodium_mg: 78
-    availableCarb_g: 54.1
+    carbs_g: 63.8
+    fiber_g: 6.3
+    sugar_g: 40.8
+    sodium_mg: 80
+    availableCarb_g: 57.6
   glycemic:
-    gi: 54
-    gl: 29
+    gi: 55
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: C
     points: 9
@@ -222,21 +222,21 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 8.3
-    nr: 31
-    lim: 22.7
+    nrf: 6.4
+    nr: 30.1
+    lim: 23.7
     penalties:
-      satFat: 10.1
-      freeSugar: 12
+      satFat: 9.9
+      freeSugar: 13.2
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 37
+        pct: 35
       - name: "honey"
-        pct: 17
+        pct: 18
       - name: "plant-based whipping cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -244,7 +244,7 @@ nutrition:
   micronutrients:
     copper: 100
     manganese: 56
-    iron: 31
+    iron: 32
     vitE: 29
     magnesium: 29
     phosphorus: 22
@@ -258,33 +258,34 @@ nutrition:
     vitB12: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 47.3
-    ultraProcessedPct: 52.7
+    minimallyProcessedPct: 45.4
+    ultraProcessedPct: 54.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "dark chocolate"
       - "plant-based whipping cream"
+      - "sour cherry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.675
-    estimatedShare: 0
+    load: 13.377
+    estimatedShare: 0.303
     ratios:
-      oligos: 2.156
+      oligos: 2.037
       fructose: 10.092
-      polyols: 3.583
+      polyols: 3.286
       lactose: 0
     perServing:
-      fructan_g: 0.254
+      fructan_g: 0.23
       gos_g: 0.32
       excessFructose_g: 1.514
       lactose_g: 0
-      sorbitol_g: 0.717
+      sorbitol_g: 0.657
       mannitol_g: 0
-      total_g: 2.805
+      total_g: 2.721
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -292,7 +293,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

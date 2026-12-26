@@ -38,43 +38,43 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 1006
-    energyKj: 4209
-    protein_g: 28.9
+    energyKcal: 870
+    energyKj: 3640
+    protein_g: 27.4
     fat_g: 7.8
     satFat_g: 0.5
-    carbs_g: 234.5
-    fiber_g: 41.2
-    sugar_g: 185.2
+    carbs_g: 188.9
+    fiber_g: 33.1
+    sugar_g: 148.2
     sodium_mg: 35
-    availableCarb_g: 193.4
+    availableCarb_g: 155.8
   glycemic:
     gi: 38
-    gl: 69
+    gl: 55
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 89.7
-    nr: 90.1
-    lim: 0.4
+    nrf: 100
+    nr: 100.5
+    lim: 0.5
     penalties:
       satFat: 0.3
       freeSugar: 0
-      sodium: 0.1
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "fruit, e.g. apricots or plums"
@@ -89,7 +89,7 @@ nutrition:
     vitC: 156
     vitE: 124
     potassium: 102
-    niacin: 98
+    niacin: 96
     manganese: 95
     pantothenicAcid: 83
     magnesium: 74

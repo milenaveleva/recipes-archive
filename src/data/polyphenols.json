@@ -50,14 +50,6 @@
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 09315 (Soursop, raw)"
  },
- "167762": {
-  "anthocyanidins_mg": 27.01,
-  "flavan3ols_mg": 4.6,
-  "flavanones_mg": 0.26,
-  "flavones_mg": 0,
-  "flavonols_mg": 1.65,
-  "source": "USDA Flavonoid R3.3 NDB 09316 (Strawberries, raw)"
- },
  "167765": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 0,
@@ -1128,11 +1120,6 @@
   "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
- "171413": {
-  "flavones_mg": 0.21,
-  "source": "USDA Flavonoid R3.3 NDB 04053 (Oil, olive, salad or cooking); olive-phenolics.json: Oil, olive, salad or cooking: refined oil blended with virgin oil (Gallardo-Fernández 2022; Lucci 2020)",
-  "tyrosols_mg": 2.5
- },
  "171686": {
   "anthocyanidins_mg": 22.55,
   "flavones_mg": 0,
@@ -1841,11 +1828,6 @@
   "flavonols_mg": 2.63,
   "source": "USDA Flavonoid R3.3 NDB 09070 (Cherries, sweet, raw)"
  },
- "2685568": {
-  "flavan3ols_mg": 0,
-  "flavonols_mg": 0.66,
-  "source": "USDA Flavonoid R3.3 NDB 11477 (Squash, summer, zucchini, includes skin, raw; reviewed: zucchini with skin, raw)"
- },
  "2685572": {
   "flavan3ols_mg": 0,
   "flavones_mg": 0.33,
@@ -1886,6 +1868,13 @@
   "source": "USDA Flavonoid R3.3 NDB 11450 (Soybeans, green, raw); borrowed: edamame, frozen → soybeans, green, raw: the same immature soybean; freezing keeps the flavonoids; Phenol-Explorer isoflavones as aglycones (Soybean, edamame)",
   "borrowed": true,
   "isoflavones_mg": 25.21
+ },
+ "81006183": {
+  "flavanones_mg": 3.19,
+  "flavones_mg": 0,
+  "flavonols_mg": 2.86,
+  "source": "USDA Flavonoid R3.3 NDB 99011 (Tomatoes, cherry, raw); borrowed: cherry tomatoes, raw → tomatoes, cherry, raw",
+  "borrowed": true
  },
  "81006249": {
   "anthocyanidins_mg": 0,
@@ -1938,12 +1927,6 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 09445 (identical description)"
- },
- "81008031": {
-  "flavan3ols_mg": 0,
-  "flavones_mg": 0,
-  "flavonols_mg": 0,
-  "source": "USDA Flavonoid R3.3 NDB 11260 (Mushrooms, white, raw)"
  },
  "81013025": {
   "anthocyanidins_mg": 0,
@@ -2043,9 +2026,9 @@
   "source": "USDA Flavonoid R3.3 NDB 09146 (Jujube, raw)"
  },
  "83140130": {
-  "flavanones_mg": 15.97,
-  "flavones_mg": 0.61,
-  "flavonols_mg": 0.54,
+  "flavanones_mg": 12.88,
+  "flavones_mg": 0.49,
+  "flavonols_mg": 0.43,
   "source": "USDA Flavonoid R3.3 NDB 09150 (Lemons, raw, without peel); borrowed: lemon flesh weighed with peel and pips → lemons, raw, without peel, scaled by the record's energy against the flesh's (the share of flesh in the weighed mass; its water includes the peel's)",
   "borrowed": true
  },
@@ -2084,10 +2067,6 @@
   "flavones_mg": 0.01,
   "flavonols_mg": 3.87,
   "source": "USDA Flavonoid R3.3 NDB 09500 (Apples, Red Delicious, raw. with skin)"
- },
- "84000155": {
-  "flavonols_mg": 21.07,
-  "source": "USDA Flavonoid R3.3 NDB 11011 (Asparagus, raw; reviewed: green asparagus, raw → asparagus, raw)"
  },
  "84001971": {
   "anthocyanidins_mg": 0,
@@ -2131,6 +2110,11 @@
   "tyrosols_mg": 0,
   "source": "Phenol-Explorer tyrosols as hydroxytyrosol + tyrosol (Rape seed, oil)"
  },
+ "84006177": {
+  "flavones_mg": 0.21,
+  "source": "USDA Flavonoid R3.3 NDB 04053 (Oil, olive, salad or cooking); olive-phenolics.json: Oil, olive, salad or cooking: refined oil blended with virgin oil (Gallardo-Fernández 2022; Lucci 2020)",
+  "tyrosols_mg": 2.5
+ },
  "84006328": {
   "flavones_mg": 0,
   "flavonols_mg": 0.99,
@@ -2141,16 +2125,17 @@
   "flavonols_mg": 10.7,
   "source": "USDA Flavonoid R3.3 NDB 11457 (Spinach, raw; reviewed: baby spinach → spinach, raw)"
  },
+ "84008952": {
+  "anthocyanidins_mg": 27.01,
+  "flavan3ols_mg": 4.6,
+  "flavanones_mg": 0.26,
+  "flavones_mg": 0,
+  "flavonols_mg": 1.65,
+  "source": "USDA Flavonoid R3.3 NDB 09316 (Strawberries, raw)"
+ },
  "84009176": {
   "isoflavones_mg": 23.71,
   "source": "Phenol-Explorer isoflavones as aglycones (Soy, tofu)"
- },
- "84009190": {
-  "flavanones_mg": 3.19,
-  "flavones_mg": 0,
-  "flavonols_mg": 2.86,
-  "source": "USDA Flavonoid R3.3 NDB 99011 (Tomatoes, cherry, raw); borrowed: cherry tomatoes, raw → tomatoes, cherry, raw",
-  "borrowed": true
  },
  "84009571": {
   "anthocyanidins_mg": 19.27,

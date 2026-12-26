@@ -138,9 +138,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1628
-    protein_g: 13.8
+    energyKcal: 387
+    energyKj: 1617
+    protein_g: 13.5
     fat_g: 19.5
     satFat_g: 3.8
     carbs_g: 41.7
@@ -169,17 +169,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.7
-    nr: 35.3
-    lim: 16.6
+    nrf: 17.7
+    nr: 34.4
+    lim: 16.7
     penalties:
-      satFat: 4.9
+      satFat: 5
       freeSugar: 0.3
-      sodium: 11.4
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 23
       - name: "plant-based cooking cream"
@@ -192,10 +192,10 @@ nutrition:
     copper: 63
     thiamin: 38
     pantothenicAcid: 31
-    vitE: 30
     riboflavin: 30
     folate: 29
     phosphorus: 28
+    vitE: 26
     vitB6: 23
     zinc: 18
     magnesium: 15
@@ -203,8 +203,8 @@ nutrition:
     calcium: 13
     manganese: 11
   processing:
-    minimallyProcessedPct: 33.7
-    ultraProcessedPct: 17.2
+    minimallyProcessedPct: 34.6
+    ultraProcessedPct: 17.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -220,23 +220,22 @@ nutrition:
     ratios:
       oligos: 11.674
       fructose: 0.348
-      polyols: 9.564
-      lactose: 0.015
+      polyols: 10.212
+      lactose: 0.09
     perServing:
       fructan_g: 2.13
       gos_g: 0.367
       excessFructose_g: 0.052
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0.105
-      mannitol_g: 1.913
-      total_g: 4.582
+      mannitol_g: 2.042
+      total_g: 4.787
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

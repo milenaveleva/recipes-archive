@@ -65,16 +65,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1497
-    protein_g: 5.1
+    energyKcal: 353
+    energyKj: 1479
+    protein_g: 4.8
     fat_g: 23.6
     satFat_g: 2.4
     carbs_g: 35.6
     fiber_g: 8.7
     sugar_g: 14.5
     sodium_mg: 168
-    availableCarb_g: 24.3
+    availableCarb_g: 25.1
   glycemic:
     gi: 47
     gl: 12
@@ -95,17 +95,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.4
-    nr: 69.9
-    lim: 5.4
+    nrf: 62.5
+    nr: 67.9
+    lim: 5.5
     penalties:
       satFat: 3.4
       freeSugar: 0
-      sodium: 2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "sunflower oil, for deep-frying"
-        pct: 56
+        pct: 57
       - name: "parsnips"
         pct: 15
       - name: "parsley roots"
@@ -113,7 +113,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 72
+    vitE: 63
     vitK: 44
     vitC: 37
     vitA: 36
@@ -139,32 +139,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.478
-    estimatedShare: 0
+    load: 9.208
+    estimatedShare: 0.3
     ratios:
-      oligos: 3.728
-      fructose: 1.642
-      polyols: 9.478
+      oligos: 3.733
+      fructose: 2.077
+      polyols: 9.208
       lactose: 0
     perServing:
-      fructan_g: 0.669
+      fructan_g: 0.67
       gos_g: 0.077
-      excessFructose_g: 0.246
+      excessFructose_g: 0.312
       lactose_g: 0
-      sorbitol_g: 0.138
-      mannitol_g: 1.896
-      total_g: 3.025
+      sorbitol_g: 0.124
+      mannitol_g: 1.842
+      total_g: 3.024
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

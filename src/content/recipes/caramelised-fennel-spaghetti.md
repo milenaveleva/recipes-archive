@@ -69,7 +69,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 20.3
     fdcId: 92008112
     matchConfidence: medium
     cooking: boiled
@@ -113,26 +113,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 588
-    energyKj: 2459
-    protein_g: 17.5
-    fat_g: 30.6
+    energyKcal: 586
+    energyKj: 2452
+    protein_g: 17.4
+    fat_g: 30.9
     satFat_g: 6.2
-    carbs_g: 67.6
+    carbs_g: 65
     fiber_g: 10.8
-    sugar_g: 5.5
+    sugar_g: 5.4
     sodium_mg: 367
-    availableCarb_g: 56.8
+    availableCarb_g: 54.2
   glycemic:
     gi: 49
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 92
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.5
-    nr: 34.5
-    lim: 8
+    nrf: 25.7
+    nr: 33.8
+    lim: 8.1
     penalties:
-      satFat: 5.2
+      satFat: 5.3
       freeSugar: 0.1
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
         pct: 28
       - name: "aged pecorino"
@@ -167,7 +167,7 @@ nutrition:
     vitK: 79
     copper: 62
     niacin: 53
-    vitE: 38
+    vitE: 34
     magnesium: 30
     zinc: 29
     phosphorus: 27
@@ -181,7 +181,7 @@ nutrition:
     vitC: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 90
+    minimallyProcessedPct: 90.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

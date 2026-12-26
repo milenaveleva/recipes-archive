@@ -113,16 +113,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1778
-    protein_g: 15.9
-    fat_g: 17.6
+    energyKcal: 415
+    energyKj: 1738
+    protein_g: 15.4
+    fat_g: 17.5
     satFat_g: 7.9
-    carbs_g: 57.3
-    fiber_g: 14.5
+    carbs_g: 56.3
+    fiber_g: 14.4
     sugar_g: 14.7
     sodium_mg: 252
-    availableCarb_g: 42.7
+    availableCarb_g: 41.8
   glycemic:
     gi: 62
     gl: 25
@@ -137,18 +137,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 7
     band: moderate
-    nrf: 57.3
-    nr: 69.2
-    lim: 11.9
+    nrf: 57.9
+    nr: 70
+    lim: 12.1
     penalties:
-      satFat: 9.3
+      satFat: 9.5
       freeSugar: 0
       sodium: 2.6
     coverage: 1
@@ -158,7 +158,7 @@ nutrition:
       - name: "Trappista cheese"
         pct: 28
       - name: "brown rice"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -172,7 +172,7 @@ nutrition:
     potassium: 31
     riboflavin: 30
     phosphorus: 30
-    vitE: 28
+    vitE: 26
     zinc: 26
     folate: 25
     calcium: 25
@@ -184,8 +184,8 @@ nutrition:
     vitB12: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 68.3
-    ultraProcessedPct: 31.7
+    minimallyProcessedPct: 68.1
+    ultraProcessedPct: 31.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,7 +215,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

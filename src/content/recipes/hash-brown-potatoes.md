@@ -63,7 +63,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 305
-    energyKj: 1276
+    energyKj: 1277
     protein_g: 3.7
     fat_g: 19
     satFat_g: 2
@@ -86,15 +86,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 5
     band: moderate
-    nrf: 24.5
-    nr: 27.9
+    nrf: 22.4
+    nr: 25.8
     lim: 3.4
     penalties:
       satFat: 3.3
@@ -112,7 +112,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 33
-    vitE: 25
+    vitE: 19
     copper: 19
     vitK: 17
     potassium: 15

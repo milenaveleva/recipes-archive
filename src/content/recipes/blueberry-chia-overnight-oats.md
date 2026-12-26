@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 120
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp maple syrup
@@ -77,19 +77,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1488
-    protein_g: 8.8
-    fat_g: 12
+    energyKcal: 353
+    energyKj: 1478
+    protein_g: 8.7
+    fat_g: 11.9
     satFat_g: 5.3
-    carbs_g: 58.3
+    carbs_g: 57.7
     fiber_g: 9.6
-    sugar_g: 17.9
+    sugar_g: 17.8
     sodium_mg: 180
-    availableCarb_g: 48.7
+    availableCarb_g: 48.1
   glycemic:
     gi: 53
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -107,36 +107,40 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.8
-    nr: 40
-    lim: 14.1
+    nrf: 24.7
+    nr: 38.9
+    lim: 14.2
     penalties:
       satFat: 7.4
-      freeSugar: 4.5
+      freeSugar: 4.6
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 43
+        pct: 42
       - name: "plain coconut yogurt"
         pct: 16
       - name: "frozen blueberries"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 58
-    magnesium: 26
-    copper: 24
-    iron: 19
+    manganese: 104
+    copper: 40
+    magnesium: 24
+    niacin: 19
+    thiamin: 18
     riboflavin: 17
-    niacin: 16
+    iron: 17
+    phosphorus: 17
     calcium: 16
-    vitE: 13
+    zinc: 16
+    vitE: 12
     vitK: 12
+    pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 74.3
-    ultraProcessedPct: 16.3
+    minimallyProcessedPct: 74.1
+    ultraProcessedPct: 16.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -146,21 +150,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.538
-    estimatedShare: 0.219
+    load: 1.597
+    estimatedShare: 0.211
     ratios:
-      oligos: 1.538
+      oligos: 1.597
       fructose: 0.428
       polyols: 0
       lactose: 0.482
     perServing:
-      fructan_g: 0.241
-      gos_g: 0.221
+      fructan_g: 0.261
+      gos_g: 0.218
       excessFructose_g: 0.064
       lactose_g: 0.482
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.007
+      total_g: 1.025
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -174,8 +178,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

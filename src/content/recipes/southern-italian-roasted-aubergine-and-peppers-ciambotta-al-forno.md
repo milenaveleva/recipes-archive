@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 red onions
@@ -99,23 +99,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 860
-    protein_g: 4
-    fat_g: 12.2
+    energyKcal: 208
+    energyKj: 870
+    protein_g: 4.2
+    fat_g: 12.3
     satFat_g: 1.8
-    carbs_g: 23.4
-    fiber_g: 8.5
-    sugar_g: 12.7
-    sodium_mg: 10
-    availableCarb_g: 14
+    carbs_g: 24.7
+    fiber_g: 8.3
+    sugar_g: 13.4
+    sodium_mg: 8
+    availableCarb_g: 15.5
   glycemic:
     gi: 34
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 15
+    measuredGiPct: 23
   nutriScore:
     grade: A
     points: -4
@@ -130,8 +130,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 120.5
-    nr: 125
+    nrf: 123.7
+    nr: 128.2
     lim: 4.5
     penalties:
       satFat: 4.3
@@ -142,23 +142,23 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 51
       - name: "aubergines"
-        pct: 18
+        pct: 17
       - name: "red pointed peppers"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 124
+    vitC: 128
     manganese: 36
     vitK: 35
-    vitE: 32
+    vitE: 34
     copper: 28
     vitB6: 26
     folate: 20
+    vitA: 19
+    niacin: 18
     potassium: 18
-    niacin: 17
     pantothenicAcid: 16
-    vitA: 15
     riboflavin: 14
     thiamin: 12
     magnesium: 12
@@ -173,26 +173,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.903
+    load: 13.907
     estimatedShare: 0
     ratios:
-      oligos: 13.903
+      oligos: 13.907
       fructose: 2.381
-      polyols: 0.959
+      polyols: 0.134
       lactose: 0
     perServing:
-      fructan_g: 2.642
+      fructan_g: 2.643
       gos_g: 0.139
       excessFructose_g: 0.357
       lactose_g: 0
-      sorbitol_g: 0.192
+      sorbitol_g: 0.027
       mannitol_g: 0
-      total_g: 3.329
+      total_g: 3.165
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

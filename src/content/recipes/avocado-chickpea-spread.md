@@ -99,26 +99,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 242
-    energyKj: 1011
-    protein_g: 8.2
+    energyKcal: 241
+    energyKj: 1009
+    protein_g: 8.1
     fat_g: 15
     satFat_g: 2.4
-    carbs_g: 22
-    fiber_g: 6.8
-    sugar_g: 3.1
+    carbs_g: 22.3
+    fiber_g: 7.7
+    sugar_g: 3
     sodium_mg: 20
-    availableCarb_g: 15.2
+    availableCarb_g: 14.6
   glycemic:
     gi: 33
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: A
-    points: -6
+    points: -7
     category: general
     version: "2023"
     coverage: 1
@@ -130,8 +130,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 46.9
+    nrf: 42.6
+    nr: 48.2
     lim: 5.6
     penalties:
       satFat: 5
@@ -139,10 +139,10 @@ nutrition:
       sodium: 0.4
     coverage: 1
     energySources:
-      - name: "chickpeas"
-        pct: 34
       - name: "ripe avocado"
-        pct: 33
+        pct: 34
+      - name: "chickpeas"
+        pct: 31
       - name: "tahini"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,14 +178,14 @@ nutrition:
     ratios:
       oligos: 3.221
       fructose: 0.115
-      polyols: 0.003
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.543
       gos_g: 0.286
       excessFructose_g: 0.017
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
       total_g: 0.846
     method: FODMAP v2 (Varney 2017 cut-offs)

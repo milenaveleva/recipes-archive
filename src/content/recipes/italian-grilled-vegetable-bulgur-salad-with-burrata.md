@@ -120,19 +120,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 664
-    energyKj: 2776
-    protein_g: 23.8
-    fat_g: 32.6
+    energyKcal: 658
+    energyKj: 2752
+    protein_g: 23.3
+    fat_g: 32.4
     satFat_g: 11.8
-    carbs_g: 76
-    fiber_g: 9.8
+    carbs_g: 73.1
+    fiber_g: 9.4
     sugar_g: 9.9
     sodium_mg: 188
-    availableCarb_g: 65.9
+    availableCarb_g: 63.3
   glycemic:
     gi: 43
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -144,24 +144,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
     score: 6
     band: moderate
-    nrf: 36.3
-    nr: 46.5
-    lim: 10.2
+    nrf: 36.4
+    nr: 46.7
+    lim: 10.3
     penalties:
-      satFat: 8.9
+      satFat: 9
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 42
+        pct: 40
       - name: "burrata"
         pct: 28
       - name: "extra virgin olive oil"
@@ -174,7 +174,7 @@ nutrition:
     copper: 72
     niacin: 66
     vitK: 46
-    magnesium: 34
+    magnesium: 35
     zinc: 32
     phosphorus: 27
     vitA: 26
@@ -189,7 +189,7 @@ nutrition:
     riboflavin: 15
     choline: 10
   processing:
-    minimallyProcessedPct: 72.4
+    minimallyProcessedPct: 72.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -201,7 +201,7 @@ nutrition:
     load: 9.183
     estimatedShare: 0.01
     ratios:
-      oligos: 4.446
+      oligos: 4.444
       fructose: 9.116
       polyols: 0.067
       lactose: 0.925
@@ -212,7 +212,7 @@ nutrition:
       lactose_g: 0.925
       sorbitol_g: 0.013
       mannitol_g: 0
-      total_g: 3.592
+      total_g: 3.591
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -223,7 +223,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

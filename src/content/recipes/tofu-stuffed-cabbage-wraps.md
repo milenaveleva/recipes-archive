@@ -57,7 +57,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: steamed
   - raw: 2 tbsp nutritional yeast
@@ -116,16 +116,16 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 204
-    energyKj: 854
+    energyKcal: 214
+    energyKj: 896
     protein_g: 18.9
     fat_g: 11.5
-    satFat_g: 1.9
-    carbs_g: 11.8
-    fiber_g: 5.5
-    sugar_g: 4.1
+    satFat_g: 2
+    carbs_g: 11.6
+    fiber_g: 5.3
+    sugar_g: 4
     sodium_mg: 385
-    availableCarb_g: 6.4
+    availableCarb_g: 6.2
   glycemic:
     gi: 31
     gl: 1
@@ -140,28 +140,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 8
     band: high
-    nrf: 80.4
-    nr: 93.2
-    lim: 12.9
+    nrf: 76.4
+    nr: 88.7
+    lim: 12.4
     penalties:
-      satFat: 4.7
+      satFat: 4.6
       freeSugar: 0
-      sodium: 8.2
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "super-firm tofu"
-        pct: 61
+        pct: 63
       - name: "olive oil"
         pct: 13
       - name: "green cabbage leaves"
-        pct: 9
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -183,8 +183,9 @@ nutrition:
     riboflavin: 15
     choline: 12
     potassium: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 36.5
+    minimallyProcessedPct: 34.5
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -198,21 +199,22 @@ nutrition:
     ratios:
       oligos: 8.163
       fructose: 0.474
-      polyols: 0.238
+      polyols: 0.229
       lactose: 0
     perServing:
       fructan_g: 1.492
       gos_g: 0.212
       excessFructose_g: 0.071
       lactose_g: 0
-      sorbitol_g: 0.048
+      sorbitol_g: 0.046
       mannitol_g: 0
-      total_g: 1.823
+      total_g: 1.821
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -91,8 +91,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 999
+    energyKcal: 242
+    energyKj: 1011
     protein_g: 2.4
     fat_g: 14.1
     satFat_g: 1.4
@@ -122,19 +122,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 59.1
-    lim: 17.9
+    nrf: 40.7
+    nr: 58.4
+    lim: 17.7
     penalties:
       satFat: 3
-      freeSugar: 14.6
+      freeSugar: 14.4
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 50
+        pct: 51
       - name: "honey"
-        pct: 27
+        pct: 29
       - name: "tomatoes"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,8 +181,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

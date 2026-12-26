@@ -103,23 +103,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2547
-    protein_g: 18.9
+    energyKcal: 604
+    energyKj: 2526
+    protein_g: 18.8
     fat_g: 26.9
     satFat_g: 4.7
-    carbs_g: 79.3
+    carbs_g: 76.7
     fiber_g: 10
-    sugar_g: 12.4
+    sugar_g: 12.3
     sodium_mg: 176
-    availableCarb_g: 69.3
+    availableCarb_g: 66.7
   glycemic:
     gi: 48
-    gl: 30
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: B
     points: 1
@@ -134,8 +134,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.6
-    nr: 32.8
+    nrf: 26.9
+    nr: 32.2
     lim: 5.2
     penalties:
       satFat: 3.9
@@ -148,7 +148,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 20
       - name: "walnuts"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -161,9 +161,9 @@ nutrition:
     phosphorus: 34
     magnesium: 31
     zinc: 29
-    vitE: 25
     pantothenicAcid: 23
     vitB6: 21
+    vitE: 20
     riboflavin: 19
     folate: 15
     calcium: 13
@@ -178,21 +178,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 108.183
-    estimatedShare: 0.635
+    load: 107.823
+    estimatedShare: 0.633
     ratios:
-      oligos: 108.183
+      oligos: 107.823
       fructose: 0.387
       polyols: 0
-      lactose: 0.015
+      lactose: 0.09
     perServing:
-      fructan_g: 14.162
+      fructan_g: 14.09
       gos_g: 7.552
       excessFructose_g: 0.058
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 21.786
+      total_g: 21.789
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

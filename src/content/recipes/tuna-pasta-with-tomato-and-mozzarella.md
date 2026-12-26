@@ -128,19 +128,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 486
-    energyKj: 2033
+    energyKcal: 480
+    energyKj: 2010
     protein_g: 33
     fat_g: 11.9
     satFat_g: 4.4
-    carbs_g: 67.7
+    carbs_g: 65.1
     fiber_g: 9.5
-    sugar_g: 6.7
+    sugar_g: 6.6
     sodium_mg: 510
-    availableCarb_g: 58.2
+    availableCarb_g: 55.6
   glycemic:
     gi: 48
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -159,17 +159,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38
-    nr: 47.1
-    lim: 9.1
+    nrf: 38.1
+    nr: 47.4
+    lim: 9.2
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0
       sodium: 4.6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 58
+        pct: 57
       - name: "light mozzarella"
         pct: 13
       - name: "canned tuna in its own juice"
@@ -191,13 +191,13 @@ nutrition:
     riboflavin: 24
     iron: 24
     pantothenicAcid: 20
-    vitE: 16
     folate: 15
+    vitE: 14
     vitC: 13
     vitK: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 67.7
+    minimallyProcessedPct: 67.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -212,15 +212,15 @@ nutrition:
       oligos: 7.933
       fructose: 1.848
       polyols: 0
-      lactose: 0.29
+      lactose: 0.327
     perServing:
       fructan_g: 1.558
       gos_g: 0.084
       excessFructose_g: 0.277
-      lactose_g: 0.29
+      lactose_g: 0.327
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.209
+      total_g: 2.247
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

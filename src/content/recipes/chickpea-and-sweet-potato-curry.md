@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 medium onion, diced
@@ -185,21 +185,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 332
-    energyKj: 1390
-    protein_g: 13.5
+    energyKcal: 331
+    energyKj: 1387
+    protein_g: 13.3
     fat_g: 14.2
     satFat_g: 2.5
-    carbs_g: 42.7
+    carbs_g: 41.9
     fiber_g: 8.4
-    sugar_g: 12.5
+    sugar_g: 12.4
     sodium_mg: 271
-    availableCarb_g: 34.1
+    availableCarb_g: 33.3
   glycemic:
     gi: 34
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 90
   nutriScore:
@@ -216,19 +216,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.5
-    nr: 62.8
-    lim: 7.3
+    nrf: 55.8
+    nr: 63.2
+    lim: 7.4
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 0.1
-      sodium: 3.5
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 39
+        pct: 37
       - name: "peanut butter"
-        pct: 31
+        pct: 33
       - name: "canned diced tomatoes"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -241,19 +241,19 @@ nutrition:
     folate: 31
     vitB6: 30
     vitE: 26
+    pantothenicAcid: 21
     thiamin: 20
-    pantothenicAcid: 20
     iron: 20
     magnesium: 19
-    vitA: 16
+    vitA: 17
+    potassium: 16
     zinc: 16
     riboflavin: 15
     phosphorus: 15
-    potassium: 15
     vitK: 12
     choline: 11
   processing:
-    minimallyProcessedPct: 91.8
+    minimallyProcessedPct: 91.2
     ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
@@ -268,17 +268,17 @@ nutrition:
     estimatedShare: 0.098
     ratios:
       oligos: 8.053
-      fructose: 2.199
+      fructose: 2.191
       polyols: 0.056
       lactose: 0
     perServing:
       fructan_g: 1.508
       gos_g: 0.326
-      excessFructose_g: 0.33
+      excessFructose_g: 0.329
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
-      total_g: 2.175
+      total_g: 2.174
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

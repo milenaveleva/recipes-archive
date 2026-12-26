@@ -191,16 +191,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 270
-    energyKj: 1131
-    protein_g: 15.6
+    energyKcal: 253
+    energyKj: 1058
+    protein_g: 15.2
     fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 52.8
-    fiber_g: 12.5
-    sugar_g: 11.9
+    carbs_g: 51
+    fiber_g: 12.4
+    sugar_g: 11.6
     sodium_mg: 567
-    availableCarb_g: 40.1
+    availableCarb_g: 38.4
   glycemic:
     gi: 37
     gl: 13
@@ -222,19 +222,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.3
-    nr: 87.3
-    lim: 11
+    nrf: 81.1
+    nr: 92.9
+    lim: 11.8
     penalties:
-      satFat: 0.4
-      freeSugar: 1.5
-      sodium: 9.1
+      satFat: 0.5
+      freeSugar: 1.6
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "kidney beans"
-        pct: 65
+        pct: 63
       - name: "crushed tomatoes"
-        pct: 11
+        pct: 12
       - name: "onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -259,8 +259,8 @@ nutrition:
     pantothenicAcid: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 85
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 83.3
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -270,26 +270,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.102
+    load: 13.103
     estimatedShare: 0.051
     ratios:
-      oligos: 13.102
+      oligos: 13.103
       fructose: 2.383
-      polyols: 0.425
+      polyols: 0.896
       lactose: 0
     perServing:
       fructan_g: 2.405
       gos_g: 0.489
       excessFructose_g: 0.357
       lactose_g: 0
-      sorbitol_g: 0.007
-      mannitol_g: 0.085
-      total_g: 3.343
+      sorbitol_g: 0.019
+      mannitol_g: 0.179
+      total_g: 3.45
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

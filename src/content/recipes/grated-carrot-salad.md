@@ -51,8 +51,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 73
-    energyKj: 305
+    energyKcal: 72
+    energyKj: 301
     protein_g: 0.7
     fat_g: 4.6
     satFat_g: 0.7
@@ -82,19 +82,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 141.1
-    nr: 149.3
-    lim: 8.1
+    nrf: 143.4
+    nr: 151.6
+    lim: 8.3
     penalties:
       satFat: 4.5
       freeSugar: 0.5
-      sodium: 3.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 55
+        pct: 56
       - name: "carrots"
-        pct: 43
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -108,30 +108,29 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.93
-    estimatedShare: 0
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.932
+    estimatedShare: 1
     ratios:
-      oligos: 0.93
+      oligos: 0.939
       fructose: 0.057
-      polyols: 0.758
+      polyols: 3.932
       lactose: 0
     perServing:
-      fructan_g: 0.18
+      fructan_g: 0.181
       gos_g: 0.006
       excessFructose_g: 0.009
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.152
-      total_g: 0.346
+      sorbitol_g: 0.081
+      mannitol_g: 0.786
+      total_g: 1.064
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

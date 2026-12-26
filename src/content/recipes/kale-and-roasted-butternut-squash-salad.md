@@ -205,28 +205,28 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 601
-    energyKj: 2514
+    energyKcal: 628
+    energyKj: 2629
     protein_g: 34
     fat_g: 29.4
     satFat_g: 4.5
-    carbs_g: 65.9
+    carbs_g: 65.6
     fiber_g: 17.3
     sugar_g: 19.8
     sodium_mg: 348
-    availableCarb_g: 48.6
+    availableCarb_g: 48.3
   glycemic:
-    gi: 53
+    gi: 54
     gl: 23
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -3
@@ -241,17 +241,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 111.3
-    nr: 118.6
-    lim: 7.3
+    nrf: 106.5
+    nr: 113.5
+    lim: 7
     penalties:
-      satFat: 3.7
-      freeSugar: 1.1
-      sodium: 2.5
+      satFat: 3.6
+      freeSugar: 1
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 24
+        pct: 25
       - name: "butternut squash"
         pct: 21
       - name: "tahini"
@@ -259,7 +259,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 255
+    vitK: 254
     vitA: 177
     manganese: 168
     copper: 143
@@ -270,16 +270,16 @@ nutrition:
     magnesium: 73
     vitB6: 61
     phosphorus: 60
+    selenium: 51
     folate: 50
     riboflavin: 47
     zinc: 46
     iron: 45
-    selenium: 43
     potassium: 42
     pantothenicAcid: 41
     vitE: 38
   processing:
-    minimallyProcessedPct: 74.6
+    minimallyProcessedPct: 74.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -302,7 +302,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.064
       mannitol_g: 3.541
-      total_g: 8.734
+      total_g: 8.733
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -312,7 +312,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

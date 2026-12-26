@@ -7,15 +7,18 @@
  * Two foods are the same food (twins) when their names reduce to the same identity key
  * (`nameKey` of scripts/lib/tables/shared.mjs after regional synonyms are unified, without the
  * merge's filler words) and their water, protein and fat agree (water within 6 g or 12 %, protein
- * and fat within 1.5 g or 30 %, the spread between national samples of one food). Each group of twins becomes one merged food built from its most complete record (the
- * most nutrient values; ties go to USDA, then the table order below; a record named as a packaged
- * product leads only when no twin is named raw or fresh, and a record a recipe line uses today
- * leads before a more complete twin, so a newly joined twin never moves the recipes off their
- * record); every value that record
- * lacks is filled from the other twins in table order, and every value names its source as
- * "<SOURCE>:<code>". The merged food keeps the primary record's fdcId; `aliases` lists the
- * twins' fdcIds, so a recipe line on any of them can be re-pointed to it. Custom records are
- * merged like any other food but always lead their group, being reviewed by hand. A record whose
+ * and fat within 1.5 g or 30 %, the spread between national samples of one food). Each group of
+ * twins becomes one merged food built from its best record: a custom record, else a record whose
+ * table measured its values (not copied, with stated provenance), not named as a packaged product
+ * while a twin is named raw or fresh, with the most nutrient values, ties going to the table order
+ * below. Which records recipes use today never decides the lead: a recipe line follows its record
+ * into the merged food through scripts/lib/tables/id-map.json. Every value the lead lacks is
+ * filled from the other twins in table order under the rules of borrowing between tables (only
+ * measured values, no selenium across countries for a plant food, dairy only from a twin of the
+ * same fat within 10 %), and every value names its source as "<SOURCE>:<code>". Fibre by AOAC
+ * 2011.25 (`fiberMethod`) gives way to a twin's classic-method fibre. The merged food keeps the
+ * lead's fdcId; `aliases` lists the twins' fdcIds, so a recipe line on any of them can be
+ * re-pointed to it. A record whose
  * core values are mostly copied from another table leads only when no twin measured its own, so
  * a copy never survives beside its original; a copy is also folded into the measured food with the
  * same core values under another name sharing an identity word, and any other food led by a copy is dropped unless a recipe
@@ -41,7 +44,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync, writeS
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { SOURCES, NUTRIENT_FIELDS } from './lib/tables/contract.mjs';
 import { filterFood, categoryOf, isBorrowed } from './lib/tables/filter.mjs';
-import { resolveFood } from './lib/tables/resolve.mjs';
+import { resolveFood, FIBRE_2011_25 } from './lib/tables/resolve.mjs';
 import { nameKey } from './lib/tables/shared.mjs';
 
 const HERE = fileURLToPath(new URL('.', import.meta.url));
@@ -57,11 +60,13 @@ const rank = (s) => (ORDER.includes(s) ? ORDER.indexOf(s) : ORDER.length);
 // Words that carry no identity beyond nameKey's own filler: the default raw state, catalogue
 // heads some tables put first ("Nuts, almonds", "Spices, cumin"), the part a table names for a
 // food eaten whole ("Garlic, bulb", "Spinach, leaves"), harvest seasons and averaging notes, and
-// peel state (a small difference the values test still guards).
+// peeled state (a small difference the values test still guards). "With peel" is the default state
+// and is removed with the synonyms below; a peel itself ("Lemon peel", "Orange peel") is another
+// food than its fruit, so "peel" stays a word of the name.
 const MERGE_FILLER = new Set([
   'raw', 'fresh', 'nut', 'spice', 'herb', 'unprepared', 'bulb', 'root', 'leaf', 'kernel', 'pulp', 'ripe', 'regular',
   'mature', 'year', 'round', 'summer', 'winter', 'spring', 'autumn', 'harvested', 'caught', 'season', 'domestic',
-  'imported', 'peeled', 'unpeeled', 'untrimmed', 'trimmed', 'washed', 'grain', 'seed', 'bean', 'common', 'peel',
+  'imported', 'peeled', 'unpeeled', 'untrimmed', 'trimmed', 'washed', 'grain', 'seed', 'bean', 'common',
   'deep', 'product', 'hulled', 'split', 'prepacked', 'retail', 'industrial', 'organic', 'norwegian', 'english', 'swedish', 'finnish', 'danish',
 ]);
 // Words that only mean "as sold" for foods that are always sold dry (nuts, seeds, pulses, grains,
@@ -88,6 +93,14 @@ const SYNONYMS = [
   [/\bvegetable oil, (?=[a-z])/gi, 'oil, '],
   // "summer" and "winter" are season filler, but in the generic squash records they name two squashes
   [/\bsquash, (summer|winter), all (varieties|types)\b|\b(summer|winter) squash, all (varieties|types)\b/gi, (m) => `${/summer/i.test(m) ? 'summer' : 'winter'}squash`],
+  [/\bwith (the )?(peel|skin)\b/gi, ' '],
+  // One food under several names: the cultivated button mushroom (Agaricus bisporus: white, button,
+  // common, cultivated, champignon), rolled oats (oat flakes), tahini (tahini paste, sesame paste),
+  // USDA's "Oil, olive, salad or cooking" (the other tables' "Oil, olive")
+  [/\b(?:(?:white button|button|white|common|cultivated) mushrooms?|mushrooms?,? (?:white button|white|button|common|cultivated)|champignons?(?: de paris)?)\b(?: or (?:cultivated|button) mushrooms?)?/gi, 'buttonmushroom'],
+  [/\boats?, rolled(?:, oat flakes)?\b|\b(?:rolled|old[- ]fashioned) oats\b|\boat flakes\b/gi, 'rolledoats'],
+  [/\btahini(?: sesame)? paste\b|\bsesame paste \(neri-goma, tahini\)/gi, 'tahini'],
+  [/\boil, olive, salad or cooking\b/gi, 'oil, olive'],
   [/\bpak ?choi\b|\bbok ?choy\b|\bqing ?geng ?cai\b/gi, 'bokchoy'], [/\bdaikon\b|\bwhite radish\b|\bmooli\b/gi, 'daikon'], [/\bsoya\b/gi, 'soy'], [/\byoghurt|yogourt\b/gi, 'yogurt'],
 ];
 const FRESH_OR_DRIED = /\b(chestnuts?|coconuts?)\b/i;
@@ -147,6 +160,30 @@ const filled = (f) => Object.values(f.per100g ?? {}).filter((v) => v != null).le
 const PACKAGED = /\b(commercial(?! variet)|ambient|uht|long[- ]life|(?<!not )from concentrate|bottled|carton|cartoned)\b/i;
 const RAW_OR_FRESH = /\b(raw|fresh|freshly squeezed)\b/i;
 const isPackaged = (f) => PACKAGED.test(f.name ?? f.nameNative ?? '') && !RAW_OR_FRESH.test(f.name ?? f.nameNative ?? '');
+// Plant foods: selenium follows the soil, so a plant food never takes selenium from another country.
+const PLANT_CATEGORIES = new Set(['Fruits and Fruit Juices', 'Vegetables and Vegetable Products', 'Nut and Seed Products', 'Cereal Grains and Pasta', 'Legumes and Legume Products', 'Spices and Herbs', 'Mushrooms']);
+// Tables whose carbs_g is built as available carbohydrate + fibre (scripts/lib/tables/<id>.mjs): with
+// no fibre published their carbs_g holds none, so a fibre lent by a twin is added to it.
+const CARBS_PLUS_FIBRE = new Set(['AU-AFCD', 'DE-BLS', 'FR-CIQUAL', 'UK-COFID', 'IT-CREA', 'FI-FINELI']);
+/**
+ * Whether a twin may lend `field` to a cluster led by `lead`: the rules of borrowing between
+ * tables (scripts/fill-nutrient-gaps.mjs and src/data/README.md) hold for a twin as well. Only a
+ * value the twin's table measured (not one it copied or estimated, and none from a table that
+ * states no provenance), never selenium for a plant food across countries, and for dairy only
+ * from a twin whose fat is within 10 % of the lead's (the fatty acids and fat-soluble vitamins
+ * follow the milk fat).
+ */
+const mayLend = (lead, t, field) => {
+  const q = t.quality?.[field];
+  if (q === 'borrowed' || q === 'estimated' || UNSTATED.has(t.source)) return false;
+  if (field === 'selenium_ug' && t.source !== lead.source && PLANT_CATEGORIES.has(lead.category ?? t.category)) return false;
+  if (/Dairy/.test(lead.category ?? '') && !/\beggs?\b/i.test(lead.name ?? '')) {
+    const a = lead.per100g?.fat_g;
+    const b = t.per100g?.fat_g;
+    if (a == null || b == null || Math.abs(a - b) > 0.1 * Math.max(a, b, 0.5)) return false;
+  }
+  return true;
+};
 /** One merged food from a cluster of twins: the lead's values, each gap filled from the twins in table order. */
 const buildCluster = (c) => {
   const [lead, ...twins] = c;
@@ -156,12 +193,28 @@ const buildCluster = (c) => {
   const quality = {};
   const note = (t, f) => { const q = t.quality?.[f]; if (q === 'borrowed' || q === 'estimated') quality[f] = q; };
   for (const f of Object.keys(sources)) note(lead, f);
-  for (const t of [...twins].sort((a, b) => rank(a.source) - rank(b.source) || a.fdcId - b.fdcId)) {
+  let fiberMethod = per100g.fiber_g != null ? lead.fiberMethod ?? null : null;
+  const ordered = [...twins].sort((a, b) => rank(a.source) - rank(b.source) || a.fdcId - b.fdcId);
+  // Fibre by AOAC 2011.25 gives way to a twin's classic-method fibre (src/data/README.md).
+  if (fiberMethod === FIBRE_2011_25) {
+    const classic = ordered.find((t) => t.per100g?.fiber_g != null && t.fiberMethod !== FIBRE_2011_25 && mayLend(lead, t, 'fiber_g'));
+    if (classic) {
+      if (per100g.carbs_g != null) per100g.carbs_g = Math.max(0, per100g.carbs_g - per100g.fiber_g + classic.per100g.fiber_g);
+      per100g.fiber_g = classic.per100g.fiber_g;
+      sources.fiber_g = tag(classic);
+      fiberMethod = null;
+    }
+  }
+  for (const t of ordered) {
     for (const f of NUTRIENT_FIELDS) {
-      if (per100g[f] != null || t.per100g?.[f] == null) continue;
+      if (per100g[f] != null || t.per100g?.[f] == null || !mayLend(lead, t, f)) continue;
       per100g[f] = t.per100g[f];
       sources[f] = tag(t);
       note(t, f);
+      if (f === 'fiber_g') {
+        fiberMethod = t.fiberMethod ?? null;
+        if (CARBS_PLUS_FIBRE.has(lead.source) && per100g.carbs_g != null && sources.carbs_g === tag(lead)) per100g.carbs_g += t.per100g.fiber_g;
+      }
     }
   }
   return {
@@ -174,6 +227,7 @@ const buildCluster = (c) => {
     per100g,
     sources,
     ...(Object.keys(quality).length ? { quality } : {}),
+    ...(fiberMethod ? { fiberMethod } : {}),
     aliases: twins.map((t) => t.fdcId),
     members: c.map(tag),
     portions: c.flatMap((t) => t.portions ?? []).slice(0, 12),
@@ -202,13 +256,11 @@ const sameForm = (a, b) => {
     return Math.abs(u - v) <= Math.max(5, Math.min(u, v));
   });
 };
-// The fdcIds recipe lines use today: such a record leads its twins (a merge that newly joins it to
-// a more complete twin keeps the recipes on their record), and a food led by a copy survives while
-// a recipe uses it.
+// The fdcIds recipe lines use today: a food led by a copy survives while a recipe uses it. Which
+// record leads a food never depends on them (recipes follow the lead through id-map.json).
 const RECIPES_DIR = `${HERE}../src/content/recipes/`;
 const usedIds = new Set();
 for (const f of readdirSync(RECIPES_DIR).filter((x) => x.endsWith('.md'))) for (const mm of readFileSync(RECIPES_DIR + f, 'utf8').matchAll(/fdcId: (\d+)/g)) usedIds.add(Number(mm[1]));
-const unused = (f) => (usedIds.has(f.fdcId) ? 0 : 1);
 const merged = [];
 const conflicts = [];
 const resolvedFoods = [];
@@ -216,7 +268,7 @@ for (const [k, group] of byKey) {
   const custom = (f) => (f.source === 'CUSTOM' ? 0 : 1);
   const plainTwin = group.some((f) => !isPackaged(f) && RAW_OR_FRESH.test(f.name ?? f.nameNative ?? ''));
   const packaged = (f) => (plainTwin && isPackaged(f) ? 1 : 0);
-  const ranked = [...group].sort((a, b) => custom(a) - custom(b) || isBorrowed(a) - isBorrowed(b) || unstated(a) - unstated(b) || packaged(a) - packaged(b) || unused(a) - unused(b) || filled(b) - filled(a) || rank(a.source) - rank(b.source) || a.fdcId - b.fdcId);
+  const ranked = [...group].sort((a, b) => custom(a) - custom(b) || isBorrowed(a) - isBorrowed(b) || unstated(a) - unstated(b) || packaged(a) - packaged(b) || filled(b) - filled(a) || rank(a.source) - rank(b.source) || a.fdcId - b.fdcId);
   const pending = [...ranked];
   const clusters = [];
   while (pending.length) {
@@ -246,7 +298,7 @@ for (const [k, group] of byKey) {
     }
     const all = form.flat();
     const [lead] = all;
-    const r = resolveFood(all, { defaultQuality: (t) => (UNSTATED.has(t.source) ? 'borrowed' : 'calculated') });
+    const r = resolveFood(all, { defaultQuality: (t) => (UNSTATED.has(t.source) ? 'borrowed' : 'calculated'), referenceRank: (t) => unstated(t) * ORDER.length + rank(t.source) });
     const food = {
       fdcId: lead.fdcId,
       source: lead.source,
@@ -261,6 +313,7 @@ for (const [k, group] of byKey) {
       members: all.map(tag),
       portions: all.flatMap((t) => t.portions ?? []).slice(0, 12),
       resolved: r.resolved,
+      ...(r.sources.fiber_g && all.find((t) => tag(t) === r.sources.fiber_g)?.fiberMethod === FIBRE_2011_25 ? { fiberMethod: FIBRE_2011_25 } : {}),
       ...(r.proximates != null && Math.abs(r.proximates - 100) > 5 ? { proximates_g: r.proximates } : {}),
     };
     merged.push(food);

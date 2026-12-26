@@ -67,19 +67,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1389
-    energyKj: 5813
-    protein_g: 48
-    fat_g: 59.3
-    satFat_g: 25.3
-    carbs_g: 172.5
-    fiber_g: 11.2
-    sugar_g: 21.6
+    energyKcal: 1343
+    energyKj: 5618
+    protein_g: 45.8
+    fat_g: 58
+    satFat_g: 25.1
+    carbs_g: 164.8
+    fiber_g: 10.9
+    sugar_g: 21.2
     sodium_mg: 1393
-    availableCarb_g: 161.3
+    availableCarb_g: 154
   glycemic:
     gi: 69
-    gl: 112
+    gl: 106
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -97,25 +97,25 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16.4
-    nr: 29.9
-    lim: 13.5
+    nrf: 16.6
+    nr: 30.5
+    lim: 13.9
     penalties:
-      satFat: 9.1
+      satFat: 9.3
       freeSugar: 0
-      sodium: 4.4
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "whole-wheat pizza dough"
-        pct: 58
+        pct: 57
       - name: "buffalo mozzarella"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 69
+    niacin: 67
     vitE: 59
     copper: 48
     calcium: 46
@@ -131,7 +131,7 @@ nutrition:
     pantothenicAcid: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 10.7
+    minimallyProcessedPct: 11.1
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -161,7 +161,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

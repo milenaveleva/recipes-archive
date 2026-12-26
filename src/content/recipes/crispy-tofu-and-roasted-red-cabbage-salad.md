@@ -59,7 +59,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 420 g red cabbage, chopped
@@ -191,23 +191,23 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1691
+    energyKcal: 418
+    energyKj: 1750
     protein_g: 25.2
     fat_g: 22.9
     satFat_g: 3.5
-    carbs_g: 32.2
+    carbs_g: 31.6
     fiber_g: 7.3
     sugar_g: 7.7
     sodium_mg: 610
-    availableCarb_g: 24.9
+    availableCarb_g: 24.2
   glycemic:
     gi: 44
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: 0
@@ -222,20 +222,20 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.6
-    nr: 74.5
-    lim: 11
+    nrf: 61.4
+    nr: 72.1
+    lim: 10.6
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 0.1
-      sodium: 6.6
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "super firm tofu"
-        pct: 36
-      - name: "brown rice vermicelli noodles"
-        pct: 16
+        pct: 37
       - name: "sesame oil"
+        pct: 15
+      - name: "brown rice vermicelli noodles"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -260,7 +260,7 @@ nutrition:
     pantothenicAcid: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 62.2
+    minimallyProcessedPct: 61
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -269,27 +269,27 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.422
+    load: 3.424
     estimatedShare: 0.304
     ratios:
-      oligos: 3.422
+      oligos: 3.424
       fructose: 0.412
-      polyols: 0.365
+      polyols: 0.933
       lactose: 0
     perServing:
-      fructan_g: 0.559
+      fructan_g: 0.56
       gos_g: 0.247
       excessFructose_g: 0.062
       lactose_g: 0
-      sorbitol_g: 0.073
-      mannitol_g: 0.036
-      total_g: 0.977
+      sorbitol_g: 0.091
+      mannitol_g: 0.187
+      total_g: 1.147
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

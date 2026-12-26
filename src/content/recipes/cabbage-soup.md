@@ -101,15 +101,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 630
+    energyKcal: 145
+    energyKj: 608
     protein_g: 5.4
     fat_g: 0.5
     satFat_g: 0.1
     carbs_g: 33
     fiber_g: 6.7
     sugar_g: 8
-    sodium_mg: 633
+    sodium_mg: 635
     availableCarb_g: 26.4
   glycemic:
     gi: 58
@@ -132,42 +132,42 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.8
-    nr: 104.1
-    lim: 19.3
+    nrf: 93.3
+    nr: 113.4
+    lim: 20.1
     penalties:
       satFat: 0.5
       freeSugar: 0.6
-      sodium: 18.3
+      sodium: 19
     coverage: 1
     energySources:
       - name: "potatoes"
         pct: 55
-      - name: "green peas"
-        pct: 13
       - name: "cabbage"
+        pct: 13
+      - name: "green peas"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 58
-    vitC: 48
+    vitK: 59
+    vitC: 53
     vitB6: 30
     vitA: 29
-    copper: 23
+    copper: 24
+    manganese: 21
+    thiamin: 20
     niacin: 20
-    thiamin: 19
-    manganese: 19
-    potassium: 16
-    folate: 13
+    potassium: 17
+    folate: 15
+    pantothenicAcid: 13
     riboflavin: 12
-    pantothenicAcid: 11
-    magnesium: 11
+    magnesium: 12
     iron: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 93.4
-    ultraProcessedPct: 6.6
+    minimallyProcessedPct: 92.7
+    ultraProcessedPct: 7.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -177,32 +177,30 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.998
+    load: 6.002
     estimatedShare: 0.274
     ratios:
-      oligos: 5.998
+      oligos: 6.002
       fructose: 0.435
-      polyols: 0.3
+      polyols: 1.555
       lactose: 0
     perServing:
       fructan_g: 1.126
       gos_g: 0.074
       excessFructose_g: 0.065
       lactose_g: 0
-      sorbitol_g: 0.041
-      mannitol_g: 0.06
-      total_g: 1.366
+      sorbitol_g: 0.073
+      mannitol_g: 0.311
+      total_g: 1.65
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

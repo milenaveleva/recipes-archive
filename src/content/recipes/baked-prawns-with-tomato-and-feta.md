@@ -108,9 +108,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 740
-    energyKj: 3095
-    protein_g: 55.4
+    energyKcal: 732
+    energyKj: 3063
+    protein_g: 53.2
     fat_g: 21.1
     satFat_g: 9.1
     carbs_g: 87
@@ -132,38 +132,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
+    score: -0.6
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 6
     band: moderate
-    nrf: 36.7
-    nr: 59.2
-    lim: 22.5
+    nrf: 37.4
+    nr: 60.1
+    lim: 22.7
     penalties:
       satFat: 6.2
-      freeSugar: 4.3
-      sodium: 12
+      freeSugar: 4.4
+      sodium: 12.1
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
         pct: 32
       - name: "peeled prawns"
-        pct: 24
+        pct: 23
       - name: "feta cheese"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 117
-    niacin: 102
+    niacin: 100
     selenium: 75
     copper: 70
     thiamin: 64
+    vitE: 61
     riboflavin: 61
-    vitE: 55
     iron: 51
     magnesium: 49
     vitB6: 47
@@ -211,10 +211,11 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -107,8 +107,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1470
+    energyKcal: 354
+    energyKj: 1480
     protein_g: 3.3
     fat_g: 12.2
     satFat_g: 3.3
@@ -137,12 +137,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.3
-    nr: 19.6
-    lim: 27.9
+    nrf: -8.2
+    nr: 19.5
+    lim: 27.7
     penalties:
-      satFat: 4.7
-      freeSugar: 21.9
+      satFat: 4.6
+      freeSugar: 21.8
       sodium: 1.3
     coverage: 1
     energySources:
@@ -151,7 +151,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 19
       - name: "sugar"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -164,8 +164,8 @@ nutrition:
     iron: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 14.2
+    minimallyProcessedPct: 83.7
+    ultraProcessedPct: 13.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

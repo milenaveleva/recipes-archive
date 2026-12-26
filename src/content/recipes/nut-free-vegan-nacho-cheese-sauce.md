@@ -155,23 +155,23 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 535
-    protein_g: 5.1
+    energyKcal: 122
+    energyKj: 509
+    protein_g: 5
     fat_g: 2.3
     satFat_g: 0.3
-    carbs_g: 23.5
-    fiber_g: 3.6
-    sugar_g: 3.1
+    carbs_g: 21.9
+    fiber_g: 3.5
+    sugar_g: 3
     sodium_mg: 476
-    availableCarb_g: 19.9
+    availableCarb_g: 18.4
   glycemic:
-    gi: 63
-    gl: 12
+    gi: 62
+    gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: B
     points: 2
@@ -186,19 +186,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62
-    nr: 79.5
-    lim: 17.5
+    nrf: 64.8
+    nr: 83.2
+    lim: 18.4
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 16.2
+      sodium: 17
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 52
+        pct: 50
       - name: "tahini"
-        pct: 17
+        pct: 18
       - name: "nutritional yeast"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -217,7 +217,7 @@ nutrition:
     riboflavin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 93.9
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -226,21 +226,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.143
+    load: 3.144
     estimatedShare: 0.044
     ratios:
-      oligos: 3.143
+      oligos: 3.144
       fructose: 0.855
-      polyols: 0.125
+      polyols: 0.648
       lactose: 0
     perServing:
       fructan_g: 0.598
       gos_g: 0.056
       excessFructose_g: 0.128
       lactose_g: 0
-      sorbitol_g: 0.015
-      mannitol_g: 0.025
-      total_g: 0.823
+      sorbitol_g: 0.027
+      mannitol_g: 0.13
+      total_g: 0.939
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -249,7 +249,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

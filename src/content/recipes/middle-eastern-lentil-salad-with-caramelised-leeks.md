@@ -142,23 +142,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 682
-    energyKj: 2856
-    protein_g: 27.9
+    energyKcal: 671
+    energyKj: 2809
+    protein_g: 27.5
     fat_g: 37.2
     satFat_g: 9.1
-    carbs_g: 64.5
+    carbs_g: 62.8
     fiber_g: 12.2
-    sugar_g: 10.2
+    sugar_g: 10.1
     sodium_mg: 726
-    availableCarb_g: 52.2
+    availableCarb_g: 50.6
   glycemic:
-    gi: 23
-    gl: 11
+    gi: 24
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: 0
@@ -173,17 +173,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.3
-    nr: 40.6
-    lim: 11.4
+    nrf: 28.8
+    nr: 40.4
+    lim: 11.5
     penalties:
-      satFat: 6.7
+      satFat: 6.8
       freeSugar: 0.1
-      sodium: 4.6
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 32
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 18
       - name: "feta cheese"
@@ -196,7 +196,7 @@ nutrition:
     manganese: 88
     folate: 59
     thiamin: 54
-    niacin: 47
+    niacin: 46
     riboflavin: 42
     vitB6: 41
     iron: 40
@@ -204,16 +204,16 @@ nutrition:
     phosphorus: 36
     vitC: 31
     pantothenicAcid: 31
-    vitE: 30
     vitB12: 26
+    vitE: 25
     calcium: 23
     magnesium: 22
+    selenium: 18
     vitA: 16
     potassium: 16
     choline: 15
-    selenium: 14
   processing:
-    minimallyProcessedPct: 85.2
+    minimallyProcessedPct: 84.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

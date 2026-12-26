@@ -82,7 +82,7 @@ ingredients:
     milliliters: 1000
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.06
+    eatenFraction: 0.016
     cooking: fried
   - raw: 1 tsp cayenne pepper
     group: Falafel
@@ -179,18 +179,18 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1085
-    protein_g: 9.5
-    fat_g: 10.7
-    satFat_g: 2.5
-    carbs_g: 32.7
+    energyKcal: 212
+    energyKj: 887
+    protein_g: 9.3
+    fat_g: 6.6
+    satFat_g: 2
+    carbs_g: 32
     fiber_g: 6.6
-    sugar_g: 4.7
+    sugar_g: 4.6
     sodium_mg: 220
-    availableCarb_g: 26.1
+    availableCarb_g: 25.4
   glycemic:
-    gi: 42
+    gi: 43
     gl: 10
     giBand: low
     glBand: low
@@ -203,28 +203,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
     score: 6
     band: moderate
-    nrf: 32.7
-    nr: 41.7
-    lim: 8.9
+    nrf: 35.4
+    nr: 45.3
+    lim: 10
     penalties:
-      satFat: 4.7
-      freeSugar: 0.5
-      sodium: 3.7
+      satFat: 4.8
+      freeSugar: 0.6
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 36
+        pct: 41
       - name: "whole-wheat tortillas"
-        pct: 36
+        pct: 41
       - name: "sunflower oil"
-        pct: 19
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -234,7 +234,6 @@ nutrition:
     copper: 24
     selenium: 23
     niacin: 21
-    vitE: 20
     phosphorus: 15
     vitB6: 14
     riboflavin: 13
@@ -243,8 +242,8 @@ nutrition:
     zinc: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 63.5
-    ultraProcessedPct: 35.9
+    minimallyProcessedPct: 58.1
+    ultraProcessedPct: 41.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -260,15 +259,15 @@ nutrition:
       oligos: 6.471
       fructose: 0.067
       polyols: 0.004
-      lactose: 0.274
+      lactose: 0.42
     perServing:
       fructan_g: 1.141
       gos_g: 0.47
       excessFructose_g: 0.01
-      lactose_g: 0.274
+      lactose_g: 0.42
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.895
+      total_g: 2.041
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

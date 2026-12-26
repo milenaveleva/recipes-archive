@@ -26,11 +26,11 @@ ingredients:
     cooking: grilled
   - raw: 1 tbsp olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 40 ml lemon juice
@@ -90,11 +90,11 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 150 g eggplant, diced
@@ -178,11 +178,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 872
-    energyKj: 3648
-    protein_g: 44.4
-    fat_g: 47
-    satFat_g: 8.1
+    energyKcal: 894
+    energyKj: 3742
+    protein_g: 42.9
+    fat_g: 50.1
+    satFat_g: 8.6
     carbs_g: 74
     fiber_g: 11.9
     sugar_g: 11.5
@@ -209,36 +209,36 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.7
-    nr: 58
-    lim: 7.3
+    nrf: 49.9
+    nr: 57.3
+    lim: 7.4
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0.4
-      sodium: 2.3
+      sodium: 2.2
     coverage: 1
     energySources:
-      - name: "salmon fillets"
-        pct: 36
       - name: "white quinoa"
-        pct: 33
+        pct: 32
+      - name: "salmon fillets"
+        pct: 29
       - name: "olive oil"
-        pct: 21
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 155
     vitB12: 151
     vitC: 144
-    niacin: 143
+    niacin: 142
     vitB6: 87
+    vitE: 80
     copper: 77
-    vitE: 69
+    pantothenicAcid: 69
     selenium: 69
     vitD: 66
-    pantothenicAcid: 65
+    vitK: 64
     phosphorus: 62
-    vitK: 61
     folate: 60
     magnesium: 58
     riboflavin: 57
@@ -260,21 +260,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.648
+    load: 3.646
     estimatedShare: 0.628
     ratios:
-      oligos: 3.648
-      fructose: 2.904
-      polyols: 0.543
+      oligos: 3.646
+      fructose: 2.887
+      polyols: 0.131
       lactose: 0
     perServing:
       fructan_g: 0.734
       gos_g: 0.062
-      excessFructose_g: 0.436
+      excessFructose_g: 0.433
       lactose_g: 0
-      sorbitol_g: 0.109
+      sorbitol_g: 0.026
       mannitol_g: 0
-      total_g: 1.341
+      total_g: 1.255
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -290,6 +290,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

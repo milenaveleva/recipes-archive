@@ -71,23 +71,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 784
-    protein_g: 5.3
-    fat_g: 1.5
+    energyKcal: 180
+    energyKj: 753
+    protein_g: 5.1
+    fat_g: 1.4
     satFat_g: 0.3
-    carbs_g: 40
+    carbs_g: 38.3
     fiber_g: 3.3
     sugar_g: 1.3
     sodium_mg: 320
-    availableCarb_g: 36.7
+    availableCarb_g: 35.1
   glycemic:
     gi: 67
-    gl: 25
+    gl: 23
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 2
@@ -101,19 +101,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.4
-    nr: 46.6
-    lim: 8.2
+    nrf: 39.7
+    nr: 48.2
+    lim: 8.5
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 7.4
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 85
+        pct: 83
       - name: "nori sheets"
         pct: 7
+      - name: "cucumber"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -123,8 +125,8 @@ nutrition:
     phosphorus: 14
     manganese: 12
   processing:
-    minimallyProcessedPct: 95.6
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 3.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -140,7 +142,7 @@ nutrition:
     ratios:
       oligos: 0.143
       fructose: 0.385
-      polyols: 0.263
+      polyols: 0.019
       lactose: 0
     perServing:
       fructan_g: 0.011
@@ -148,14 +150,13 @@ nutrition:
       excessFructose_g: 0.058
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.053
-      total_g: 0.151
+      mannitol_g: 0.004
+      total_g: 0.103
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

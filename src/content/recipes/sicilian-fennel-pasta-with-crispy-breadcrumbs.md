@@ -105,7 +105,7 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
+    grams: 33.8
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -131,19 +131,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 528
-    energyKj: 2210
-    protein_g: 16.7
-    fat_g: 17.5
-    satFat_g: 2.2
-    carbs_g: 84.1
+    energyKcal: 519
+    energyKj: 2173
+    protein_g: 16.6
+    fat_g: 16.8
+    satFat_g: 2.1
+    carbs_g: 81.6
     fiber_g: 12.3
-    sugar_g: 12.2
+    sugar_g: 12.1
     sodium_mg: 189
-    availableCarb_g: 71.8
+    availableCarb_g: 69.2
   glycemic:
     gi: 52
-    gl: 36
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -162,11 +162,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.4
-    nr: 37.5
+    nrf: 33.2
+    nr: 37.3
     lim: 4.1
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 0.4
       sodium: 1.6
     coverage: 1
@@ -174,7 +174,7 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 53
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 14
       - name: "pine nuts"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,13 +183,13 @@ nutrition:
     manganese: 167
     selenium: 124
     copper: 69
-    vitK: 64
+    vitK: 63
     niacin: 58
     magnesium: 33
     zinc: 32
     phosphorus: 30
     thiamin: 29
-    vitE: 27
+    vitE: 23
     pantothenicAcid: 22
     vitB6: 22
     iron: 20
@@ -198,8 +198,8 @@ nutrition:
     vitC: 17
     potassium: 14
   processing:
-    minimallyProcessedPct: 90.6
-    ultraProcessedPct: 9.4
+    minimallyProcessedPct: 90.9
+    ultraProcessedPct: 9.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

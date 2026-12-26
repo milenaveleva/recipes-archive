@@ -45,8 +45,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 14
-    energyKj: 59
+    energyKcal: 15
+    energyKj: 63
     protein_g: 0
     fat_g: 0
     satFat_g: 0
@@ -75,19 +75,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -35.7
-    nr: 13.4
-    lim: 49
+    nrf: -33.7
+    nr: 12.7
+    lim: 46.4
     penalties:
       satFat: 0
-      freeSugar: 48.6
+      freeSugar: 45.9
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "honey to taste"
-        pct: 90
+        pct: 92
       - name: "ginger tea"
-        pct: 10
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

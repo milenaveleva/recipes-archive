@@ -114,26 +114,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 422
-    energyKj: 1766
-    protein_g: 15.6
+    energyKcal: 430
+    energyKj: 1801
+    protein_g: 15.3
     fat_g: 21.3
     satFat_g: 7
-    carbs_g: 47.2
-    fiber_g: 5.5
+    carbs_g: 47.8
+    fiber_g: 5.7
     sugar_g: 12.3
     sodium_mg: 711
-    availableCarb_g: 40.4
+    availableCarb_g: 40.8
   glycemic:
     gi: 53
     gl: 22
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -145,25 +145,25 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72
-    nr: 87.6
-    lim: 15.6
+    nrf: 70.4
+    nr: 85.7
+    lim: 15.3
     penalties:
-      satFat: 8.3
+      satFat: 8.1
       freeSugar: 0
-      sodium: 7.3
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "couscous"
-        pct: 32
+        pct: 31
       - name: "feta"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 185
+    vitC: 184
     vitK: 69
     manganese: 63
     copper: 53
@@ -172,7 +172,7 @@ nutrition:
     vitB6: 35
     vitA: 29
     vitE: 29
-    pantothenicAcid: 26
+    pantothenicAcid: 28
     phosphorus: 25
     zinc: 23
     thiamin: 22
@@ -184,7 +184,7 @@ nutrition:
     vitB12: 15
     calcium: 15
   processing:
-    minimallyProcessedPct: 76
+    minimallyProcessedPct: 76.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -220,6 +220,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

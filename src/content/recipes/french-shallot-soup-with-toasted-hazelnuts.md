@@ -32,7 +32,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
+    grams: 40.5
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
@@ -92,15 +92,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 320
-    energyKj: 1340
+    energyKcal: 330
+    energyKj: 1381
     protein_g: 6.7
-    fat_g: 22.8
-    satFat_g: 2.6
+    fat_g: 23.4
+    satFat_g: 2.7
     carbs_g: 25.9
     fiber_g: 5.4
     sugar_g: 11.9
-    sodium_mg: 542
+    sodium_mg: 543
     availableCarb_g: 20.5
   glycemic:
     gi: 31
@@ -124,40 +124,40 @@ nutrition:
     score: 5
     band: moderate
     nrf: 29.3
-    nr: 40.9
-    lim: 11.6
+    nr: 40.7
+    lim: 11.4
     penalties:
       satFat: 4
       freeSugar: 0.2
-      sodium: 7.4
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "shallots"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "hazelnuts"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 55
-    copper: 43
-    vitE: 40
+    manganese: 56
+    copper: 44
+    vitE: 41
     vitB6: 31
     thiamin: 15
-    iron: 13
+    iron: 14
+    folate: 13
     magnesium: 13
-    folate: 12
-    potassium: 12
+    potassium: 13
+    pantothenicAcid: 12
     vitK: 11
     niacin: 11
+    phosphorus: 11
     vitC: 10
-    pantothenicAcid: 10
-    phosphorus: 10
   processing:
-    minimallyProcessedPct: 79.5
-    ultraProcessedPct: 20.5
+    minimallyProcessedPct: 79.8
+    ultraProcessedPct: 20.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

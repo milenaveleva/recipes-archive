@@ -50,7 +50,7 @@ ingredients:
     item: cherry tomatoes
     note: chopped
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 avocado, diced
@@ -117,19 +117,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 213
-    energyKj: 890
+    energyKcal: 212
+    energyKj: 887
     protein_g: 7.7
     fat_g: 6.3
     satFat_g: 1.2
-    carbs_g: 34.7
-    fiber_g: 7.9
-    sugar_g: 12.1
-    sodium_mg: 25
-    availableCarb_g: 26.3
+    carbs_g: 35.5
+    fiber_g: 8.5
+    sugar_g: 12.5
+    sodium_mg: 24
+    availableCarb_g: 26.5
   glycemic:
-    gi: 33
-    gl: 8
+    gi: 34
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -141,15 +141,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 101.7
-    nr: 111.4
-    lim: 9.7
+    nrf: 106
+    nr: 115.7
+    lim: 9.8
     penalties:
       satFat: 2.8
       freeSugar: 6.4
@@ -157,15 +157,15 @@ nutrition:
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 42
+        pct: 38
       - name: "avocado"
-        pct: 28
+        pct: 29
       - name: "raw honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 113
+    vitC: 116
     copper: 35
     folate: 31
     vitB6: 23
@@ -175,11 +175,11 @@ nutrition:
     pantothenicAcid: 20
     iron: 17
     potassium: 17
-    vitE: 14
+    vitE: 16
+    vitA: 15
     vitK: 14
     riboflavin: 14
     magnesium: 14
-    vitA: 13
     phosphorus: 13
     zinc: 10
   processing:
@@ -192,10 +192,10 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.573
+    load: 5.575
     estimatedShare: 0.015
     ratios:
-      oligos: 5.573
+      oligos: 5.575
       fructose: 4.598
       polyols: 0.117
       lactose: 0
@@ -206,14 +206,13 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.023
       mannitol_g: 0
-      total_g: 1.964
+      total_g: 1.965
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

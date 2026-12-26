@@ -76,23 +76,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 126
-    energyKj: 525
+    energyKcal: 124
+    energyKj: 520
     protein_g: 1.9
     fat_g: 11.6
     satFat_g: 1.6
-    carbs_g: 3.5
+    carbs_g: 3.6
     fiber_g: 0.9
     sugar_g: 1.5
     sodium_mg: 225
-    availableCarb_g: 2.6
+    availableCarb_g: 2.7
   glycemic:
-    gi: 40
+    gi: 38
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 57
   nutriScore:
     grade: D
     points: 17
@@ -107,13 +107,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.9
-    nr: 25.2
-    lim: 16.4
+    nrf: 9
+    nr: 25.5
+    lim: 16.5
     penalties:
-      satFat: 6.4
-      freeSugar: 2.1
-      sodium: 7.8
+      satFat: 6.5
+      freeSugar: 2.2
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -128,7 +128,7 @@ nutrition:
     thiamin: 33
     vitE: 17
   processing:
-    minimallyProcessedPct: 95
+    minimallyProcessedPct: 94.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -137,27 +137,26 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.142
-    estimatedShare: 0.084
+    load: 0.134
+    estimatedShare: 0.003
     ratios:
       oligos: 0.044
       fructose: 0.133
-      polyols: 0.009
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.013
       gos_g: 0
       excessFructose_g: 0.02
       lactose_g: 0
-      sorbitol_g: 0.002
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.035
+      total_g: 0.033
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

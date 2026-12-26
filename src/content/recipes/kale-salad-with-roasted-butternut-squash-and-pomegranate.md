@@ -32,7 +32,7 @@ ingredients:
     note: divided
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -105,23 +105,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 942
+    energyKcal: 230
+    energyKj: 963
     protein_g: 7.8
     fat_g: 14.6
-    satFat_g: 3.2
-    carbs_g: 20
+    satFat_g: 3.4
+    carbs_g: 19.7
     fiber_g: 5.6
     sugar_g: 6.1
     sodium_mg: 212
-    availableCarb_g: 14.4
+    availableCarb_g: 14.1
   glycemic:
-    gi: 54
+    gi: 55
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 96
   nutriScore:
     grade: A
     points: -3
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 106.2
-    nr: 118.5
-    lim: 12.3
+    nrf: 104.1
+    nr: 116.5
+    lim: 12.4
     penalties:
-      satFat: 7.2
+      satFat: 7.4
       freeSugar: 1
-      sodium: 4.1
+      sodium: 4
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 35
       - name: "butternut squash"
-        pct: 20
+        pct: 21
       - name: "Parmesan cheese"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,7 +158,7 @@ nutrition:
     vitA: 74
     vitC: 68
     manganese: 45
-    vitE: 23
+    vitE: 25
     riboflavin: 22
     copper: 22
     niacin: 21
@@ -173,7 +173,7 @@ nutrition:
     iron: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 83.4
+    minimallyProcessedPct: 83.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -188,24 +188,22 @@ nutrition:
       oligos: 0.884
       fructose: 0.914
       polyols: 6.438
-      lactose: 0.012
+      lactose: 0.075
     perServing:
       fructan_g: 0.134
       gos_g: 0.07
       excessFructose_g: 0.137
-      lactose_g: 0.012
+      lactose_g: 0.075
       sorbitol_g: 0.047
       mannitol_g: 1.288
-      total_g: 1.688
+      total_g: 1.75
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -238,8 +238,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 384
-    energyKj: 1607
+    energyKcal: 383
+    energyKj: 1602
     protein_g: 13.4
     fat_g: 26.7
     satFat_g: 3.7
@@ -269,21 +269,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.5
-    nr: 95.7
+    nrf: 89.8
+    nr: 95.9
     lim: 6.2
     penalties:
       satFat: 4.9
       freeSugar: 0.3
       sodium: 1
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
         pct: 52
       - name: "cauliflower"
         pct: 18
       - name: "plain soy yogurt"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -291,7 +291,7 @@ nutrition:
     vitK: 72
     manganese: 54
     folate: 48
-    vitE: 45
+    vitE: 44
     pantothenicAcid: 42
     copper: 42
     vitB6: 40
@@ -306,8 +306,8 @@ nutrition:
     zinc: 15
     calcium: 10
   processing:
-    minimallyProcessedPct: 83.7
-    ultraProcessedPct: 16.3
+    minimallyProcessedPct: 84.7
+    ultraProcessedPct: 15.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -320,18 +320,18 @@ nutrition:
     load: 42.255
     estimatedShare: 0.001
     ratios:
-      oligos: 8.121
-      fructose: 3.436
+      oligos: 8.142
+      fructose: 3.402
       polyols: 42.255
       lactose: 0.252
     perServing:
-      fructan_g: 1.344
+      fructan_g: 1.348
       gos_g: 0.395
-      excessFructose_g: 0.515
+      excessFructose_g: 0.51
       lactose_g: 0.252
       sorbitol_g: 0.009
       mannitol_g: 8.451
-      total_g: 10.966
+      total_g: 10.965
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

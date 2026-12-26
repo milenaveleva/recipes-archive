@@ -33,7 +33,7 @@ ingredients:
     note: roughly chopped
     grams: 450
     milliliters: 591.47
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 Medjool date, pitted
@@ -290,23 +290,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 994
-    protein_g: 10.3
-    fat_g: 2.1
-    satFat_g: 0.3
-    carbs_g: 53.3
-    fiber_g: 12.5
-    sugar_g: 34.5
-    sodium_mg: 90
-    availableCarb_g: 40.2
+    energyKcal: 268
+    energyKj: 1123
+    protein_g: 10.7
+    fat_g: 2.3
+    satFat_g: 0.4
+    carbs_g: 57.7
+    fiber_g: 11.8
+    sugar_g: 37.8
+    sodium_mg: 86
+    availableCarb_g: 44.5
   glycemic:
-    gi: 37
-    gl: 14
+    gi: 36
+    gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -3
@@ -314,49 +314,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
     score: 9
     band: high
-    nrf: 164.3
-    nr: 169.1
-    lim: 4.8
+    nrf: 159.1
+    nr: 163.4
+    lim: 4.3
     penalties:
-      satFat: 0.6
-      freeSugar: 2.5
-      sodium: 1.6
+      satFat: 0.7
+      freeSugar: 2.2
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "sun-dried tomatoes"
-        pct: 30
+        pct: 29
       - name: "cherry tomatoes"
-        pct: 21
+        pct: 26
       - name: "Medjool date"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 172
+    vitC: 187
     copper: 96
     manganese: 56
     niacin: 53
-    potassium: 50
+    potassium: 51
     pantothenicAcid: 47
     riboflavin: 44
     vitB6: 39
-    iron: 38
+    vitA: 35
+    iron: 35
     thiamin: 34
     vitK: 33
     folate: 33
     magnesium: 32
+    vitE: 24
     phosphorus: 24
-    vitA: 21
     zinc: 18
     selenium: 14
-    vitE: 13
     calcium: 11
   processing:
     minimallyProcessedPct: 100
@@ -368,21 +368,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.376
-    estimatedShare: 0.033
+    load: 22.372
+    estimatedShare: 0.02
     ratios:
-      oligos: 7.62
+      oligos: 7.631
       fructose: 21.812
-      polyols: 4.948
+      polyols: 4.312
       lactose: 0
     perServing:
-      fructan_g: 1.438
+      fructan_g: 1.44
       gos_g: 0.086
       excessFructose_g: 3.272
       lactose_g: 0
-      sorbitol_g: 0.113
-      mannitol_g: 0.99
-      total_g: 5.898
+      sorbitol_g: 0.112
+      mannitol_g: 0.862
+      total_g: 5.773
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

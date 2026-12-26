@@ -106,23 +106,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 473
-    energyKj: 1980
-    protein_g: 20
-    fat_g: 10.9
+    energyKcal: 467
+    energyKj: 1953
+    protein_g: 19.7
+    fat_g: 10.7
     satFat_g: 2.1
-    carbs_g: 79.6
-    fiber_g: 6.7
-    sugar_g: 9.3
+    carbs_g: 76.2
+    fiber_g: 6.5
+    sugar_g: 9.2
     sodium_mg: 264
-    availableCarb_g: 72.9
+    availableCarb_g: 69.7
   glycemic:
     gi: 66
-    gl: 48
+    gl: 46
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: 0
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.9
-    nr: 53.1
+    nrf: 47.3
+    nr: 53.5
     lim: 6.2
     penalties:
       satFat: 2.2
-      freeSugar: 1.5
-      sodium: 2.4
+      freeSugar: 1.6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 61
+        pct: 59
       - name: "marinated tofu"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,8 +171,8 @@ nutrition:
     vitA: 13
     thiamin: 13
   processing:
-    minimallyProcessedPct: 81.2
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 79.5
+    ultraProcessedPct: 1.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -187,23 +187,22 @@ nutrition:
     ratios:
       oligos: 0.891
       fructose: 2.59
-      polyols: 0.5
-      lactose: 0.391
+      polyols: 0.202
+      lactose: 0.6
     perServing:
       fructan_g: 0.075
       gos_g: 0.163
       excessFructose_g: 0.388
-      lactose_g: 0.391
+      lactose_g: 0.6
       sorbitol_g: 0.04
-      mannitol_g: 0.1
-      total_g: 1.157
+      mannitol_g: 0.007
+      total_g: 1.273
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

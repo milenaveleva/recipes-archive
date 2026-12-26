@@ -103,9 +103,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2397
-    protein_g: 11.4
+    energyKcal: 571
+    energyKj: 2387
+    protein_g: 11.1
     fat_g: 38.3
     satFat_g: 11.2
     carbs_g: 47.6
@@ -134,9 +134,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.8
-    nr: 47.5
-    lim: 12.7
+    nrf: 34.4
+    nr: 47.1
+    lim: 12.8
     penalties:
       satFat: 9.8
       freeSugar: 0.5
@@ -148,28 +148,28 @@ nutrition:
       - name: "soft goat cheese"
         pct: 12
       - name: "extra virgin olive oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 141
-    niacin: 37
+    niacin: 36
     folate: 34
     selenium: 31
     thiamin: 30
     riboflavin: 27
     manganese: 27
-    vitE: 25
     vitB6: 24
     vitA: 22
+    vitE: 22
     copper: 18
     vitK: 17
     calcium: 15
     iron: 14
     magnesium: 10
   processing:
-    minimallyProcessedPct: 22
-    ultraProcessedPct: 66.1
+    minimallyProcessedPct: 22.1
+    ultraProcessedPct: 66.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

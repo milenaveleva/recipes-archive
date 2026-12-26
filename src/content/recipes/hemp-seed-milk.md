@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 584
+    energyKcal: 148
+    energyKj: 620
     protein_g: 6.3
     fat_g: 9.8
     satFat_g: 0.9
@@ -82,19 +82,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.9
-    nr: 50.1
-    lim: 12.2
+    nrf: 35.7
+    nr: 47.1
+    lim: 11.5
     penalties:
-      satFat: 3.3
-      freeSugar: 8.7
+      satFat: 3.1
+      freeSugar: 8.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 79
+        pct: 80
       - name: "maple syrup"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -136,7 +136,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

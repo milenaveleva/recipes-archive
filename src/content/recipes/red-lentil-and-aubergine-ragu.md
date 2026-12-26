@@ -207,19 +207,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 760
-    energyKj: 3179
-    protein_g: 32
+    energyKcal: 740
+    energyKj: 3096
+    protein_g: 31.7
     fat_g: 21.8
     satFat_g: 2.4
-    carbs_g: 118.8
+    carbs_g: 114.6
     fiber_g: 20.4
-    sugar_g: 14.3
+    sugar_g: 14.1
     sodium_mg: 405
-    availableCarb_g: 98.3
+    availableCarb_g: 94.1
   glycemic:
     gi: 36
-    gl: 35
+    gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -238,44 +238,44 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.9
-    nr: 40.6
-    lim: 4.7
+    nrf: 36.9
+    nr: 41.7
+    lim: 4.8
     penalties:
       satFat: 1.6
       freeSugar: 0.8
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 37
       - name: "red lentils"
-        pct: 30
+        pct: 29
       - name: "walnuts"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 195
+    manganese: 197
     copper: 157
     selenium: 118
     niacin: 75
     zinc: 49
     thiamin: 46
     iron: 44
+    vitK: 43
     magnesium: 43
-    vitK: 42
     phosphorus: 42
     vitB6: 38
     vitC: 34
     folate: 34
     riboflavin: 26
     potassium: 24
-    pantothenicAcid: 22
+    pantothenicAcid: 23
     vitE: 14
   processing:
-    minimallyProcessedPct: 90.8
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 90.3
+    ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -285,21 +285,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.577
+    load: 13.573
     estimatedShare: 0.495
     ratios:
-      oligos: 13.577
+      oligos: 13.573
       fructose: 2.939
-      polyols: 0.315
+      polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 2.38
-      gos_g: 0.716
+      gos_g: 0.715
       excessFructose_g: 0.441
       lactose_g: 0
-      sorbitol_g: 0.063
+      sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 3.6
+      total_g: 3.537
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

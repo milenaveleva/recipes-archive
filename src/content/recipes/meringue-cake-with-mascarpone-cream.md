@@ -88,8 +88,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 491
-    energyKj: 2056
+    energyKcal: 498
+    energyKj: 2082
     protein_g: 9.5
     fat_g: 34.3
     satFat_g: 14.8
@@ -119,20 +119,20 @@ nutrition:
     score: 2
     band: poor
     nrf: -1
-    nr: 26.9
-    lim: 27.9
+    nr: 26.6
+    lim: 27.6
     penalties:
-      satFat: 15
-      freeSugar: 12.3
+      satFat: 14.9
+      freeSugar: 12.2
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 27
+        pct: 26
       - name: "mascarpone"
         pct: 23
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -149,8 +149,8 @@ nutrition:
     selenium: 13
     vitB12: 10
   processing:
-    minimallyProcessedPct: 37.6
-    ultraProcessedPct: 39
+    minimallyProcessedPct: 39.2
+    ultraProcessedPct: 37.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -182,10 +182,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

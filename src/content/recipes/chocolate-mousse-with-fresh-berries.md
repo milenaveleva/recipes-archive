@@ -92,7 +92,7 @@ ingredients:
     item: strawberries
     note: quartered
     grams: 50
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 6 mint leaves
@@ -116,15 +116,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1035
+    energyKcal: 246
+    energyKj: 1029
     protein_g: 4.9
     fat_g: 14.6
     satFat_g: 3.7
     carbs_g: 25.5
     fiber_g: 3.5
-    sugar_g: 15.4
-    sodium_mg: 45
+    sugar_g: 15.5
+    sodium_mg: 44
     availableCarb_g: 21.9
   glycemic:
     gi: 49
@@ -146,12 +146,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.5
-    nr: 40.9
-    lim: 17.4
+    nrf: 24.3
+    nr: 41.8
+    lim: 17.5
     penalties:
       satFat: 7.4
-      freeSugar: 9.2
+      freeSugar: 9.3
       sodium: 0.8
     coverage: 1
     energySources:
@@ -166,8 +166,8 @@ nutrition:
   micronutrients:
     copper: 31
     manganese: 27
-    vitE: 26
-    vitC: 16
+    vitE: 25
+    vitC: 17
     iron: 12
     magnesium: 11
   processing:
@@ -184,21 +184,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.277
+    load: 4.082
     estimatedShare: 0
     ratios:
       oligos: 1.398
-      fructose: 4.277
+      fructose: 4.082
       polyols: 0.175
       lactose: 0.002
     perServing:
       fructan_g: 0.064
       gos_g: 0.356
-      excessFructose_g: 0.641
+      excessFructose_g: 0.612
       lactose_g: 0.002
       sorbitol_g: 0
       mannitol_g: 0.035
-      total_g: 1.098
+      total_g: 1.069
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -206,7 +206,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -102,7 +102,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp honey
@@ -117,13 +117,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1387
+    energyKcal: 329
+    energyKj: 1375
     protein_g: 8.1
     fat_g: 13.9
     satFat_g: 2.3
-    carbs_g: 45.1
-    fiber_g: 4.8
+    carbs_g: 45.2
+    fiber_g: 4.9
     sugar_g: 20.6
     sodium_mg: 151
     availableCarb_g: 39.3
@@ -147,21 +147,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.3
-    nr: 32.4
-    lim: 13.2
+    nrf: 19.5
+    nr: 32.8
+    lim: 13.3
     penalties:
       satFat: 3.5
-      freeSugar: 7.7
+      freeSugar: 7.8
       sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "honey"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -181,8 +181,8 @@ nutrition:
     pantothenicAcid: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 98.3
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,11 +192,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.276
+    load: 10.277
     estimatedShare: 0
     ratios:
       oligos: 1.583
-      fructose: 5.401
+      fructose: 5.402
       polyols: 4.875
       lactose: 0.023
     perServing:
@@ -206,7 +206,7 @@ nutrition:
       lactose_g: 0.023
       sorbitol_g: 0.975
       mannitol_g: 0
-      total_g: 2.282
+      total_g: 2.283
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -214,7 +214,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

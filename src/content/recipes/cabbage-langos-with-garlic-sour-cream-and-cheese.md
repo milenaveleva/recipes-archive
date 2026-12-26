@@ -134,15 +134,15 @@ ingredients:
     milliliters: 470
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.12
+    eatenFraction: 0.151
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 833
-    energyKj: 3485
+    energyKcal: 836
+    energyKj: 3497
     protein_g: 33
-    fat_g: 34.6
-    satFat_g: 9.2
+    fat_g: 38
+    satFat_g: 9.5
     carbs_g: 99
     fiber_g: 16.9
     sugar_g: 4.7
@@ -157,7 +157,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -169,19 +169,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.5
-    nr: 44.1
-    lim: 10.6
+    nrf: 32.9
+    nr: 43.7
+    lim: 10.8
     penalties:
-      satFat: 5.5
+      satFat: 5.7
       freeSugar: 0.2
-      sodium: 5
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 56
+        pct: 52
       - name: "sunflower oil"
-        pct: 21
+        pct: 25
       - name: "Trappista cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,7 +192,7 @@ nutrition:
     copper: 74
     vitK: 70
     selenium: 67
-    vitE: 63
+    vitE: 61
     zinc: 59
     phosphorus: 57
     thiamin: 55
@@ -208,8 +208,8 @@ nutrition:
     potassium: 17
     choline: 10
   processing:
-    minimallyProcessedPct: 81.1
-    ultraProcessedPct: 18.9
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 18.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -225,16 +225,16 @@ nutrition:
     ratios:
       oligos: 8.393
       fructose: 0.298
-      polyols: 0.279
+      polyols: 0.273
       lactose: 0.09
     perServing:
       fructan_g: 1.738
       gos_g: 0.574
       excessFructose_g: 0.045
       lactose_g: 0.09
-      sorbitol_g: 0.056
+      sorbitol_g: 0.055
       mannitol_g: 0
-      total_g: 2.502
+      total_g: 2.501
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

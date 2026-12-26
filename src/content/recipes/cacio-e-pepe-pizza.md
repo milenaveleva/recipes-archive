@@ -85,9 +85,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1036
-    energyKj: 4335
-    protein_g: 47
+    energyKcal: 996
+    energyKj: 4165
+    protein_g: 45.8
     fat_g: 45.7
     satFat_g: 20.5
     carbs_g: 108.6
@@ -116,17 +116,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.8
-    nr: 35.6
-    lim: 14.8
+    nrf: 21.4
+    nr: 36.8
+    lim: 15.4
     penalties:
-      satFat: 9.9
+      satFat: 10.3
       freeSugar: 0
-      sodium: 5
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 54
+        pct: 53
       - name: "mozzarella cheese"
         pct: 19
       - name: "aged pecorino cheese"
@@ -135,7 +135,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 240
-    niacin: 103
+    niacin: 101
     copper: 78
     thiamin: 74
     selenium: 73
@@ -154,7 +154,7 @@ nutrition:
     potassium: 14
     vitK: 10
   processing:
-    minimallyProcessedPct: 66.2
+    minimallyProcessedPct: 65.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -168,16 +168,16 @@ nutrition:
     ratios:
       oligos: 7.104
       fructose: 0
-      polyols: 0.007
+      polyols: 0
       lactose: 0.265
     perServing:
       fructan_g: 1.603
       gos_g: 0.528
       excessFructose_g: 0
       lactose_g: 0.265
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.398
+      total_g: 2.397
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

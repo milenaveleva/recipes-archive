@@ -90,8 +90,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1626
+    energyKcal: 383
+    energyKj: 1601
     protein_g: 16.7
     fat_g: 22.7
     satFat_g: 12
@@ -121,19 +121,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.8
-    nr: 53.6
-    lim: 20.8
+    nrf: 33.3
+    nr: 54.4
+    lim: 21.1
     penalties:
-      satFat: 15.4
-      freeSugar: 0.9
+      satFat: 15.7
+      freeSugar: 1
       sodium: 4.4
     coverage: 1
     energySources:
       - name: "cream cheese"
         pct: 36
       - name: "slices whole-wheat toast bread"
-        pct: 28
+        pct: 27
       - name: "quark"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,8 +158,8 @@ nutrition:
     folate: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 35.9
-    ultraProcessedPct: 64.1
+    minimallyProcessedPct: 36.3
+    ultraProcessedPct: 63.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -167,29 +167,28 @@ nutrition:
       - "slices whole-wheat toast bread"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.377
-    estimatedShare: 0
+    load: 3.752
+    estimatedShare: 0.129
     ratios:
-      oligos: 1.806
+      oligos: 1.814
       fructose: 3.377
-      polyols: 0.7
+      polyols: 3.629
       lactose: 2.93
     perServing:
-      fructan_g: 0.319
+      fructan_g: 0.321
       gos_g: 0.135
       excessFructose_g: 0.506
       lactose_g: 2.93
-      sorbitol_g: 0
-      mannitol_g: 0.14
-      total_g: 4.03
+      sorbitol_g: 0.075
+      mannitol_g: 0.726
+      total_g: 4.693
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

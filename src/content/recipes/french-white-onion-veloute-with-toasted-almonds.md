@@ -120,15 +120,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 292
-    energyKj: 1223
-    protein_g: 5.6
+    energyKcal: 294
+    energyKj: 1231
+    protein_g: 5.5
     fat_g: 22.5
     satFat_g: 2.8
     carbs_g: 19.4
     fiber_g: 3.9
     sugar_g: 8.5
-    sodium_mg: 573
+    sodium_mg: 574
     availableCarb_g: 15.5
   glycemic:
     gi: 29
@@ -151,9 +151,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.5
-    nr: 41.1
-    lim: 13.6
+    nrf: 26.3
+    nr: 39.8
+    lim: 13.5
     penalties:
       satFat: 4.7
       freeSugar: 0.3
@@ -163,24 +163,24 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 36
       - name: "white onions"
-        pct: 21
+        pct: 20
       - name: "plant-based whipping cream"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 48
+    vitE: 44
     copper: 25
-    manganese: 22
+    manganese: 23
     riboflavin: 15
     vitB6: 14
+    vitC: 12
     magnesium: 12
-    vitC: 11
     thiamin: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 77.3
-    ultraProcessedPct: 22.7
+    minimallyProcessedPct: 77.1
+    ultraProcessedPct: 22.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

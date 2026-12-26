@@ -45,7 +45,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -96,11 +96,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1795
-    protein_g: 25.7
-    fat_g: 25.7
-    satFat_g: 8.6
+    energyKcal: 393
+    energyKj: 1646
+    protein_g: 24.7
+    fat_g: 22.7
+    satFat_g: 8
     carbs_g: 24.6
     fiber_g: 3.6
     sugar_g: 6.1
@@ -126,34 +126,34 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.4
-    nr: 63.6
-    lim: 12.2
+    nrf: 56.2
+    nr: 68.7
+    lim: 12.5
     penalties:
       satFat: 10.1
       freeSugar: 0.1
-      sodium: 2.1
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 48
+        pct: 44
       - name: "cream cheese"
-        pct: 20
+        pct: 22
       - name: "sweet potato"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 117
     vitK: 92
-    niacin: 87
+    niacin: 86
     vitC: 77
     vitB6: 52
     selenium: 52
     vitA: 51
     pantothenicAcid: 47
     vitD: 44
-    vitE: 33
+    vitE: 32
     phosphorus: 28
     riboflavin: 27
     thiamin: 26
@@ -165,8 +165,8 @@ nutrition:
     magnesium: 14
     zinc: 10
   processing:
-    minimallyProcessedPct: 79.8
-    ultraProcessedPct: 20.2
+    minimallyProcessedPct: 77.9
+    ultraProcessedPct: 22.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -176,21 +176,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.192
-    estimatedShare: 0.007
+    load: 2.095
+    estimatedShare: 0.626
     ratios:
       oligos: 1.082
       fructose: 0.929
-      polyols: 1.263
+      polyols: 1.166
       lactose: 1.022
     perServing:
       fructan_g: 0.123
       gos_g: 0.094
       excessFructose_g: 0.139
       lactose_g: 1.022
-      sorbitol_g: 0.253
+      sorbitol_g: 0.233
       mannitol_g: 0
-      total_g: 1.631
+      total_g: 1.611
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -203,6 +203,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

@@ -61,8 +61,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 827
+    energyKcal: 197
+    energyKj: 825
     protein_g: 2.9
     fat_g: 12
     satFat_g: 3.1
@@ -113,8 +113,8 @@ nutrition:
     manganese: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 16.3
-    ultraProcessedPct: 83.7
+    minimallyProcessedPct: 16.4
+    ultraProcessedPct: 83.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -124,31 +124,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.202
+    load: 10.473
     estimatedShare: 0
     ratios:
       oligos: 0.671
       fructose: 9.602
-      polyols: 0.6
+      polyols: 0.872
       lactose: 0
     perServing:
       fructan_g: 0.117
       gos_g: 0.085
       excessFructose_g: 1.44
       lactose_g: 0
-      sorbitol_g: 0.12
+      sorbitol_g: 0.174
       mannitol_g: 0
-      total_g: 1.762
+      total_g: 1.816
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

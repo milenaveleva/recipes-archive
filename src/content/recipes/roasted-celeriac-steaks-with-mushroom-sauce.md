@@ -122,9 +122,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1665
-    protein_g: 8
+    energyKcal: 395
+    energyKj: 1651
+    protein_g: 7.9
     fat_g: 28.6
     satFat_g: 3.5
     carbs_g: 31.6
@@ -153,17 +153,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 51.7
-    lim: 9.3
+    nrf: 39.9
+    nr: 49.4
+    lim: 9.4
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 0.1
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "celeriac roots"
-        pct: 26
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 23
       - name: "sunflower oil"
@@ -173,7 +173,7 @@ nutrition:
   micronutrients:
     vitK: 149
     copper: 71
-    vitE: 67
+    vitE: 56
     riboflavin: 40
     selenium: 40
     pantothenicAcid: 39
@@ -190,9 +190,9 @@ nutrition:
     folate: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 80.2
-    ultraProcessedPct: 19.8
-    band: moderately-processed
+    minimallyProcessedPct: 79.8
+    ultraProcessedPct: 20.2
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
@@ -202,32 +202,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.797
-    estimatedShare: 0.009
+    load: 34.225
+    estimatedShare: 0.051
     ratios:
       oligos: 8.995
-      fructose: 1.707
-      polyols: 33.797
+      fructose: 3.374
+      polyols: 34.225
       lactose: 0
     perServing:
       fructan_g: 1.509
       gos_g: 0.384
-      excessFructose_g: 0.256
+      excessFructose_g: 0.506
       lactose_g: 0
-      sorbitol_g: 0.619
-      mannitol_g: 6.759
-      total_g: 9.528
+      sorbitol_g: 0.371
+      mannitol_g: 6.845
+      total_g: 9.615
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

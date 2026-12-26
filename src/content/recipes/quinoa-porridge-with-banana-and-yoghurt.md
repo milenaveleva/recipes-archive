@@ -87,15 +87,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 376
-    energyKj: 1573
+    energyKj: 1575
     protein_g: 11.3
     fat_g: 7.9
     satFat_g: 1.9
-    carbs_g: 67.7
+    carbs_g: 67.3
     fiber_g: 4.5
     sugar_g: 21.2
     sodium_mg: 116
-    availableCarb_g: 63.3
+    availableCarb_g: 62.8
   glycemic:
     gi: 57
     gl: 36
@@ -104,8 +104,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -118,7 +118,7 @@ nutrition:
     band: moderate
     nrf: 26.3
     nr: 32.3
-    lim: 6.1
+    lim: 6
     penalties:
       satFat: 2.6
       freeSugar: 2.2
@@ -129,7 +129,7 @@ nutrition:
         pct: 47
       - name: "oat milk"
         pct: 30
-      - name: "lactose-free plain yoghurt"
+      - name: "banana"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -140,12 +140,12 @@ nutrition:
     phosphorus: 27
     riboflavin: 26
     vitB6: 24
-    thiamin: 23
+    thiamin: 22
     niacin: 20
     zinc: 20
     folate: 19
+    pantothenicAcid: 16
     vitE: 15
-    pantothenicAcid: 14
     potassium: 13
     iron: 12
     selenium: 10
@@ -171,9 +171,9 @@ nutrition:
       gos_g: 0.222
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.018
+      sorbitol_g: 0.023
       mannitol_g: 0.047
-      total_g: 0.567
+      total_g: 0.572
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -181,7 +181,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

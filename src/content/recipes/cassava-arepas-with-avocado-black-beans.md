@@ -120,26 +120,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 382
-    energyKj: 1597
+    energyKcal: 390
+    energyKj: 1631
     protein_g: 5.7
     fat_g: 23.6
     satFat_g: 3.8
-    carbs_g: 40.7
-    fiber_g: 8.3
+    carbs_g: 43.7
+    fiber_g: 10.1
     sugar_g: 2.2
     sodium_mg: 50
-    availableCarb_g: 32.3
+    availableCarb_g: 33.6
   glycemic:
     gi: 59
-    gl: 18
+    gl: 19
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -150,11 +150,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.3
-    nr: 37.8
-    lim: 5.5
+    nrf: 32.9
+    nr: 38.3
+    lim: 5.4
     penalties:
-      satFat: 4.9
+      satFat: 4.8
       freeSugar: 0
       sodium: 0.6
     coverage: 1
@@ -162,19 +162,19 @@ nutrition:
       - name: "avocados"
         pct: 42
       - name: "cassava flour"
-        pct: 28
+        pct: 29
       - name: "almond flour"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 40
-    vitE: 35
+    vitE: 34
     vitK: 34
     pantothenicAcid: 29
     folate: 26
     manganese: 23
-    niacin: 22
+    niacin: 21
     riboflavin: 18
     vitB6: 18
     magnesium: 18
@@ -185,7 +185,7 @@ nutrition:
     zinc: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 97.6
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -219,7 +219,6 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

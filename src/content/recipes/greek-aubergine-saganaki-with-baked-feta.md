@@ -92,9 +92,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1432
-    protein_g: 12.2
+    energyKcal: 340
+    energyKj: 1423
+    protein_g: 11.7
     fat_g: 25.2
     satFat_g: 9.3
     carbs_g: 20.3
@@ -123,11 +123,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.8
-    nr: 52.5
-    lim: 27.7
+    nrf: 24.7
+    nr: 52.6
+    lim: 27.9
     penalties:
-      satFat: 13.6
+      satFat: 13.7
       freeSugar: 0
       sodium: 14.2
     coverage: 1
@@ -137,7 +137,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 35
       - name: "aubergines"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -162,7 +162,7 @@ nutrition:
     magnesium: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 51.2
+    minimallyProcessedPct: 50.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -176,21 +176,20 @@ nutrition:
     ratios:
       oligos: 6.73
       fructose: 2.097
-      polyols: 0.825
+      polyols: 0
       lactose: 0.015
     perServing:
       fructan_g: 1.284
       gos_g: 0.061
       excessFructose_g: 0.315
       lactose_g: 0.015
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.84
+      total_g: 1.675
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -198,6 +197,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

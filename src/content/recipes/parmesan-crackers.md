@@ -68,9 +68,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 997
-    protein_g: 8.5
+    energyKcal: 232
+    energyKj: 969
+    protein_g: 8.2
     fat_g: 17
     satFat_g: 4.3
     carbs_g: 12.4
@@ -98,21 +98,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.2
-    nr: 31.8
-    lim: 12.6
+    nrf: 19.5
+    nr: 32.4
+    lim: 12.9
     penalties:
-      satFat: 9
+      satFat: 9.3
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 48
       - name: "parmesan"
         pct: 27
       - name: "whole-wheat flour"
-        pct: 26
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -123,7 +123,7 @@ nutrition:
     phosphorus: 14
     selenium: 14
   processing:
-    minimallyProcessedPct: 72.6
+    minimallyProcessedPct: 73.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

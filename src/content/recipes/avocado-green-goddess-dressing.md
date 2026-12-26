@@ -32,7 +32,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 15 ml lime juice
@@ -90,12 +90,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 104
-    energyKj: 433
+    energyKcal: 106
+    energyKj: 446
     protein_g: 0.7
     fat_g: 10.8
-    satFat_g: 1.7
-    carbs_g: 1.2
+    satFat_g: 1.8
+    carbs_g: 2.5
     fiber_g: 2
     sugar_g: 0.3
     sodium_mg: 4
@@ -121,11 +121,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.4
-    nr: 33.1
-    lim: 8.7
+    nrf: 23.9
+    nr: 32.8
+    lim: 8.8
     penalties:
-      satFat: 8.4
+      satFat: 8.6
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
@@ -138,7 +138,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 34
-    vitE: 10
+    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -170,7 +170,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

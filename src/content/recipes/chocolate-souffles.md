@@ -20,7 +20,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -92,10 +92,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1527
+    energyKcal: 362
+    energyKj: 1514
     protein_g: 9.9
-    fat_g: 22.8
+    fat_g: 23
     satFat_g: 10.4
     carbs_g: 30.6
     fiber_g: 3.9
@@ -123,20 +123,20 @@ nutrition:
     score: 3
     band: low
     nrf: 3.1
-    nr: 30.2
-    lim: 27.1
+    nr: 30.5
+    lim: 27.4
     penalties:
-      satFat: 14.3
-      freeSugar: 11.9
+      satFat: 14.4
+      freeSugar: 12
       sodium: 1
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 55
+        pct: 53
+      - name: "honey"
+        pct: 15
       - name: "egg yolks"
         pct: 15
-      - name: "honey"
-        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -152,10 +152,10 @@ nutrition:
     zinc: 15
     niacin: 14
     pantothenicAcid: 13
-    vitE: 10
+    vitE: 11
   processing:
-    minimallyProcessedPct: 43.3
-    ultraProcessedPct: 56.7
+    minimallyProcessedPct: 44.8
+    ultraProcessedPct: 55.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

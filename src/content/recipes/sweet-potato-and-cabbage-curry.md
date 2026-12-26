@@ -136,23 +136,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 597
-    energyKj: 2497
-    protein_g: 13.8
+    energyKcal: 591
+    energyKj: 2474
+    protein_g: 13.4
     fat_g: 29.1
     satFat_g: 4.2
-    carbs_g: 80.7
-    fiber_g: 19
-    sugar_g: 26.1
-    sodium_mg: 167
-    availableCarb_g: 57.4
+    carbs_g: 79.9
+    fiber_g: 18.6
+    sugar_g: 25.8
+    sodium_mg: 172
+    availableCarb_g: 57.2
   glycemic:
     gi: 36
     gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 61
   nutriScore:
     grade: A
     points: -2
@@ -167,43 +167,43 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 92.1
-    nr: 96.9
-    lim: 4.8
+    nrf: 94
+    nr: 98.9
+    lim: 4.9
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0.1
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 41
       - name: "sweet potato"
         pct: 26
       - name: "cauliflower rice"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 221
+    vitC: 229
     vitK: 177
-    manganese: 89
-    vitA: 75
+    manganese: 92
+    vitA: 82
     vitB6: 73
-    pantothenicAcid: 64
-    copper: 64
-    folate: 57
-    vitE: 55
-    potassium: 45
+    pantothenicAcid: 71
+    copper: 66
+    folate: 59
+    potassium: 46
+    vitE: 45
+    iron: 38
     niacin: 37
-    iron: 37
-    thiamin: 35
+    thiamin: 36
     riboflavin: 35
     choline: 34
-    magnesium: 30
-    phosphorus: 26
+    magnesium: 31
+    phosphorus: 27
     zinc: 21
-    calcium: 19
+    calcium: 20
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -217,18 +217,18 @@ nutrition:
     load: 42.255
     estimatedShare: 0.002
     ratios:
-      oligos: 23.194
+      oligos: 23.215
       fructose: 2.564
       polyols: 42.255
       lactose: 0
     perServing:
-      fructan_g: 4.334
+      fructan_g: 4.338
       gos_g: 0.305
       excessFructose_g: 0.385
       lactose_g: 0
       sorbitol_g: 0.102
       mannitol_g: 8.451
-      total_g: 13.576
+      total_g: 13.58
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

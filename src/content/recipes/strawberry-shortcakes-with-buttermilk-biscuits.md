@@ -93,7 +93,7 @@ ingredients:
     note: chilled
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 590 g small strawberries, hulled, divided
@@ -103,7 +103,7 @@ ingredients:
     item: small strawberries
     note: hulled, divided
     grams: 590
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 50 g sugar, divided
@@ -150,18 +150,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 360
-    energyKj: 1506
+    energyKj: 1507
     protein_g: 4.8
-    fat_g: 18.9
-    satFat_g: 2.6
-    carbs_g: 45.1
-    fiber_g: 2.6
-    sugar_g: 19.8
-    sodium_mg: 243
-    availableCarb_g: 42.5
+    fat_g: 18.8
+    satFat_g: 2.8
+    carbs_g: 44
+    fiber_g: 2.4
+    sugar_g: 19.5
+    sodium_mg: 242
+    availableCarb_g: 41.7
   glycemic:
     gi: 68
-    gl: 29
+    gl: 28
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -173,17 +173,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 19.8
-    nr: 34.6
-    lim: 14.8
+    nrf: 22.4
+    nr: 37.5
+    lim: 15
     penalties:
-      satFat: 3.6
+      satFat: 3.8
       freeSugar: 8.3
       sodium: 2.9
     coverage: 1
@@ -198,10 +198,10 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 65
-    vitC: 35
-    vitE: 30
+    vitC: 44
+    vitE: 32
     phosphorus: 26
-    copper: 17
+    copper: 18
     niacin: 16
     vitB6: 15
     calcium: 12
@@ -209,32 +209,32 @@ nutrition:
     pantothenicAcid: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 79.1
-    ultraProcessedPct: 19
+    minimallyProcessedPct: 78.9
+    ultraProcessedPct: 19.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.227
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.945
     estimatedShare: 0
     ratios:
       oligos: 0.945
-      fructose: 2.227
+      fructose: 0.506
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.02
       gos_g: 0.263
-      excessFructose_g: 0.334
+      excessFructose_g: 0.076
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.617
+      total_g: 0.359
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

@@ -44,7 +44,7 @@ ingredients:
     unit: g
     item: quick oats
     grams: 40
-    fdcId: 82032140
+    fdcId: 84006143
     matchConfidence: medium
     cooking: raw
   - raw: 22 g cocoa powder
@@ -74,16 +74,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 669
-    energyKj: 2799
-    protein_g: 27.9
-    fat_g: 43.2
+    energyKcal: 688
+    energyKj: 2878
+    protein_g: 28.2
+    fat_g: 43.1
     satFat_g: 8.5
-    carbs_g: 53.6
-    fiber_g: 10.5
-    sugar_g: 22.5
+    carbs_g: 53.5
+    fiber_g: 10.4
+    sugar_g: 22.4
     sodium_mg: 207
-    availableCarb_g: 39.1
+    availableCarb_g: 39.2
   glycemic:
     gi: 44
     gl: 17
@@ -104,12 +104,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.6
-    nr: 31.9
-    lim: 14.3
+    nrf: 17.3
+    nr: 31.1
+    lim: 13.8
     penalties:
-      satFat: 6.3
-      freeSugar: 6.6
+      satFat: 6.2
+      freeSugar: 6.4
       sodium: 1.3
     coverage: 1
     energySources:
@@ -117,27 +117,28 @@ nutrition:
         pct: 64
       - name: "maple syrup"
         pct: 11
-      - name: "dark chocolate chips"
-        pct: 9
+      - name: "pea protein powder"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 163
     manganese: 103
-    thiamin: 86
-    niacin: 58
+    thiamin: 85
+    niacin: 59
     riboflavin: 57
     phosphorus: 51
     iron: 43
     zinc: 41
     magnesium: 34
+    selenium: 31
     calcium: 29
-    folate: 20
+    folate: 19
     pantothenicAcid: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 83.4
+    ultraProcessedPct: 16.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -148,21 +149,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.624
-    estimatedShare: 0.414
+    load: 4.646
+    estimatedShare: 0.412
     ratios:
-      oligos: 4.624
+      oligos: 4.646
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.608
+      fructan_g: 0.614
       gos_g: 0.78
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.387
+      total_g: 1.394
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -172,9 +173,13 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

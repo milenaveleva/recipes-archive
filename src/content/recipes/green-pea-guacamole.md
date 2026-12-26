@@ -98,23 +98,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 144
-    energyKj: 601
-    protein_g: 8.7
+    energyKcal: 128
+    energyKj: 535
+    protein_g: 8.3
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 27.5
-    fiber_g: 9.4
-    sugar_g: 10.5
+    carbs_g: 26.4
+    fiber_g: 8.9
+    sugar_g: 10.1
     sodium_mg: 12
-    availableCarb_g: 18.1
+    availableCarb_g: 17.4
   glycemic:
     gi: 37
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -7
@@ -122,28 +122,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: high
-    nrf: 125.6
-    nr: 127.2
-    lim: 1.5
+    nrf: 139.1
+    nr: 140.8
+    lim: 1.7
     penalties:
       satFat: 0.5
-      freeSugar: 0.7
+      freeSugar: 0.8
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "frozen green peas"
-        pct: 82
+        pct: 77
+      - name: "lime juice"
+        pct: 8
       - name: "onion"
         pct: 6
-      - name: "lime juice"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

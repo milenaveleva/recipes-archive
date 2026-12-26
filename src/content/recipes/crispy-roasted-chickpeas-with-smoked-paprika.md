@@ -48,16 +48,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 683
-    protein_g: 5.6
+    energyKcal: 158
+    energyKj: 659
+    protein_g: 5.5
     fat_g: 8.5
     satFat_g: 0.9
-    carbs_g: 17.3
+    carbs_g: 16.6
     fiber_g: 3.5
-    sugar_g: 2.9
+    sugar_g: 2.8
     sodium_mg: 7
-    availableCarb_g: 13.8
+    availableCarb_g: 13.1
   glycemic:
     gi: 37
     gl: 5
@@ -72,25 +72,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 35.2
-    nr: 38
-    lim: 2.8
+    nrf: 36.4
+    nr: 39.3
+    lim: 2.9
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 62
+        pct: 60
       - name: "sunflower oil"
-        pct: 37
+        pct: 39
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -128,6 +128,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

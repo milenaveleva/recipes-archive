@@ -91,23 +91,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 82
-    energyKj: 342
+    energyKcal: 84
+    energyKj: 350
     protein_g: 3.9
     fat_g: 5
     satFat_g: 0.9
-    carbs_g: 6.4
+    carbs_g: 6.2
     fiber_g: 0.8
-    sugar_g: 1.1
-    sodium_mg: 41
-    availableCarb_g: 5.6
+    sugar_g: 1
+    sodium_mg: 42
+    availableCarb_g: 5.5
   glycemic:
-    gi: 44
+    gi: 43
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: 0
@@ -122,19 +122,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.5
-    nr: 41.1
-    lim: 7.6
+    nrf: 32.8
+    nr: 40.2
+    lim: 7.4
     penalties:
-      satFat: 5.3
+      satFat: 5.1
       freeSugar: 0.1
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 59
+        pct: 61
       - name: "silken tofu"
-        pct: 17
+        pct: 15
       - name: "tapioca starch"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -145,7 +145,7 @@ nutrition:
     magnesium: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 72.7
+    minimallyProcessedPct: 74.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -159,22 +159,22 @@ nutrition:
     ratios:
       oligos: 1.962
       fructose: 0.017
-      polyols: 0.003
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.165
       gos_g: 0.375
       excessFructose_g: 0.003
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.544
+      total_g: 0.543
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

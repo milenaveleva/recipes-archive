@@ -85,8 +85,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 647
+    energyKcal: 152
+    energyKj: 638
     protein_g: 2.5
     fat_g: 9.1
     satFat_g: 2.6
@@ -115,21 +115,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.2
-    nr: 26.2
-    lim: 18
+    nrf: 8.3
+    nr: 26.5
+    lim: 18.2
     penalties:
-      satFat: 8.3
-      freeSugar: 9.2
+      satFat: 8.4
+      freeSugar: 9.3
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 33
       - name: "dark chocolate chips"
-        pct: 26
+        pct: 25
       - name: "whole-wheat flour"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -137,8 +137,8 @@ nutrition:
     copper: 19
     vitE: 10
   processing:
-    minimallyProcessedPct: 74.2
-    ultraProcessedPct: 25.8
+    minimallyProcessedPct: 74.8
+    ultraProcessedPct: 25.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -148,11 +148,11 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.353
+    load: 2.352
     estimatedShare: 0
     ratios:
       oligos: 0.474
-      fructose: 2.353
+      fructose: 2.352
       polyols: 0
       lactose: 0
     perServing:

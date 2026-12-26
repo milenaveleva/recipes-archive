@@ -56,19 +56,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 419
-    energyKj: 1752
-    protein_g: 15.2
-    fat_g: 3
+    energyKcal: 376
+    energyKj: 1575
+    protein_g: 14.9
+    fat_g: 2.9
     satFat_g: 0.7
-    carbs_g: 83.9
-    fiber_g: 11.2
-    sugar_g: 2.3
+    carbs_g: 78
+    fiber_g: 10.9
+    sugar_g: 2.1
     sodium_mg: 34
-    availableCarb_g: 72.7
+    availableCarb_g: 67.1
   glycemic:
     gi: 74
-    gl: 53
+    gl: 49
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -80,25 +80,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.2
-    nr: 48.4
-    lim: 1.2
+    nrf: 52
+    nr: 53.3
+    lim: 1.3
     penalties:
-      satFat: 0.8
+      satFat: 0.9
       freeSugar: 0
-      sodium: 0.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 50
       - name: "floury potatoes"
-        pct: 46
+        pct: 45
+      - name: "egg"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,8 +150,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Canadian Nutrient File 2026 (Health Canada)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

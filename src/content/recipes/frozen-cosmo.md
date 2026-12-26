@@ -61,8 +61,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 175
+    energyKcal: 46
+    energyKj: 191
     protein_g: 0.3
     fat_g: 0.3
     satFat_g: 0
@@ -91,21 +91,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.2
-    nr: 99.6
-    lim: 26.4
+    nrf: 67.2
+    nr: 91.4
+    lim: 24.2
     penalties:
       satFat: 0.2
-      freeSugar: 25.5
-      sodium: 0.7
+      freeSugar: 23.4
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "cranberry juice"
-        pct: 48
+        pct: 45
       - name: "orange juice"
-        pct: 34
+        pct: 32
       - name: "lime juice"
-        pct: 18
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

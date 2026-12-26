@@ -89,19 +89,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 798
-    energyKj: 3338
-    protein_g: 26.8
-    fat_g: 12.8
+    energyKcal: 737
+    energyKj: 3083
+    protein_g: 26.6
+    fat_g: 12.7
     satFat_g: 2.2
-    carbs_g: 147.1
-    fiber_g: 18.5
-    sugar_g: 28
+    carbs_g: 138.5
+    fiber_g: 17.9
+    sugar_g: 25.6
     sodium_mg: 294
-    availableCarb_g: 127.1
+    availableCarb_g: 119.4
   glycemic:
-    gi: 70
-    gl: 88
+    gi: 71
+    gl: 83
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -119,27 +119,27 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34
-    nr: 40.6
-    lim: 6.6
+    nrf: 36.1
+    nr: 43.3
+    lim: 7.1
     penalties:
-      satFat: 1.4
-      freeSugar: 3.6
-      sodium: 1.6
+      satFat: 1.5
+      freeSugar: 3.9
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
-      - name: "potatoes"
-        pct: 19
+        pct: 40
       - name: "whole-wheat breadcrumbs"
+        pct: 19
+      - name: "potatoes"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 205
     copper: 90
-    niacin: 87
+    niacin: 86
     selenium: 73
     thiamin: 61
     vitB6: 57
@@ -150,15 +150,15 @@ nutrition:
     iron: 38
     pantothenicAcid: 31
     potassium: 30
-    vitE: 27
     riboflavin: 27
+    vitE: 25
     folate: 20
     vitK: 18
     choline: 18
     calcium: 13
   processing:
-    minimallyProcessedPct: 81.8
-    ultraProcessedPct: 18.2
+    minimallyProcessedPct: 81.3
+    ultraProcessedPct: 18.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -191,7 +191,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

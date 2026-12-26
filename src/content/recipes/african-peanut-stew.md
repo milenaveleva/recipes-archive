@@ -257,21 +257,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 624
-    energyKj: 2613
-    protein_g: 25.8
+    energyKcal: 639
+    energyKj: 2672
+    protein_g: 25.7
     fat_g: 31.8
     satFat_g: 5.7
-    carbs_g: 71.1
+    carbs_g: 70.6
     fiber_g: 16.2
-    sugar_g: 23.7
-    sodium_mg: 232
-    availableCarb_g: 54.8
+    sugar_g: 23.6
+    sodium_mg: 233
+    availableCarb_g: 54.2
   glycemic:
     gi: 39
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 93
   nutriScore:
@@ -289,45 +289,45 @@ nutrition:
     score: 7
     band: moderate
     nrf: 67.1
-    nr: 74.7
-    lim: 7.6
+    nr: 74.6
+    lim: 7.4
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 1.4
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 41
+        pct: 42
       - name: "peanuts"
         pct: 16
       - name: "red kidney beans"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 104
-    manganese: 102
+    copper: 105
+    manganese: 104
     niacin: 98
-    vitC: 83
-    vitA: 77
+    vitC: 86
+    vitA: 82
     vitE: 60
-    vitK: 59
+    vitK: 60
     vitB6: 53
-    magnesium: 51
-    thiamin: 48
-    folate: 48
-    pantothenicAcid: 37
+    magnesium: 52
+    folate: 50
+    thiamin: 49
+    pantothenicAcid: 40
     iron: 37
-    phosphorus: 35
-    potassium: 34
-    zinc: 31
+    phosphorus: 36
+    potassium: 36
+    zinc: 32
     riboflavin: 27
     choline: 16
     calcium: 15
-    selenium: 12
+    selenium: 13
   processing:
-    minimallyProcessedPct: 94.7
+    minimallyProcessedPct: 94.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -340,17 +340,17 @@ nutrition:
     estimatedShare: 0.151
     ratios:
       oligos: 16.775
-      fructose: 5.116
+      fructose: 5.106
       polyols: 6.438
       lactose: 0
     perServing:
       fructan_g: 3.231
       gos_g: 0.381
-      excessFructose_g: 0.767
+      excessFructose_g: 0.766
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 1.288
-      total_g: 5.676
+      total_g: 5.674
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

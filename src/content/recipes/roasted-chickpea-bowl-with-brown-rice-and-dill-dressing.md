@@ -75,7 +75,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground black pepper
@@ -90,23 +90,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 500
-    energyKj: 2093
-    protein_g: 19.4
-    fat_g: 6.7
-    satFat_g: 1.6
-    carbs_g: 92
-    fiber_g: 8.8
-    sugar_g: 10.6
-    sodium_mg: 176
-    availableCarb_g: 83.1
+    energyKcal: 476
+    energyKj: 1991
+    protein_g: 19.1
+    fat_g: 6.5
+    satFat_g: 1.5
+    carbs_g: 89.5
+    fiber_g: 8.5
+    sugar_g: 11.1
+    sodium_mg: 175
+    availableCarb_g: 81
   glycemic:
-    gi: 61
-    gl: 49
+    gi: 60
+    gl: 47
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: -1
@@ -114,25 +114,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 33.5
-    nr: 36.6
-    lim: 3.1
+    nrf: 37.2
+    nr: 40.4
+    lim: 3.2
     penalties:
       satFat: 1.6
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 59
+        pct: 57
       - name: "chickpeas"
-        pct: 23
+        pct: 22
       - name: "cottage cheese"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -146,19 +146,19 @@ nutrition:
     phosphorus: 35
     selenium: 35
     magnesium: 34
+    vitC: 32
     pantothenicAcid: 32
     folate: 31
     zinc: 28
-    vitC: 27
     riboflavin: 19
     potassium: 17
     iron: 16
     vitK: 15
     choline: 12
   processing:
-    minimallyProcessedPct: 90.2
-    ultraProcessedPct: 9.8
-    band: minimally-processed
+    minimallyProcessedPct: 89.8
+    ultraProcessedPct: 10.2
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "cottage cheese"
@@ -167,12 +167,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.591
+    load: 9.595
     estimatedShare: 0
     ratios:
-      oligos: 9.591
+      oligos: 9.595
       fructose: 2.018
-      polyols: 0.467
+      polyols: 0.033
       lactose: 1.335
     perServing:
       fructan_g: 1.687
@@ -180,18 +180,17 @@ nutrition:
       excessFructose_g: 0.303
       lactose_g: 1.335
       sorbitol_g: 0
-      mannitol_g: 0.093
-      total_g: 3.984
+      mannitol_g: 0.007
+      total_g: 3.898
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -179,19 +179,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2016
-    protein_g: 13.7
-    fat_g: 1
+    energyKcal: 445
+    energyKj: 1861
+    protein_g: 13
+    fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 111.2
-    fiber_g: 14.5
-    sugar_g: 28.2
+    carbs_g: 102.9
+    fiber_g: 13.7
+    sugar_g: 27.6
     sodium_mg: 409
-    availableCarb_g: 96.7
+    availableCarb_g: 89.2
   glycemic:
     gi: 67
-    gl: 63
+    gl: 58
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -210,19 +210,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.1
-    nr: 71.5
-    lim: 11.5
+    nrf: 64.2
+    nr: 76.6
+    lim: 12.4
     penalties:
       satFat: 0.2
-      freeSugar: 7.6
-      sodium: 3.7
+      freeSugar: 8.2
+      sodium: 4
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 72
+        pct: 69
       - name: "raw honey"
-        pct: 13
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -244,8 +244,8 @@ nutrition:
     choline: 14
     selenium: 12
   processing:
-    minimallyProcessedPct: 98.8
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 98.6
+    ultraProcessedPct: 1.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -259,17 +259,17 @@ nutrition:
     estimatedShare: 0.184
     ratios:
       oligos: 8.19
-      fructose: 7.793
-      polyols: 0.442
+      fructose: 7.783
+      polyols: 0.345
       lactose: 0
     perServing:
       fructan_g: 1.558
       gos_g: 0.08
-      excessFructose_g: 1.169
+      excessFructose_g: 1.167
       lactose_g: 0
       sorbitol_g: 0.017
-      mannitol_g: 0.088
-      total_g: 2.913
+      mannitol_g: 0.069
+      total_g: 2.892
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

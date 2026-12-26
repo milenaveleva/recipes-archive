@@ -113,19 +113,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 805
-    energyKj: 3368
+    energyKcal: 778
+    energyKj: 3255
     protein_g: 41.9
     fat_g: 35.4
     satFat_g: 14.7
-    carbs_g: 79.3
-    fiber_g: 11.1
-    sugar_g: 8.6
+    carbs_g: 78.5
+    fiber_g: 11
+    sugar_g: 8.3
     sodium_mg: 2071
-    availableCarb_g: 68.3
+    availableCarb_g: 67.4
   glycemic:
     gi: 72
-    gl: 48
+    gl: 47
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -144,19 +144,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.7
-    nr: 41.2
-    lim: 21.5
+    nrf: 20.1
+    nr: 42.3
+    lim: 22.2
     penalties:
-      satFat: 9.1
+      satFat: 9.5
       freeSugar: 1.2
-      sodium: 11.2
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
         pct: 39
       - name: "sheep curd cheese"
-        pct: 25
+        pct: 26
       - name: "whole-wheat flour"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,7 +174,7 @@ nutrition:
     vitB12: 45
     calcium: 43
     vitB6: 42
-    vitE: 41
+    vitE: 39
     magnesium: 38
     iron: 35
     folate: 31
@@ -184,8 +184,8 @@ nutrition:
     potassium: 15
     vitC: 14
   processing:
-    minimallyProcessedPct: 28.7
-    ultraProcessedPct: 43.3
+    minimallyProcessedPct: 28.4
+    ultraProcessedPct: 42.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

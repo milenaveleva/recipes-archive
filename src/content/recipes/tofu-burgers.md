@@ -104,8 +104,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1126
+    energyKcal: 276
+    energyKj: 1154
     protein_g: 18.9
     fat_g: 17.5
     satFat_g: 2.4
@@ -135,17 +135,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.1
-    nr: 62.9
-    lim: 6.8
+    nrf: 54.6
+    nr: 61.5
+    lim: 6.9
     penalties:
-      satFat: 4.4
-      freeSugar: 0.4
+      satFat: 4.3
+      freeSugar: 0.6
       sodium: 2
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 45
+        pct: 47
       - name: "tahini"
         pct: 16
       - name: "ground flaxseed"
@@ -155,8 +155,8 @@ nutrition:
   micronutrients:
     manganese: 70
     copper: 65
+    selenium: 52
     calcium: 50
-    selenium: 50
     niacin: 30
     thiamin: 25
     magnesium: 23
@@ -166,8 +166,8 @@ nutrition:
     riboflavin: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 41.9
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 41.1
+    ultraProcessedPct: 10
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -177,21 +177,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.592
-    estimatedShare: 0.651
+    load: 1.601
+    estimatedShare: 0.653
     ratios:
-      oligos: 1.592
+      oligos: 1.601
       fructose: 0.075
       polyols: 0.006
       lactose: 0
     perServing:
-      fructan_g: 0.189
+      fructan_g: 0.19
       gos_g: 0.28
       excessFructose_g: 0.011
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.481
+      total_g: 0.483
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -199,9 +199,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

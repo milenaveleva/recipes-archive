@@ -138,9 +138,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 557
-    energyKj: 2330
-    protein_g: 21.6
+    energyKcal: 548
+    energyKj: 2293
+    protein_g: 21.3
     fat_g: 38.3
     satFat_g: 10.4
     carbs_g: 32.9
@@ -169,19 +169,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.4
-    nr: 44.1
-    lim: 11.6
+    nrf: 32.9
+    nr: 44.7
+    lim: 11.8
     penalties:
-      satFat: 9.4
+      satFat: 9.5
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 30
       - name: "whole-wheat flour"
-        pct: 23
+        pct: 22
       - name: "gouda cheese"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -209,8 +209,8 @@ nutrition:
     vitC: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 72.1
-    ultraProcessedPct: 27.9
+    minimallyProcessedPct: 71.8
+    ultraProcessedPct: 28.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,21 +221,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.66
-    estimatedShare: 0.498
+    load: 17.596
+    estimatedShare: 0.496
     ratios:
-      oligos: 17.66
+      oligos: 17.596
       fructose: 2.407
-      polyols: 0.45
+      polyols: 0.464
       lactose: 0
     perServing:
-      fructan_g: 3.404
+      fructan_g: 3.391
       gos_g: 0.365
       excessFructose_g: 0.361
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.09
-      total_g: 4.219
+      mannitol_g: 0.093
+      total_g: 4.21
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -248,6 +248,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

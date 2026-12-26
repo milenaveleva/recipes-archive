@@ -89,7 +89,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice
@@ -114,14 +114,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 557
-    energyKj: 2330
-    protein_g: 35.1
-    fat_g: 32.9
-    satFat_g: 6.4
-    carbs_g: 30.5
+    energyKcal: 506
+    energyKj: 2118
+    protein_g: 33.6
+    fat_g: 28.9
+    satFat_g: 5.5
+    carbs_g: 30.6
     fiber_g: 5.1
-    sugar_g: 4.1
+    sugar_g: 3.8
     sodium_mg: 106
     availableCarb_g: 25.4
   glycemic:
@@ -133,43 +133,43 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 49.8
-    lim: 6.7
+    nrf: 47.9
+    nr: 54.4
+    lim: 6.5
     penalties:
-      satFat: 5.7
-      freeSugar: 0.1
-      sodium: 0.8
-    coverage: 1
+      satFat: 5.4
+      freeSugar: 0.2
+      sodium: 0.9
+    coverage: 0.99
     energySources:
       - name: "salmon fillets"
-        pct: 56
+        pct: 52
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 22
       - name: "floury potatoes"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 172
-    niacin: 130
+    niacin: 128
     vitK: 101
     vitB6: 82
     selenium: 68
     vitD: 66
-    vitC: 51
+    vitC: 52
     vitE: 50
     pantothenicAcid: 48
     thiamin: 38
@@ -180,7 +180,7 @@ nutrition:
     choline: 27
     magnesium: 23
     folate: 20
-    manganese: 20
+    manganese: 19
     iron: 17
     vitA: 13
     zinc: 11
@@ -194,26 +194,25 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.895
+    load: 1.896
     estimatedShare: 0.001
     ratios:
-      oligos: 1.895
-      fructose: 0.14
+      oligos: 1.896
+      fructose: 0.145
       polyols: 0.51
       lactose: 0
     perServing:
-      fructan_g: 0.369
+      fructan_g: 0.37
       gos_g: 0.01
-      excessFructose_g: 0.021
+      excessFructose_g: 0.022
       lactose_g: 0
       sorbitol_g: 0.102
       mannitol_g: 0.068
-      total_g: 0.57
+      total_g: 0.571
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

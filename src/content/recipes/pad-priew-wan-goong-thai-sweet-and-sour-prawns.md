@@ -149,16 +149,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 735
-    energyKj: 3075
-    protein_g: 38.9
+    energyKcal: 734
+    energyKj: 3072
+    protein_g: 37.4
     fat_g: 18
     satFat_g: 2.6
     carbs_g: 110.1
     fiber_g: 8.1
     sugar_g: 35.5
     sodium_mg: 1507
-    availableCarb_g: 101.2
+    availableCarb_g: 101.3
   glycemic:
     gi: 68
     gl: 67
@@ -173,15 +173,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 7
     band: moderate
-    nrf: 54
-    nr: 68.8
+    nrf: 53.4
+    nr: 68.2
     lim: 14.8
     penalties:
       satFat: 1.8
@@ -190,26 +190,26 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 40
+        pct: 39
       - name: "peeled raw prawns"
         pct: 19
       - name: "sunflower oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 165
     vitC: 156
-    niacin: 87
-    vitE: 74
+    niacin: 86
+    vitE: 72
     magnesium: 60
     copper: 59
     vitB6: 54
     vitK: 53
     thiamin: 45
     iron: 37
+    pantothenicAcid: 35
     potassium: 34
-    pantothenicAcid: 32
     selenium: 31
     phosphorus: 29
     riboflavin: 26
@@ -232,7 +232,7 @@ nutrition:
     ratios:
       oligos: 14.709
       fructose: 8.689
-      polyols: 0.75
+      polyols: 0.133
       lactose: 0
     perServing:
       fructan_g: 2.776
@@ -240,8 +240,8 @@ nutrition:
       excessFructose_g: 1.303
       lactose_g: 0
       sorbitol_g: 0.027
-      mannitol_g: 0.15
-      total_g: 4.452
+      mannitol_g: 0.011
+      total_g: 4.312
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -249,11 +249,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

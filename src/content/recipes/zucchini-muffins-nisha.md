@@ -74,8 +74,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 136
-    energyKj: 571
+    energyKcal: 137
+    energyKj: 575
     protein_g: 8.7
     fat_g: 1.5
     satFat_g: 0.1
@@ -92,8 +92,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -104,19 +104,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 53.7
-    lim: 10.9
+    nrf: 42.4
+    nr: 53.3
+    lim: 10.8
     penalties:
       satFat: 0.4
-      freeSugar: 4.6
+      freeSugar: 4.5
       sodium: 5.9
     coverage: 1
     energySources:
-      - name: "chickpea flour"
-        pct: 43
       - name: "Medjool dates"
-        pct: 38
+        pct: 40
+      - name: "chickpea flour"
+        pct: 39
       - name: "pea protein powder"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -131,37 +131,36 @@ nutrition:
     calcium: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 83
-    ultraProcessedPct: 17
+    minimallyProcessedPct: 82.5
+    ultraProcessedPct: 17.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.835
-    estimatedShare: 0.018
+    load: 1.049
+    estimatedShare: 0.033
     ratios:
-      oligos: 1.835
+      oligos: 1.049
       fructose: 0.31
       polyols: 0.352
       lactose: 0
     perServing:
-      fructan_g: 0.298
+      fructan_g: 0.063
       gos_g: 0.226
       excessFructose_g: 0.046
       lactose_g: 0
       sorbitol_g: 0.07
       mannitol_g: 0
-      total_g: 0.641
+      total_g: 0.405
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

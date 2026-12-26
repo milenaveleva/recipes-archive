@@ -68,23 +68,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 922
-    protein_g: 9.4
-    fat_g: 7.5
+    energyKcal: 214
+    energyKj: 895
+    protein_g: 9
+    fat_g: 7.3
     satFat_g: 3.2
-    carbs_g: 32
-    fiber_g: 4.5
+    carbs_g: 30.8
+    fiber_g: 4.4
     sugar_g: 8.9
     sodium_mg: 350
-    availableCarb_g: 25.9
+    availableCarb_g: 24.8
   glycemic:
-    gi: 45
+    gi: 44
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 63
   nutriScore:
     grade: A
     points: -1
@@ -99,17 +99,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 150.4
-    nr: 164.7
-    lim: 14.3
+    nrf: 151.3
+    nr: 166
+    lim: 14.6
     penalties:
-      satFat: 7.4
+      satFat: 7.5
       freeSugar: 0
-      sodium: 6.9
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 49
+        pct: 47
       - name: "feta"
         pct: 23
       - name: "red bell peppers"
@@ -124,8 +124,8 @@ nutrition:
     vitA: 30
     copper: 30
     folate: 29
-    niacin: 25
     vitE: 24
+    niacin: 24
     phosphorus: 21
     magnesium: 20
     thiamin: 18
@@ -135,7 +135,7 @@ nutrition:
     iron: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 77
+    minimallyProcessedPct: 76.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -147,12 +147,12 @@ nutrition:
     load: 3.698
     estimatedShare: 0.118
     ratios:
-      oligos: 0.756
+      oligos: 0.754
       fructose: 3.36
       polyols: 0.338
       lactose: 0.006
     perServing:
-      fructan_g: 0.109
+      fructan_g: 0.108
       gos_g: 0.085
       excessFructose_g: 0.504
       lactose_g: 0.006

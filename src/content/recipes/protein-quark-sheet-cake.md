@@ -86,7 +86,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 216
-    energyKj: 905
+    energyKj: 902
     protein_g: 9.5
     fat_g: 8.2
     satFat_g: 0.9
@@ -116,7 +116,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 27.4
-    nr: 32.3
+    nr: 32.4
     lim: 4.9
     penalties:
       satFat: 2.1
@@ -137,8 +137,8 @@ nutrition:
     niacin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 95.7
-    ultraProcessedPct: 4.3
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 4.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -170,7 +170,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

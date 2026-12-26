@@ -66,7 +66,7 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
+    grams: 33.8
     fdcId: 92008112
     matchConfidence: high
     cooking: grilled
@@ -110,19 +110,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 593
-    energyKj: 2482
-    protein_g: 18.6
-    fat_g: 28.9
-    satFat_g: 7.4
-    carbs_g: 69
-    fiber_g: 8.1
-    sugar_g: 6.2
+    energyKcal: 574
+    energyKj: 2403
+    protein_g: 18.2
+    fat_g: 28.1
+    satFat_g: 7.3
+    carbs_g: 66.1
+    fiber_g: 7.8
+    sugar_g: 6.1
     sodium_mg: 237
-    availableCarb_g: 60.9
+    availableCarb_g: 58.3
   glycemic:
     gi: 47
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -141,32 +141,32 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
-    nr: 29.6
-    lim: 9
+    nrf: 20.8
+    nr: 30
+    lim: 9.2
     penalties:
-      satFat: 6.2
-      freeSugar: 1
-      sodium: 1.7
+      satFat: 6.3
+      freeSugar: 1.1
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 46
+        pct: 45
       - name: "walnuts"
         pct: 18
       - name: "gorgonzola cheese"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 125
+    vitK: 124
     manganese: 84
     copper: 78
     niacin: 54
     zinc: 35
     phosphorus: 30
     magnesium: 26
-    vitE: 23
+    vitE: 22
     folate: 19
     vitB6: 18
     thiamin: 17
@@ -177,7 +177,7 @@ nutrition:
     vitA: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 83.9
+    minimallyProcessedPct: 83.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

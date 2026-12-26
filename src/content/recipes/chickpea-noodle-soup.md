@@ -137,19 +137,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 686
-    energyKj: 2872
-    protein_g: 20.9
+    energyKcal: 673
+    energyKj: 2818
+    protein_g: 20.7
     fat_g: 7.4
     satFat_g: 0.4
-    carbs_g: 139
+    carbs_g: 137.7
     fiber_g: 13.2
-    sugar_g: 12.8
-    sodium_mg: 106
-    availableCarb_g: 125.3
+    sugar_g: 12.5
+    sodium_mg: 116
+    availableCarb_g: 124
   glycemic:
     gi: 47
-    gl: 56
+    gl: 55
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -161,16 +161,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 6
     band: moderate
-    nrf: 39.1
-    nr: 40.1
-    lim: 1
+    nrf: 41.6
+    nr: 42.7
+    lim: 1.1
     penalties:
       satFat: 0.3
       freeSugar: 0
@@ -178,30 +178,30 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice fusilli"
-        pct: 60
+        pct: 62
       - name: "chickpeas"
-        pct: 28
+        pct: 26
       - name: "onion"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 128
-    manganese: 110
+    manganese: 111
     vitA: 59
-    folate: 43
-    magnesium: 41
+    magnesium: 46
+    folate: 44
     copper: 38
     niacin: 31
+    iron: 28
     vitB6: 26
-    iron: 26
-    vitC: 22
+    vitC: 23
     thiamin: 21
-    potassium: 17
+    potassium: 21
+    pantothenicAcid: 17
     zinc: 16
-    pantothenicAcid: 15
+    phosphorus: 15
     riboflavin: 14
-    phosphorus: 14
     vitE: 12
     choline: 12
     calcium: 10
@@ -215,30 +215,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.936
+    load: 24.943
     estimatedShare: 0
     ratios:
-      oligos: 24.936
+      oligos: 24.943
       fructose: 0.139
-      polyols: 3.15
+      polyols: 5.87
       lactose: 0
     perServing:
-      fructan_g: 4.572
+      fructan_g: 4.574
       gos_g: 0.836
       excessFructose_g: 0.021
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.63
-      total_g: 6.06
+      sorbitol_g: 0.07
+      mannitol_g: 1.174
+      total_g: 6.675
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -111,19 +111,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 826
+    energyKcal: 194
+    energyKj: 810
     protein_g: 4.7
     fat_g: 9.1
-    satFat_g: 1
-    carbs_g: 27.5
-    fiber_g: 7
+    satFat_g: 0.9
+    carbs_g: 27.1
+    fiber_g: 6.9
     sugar_g: 12
     sodium_mg: 2
-    availableCarb_g: 19.2
+    availableCarb_g: 18.8
   glycemic:
     gi: 45
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -141,19 +141,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 47.1
-    lim: 3.9
+    nrf: 43.8
+    nr: 47.8
+    lim: 4
     penalties:
       satFat: 2.4
       freeSugar: 1.5
       sodium: 0
     coverage: 1
     energySources:
-      - name: "rolled oats"
-        pct: 24
       - name: "plums"
-        pct: 23
+        pct: 24
+      - name: "rolled oats"
+        pct: 22
       - name: "walnuts"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)

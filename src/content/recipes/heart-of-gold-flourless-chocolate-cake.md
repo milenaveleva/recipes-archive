@@ -67,8 +67,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 818
+    energyKcal: 208
+    energyKj: 869
     protein_g: 2.8
     fat_g: 15.5
     satFat_g: 4.5
@@ -97,19 +97,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -1.5
-    nr: 21.8
-    lim: 23.3
+    nrf: -1.4
+    nr: 20.5
+    lim: 22
     penalties:
-      satFat: 11.4
-      freeSugar: 11.5
-      sodium: 0.5
+      satFat: 10.7
+      freeSugar: 10.8
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "semisweet chocolate (50 to 60 %)"
-        pct: 44
+        pct: 46
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 29
       - name: "semisweet chocolate (50 to 65 %)"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -117,8 +117,8 @@ nutrition:
   micronutrients:
     vitE: 13
   processing:
-    minimallyProcessedPct: 39.5
-    ultraProcessedPct: 60.5
+    minimallyProcessedPct: 36.9
+    ultraProcessedPct: 63.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

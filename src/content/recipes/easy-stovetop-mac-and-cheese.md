@@ -81,19 +81,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 667
-    energyKj: 2793
+    energyKcal: 653
+    energyKj: 2730
     protein_g: 21.4
     fat_g: 30.8
     satFat_g: 9.6
-    carbs_g: 78.2
+    carbs_g: 75.1
     fiber_g: 5.3
     sugar_g: 5.1
     sodium_mg: 289
-    availableCarb_g: 72.9
+    availableCarb_g: 69.8
   glycemic:
     gi: 56
-    gl: 41
+    gl: 39
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -109,23 +109,23 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 16.7
-    nr: 25.8
-    lim: 9.1
+    score: 5
+    band: moderate
+    nrf: 17.1
+    nr: 26.4
+    lim: 9.3
     penalties:
-      satFat: 7.2
+      satFat: 7.4
       freeSugar: 0
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat elbow macaroni"
-        pct: 43
+        pct: 41
       - name: "sharp cheddar cheese"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -141,8 +141,8 @@ nutrition:
     vitA: 14
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 69.2
-    ultraProcessedPct: 22.6
+    minimallyProcessedPct: 68.4
+    ultraProcessedPct: 23.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -95,9 +95,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 290
-    energyKj: 1215
-    protein_g: 20.3
+    energyKcal: 284
+    energyKj: 1187
+    protein_g: 20
     fat_g: 21
     satFat_g: 9
     carbs_g: 4.2
@@ -125,13 +125,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.8
-    nr: 58.5
-    lim: 20.8
+    nrf: 38.5
+    nr: 59.8
+    lim: 21.3
     penalties:
-      satFat: 15.5
+      satFat: 15.9
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "eggs"
@@ -152,7 +152,7 @@ nutrition:
     phosphorus: 29
     vitA: 27
     pantothenicAcid: 27
-    niacin: 23
+    niacin: 22
     zinc: 22
     calcium: 20
     iron: 15
@@ -162,8 +162,8 @@ nutrition:
     vitB6: 12
     vitD: 11
   processing:
-    minimallyProcessedPct: 60.4
-    ultraProcessedPct: 39.6
+    minimallyProcessedPct: 60.2
+    ultraProcessedPct: 39.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -193,11 +193,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

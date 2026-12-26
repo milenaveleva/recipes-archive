@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 200 g plain yogurt
@@ -107,19 +107,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1669
+    energyKcal: 397
+    energyKj: 1661
     protein_g: 23.5
     fat_g: 5.5
     satFat_g: 1.9
-    carbs_g: 70.5
-    fiber_g: 9.9
-    sugar_g: 9.3
-    sodium_mg: 134
-    availableCarb_g: 60.1
+    carbs_g: 68.5
+    fiber_g: 9.8
+    sugar_g: 9.4
+    sodium_mg: 133
+    availableCarb_g: 58.2
   glycemic:
-    gi: 47
-    gl: 28
+    gi: 46
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -138,17 +138,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70.3
-    nr: 74.1
-    lim: 3.8
+    nrf: 71.5
+    nr: 75.4
+    lim: 3.9
     penalties:
       satFat: 2.4
       freeSugar: 0
       sodium: 1.5
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "whole-wheat penne"
-        pct: 71
+        pct: 69
       - name: "plain yogurt"
         pct: 9
       - name: "canned tuna in water"
@@ -158,7 +158,7 @@ nutrition:
   micronutrients:
     selenium: 165
     manganese: 120
-    vitC: 99
+    vitC: 101
     niacin: 81
     copper: 53
     vitB12: 51
@@ -171,13 +171,13 @@ nutrition:
     pantothenicAcid: 27
     thiamin: 26
     folate: 25
-    vitA: 22
+    vitA: 24
     iron: 21
     potassium: 15
     calcium: 13
-    vitE: 10
+    vitE: 11
   processing:
-    minimallyProcessedPct: 91.9
+    minimallyProcessedPct: 91.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -189,31 +189,29 @@ nutrition:
     load: 2.201
     estimatedShare: 0.053
     ratios:
-      oligos: 0.772
+      oligos: 0.773
       fructose: 2.112
-      polyols: 0.25
-      lactose: 1.738
+      polyols: 0.089
+      lactose: 1.878
     perServing:
       fructan_g: 0.142
       gos_g: 0.068
       excessFructose_g: 0.317
-      lactose_g: 1.738
+      lactose_g: 1.878
       sorbitol_g: 0.018
-      mannitol_g: 0.05
-      total_g: 2.333
+      mannitol_g: 0.004
+      total_g: 2.426
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

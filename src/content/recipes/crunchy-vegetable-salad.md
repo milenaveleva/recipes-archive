@@ -62,7 +62,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 33
-    energyKj: 138
+    energyKj: 140
     protein_g: 1.1
     fat_g: 0.2
     satFat_g: 0.1
@@ -92,8 +92,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 283.1
-    nr: 287.3
+    nrf: 282.1
+    nr: 286.2
     lim: 4.1
     penalties:
       satFat: 0.8
@@ -102,11 +102,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "carrots"
-        pct: 37
+        pct: 35
       - name: "red bell pepper"
         pct: 31
       - name: "Persian cucumbers"
-        pct: 23
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -121,31 +121,29 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.041
-    estimatedShare: 0.082
+    load: 1.573
+    estimatedShare: 0.967
     ratios:
-      oligos: 0.367
+      oligos: 0.37
       fructose: 0.912
-      polyols: 0.55
+      polyols: 1.573
       lactose: 0
     perServing:
-      fructan_g: 0.07
+      fructan_g: 0.071
       gos_g: 0.003
       excessFructose_g: 0.137
       lactose_g: 0
-      sorbitol_g: 0.026
-      mannitol_g: 0.11
-      total_g: 0.346
+      sorbitol_g: 0.058
+      mannitol_g: 0.315
+      total_g: 0.583
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

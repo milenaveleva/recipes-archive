@@ -130,9 +130,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 633
-    energyKj: 2648
-    protein_g: 21.8
+    energyKcal: 615
+    energyKj: 2575
+    protein_g: 21.5
     fat_g: 23.9
     satFat_g: 6.4
     carbs_g: 84.6
@@ -161,17 +161,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.9
-    nr: 33.2
-    lim: 9.3
+    nrf: 24.5
+    nr: 34.1
+    lim: 9.6
     penalties:
-      satFat: 5
-      freeSugar: 3
+      satFat: 5.2
+      freeSugar: 3.1
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 51
+        pct: 50
       - name: "walnuts"
         pct: 14
       - name: "fresh goat cheese"
@@ -196,7 +196,7 @@ nutrition:
     pantothenicAcid: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 87.1
+    minimallyProcessedPct: 87
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -210,16 +210,16 @@ nutrition:
     ratios:
       oligos: 9.526
       fructose: 4.048
-      polyols: 0.005
+      polyols: 0
       lactose: 0.945
     perServing:
       fructan_g: 1.952
       gos_g: 0.388
       excessFructose_g: 0.607
       lactose_g: 0.945
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.894
+      total_g: 3.893
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

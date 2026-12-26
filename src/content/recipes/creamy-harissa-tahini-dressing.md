@@ -98,8 +98,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 99
-    energyKj: 413
+    energyKcal: 104
+    energyKj: 433
     protein_g: 3.8
     fat_g: 5.3
     satFat_g: 0.8
@@ -129,19 +129,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.2
-    nr: 56.1
-    lim: 16.9
+    nrf: 37.3
+    nr: 53.4
+    lim: 16.1
     penalties:
-      satFat: 3.8
-      freeSugar: 8.9
-      sodium: 4.2
+      satFat: 3.6
+      freeSugar: 8.5
+      sodium: 4
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 58
+        pct: 57
       - name: "honey"
-        pct: 14
+        pct: 15
       - name: "nutritional yeast"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,7 +155,7 @@ nutrition:
     folate: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 96.7
+    minimallyProcessedPct: 96.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -164,21 +164,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.604
-    estimatedShare: 0.569
+    load: 7.583
+    estimatedShare: 0.567
     ratios:
-      oligos: 7.604
+      oligos: 7.583
       fructose: 2.043
-      polyols: 0.042
+      polyols: 0.033
       lactose: 0
     perServing:
-      fructan_g: 1.256
+      fructan_g: 1.252
       gos_g: 0.324
       excessFructose_g: 0.306
       lactose_g: 0
-      sorbitol_g: 0.008
+      sorbitol_g: 0.007
       mannitol_g: 0
-      total_g: 1.894
+      total_g: 1.889
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

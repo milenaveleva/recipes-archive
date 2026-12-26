@@ -72,26 +72,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 169
-    energyKj: 707
+    energyKcal: 186
+    energyKj: 778
     protein_g: 14.8
     fat_g: 8.1
     satFat_g: 1.1
-    carbs_g: 11.9
+    carbs_g: 16.3
     fiber_g: 5.7
-    sugar_g: 3.1
+    sugar_g: 2.6
     sodium_mg: 241
-    availableCarb_g: 6.2
+    availableCarb_g: 10.6
   glycemic:
-    gi: 38
-    gl: 2
+    gi: 29
+    gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 69
   nutriScore:
     grade: A
-    points: -8
+    points: -9
     category: general
     version: "2023"
     coverage: 1
@@ -103,21 +103,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.5
-    nr: 60.5
-    lim: 12
+    nrf: 44.1
+    nr: 55
+    lim: 10.9
     penalties:
-      satFat: 3.1
-      freeSugar: 2.7
-      sodium: 6.2
+      satFat: 2.8
+      freeSugar: 2.4
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 79
+        pct: 82
       - name: "avocado oil"
-        pct: 8
-      - name: "coconut aminos"
         pct: 7
+      - name: "coconut aminos"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -133,8 +133,8 @@ nutrition:
     vitB6: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 91.9
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 93.2
+    ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -149,14 +149,14 @@ nutrition:
     ratios:
       oligos: 2.885
       fructose: 0.232
-      polyols: 0.004
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.566
       gos_g: 0.039
       excessFructose_g: 0.035
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
       total_g: 0.64
     method: FODMAP v2 (Varney 2017 cut-offs)
@@ -165,8 +165,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

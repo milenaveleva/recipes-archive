@@ -147,15 +147,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 761
+    energyKcal: 187
+    energyKj: 781
     protein_g: 6.4
     fat_g: 1.5
     satFat_g: 0.2
     carbs_g: 40.8
     fiber_g: 7.6
     sugar_g: 18.5
-    sodium_mg: 760
+    sodium_mg: 761
     availableCarb_g: 33.2
   glycemic:
     gi: 39
@@ -178,44 +178,44 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 97.9
-    nr: 121.2
-    lim: 23.3
+    nrf: 98.2
+    nr: 120.9
+    lim: 22.7
     penalties:
       satFat: 0.6
-      freeSugar: 4.5
-      sodium: 18.2
+      freeSugar: 4.4
+      sodium: 17.7
     coverage: 1
     energySources:
       - name: "sweet potato"
-        pct: 31
+        pct: 30
       - name: "fresh tomatoes"
         pct: 22
       - name: "red onion"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 56
+    vitC: 57
     copper: 46
-    vitA: 42
-    manganese: 31
+    vitA: 45
+    manganese: 34
     vitB6: 30
-    potassium: 25
-    vitK: 24
+    potassium: 26
+    vitK: 25
     niacin: 24
-    thiamin: 19
+    thiamin: 20
+    pantothenicAcid: 20
     vitE: 17
     iron: 17
-    pantothenicAcid: 16
     riboflavin: 15
     magnesium: 15
     phosphorus: 13
-    folate: 10
+    folate: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 93.4
-    ultraProcessedPct: 6.6
+    minimallyProcessedPct: 93.2
+    ultraProcessedPct: 6.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -89,19 +89,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1796
+    energyKcal: 424
+    energyKj: 1774
     protein_g: 18
     fat_g: 20.2
     satFat_g: 8.1
-    carbs_g: 45.8
+    carbs_g: 44.5
     fiber_g: 4
-    sugar_g: 8
+    sugar_g: 7.9
     sodium_mg: 115
-    availableCarb_g: 41.8
+    availableCarb_g: 40.5
   glycemic:
     gi: 62
-    gl: 26
+    gl: 25
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -119,34 +119,34 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13
-    nr: 25.2
-    lim: 12.3
+    nrf: 12.5
+    nr: 24.9
+    lim: 12.4
     penalties:
-      satFat: 9.5
+      satFat: 9.6
       freeSugar: 1.6
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 35
+        pct: 36
       - name: "whole-grain cornmeal"
-        pct: 32
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     niacin: 27
     magnesium: 15
-    vitE: 13
     copper: 13
     manganese: 13
     selenium: 12
+    vitE: 10
     thiamin: 10
   processing:
-    minimallyProcessedPct: 85.8
-    ultraProcessedPct: 14.2
+    minimallyProcessedPct: 86
+    ultraProcessedPct: 14
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

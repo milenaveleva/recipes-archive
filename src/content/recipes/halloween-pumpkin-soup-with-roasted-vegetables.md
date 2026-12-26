@@ -155,8 +155,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1208
+    energyKcal: 281
+    energyKj: 1178
     protein_g: 9.9
     fat_g: 6.5
     satFat_g: 1
@@ -186,17 +186,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.2
-    nr: 96
-    lim: 17.8
+    nrf: 79.9
+    nr: 98.2
+    lim: 18.3
     penalties:
       satFat: 1.8
       freeSugar: 0.5
-      sodium: 15.6
+      sodium: 16
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 43
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 14
       - name: "carrots"
@@ -215,16 +215,16 @@ nutrition:
     phosphorus: 22
     pantothenicAcid: 21
     potassium: 21
-    vitE: 20
     magnesium: 20
     zinc: 20
     selenium: 20
+    vitE: 19
     vitC: 18
     iron: 16
     folate: 14
   processing:
-    minimallyProcessedPct: 92
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 91.7
+    ultraProcessedPct: 8.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -235,26 +235,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.112
+    load: 22.123
     estimatedShare: 0.124
     ratios:
-      oligos: 22.112
-      fructose: 0.52
-      polyols: 7.319
+      oligos: 22.123
+      fructose: 1.631
+      polyols: 11.504
       lactose: 0.03
     perServing:
-      fructan_g: 4.306
+      fructan_g: 4.309
       gos_g: 0.288
-      excessFructose_g: 0.078
+      excessFructose_g: 0.245
       lactose_g: 0.03
-      sorbitol_g: 0.076
-      mannitol_g: 1.464
-      total_g: 6.242
+      sorbitol_g: 0.15
+      mannitol_g: 2.301
+      total_g: 7.322
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

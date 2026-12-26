@@ -43,23 +43,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 419
-    energyKj: 1753
-    protein_g: 2.2
+    energyKcal: 408
+    energyKj: 1708
+    protein_g: 2
     fat_g: 37.6
     satFat_g: 5.3
-    carbs_g: 19.6
-    fiber_g: 5.3
-    sugar_g: 9.9
+    carbs_g: 18
+    fiber_g: 4.9
+    sugar_g: 9
     sodium_mg: 641
-    availableCarb_g: 14.3
+    availableCarb_g: 13.1
   glycemic:
     gi: 29
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 3
@@ -73,19 +73,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54
-    nr: 67.2
-    lim: 13.2
+    nrf: 55
+    nr: 68.6
+    lim: 13.5
     penalties:
-      satFat: 6.4
+      satFat: 6.5
       freeSugar: 0.2
-      sodium: 6.7
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 80
+        pct: 82
       - name: "carrots"
-        pct: 18
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -100,38 +100,37 @@ nutrition:
     riboflavin: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 97.9
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 10
     band: high
     lowFodmap: false
-    load: 3.65
-    estimatedShare: 0.379
+    load: 9.722
+    estimatedShare: 1
     ratios:
-      oligos: 3.65
+      oligos: 3.671
       fructose: 0
-      polyols: 1.875
+      polyols: 9.722
       lactose: 0
     perServing:
-      fructan_g: 0.701
+      fructan_g: 0.705
       gos_g: 0.029
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.375
-      total_g: 1.105
+      sorbitol_g: 0.201
+      mannitol_g: 1.944
+      total_g: 2.88
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

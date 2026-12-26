@@ -57,7 +57,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -88,7 +88,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, chopped
@@ -173,10 +173,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 329
-    energyKj: 1376
-    protein_g: 22
+    energyKj: 1378
+    protein_g: 21.2
     fat_g: 15.5
-    satFat_g: 4.5
+    satFat_g: 4.7
     carbs_g: 27.8
     fiber_g: 3
     sugar_g: 9.9
@@ -196,24 +196,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 7
     band: moderate
-    nrf: 55.7
-    nr: 69.7
-    lim: 14
+    nrf: 56.2
+    nr: 70.3
+    lim: 14.2
     penalties:
-      satFat: 6.9
+      satFat: 7.1
       freeSugar: 2
       sodium: 5.1
     coverage: 1
     energySources:
       - name: "large shrimp"
-        pct: 25
+        pct: 24
       - name: "coarse yellow cornmeal"
         pct: 18
       - name: "sharp cheddar cheese"
@@ -222,8 +222,8 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 59
-    niacin: 33
-    vitE: 31
+    vitE: 35
+    niacin: 32
     vitK: 26
     magnesium: 21
     calcium: 20
@@ -239,8 +239,8 @@ nutrition:
     vitA: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 69
-    ultraProcessedPct: 17.6
+    minimallyProcessedPct: 68.6
+    ultraProcessedPct: 17.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -271,10 +271,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

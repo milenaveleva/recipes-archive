@@ -98,11 +98,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 568
-    energyKj: 2375
-    protein_g: 46.6
-    fat_g: 27
-    satFat_g: 4.4
+    energyKcal: 535
+    energyKj: 2237
+    protein_g: 44.6
+    fat_g: 24.3
+    satFat_g: 3.9
     carbs_g: 35.8
     fiber_g: 2.8
     sugar_g: 1.9
@@ -117,7 +117,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -128,26 +128,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42
-    nr: 46.9
-    lim: 4.9
+    nrf: 44.3
+    nr: 49
+    lim: 4.7
     penalties:
-      satFat: 3.9
+      satFat: 3.7
       freeSugar: 0.1
-      sodium: 0.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
-        pct: 50
+        pct: 47
       - name: "new potatoes"
-        pct: 28
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 224
-    niacin: 160
+    niacin: 158
     vitB6: 107
     phosphorus: 51
     potassium: 48
@@ -193,7 +193,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

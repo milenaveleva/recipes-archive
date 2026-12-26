@@ -87,8 +87,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 700
+    energyKcal: 176
+    energyKj: 737
     protein_g: 5.9
     fat_g: 12.5
     satFat_g: 2.2
@@ -111,20 +111,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 6
     band: moderate
-    nrf: 37.6
-    nr: 46.9
-    lim: 9.2
+    nrf: 35.7
+    nr: 44.5
+    lim: 8.8
     penalties:
-      satFat: 6.6
+      satFat: 6.3
       freeSugar: 0.2
-      sodium: 2.5
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "cashews"
@@ -142,7 +142,7 @@ nutrition:
     thiamin: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 95.8
+    minimallyProcessedPct: 96
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -172,6 +172,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

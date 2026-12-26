@@ -43,18 +43,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 213
-    protein_g: 1
+    energyKcal: 50
+    energyKj: 209
+    protein_g: 0.9
     fat_g: 2.4
     satFat_g: 0.4
-    carbs_g: 6.8
+    carbs_g: 6.6
     fiber_g: 0.8
     sugar_g: 0.7
     sodium_mg: 5
-    availableCarb_g: 6
+    availableCarb_g: 5.9
   glycemic:
-    gi: 68
+    gi: 69
     gl: 4
     giBand: medium
     glBand: low
@@ -62,7 +62,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -73,19 +73,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
-    nr: 38
+    nrf: 34.2
+    nr: 38.5
     lim: 4.3
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "about 80-100 g ground rolled oats"
-        pct: 45
+        pct: 43
       - name: "baking oil"
-        pct: 31
+        pct: 33
       - name: "sweet potato"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -124,7 +124,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

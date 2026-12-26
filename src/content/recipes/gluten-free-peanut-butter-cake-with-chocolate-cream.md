@@ -112,8 +112,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 347
-    energyKj: 1451
+    energyKcal: 357
+    energyKj: 1492
     protein_g: 15
     fat_g: 19.3
     satFat_g: 5
@@ -142,12 +142,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.2
-    nr: 37.6
-    lim: 13.4
+    nrf: 23.5
+    nr: 36.6
+    lim: 13.1
     penalties:
-      satFat: 7.2
-      freeSugar: 4.4
+      satFat: 7
+      freeSugar: 4.3
       sodium: 1.8
     coverage: 1
     energySources:
@@ -156,7 +156,7 @@ nutrition:
       - name: "gluten-free oat flour"
         pct: 20
       - name: "peanut butter"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -177,7 +177,7 @@ nutrition:
     choline: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -207,7 +207,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

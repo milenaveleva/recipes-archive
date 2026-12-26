@@ -60,14 +60,14 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 628
-    energyKj: 2629
+    energyKcal: 661
+    energyKj: 2765
     protein_g: 37
     fat_g: 35.1
     satFat_g: 6.2
     carbs_g: 55.5
     fiber_g: 12.6
-    sugar_g: 37.6
+    sugar_g: 37.5
     sodium_mg: 363
     availableCarb_g: 43
   glycemic:
@@ -90,19 +90,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.8
-    nr: 53.7
-    lim: 9.9
+    nrf: 41.6
+    nr: 51.1
+    lim: 9.5
     penalties:
-      satFat: 4.9
-      freeSugar: 2.5
-      sodium: 2.5
+      satFat: 4.7
+      freeSugar: 2.4
+      sodium: 2.4
     coverage: 1
     energySources:
-      - name: "salted roasted peanuts"
-        pct: 34
       - name: "firm tofu"
-        pct: 32
+        pct: 33
+      - name: "salted roasted peanuts"
+        pct: 33
       - name: "Medjool dates"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)

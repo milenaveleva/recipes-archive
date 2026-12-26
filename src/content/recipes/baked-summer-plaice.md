@@ -54,11 +54,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 951
-    protein_g: 27.7
-    fat_g: 12.9
-    satFat_g: 2.1
+    energyKcal: 221
+    energyKj: 923
+    protein_g: 26.3
+    fat_g: 12.8
+    satFat_g: 2
     carbs_g: 0.1
     fiber_g: 0.1
     sugar_g: 0
@@ -66,21 +66,21 @@ nutrition:
     availableCarb_g: 0.1
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 40.8
-    nr: 47.9
-    lim: 7
+    nrf: 39.2
+    nr: 46.4
+    lim: 7.2
     penalties:
       satFat: 4.6
       freeSugar: 0
@@ -88,16 +88,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole plaice"
-        pct: 60
+        pct: 59
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 102
     selenium: 93
-    niacin: 57
-    vitE: 26
+    niacin: 55
+    vitE: 22
     pantothenicAcid: 22
     phosphorus: 22
     thiamin: 20
@@ -134,7 +134,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -22,7 +22,7 @@ ingredients:
     item: strawberries
     note: hulled and quartered
     grams: 380
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 45 ml lemon juice
@@ -42,7 +42,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: boiled
   - raw: ¼ cup raw honey
@@ -137,19 +137,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 364
-    energyKj: 1521
+    energyKcal: 367
+    energyKj: 1535
     protein_g: 8.5
-    fat_g: 28.3
+    fat_g: 28.2
     satFat_g: 4.9
-    carbs_g: 23.4
-    fiber_g: 6
-    sugar_g: 15.5
-    sodium_mg: 5
-    availableCarb_g: 17.3
+    carbs_g: 22.6
+    fiber_g: 5.9
+    sugar_g: 15.2
+    sodium_mg: 4
+    availableCarb_g: 16.7
   glycemic:
-    gi: 51
-    gl: 9
+    gi: 52
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -167,29 +167,29 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31
-    nr: 44.2
-    lim: 13.2
+    nrf: 32.2
+    nr: 45.2
+    lim: 13
     penalties:
-      satFat: 6.7
+      satFat: 6.6
       freeSugar: 6.4
-      sodium: 0.1
+      sodium: 0
     coverage: 1
     energySources:
       - name: "almond flour"
         pct: 42
       - name: "walnuts"
-        pct: 22
+        pct: 21
       - name: "raw honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 60
     manganese: 55
     vitE: 49
+    vitC: 28
     magnesium: 25
-    vitC: 22
     niacin: 18
     riboflavin: 16
     phosphorus: 14
@@ -205,21 +205,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.337
+    load: 5.35
     estimatedShare: 0
     ratios:
       oligos: 1.084
-      fructose: 6.337
+      fructose: 5.35
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.244
       gos_g: 0.08
-      excessFructose_g: 0.951
+      excessFructose_g: 0.803
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.275
+      total_g: 1.127
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

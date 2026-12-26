@@ -62,8 +62,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 249
-    energyKj: 1042
-    protein_g: 21.8
+    energyKj: 1043
+    protein_g: 20.8
     fat_g: 15.1
     satFat_g: 1.5
     carbs_g: 8.6
@@ -85,14 +85,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 59.4
-    nr: 69.3
+    nrf: 59.8
+    nr: 69.7
     lim: 9.9
     penalties:
       satFat: 3
@@ -101,16 +101,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra-large shrimp"
-        pct: 39
+        pct: 38
       - name: "slivered blanched almonds"
-        pct: 33
+        pct: 34
       - name: "canola oil"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 46
-    niacin: 26
+    vitE: 49
+    niacin: 25
     magnesium: 22
     iron: 18
     copper: 17
@@ -150,8 +150,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

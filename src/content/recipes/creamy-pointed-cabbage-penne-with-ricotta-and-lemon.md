@@ -104,23 +104,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 739
-    energyKj: 3090
+    energyKcal: 731
+    energyKj: 3060
     protein_g: 28.3
     fat_g: 36.1
     satFat_g: 11.5
-    carbs_g: 83.3
+    carbs_g: 80.7
     fiber_g: 14.5
-    sugar_g: 12.6
+    sugar_g: 12.5
     sodium_mg: 479
-    availableCarb_g: 68.7
+    availableCarb_g: 66.2
   glycemic:
     gi: 47
-    gl: 32
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: 0
@@ -135,11 +135,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.6
-    nr: 56.4
-    lim: 10.7
+    nrf: 45
+    nr: 55.9
+    lim: 10.8
     penalties:
-      satFat: 7.8
+      satFat: 7.9
       freeSugar: 0.1
       sodium: 2.8
     coverage: 1
@@ -147,7 +147,7 @@ nutrition:
       - name: "whole-wheat penne"
         pct: 38
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "ricotta"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -165,17 +165,17 @@ nutrition:
     riboflavin: 40
     vitB12: 38
     magnesium: 38
-    vitE: 37
     vitB6: 37
     zinc: 36
     thiamin: 31
     pantothenicAcid: 30
+    vitE: 29
     iron: 23
     potassium: 23
     vitA: 17
   processing:
-    minimallyProcessedPct: 73.5
-    ultraProcessedPct: 15.2
+    minimallyProcessedPct: 73.3
+    ultraProcessedPct: 15.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -191,15 +191,15 @@ nutrition:
       oligos: 4.759
       fructose: 0.506
       polyols: 0.786
-      lactose: 3.248
+      lactose: 3.398
     perServing:
       fructan_g: 0.936
       gos_g: 0.071
       excessFructose_g: 0.076
-      lactose_g: 3.248
+      lactose_g: 3.398
       sorbitol_g: 0.157
       mannitol_g: 0
-      total_g: 4.488
+      total_g: 4.638
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -211,6 +211,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

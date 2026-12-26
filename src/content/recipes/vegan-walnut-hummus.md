@@ -74,8 +74,8 @@ ingredients:
     quantity: 6.5
     unit: tbsp
     item: olive oil
-    grams: 91.3
-    fdcId: 171413
+    grams: 87.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 10 ml lime juice
@@ -107,15 +107,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 740
-    energyKj: 3095
+    energyKcal: 733
+    energyKj: 3065
     protein_g: 19.6
-    fat_g: 55.5
-    satFat_g: 6.8
+    fat_g: 54.6
+    satFat_g: 7
     carbs_g: 46.5
     fiber_g: 11.5
     sugar_g: 7.3
-    sodium_mg: 35
+    sodium_mg: 34
     availableCarb_g: 35
   glycemic:
     gi: 35
@@ -126,7 +126,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -138,17 +138,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.7
-    nr: 26.7
-    lim: 5
+    nrf: 22
+    nr: 27.2
+    lim: 5.2
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 28
+        pct: 27
       - name: "olive oil"
         pct: 27
       - name: "walnuts"
@@ -162,16 +162,17 @@ nutrition:
     thiamin: 57
     niacin: 38
     phosphorus: 34
+    vitE: 32
     zinc: 32
-    vitE: 29
     vitB6: 29
     magnesium: 26
-    iron: 25
     pantothenicAcid: 24
+    iron: 24
     riboflavin: 22
-    vitK: 18
+    vitK: 17
     calcium: 14
     potassium: 14
+    selenium: 13
     choline: 12
   processing:
     minimallyProcessedPct: 100

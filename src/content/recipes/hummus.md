@@ -43,7 +43,7 @@ ingredients:
     note: divided
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml lemon juice
@@ -112,26 +112,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 90
-    energyKj: 378
+    energyKcal: 89
+    energyKj: 371
     protein_g: 2.7
     fat_g: 5.6
-    satFat_g: 0.7
-    carbs_g: 8
+    satFat_g: 0.8
+    carbs_g: 7.7
     fiber_g: 1.6
-    sugar_g: 1.3
-    sodium_mg: 5
-    availableCarb_g: 6.3
+    sugar_g: 1.2
+    sodium_mg: 4
+    availableCarb_g: 6
   glycemic:
     gi: 36
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -142,19 +142,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.5
-    nr: 29
-    lim: 4.5
+    nrf: 25.1
+    nr: 30
+    lim: 4.9
     penalties:
-      satFat: 4.1
+      satFat: 4.6
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 47
+        pct: 45
       - name: "garlic-infused olive oil"
-        pct: 38
+        pct: 39
       - name: "tahini"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,12 +191,10 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

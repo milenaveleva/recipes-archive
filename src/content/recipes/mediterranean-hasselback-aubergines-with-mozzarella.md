@@ -110,9 +110,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 642
-    energyKj: 2688
-    protein_g: 29.5
+    energyKcal: 632
+    energyKj: 2646
+    protein_g: 28.6
     fat_g: 48.5
     satFat_g: 19.6
     carbs_g: 26.3
@@ -141,13 +141,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.5
-    nr: 53.6
-    lim: 29.1
+    nrf: 24.6
+    nr: 54.2
+    lim: 29.6
     penalties:
-      satFat: 15.2
+      satFat: 15.5
       freeSugar: 0
-      sodium: 13.9
+      sodium: 14.1
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -162,8 +162,8 @@ nutrition:
     vitE: 62
     vitK: 50
     riboflavin: 49
-    niacin: 49
     calcium: 49
+    niacin: 48
     vitB12: 48
     copper: 48
     manganese: 47
@@ -179,7 +179,7 @@ nutrition:
     selenium: 20
     thiamin: 17
   processing:
-    minimallyProcessedPct: 34.5
+    minimallyProcessedPct: 34.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -193,16 +193,16 @@ nutrition:
     ratios:
       oligos: 3.281
       fructose: 1.167
-      polyols: 1.65
-      lactose: 0.676
+      polyols: 0
+      lactose: 0.789
     perServing:
       fructan_g: 0.639
       gos_g: 0.017
       excessFructose_g: 0.175
-      lactose_g: 0.676
-      sorbitol_g: 0.33
+      lactose_g: 0.789
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.838
+      total_g: 1.62
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -210,7 +210,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

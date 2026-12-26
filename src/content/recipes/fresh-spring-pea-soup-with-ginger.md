@@ -88,16 +88,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1086
-    protein_g: 12
+    energyKcal: 246
+    energyKj: 1031
+    protein_g: 11.9
     fat_g: 8.9
     satFat_g: 1
     carbs_g: 35.4
-    fiber_g: 11.7
+    fiber_g: 11.6
     sugar_g: 13.5
     sodium_mg: 569
-    availableCarb_g: 23.7
+    availableCarb_g: 23.8
   glycemic:
     gi: 34
     gl: 6
@@ -119,44 +119,44 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.3
-    nr: 89
-    lim: 11.7
+    nrf: 82.6
+    nr: 94.9
+    lim: 12.3
     penalties:
-      satFat: 1.8
+      satFat: 1.9
       freeSugar: 0.3
-      sodium: 9.5
+      sodium: 10
     coverage: 0.99
     energySources:
       - name: "frozen green peas"
-        pct: 52
+        pct: 48
       - name: "sunflower oil"
-        pct: 15
+        pct: 17
       - name: "almonds"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 67
-    copper: 48
-    vitK: 44
-    manganese: 43
-    thiamin: 39
-    niacin: 37
-    vitE: 28
+    vitC: 71
+    copper: 50
+    vitK: 48
+    manganese: 46
+    thiamin: 41
+    niacin: 38
+    folate: 30
     riboflavin: 26
-    folate: 25
+    vitE: 25
     vitB6: 24
+    zinc: 22
     magnesium: 21
-    zinc: 21
-    iron: 19
-    phosphorus: 18
-    potassium: 12
-    vitA: 11
+    iron: 20
+    phosphorus: 20
+    potassium: 13
+    vitA: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 96.4
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 96
+    ultraProcessedPct: 4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -170,27 +170,26 @@ nutrition:
     estimatedShare: 0.096
     ratios:
       oligos: 22.717
-      fructose: 3.811
+      fructose: 3.8
       polyols: 0.035
       lactose: 0
     perServing:
       fructan_g: 4.322
       gos_g: 0.237
-      excessFructose_g: 0.572
+      excessFructose_g: 0.57
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0
-      total_g: 5.138
+      total_g: 5.136
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

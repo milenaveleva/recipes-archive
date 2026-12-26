@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -156,19 +156,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 676
-    energyKj: 2830
+    energyKcal: 667
+    energyKj: 2791
     protein_g: 27.4
     fat_g: 32.1
     satFat_g: 8.5
-    carbs_g: 75.7
-    fiber_g: 18.5
-    sugar_g: 11.8
-    sodium_mg: 931
-    availableCarb_g: 57.2
+    carbs_g: 76.3
+    fiber_g: 18.3
+    sugar_g: 12.4
+    sodium_mg: 929
+    availableCarb_g: 57.9
   glycemic:
     gi: 50
-    gl: 27
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -180,26 +180,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 33.9
-    nr: 46.9
-    lim: 12.9
+    nrf: 35.8
+    nr: 48.9
+    lim: 13.1
     penalties:
-      satFat: 6.3
+      satFat: 6.4
       freeSugar: 0.7
-      sodium: 6
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
-        pct: 25
+        pct: 26
       - name: "borlotti beans"
-        pct: 20
+        pct: 17
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -210,24 +210,24 @@ nutrition:
     copper: 87
     selenium: 73
     folate: 51
-    niacin: 50
     thiamin: 49
-    vitC: 41
+    niacin: 49
+    vitC: 45
     riboflavin: 40
     zinc: 39
     phosphorus: 38
     vitB6: 37
-    iron: 36
+    iron: 35
     magnesium: 35
     pantothenicAcid: 33
+    vitE: 27
     vitB12: 26
-    vitE: 24
     calcium: 24
     potassium: 23
-    vitA: 12
+    vitA: 16
   processing:
-    minimallyProcessedPct: 60
-    ultraProcessedPct: 25.1
+    minimallyProcessedPct: 59
+    ultraProcessedPct: 25.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -237,21 +237,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.945
+    load: 9.948
     estimatedShare: 0.033
     ratios:
-      oligos: 9.945
+      oligos: 9.948
       fructose: 4.962
-      polyols: 0.375
+      polyols: 0.027
       lactose: 0.02
     perServing:
-      fructan_g: 1.811
+      fructan_g: 1.812
       gos_g: 0.52
       excessFructose_g: 0.744
       lactose_g: 0.02
       sorbitol_g: 0
-      mannitol_g: 0.075
-      total_g: 3.17
+      mannitol_g: 0.005
+      total_g: 3.101
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

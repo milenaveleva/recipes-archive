@@ -192,8 +192,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 977
-    energyKj: 4086
+    energyKcal: 1022
+    energyKj: 4276
     protein_g: 21.5
     fat_g: 51.7
     satFat_g: 18.1
@@ -222,20 +222,20 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 1.8
-    nr: 26
-    lim: 24.2
+    nrf: 1.6
+    nr: 24.7
+    lim: 23.1
     penalties:
-      satFat: 9.3
-      freeSugar: 14.4
+      satFat: 8.9
+      freeSugar: 13.7
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "raw cashews"
         pct: 33
       - name: "raw honey"
-        pct: 26
-      - name: "oat flour"
+        pct: 27
+      - name: "coconut cream"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -248,8 +248,8 @@ nutrition:
     selenium: 44
     iron: 42
     thiamin: 39
-    vitE: 36
     niacin: 36
+    vitE: 35
     vitB6: 21
     riboflavin: 19
     vitK: 18
@@ -272,7 +272,7 @@ nutrition:
     ratios:
       oligos: 8.559
       fructose: 32.614
-      polyols: 0.056
+      polyols: 0.044
       lactose: 0
     perServing:
       fructan_g: 0.732
@@ -280,14 +280,13 @@ nutrition:
       excessFructose_g: 4.892
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 0.011
-      total_g: 7.47
+      mannitol_g: 0.009
+      total_g: 7.468
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

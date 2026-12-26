@@ -64,19 +64,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 869
-    protein_g: 6
-    fat_g: 8
+    energyKcal: 197
+    energyKj: 826
+    protein_g: 5.7
+    fat_g: 7.9
     satFat_g: 2.8
-    carbs_g: 28.7
-    fiber_g: 2.9
+    carbs_g: 27.3
+    fiber_g: 2.7
     sugar_g: 0.3
     sodium_mg: 259
-    availableCarb_g: 25.9
+    availableCarb_g: 24.6
   glycemic:
     gi: 68
-    gl: 18
+    gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -88,32 +88,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 12
-    nr: 24.3
-    lim: 12.2
+    nrf: 12.1
+    nr: 25
+    lim: 12.9
     penalties:
-      satFat: 6.8
+      satFat: 7.2
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "polenta"
-        pct: 63
+        pct: 62
       - name: "pecorino"
         pct: 22
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 77.8
+    minimallyProcessedPct: 77.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

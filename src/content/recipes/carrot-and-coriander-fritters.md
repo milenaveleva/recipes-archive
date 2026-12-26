@@ -79,10 +79,10 @@ ingredients:
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
+    grams: 36.5
+    milliliters: 40
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -97,18 +97,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1034
-    protein_g: 8
-    fat_g: 10.3
-    satFat_g: 1.9
+    energyKcal: 258
+    energyKj: 1081
+    protein_g: 7.9
+    fat_g: 12.6
+    satFat_g: 2.2
     carbs_g: 32.3
     fiber_g: 7.8
     sugar_g: 9.6
     sodium_mg: 176
     availableCarb_g: 24.4
   glycemic:
-    gi: 50
+    gi: 51
     gl: 12
     giBand: low
     glBand: medium
@@ -116,37 +116,37 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 111.3
-    nr: 118.2
-    lim: 6.9
+    nrf: 105.8
+    nr: 113
+    lim: 7.2
     penalties:
-      satFat: 3.8
+      satFat: 4.3
       freeSugar: 0
-      sodium: 3.1
+      sodium: 3
     coverage: 1
     energySources:
-      - name: "carrots"
-        pct: 32
-      - name: "whole-wheat flour"
-        pct: 26
       - name: "extra virgin olive oil"
+        pct: 31
+      - name: "carrots"
+        pct: 29
+      - name: "whole-wheat flour"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 161
-    vitK: 50
+    vitK: 51
     manganese: 43
     niacin: 26
     copper: 25
@@ -171,24 +171,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 10
     band: high
     lowFodmap: false
-    load: 3.267
-    estimatedShare: 0.023
+    load: 10.033
+    estimatedShare: 1
     ratios:
-      oligos: 3.267
+      oligos: 3.289
       fructose: 0.128
-      polyols: 1.935
+      polyols: 10.033
       lactose: 0
     perServing:
-      fructan_g: 0.651
+      fructan_g: 0.655
       gos_g: 0.086
       excessFructose_g: 0.019
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.387
-      total_g: 1.142
+      sorbitol_g: 0.208
+      mannitol_g: 2.007
+      total_g: 2.974
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

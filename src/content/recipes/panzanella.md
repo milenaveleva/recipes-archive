@@ -40,7 +40,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g pitted kalamata olives, halved
@@ -63,10 +63,10 @@ ingredients:
     cooking: raw
   - raw: 1 tbsp balsamic vinegar
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: balsamic vinegar
-    grams: 16
-    milliliters: 14.7868
+    grams: 21.6
+    milliliters: 20
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
@@ -79,63 +79,62 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1587
-    protein_g: 4.7
-    fat_g: 29.3
-    satFat_g: 4
-    carbs_g: 27.2
-    fiber_g: 7
-    sugar_g: 3.8
-    sodium_mg: 1045
-    availableCarb_g: 20.2
+    energyKcal: 386
+    energyKj: 1617
+    protein_g: 4.9
+    fat_g: 29.4
+    satFat_g: 4.1
+    carbs_g: 28.9
+    fiber_g: 6.8
+    sugar_g: 4.9
+    sodium_mg: 1044
+    availableCarb_g: 22.2
   glycemic:
-    gi: 56
-    gl: 11
-    giBand: medium
+    gi: 54
+    gl: 12
+    giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 4
-    band: low
-    nrf: 16.7
-    nr: 34
-    lim: 17.3
+    score: 5
+    band: moderate
+    nrf: 19.6
+    nr: 36.6
+    lim: 17
     penalties:
       satFat: 5.3
       freeSugar: 0
-      sodium: 12
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 47
       - name: "wholemeal spelt sourdough bread"
-        pct: 24
+        pct: 23
       - name: "pitted kalamata olives"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 37
-    vitC: 22
+    vitE: 40
+    vitC: 27
     vitK: 17
     copper: 13
     magnesium: 11
-    iron: 10
   processing:
-    minimallyProcessedPct: 53.1
+    minimallyProcessedPct: 54
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -144,30 +143,29 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.756
+    load: 1.846
     estimatedShare: 0
     ratios:
-      oligos: 0.58
-      fructose: 1.756
+      oligos: 0.584
+      fructose: 1.846
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.086
+      fructan_g: 0.087
       gos_g: 0.073
-      excessFructose_g: 0.263
+      excessFructose_g: 0.277
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.423
+      total_g: 0.437
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -45,8 +45,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 475
+    energyKcal: 110
+    energyKj: 459
     protein_g: 1.8
     fat_g: 6.2
     satFat_g: 3.5
@@ -75,12 +75,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 7.1
-    nr: 28.9
-    lim: 21.7
+    nrf: 7.4
+    nr: 29.9
+    lim: 22.5
     penalties:
-      satFat: 15.6
-      freeSugar: 6.1
+      satFat: 16.1
+      freeSugar: 6.3
       sodium: 0.1
     coverage: 1
     energySources:
@@ -95,8 +95,8 @@ nutrition:
     manganese: 14
     iron: 11
   processing:
-    minimallyProcessedPct: 24.3
-    ultraProcessedPct: 75.7
+    minimallyProcessedPct: 24.4
+    ultraProcessedPct: 75.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -163,8 +163,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1203
+    energyKcal: 290
+    energyKj: 1211
     protein_g: 2.9
     fat_g: 13.8
     satFat_g: 2.2
@@ -193,19 +193,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.8
-    nr: 26.5
-    lim: 17.7
+    nrf: 8.7
+    nr: 26.3
+    lim: 17.6
     penalties:
-      satFat: 3.8
-      freeSugar: 12.7
+      satFat: 3.7
+      freeSugar: 12.6
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 38
       - name: "brown rice flour"
-        pct: 29
+        pct: 28
       - name: "sugar"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)

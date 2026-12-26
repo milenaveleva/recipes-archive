@@ -139,23 +139,23 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 558
-    energyKj: 2335
-    protein_g: 26.8
-    fat_g: 44.7
+    energyKcal: 547
+    energyKj: 2289
+    protein_g: 25.3
+    fat_g: 44.6
     satFat_g: 6.5
-    carbs_g: 15.6
-    fiber_g: 5.6
-    sugar_g: 7.4
+    carbs_g: 14.6
+    fiber_g: 5.3
+    sugar_g: 7
     sodium_mg: 497
-    availableCarb_g: 7.8
+    availableCarb_g: 7.4
   glycemic:
     gi: 15
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 20
   nutriScore:
     grade: A
     points: 0
@@ -163,23 +163,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 53.5
-    nr: 63.2
-    lim: 9.7
+    nrf: 53.8
+    nr: 63.7
+    lim: 9.9
     penalties:
-      satFat: 5.8
+      satFat: 5.9
       freeSugar: 0.1
-      sodium: 3.9
+      sodium: 4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 63
+        pct: 64
       - name: "octopus"
         pct: 18
       - name: "plant-based cooking cream"
@@ -190,7 +190,7 @@ nutrition:
     vitC: 119
     vitE: 82
     vitK: 54
-    niacin: 37
+    niacin: 35
     vitB6: 24
     magnesium: 24
     folate: 21
@@ -203,8 +203,8 @@ nutrition:
     choline: 14
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 93.2
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 93
+    ultraProcessedPct: 7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -217,18 +217,18 @@ nutrition:
     load: 21.128
     estimatedShare: 0.003
     ratios:
-      oligos: 2.177
+      oligos: 2.187
       fructose: 1.395
       polyols: 21.128
       lactose: 0
     perServing:
-      fructan_g: 0.315
+      fructan_g: 0.317
       gos_g: 0.168
       excessFructose_g: 0.209
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 4.226
-      total_g: 4.931
+      total_g: 4.933
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -236,6 +236,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -103,7 +103,7 @@ ingredients:
     quantity: 1.333
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 18
     milliliters: 19.710804399999997
     fdcId: 92008112
     matchConfidence: high
@@ -113,7 +113,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 18
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -150,16 +150,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 339
-    energyKj: 1418
-    protein_g: 13.6
-    fat_g: 10.3
-    satFat_g: 1.4
-    carbs_g: 52.8
+    energyKcal: 342
+    energyKj: 1431
+    protein_g: 13.3
+    fat_g: 10.6
+    satFat_g: 1.5
+    carbs_g: 52.4
     fiber_g: 7.8
-    sugar_g: 7.2
+    sugar_g: 6.9
     sodium_mg: 858
-    availableCarb_g: 45
+    availableCarb_g: 44.6
   glycemic:
     gi: 55
     gl: 22
@@ -179,23 +179,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.032
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 31.4
-    nr: 44.8
-    lim: 13.5
+    nrf: 29.9
+    nr: 43.4
+    lim: 13.4
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0.4
-      sodium: 11
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "white beans"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -203,7 +203,7 @@ nutrition:
     selenium: 94
     riboflavin: 61
     niacin: 56
-    vitK: 42
+    vitK: 43
     thiamin: 41
     pantothenicAcid: 41
     manganese: 37
@@ -213,12 +213,12 @@ nutrition:
     zinc: 26
     potassium: 23
     magnesium: 18
-    vitE: 16
     iron: 16
+    vitE: 13
     vitC: 12
   processing:
-    minimallyProcessedPct: 61.5
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 62.8
+    ultraProcessedPct: 3.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -233,7 +233,7 @@ nutrition:
     ratios:
       oligos: 24.69
       fructose: 0.841
-      polyols: 10.496
+      polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 4.769
@@ -241,8 +241,8 @@ nutrition:
       excessFructose_g: 0.126
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
-      total_g: 7.456
+      mannitol_g: 2.242
+      total_g: 7.598
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

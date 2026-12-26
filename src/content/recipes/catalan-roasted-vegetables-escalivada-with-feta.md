@@ -109,12 +109,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1448
+    energyKcal: 341
+    energyKj: 1429
     protein_g: 11.6
     fat_g: 24.8
     satFat_g: 7.6
-    carbs_g: 22
+    carbs_g: 22.5
     fiber_g: 8.2
     sugar_g: 12.2
     sodium_mg: 701
@@ -140,19 +140,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.8
-    nr: 89.6
-    lim: 19.7
+    nrf: 70.8
+    nr: 90.8
+    lim: 20
     penalties:
-      satFat: 10.9
+      satFat: 11.1
       freeSugar: 0
-      sodium: 8.8
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "feta cheese"
-        pct: 29
+        pct: 30
       - name: "flaked almonds"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,7 +179,7 @@ nutrition:
     selenium: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 70.7
+    minimallyProcessedPct: 70.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -193,16 +193,16 @@ nutrition:
     ratios:
       oligos: 18.129
       fructose: 1.349
-      polyols: 0.985
+      polyols: 0.16
       lactose: 0.011
     perServing:
       fructan_g: 3.449
       gos_g: 0.195
       excessFructose_g: 0.202
       lactose_g: 0.011
-      sorbitol_g: 0.197
+      sorbitol_g: 0.032
       mannitol_g: 0
-      total_g: 4.054
+      total_g: 3.889
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -215,6 +215,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -86,11 +86,11 @@ ingredients:
   - raw: 1 tbsp lemongrass, minced
     group: Batter
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: lemongrass
     note: minced
-    grams: 6
-    milliliters: 14.7868
+    grams: 5.7
+    milliliters: 20
     fdcId: 168573
     matchConfidence: medium
     cooking: fried
@@ -126,11 +126,11 @@ ingredients:
   - raw: ½ tbsp lemongrass, minced
     group: Lemongrass oil
     quantity: 0.5
-    unit: tbsp
+    unit: AU tbsp
     item: lemongrass
     note: minced
-    grams: 3
-    milliliters: 7.3934
+    grams: 2.8
+    milliliters: 10
     fdcId: 168573
     matchConfidence: medium
     cooking: fried
@@ -147,68 +147,68 @@ ingredients:
   - raw: 4 tbsp rice bran oil
     group: Lemongrass oil
     quantity: 4
-    unit: tbsp
+    unit: AU tbsp
     item: rice bran oil
-    grams: 54.4
-    milliliters: 59.1472
+    grams: 73.6
+    milliliters: 80
     fdcId: 84006185
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 958
-    energyKj: 4008
-    protein_g: 33.7
-    fat_g: 40.7
-    satFat_g: 8.4
-    carbs_g: 118.8
-    fiber_g: 13.8
-    sugar_g: 4.5
+    energyKcal: 1039
+    energyKj: 4349
+    protein_g: 33.3
+    fat_g: 50
+    satFat_g: 10.5
+    carbs_g: 120.8
+    fiber_g: 13.5
+    sugar_g: 3.7
     sodium_mg: 398
-    availableCarb_g: 105
+    availableCarb_g: 107.2
   glycemic:
-    gi: 76
-    gl: 80
+    gi: 73
+    gl: 78
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 84
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.99
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.015
   balance:
     score: 5
     band: moderate
-    nrf: 27.1
-    nr: 33.7
-    lim: 6.6
+    nrf: 23.8
+    nr: 31
+    lim: 7.1
     penalties:
-      satFat: 4.4
+      satFat: 5.1
       freeSugar: 0.4
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
-      - name: "brown basmati rice"
-        pct: 29
       - name: "rice bran oil"
+        pct: 32
+      - name: "brown basmati rice"
         pct: 26
       - name: "tempeh"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 190
     copper: 115
     niacin: 105
-    vitE: 81
+    vitE: 82
     magnesium: 55
     phosphorus: 53
     selenium: 53
@@ -216,15 +216,15 @@ nutrition:
     iron: 37
     riboflavin: 36
     zinc: 36
-    vitK: 33
+    vitK: 35
     pantothenicAcid: 29
     vitB6: 29
     folate: 17
     calcium: 16
     potassium: 16
   processing:
-    minimallyProcessedPct: 84.7
-    ultraProcessedPct: 15.3
+    minimallyProcessedPct: 86.6
+    ultraProcessedPct: 13.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -235,21 +235,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.454
+    load: 1.453
     estimatedShare: 0.12
     ratios:
-      oligos: 1.454
-      fructose: 0.177
+      oligos: 1.453
+      fructose: 0.16
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.223
       gos_g: 0.203
-      excessFructose_g: 0.027
+      excessFructose_g: 0.024
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.452
+      total_g: 0.45
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -264,6 +264,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

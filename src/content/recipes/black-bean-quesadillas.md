@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1099
-    energyKj: 4596
-    protein_g: 46.2
+    energyKcal: 1058
+    energyKj: 4427
+    protein_g: 45.1
     fat_g: 53.2
     satFat_g: 22.4
-    carbs_g: 112.9
+    carbs_g: 111.6
     fiber_g: 23.8
-    sugar_g: 11
+    sugar_g: 10.9
     sodium_mg: 1422
-    availableCarb_g: 89.1
+    availableCarb_g: 87.8
   glycemic:
     gi: 40
     gl: 33
@@ -143,28 +143,28 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.9
-    nr: 42.1
-    lim: 16.2
+    nrf: 26.2
+    nr: 43.1
+    lim: 16.9
     penalties:
-      satFat: 10.2
+      satFat: 10.6
       freeSugar: 0.4
-      sodium: 5.6
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 34
+        pct: 33
       - name: "cheddar cheese"
         pct: 28
       - name: "black beans"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 126
     thiamin: 114
-    niacin: 95
     copper: 95
+    niacin: 94
     folate: 87
     phosphorus: 85
     calcium: 72
@@ -175,16 +175,16 @@ nutrition:
     manganese: 42
     vitB6: 39
     vitK: 38
-    vitE: 35
     vitA: 31
+    vitE: 30
     potassium: 28
     vitC: 19
     vitB12: 19
     pantothenicAcid: 17
     choline: 10
   processing:
-    minimallyProcessedPct: 31
-    ultraProcessedPct: 64.4
+    minimallyProcessedPct: 30.5
+    ultraProcessedPct: 64.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

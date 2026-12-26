@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 300 g fresh sweet corn, cut from 4 ears, with its juices
@@ -90,15 +90,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 598
+    energyKcal: 147
+    energyKj: 614
     protein_g: 3.8
     fat_g: 10.8
-    satFat_g: 1.7
+    satFat_g: 1.8
     carbs_g: 9
     fiber_g: 0.7
     sugar_g: 3.8
-    sodium_mg: 69
+    sodium_mg: 68
     availableCarb_g: 8.3
   glycemic:
     gi: 54
@@ -120,29 +120,29 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.6
-    nr: 32.7
-    lim: 10
+    nrf: 21.1
+    nr: 31.2
+    lim: 10.1
     penalties:
-      satFat: 6
+      satFat: 6.2
       freeSugar: 1.9
-      sodium: 2.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 33
       - name: "plant-based cooking cream"
-        pct: 26
+        pct: 25
       - name: "fresh sweet corn"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 15
+    vitE: 14
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 74.5
-    ultraProcessedPct: 25.5
+    minimallyProcessedPct: 74.9
+    ultraProcessedPct: 25.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -172,7 +172,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

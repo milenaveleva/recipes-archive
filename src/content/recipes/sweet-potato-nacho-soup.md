@@ -126,19 +126,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 443
-    energyKj: 1853
-    protein_g: 8.9
+    energyKcal: 427
+    energyKj: 1787
+    protein_g: 8.5
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 106
-    fiber_g: 11
-    sugar_g: 24.2
+    carbs_g: 101.2
+    fiber_g: 10.4
+    sugar_g: 23.2
     sodium_mg: 945
-    availableCarb_g: 95
+    availableCarb_g: 90.8
   glycemic:
     gi: 44
-    gl: 40
+    gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -157,17 +157,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.6
-    nr: 93.7
-    lim: 10
+    nrf: 86.2
+    nr: 96.6
+    lim: 10.4
     penalties:
       satFat: 0.3
       freeSugar: 0.5
-      sodium: 9.3
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 87
+        pct: 86
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -180,7 +180,7 @@ nutrition:
     vitK: 39
     potassium: 34
     thiamin: 33
-    niacin: 30
+    niacin: 29
     riboflavin: 28
     magnesium: 21
     phosphorus: 20
@@ -191,8 +191,8 @@ nutrition:
     choline: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 97
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 96.7
+    ultraProcessedPct: 3.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

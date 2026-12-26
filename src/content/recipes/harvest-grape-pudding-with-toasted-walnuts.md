@@ -112,26 +112,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1302
-    protein_g: 3
+    energyKcal: 301
+    energyKj: 1259
+    protein_g: 2.9
     fat_g: 12
     satFat_g: 1.3
-    carbs_g: 51.3
-    fiber_g: 2.3
-    sugar_g: 36.6
+    carbs_g: 45.7
+    fiber_g: 2.1
+    sugar_g: 32.2
     sodium_mg: 5
-    availableCarb_g: 49
+    availableCarb_g: 43.6
   glycemic:
-    gi: 63
-    gl: 31
+    gi: 64
+    gl: 28
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.9
-    nr: 16.1
-    lim: 10.2
+    nrf: 5.4
+    nr: 15.9
+    lim: 10.5
     penalties:
-      satFat: 2.1
-      freeSugar: 8
+      satFat: 2.2
+      freeSugar: 8.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "grapes"
-        pct: 34
+        pct: 31
       - name: "walnuts"
-        pct: 28
+        pct: 29
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 32 g spring onion greens, finely chopped
@@ -97,26 +97,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 47
-    energyKj: 197
+    energyKcal: 44
+    energyKj: 184
     protein_g: 0.6
     fat_g: 0.9
     satFat_g: 0.1
-    carbs_g: 9.9
+    carbs_g: 8.6
     fiber_g: 0.5
-    sugar_g: 8.3
+    sugar_g: 7.2
     sodium_mg: 85
-    availableCarb_g: 9.3
+    availableCarb_g: 8.1
   glycemic:
-    gi: 60
-    gl: 6
+    gi: 61
+    gl: 5
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
-    grade: D
-    points: 16
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -127,25 +127,25 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -1.5
-    nr: 18.9
-    lim: 20.4
+    nrf: -2.7
+    nr: 19.4
+    lim: 22.1
     penalties:
-      satFat: 1.3
-      freeSugar: 11.2
-      sodium: 7.9
+      satFat: 1.6
+      freeSugar: 12.1
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "raisins"
-        pct: 53
+        pct: 49
       - name: "light brown sugar"
-        pct: 22
+        pct: 24
       - name: "garlic-infused olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 89.4
+    minimallyProcessedPct: 88.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -174,6 +174,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

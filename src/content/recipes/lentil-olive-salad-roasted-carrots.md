@@ -179,16 +179,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2714
+    energyKcal: 648
+    energyKj: 2711
     protein_g: 25.1
     fat_g: 28.3
     satFat_g: 3.4
-    carbs_g: 81.4
+    carbs_g: 81.5
     fiber_g: 16.4
     sugar_g: 22.3
     sodium_mg: 664
-    availableCarb_g: 65
+    availableCarb_g: 65.1
   glycemic:
     gi: 29
     gl: 18
@@ -198,7 +198,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -209,46 +209,46 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.8
-    nr: 58.7
-    lim: 8.8
+    nrf: 50.3
+    nr: 59.1
+    lim: 8.9
     penalties:
       satFat: 2.6
       freeSugar: 1.8
-      sodium: 4.4
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "black lentils"
-        pct: 36
+        pct: 35
+      - name: "roasted almonds"
+        pct: 14
       - name: "sun-dried tomato hummus"
         pct: 14
-      - name: "roasted almonds"
-        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 94
     vitK: 93
-    copper: 86
+    copper: 89
     manganese: 86
     vitE: 58
-    folate: 50
+    folate: 54
+    thiamin: 48
     niacin: 48
-    thiamin: 46
-    iron: 39
-    vitB6: 33
-    riboflavin: 32
-    zinc: 31
-    magnesium: 29
-    phosphorus: 29
-    pantothenicAcid: 26
-    potassium: 23
+    iron: 40
+    vitB6: 34
+    riboflavin: 33
+    pantothenicAcid: 32
+    zinc: 32
+    magnesium: 30
+    phosphorus: 30
+    potassium: 24
     choline: 19
-    vitC: 16
+    vitC: 17
     selenium: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 80.3
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -257,21 +257,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.391
+    load: 14.403
     estimatedShare: 0.57
     ratios:
-      oligos: 14.391
+      oligos: 14.403
       fructose: 6.852
-      polyols: 1
+      polyols: 5.185
       lactose: 0
     perServing:
-      fructan_g: 2.44
+      fructan_g: 2.442
       gos_g: 1.106
       excessFructose_g: 1.028
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.2
-      total_g: 4.776
+      sorbitol_g: 0.11
+      mannitol_g: 1.037
+      total_g: 5.723
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -280,9 +280,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

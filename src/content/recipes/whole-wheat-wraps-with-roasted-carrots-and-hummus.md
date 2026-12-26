@@ -92,8 +92,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1380
+    energyKcal: 318
+    energyKj: 1332
     protein_g: 9.6
     fat_g: 15.9
     satFat_g: 4.3
@@ -116,25 +116,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 57.8
-    lim: 14.7
+    nrf: 44.7
+    nr: 59.9
+    lim: 15.3
     penalties:
-      satFat: 6.5
+      satFat: 6.7
       freeSugar: 0.6
-      sodium: 7.6
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 56
+        pct: 55
       - name: "hummus"
-        pct: 26
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,8 +158,8 @@ nutrition:
     calcium: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 17.6
-    ultraProcessedPct: 56.4
+    minimallyProcessedPct: 17.9
+    ultraProcessedPct: 54.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -169,21 +169,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.81
-    estimatedShare: 0.594
+    load: 3.816
+    estimatedShare: 0.593
     ratios:
-      oligos: 3.81
+      oligos: 3.816
       fructose: 0.531
-      polyols: 0.6
+      polyols: 2.593
       lactose: 0
     perServing:
-      fructan_g: 0.683
+      fructan_g: 0.684
       gos_g: 0.395
       excessFructose_g: 0.08
       lactose_g: 0
-      sorbitol_g: 0.03
-      mannitol_g: 0.12
-      total_g: 1.307
+      sorbitol_g: 0.069
+      mannitol_g: 0.519
+      total_g: 1.746
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -192,9 +192,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

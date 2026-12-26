@@ -115,7 +115,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -142,19 +142,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1725
+    energyKcal: 406
+    energyKj: 1699
     protein_g: 13
-    fat_g: 13.6
-    satFat_g: 1.9
+    fat_g: 13.2
+    satFat_g: 1.8
     carbs_g: 63.3
     fiber_g: 8.7
     sugar_g: 5.5
-    sodium_mg: 1028
-    availableCarb_g: 54
+    sodium_mg: 1030
+    availableCarb_g: 54.3
   glycemic:
-    gi: 66
-    gl: 34
+    gi: 67
+    gl: 35
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -173,13 +173,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
-    nr: 44.6
-    lim: 13.4
+    nrf: 32.8
+    nr: 46.3
+    lim: 13.6
     penalties:
       satFat: 2.3
       freeSugar: 0.3
-      sodium: 10.8
+      sodium: 11
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -187,31 +187,31 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "potatoes"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 95
-    niacin: 73
-    copper: 64
+    niacin: 75
+    copper: 66
+    thiamin: 51
     riboflavin: 51
-    thiamin: 50
-    selenium: 43
+    selenium: 44
+    pantothenicAcid: 40
     vitB6: 38
-    folate: 35
-    pantothenicAcid: 31
-    vitC: 29
-    phosphorus: 25
-    potassium: 24
-    iron: 21
+    folate: 38
+    vitC: 31
+    phosphorus: 27
+    potassium: 26
+    iron: 22
     magnesium: 21
-    vitE: 20
-    zinc: 20
-    manganese: 18
+    zinc: 21
+    manganese: 20
+    vitE: 19
     choline: 15
   processing:
-    minimallyProcessedPct: 60.6
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 61.1
+    ultraProcessedPct: 3.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -226,7 +226,7 @@ nutrition:
     ratios:
       oligos: 16.31
       fructose: 0.49
-      polyols: 1
+      polyols: 1.25
       lactose: 0
     perServing:
       fructan_g: 3.163
@@ -234,8 +234,8 @@ nutrition:
       excessFructose_g: 0.074
       lactose_g: 0
       sorbitol_g: 0.052
-      mannitol_g: 0.2
-      total_g: 3.679
+      mannitol_g: 0.25
+      total_g: 3.729
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -247,6 +247,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

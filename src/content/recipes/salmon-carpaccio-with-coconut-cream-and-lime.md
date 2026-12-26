@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 710
+    energyKcal: 171
+    energyKj: 714
     protein_g: 10.9
     fat_g: 11.9
     satFat_g: 6.1
@@ -92,21 +92,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.8
-    nr: 37.2
-    lim: 21.4
+    nrf: 15.4
+    nr: 36.7
+    lim: 21.3
     penalties:
-      satFat: 18.1
+      satFat: 18
       freeSugar: 2.5
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "salmon carpaccio"
-        pct: 61
+        pct: 59
       - name: "coconut cream"
-        pct: 29
+        pct: 31
       - name: "balsamic glaze"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -116,13 +116,13 @@ nutrition:
     selenium: 22
     vitB6: 20
     pantothenicAcid: 17
-    vitE: 13
+    vitE: 12
     phosphorus: 11
     thiamin: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 93.2
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 6.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -151,7 +151,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

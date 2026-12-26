@@ -109,23 +109,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 361
-    energyKj: 1511
+    energyKcal: 368
+    energyKj: 1542
     protein_g: 6.2
     fat_g: 3.3
     satFat_g: 0.7
-    carbs_g: 81
-    fiber_g: 4.6
-    sugar_g: 45.4
+    carbs_g: 80.9
+    fiber_g: 5.8
+    sugar_g: 43.9
     sodium_mg: 131
-    availableCarb_g: 76.4
+    availableCarb_g: 75.1
   glycemic:
     gi: 59
-    gl: 45
+    gl: 44
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 94
   nutriScore:
     grade: D
     points: 11
@@ -139,19 +139,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.8
-    nr: 34.6
-    lim: 21.9
+    nrf: 13.6
+    nr: 35
+    lim: 21.4
     penalties:
       satFat: 0.9
-      freeSugar: 19.3
-      sodium: 1.6
+      freeSugar: 18.9
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 36
+        pct: 38
       - name: "gluten-free oat flour"
-        pct: 33
+        pct: 31
       - name: "brown rice flour"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,7 +183,7 @@ nutrition:
     load: 17.016
     estimatedShare: 0
     ratios:
-      oligos: 1.06
+      oligos: 1.061
       fructose: 17.016
       polyols: 1.94
       lactose: 0

@@ -74,40 +74,40 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1976
+    energyKcal: 464
+    energyKj: 1943
     protein_g: 13.7
     fat_g: 16.2
     satFat_g: 2.3
-    carbs_g: 73.5
+    carbs_g: 70.9
     fiber_g: 9.9
-    sugar_g: 7.9
+    sugar_g: 7.8
     sodium_mg: 181
-    availableCarb_g: 63.6
+    availableCarb_g: 61
   glycemic:
-    gi: 47
-    gl: 29
+    gi: 46
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 39.5
-    nr: 44.2
-    lim: 4.7
+    nrf: 39
+    nr: 43.8
+    lim: 4.8
     penalties:
       satFat: 2.5
       freeSugar: 0.6
@@ -115,7 +115,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 60
+        pct: 59
       - name: "extra virgin olive oil"
         pct: 26
       - name: "passata"
@@ -127,7 +127,7 @@ nutrition:
     manganese: 116
     copper: 66
     niacin: 52
-    vitE: 43
+    vitE: 38
     magnesium: 30
     vitB6: 27
     thiamin: 25
@@ -141,7 +141,7 @@ nutrition:
     vitK: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 89.9
+    minimallyProcessedPct: 90.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -176,6 +176,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -197,8 +197,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1594
+    energyKcal: 385
+    energyKj: 1611
     protein_g: 4.5
     fat_g: 14.8
     satFat_g: 2.2
@@ -228,17 +228,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.1
-    nr: 19.2
-    lim: 23.2
+    nrf: -4
+    nr: 19
+    lim: 23
     penalties:
       satFat: 2.9
-      freeSugar: 19.2
-      sodium: 1.2
+      freeSugar: 19
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
       - name: "brown rice flour"
         pct: 22
       - name: "light brown sugar"
@@ -256,8 +256,8 @@ nutrition:
     magnesium: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 98.3
+    ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -290,7 +290,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

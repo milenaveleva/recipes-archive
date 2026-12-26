@@ -83,7 +83,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -150,13 +150,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 227
-    energyKj: 951
+    energyKj: 952
     protein_g: 7
-    fat_g: 11.2
-    satFat_g: 1.4
+    fat_g: 11.5
+    satFat_g: 1.5
     carbs_g: 27.8
     fiber_g: 7.6
-    sugar_g: 10.2
+    sugar_g: 10
     sodium_mg: 427
     availableCarb_g: 20.2
   glycemic:
@@ -180,17 +180,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.6
-    nr: 97.1
-    lim: 11.5
+    nrf: 86.9
+    nr: 98.5
+    lim: 11.6
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.2
       sodium: 8.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "sunflower oil"
         pct: 18
       - name: "green beans"
@@ -199,24 +199,25 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 69
-    vitK: 55
-    manganese: 40
-    vitC: 29
-    vitE: 29
-    copper: 27
+    vitK: 59
+    manganese: 42
+    vitC: 30
+    vitE: 30
+    copper: 28
     vitB6: 22
     niacin: 21
     thiamin: 17
     riboflavin: 17
-    folate: 16
+    folate: 17
     magnesium: 16
     iron: 15
     potassium: 15
-    pantothenicAcid: 12
-    phosphorus: 11
+    pantothenicAcid: 13
+    phosphorus: 12
+    zinc: 10
   processing:
-    minimallyProcessedPct: 87.6
-    ultraProcessedPct: 12.4
+    minimallyProcessedPct: 88.1
+    ultraProcessedPct: 11.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -227,29 +228,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.404
+    load: 9.413
     estimatedShare: 0.094
     ratios:
-      oligos: 9.404
+      oligos: 9.413
       fructose: 0.203
-      polyols: 1.387
+      polyols: 4.526
       lactose: 0.09
     perServing:
-      fructan_g: 1.734
+      fructan_g: 1.736
       gos_g: 0.223
       excessFructose_g: 0.03
       lactose_g: 0.09
-      sorbitol_g: 0.193
-      mannitol_g: 0.277
-      total_g: 2.548
+      sorbitol_g: 0.274
+      mannitol_g: 0.905
+      total_g: 3.258
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

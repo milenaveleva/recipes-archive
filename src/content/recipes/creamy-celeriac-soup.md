@@ -123,18 +123,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 443
-    energyKj: 1853
-    protein_g: 10.9
+    energyKcal: 433
+    energyKj: 1810
+    protein_g: 10.8
     fat_g: 21.9
     satFat_g: 3.5
     carbs_g: 54.1
     fiber_g: 7.6
     sugar_g: 10.7
-    sodium_mg: 1303
+    sodium_mg: 1316
     availableCarb_g: 41
   glycemic:
-    gi: 47
+    gi: 46
     gl: 21
     giBand: low
     glBand: high
@@ -154,47 +154,47 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.9
-    nr: 51.7
-    lim: 17.8
+    nrf: 35.5
+    nr: 53.8
+    lim: 18.3
     penalties:
-      satFat: 3.9
-      freeSugar: 1
-      sodium: 12.8
+      satFat: 4
+      freeSugar: 1.1
+      sodium: 13.2
     coverage: 1
     energySources:
       - name: "celeriac"
-        pct: 24
+        pct: 22
       - name: "potatoes"
         pct: 22
       - name: "plant-based cooking cream"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 98
     vitB6: 52
-    copper: 47
-    vitE: 44
-    vitC: 42
-    phosphorus: 33
+    copper: 49
+    vitC: 44
+    vitE: 40
+    phosphorus: 36
+    manganese: 35
+    pantothenicAcid: 33
     niacin: 32
-    manganese: 32
-    potassium: 29
-    pantothenicAcid: 27
+    potassium: 32
     thiamin: 25
     riboflavin: 23
-    magnesium: 22
-    iron: 19
+    magnesium: 23
+    iron: 20
     choline: 18
     zinc: 16
-    folate: 13
+    folate: 14
     selenium: 13
     vitA: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 74.6
-    ultraProcessedPct: 25.4
+    minimallyProcessedPct: 73.5
+    ultraProcessedPct: 26.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,20 +206,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 27.5
-    estimatedShare: 0
+    estimatedShare: 0.052
     ratios:
       oligos: 8.856
-      fructose: 2.36
+      fructose: 4.027
       polyols: 27.5
       lactose: 0.006
     perServing:
       fructan_g: 1.427
       gos_g: 0.462
-      excessFructose_g: 0.354
+      excessFructose_g: 0.604
       lactose_g: 0.006
-      sorbitol_g: 0.55
+      sorbitol_g: 0.302
       mannitol_g: 5.5
-      total_g: 8.299
+      total_g: 8.301
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -227,10 +227,8 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

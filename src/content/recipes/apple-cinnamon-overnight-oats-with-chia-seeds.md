@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 120
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp chia seeds
@@ -120,16 +120,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 723
-    energyKj: 3024
-    protein_g: 22.5
-    fat_g: 35
+    energyKcal: 737
+    energyKj: 3082
+    protein_g: 22.4
+    fat_g: 34.9
     satFat_g: 4.5
-    carbs_g: 91.7
+    carbs_g: 91.1
     fiber_g: 16.2
-    sugar_g: 43.3
+    sugar_g: 43.2
     sodium_mg: 83
-    availableCarb_g: 74.6
+    availableCarb_g: 74
   glycemic:
     gi: 50
     gl: 36
@@ -150,8 +150,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.1
-    nr: 35.7
+    nrf: 30.9
+    nr: 34.4
     lim: 3.6
     penalties:
       satFat: 3.1
@@ -160,7 +160,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 21
+        pct: 20
       - name: "cashews"
         pct: 18
       - name: "pecans"
@@ -168,24 +168,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 150
-    manganese: 104
-    magnesium: 61
-    niacin: 40
-    phosphorus: 38
-    iron: 36
-    thiamin: 35
-    zinc: 34
-    vitB6: 26
+    copper: 165
+    manganese: 151
+    magnesium: 59
+    thiamin: 48
+    phosphorus: 48
+    niacin: 43
+    zinc: 42
+    iron: 34
+    pantothenicAcid: 30
+    vitB6: 30
     potassium: 26
+    selenium: 25
     riboflavin: 22
     vitK: 20
-    pantothenicAcid: 20
-    selenium: 20
-    folate: 18
-    calcium: 15
+    folate: 20
+    calcium: 16
   processing:
-    minimallyProcessedPct: 87.9
+    minimallyProcessedPct: 88.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -194,26 +194,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.642
-    estimatedShare: 0.032
+    load: 31.465
+    estimatedShare: 0.031
     ratios:
-      oligos: 9.949
+      oligos: 10.008
       fructose: 28.07
-      polyols: 2.571
+      polyols: 3.394
       lactose: 0
     perServing:
-      fructan_g: 0.835
-      gos_g: 2.115
+      fructan_g: 0.856
+      gos_g: 2.112
       excessFructose_g: 4.211
       lactose_g: 0
-      sorbitol_g: 0.514
+      sorbitol_g: 0.679
       mannitol_g: 0
-      total_g: 7.675
+      total_g: 7.857
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -223,8 +224,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

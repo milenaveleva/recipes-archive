@@ -40,7 +40,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -87,15 +87,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 695
+    energyKcal: 167
+    energyKj: 700
     protein_g: 9.1
-    fat_g: 11.4
-    satFat_g: 2.2
+    fat_g: 11
+    satFat_g: 2.1
     carbs_g: 10.2
     fiber_g: 4.7
     sugar_g: 2.3
-    sodium_mg: 349
+    sodium_mg: 357
     availableCarb_g: 5.5
   glycemic:
     gi: 7
@@ -118,44 +118,44 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 185.9
-    nr: 201.6
-    lim: 15.7
+    nrf: 191.2
+    nr: 206.8
+    lim: 15.6
     penalties:
-      satFat: 6.5
+      satFat: 6.3
       freeSugar: 0.1
-      sodium: 9.1
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
         pct: 34
       - name: "frozen leaf spinach"
-        pct: 28
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 809
     vitA: 103
-    manganese: 75
-    folate: 65
-    vitE: 46
-    vitC: 39
-    magnesium: 39
-    copper: 34
+    manganese: 83
+    folate: 75
+    vitC: 45
+    vitE: 44
+    magnesium: 40
+    copper: 35
+    iron: 32
     riboflavin: 30
-    iron: 30
-    vitB6: 24
-    potassium: 23
-    calcium: 20
-    niacin: 18
-    thiamin: 13
-    phosphorus: 12
-    zinc: 12
+    vitB6: 26
+    potassium: 26
+    calcium: 21
+    niacin: 19
+    thiamin: 14
+    phosphorus: 13
+    zinc: 13
   processing:
-    minimallyProcessedPct: 52.1
-    ultraProcessedPct: 35.4
+    minimallyProcessedPct: 52.2
+    ultraProcessedPct: 35.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -172,22 +172,21 @@ nutrition:
       oligos: 5.193
       fructose: 0.547
       polyols: 0
-      lactose: 0.008
+      lactose: 0.045
     perServing:
       fructan_g: 0.874
       gos_g: 0.236
       excessFructose_g: 0.082
-      lactose_g: 0.008
+      lactose_g: 0.045
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.199
+      total_g: 1.236
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

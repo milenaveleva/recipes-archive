@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 104
-    energyKj: 434
+    energyKcal: 100
+    energyKj: 418
     protein_g: 2.8
     fat_g: 5
     satFat_g: 0.7
@@ -96,28 +96,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 7
     band: moderate
-    nrf: 67
-    nr: 70.9
-    lim: 4
+    nrf: 69.5
+    nr: 73.6
+    lim: 4.1
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "aubergines"
-        pct: 54
+        pct: 52
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "tahini"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -137,24 +137,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.276
-    estimatedShare: 0
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.826
+    estimatedShare: 0.106
     ratios:
       oligos: 0.826
       fructose: 0.038
-      polyols: 1.237
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.152
       gos_g: 0.028
       excessFructose_g: 0.006
       lactose_g: 0
-      sorbitol_g: 0.248
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.433
+      total_g: 0.186
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

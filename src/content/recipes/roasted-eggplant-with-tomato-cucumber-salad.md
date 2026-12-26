@@ -144,8 +144,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1359
+    energyKcal: 326
+    energyKj: 1363
     protein_g: 12.4
     fat_g: 12.7
     satFat_g: 1.8
@@ -153,7 +153,7 @@ nutrition:
     fiber_g: 20.6
     sugar_g: 25.7
     sodium_mg: 51
-    availableCarb_g: 29.7
+    availableCarb_g: 29.8
   glycemic:
     gi: 35
     gl: 10
@@ -175,8 +175,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 102.1
-    nr: 106.1
+    nrf: 101.8
+    nr: 105.8
     lim: 3.9
     penalties:
       satFat: 2.8
@@ -185,9 +185,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tahini, to serve"
-        pct: 39
+        pct: 41
       - name: "eggplants"
-        pct: 35
+        pct: 32
       - name: "tomatoes"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -209,8 +209,9 @@ nutrition:
     iron: 25
     zinc: 24
     vitA: 21
-    vitE: 21
+    vitE: 20
     calcium: 17
+    selenium: 12
     choline: 10
   processing:
     minimallyProcessedPct: 100
@@ -227,21 +228,20 @@ nutrition:
     ratios:
       oligos: 5.533
       fructose: 2.964
-      polyols: 2.484
+      polyols: 0.036
       lactose: 0
     perServing:
       fructan_g: 0.962
       gos_g: 0.277
       excessFructose_g: 0.445
       lactose_g: 0
-      sorbitol_g: 0.497
-      mannitol_g: 0.1
-      total_g: 2.281
+      sorbitol_g: 0.002
+      mannitol_g: 0.007
+      total_g: 1.693
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

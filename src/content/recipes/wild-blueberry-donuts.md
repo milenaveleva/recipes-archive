@@ -169,8 +169,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2196
+    energyKcal: 537
+    energyKj: 2245
     protein_g: 7
     fat_g: 23.6
     satFat_g: 3.6
@@ -200,20 +200,20 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.6
-    nr: 20.1
-    lim: 19.6
+    nr: 19.7
+    lim: 19.1
     penalties:
       satFat: 3.4
-      freeSugar: 15.3
-      sodium: 0.9
+      freeSugar: 14.9
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 28
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 26
       - name: "gluten-free oat flour"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -242,7 +242,7 @@ nutrition:
     load: 20.513
     estimatedShare: 0
     ratios:
-      oligos: 1.94
+      oligos: 1.941
       fructose: 20.513
       polyols: 0
       lactose: 0
@@ -260,7 +260,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

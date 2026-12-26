@@ -131,8 +131,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 665
-    energyKj: 2783
+    energyKcal: 664
+    energyKj: 2779
     protein_g: 15.9
     fat_g: 30.4
     satFat_g: 3.9
@@ -161,8 +161,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.8
-    nr: 24.5
+    nrf: 12.4
+    nr: 24.1
     lim: 11.7
     penalties:
       satFat: 2.9
@@ -173,7 +173,7 @@ nutrition:
       - name: "walnuts"
         pct: 27
       - name: "whole-wheat flour"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -185,18 +185,18 @@ nutrition:
     niacin: 31
     magnesium: 26
     iron: 24
-    vitE: 20
     phosphorus: 20
+    vitE: 18
     thiamin: 18
     zinc: 18
     riboflavin: 16
     choline: 14
     pantothenicAcid: 13
-    vitB6: 12
+    vitB6: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 83
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 82.4
+    ultraProcessedPct: 12
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -207,21 +207,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.555
+    load: 32.234
     estimatedShare: 0
     ratios:
       oligos: 3.612
       fructose: 30.055
-      polyols: 1.5
+      polyols: 2.179
       lactose: 0.06
     perServing:
       fructan_g: 0.676
       gos_g: 0.331
       excessFructose_g: 4.508
       lactose_g: 0.06
-      sorbitol_g: 0.3
+      sorbitol_g: 0.436
       mannitol_g: 0
-      total_g: 5.876
+      total_g: 6.011
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -229,7 +229,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

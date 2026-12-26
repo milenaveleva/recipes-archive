@@ -94,9 +94,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 397
-    energyKj: 1659
-    protein_g: 13
+    energyKcal: 388
+    energyKj: 1622
+    protein_g: 12.7
     fat_g: 23
     satFat_g: 6.9
     carbs_g: 35.3
@@ -118,33 +118,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 5
     band: moderate
-    nrf: 20.1
-    nr: 41.2
-    lim: 21.2
+    nrf: 20.4
+    nr: 42.1
+    lim: 21.7
     penalties:
-      satFat: 8.8
+      satFat: 9
       freeSugar: 0
-      sodium: 12.4
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "whole-wheat flour"
-        pct: 28
+        pct: 27
       - name: "aged pecorino"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 61
-    niacin: 29
+    niacin: 28
     copper: 26
     vitC: 24
     vitE: 23
@@ -161,7 +161,7 @@ nutrition:
     potassium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 75.2
+    minimallyProcessedPct: 75.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -170,21 +170,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.92
+    load: 6.915
     estimatedShare: 0
     ratios:
-      oligos: 6.92
+      oligos: 6.915
       fructose: 2.583
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.367
+      fructan_g: 1.366
       gos_g: 0.159
       excessFructose_g: 0.387
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.914
+      total_g: 1.913
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

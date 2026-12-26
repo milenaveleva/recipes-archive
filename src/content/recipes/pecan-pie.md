@@ -151,8 +151,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 925
-    energyKj: 3872
+    energyKcal: 963
+    energyKj: 4028
     protein_g: 15.2
     fat_g: 66.5
     satFat_g: 14.9
@@ -181,27 +181,27 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.8
-    nr: 25.2
-    lim: 19.4
+    nrf: 5.5
+    nr: 24.1
+    lim: 18.7
     penalties:
-      satFat: 8
-      freeSugar: 11.3
+      satFat: 7.7
+      freeSugar: 10.9
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pecan halves"
         pct: 31
       - name: "almond flour"
-        pct: 25
+        pct: 24
       - name: "raw honey"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 152
     copper: 118
-    vitE: 76
+    vitE: 75
     magnesium: 45
     zinc: 34
     niacin: 31
@@ -214,8 +214,8 @@ nutrition:
     selenium: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 95.7
-    ultraProcessedPct: 4.3
+    minimallyProcessedPct: 95.6
+    ultraProcessedPct: 4.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

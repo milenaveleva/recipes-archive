@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: mixed cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g lamb's lettuce
@@ -120,23 +120,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 361
-    energyKj: 1511
-    protein_g: 20.3
-    fat_g: 25.4
+    energyKcal: 358
+    energyKj: 1498
+    protein_g: 19.5
+    fat_g: 25.5
     satFat_g: 3.8
-    carbs_g: 13.6
-    fiber_g: 3.5
-    sugar_g: 3.8
-    sodium_mg: 76
-    availableCarb_g: 10.1
+    carbs_g: 14.4
+    fiber_g: 3.4
+    sugar_g: 4.2
+    sodium_mg: 75
+    availableCarb_g: 11
   glycemic:
-    gi: 56
+    gi: 54
     gl: 5
-    giBand: medium
+    giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -2
@@ -151,32 +151,32 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64
-    nr: 70.5
+    nrf: 65.8
+    nr: 72.3
     lim: 6.5
     penalties:
-      satFat: 5.2
+      satFat: 5.3
       freeSugar: 0.3
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 58
+        pct: 59
       - name: "cleaned squid"
-        pct: 29
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 298
     copper: 266
     selenium: 94
-    vitE: 54
+    vitE: 56
     vitB12: 52
-    vitC: 47
-    vitA: 44
+    vitC: 50
+    vitA: 46
     folate: 43
     riboflavin: 42
-    niacin: 40
+    niacin: 39
     phosphorus: 26
     zinc: 22
     potassium: 18
@@ -200,7 +200,7 @@ nutrition:
     load: 3.642
     estimatedShare: 0
     ratios:
-      oligos: 3.622
+      oligos: 3.624
       fructose: 3.642
       polyols: 0
       lactose: 0

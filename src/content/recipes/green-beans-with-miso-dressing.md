@@ -54,7 +54,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 6
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: ice cubes, for cooling
@@ -68,18 +68,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 82
-    energyKj: 345
-    protein_g: 3.2
-    fat_g: 1.2
+    energyKcal: 81
+    energyKj: 339
+    protein_g: 3.1
+    fat_g: 1.1
     satFat_g: 0.2
-    carbs_g: 14
+    carbs_g: 13.7
     fiber_g: 2.6
-    sugar_g: 6.5
+    sugar_g: 6.3
     sodium_mg: 586
-    availableCarb_g: 11.4
+    availableCarb_g: 11.1
   glycemic:
-    gi: 84
+    gi: 85
     gl: 9
     giBand: high
     glBand: low
@@ -98,29 +98,29 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.4
-    nr: 54
-    lim: 40.5
+    nrf: 15.2
+    nr: 56.4
+    lim: 41.2
     penalties:
       satFat: 1.2
-      freeSugar: 8.4
-      sodium: 30.9
+      freeSugar: 8.5
+      sodium: 31.5
     coverage: 1
     energySources:
       - name: "mirin"
-        pct: 38
+        pct: 39
       - name: "white miso paste"
         pct: 36
       - name: "green beans"
-        pct: 24
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 24
-    copper: 12
+    copper: 13
     manganese: 11
   processing:
-    minimallyProcessedPct: 24.1
+    minimallyProcessedPct: 23.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -129,27 +129,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.478
+    load: 6.488
     estimatedShare: 0.096
     ratios:
-      oligos: 0.089
-      fructose: 6
+      oligos: 0.091
+      fructose: 6.01
       polyols: 0.478
       lactose: 0
     perServing:
-      fructan_g: 0.012
+      fructan_g: 0.013
       gos_g: 0.007
-      excessFructose_g: 0.9
+      excessFructose_g: 0.901
       lactose_g: 0
       sorbitol_g: 0.096
       mannitol_g: 0.064
-      total_g: 1.079
+      total_g: 1.081
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

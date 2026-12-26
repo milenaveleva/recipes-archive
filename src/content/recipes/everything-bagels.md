@@ -170,19 +170,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 699
-    energyKj: 2925
+    energyKcal: 698
+    energyKj: 2921
     protein_g: 9.7
     fat_g: 32.2
     satFat_g: 7.1
-    carbs_g: 97.9
+    carbs_g: 100.1
     fiber_g: 15.3
     sugar_g: 15.8
     sodium_mg: 200
-    availableCarb_g: 82.6
+    availableCarb_g: 84.8
   glycemic:
     gi: 66
-    gl: 53
+    gl: 54
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -201,8 +201,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.8
-    nr: 29.1
+    nrf: 19.9
+    nr: 29.2
     lim: 9.3
     penalties:
       satFat: 5.1
@@ -211,11 +211,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "cassava flour"
-        pct: 24
+        pct: 26
       - name: "coconut flour"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

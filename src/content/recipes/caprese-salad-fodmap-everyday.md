@@ -58,8 +58,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 669
+    energyKcal: 159
+    energyKj: 664
     protein_g: 9.2
     fat_g: 11.9
     satFat_g: 6.6
@@ -89,21 +89,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.3
-    nr: 53.1
-    lim: 25.8
+    nrf: 27.5
+    nr: 53.5
+    lim: 25.9
     penalties:
-      satFat: 20.7
+      satFat: 20.9
       freeSugar: 0
-      sodium: 5
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "fresh mozzarella"
-        pct: 73
+        pct: 74
       - name: "extra virgin olive oil"
         pct: 15
       - name: "ripe beefsteak tomatoes"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -116,7 +116,7 @@ nutrition:
     niacin: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 26.9
+    minimallyProcessedPct: 26.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

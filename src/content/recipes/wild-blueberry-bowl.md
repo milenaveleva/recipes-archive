@@ -50,8 +50,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1490
+    energyKcal: 348
+    energyKj: 1454
     protein_g: 2.9
     fat_g: 1.5
     satFat_g: 0.4
@@ -80,21 +80,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.5
-    nr: 68.1
+    nrf: 69.1
+    nr: 69.8
     lim: 0.7
     penalties:
-      satFat: 0.5
+      satFat: 0.6
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "frozen wild blueberries"
-        pct: 37
       - name: "mango"
-        pct: 34
+        pct: 36
+      - name: "frozen wild blueberries"
+        pct: 32
       - name: "banana"
-        pct: 29
+        pct: 32
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -123,27 +123,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.427
+    load: 41.511
     estimatedShare: 0
     ratios:
       oligos: 2
       fructose: 41.427
-      polyols: 0
+      polyols: 0.084
       lactose: 0
     perServing:
       fructan_g: 0.4
       gos_g: 0
       excessFructose_g: 6.214
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
-      total_g: 6.614
+      total_g: 6.631
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

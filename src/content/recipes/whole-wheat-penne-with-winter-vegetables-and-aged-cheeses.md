@@ -138,23 +138,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 729
-    energyKj: 3049
-    protein_g: 20.6
-    fat_g: 41.3
+    energyKcal: 717
+    energyKj: 3002
+    protein_g: 20.3
+    fat_g: 41.2
     satFat_g: 7.3
-    carbs_g: 75.5
-    fiber_g: 10.4
-    sugar_g: 7.4
+    carbs_g: 71.6
+    fiber_g: 10.2
+    sugar_g: 6.9
     sodium_mg: 399
-    availableCarb_g: 64.8
+    availableCarb_g: 61.1
   glycemic:
     gi: 47
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 2
@@ -169,21 +169,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.4
-    nr: 42.8
-    lim: 7.5
+    nrf: 35.8
+    nr: 43.3
+    lim: 7.6
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 0
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat penne (or rigatoni or garganelli)"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "plant-based cooking cream"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -207,8 +207,8 @@ nutrition:
     vitA: 16
     potassium: 11
   processing:
-    minimallyProcessedPct: 82.1
-    ultraProcessedPct: 10.7
+    minimallyProcessedPct: 81.8
+    ultraProcessedPct: 11
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -224,16 +224,16 @@ nutrition:
     ratios:
       oligos: 23.808
       fructose: 3.112
-      polyols: 1.25
-      lactose: 0.15
+      polyols: 1.153
+      lactose: 0.244
     perServing:
       fructan_g: 4.392
       gos_g: 0.519
       excessFructose_g: 0.467
-      lactose_g: 0.15
-      sorbitol_g: 0.25
+      lactose_g: 0.244
+      sorbitol_g: 0.231
       mannitol_g: 0
-      total_g: 5.778
+      total_g: 5.853
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -244,6 +244,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -114,8 +114,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 974
+    energyKcal: 230
+    energyKj: 964
     protein_g: 5
     fat_g: 13.6
     satFat_g: 1.9
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.5
-    nr: 29.1
-    lim: 9.6
+    nrf: 19.7
+    nr: 29.4
+    lim: 9.7
     penalties:
-      satFat: 4
-      freeSugar: 5.1
+      satFat: 4.1
+      freeSugar: 5.2
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 41
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -203,7 +203,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

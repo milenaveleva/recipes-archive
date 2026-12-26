@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 180 ml plant-based cooking cream
@@ -78,8 +78,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 59
-    energyKj: 248
+    energyKcal: 61
+    energyKj: 256
     protein_g: 2.9
     fat_g: 4.6
     satFat_g: 0.8
@@ -108,19 +108,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 197.6
-    nr: 210.3
-    lim: 12.8
+    nrf: 190.1
+    nr: 202.8
+    lim: 12.7
     penalties:
-      satFat: 6.7
+      satFat: 6.8
       freeSugar: 0
-      sodium: 6.1
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 37
       - name: "spinach"
-        pct: 29
+        pct: 30
       - name: "plant-based cooking cream"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -131,14 +131,14 @@ nutrition:
     folate: 31
     manganese: 30
     vitC: 20
-    vitE: 16
+    vitE: 15
     magnesium: 14
-    iron: 12
     copper: 12
     riboflavin: 11
+    iron: 11
   processing:
-    minimallyProcessedPct: 66.5
-    ultraProcessedPct: 24.3
+    minimallyProcessedPct: 67.4
+    ultraProcessedPct: 23.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -154,15 +154,15 @@ nutrition:
       oligos: 0.463
       fructose: 0.196
       polyols: 0
-      lactose: 0.002
+      lactose: 0.012
     perServing:
       fructan_g: 0.06
       gos_g: 0.051
       excessFructose_g: 0.029
-      lactose_g: 0.002
+      lactose_g: 0.012
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.142
+      total_g: 0.152
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

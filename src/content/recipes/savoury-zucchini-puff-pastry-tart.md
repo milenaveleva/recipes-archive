@@ -101,19 +101,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1734
-    protein_g: 11.4
-    fat_g: 29.9
-    satFat_g: 12.3
-    carbs_g: 25.5
+    energyKcal: 390
+    energyKj: 1632
+    protein_g: 10.9
+    fat_g: 28
+    satFat_g: 11.6
+    carbs_g: 24.3
     fiber_g: 1.5
     sugar_g: 1.3
     sodium_mg: 171
-    availableCarb_g: 23.9
+    availableCarb_g: 22.8
   glycemic:
     gi: 50
-    gl: 12
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -125,28 +125,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
     score: 4
     band: low
-    nrf: 13.4
-    nr: 30
-    lim: 16.7
+    nrf: 14.8
+    nr: 31.6
+    lim: 16.8
     penalties:
       satFat: 14.8
       freeSugar: 0.1
-      sodium: 1.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "sheet whole-wheat puff pastry"
-        pct: 66
+        pct: 64
       - name: "mozzarella"
-        pct: 19
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -161,8 +161,8 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 12.9
-    ultraProcessedPct: 66
+    minimallyProcessedPct: 13.6
+    ultraProcessedPct: 64.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -172,10 +172,10 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.97
+    load: 1.969
     estimatedShare: 0
     ratios:
-      oligos: 1.97
+      oligos: 1.969
       fructose: 0.527
       polyols: 0
       lactose: 0.111
@@ -194,7 +194,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

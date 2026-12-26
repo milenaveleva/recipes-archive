@@ -57,7 +57,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -128,26 +128,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 917
-    energyKj: 3836
+    energyKcal: 897
+    energyKj: 3755
     protein_g: 45.9
-    fat_g: 47.8
+    fat_g: 47.7
     satFat_g: 21.9
-    carbs_g: 76.8
+    carbs_g: 74.1
     fiber_g: 5.8
     sugar_g: 6.2
     sodium_mg: 1004
-    availableCarb_g: 71
+    availableCarb_g: 68.3
   glycemic:
     gi: 54
-    gl: 38
+    gl: 37
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -158,19 +158,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.9
-    nr: 34.7
-    lim: 16.8
+    nrf: 18.3
+    nr: 35.4
+    lim: 17.1
     penalties:
-      satFat: 12
+      satFat: 12.2
       freeSugar: 0.1
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "whole-wheat macaroni"
-        pct: 31
+        pct: 30
       - name: "cheddar"
-        pct: 22
+        pct: 23
       - name: "Gruyère"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,16 +184,16 @@ nutrition:
     vitA: 38
     riboflavin: 33
     vitB12: 33
-    vitE: 31
+    vitE: 30
     magnesium: 29
     manganese: 24
     iron: 19
     copper: 15
     pantothenicAcid: 13
-    thiamin: 12
+    thiamin: 11
   processing:
-    minimallyProcessedPct: 37.8
-    ultraProcessedPct: 28.2
+    minimallyProcessedPct: 36.8
+    ultraProcessedPct: 28.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -226,7 +226,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

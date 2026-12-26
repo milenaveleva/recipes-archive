@@ -121,8 +121,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1117
+    energyKcal: 264
+    energyKj: 1103
     protein_g: 9.5
     fat_g: 15.7
     satFat_g: 3.1
@@ -145,26 +145,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 7
     band: moderate
-    nrf: 56.5
-    nr: 66
-    lim: 9.5
+    nrf: 57.2
+    nr: 66.9
+    lim: 9.6
     penalties:
-      satFat: 5.8
+      satFat: 5.9
       freeSugar: 0.4
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 43
       - name: "whole-wheat tortillas"
-        pct: 29
+        pct: 28
       - name: "nutritional yeast flakes"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,8 +189,8 @@ nutrition:
     iron: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 71
-    ultraProcessedPct: 29
+    minimallyProcessedPct: 72.4
+    ultraProcessedPct: 27.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -205,23 +205,22 @@ nutrition:
     ratios:
       oligos: 1.201
       fructose: 0.456
-      polyols: 0.273
+      polyols: 0.239
       lactose: 0
     perServing:
       fructan_g: 0.218
       gos_g: 0.065
       excessFructose_g: 0.068
       lactose_g: 0
-      sorbitol_g: 0.055
-      mannitol_g: 0.05
-      total_g: 0.456
+      sorbitol_g: 0.048
+      mannitol_g: 0.004
+      total_g: 0.403
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

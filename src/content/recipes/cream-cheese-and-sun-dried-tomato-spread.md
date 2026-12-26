@@ -33,8 +33,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1788
+    energyKcal: 433
+    energyKj: 1813
     protein_g: 10.1
     fat_g: 37.9
     satFat_g: 20.5
@@ -64,19 +64,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.5
-    nr: 36.6
-    lim: 28.1
+    nrf: 8.4
+    nr: 36.1
+    lim: 27.8
     penalties:
-      satFat: 24
+      satFat: 23.7
       freeSugar: 0
       sodium: 4.1
     coverage: 1
     energySources:
       - name: "plain cream cheese"
-        pct: 81
+        pct: 80
       - name: "sun-dried tomatoes in oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -93,7 +93,7 @@ nutrition:
     vitB6: 11
   processing:
     minimallyProcessedPct: 0
-    ultraProcessedPct: 81.3
+    ultraProcessedPct: 80.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

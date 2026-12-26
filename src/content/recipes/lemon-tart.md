@@ -101,7 +101,7 @@ ingredients:
     quantity: 2
     item: zest of lemons
     grams: 8
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: boiled
     prep: blended
@@ -165,19 +165,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 755
-    energyKj: 3158
+    energyKcal: 776
+    energyKj: 3247
     protein_g: 10.5
     fat_g: 37.6
     satFat_g: 8.9
-    carbs_g: 102.5
+    carbs_g: 101.7
     fiber_g: 5.6
-    sugar_g: 57.5
+    sugar_g: 57.2
     sodium_mg: 16
-    availableCarb_g: 96.9
+    availableCarb_g: 96.2
   glycemic:
     gi: 60
-    gl: 57
+    gl: 56
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -195,21 +195,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2.3
-    nr: 22.4
-    lim: 20.1
+    nrf: 2.2
+    nr: 21.7
+    lim: 19.5
     penalties:
-      satFat: 5.9
-      freeSugar: 14.2
+      satFat: 5.7
+      freeSugar: 13.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "raw cashews"
         pct: 17
       - name: "+ 2 tbsp raw honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -220,7 +220,7 @@ nutrition:
     selenium: 34
     phosphorus: 28
     zinc: 27
-    thiamin: 26
+    thiamin: 25
     iron: 23
     niacin: 22
     vitC: 21
@@ -229,8 +229,8 @@ nutrition:
     pantothenicAcid: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 94.8
-    ultraProcessedPct: 5.2
+    minimallyProcessedPct: 94.6
+    ultraProcessedPct: 5.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -240,21 +240,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.136
+    load: 26.127
     estimatedShare: 0
     ratios:
-      oligos: 3.579
-      fructose: 26.136
+      oligos: 3.577
+      fructose: 26.127
       polyols: 0.104
       lactose: 0
     perServing:
       fructan_g: 0.299
       gos_g: 0.767
-      excessFructose_g: 3.92
+      excessFructose_g: 3.919
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.021
-      total_g: 5.007
+      total_g: 5.006
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -265,6 +265,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -182,23 +182,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 663
-    energyKj: 2772
-    protein_g: 18.1
+    energyKcal: 642
+    energyKj: 2686
+    protein_g: 17.8
     fat_g: 5.3
     satFat_g: 0.6
-    carbs_g: 141.5
+    carbs_g: 137.2
     fiber_g: 12.1
-    sugar_g: 43.3
+    sugar_g: 43
     sodium_mg: 1590
-    availableCarb_g: 128.6
+    availableCarb_g: 124.4
   glycemic:
     gi: 50
-    gl: 63
+    gl: 61
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: C
     points: 4
@@ -206,20 +206,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.035
   balance:
     score: 6
     band: moderate
-    nrf: 35.1
-    nr: 56.2
-    lim: 21.1
+    nrf: 36.1
+    nr: 57.9
+    lim: 21.7
     penalties:
-      satFat: 0.4
-      freeSugar: 10.2
-      sodium: 10.4
+      satFat: 0.5
+      freeSugar: 10.5
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "brown rice noodles"
@@ -227,7 +227,7 @@ nutrition:
       - name: "chickpeas"
         pct: 16
       - name: "coconut aminos"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -251,7 +251,7 @@ nutrition:
     calcium: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 85.7
+    minimallyProcessedPct: 86.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -260,21 +260,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.157
+    load: 12.162
     estimatedShare: 0.114
     ratios:
-      oligos: 12.157
-      fructose: 9.489
-      polyols: 2.312
+      oligos: 12.162
+      fructose: 9.469
+      polyols: 2.331
       lactose: 0.236
     perServing:
-      fructan_g: 2.103
+      fructan_g: 2.104
       gos_g: 0.551
-      excessFructose_g: 1.423
+      excessFructose_g: 1.42
       lactose_g: 0.236
-      sorbitol_g: 0.462
-      mannitol_g: 0.072
-      total_g: 4.847
+      sorbitol_g: 0.466
+      mannitol_g: 0.373
+      total_g: 5.15
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -286,6 +286,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

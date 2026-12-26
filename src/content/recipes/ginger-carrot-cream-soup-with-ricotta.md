@@ -87,7 +87,7 @@ ingredients:
     item: olive oil
     grams: 94.5
     milliliters: 103.5076
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 400 ml water
@@ -145,15 +145,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1876
-    protein_g: 2.8
+    energyKcal: 449
+    energyKj: 1880
+    protein_g: 2.7
     fat_g: 39.5
-    satFat_g: 5.8
+    satFat_g: 6.2
     carbs_g: 22.3
     fiber_g: 3.2
     sugar_g: 8.9
-    sodium_mg: 102
+    sodium_mg: 105
     availableCarb_g: 19
   glycemic:
     gi: 55
@@ -169,18 +169,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.7
-    nr: 38.2
-    lim: 7.5
+    nrf: 29.7
+    nr: 37.7
+    lim: 8
     penalties:
-      satFat: 6.5
+      satFat: 6.9
       freeSugar: 0
       sodium: 1
     coverage: 1
@@ -195,12 +195,11 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 74
-    vitE: 50
+    vitE: 47
     vitK: 30
-    manganese: 13
+    manganese: 14
+    copper: 13
     vitB6: 12
-    copper: 12
-    thiamin: 10
     niacin: 10
   processing:
     minimallyProcessedPct: 87.8
@@ -214,21 +213,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.896
+    load: 4.906
     estimatedShare: 0.043
     ratios:
-      oligos: 4.896
-      fructose: 0.024
-      polyols: 0.875
+      oligos: 4.906
+      fructose: 0.007
+      polyols: 4.537
       lactose: 0.268
     perServing:
-      fructan_g: 0.923
+      fructan_g: 0.925
       gos_g: 0.079
-      excessFructose_g: 0.004
+      excessFructose_g: 0.001
       lactose_g: 0.268
-      sorbitol_g: 0
-      mannitol_g: 0.175
-      total_g: 1.449
+      sorbitol_g: 0.094
+      mannitol_g: 0.907
+      total_g: 2.275
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -236,7 +235,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -244,7 +242,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

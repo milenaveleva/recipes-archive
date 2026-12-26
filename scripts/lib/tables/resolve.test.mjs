@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { atwaterEnergy, dropOutliers, median, resolveFood, toWaterBasis, weightedMedian } from './resolve.mjs';
+import { atwaterEnergy, dropOutliers, FIBRE_2011_25, median, resolveFood, toWaterBasis, weightedMedian } from './resolve.mjs';
 
 const rec = (source, per100g, quality = {}) => ({ source, code: '1', per100g, quality });
 
@@ -100,5 +100,30 @@ describe('resolveFood', () => {
     expect(resolveFood([rec('A', { fat_g: 4 }), rec('B', { fat_g: 4.5 })]).contested).toEqual({});
     // below the noise floor (1 g) a wide relative spread is not flagged
     expect(resolveFood([rec('A', { fat_g: 0.1 }), rec('B', { fat_g: 0.5 })]).contested).toEqual({});
+  });
+});
+
+describe('resolveFood: definition-driven fields', () => {
+  const withMethod = (r, fiberMethod) => ({ ...r, fiberMethod });
+  it('leaves out an AOAC 2011.25 fibre beside a classic-method value', () => {
+    const r = resolveFood([
+      withMethod(rec('A', { water_g: 80, protein_g: 2, fat_g: 0.1, carbs_g: 16, fiber_g: 12 }), FIBRE_2011_25),
+      rec('B', { water_g: 80, protein_g: 2, fat_g: 0.1, carbs_g: 16, fiber_g: 1.5 }),
+      rec('C', { water_g: 80, protein_g: 2, fat_g: 0.1, carbs_g: 16, fiber_g: 1.7 }),
+    ]);
+    expect(r.per100g.fiber_g).toBeGreaterThanOrEqual(1.5);
+    expect(r.per100g.fiber_g).toBeLessThanOrEqual(1.7);
+  });
+  it('takes carbohydrate, fibre and sugars together from one reference member when they spread by definition', () => {
+    const r = resolveFood([
+      rec('A', { water_g: 20, protein_g: 1.5, fat_g: 0.6, carbs_g: 78, fiber_g: 24, sugar_g: 28 }),
+      rec('B', { water_g: 20, protein_g: 1.5, fat_g: 0.6, carbs_g: 78, fiber_g: 5.8, sugar_g: 60 }),
+    ], { referenceRank: (t) => (t.source === 'A' ? 0 : 1) });
+    expect(r.per100g).toMatchObject({ carbs_g: 78, fiber_g: 24, sugar_g: 28 });
+    expect(r.resolved.fiber_g.reference).toBe('A:1');
+  });
+  it('clamps fibre to total carbohydrate', () => {
+    const r = resolveFood([rec('A', { water_g: 80, protein_g: 1, fat_g: 0, carbs_g: 2, fiber_g: 3 })]);
+    expect(r.per100g.fiber_g).toBe(r.per100g.carbs_g);
   });
 });

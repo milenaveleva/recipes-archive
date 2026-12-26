@@ -117,6 +117,8 @@ interface FoodClass {
   fv?: boolean;
   matrix?: string;
   aromatic?: boolean;
+  /** The free-sugar rule that classified the food (`reviewed` for a hand-reviewed class). */
+  fsRule?: string;
 }
 
 export const PARAMS = paramsData as unknown as FiiParameters;

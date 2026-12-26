@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 250
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 200 g carrots
@@ -103,26 +103,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 314
-    energyKj: 1315
-    protein_g: 11.3
-    fat_g: 12.8
+    energyKcal: 296
+    energyKj: 1239
+    protein_g: 10.8
+    fat_g: 12.3
     satFat_g: 1.7
-    carbs_g: 42.4
-    fiber_g: 8.1
-    sugar_g: 3.1
-    sodium_mg: 93
-    availableCarb_g: 34.3
+    carbs_g: 39.5
+    fiber_g: 7.7
+    sugar_g: 2.8
+    sodium_mg: 94
+    availableCarb_g: 31.8
   glycemic:
     gi: 55
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -134,34 +134,39 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.4
-    nr: 58.4
-    lim: 4
+    nrf: 55.3
+    nr: 59.4
+    lim: 4.2
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 61
+        pct: 59
       - name: "sunflower seeds"
-        pct: 18
+        pct: 19
       - name: "peanut butter"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 35
+    manganese: 78
+    copper: 49
+    vitE: 34
     vitA: 33
-    magnesium: 31
-    copper: 31
-    manganese: 20
-    niacin: 19
-    iron: 18
-    thiamin: 13
+    magnesium: 29
+    thiamin: 26
+    niacin: 22
+    phosphorus: 20
+    zinc: 19
+    iron: 16
+    vitB6: 14
+    pantothenicAcid: 13
+    selenium: 10
   processing:
-    minimallyProcessedPct: 99.7
+    minimallyProcessedPct: 99.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -170,21 +175,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.619
-    estimatedShare: 0.149
+    load: 3.697
+    estimatedShare: 0.145
     ratios:
-      oligos: 3.619
+      oligos: 3.697
       fructose: 0.01
-      polyols: 0.4
+      polyols: 2.074
       lactose: 0
     perServing:
-      fructan_g: 0.687
-      gos_g: 0.199
+      fructan_g: 0.714
+      gos_g: 0.195
       excessFructose_g: 0.002
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.08
-      total_g: 0.968
+      sorbitol_g: 0.043
+      mannitol_g: 0.415
+      total_g: 1.368
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -192,13 +197,17 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

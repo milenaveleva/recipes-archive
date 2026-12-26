@@ -66,8 +66,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 48
-    energyKj: 199
+    energyKcal: 52
+    energyKj: 217
     protein_g: 0.5
     fat_g: 0.1
     satFat_g: 0
@@ -90,27 +90,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 17.8
-    nr: 58.6
-    lim: 40.9
+    score: 4
+    band: low
+    nrf: 16
+    nr: 53.5
+    lim: 37.5
     penalties:
-      satFat: 0.3
-      freeSugar: 39.4
-      sodium: 1.2
-    coverage: 1
+      satFat: 0.2
+      freeSugar: 36.2
+      sodium: 1.1
+    coverage: 0.82
     energySources:
       - name: "simple syrup"
-        pct: 67
-      - name: "cucumbers"
-        pct: 17
+        pct: 61
       - name: "lime juice"
-        pct: 16
+        pct: 21
+      - name: "cucumbers"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -130,7 +130,7 @@ nutrition:
     ratios:
       oligos: 0.064
       fructose: 0.432
-      polyols: 0.281
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 0.013
@@ -138,14 +138,12 @@ nutrition:
       excessFructose_g: 0.065
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.056
-      total_g: 0.134
+      mannitol_g: 0.004
+      total_g: 0.082
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -51,7 +51,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -87,15 +87,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 661
+    energyKcal: 160
+    energyKj: 668
     protein_g: 2.1
-    fat_g: 10.7
-    satFat_g: 4.2
+    fat_g: 10.6
+    satFat_g: 4.3
     carbs_g: 15.4
     fiber_g: 3.2
     sugar_g: 7.2
-    sodium_mg: 469
+    sodium_mg: 472
     availableCarb_g: 12.2
   glycemic:
     gi: 30
@@ -118,11 +118,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.4
-    nr: 76.9
-    lim: 26.4
+    nrf: 51.1
+    nr: 77.7
+    lim: 26.6
     penalties:
-      satFat: 13.1
+      satFat: 13.4
       freeSugar: 0.4
       sodium: 12.9
     coverage: 1
@@ -130,21 +130,21 @@ nutrition:
       - name: "olive oil"
         pct: 38
       - name: "reduced-fat coconut milk"
-        pct: 21
+        pct: 22
       - name: "carrots"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 64
+    vitA: 65
+    manganese: 15
     copper: 14
-    manganese: 14
     vitK: 13
+    vitE: 11
     vitB6: 11
-    vitE: 10
   processing:
-    minimallyProcessedPct: 75
-    ultraProcessedPct: 25
+    minimallyProcessedPct: 73.5
+    ultraProcessedPct: 26.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -155,28 +155,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.449
+    load: 11.457
     estimatedShare: 0.109
     ratios:
-      oligos: 11.449
-      fructose: 0.05
-      polyols: 0.75
+      oligos: 11.457
+      fructose: 0
+      polyols: 3.889
       lactose: 0
     perServing:
-      fructan_g: 2.171
+      fructan_g: 2.173
       gos_g: 0.13
-      excessFructose_g: 0.007
+      excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.15
-      total_g: 2.459
+      sorbitol_g: 0.081
+      mannitol_g: 0.778
+      total_g: 3.161
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

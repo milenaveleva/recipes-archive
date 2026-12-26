@@ -164,9 +164,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 713
-    energyKj: 2982
-    protein_g: 26.1
+    energyKcal: 736
+    energyKj: 3080
+    protein_g: 26
     fat_g: 52.5
     satFat_g: 5.6
     carbs_g: 42
@@ -188,28 +188,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 29.4
-    nr: 40.1
-    lim: 10.7
+    nrf: 27.1
+    nr: 37.5
+    lim: 10.4
     penalties:
-      satFat: 3.9
-      freeSugar: 5.2
+      satFat: 3.8
+      freeSugar: 5.1
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 43
+        pct: 41
       - name: "extra firm tofu"
-        pct: 26
+        pct: 28
       - name: "honey"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -218,8 +218,8 @@ nutrition:
     selenium: 60
     vitK: 57
     calcium: 51
-    vitE: 48
     pantothenicAcid: 41
+    vitE: 38
     niacin: 37
     iron: 33
     vitC: 30
@@ -234,7 +234,7 @@ nutrition:
     folate: 12
     vitA: 11
   processing:
-    minimallyProcessedPct: 71.7
+    minimallyProcessedPct: 70.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -270,6 +270,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

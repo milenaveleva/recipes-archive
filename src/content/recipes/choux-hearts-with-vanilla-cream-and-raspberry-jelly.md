@@ -219,23 +219,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 222
-    energyKj: 929
-    protein_g: 4.8
+    energyKcal: 220
+    energyKj: 921
+    protein_g: 4.7
     fat_g: 10.6
     satFat_g: 1.8
-    carbs_g: 27.8
-    fiber_g: 2.4
-    sugar_g: 14.4
+    carbs_g: 27.4
+    fiber_g: 2.2
+    sugar_g: 14.2
     sodium_mg: 36
-    availableCarb_g: 25.4
+    availableCarb_g: 25.2
   glycemic:
     gi: 67
     gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 5
@@ -249,11 +249,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.1
-    nr: 27.7
-    lim: 15.6
+    nrf: 11.9
+    nr: 27.6
+    lim: 15.7
     penalties:
-      satFat: 4.1
+      satFat: 4.2
       freeSugar: 10.8
       sodium: 0.7
     coverage: 1
@@ -261,9 +261,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 22
       - name: "honey"
-        pct: 20
+        pct: 21
       - name: "whole-wheat flour"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -273,8 +273,8 @@ nutrition:
     copper: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 83.4
-    ultraProcessedPct: 10.3
+    minimallyProcessedPct: 83.2
+    ultraProcessedPct: 10.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -59,7 +59,7 @@ ingredients:
     quantity: 2
     item: slices whole-wheat bread
     grams: 64
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -89,23 +89,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1203
-    protein_g: 11.9
-    fat_g: 16.8
-    satFat_g: 3.9
-    carbs_g: 25
-    fiber_g: 6.4
-    sugar_g: 3
-    sodium_mg: 209
-    availableCarb_g: 18.5
+    energyKcal: 280
+    energyKj: 1170
+    protein_g: 12.2
+    fat_g: 17.4
+    satFat_g: 4
+    carbs_g: 22.4
+    fiber_g: 7.6
+    sugar_g: 3.2
+    sodium_mg: 243
+    availableCarb_g: 14.6
   glycemic:
-    gi: 50
+    gi: 64
     gl: 9
-    giBand: low
+    giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -2
@@ -113,85 +113,83 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 38.6
-    nr: 49.1
-    lim: 10.6
+    nrf: 42.8
+    nr: 54.5
+    lim: 11.7
     penalties:
-      satFat: 6.7
-      freeSugar: 0.7
-      sodium: 3.2
+      satFat: 7.1
+      freeSugar: 0.9
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 42
+        pct: 44
       - name: "slices whole-wheat bread"
-        pct: 29
+        pct: 27
       - name: "eggs"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 57
-    selenium: 55
-    pantothenicAcid: 40
-    copper: 34
-    manganese: 33
-    riboflavin: 29
-    niacin: 28
-    folate: 28
+    vitK: 59
+    selenium: 44
+    pantothenicAcid: 39
+    manganese: 39
+    riboflavin: 32
+    copper: 32
+    niacin: 31
+    folate: 29
     choline: 27
-    vitB6: 24
+    vitB6: 23
+    vitE: 19
     vitC: 18
-    phosphorus: 17
-    thiamin: 16
+    thiamin: 18
+    phosphorus: 18
+    zinc: 17
     vitB12: 16
-    zinc: 16
-    vitE: 15
-    iron: 15
-    potassium: 14
-    magnesium: 13
+    potassium: 15
+    magnesium: 14
+    iron: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 70.5
-    ultraProcessedPct: 29.5
+    minimallyProcessedPct: 72.5
+    ultraProcessedPct: 27.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.17
-    estimatedShare: 0.002
+    load: 2.593
+    estimatedShare: 0
     ratios:
-      oligos: 2.17
-      fructose: 1.007
-      polyols: 0.875
-      lactose: 0.004
+      oligos: 2.098
+      fructose: 2.511
+      polyols: 0.75
+      lactose: 0.003
     perServing:
-      fructan_g: 0.394
-      gos_g: 0.095
-      excessFructose_g: 0.151
-      lactose_g: 0.004
-      sorbitol_g: 0.035
-      mannitol_g: 0.175
-      total_g: 0.854
+      fructan_g: 0.381
+      gos_g: 0.086
+      excessFructose_g: 0.377
+      lactose_g: 0.003
+      sorbitol_g: 0.016
+      mannitol_g: 0.15
+      total_g: 1.014
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

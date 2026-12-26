@@ -56,9 +56,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -147,12 +147,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1157
-    protein_g: 11.9
+    energyKcal: 276
+    energyKj: 1153
+    protein_g: 11.8
     fat_g: 9.5
     satFat_g: 1.4
-    carbs_g: 38.9
+    carbs_g: 38.8
     fiber_g: 6.4
     sugar_g: 2.9
     sodium_mg: 110
@@ -166,7 +166,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -178,17 +178,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
-    nr: 38.7
+    nrf: 34.1
+    nr: 39.1
     lim: 5
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0.7
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 37
+        pct: 36
       - name: "whole-wheat pitas"
         pct: 25
       - name: "extra virgin olive oil"
@@ -197,20 +197,20 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 56
-    copper: 52
-    thiamin: 23
-    selenium: 23
+    copper: 54
+    selenium: 25
+    thiamin: 24
     niacin: 22
     iron: 19
-    vitB6: 16
+    vitB6: 17
     zinc: 16
     folate: 15
     phosphorus: 15
     vitE: 11
-    magnesium: 10
+    magnesium: 11
   processing:
-    minimallyProcessedPct: 75.5
-    ultraProcessedPct: 24.5
+    minimallyProcessedPct: 75
+    ultraProcessedPct: 25
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -220,11 +220,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.217
+    load: 10.215
     estimatedShare: 0.25
     ratios:
-      oligos: 10.217
-      fructose: 1.222
+      oligos: 10.215
+      fructose: 1.217
       polyols: 0.01
       lactose: 0.003
     perServing:
@@ -234,7 +234,7 @@ nutrition:
       lactose_g: 0.003
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.487
+      total_g: 2.486
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

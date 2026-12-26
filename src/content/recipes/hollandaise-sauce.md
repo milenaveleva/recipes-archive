@@ -91,12 +91,12 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1567
+    energyKcal: 373
+    energyKj: 1560
     protein_g: 2.1
     fat_g: 40.1
     satFat_g: 6.4
-    carbs_g: 1
+    carbs_g: 0.9
     fiber_g: 0
     sugar_g: 0.3
     sodium_mg: 47
@@ -121,17 +121,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.6
-    nr: 19.8
+    nrf: 10.7
+    nr: 19.9
     lim: 9.2
     penalties:
-      satFat: 8.5
+      satFat: 8.6
       freeSugar: 0.1
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 88
+        pct: 89
       - name: "egg yolks"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,7 +173,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

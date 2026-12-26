@@ -161,16 +161,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1137
+    energyKcal: 271
+    energyKj: 1134
     protein_g: 4.7
     fat_g: 18.4
     satFat_g: 5.6
-    carbs_g: 23.3
+    carbs_g: 23.1
     fiber_g: 2.7
-    sugar_g: 15.7
+    sugar_g: 15.6
     sodium_mg: 48
-    availableCarb_g: 20.5
+    availableCarb_g: 20.4
   glycemic:
     gi: 49
     gl: 10
@@ -191,21 +191,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.5
-    nr: 30.8
+    nrf: 8.6
+    nr: 30.9
     lim: 22.3
     penalties:
       satFat: 10.3
-      freeSugar: 11.3
+      freeSugar: 11.2
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 32
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 22
       - name: "honey"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -218,8 +218,8 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 61.4
-    ultraProcessedPct: 38.6
+    minimallyProcessedPct: 62.4
+    ultraProcessedPct: 37.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -254,7 +254,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

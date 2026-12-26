@@ -102,14 +102,14 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1116
+    energyKcal: 261
+    energyKj: 1092
     protein_g: 14.2
     fat_g: 15.4
     satFat_g: 3.9
     carbs_g: 18.4
     fiber_g: 3.7
-    sugar_g: 7.2
+    sugar_g: 7
     sodium_mg: 2109
     availableCarb_g: 14.6
   glycemic:
@@ -133,21 +133,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 0.4
-    nr: 42.6
-    lim: 42.3
+    nrf: 0.1
+    nr: 43.3
+    lim: 43.2
     penalties:
-      satFat: 7.3
+      satFat: 7.5
       freeSugar: 0.6
-      sodium: 34.4
+      sodium: 35.1
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 36
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "slices whole-grain sourdough bread"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,39 +166,38 @@ nutrition:
     magnesium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 66
-    ultraProcessedPct: 8.4
+    minimallyProcessedPct: 67.5
+    ultraProcessedPct: 8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.7
-    estimatedShare: 0
+    load: 4.092
+    estimatedShare: 0.978
     ratios:
       oligos: 1.975
       fructose: 0.36
       polyols: 0.072
-      lactose: 2.7
+      lactose: 4.092
     perServing:
       fructan_g: 0.3
       gos_g: 0.158
       excessFructose_g: 0.054
-      lactose_g: 2.7
+      lactose_g: 4.092
       sorbitol_g: 0
       mannitol_g: 0.014
-      total_g: 3.227
+      total_g: 4.619
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -208,6 +207,7 @@ nutrition:
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

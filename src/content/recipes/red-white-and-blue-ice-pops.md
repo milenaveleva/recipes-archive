@@ -21,7 +21,7 @@ ingredients:
     item: strawberries
     note: hulled and chopped
     grams: 170
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp plus 2 tsp sugar, divided
@@ -74,14 +74,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 286
+    energyKcal: 71
+    energyKj: 298
     protein_g: 0.7
     fat_g: 2.8
     satFat_g: 2.3
     carbs_g: 11.5
     fiber_g: 1.3
-    sugar_g: 9.2
+    sugar_g: 9.4
     sodium_mg: 2
     availableCarb_g: 10.2
   glycemic:
@@ -102,19 +102,19 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 27.4
-    nr: 58.2
-    lim: 30.8
+    nrf: 34.2
+    nr: 63.6
+    lim: 29.5
     penalties:
-      satFat: 16.9
-      freeSugar: 13.7
+      satFat: 16.2
+      freeSugar: 13.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 35
+        pct: 36
       - name: "plus 2 tsp sugar"
         pct: 26
       - name: "blueberries"
@@ -122,40 +122,39 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 23
+    vitC: 29
     manganese: 13
   processing:
-    minimallyProcessedPct: 64.9
-    ultraProcessedPct: 35.1
+    minimallyProcessedPct: 64
+    ultraProcessedPct: 36
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.045
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.384
     estimatedShare: 0
     ratios:
       oligos: 0.09
-      fructose: 1.045
+      fructose: 0.384
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.022
       gos_g: 0.004
-      excessFructose_g: 0.157
+      excessFructose_g: 0.058
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.183
+      total_g: 0.084
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

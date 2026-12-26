@@ -48,7 +48,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 216
     milliliters: 236.5888
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     eatenFraction: 0.3
     cooking: baked
@@ -99,14 +99,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 515
-    energyKj: 2156
-    protein_g: 31.2
-    fat_g: 41.9
-    satFat_g: 7.6
+    energyKcal: 465
+    energyKj: 1946
+    protein_g: 29.7
+    fat_g: 37.8
+    satFat_g: 6.9
     carbs_g: 1.6
     fiber_g: 0.4
-    sugar_g: 1.2
+    sugar_g: 1
     sodium_mg: 92
     availableCarb_g: 1.2
   glycemic:
@@ -130,29 +130,29 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.2
-    nr: 34.4
-    lim: 8.2
+    nrf: 29.2
+    nr: 37.5
+    lim: 8.3
     penalties:
       satFat: 7.4
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 61
+        pct: 57
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 21
       - name: "garlic-infused olive oil"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 174
-    niacin: 115
+    niacin: 114
     vitD: 67
     selenium: 66
-    vitE: 56
+    vitE: 57
     vitB6: 52
     pantothenicAcid: 39
     vitK: 34
@@ -197,11 +197,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

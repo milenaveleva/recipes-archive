@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -100,26 +100,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 778
-    energyKj: 3255
-    protein_g: 43.1
-    fat_g: 48.9
+    energyKcal: 774
+    energyKj: 3238
+    protein_g: 42
+    fat_g: 49
     satFat_g: 23.9
-    carbs_g: 44.3
-    fiber_g: 8.2
-    sugar_g: 15.9
-    sodium_mg: 1292
-    availableCarb_g: 36
+    carbs_g: 45.2
+    fiber_g: 7.9
+    sugar_g: 16.8
+    sodium_mg: 1290
+    availableCarb_g: 37.2
   glycemic:
     gi: 34
-    gl: 11
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -131,21 +131,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.3
-    nr: 43.9
-    lim: 22.6
+    nrf: 22.5
+    nr: 45.2
+    lim: 22.7
     penalties:
-      satFat: 15.4
+      satFat: 15.5
       freeSugar: 0
       sodium: 7.2
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 45
+        pct: 44
       - name: "chickpeas"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -153,25 +153,25 @@ nutrition:
     calcium: 73
     phosphorus: 73
     selenium: 62
-    niacin: 53
     riboflavin: 52
+    niacin: 52
     vitB12: 52
     zinc: 46
+    vitC: 42
     copper: 42
+    vitA: 37
     folate: 37
-    vitC: 35
     vitK: 31
-    vitA: 30
     pantothenicAcid: 29
     vitE: 26
     magnesium: 25
     vitB6: 24
     thiamin: 21
-    potassium: 20
-    iron: 16
+    potassium: 21
+    iron: 15
     choline: 12
   processing:
-    minimallyProcessedPct: 55.5
+    minimallyProcessedPct: 55.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -180,33 +180,32 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.008
-    estimatedShare: 0
+    load: 5.125
+    estimatedShare: 0.78
     ratios:
-      oligos: 5.008
+      oligos: 5.014
       fructose: 3.324
-      polyols: 0.75
-      lactose: 3.733
+      polyols: 0.053
+      lactose: 5.125
     perServing:
-      fructan_g: 0.9
+      fructan_g: 0.902
       gos_g: 0.329
       excessFructose_g: 0.499
-      lactose_g: 3.733
+      lactose_g: 5.125
       sorbitol_g: 0.004
-      mannitol_g: 0.15
-      total_g: 5.616
+      mannitol_g: 0.011
+      total_g: 6.87
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

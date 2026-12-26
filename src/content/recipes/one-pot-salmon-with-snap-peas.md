@@ -137,16 +137,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 611
-    energyKj: 2557
-    protein_g: 31.4
-    fat_g: 20.9
-    satFat_g: 4.4
-    carbs_g: 72.3
+    energyKcal: 531
+    energyKj: 2222
+    protein_g: 25.6
+    fat_g: 16.4
+    satFat_g: 3.4
+    carbs_g: 72.2
     fiber_g: 3.5
-    sugar_g: 9.2
+    sugar_g: 8.9
     sodium_mg: 699
-    availableCarb_g: 68.6
+    availableCarb_g: 68.5
   glycemic:
     gi: 69
     gl: 47
@@ -155,42 +155,42 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
     score: 5
     band: moderate
-    nrf: 25.6
-    nr: 36.4
-    lim: 10.8
+    nrf: 28.2
+    nr: 39.6
+    lim: 11.5
     penalties:
-      satFat: 3.6
-      freeSugar: 2.2
-      sodium: 5
+      satFat: 3.2
+      freeSugar: 2.6
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 47
+        pct: 53
       - name: "skinless salmon fillet"
-        pct: 39
+        pct: 31
       - name: "toasted sesame oil"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 141
     vitB12: 131
-    niacin: 110
+    niacin: 104
     vitB6: 63
-    pantothenicAcid: 47
+    pantothenicAcid: 52
     selenium: 45
     vitD: 44
     thiamin: 41
@@ -207,7 +207,7 @@ nutrition:
     iron: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: true
@@ -222,24 +222,24 @@ nutrition:
     estimatedShare: 0.28
     ratios:
       oligos: 0.551
-      fructose: 0.379
+      fructose: 0.369
       polyols: 0.033
       lactose: 0
     perServing:
       fructan_g: 0.086
       gos_g: 0.058
-      excessFructose_g: 0.057
+      excessFructose_g: 0.055
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0
-      total_g: 0.208
+      total_g: 0.206
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

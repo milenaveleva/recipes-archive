@@ -99,19 +99,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2438
-    protein_g: 16.1
-    fat_g: 21.9
+    energyKcal: 566
+    energyKj: 2368
+    protein_g: 15.6
+    fat_g: 21.7
     satFat_g: 2.8
-    carbs_g: 84.5
-    fiber_g: 7.9
-    sugar_g: 9.9
+    carbs_g: 81
+    fiber_g: 7.8
+    sugar_g: 9.8
     sodium_mg: 214
-    availableCarb_g: 76.6
+    availableCarb_g: 73.2
   glycemic:
     gi: 64
-    gl: 48
+    gl: 46
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -129,28 +129,28 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.4
-    nr: 37.5
-    lim: 4.1
+    nrf: 33.7
+    nr: 37.9
+    lim: 4.2
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 48
+        pct: 47
       - name: "soy cooking cream"
         pct: 20
       - name: "chickpeas"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 109
     copper: 75
-    niacin: 62
-    vitE: 52
+    niacin: 61
+    vitE: 49
     magnesium: 35
     thiamin: 34
     phosphorus: 30
@@ -164,9 +164,9 @@ nutrition:
     vitK: 14
     vitC: 13
   processing:
-    minimallyProcessedPct: 74.9
-    ultraProcessedPct: 19.6
-    band: moderately-processed
+    minimallyProcessedPct: 73.6
+    ultraProcessedPct: 20.3
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "soy cooking cream"
@@ -200,7 +200,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

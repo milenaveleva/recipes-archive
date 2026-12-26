@@ -114,12 +114,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1122
+    energyKcal: 272
+    energyKj: 1136
     protein_g: 6.7
     fat_g: 14.1
     satFat_g: 2.1
-    carbs_g: 30.8
+    carbs_g: 31.4
     fiber_g: 3.6
     sugar_g: 16.3
     sodium_mg: 92
@@ -144,19 +144,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.8
-    nr: 35.2
-    lim: 16.4
+    nrf: 18.6
+    nr: 34.8
+    lim: 16.2
     penalties:
       satFat: 3.8
-      freeSugar: 11.1
+      freeSugar: 10.9
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 24
+        pct: 23
       - name: "honey"
-        pct: 20
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)

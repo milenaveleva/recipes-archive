@@ -111,10 +111,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 489
-    energyKj: 2047
-    protein_g: 29.6
-    fat_g: 25
+    energyKcal: 482
+    energyKj: 2015
+    protein_g: 28.3
+    fat_g: 24.9
     satFat_g: 3.7
     carbs_g: 39.5
     fiber_g: 5.2
@@ -135,16 +135,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
     score: 9
     band: high
-    nrf: 113.5
-    nr: 118.5
-    lim: 4.9
+    nrf: 113.1
+    nr: 118.1
+    lim: 5
     penalties:
       satFat: 3.8
       freeSugar: 0
@@ -152,18 +152,18 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 42
       - name: "cod fillet"
-        pct: 21
+        pct: 20
       - name: "red pointed peppers"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 329
-    vitE: 68
     vitK: 68
-    niacin: 51
+    vitE: 59
+    niacin: 50
     vitB6: 48
     manganese: 48
     vitA: 42
@@ -178,7 +178,7 @@ nutrition:
     iron: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 89.2
+    minimallyProcessedPct: 89
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -206,9 +206,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

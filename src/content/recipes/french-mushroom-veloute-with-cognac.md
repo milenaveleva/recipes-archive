@@ -139,9 +139,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1665
-    protein_g: 11
+    energyKcal: 400
+    energyKj: 1672
+    protein_g: 10.8
     fat_g: 21.7
     satFat_g: 2.8
     carbs_g: 42.4
@@ -157,8 +157,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 77
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -170,9 +170,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.2
-    nr: 33.6
-    lim: 13.4
+    nrf: 18.8
+    nr: 32.1
+    lim: 13.3
     penalties:
       satFat: 3.5
       freeSugar: 0.3
@@ -180,7 +180,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 30
       - name: "plant-based whipping cream"
@@ -193,8 +193,8 @@ nutrition:
     riboflavin: 61
     niacin: 55
     thiamin: 41
-    vitE: 39
     pantothenicAcid: 39
+    vitE: 34
     folate: 29
     phosphorus: 24
     zinc: 22
@@ -204,8 +204,8 @@ nutrition:
     magnesium: 14
     vitK: 11
   processing:
-    minimallyProcessedPct: 40.7
-    ultraProcessedPct: 21.7
+    minimallyProcessedPct: 41.9
+    ultraProcessedPct: 22
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -222,7 +222,7 @@ nutrition:
     ratios:
       oligos: 11.988
       fructose: 0.348
-      polyols: 10.496
+      polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 2.149
@@ -230,8 +230,8 @@ nutrition:
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
-      total_g: 4.85
+      mannitol_g: 2.242
+      total_g: 4.992
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

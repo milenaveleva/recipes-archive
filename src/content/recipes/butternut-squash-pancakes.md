@@ -91,19 +91,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1560
-    protein_g: 2.3
+    energyKcal: 392
+    energyKj: 1640
+    protein_g: 2.2
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 97.4
-    fiber_g: 6.1
-    sugar_g: 38.7
+    carbs_g: 97.9
+    fiber_g: 5.9
+    sugar_g: 38.5
     sodium_mg: 375
-    availableCarb_g: 91.3
+    availableCarb_g: 91.9
   glycemic:
     gi: 63
-    gl: 57
+    gl: 58
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -121,20 +121,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39
-    nr: 62.2
-    lim: 23.2
+    nrf: 36.9
+    nr: 59
+    lim: 22
     penalties:
       satFat: 0.1
-      freeSugar: 18.7
-      sodium: 4.4
+      freeSugar: 17.8
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 35
+        pct: 36
       - name: "cassava flour"
         pct: 28
-      - name: "butternut squash"
+      - name: "arrowroot flour"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -167,7 +167,7 @@ nutrition:
     load: 15.297
     estimatedShare: 0
     ratios:
-      oligos: 3.419
+      oligos: 3.418
       fructose: 15.296
       polyols: 9.013
       lactose: 0
@@ -178,7 +178,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 1.803
-      total_g: 4.808
+      total_g: 4.807
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

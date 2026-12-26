@@ -125,19 +125,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 620
-    energyKj: 2593
-    protein_g: 21.2
+    energyKcal: 615
+    energyKj: 2572
+    protein_g: 21
     fat_g: 25.9
     satFat_g: 5.2
-    carbs_g: 84.2
+    carbs_g: 81.7
     fiber_g: 12.7
-    sugar_g: 13
+    sugar_g: 12.9
     sodium_mg: 380
-    availableCarb_g: 69.4
+    availableCarb_g: 66.8
   glycemic:
     gi: 50
-    gl: 35
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -156,8 +156,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 46.8
+    nrf: 39.2
+    nr: 46.4
     lim: 7.1
     penalties:
       satFat: 4.2
@@ -168,9 +168,9 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 45
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "pine nuts"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -184,18 +184,18 @@ nutrition:
     pantothenicAcid: 34
     zinc: 34
     thiamin: 33
-    vitE: 32
     vitB6: 31
     phosphorus: 31
     folate: 29
+    vitE: 27
     iron: 23
     riboflavin: 22
     calcium: 17
     potassium: 16
     choline: 13
   processing:
-    minimallyProcessedPct: 84.3
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 84.8
+    ultraProcessedPct: 7.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -208,18 +208,18 @@ nutrition:
     load: 21.128
     estimatedShare: 0
     ratios:
-      oligos: 4.524
+      oligos: 4.534
       fructose: 4.028
       polyols: 21.128
       lactose: 0
     perServing:
-      fructan_g: 0.899
+      fructan_g: 0.902
       gos_g: 0.108
       excessFructose_g: 0.604
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 4.226
-      total_g: 5.837
+      total_g: 5.839
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -232,6 +232,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

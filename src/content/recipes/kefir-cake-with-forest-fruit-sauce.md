@@ -80,7 +80,7 @@ ingredients:
     item: finely grated lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -139,23 +139,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1038
-    protein_g: 7.2
+    energyKcal: 245
+    energyKj: 1027
+    protein_g: 7.1
     fat_g: 7.5
     satFat_g: 1.6
-    carbs_g: 39.9
-    fiber_g: 4.8
-    sugar_g: 10.5
+    carbs_g: 39.1
+    fiber_g: 4.6
+    sugar_g: 10
     sodium_mg: 116
-    availableCarb_g: 35
+    availableCarb_g: 34.5
   glycemic:
     gi: 57
     gl: 20
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: C
     points: 3
@@ -169,19 +169,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.8
-    nr: 34.7
-    lim: 9.9
+    nrf: 24.9
+    nr: 34.9
+    lim: 10
     penalties:
       satFat: 3.2
       freeSugar: 4.7
-      sodium: 2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
         pct: 53
       - name: "rapeseed oil"
-        pct: 16
+        pct: 17
       - name: "kefir"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -205,17 +205,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.471
+    load: 9.474
     estimatedShare: 0.772
     ratios:
-      oligos: 1.698
-      fructose: 2.674
+      oligos: 1.699
+      fructose: 2.677
       polyols: 6.797
       lactose: 1.569
     perServing:
       fructan_g: 0.355
       gos_g: 0.154
-      excessFructose_g: 0.401
+      excessFructose_g: 0.402
       lactose_g: 1.569
       sorbitol_g: 1.359
       mannitol_g: 0
@@ -227,8 +227,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -225,23 +225,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 761
-    energyKj: 3183
-    protein_g: 47.6
+    energyKcal: 745
+    energyKj: 3119
+    protein_g: 47.4
     fat_g: 25.3
     satFat_g: 8.5
-    carbs_g: 93.3
+    carbs_g: 92.6
     fiber_g: 20.7
-    sugar_g: 13.9
+    sugar_g: 14.1
     sodium_mg: 1361
-    availableCarb_g: 72.7
+    availableCarb_g: 71.6
   glycemic:
     gi: 40
     gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: 0
@@ -256,19 +256,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
-    nr: 56.6
-    lim: 14.8
+    nrf: 42.7
+    nr: 57.7
+    lim: 15.1
     penalties:
-      satFat: 5.6
+      satFat: 5.7
       freeSugar: 1.4
-      sodium: 7.8
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 46
+        pct: 44
       - name: "extra-firm tofu"
-        pct: 21
+        pct: 23
       - name: "green lentils"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -277,13 +277,13 @@ nutrition:
     selenium: 128
     copper: 124
     thiamin: 113
-    niacin: 101
+    niacin: 100
     manganese: 97
     calcium: 90
     folate: 70
     phosphorus: 68
     riboflavin: 64
-    iron: 56
+    iron: 57
     zinc: 53
     magnesium: 51
     vitB6: 49
@@ -295,8 +295,8 @@ nutrition:
     vitK: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 31.3
-    ultraProcessedPct: 45.7
+    minimallyProcessedPct: 31.1
+    ultraProcessedPct: 43.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -312,16 +312,16 @@ nutrition:
     ratios:
       oligos: 17.787
       fructose: 2.692
-      polyols: 1.366
-      lactose: 1.474
+      polyols: 1.154
+      lactose: 2.26
     perServing:
       fructan_g: 3.152
       gos_g: 0.838
       excessFructose_g: 0.404
-      lactose_g: 1.474
+      lactose_g: 2.26
       sorbitol_g: 0.029
-      mannitol_g: 0.273
-      total_g: 6.17
+      mannitol_g: 0.231
+      total_g: 6.914
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -332,8 +332,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch onion powder
@@ -168,15 +168,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 402
-    energyKj: 1683
+    energyKcal: 427
+    energyKj: 1787
     protein_g: 28.3
     fat_g: 23.7
     satFat_g: 10.2
     carbs_g: 29.1
     fiber_g: 7.7
     sugar_g: 14.1
-    sodium_mg: 939
+    sodium_mg: 940
     availableCarb_g: 21.4
   glycemic:
     gi: 34
@@ -199,13 +199,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.3
-    nr: 80.7
-    lim: 24.4
+    nrf: 53.3
+    nr: 76.3
+    lim: 23
     penalties:
-      satFat: 12.7
-      freeSugar: 1.6
-      sodium: 10.2
+      satFat: 11.9
+      freeSugar: 1.5
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -225,20 +225,20 @@ nutrition:
     iron: 47
     selenium: 46
     magnesium: 37
-    thiamin: 31
+    thiamin: 32
     phosphorus: 30
     vitB6: 29
+    vitC: 27
     zinc: 27
-    vitC: 26
-    folate: 24
-    potassium: 22
+    folate: 25
+    potassium: 23
     riboflavin: 21
     vitE: 18
     pantothenicAcid: 15
     vitA: 13
   processing:
-    minimallyProcessedPct: 14.1
-    ultraProcessedPct: 21.2
+    minimallyProcessedPct: 13.8
+    ultraProcessedPct: 21.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -252,17 +252,17 @@ nutrition:
     estimatedShare: 0.262
     ratios:
       oligos: 13.613
-      fructose: 4.303
+      fructose: 4.27
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.509
       gos_g: 0.341
-      excessFructose_g: 0.645
+      excessFructose_g: 0.64
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.496
+      total_g: 3.491
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

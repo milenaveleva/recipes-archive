@@ -40,7 +40,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 ml tahini, well stirred
@@ -105,11 +105,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 788
+    energyKcal: 189
+    energyKj: 789
     protein_g: 2.4
     fat_g: 10.8
-    satFat_g: 3.5
+    satFat_g: 3.6
     carbs_g: 21.1
     fiber_g: 1.7
     sugar_g: 12.9
@@ -135,29 +135,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.9
-    nr: 18.3
-    lim: 24.1
+    nrf: -5.8
+    nr: 18.4
+    lim: 24.3
     penalties:
-      satFat: 9.4
+      satFat: 9.6
       freeSugar: 13.6
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "bittersweet chocolate (60–70 % cocoa)"
-        pct: 36
+        pct: 35
       - name: "olive oil"
         pct: 16
       - name: "tahini"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 27
     manganese: 21
   processing:
-    minimallyProcessedPct: 64.1
-    ultraProcessedPct: 35.9
+    minimallyProcessedPct: 65.2
+    ultraProcessedPct: 34.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -187,7 +187,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp asafoetida
@@ -290,7 +290,7 @@ ingredients:
     item: butter beans
     note: dry
     grams: 47
-    fdcId: 175202
+    fdcId: 174252
     matchConfidence: medium
     cooking: boiled
     canned: true
@@ -318,23 +318,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 215
-    energyKj: 899
+    energyKcal: 218
+    energyKj: 912
     protein_g: 6.8
     fat_g: 10.5
-    satFat_g: 1.6
-    carbs_g: 28.2
-    fiber_g: 8
-    sugar_g: 8.4
-    sodium_mg: 668
-    availableCarb_g: 20.1
+    satFat_g: 1.7
+    carbs_g: 28.3
+    fiber_g: 8.3
+    sugar_g: 8.8
+    sodium_mg: 670
+    availableCarb_g: 19.9
   glycemic:
     gi: 43
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: 0
@@ -349,45 +349,45 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.8
-    nr: 92.1
-    lim: 18.2
+    nrf: 74.4
+    nr: 92.8
+    lim: 18.4
     penalties:
-      satFat: 3.6
+      satFat: 3.9
       freeSugar: 1.1
-      sodium: 13.5
+      sodium: 13.4
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 37
+      - name: "canned fire-roasted diced tomatoes"
+        pct: 11
       - name: "butter beans"
         pct: 11
-      - name: "brown rice flour"
-        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 88
-    manganese: 47
-    copper: 42
-    vitC: 40
+    vitK: 90
+    manganese: 48
+    vitC: 42
+    copper: 41
+    niacin: 27
     vitE: 26
-    niacin: 26
     vitB6: 25
-    iron: 24
-    vitA: 19
-    thiamin: 19
-    magnesium: 19
+    iron: 25
+    vitA: 20
+    thiamin: 20
+    magnesium: 20
     riboflavin: 18
-    folate: 16
-    potassium: 16
-    pantothenicAcid: 14
-    zinc: 12
-    phosphorus: 11
+    folate: 18
+    potassium: 17
+    pantothenicAcid: 16
+    phosphorus: 12
+    zinc: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 82.8
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 82.9
+    ultraProcessedPct: 2.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -398,21 +398,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.608
-    estimatedShare: 0.559
+    load: 6.22
+    estimatedShare: 0.709
     ratios:
-      oligos: 5.608
-      fructose: 3.945
-      polyols: 0.417
+      oligos: 6.22
+      fructose: 3.946
+      polyols: 0.442
       lactose: 0
     perServing:
-      fructan_g: 1.081
-      gos_g: 0.082
+      fructan_g: 1.072
+      gos_g: 0.275
       excessFructose_g: 0.592
       lactose_g: 0
       sorbitol_g: 0.023
-      mannitol_g: 0.083
-      total_g: 1.862
+      mannitol_g: 0.088
+      total_g: 2.05
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

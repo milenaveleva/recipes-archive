@@ -94,8 +94,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2017
+    energyKcal: 470
+    energyKj: 1968
     protein_g: 12.4
     fat_g: 20.1
     satFat_g: 3.3
@@ -125,9 +125,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39
-    nr: 43
-    lim: 4
+    nrf: 38.7
+    nr: 42.7
+    lim: 4.1
     penalties:
       satFat: 3.5
       freeSugar: 0
@@ -137,7 +137,7 @@ nutrition:
       - name: "floury potatoes"
         pct: 40
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "whole-wheat flour"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,13 +148,13 @@ nutrition:
     copper: 47
     vitC: 44
     niacin: 37
-    vitE: 28
     selenium: 27
     potassium: 26
     thiamin: 23
     pantothenicAcid: 23
     magnesium: 23
     phosphorus: 23
+    vitE: 22
     iron: 21
     choline: 18
     zinc: 18
@@ -190,7 +190,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

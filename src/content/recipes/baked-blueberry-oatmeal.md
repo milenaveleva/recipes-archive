@@ -81,7 +81,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 60
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 148 g blueberries
@@ -126,19 +126,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 531
-    energyKj: 2222
-    protein_g: 31.3
-    fat_g: 18.6
+    energyKcal: 540
+    energyKj: 2261
+    protein_g: 31
+    fat_g: 18.3
     satFat_g: 2
-    carbs_g: 68.5
-    fiber_g: 8.2
+    carbs_g: 67
+    fiber_g: 8.1
     sugar_g: 31.6
     sodium_mg: 410
-    availableCarb_g: 60.3
+    availableCarb_g: 59
   glycemic:
     gi: 56
-    gl: 34
+    gl: 33
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -156,40 +156,41 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
-    nr: 46.5
-    lim: 6.4
+    nrf: 38.6
+    nr: 44.8
+    lim: 6.2
     penalties:
-      satFat: 1.9
+      satFat: 1.8
       freeSugar: 1.1
-      sodium: 3.4
+      sodium: 3.3
     coverage: 1
     energySources:
-      - name: "rolled oats"
-        pct: 22
       - name: "hemp seeds"
-        pct: 21
+        pct: 22
+      - name: "rolled oats"
+        pct: 19
       - name: "pea protein powder"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 97
-    copper: 67
-    magnesium: 54
-    niacin: 51
-    iron: 51
-    phosphorus: 44
-    thiamin: 33
-    zinc: 24
+    manganese: 132
+    copper: 78
+    niacin: 53
+    magnesium: 53
+    phosphorus: 51
+    iron: 49
+    thiamin: 41
+    zinc: 31
     calcium: 19
-    vitB6: 14
+    vitB6: 17
     potassium: 14
     vitK: 13
+    pantothenicAcid: 13
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 73.4
-    ultraProcessedPct: 15.7
+    minimallyProcessedPct: 73.3
+    ultraProcessedPct: 16
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,21 +200,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.711
-    estimatedShare: 0.277
+    load: 2.755
+    estimatedShare: 0.273
     ratios:
-      oligos: 2.711
+      oligos: 2.755
       fructose: 1.822
       polyols: 0.451
       lactose: 0.014
     perServing:
-      fructan_g: 0.389
-      gos_g: 0.403
+      fructan_g: 0.404
+      gos_g: 0.401
       excessFructose_g: 0.273
       lactose_g: 0.014
       sorbitol_g: 0.09
       mannitol_g: 0
-      total_g: 1.17
+      total_g: 1.183
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -228,8 +229,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -102,8 +102,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1614
+    energyKcal: 378
+    energyKj: 1580
     protein_g: 9
     fat_g: 16
     satFat_g: 3.2
@@ -111,9 +111,9 @@ nutrition:
     fiber_g: 7
     sugar_g: 33.8
     sodium_mg: 96
-    availableCarb_g: 43.6
+    availableCarb_g: 41.6
   glycemic:
-    gi: 49
+    gi: 50
     gl: 21
     giBand: low
     glBand: high
@@ -132,21 +132,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16.3
-    nr: 28.5
-    lim: 12.2
+    nrf: 16.6
+    nr: 29
+    lim: 12.5
     penalties:
-      satFat: 4.1
-      freeSugar: 7
+      satFat: 4.2
+      freeSugar: 7.2
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "pears"
-        pct: 27
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "eggs"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -165,7 +165,7 @@ nutrition:
     vitB6: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 92.6
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -174,21 +174,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 72.244
+    load: 71.681
     estimatedShare: 0
     ratios:
       oligos: 0.62
       fructose: 51.543
-      polyols: 20.7
+      polyols: 20.138
       lactose: 0
     perServing:
       fructan_g: 0.13
       gos_g: 0.056
       excessFructose_g: 7.732
       lactose_g: 0
-      sorbitol_g: 4.14
+      sorbitol_g: 4.028
       mannitol_g: 0
-      total_g: 12.057
+      total_g: 11.945
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -196,7 +196,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

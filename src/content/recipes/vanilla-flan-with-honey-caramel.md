@@ -28,10 +28,10 @@ ingredients:
   - raw: 3 tbsp water
     group: Caramel
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: water
-    grams: 44.4
-    milliliters: 44.3604
+    grams: 60.1
+    milliliters: 60
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -86,25 +86,25 @@ ingredients:
   - raw: 1 tbsp vanilla extract
     group: Flan
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: vanilla extract
-    grams: 12.6
-    milliliters: 14.7868
+    grams: 17
+    milliliters: 20
     fdcId: 173471
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 919
+    energyKcal: 227
+    energyKj: 948
     protein_g: 4.5
     fat_g: 6.9
     satFat_g: 3.7
-    carbs_g: 34.9
+    carbs_g: 35
     fiber_g: 0.1
-    sugar_g: 34.3
+    sugar_g: 34.4
     sodium_mg: 72
-    availableCarb_g: 34.8
+    availableCarb_g: 34.9
   glycemic:
     gi: 64
     gl: 22
@@ -125,19 +125,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -25
-    nr: 15.1
-    lim: 40
+    nrf: -24.2
+    nr: 14.6
+    lim: 38.8
     penalties:
-      satFat: 8.3
-      freeSugar: 30.3
+      satFat: 8.1
+      freeSugar: 29.4
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "sugar"
         pct: 59
       - name: "eggs"
-        pct: 16
+        pct: 15
       - name: "reduced-fat coconut milk"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,8 +148,8 @@ nutrition:
     riboflavin: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 86.1
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 85.7
+    ultraProcessedPct: 11.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

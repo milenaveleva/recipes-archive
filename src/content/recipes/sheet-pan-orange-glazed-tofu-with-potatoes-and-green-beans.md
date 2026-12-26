@@ -49,7 +49,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper to taste
@@ -104,52 +104,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1463
+    energyKcal: 356
+    energyKj: 1489
     protein_g: 15.6
     fat_g: 12.7
-    satFat_g: 2
+    satFat_g: 2.1
     carbs_g: 48.5
-    fiber_g: 21.2
+    fiber_g: 7.4
     sugar_g: 18.9
-    sodium_mg: 204
-    availableCarb_g: 27.4
+    sodium_mg: 203
+    availableCarb_g: 41.1
   glycemic:
-    gi: 49
-    gl: 13
-    giBand: low
-    glBand: medium
+    gi: 65
+    gl: 26
+    giBand: medium
+    glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -3
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 7
     band: moderate
-    nrf: 63.8
-    nr: 76
+    nrf: 48.9
+    nr: 61.1
     lim: 12.2
     penalties:
-      satFat: 2.9
-      freeSugar: 6.8
+      satFat: 3
+      freeSugar: 6.7
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "super-firm tofu"
-        pct: 24
+        pct: 25
       - name: "Yukon Gold potatoes"
-        pct: 23
-      - name: "peach preserves"
-        pct: 18
+        pct: 22
+      - name: "olive oil"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -170,11 +170,11 @@ nutrition:
     zinc: 18
     riboflavin: 15
     folate: 13
-    vitE: 10
+    vitE: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 57.5
-    ultraProcessedPct: 17.9
+    minimallyProcessedPct: 56.5
+    ultraProcessedPct: 17.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

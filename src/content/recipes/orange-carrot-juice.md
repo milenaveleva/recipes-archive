@@ -55,8 +55,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 76
-    energyKj: 319
+    energyKcal: 79
+    energyKj: 330
     protein_g: 1.3
     fat_g: 2.8
     satFat_g: 2.3
@@ -85,20 +85,20 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 137.4
-    nr: 175.1
-    lim: 37.7
+    nrf: 132.8
+    nr: 169.3
+    lim: 36.5
     penalties:
-      satFat: 15.3
-      freeSugar: 20
+      satFat: 14.8
+      freeSugar: 19.3
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "fresh orange juice"
         pct: 37
-      - name: "fresh carrot juice"
-        pct: 31
       - name: "reduced-fat coconut milk"
+        pct: 33
+      - name: "fresh carrot juice"
         pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -107,8 +107,8 @@ nutrition:
     vitC: 41
     copper: 10
   processing:
-    minimallyProcessedPct: 68.5
-    ultraProcessedPct: 31.5
+    minimallyProcessedPct: 67.4
+    ultraProcessedPct: 32.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -121,24 +121,23 @@ nutrition:
     load: 2.95
     estimatedShare: 1
     ratios:
-      oligos: 0.939
+      oligos: 0.946
       fructose: 1.677
       polyols: 2.95
       lactose: 0
     perServing:
-      fructan_g: 0.187
+      fructan_g: 0.188
       gos_g: 0.009
       excessFructose_g: 0.252
       lactose_g: 0
       sorbitol_g: 0.061
       mannitol_g: 0.59
-      total_g: 1.099
+      total_g: 1.1
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

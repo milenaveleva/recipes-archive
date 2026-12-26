@@ -119,15 +119,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1230
+    energyKcal: 306
+    energyKj: 1279
     protein_g: 26.8
     fat_g: 14
     satFat_g: 2.9
     carbs_g: 19.2
     fiber_g: 5.4
     sugar_g: 12
-    sodium_mg: 1331
+    sodium_mg: 1332
     availableCarb_g: 13.9
   glycemic:
     gi: 55
@@ -143,25 +143,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 46.9
-    nr: 75.6
-    lim: 28.7
+    nrf: 45.6
+    nr: 73.2
+    lim: 27.6
     penalties:
-      satFat: 5
-      freeSugar: 4
-      sodium: 19.7
+      satFat: 4.8
+      freeSugar: 3.9
+      sodium: 18.9
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 49
+        pct: 50
       - name: "eggs"
-        pct: 24
+        pct: 23
       - name: "mirin"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,8 +173,8 @@ nutrition:
     copper: 57
     niacin: 42
     riboflavin: 37
+    pantothenicAcid: 29
     phosphorus: 29
-    pantothenicAcid: 27
     zinc: 26
     iron: 24
     choline: 23
@@ -182,13 +182,13 @@ nutrition:
     thiamin: 21
     vitB6: 19
     vitB12: 16
+    potassium: 16
     folate: 15
-    potassium: 15
+    vitC: 14
     vitK: 14
-    vitC: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 36.4
+    minimallyProcessedPct: 35.2
     ultraProcessedPct: 4
     band: moderately-processed
     containsUltraProcessed: true
@@ -212,14 +212,13 @@ nutrition:
       excessFructose_g: 0.203
       lactose_g: 0
       sorbitol_g: 0.084
-      mannitol_g: 0.06
-      total_g: 1.217
+      mannitol_g: 0.047
+      total_g: 1.204
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

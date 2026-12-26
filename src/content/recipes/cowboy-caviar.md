@@ -180,23 +180,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1264
-    protein_g: 10.7
+    energyKcal: 295
+    energyKj: 1233
+    protein_g: 10.5
     fat_g: 11.7
     satFat_g: 2.2
-    carbs_g: 42.3
-    fiber_g: 10.9
+    carbs_g: 42.8
+    fiber_g: 12.1
     sugar_g: 11.3
     sodium_mg: 80
-    availableCarb_g: 31.4
+    availableCarb_g: 30.7
   glycemic:
     gi: 34
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -5
@@ -204,28 +204,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 7
     band: moderate
-    nrf: 54.2
-    nr: 60.4
-    lim: 6.1
+    nrf: 56.9
+    nr: 63.2
+    lim: 6.3
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 1.3
       sodium: 1.2
     coverage: 1
     energySources:
-      - name: "black beans"
-        pct: 37
       - name: "avocados"
-        pct: 35
+        pct: 37
+      - name: "black beans"
+        pct: 34
       - name: "frozen sweet corn"
-        pct: 11
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -229,23 +229,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 643
-    energyKj: 2692
-    protein_g: 32.2
-    fat_g: 35
-    satFat_g: 5.4
-    carbs_g: 61.9
-    fiber_g: 17
-    sugar_g: 14.3
+    energyKcal: 644
+    energyKj: 2696
+    protein_g: 31
+    fat_g: 34.5
+    satFat_g: 5.3
+    carbs_g: 61.3
+    fiber_g: 17.6
+    sugar_g: 14
     sodium_mg: 642
-    availableCarb_g: 44.8
+    availableCarb_g: 43.7
   glycemic:
     gi: 50
     gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: -3
@@ -260,11 +260,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.4
-    nr: 69
-    lim: 9.6
+    nrf: 59.3
+    nr: 68.8
+    lim: 9.5
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 1.1
       sodium: 4.3
     coverage: 1
@@ -272,9 +272,9 @@ nutrition:
       - name: "tahini"
         pct: 27
       - name: "shelled edamame"
-        pct: 15
-      - name: "brown rice"
         pct: 14
+      - name: "brown rice"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -284,7 +284,7 @@ nutrition:
     thiamin: 82
     vitC: 81
     folate: 76
-    niacin: 75
+    niacin: 74
     magnesium: 53
     phosphorus: 53
     riboflavin: 52
@@ -292,16 +292,16 @@ nutrition:
     zinc: 46
     vitA: 45
     vitB6: 44
+    selenium: 43
     pantothenicAcid: 41
     vitB12: 41
     iron: 40
     potassium: 34
-    selenium: 31
     vitE: 18
     choline: 15
   processing:
-    minimallyProcessedPct: 85.7
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 85
+    ultraProcessedPct: 2.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -312,21 +312,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.88
+    load: 8.884
     estimatedShare: 0.166
     ratios:
-      oligos: 8.88
+      oligos: 8.884
       fructose: 3.363
-      polyols: 0.862
+      polyols: 1.902
       lactose: 0
     perServing:
-      fructan_g: 1.355
+      fructan_g: 1.356
       gos_g: 0.765
       excessFructose_g: 0.505
       lactose_g: 0
-      sorbitol_g: 0.048
-      mannitol_g: 0.173
-      total_g: 2.844
+      sorbitol_g: 0.086
+      mannitol_g: 0.38
+      total_g: 3.091
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

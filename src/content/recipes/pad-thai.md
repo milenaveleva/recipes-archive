@@ -137,7 +137,7 @@ ingredients:
     note: divided
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 455 g large prawns, peeled
@@ -171,11 +171,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 685
-    energyKj: 2867
-    protein_g: 33.9
+    energyKcal: 679
+    energyKj: 2842
+    protein_g: 33
     fat_g: 26.3
-    satFat_g: 4.9
+    satFat_g: 5.1
     carbs_g: 80.6
     fiber_g: 5.5
     sugar_g: 15.1
@@ -189,59 +189,59 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 4
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 20.2
-    nr: 39.9
-    lim: 19.7
+    nrf: 20.4
+    nr: 40.7
+    lim: 20.3
     penalties:
-      satFat: 3.6
-      freeSugar: 2.5
-      sodium: 13.7
+      satFat: 3.8
+      freeSugar: 2.7
+      sodium: 13.8
     coverage: 1
     energySources:
       - name: "brown rice stick noodles"
-        pct: 43
+        pct: 42
       - name: "garlic-infused olive oil"
-        pct: 17
+        pct: 18
       - name: "large prawns"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 118
-    niacin: 83
+    niacin: 82
     selenium: 59
     copper: 59
     magnesium: 53
     thiamin: 41
+    vitE: 39
+    pantothenicAcid: 39
     vitB6: 39
-    vitE: 38
     vitK: 37
-    pantothenicAcid: 35
     phosphorus: 34
     riboflavin: 33
     iron: 30
     choline: 29
     zinc: 28
     folate: 25
+    vitC: 21
+    potassium: 21
     vitB12: 20
-    vitC: 19
-    potassium: 19
     calcium: 15
     vitA: 12
   processing:
-    minimallyProcessedPct: 97.3
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -253,27 +253,27 @@ nutrition:
     load: 2.043
     estimatedShare: 0.002
     ratios:
-      oligos: 0.712
+      oligos: 0.731
       fructose: 2.039
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 0.113
-      gos_g: 0.067
+      fructan_g: 0.115
+      gos_g: 0.068
       excessFructose_g: 0.306
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.487
+      total_g: 0.49
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Swiss Food Composition Database (FSVO)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

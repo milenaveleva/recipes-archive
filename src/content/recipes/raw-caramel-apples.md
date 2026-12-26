@@ -110,8 +110,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1476
+    energyKcal: 360
+    energyKj: 1507
     protein_g: 5.1
     fat_g: 15
     satFat_g: 4.9
@@ -134,23 +134,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 50.8
-    lim: 9.6
+    nrf: 40.4
+    nr: 49.8
+    lim: 9.4
     penalties:
-      satFat: 7
-      freeSugar: 2.4
+      satFat: 6.9
+      freeSugar: 2.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "red apples"
-        pct: 27
+        pct: 26
       - name: "fresh dates"
         pct: 20
       - name: "almonds"
@@ -178,21 +178,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 45.404
+    load: 46.626
     estimatedShare: 0.021
     ratios:
       oligos: 0.685
-      fructose: 42.234
-      polyols: 3.169
+      fructose: 42.235
+      polyols: 4.391
       lactose: 0
     perServing:
       fructan_g: 0.146
       gos_g: 0.036
       excessFructose_g: 6.335
       lactose_g: 0
-      sorbitol_g: 0.634
+      sorbitol_g: 0.878
       mannitol_g: 0
-      total_g: 7.151
+      total_g: 7.395
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -201,7 +201,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

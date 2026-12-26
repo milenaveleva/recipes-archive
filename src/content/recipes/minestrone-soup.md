@@ -46,7 +46,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -175,16 +175,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1865
+    energyKcal: 445
+    energyKj: 1861
     protein_g: 18.7
     fat_g: 15
-    satFat_g: 3.1
-    carbs_g: 65.8
+    satFat_g: 3.3
+    carbs_g: 65.7
     fiber_g: 13.5
-    sugar_g: 13.1
-    sodium_mg: 1183
-    availableCarb_g: 52.1
+    sugar_g: 12.9
+    sodium_mg: 1186
+    availableCarb_g: 51.9
   glycemic:
     gi: 44
     gl: 22
@@ -194,7 +194,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -206,13 +206,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.3
-    nr: 64.6
-    lim: 15.3
+    nrf: 51.6
+    nr: 67.2
+    lim: 15.6
     penalties:
-      satFat: 3.5
+      satFat: 3.7
       freeSugar: 0.3
-      sodium: 11.5
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -224,29 +224,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 140
-    manganese: 98
-    copper: 71
-    niacin: 45
-    vitC: 42
-    vitB6: 39
+    vitK: 144
+    manganese: 100
+    copper: 75
+    niacin: 47
+    vitC: 45
+    vitB6: 40
+    folate: 39
     vitA: 36
-    folate: 35
-    thiamin: 32
-    potassium: 28
-    iron: 27
-    magnesium: 26
+    thiamin: 34
+    potassium: 31
+    iron: 29
+    pantothenicAcid: 28
+    magnesium: 28
+    vitE: 25
     selenium: 25
-    vitE: 24
     riboflavin: 24
-    pantothenicAcid: 24
+    phosphorus: 23
     zinc: 22
-    phosphorus: 21
-    calcium: 19
+    calcium: 20
     choline: 12
   processing:
-    minimallyProcessedPct: 82.7
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 82
+    ultraProcessedPct: 3.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -256,26 +256,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.082
+    load: 12.084
     estimatedShare: 0.202
     ratios:
-      oligos: 12.082
+      oligos: 12.084
       fructose: 2.137
-      polyols: 1.313
+      polyols: 2.36
       lactose: 0
     perServing:
       fructan_g: 2.227
       gos_g: 0.42
       excessFructose_g: 0.321
       lactose_g: 0
-      sorbitol_g: 0.017
-      mannitol_g: 0.263
-      total_g: 3.246
+      sorbitol_g: 0.043
+      mannitol_g: 0.472
+      total_g: 3.483
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

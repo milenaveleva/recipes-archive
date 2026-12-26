@@ -46,9 +46,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 222
-    energyKj: 930
-    protein_g: 31
+    energyKcal: 217
+    energyKj: 908
+    protein_g: 29.4
     fat_g: 8
     satFat_g: 1.7
     carbs_g: 6.8
@@ -70,31 +70,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
     score: 7
     band: moderate
-    nrf: 62.9
-    nr: 79.1
-    lim: 16.2
+    nrf: 66.8
+    nr: 83.3
+    lim: 16.6
     penalties:
-      satFat: 3.7
-      freeSugar: 5.9
-      sodium: 6.5
+      satFat: 3.8
+      freeSugar: 6.1
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "large shrimp"
-        pct: 73
+        pct: 72
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 32
-    niacin: 32
+    vitE: 41
+    niacin: 31
     iron: 23
     magnesium: 21
     calcium: 19
@@ -130,8 +130,8 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -145,23 +145,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1845
-    protein_g: 34.9
-    fat_g: 12.1
+    energyKcal: 443
+    energyKj: 1854
+    protein_g: 33.7
+    fat_g: 11.8
     satFat_g: 1.8
-    carbs_g: 53.1
+    carbs_g: 54.6
     fiber_g: 8.2
-    sugar_g: 7.3
+    sugar_g: 7.7
     sodium_mg: 779
-    availableCarb_g: 44.9
+    availableCarb_g: 46.4
   glycemic:
-    gi: 51
+    gi: 50
     gl: 22
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: -1
@@ -176,17 +176,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.1
-    nr: 57.8
-    lim: 10.7
+    nrf: 45.8
+    nr: 56.4
+    lim: 10.6
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 0.9
-      sodium: 7.7
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
-        pct: 38
+        pct: 39
       - name: "seitan gyros strips"
         pct: 33
       - name: "extra virgin olive oil"
@@ -195,14 +195,14 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 108
-    niacin: 96
+    niacin: 95
     manganese: 95
     vitK: 73
     copper: 61
-    vitE: 28
     thiamin: 28
     vitA: 27
     iron: 27
+    vitE: 26
     vitC: 25
     zinc: 25
     vitB6: 23
@@ -214,8 +214,8 @@ nutrition:
     riboflavin: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 23.4
-    ultraProcessedPct: 76.6
+    minimallyProcessedPct: 23.8
+    ultraProcessedPct: 76.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -232,7 +232,7 @@ nutrition:
     ratios:
       oligos: 9.306
       fructose: 3.092
-      polyols: 0.2
+      polyols: 0.023
       lactose: 0.098
     perServing:
       fructan_g: 1.734
@@ -240,8 +240,8 @@ nutrition:
       excessFructose_g: 0.464
       lactose_g: 0.098
       sorbitol_g: 0.005
-      mannitol_g: 0.04
-      total_g: 2.782
+      mannitol_g: 0.003
+      total_g: 2.745
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -255,7 +255,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

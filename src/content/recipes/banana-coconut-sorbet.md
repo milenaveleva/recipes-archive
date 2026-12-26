@@ -72,8 +72,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 80
-    energyKj: 336
+    energyKcal: 84
+    energyKj: 350
     protein_g: 0.7
     fat_g: 3.5
     satFat_g: 3
@@ -102,26 +102,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.7
-    nr: 25.9
-    lim: 32.7
+    nrf: -6.5
+    nr: 24.9
+    lim: 31.3
     penalties:
-      satFat: 18.9
-      freeSugar: 13.4
+      satFat: 18.1
+      freeSugar: 12.8
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 33
+        pct: 34
       - name: "ripe bananas"
         pct: 33
       - name: "light corn syrup"
-        pct: 27
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 67.3
-    ultraProcessedPct: 32.7
+    minimallyProcessedPct: 66.4
+    ultraProcessedPct: 33.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -136,16 +136,16 @@ nutrition:
     ratios:
       oligos: 0.615
       fructose: 0.028
-      polyols: 0
+      polyols: 0.021
       lactose: 0
     perServing:
       fructan_g: 0.128
       gos_g: 0.006
       excessFructose_g: 0.004
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.138
+      total_g: 0.143
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

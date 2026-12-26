@@ -113,23 +113,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 790
+    energyKcal: 192
+    energyKj: 804
     protein_g: 13.8
     fat_g: 10.7
     satFat_g: 3
-    carbs_g: 11.4
+    carbs_g: 11.6
     fiber_g: 2.2
     sugar_g: 6.1
     sodium_mg: 445
-    availableCarb_g: 8.7
+    availableCarb_g: 8.9
   glycemic:
-    gi: 36
+    gi: 35
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 16
+    measuredGiPct: 15
   nutriScore:
     grade: A
     points: -2
@@ -137,25 +137,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 86.8
-    nr: 105.2
-    lim: 18.5
+    nrf: 85.3
+    nr: 103.5
+    lim: 18.2
     penalties:
-      satFat: 7.9
+      satFat: 7.8
       freeSugar: 0.3
-      sodium: 10.2
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 31
       - name: "canned tuna in water"
-        pct: 23
+        pct: 22
       - name: "white brine cheese"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -180,7 +180,7 @@ nutrition:
     potassium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 56.4
+    minimallyProcessedPct: 56.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -194,7 +194,7 @@ nutrition:
     ratios:
       oligos: 4.692
       fructose: 1.722
-      polyols: 0.375
+      polyols: 0.089
       lactose: 0.004
     perServing:
       fructan_g: 0.885
@@ -202,8 +202,8 @@ nutrition:
       excessFructose_g: 0.258
       lactose_g: 0.004
       sorbitol_g: 0.018
-      mannitol_g: 0.075
-      total_g: 1.293
+      mannitol_g: 0.005
+      total_g: 1.224
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

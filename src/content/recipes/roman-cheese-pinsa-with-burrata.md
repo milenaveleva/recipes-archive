@@ -113,9 +113,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1392
-    energyKj: 5824
-    protein_g: 65.2
+    energyKcal: 1349
+    energyKj: 5645
+    protein_g: 63.9
     fat_g: 59.9
     satFat_g: 29.7
     carbs_g: 148.7
@@ -144,32 +144,32 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.6
-    nr: 35.1
-    lim: 13.5
+    nrf: 22.2
+    nr: 36.1
+    lim: 13.9
     penalties:
-      satFat: 10.7
+      satFat: 11
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 47
+        pct: 45
       - name: "mozzarella cheese"
-        pct: 18
+        pct: 19
       - name: "burrata"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 319
-    niacin: 139
+    niacin: 138
     copper: 98
     selenium: 95
     thiamin: 91
     phosphorus: 91
     zinc: 90
-    magnesium: 72
+    magnesium: 73
     calcium: 64
     riboflavin: 61
     vitA: 52
@@ -183,7 +183,7 @@ nutrition:
     potassium: 18
     choline: 10
   processing:
-    minimallyProcessedPct: 62.4
+    minimallyProcessedPct: 61.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -197,16 +197,16 @@ nutrition:
     ratios:
       oligos: 8.341
       fructose: 0
-      polyols: 0.007
-      lactose: 1.309
+      polyols: 0
+      lactose: 1.459
     perServing:
       fructan_g: 1.87
       gos_g: 0.632
       excessFructose_g: 0
-      lactose_g: 1.309
-      sorbitol_g: 0.001
+      lactose_g: 1.459
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.813
+      total_g: 3.961
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

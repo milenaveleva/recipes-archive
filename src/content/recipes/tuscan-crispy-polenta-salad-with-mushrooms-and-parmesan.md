@@ -116,9 +116,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 914
-    energyKj: 3824
-    protein_g: 24.5
+    energyKcal: 923
+    energyKj: 3863
+    protein_g: 24.3
     fat_g: 55.1
     satFat_g: 10.1
     carbs_g: 87.7
@@ -147,9 +147,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.8
-    nr: 33.9
-    lim: 7.1
+    nrf: 25.1
+    nr: 32.1
+    lim: 7
     penalties:
       satFat: 5.5
       freeSugar: 0
@@ -157,11 +157,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 34
-      - name: "Parmesan"
-        pct: 11
+        pct: 33
+      - name: "pine nuts"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,9 +171,9 @@ nutrition:
     niacin: 83
     riboflavin: 80
     vitK: 70
-    vitE: 65
     pantothenicAcid: 56
     phosphorus: 56
+    vitE: 53
     zinc: 49
     vitB6: 47
     magnesium: 46
@@ -186,7 +186,7 @@ nutrition:
     vitA: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 89.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -195,12 +195,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.595
-    estimatedShare: 0.052
+    load: 13.449
+    estimatedShare: 0.049
     ratios:
       oligos: 3.301
       fructose: 1.064
-      polyols: 12.595
+      polyols: 13.449
       lactose: 0.028
     perServing:
       fructan_g: 0.619
@@ -208,8 +208,8 @@ nutrition:
       excessFructose_g: 0.16
       lactose_g: 0.028
       sorbitol_g: 0.138
-      mannitol_g: 2.519
-      total_g: 3.543
+      mannitol_g: 2.69
+      total_g: 3.713
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -217,7 +217,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

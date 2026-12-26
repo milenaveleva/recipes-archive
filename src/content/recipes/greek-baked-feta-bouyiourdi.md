@@ -89,9 +89,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 790
-    energyKj: 3306
-    protein_g: 28.9
+    energyKcal: 779
+    energyKj: 3260
+    protein_g: 28
     fat_g: 44.3
     satFat_g: 17.5
     carbs_g: 70.9
@@ -120,17 +120,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.6
-    nr: 37.4
-    lim: 23.8
+    nrf: 13.5
+    nr: 37.7
+    lim: 24.2
     penalties:
-      satFat: 11.1
+      satFat: 11.2
       freeSugar: 0
-      sodium: 12.8
+      sodium: 12.9
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 38
+        pct: 37
       - name: "feta"
         pct: 34
       - name: "extra virgin olive oil"
@@ -159,7 +159,7 @@ nutrition:
     potassium: 14
     iron: 13
   processing:
-    minimallyProcessedPct: 28
+    minimallyProcessedPct: 28.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

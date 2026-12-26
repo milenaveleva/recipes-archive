@@ -72,7 +72,7 @@ ingredients:
     quantity: 11.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 23
+    grams: 155.3
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
@@ -98,61 +98,61 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 718
-    energyKj: 3005
-    protein_g: 21.4
-    fat_g: 23
-    satFat_g: 5.2
-    carbs_g: 110
+    energyKcal: 1278
+    energyKj: 5348
+    protein_g: 21.1
+    fat_g: 88.4
+    satFat_g: 14.4
+    carbs_g: 105.6
     fiber_g: 12
-    sugar_g: 14
+    sugar_g: 13.6
     sodium_mg: 887
-    availableCarb_g: 98
+    availableCarb_g: 93.6
   glycemic:
     gi: 65
-    gl: 62
+    gl: 59
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 5
-    band: moderate
-    nrf: 21.6
-    nr: 30.6
-    lim: 9
+    score: 4
+    band: low
+    nrf: 16.2
+    nr: 24.8
+    lim: 8.7
     penalties:
-      satFat: 3.6
+      satFat: 5.6
       freeSugar: 0
-      sodium: 5.4
+      sodium: 3
     coverage: 1
     energySources:
-      - name: "potato gnocchi"
-        pct: 61
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 54
+      - name: "potato gnocchi"
+        pct: 33
       - name: "frozen green peas"
-        pct: 11
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitE: 123
+    vitK: 59
     vitC: 45
     manganese: 37
     niacin: 35
     copper: 32
-    vitK: 27
-    vitE: 24
     thiamin: 23
     magnesium: 20
     vitB6: 15
@@ -164,9 +164,9 @@ nutrition:
     phosphorus: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 31.4
+    minimallyProcessedPct: 63
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:

@@ -66,8 +66,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 812
+    energyKcal: 197
+    energyKj: 825
     protein_g: 2.7
     fat_g: 0.7
     satFat_g: 0.2
@@ -94,19 +94,19 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 49.3
-    nr: 61.7
-    lim: 12.4
+    nrf: 48.5
+    nr: 60.7
+    lim: 12.2
     penalties:
-      satFat: 0.5
-      freeSugar: 11.9
+      satFat: 0.4
+      freeSugar: 11.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 54
+        pct: 56
       - name: "pitted cherries"
         pct: 25
       - name: "freshly squeezed orange juice"
@@ -134,28 +134,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.229
-    estimatedShare: 0
+    load: 8.172
+    estimatedShare: 0.786
     ratios:
       oligos: 3.267
-      fructose: 2.092
-      polyols: 8.138
+      fructose: 2.072
+      polyols: 6.1
       lactose: 0
     perServing:
       fructan_g: 0.653
       gos_g: 0
-      excessFructose_g: 0.314
+      excessFructose_g: 0.311
       lactose_g: 0
-      sorbitol_g: 1.628
+      sorbitol_g: 1.22
       mannitol_g: 0
-      total_g: 2.595
+      total_g: 2.184
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -50,7 +50,7 @@ ingredients:
     item: olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 1/2 tsp ground cinnamon
@@ -139,7 +139,7 @@ ingredients:
     item: olive oil
     grams: 50.6
     milliliters: 55.4505
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 141 g light brown sugar
@@ -230,11 +230,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 320
-    energyKj: 1338
+    energyKcal: 325
+    energyKj: 1361
     protein_g: 3.1
     fat_g: 11
-    satFat_g: 1.5
+    satFat_g: 1.6
     carbs_g: 54.4
     fiber_g: 1.8
     sugar_g: 35.1
@@ -261,12 +261,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.9
-    nr: 19.5
-    lim: 23.4
+    nrf: -3.8
+    nr: 19.4
+    lim: 23.2
     penalties:
-      satFat: 2.4
-      freeSugar: 19.6
+      satFat: 2.5
+      freeSugar: 19.2
       sodium: 1.5
     coverage: 1
     energySources:
@@ -288,7 +288,7 @@ nutrition:
     vitA: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 95
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -317,7 +317,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

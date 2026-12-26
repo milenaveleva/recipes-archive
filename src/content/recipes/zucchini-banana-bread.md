@@ -106,8 +106,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 822
+    energyKcal: 198
+    energyKj: 827
     protein_g: 2.2
     fat_g: 8.2
     satFat_g: 0.8
@@ -137,18 +137,18 @@ nutrition:
     score: 3
     band: low
     nrf: 3.2
-    nr: 19
-    lim: 15.8
+    nr: 18.9
+    lim: 15.7
     penalties:
       satFat: 2.1
-      freeSugar: 10.8
+      freeSugar: 10.7
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 36
       - name: "canola oil"
-        pct: 33
+        pct: 32
       - name: "light brown sugar"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,16 +173,16 @@ nutrition:
     ratios:
       oligos: 0.267
       fructose: 0.177
-      polyols: 0
+      polyols: 0.007
       lactose: 0
     perServing:
       fructan_g: 0.045
       gos_g: 0.012
       excessFructose_g: 0.027
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.084
+      total_g: 0.085
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -192,6 +192,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

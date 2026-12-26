@@ -141,23 +141,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1156
+    energyKcal: 275
+    energyKj: 1149
     protein_g: 7.2
     fat_g: 16.3
     satFat_g: 3.3
-    carbs_g: 30
-    fiber_g: 9.1
-    sugar_g: 17.5
+    carbs_g: 29.2
+    fiber_g: 8.7
+    sugar_g: 17.2
     sodium_mg: 33
-    availableCarb_g: 20.9
+    availableCarb_g: 20.5
   glycemic:
     gi: 47
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: 0
@@ -171,11 +171,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 45.9
-    lim: 9
+    nrf: 36.5
+    nr: 45.6
+    lim: 9.1
     penalties:
-      satFat: 5.9
+      satFat: 6
       freeSugar: 2.6
       sodium: 0.5
     coverage: 1
@@ -183,9 +183,9 @@ nutrition:
       - name: "walnuts"
         pct: 32
       - name: "dates"
-        pct: 21
+        pct: 23
       - name: "almonds"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

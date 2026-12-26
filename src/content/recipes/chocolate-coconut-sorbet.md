@@ -73,7 +73,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 248
-    energyKj: 1036
+    energyKj: 1039
     protein_g: 2.1
     fat_g: 14.1
     satFat_g: 9.7
@@ -102,21 +102,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -17.6
-    nr: 21.3
-    lim: 38.9
+    nrf: -17.5
+    nr: 21.2
+    lim: 38.7
     penalties:
-      satFat: 19.6
+      satFat: 19.5
       freeSugar: 19.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "vegan dark chocolate (about 60 % cacao)"
-        pct: 51
+        pct: 49
       - name: "sugar"
-        pct: 29
+        pct: 30
       - name: "reduced-fat coconut milk"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -125,8 +125,8 @@ nutrition:
     iron: 18
     magnesium: 14
   processing:
-    minimallyProcessedPct: 32.8
-    ultraProcessedPct: 67.2
+    minimallyProcessedPct: 33.7
+    ultraProcessedPct: 66.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

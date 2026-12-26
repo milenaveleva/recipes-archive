@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 659
+    energyKcal: 159
+    energyKj: 664
     protein_g: 6.1
     fat_g: 5.5
     satFat_g: 0.6
@@ -119,23 +119,23 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.94
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 9
     band: high
-    nrf: 133.6
-    nr: 136.5
-    lim: 3
+    nrf: 131.9
+    nr: 134.8
+    lim: 2.9
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 1
-    coverage: 1
+      sodium: 0.9
+    coverage: 0.94
     energySources:
       - name: "ground cumin"
         pct: 34
@@ -157,8 +157,8 @@ nutrition:
     potassium: 15
     thiamin: 13
     phosphorus: 13
-    vitE: 12
     selenium: 12
+    vitE: 11
     riboflavin: 10
   processing:
     minimallyProcessedPct: 100

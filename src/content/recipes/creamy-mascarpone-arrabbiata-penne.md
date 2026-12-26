@@ -49,7 +49,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -103,19 +103,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 628
-    energyKj: 2629
-    protein_g: 19.7
-    fat_g: 33.4
-    satFat_g: 14
-    carbs_g: 68.3
-    fiber_g: 9.4
-    sugar_g: 7.8
+    energyKcal: 591
+    energyKj: 2474
+    protein_g: 19.8
+    fat_g: 29.7
+    satFat_g: 13.4
+    carbs_g: 66
+    fiber_g: 9.5
+    sugar_g: 7.9
     sodium_mg: 348
-    availableCarb_g: 58.8
+    availableCarb_g: 56.5
   glycemic:
     gi: 48
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -134,46 +134,46 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.8
-    nr: 34.3
-    lim: 13.5
+    nrf: 22.6
+    nr: 36.5
+    lim: 13.9
     penalties:
-      satFat: 11.1
+      satFat: 11.3
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 45
+        pct: 47
       - name: "mascarpone"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 120
-    manganese: 115
+    manganese: 116
     copper: 63
-    niacin: 57
+    niacin: 58
     phosphorus: 32
-    vitE: 31
     zinc: 30
     magnesium: 29
     thiamin: 26
+    vitE: 25
     vitK: 24
+    vitB6: 23
     riboflavin: 22
     pantothenicAcid: 22
-    vitB6: 22
     vitA: 21
     iron: 21
     calcium: 20
+    vitC: 16
     folate: 14
-    vitC: 11
     vitB12: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 59.7
+    minimallyProcessedPct: 62.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -186,17 +186,17 @@ nutrition:
     estimatedShare: 0.241
     ratios:
       oligos: 2.625
-      fructose: 2.417
-      polyols: 0.083
+      fructose: 2.498
+      polyols: 0.01
       lactose: 1.135
     perServing:
       fructan_g: 0.546
       gos_g: 0.035
-      excessFructose_g: 0.363
+      excessFructose_g: 0.375
       lactose_g: 1.135
-      sorbitol_g: 0.017
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.095
+      total_g: 2.092
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -208,6 +208,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

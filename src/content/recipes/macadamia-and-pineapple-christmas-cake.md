@@ -147,39 +147,39 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 364
-    energyKj: 1523
+    energyKcal: 363
+    energyKj: 1520
     protein_g: 4.4
     fat_g: 22.1
     satFat_g: 3.5
-    carbs_g: 38.5
-    fiber_g: 2.8
-    sugar_g: 15.5
+    carbs_g: 38.4
+    fiber_g: 3.9
+    sugar_g: 14
     sodium_mg: 116
-    availableCarb_g: 35.7
+    availableCarb_g: 34.5
   glycemic:
-    gi: 66
-    gl: 24
+    gi: 67
+    gl: 23
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 87
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 11.6
-    nr: 21.7
-    lim: 10
+    nrf: 12.8
+    nr: 22.9
+    lim: 10.1
     penalties:
       satFat: 4.9
       freeSugar: 3.8
@@ -187,7 +187,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "macadamia nuts"
         pct: 24
       - name: "brown rice flour"

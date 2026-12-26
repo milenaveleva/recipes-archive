@@ -64,8 +64,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 44
-    energyKj: 185
+    energyKcal: 45
+    energyKj: 187
     protein_g: 3.1
     fat_g: 0.4
     satFat_g: 0.1
@@ -95,19 +95,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 190.5
-    nr: 193.2
+    nrf: 188
+    nr: 190.7
     lim: 2.7
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "red dragon fruit"
-        pct: 47
+        pct: 46
       - name: "asparagus spears"
-        pct: 14
+        pct: 15
       - name: "pea shoots"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -132,29 +132,30 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.232
+    load: 3.211
     estimatedShare: 0.998
     ratios:
-      oligos: 3.232
-      fructose: 1.937
-      polyols: 1.144
+      oligos: 3.211
+      fructose: 1.904
+      polyols: 1.149
       lactose: 0
     perServing:
-      fructan_g: 0.639
+      fructan_g: 0.635
       gos_g: 0.007
-      excessFructose_g: 0.291
+      excessFructose_g: 0.286
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.229
-      total_g: 1.166
+      mannitol_g: 0.23
+      total_g: 1.158
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

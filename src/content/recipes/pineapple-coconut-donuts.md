@@ -141,8 +141,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1665
+    energyKcal: 410
+    energyKj: 1715
     protein_g: 5.1
     fat_g: 17.8
     satFat_g: 11.1
@@ -171,21 +171,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -12.4
-    nr: 21
-    lim: 33.3
+    nrf: -12.2
+    nr: 20.2
+    lim: 32.4
     penalties:
-      satFat: 14
-      freeSugar: 18.4
+      satFat: 13.6
+      freeSugar: 17.9
       sodium: 1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 34
+        pct: 36
       - name: "cold coconut cream"
         pct: 17
       - name: "gluten-free oat flour"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -199,8 +199,8 @@ nutrition:
     thiamin: 11
     niacin: 11
   processing:
-    minimallyProcessedPct: 80.8
-    ultraProcessedPct: 19.2
+    minimallyProcessedPct: 80.2
+    ultraProcessedPct: 19.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -214,7 +214,7 @@ nutrition:
     load: 15.904
     estimatedShare: 0
     ratios:
-      oligos: 0.872
+      oligos: 0.873
       fructose: 15.904
       polyols: 0
       lactose: 0

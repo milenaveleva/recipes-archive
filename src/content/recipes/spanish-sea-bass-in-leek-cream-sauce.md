@@ -77,7 +77,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -123,12 +123,12 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 765
-    energyKj: 3201
-    protein_g: 50.6
-    fat_g: 39.1
-    satFat_g: 5.9
-    carbs_g: 52
+    energyKcal: 730
+    energyKj: 3053
+    protein_g: 48.6
+    fat_g: 38
+    satFat_g: 5.8
+    carbs_g: 51.9
     fiber_g: 7
     sugar_g: 8.9
     sodium_mg: 744
@@ -147,20 +147,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 6
     band: moderate
-    nrf: 40.3
-    nr: 49.3
-    lim: 9
+    nrf: 40.4
+    nr: 49.7
+    lim: 9.3
     penalties:
-      satFat: 3.9
+      satFat: 4
       freeSugar: 0.9
-      sodium: 4.2
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -168,15 +168,15 @@ nutrition:
       - name: "slices whole-wheat sourdough bread"
         pct: 26
       - name: "sea bass fillets"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 173
     vitK: 162
     manganese: 105
-    niacin: 99
-    vitE: 87
+    niacin: 97
+    vitE: 76
     vitB6: 70
     phosphorus: 51
     vitD: 50
@@ -195,8 +195,8 @@ nutrition:
     potassium: 22
     calcium: 18
   processing:
-    minimallyProcessedPct: 63.3
-    ultraProcessedPct: 10.4
+    minimallyProcessedPct: 62.7
+    ultraProcessedPct: 11
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -234,6 +234,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

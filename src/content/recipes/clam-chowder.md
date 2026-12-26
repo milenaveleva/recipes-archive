@@ -46,7 +46,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 47.3
     milliliters: 51.7538
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 54 g leek greens, finely chopped
@@ -153,15 +153,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1210
+    energyKcal: 288
+    energyKj: 1205
     protein_g: 13.2
     fat_g: 15.4
-    satFat_g: 2
+    satFat_g: 2.1
     carbs_g: 25
-    fiber_g: 2
+    fiber_g: 1.9
     sugar_g: 2.3
-    sodium_mg: 326
+    sodium_mg: 379
     availableCarb_g: 23
   glycemic:
     gi: 71
@@ -184,13 +184,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.8
-    nr: 43.1
-    lim: 8.3
+    nrf: 34.7
+    nr: 44
+    lim: 9.3
     penalties:
-      satFat: 3.4
+      satFat: 3.6
       freeSugar: 0
-      sodium: 4.9
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
@@ -202,23 +202,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitB12: 165
+    vitB12: 248
+    selenium: 33
     vitK: 31
-    vitE: 30
-    selenium: 30
+    vitE: 29
     vitB6: 25
-    copper: 23
+    copper: 24
     niacin: 22
-    phosphorus: 15
-    manganese: 15
+    phosphorus: 17
+    manganese: 16
     iron: 13
+    potassium: 13
     magnesium: 12
-    potassium: 12
     vitA: 11
+    pantothenicAcid: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 68.5
-    ultraProcessedPct: 31.5
+    minimallyProcessedPct: 68.1
+    ultraProcessedPct: 31.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

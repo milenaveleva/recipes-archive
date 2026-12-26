@@ -58,8 +58,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 565
+    energyKcal: 144
+    energyKj: 602
     protein_g: 13.9
     fat_g: 7
     satFat_g: 1.2
@@ -89,19 +89,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 87.5
-    nr: 92.3
-    lim: 4.8
+    nrf: 82.1
+    nr: 86.6
+    lim: 4.5
     penalties:
-      satFat: 4.5
+      satFat: 4.2
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "plain tofu"
-        pct: 77
+        pct: 78
       - name: "red onion"
-        pct: 17
+        pct: 16
       - name: "sweet paprika"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -119,7 +119,7 @@ nutrition:
     magnesium: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 23.2
+    minimallyProcessedPct: 21.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

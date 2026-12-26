@@ -153,16 +153,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2320
-    protein_g: 22.7
+    energyKcal: 557
+    energyKj: 2329
+    protein_g: 22.4
     fat_g: 9.4
     satFat_g: 1.3
-    carbs_g: 105.5
+    carbs_g: 104.8
     fiber_g: 16.5
-    sugar_g: 22.9
-    sodium_mg: 272
-    availableCarb_g: 86.7
+    sugar_g: 22.7
+    sodium_mg: 274
+    availableCarb_g: 86.1
   glycemic:
     gi: 45
     gl: 38
@@ -172,7 +172,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -183,8 +183,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
-    nr: 48.2
+    nrf: 46.7
+    nr: 50
     lim: 3.3
     penalties:
       satFat: 1.1
@@ -195,7 +195,7 @@ nutrition:
       - name: "whole-wheat couscous"
         pct: 51
       - name: "chickpeas"
-        pct: 20
+        pct: 18
       - name: "canned chopped tomatoes"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -203,24 +203,24 @@ nutrition:
   micronutrients:
     manganese: 176
     selenium: 141
-    copper: 126
-    niacin: 87
+    copper: 131
+    niacin: 98
+    riboflavin: 49
     pantothenicAcid: 49
-    riboflavin: 47
-    thiamin: 42
+    thiamin: 46
+    iron: 41
+    phosphorus: 41
+    magnesium: 40
     zinc: 40
+    vitB6: 39
     folate: 38
-    vitB6: 37
-    iron: 37
-    magnesium: 37
-    phosphorus: 37
-    vitE: 27
-    potassium: 27
+    potassium: 32
+    vitE: 26
     vitC: 21
     vitK: 20
     choline: 14
   processing:
-    minimallyProcessedPct: 92.3
+    minimallyProcessedPct: 91.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -234,7 +234,7 @@ nutrition:
     ratios:
       oligos: 9.483
       fructose: 3.082
-      polyols: 4.465
+      polyols: 4.816
       lactose: 0
     perServing:
       fructan_g: 1.792
@@ -242,8 +242,8 @@ nutrition:
       excessFructose_g: 0.462
       lactose_g: 0
       sorbitol_g: 0.06
-      mannitol_g: 0.893
-      total_g: 3.575
+      mannitol_g: 0.963
+      total_g: 3.645
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -252,11 +252,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

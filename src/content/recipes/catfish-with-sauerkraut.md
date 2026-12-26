@@ -90,11 +90,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 972
-    protein_g: 13.7
-    fat_g: 15.4
-    satFat_g: 2.2
+    energyKcal: 204
+    energyKj: 853
+    protein_g: 10.9
+    fat_g: 14
+    satFat_g: 1.9
     carbs_g: 11.6
     fiber_g: 6.2
     sugar_g: 4.3
@@ -108,8 +108,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -121,30 +121,30 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 48.7
-    nr: 73.2
-    lim: 24.5
+    nrf: 49.9
+    nr: 77.1
+    lim: 27.2
     penalties:
       satFat: 4.6
       freeSugar: 0
-      sodium: 19.9
+      sodium: 22.6
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 39
+        pct: 45
       - name: "catfish fillet"
-        pct: 38
+        pct: 31
       - name: "sauerkraut"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 77
-    vitE: 39
+    vitE: 32
     vitC: 26
-    niacin: 26
     vitB6: 25
     copper: 24
+    niacin: 23
     vitK: 20
     iron: 18
     manganese: 17
@@ -158,7 +158,7 @@ nutrition:
     vitA: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 87.7
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -186,10 +186,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -94,8 +94,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 257
-    energyKj: 1075
+    energyKcal: 260
+    energyKj: 1088
     protein_g: 3.9
     fat_g: 15.5
     satFat_g: 4.6
@@ -125,18 +125,18 @@ nutrition:
     score: 2
     band: poor
     nrf: -0.8
-    nr: 22.3
-    lim: 23.1
+    nr: 22
+    lim: 22.8
     penalties:
-      satFat: 9
-      freeSugar: 12.9
+      satFat: 8.9
+      freeSugar: 12.8
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "dark chocolate chips"
         pct: 26
       - name: "unhulled tahini"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -150,8 +150,8 @@ nutrition:
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 73.7
-    ultraProcessedPct: 26.3
+    minimallyProcessedPct: 74.1
+    ultraProcessedPct: 25.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

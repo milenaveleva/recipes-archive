@@ -142,23 +142,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 255
-    energyKj: 1066
-    protein_g: 13.7
+    energyKcal: 242
+    energyKj: 1013
+    protein_g: 13.5
     fat_g: 4.2
     satFat_g: 0.5
-    carbs_g: 43.5
+    carbs_g: 42.5
     fiber_g: 9.6
     sugar_g: 10.8
     sodium_mg: 122
-    availableCarb_g: 33.5
+    availableCarb_g: 32.5
   glycemic:
     gi: 46
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -6
@@ -173,21 +173,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.3
-    nr: 96.9
-    lim: 7.6
+    nrf: 93.8
+    nr: 101.8
+    lim: 8
     penalties:
-      satFat: 1
-      freeSugar: 4.5
-      sodium: 2.1
+      satFat: 1.1
+      freeSugar: 4.7
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "kidney beans"
-        pct: 57
+        pct: 54
       - name: "hemp hearts"
-        pct: 11
+        pct: 12
       - name: "honey"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -208,7 +208,7 @@ nutrition:
     vitA: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -221,17 +221,17 @@ nutrition:
     estimatedShare: 0.028
     ratios:
       oligos: 7.29
-      fructose: 3.171
+      fructose: 3.168
       polyols: 0.204
       lactose: 0.004
     perServing:
       fructan_g: 1.287
       gos_g: 0.431
-      excessFructose_g: 0.476
+      excessFructose_g: 0.475
       lactose_g: 0.004
       sorbitol_g: 0.041
       mannitol_g: 0
-      total_g: 2.238
+      total_g: 2.237
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

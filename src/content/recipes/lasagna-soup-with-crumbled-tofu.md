@@ -189,15 +189,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 382
-    energyKj: 1600
+    energyKcal: 397
+    energyKj: 1662
     protein_g: 23.9
     fat_g: 19.2
     satFat_g: 2.8
     carbs_g: 36.6
     fiber_g: 8.6
     sugar_g: 10.3
-    sodium_mg: 723
+    sodium_mg: 725
     availableCarb_g: 28
   glycemic:
     gi: 45
@@ -213,52 +213,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
     score: 7
     band: moderate
-    nrf: 64.4
-    nr: 77.5
-    lim: 13.1
+    nrf: 62.4
+    nr: 75
+    lim: 12.6
     penalties:
-      satFat: 3.6
-      freeSugar: 1.3
-      sodium: 8.2
+      satFat: 3.5
+      freeSugar: 1.2
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 33
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 24
-      - name: "whole-wheat lasagna sheets"
         pct: 23
+      - name: "whole-wheat lasagna sheets"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 141
-    manganese: 108
-    copper: 83
+    manganese: 109
+    copper: 84
     selenium: 66
+    niacin: 55
     calcium: 54
-    niacin: 51
-    thiamin: 47
-    iron: 38
-    vitE: 34
-    magnesium: 34
-    phosphorus: 28
-    folate: 27
+    thiamin: 48
+    iron: 40
+    magnesium: 35
+    vitE: 30
+    folate: 29
+    phosphorus: 29
     zinc: 27
-    vitB6: 25
-    riboflavin: 24
-    vitC: 20
+    vitB6: 26
+    riboflavin: 25
+    vitC: 21
+    potassium: 21
     vitA: 19
-    potassium: 19
     pantothenicAcid: 16
   processing:
-    minimallyProcessedPct: 56.6
+    minimallyProcessedPct: 55.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -267,21 +267,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.745
-    estimatedShare: 0.009
+    load: 2.74
+    estimatedShare: 0.007
     ratios:
       oligos: 1.411
       fructose: 2.726
-      polyols: 0.019
+      polyols: 0.014
       lactose: 0
     perServing:
       fructan_g: 0.22
       gos_g: 0.173
       excessFructose_g: 0.409
       lactose_g: 0
-      sorbitol_g: 0.004
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.806
+      total_g: 0.805
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -289,9 +289,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

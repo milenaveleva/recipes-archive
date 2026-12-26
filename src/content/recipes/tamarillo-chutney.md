@@ -100,23 +100,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 680
-    protein_g: 3.1
+    energyKcal: 145
+    energyKj: 606
+    protein_g: 2.9
     fat_g: 3.6
     satFat_g: 0.5
-    carbs_g: 31.7
-    fiber_g: 7.5
-    sugar_g: 22.5
+    carbs_g: 28.4
+    fiber_g: 6.2
+    sugar_g: 20.7
     sodium_mg: 4
-    availableCarb_g: 23.8
+    availableCarb_g: 22
   glycemic:
     gi: 53
-    gl: 12
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -3
@@ -131,26 +131,26 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.1
-    nr: 65.9
-    lim: 16.8
+    nrf: 50.6
+    nr: 69.4
+    lim: 18.9
     penalties:
-      satFat: 1.5
-      freeSugar: 15.2
+      satFat: 1.7
+      freeSugar: 17
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "tamarillos"
-        pct: 29
       - name: "honey"
-        pct: 28
+        pct: 34
+      - name: "tamarillos"
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 22
     vitC: 21
+    vitE: 20
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -161,21 +161,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.167
+    load: 17.473
     estimatedShare: 0
     ratios:
       oligos: 5.468
       fructose: 16.487
-      polyols: 0.681
+      polyols: 0.986
       lactose: 0
     perServing:
       fructan_g: 1.038
       gos_g: 0.056
       excessFructose_g: 2.473
       lactose_g: 0
-      sorbitol_g: 0.136
+      sorbitol_g: 0.197
       mannitol_g: 0
-      total_g: 3.703
+      total_g: 3.764
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -188,6 +188,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

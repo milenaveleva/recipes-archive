@@ -63,14 +63,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 142
-    energyKj: 594
+    energyKcal: 146
+    energyKj: 611
     protein_g: 2.5
     fat_g: 11.5
     satFat_g: 1.1
     carbs_g: 8.8
     fiber_g: 1.9
-    sugar_g: 6.2
+    sugar_g: 6.1
     sodium_mg: 1
     availableCarb_g: 7
   glycemic:
@@ -93,17 +93,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.6
-    nr: 33.2
-    lim: 11.6
+    nrf: 21
+    nr: 32.2
+    lim: 11.3
     penalties:
-      satFat: 3.8
-      freeSugar: 7.8
+      satFat: 3.7
+      freeSugar: 7.5
       sodium: 0
     coverage: 1
     energySources:
       - name: "hazelnuts"
-        pct: 62
+        pct: 63
       - name: "hazelnut oil"
         pct: 16
       - name: "powdered sugar"

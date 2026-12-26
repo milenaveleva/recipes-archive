@@ -148,16 +148,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 648
-    energyKj: 2711
-    protein_g: 16.7
+    energyKcal: 638
+    energyKj: 2670
+    protein_g: 16.5
     fat_g: 20.7
     satFat_g: 9.4
-    carbs_g: 102.5
+    carbs_g: 101.6
     fiber_g: 10.3
-    sugar_g: 10.8
+    sugar_g: 10.6
     sodium_mg: 129
-    availableCarb_g: 92.1
+    availableCarb_g: 91.3
   glycemic:
     gi: 59
     gl: 50
@@ -166,8 +166,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -180,10 +180,10 @@ nutrition:
     score: 5
     band: moderate
     nrf: 27.1
-    nr: 35.3
-    lim: 8.2
+    nr: 35.4
+    lim: 8.3
     penalties:
-      satFat: 7.2
+      satFat: 7.4
       freeSugar: 0
       sodium: 0.9
     coverage: 1
@@ -191,9 +191,9 @@ nutrition:
       - name: "brown basmati rice"
         pct: 45
       - name: "chickpeas"
-        pct: 21
+        pct: 20
       - name: "reduced-fat coconut milk"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -207,17 +207,17 @@ nutrition:
     iron: 39
     folate: 38
     phosphorus: 33
+    pantothenicAcid: 30
     zinc: 29
     selenium: 28
-    vitE: 26
-    pantothenicAcid: 26
+    vitE: 23
     vitC: 18
     potassium: 18
     riboflavin: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 85.2
-    ultraProcessedPct: 12.3
+    minimallyProcessedPct: 83.9
+    ultraProcessedPct: 13.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -231,17 +231,17 @@ nutrition:
     estimatedShare: 0.013
     ratios:
       oligos: 25.853
-      fructose: 3.105
+      fructose: 3.072
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 4.937
       gos_g: 0.47
-      excessFructose_g: 0.466
+      excessFructose_g: 0.461
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.872
+      total_g: 5.867
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

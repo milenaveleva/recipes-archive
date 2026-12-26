@@ -22,7 +22,7 @@ ingredients:
     item: strawberries
     note: halved
     grams: 225
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 198 g sugar, divided
@@ -105,16 +105,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 328
-    energyKj: 1373
+    energyKcal: 331
+    energyKj: 1384
     protein_g: 4.5
     fat_g: 13
     satFat_g: 2.2
     carbs_g: 49.7
     fiber_g: 1.7
-    sugar_g: 27.4
-    sodium_mg: 76
-    availableCarb_g: 48
+    sugar_g: 27.6
+    sodium_mg: 75
+    availableCarb_g: 47.9
   glycemic:
     gi: 68
     gl: 33
@@ -135,27 +135,27 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 3
-    nr: 22.5
-    lim: 19.4
+    nrf: 4.4
+    nr: 23.7
+    lim: 19.3
     penalties:
       satFat: 3.4
-      freeSugar: 15.1
+      freeSugar: 14.9
       sodium: 1
     coverage: 1
     energySources:
+      - name: "sugar"
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 30
-      - name: "sugar"
-        pct: 29
       - name: "brown rice flour"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 37
+    vitC: 19
     vitE: 19
-    vitC: 15
     phosphorus: 14
     niacin: 12
     pantothenicAcid: 10
@@ -167,29 +167,28 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.849
+    load: 0.192
     estimatedShare: 0
     ratios:
       oligos: 0.04
-      fructose: 0.849
+      fructose: 0.192
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.012
-      excessFructose_g: 0.127
+      excessFructose_g: 0.029
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.139
+      total_g: 0.041
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

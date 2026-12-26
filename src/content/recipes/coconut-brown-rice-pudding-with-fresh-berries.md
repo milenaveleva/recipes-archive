@@ -57,8 +57,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1174
+    energyKcal: 277
+    energyKj: 1159
     protein_g: 4.4
     fat_g: 5.9
     satFat_g: 4
@@ -75,8 +75,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -87,21 +87,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.1
-    nr: 18.5
-    lim: 13.4
+    nrf: 5.2
+    nr: 18.8
+    lim: 13.6
     penalties:
-      satFat: 7.1
+      satFat: 7.2
       freeSugar: 4.4
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 65
+        pct: 64
       - name: "coconut milk drink"
         pct: 23
       - name: "honey"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -111,13 +111,14 @@ nutrition:
     thiamin: 18
     magnesium: 17
     selenium: 16
-    folate: 15
     vitB6: 14
+    folate: 14
     phosphorus: 14
+    pantothenicAcid: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 22.9
+    minimallyProcessedPct: 76.8
+    ultraProcessedPct: 23.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -147,7 +148,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -112,8 +112,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 606
-    energyKj: 2536
+    energyKcal: 598
+    energyKj: 2503
     protein_g: 12.7
     fat_g: 26.8
     satFat_g: 4
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19
-    nr: 29.7
-    lim: 10.7
+    nrf: 19.3
+    nr: 30.1
+    lim: 10.8
     penalties:
       satFat: 3.3
-      freeSugar: 6.4
+      freeSugar: 6.5
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 35
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

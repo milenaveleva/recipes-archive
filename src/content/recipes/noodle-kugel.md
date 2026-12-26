@@ -96,19 +96,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 792
-    protein_g: 8.5
+    energyKcal: 184
+    energyKj: 770
+    protein_g: 8.4
     fat_g: 4
     satFat_g: 1
-    carbs_g: 31.7
+    carbs_g: 30
     fiber_g: 3
-    sugar_g: 10.3
+    sugar_g: 9.6
     sodium_mg: 86
-    availableCarb_g: 28.7
+    availableCarb_g: 27
   glycemic:
     gi: 53
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -126,19 +126,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.9
-    nr: 30.3
-    lim: 10.4
+    nrf: 20.3
+    nr: 31
+    lim: 10.7
     penalties:
-      satFat: 2.6
-      freeSugar: 5.8
+      satFat: 2.7
+      freeSugar: 5.9
       sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 53
       - name: "sugar"
-        pct: 11
+        pct: 12
       - name: "lactose-free cottage cheese"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,8 +152,8 @@ nutrition:
     riboflavin: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 85.7
-    ultraProcessedPct: 14.3
+    minimallyProcessedPct: 86
+    ultraProcessedPct: 14
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -187,6 +187,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

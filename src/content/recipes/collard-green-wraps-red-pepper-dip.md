@@ -121,16 +121,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 897
-    energyKj: 3754
-    protein_g: 16.3
-    fat_g: 77.4
+    energyKcal: 891
+    energyKj: 3728
+    protein_g: 15.5
+    fat_g: 77.2
     satFat_g: 12
-    carbs_g: 45.5
-    fiber_g: 23.1
-    sugar_g: 14.9
+    carbs_g: 45.7
+    fiber_g: 23.7
+    sugar_g: 14.8
     sodium_mg: 99
-    availableCarb_g: 21.2
+    availableCarb_g: 20.9
   glycemic:
     gi: 27
     gl: 6
@@ -151,8 +151,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.8
-    nr: 87
+    nrf: 80.2
+    nr: 87.5
     lim: 7.2
     penalties:
       satFat: 6.7
@@ -162,23 +162,23 @@ nutrition:
     energySources:
       - name: "macadamia nuts"
         pct: 56
+      - name: "avocado"
+        pct: 13
       - name: "extra virgin olive oil"
         pct: 13
-      - name: "avocado"
-        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 998
     vitC: 267
     manganese: 213
-    vitA: 142
+    vitA: 140
     folate: 90
     vitE: 84
     vitB6: 78
     copper: 77
     riboflavin: 56
-    niacin: 53
+    niacin: 52
     calcium: 51
     pantothenicAcid: 48
     magnesium: 48
@@ -196,32 +196,30 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.4
-    estimatedShare: 0.074
+    load: 3.668
+    estimatedShare: 0.153
     ratios:
-      oligos: 2.466
+      oligos: 2.472
       fructose: 2.111
-      polyols: 1.288
+      polyols: 2.61
       lactose: 0
     perServing:
-      fructan_g: 0.528
+      fructan_g: 0.529
       gos_g: 0.131
       excessFructose_g: 0.317
       lactose_g: 0
-      sorbitol_g: 0.258
-      mannitol_g: 0.15
-      total_g: 1.384
+      sorbitol_g: 0.311
+      mannitol_g: 0.522
+      total_g: 1.811
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

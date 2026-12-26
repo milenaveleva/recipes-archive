@@ -101,7 +101,7 @@ ingredients:
     item: strawberries
     note: about 96 g
     grams: 96
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 250 g oat biscuits
@@ -127,16 +127,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 496
-    energyKj: 2074
+    energyKcal: 499
+    energyKj: 2087
     protein_g: 12.4
     fat_g: 27.9
     satFat_g: 9
-    carbs_g: 53
-    fiber_g: 6
-    sugar_g: 38.5
+    carbs_g: 52.5
+    fiber_g: 5.9
+    sugar_g: 38.2
     sodium_mg: 87
-    availableCarb_g: 47
+    availableCarb_g: 46.5
   glycemic:
     gi: 54
     gl: 25
@@ -157,25 +157,25 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.2
-    nr: 31.9
-    lim: 22.7
+    nrf: 9.5
+    nr: 32.1
+    lim: 22.6
     penalties:
-      satFat: 9.1
-      freeSugar: 12.9
+      satFat: 9
+      freeSugar: 12.8
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "oat biscuits"
-        pct: 32
+        pct: 31
       - name: "full-fat quark"
         pct: 23
       - name: "honey"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 27
+    vitC: 30
     vitE: 23
     riboflavin: 21
     manganese: 20
@@ -187,8 +187,8 @@ nutrition:
     vitB12: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 51
-    ultraProcessedPct: 17.5
+    minimallyProcessedPct: 51.8
+    ultraProcessedPct: 17.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,21 +199,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.865
-    estimatedShare: 0
+    load: 13.785
+    estimatedShare: 0.107
     ratios:
       oligos: 1.63
-      fructose: 12.927
-      polyols: 0.938
+      fructose: 12.647
+      polyols: 1.137
       lactose: 2.05
     perServing:
       fructan_g: 0.106
       gos_g: 0.36
-      excessFructose_g: 1.939
+      excessFructose_g: 1.897
       lactose_g: 2.05
-      sorbitol_g: 0.188
+      sorbitol_g: 0.227
       mannitol_g: 0.031
-      total_g: 4.674
+      total_g: 4.672
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -221,7 +221,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -56,19 +56,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 222
-    energyKj: 928
-    protein_g: 3.7
-    fat_g: 6.5
+    energyKcal: 208
+    energyKj: 871
+    protein_g: 3.5
+    fat_g: 6.4
     satFat_g: 1
-    carbs_g: 36.9
-    fiber_g: 2
+    carbs_g: 35.1
+    fiber_g: 1.9
     sugar_g: 1
     sodium_mg: 3
-    availableCarb_g: 34.9
+    availableCarb_g: 33.3
   glycemic:
     gi: 69
-    gl: 24
+    gl: 23
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -87,18 +87,18 @@ nutrition:
     score: 5
     band: moderate
     nrf: 18
-    nr: 20.2
-    lim: 2.3
+    nr: 20.4
+    lim: 2.4
     penalties:
-      satFat: 2.2
+      satFat: 2.3
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
-        pct: 77
+        pct: 75
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

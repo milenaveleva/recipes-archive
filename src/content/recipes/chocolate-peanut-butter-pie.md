@@ -126,8 +126,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1360
+    energyKcal: 331
+    energyKj: 1384
     protein_g: 4.4
     fat_g: 27.1
     satFat_g: 4.8
@@ -156,19 +156,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.8
-    nr: 20.2
-    lim: 13.4
+    nrf: 6.6
+    nr: 19.8
+    lim: 13.2
     penalties:
-      satFat: 7.3
-      freeSugar: 5.8
+      satFat: 7.2
+      freeSugar: 5.7
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 47
       - name: "smooth peanut butter"
-        pct: 17
+        pct: 18
       - name: "light brown sugar"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,8 +179,8 @@ nutrition:
     manganese: 12
     copper: 10
   processing:
-    minimallyProcessedPct: 87.5
-    ultraProcessedPct: 7.7
+    minimallyProcessedPct: 87
+    ultraProcessedPct: 8.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -216,7 +216,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

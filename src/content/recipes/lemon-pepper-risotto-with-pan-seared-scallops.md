@@ -35,7 +35,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -47,7 +47,7 @@ ingredients:
     note: for the risotto
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -91,7 +91,7 @@ ingredients:
     note: finely grated
     grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -128,7 +128,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 1/2 tbsp olive oil, for the scallops
@@ -139,7 +139,7 @@ ingredients:
     note: for the scallops
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 5 ml lemon juice
@@ -154,15 +154,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2446
-    protein_g: 21.9
+    energyKcal: 578
+    energyKj: 2419
+    protein_g: 21.4
     fat_g: 26.6
-    satFat_g: 5.6
-    carbs_g: 64.8
+    satFat_g: 5.9
+    carbs_g: 64.7
     fiber_g: 2.9
-    sugar_g: 2.7
-    sodium_mg: 1177
+    sugar_g: 2.4
+    sodium_mg: 1176
     availableCarb_g: 61.9
   glycemic:
     gi: 67
@@ -172,8 +172,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -185,42 +185,42 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.2
+    nrf: 14.7
     nr: 29
-    lim: 13.8
+    lim: 14.3
     penalties:
-      satFat: 4.8
+      satFat: 5.1
       freeSugar: 0.3
-      sodium: 8.7
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 50
+        pct: 49
       - name: "garlic-infused olive oil"
-        pct: 15
+        pct: 16
       - name: "olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 133
-    niacin: 47
+    niacin: 46
     magnesium: 34
     vitE: 29
+    pantothenicAcid: 28
     copper: 28
     thiamin: 27
     vitB6: 25
     phosphorus: 24
-    pantothenicAcid: 23
     zinc: 19
-    calcium: 16
-    iron: 15
-    vitK: 14
+    calcium: 15
+    iron: 14
+    vitK: 13
     riboflavin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 88.6
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 88.4
+    ultraProcessedPct: 2.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -230,28 +230,28 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.222
-    estimatedShare: 0.13
+    load: 0.22
+    estimatedShare: 0.131
     ratios:
-      oligos: 0.222
-      fructose: 0.051
+      oligos: 0.22
+      fructose: 0.044
       polyols: 0
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 0.009
       gos_g: 0.052
-      excessFructose_g: 0.008
-      lactose_g: 0.019
+      excessFructose_g: 0.007
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.088
+      total_g: 0.18
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -94,23 +94,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1898
-    protein_g: 15.2
+    energyKcal: 430
+    energyKj: 1800
+    protein_g: 15
     fat_g: 13.5
     satFat_g: 2.8
-    carbs_g: 70.8
+    carbs_g: 68.1
     fiber_g: 11.5
-    sugar_g: 3.2
+    sugar_g: 3.1
     sodium_mg: 105
-    availableCarb_g: 59
+    availableCarb_g: 56.2
   glycemic:
     gi: 70
-    gl: 41
+    gl: 39
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: -1
@@ -125,21 +125,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49
-    nr: 53.1
-    lim: 4.2
+    nrf: 51
+    nr: 55.4
+    lim: 4.4
     penalties:
-      satFat: 3.1
+      satFat: 3.3
       freeSugar: 0
-      sodium: 1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "brown rice spaghetti"
-        pct: 63
+        pct: 61
       - name: "eggs"
         pct: 16
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,17 +148,17 @@ nutrition:
     selenium: 44
     riboflavin: 30
     pantothenicAcid: 30
-    niacin: 28
     manganese: 28
+    niacin: 27
     phosphorus: 27
     choline: 26
     magnesium: 26
     copper: 26
     vitB6: 23
     zinc: 23
-    vitE: 19
     folate: 19
     thiamin: 17
+    vitE: 16
     vitB12: 16
     vitA: 13
     iron: 12
@@ -173,28 +173,27 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.287
-    estimatedShare: 0
+    load: 3.132
+    estimatedShare: 0.657
     ratios:
       oligos: 2.136
       fructose: 1.287
-      polyols: 2
+      polyols: 1.845
       lactose: 0.21
     perServing:
       fructan_g: 0.272
       gos_g: 0.156
       excessFructose_g: 0.193
       lactose_g: 0.21
-      sorbitol_g: 0.4
+      sorbitol_g: 0.369
       mannitol_g: 0
-      total_g: 1.231
+      total_g: 1.2
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

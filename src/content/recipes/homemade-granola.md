@@ -115,19 +115,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 692
-    energyKj: 2897
-    protein_g: 19.9
-    fat_g: 49.4
+    energyKcal: 700
+    energyKj: 2928
+    protein_g: 19.7
+    fat_g: 49.3
     satFat_g: 11
-    carbs_g: 51.4
-    fiber_g: 12.9
+    carbs_g: 50.3
+    fiber_g: 12.7
     sugar_g: 18.8
     sodium_mg: 6
-    availableCarb_g: 38.5
+    availableCarb_g: 37.6
   glycemic:
     gi: 55
-    gl: 21
+    gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.9
-    nr: 42.5
-    lim: 12.5
+    nrf: 29.5
+    nr: 41.9
+    lim: 12.4
     penalties:
-      satFat: 8
+      satFat: 7.9
       freeSugar: 4.5
       sodium: 0
     coverage: 1
     energySources:
       - name: "raw almonds"
-        pct: 29
+        pct: 30
       - name: "pumpkin seeds"
-        pct: 17
+        pct: 18
       - name: "rolled oats"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -168,7 +168,7 @@ nutrition:
     vitE: 81
     magnesium: 69
     phosphorus: 41
-    niacin: 40
+    niacin: 39
     zinc: 38
     riboflavin: 36
     iron: 30
@@ -188,11 +188,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.983
+    load: 6.979
     estimatedShare: 0
     ratios:
       oligos: 3.242
-      fructose: 6.982
+      fructose: 6.979
       polyols: 0
       lactose: 0
     perServing:

@@ -153,23 +153,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 500
-    energyKj: 2090
+    energyKcal: 496
+    energyKj: 2073
     protein_g: 7.1
     fat_g: 35.9
     satFat_g: 5.1
     carbs_g: 40.1
-    fiber_g: 6.8
-    sugar_g: 15
+    fiber_g: 8.1
+    sugar_g: 13.3
     sodium_mg: 332
-    availableCarb_g: 33.4
+    availableCarb_g: 32
   glycemic:
-    gi: 60
+    gi: 61
     gl: 19
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 82
   nutriScore:
     grade: B
     points: 2
@@ -184,9 +184,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.5
-    nr: 45.3
-    lim: 9.8
+    nrf: 36.7
+    nr: 46.6
+    lim: 9.9
     penalties:
       satFat: 5.1
       freeSugar: 1.8
@@ -194,7 +194,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 60
+        pct: 61
       - name: "whole-wheat bread"
         pct: 15
       - name: "delicata squash"
@@ -222,8 +222,8 @@ nutrition:
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 82.6
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 83.1
+    ultraProcessedPct: 14.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -255,7 +255,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

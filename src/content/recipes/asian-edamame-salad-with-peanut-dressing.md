@@ -110,23 +110,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1698
-    protein_g: 20.4
-    fat_g: 27.8
-    satFat_g: 4.5
-    carbs_g: 26.8
-    fiber_g: 8.4
-    sugar_g: 13.2
+    energyKcal: 413
+    energyKj: 1728
+    protein_g: 19.5
+    fat_g: 27.4
+    satFat_g: 4.4
+    carbs_g: 26.3
+    fiber_g: 8.1
+    sugar_g: 13
     sodium_mg: 213
-    availableCarb_g: 18.3
+    availableCarb_g: 18.1
   glycemic:
-    gi: 32
+    gi: 33
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: -4
@@ -138,22 +138,22 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 48.9
-    nr: 58.8
-    lim: 9.9
+    nrf: 47.4
+    nr: 57
+    lim: 9.6
     penalties:
-      satFat: 5.5
-      freeSugar: 2.1
-      sodium: 2.3
+      satFat: 5.4
+      freeSugar: 2
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 32
-      - name: "frozen shelled edamame"
-        pct: 23
+        pct: 33
       - name: "unsalted peanuts"
+        pct: 22
+      - name: "frozen shelled edamame"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -162,7 +162,7 @@ nutrition:
     copper: 62
     vitK: 61
     folate: 59
-    niacin: 57
+    niacin: 56
     vitC: 46
     magnesium: 33
     vitE: 28
@@ -186,28 +186,26 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.855
-    estimatedShare: 0
+    load: 3.882
+    estimatedShare: 0.009
     ratios:
       oligos: 1.939
       fructose: 3.687
-      polyols: 0.55
+      polyols: 0.295
       lactose: 0
     perServing:
       fructan_g: 0.273
       gos_g: 0.298
       excessFructose_g: 0.553
       lactose_g: 0
-      sorbitol_g: 0.034
-      mannitol_g: 0.11
-      total_g: 1.268
+      sorbitol_g: 0.039
+      mannitol_g: 0.059
+      total_g: 1.222
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

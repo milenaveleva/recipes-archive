@@ -72,7 +72,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 160 g light brown sugar
@@ -99,7 +99,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 65
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 28 g pecans, chopped
@@ -124,19 +124,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1600
-    protein_g: 4.3
-    fat_g: 14.6
-    satFat_g: 1.9
-    carbs_g: 63.1
-    fiber_g: 4.8
+    energyKcal: 388
+    energyKj: 1622
+    protein_g: 4.2
+    fat_g: 14.5
+    satFat_g: 2.1
+    carbs_g: 62.7
+    fiber_g: 4.7
     sugar_g: 43.1
-    sodium_mg: 3
-    availableCarb_g: 57.7
+    sodium_mg: 2
+    availableCarb_g: 57.4
   glycemic:
     gi: 70
-    gl: 41
+    gl: 40
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -155,32 +155,36 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.1
-    nr: 24.3
+    nrf: 7.8
+    nr: 24
     lim: 16.2
     penalties:
-      satFat: 2.5
-      freeSugar: 13.6
+      satFat: 2.7
+      freeSugar: 13.5
       sodium: 0
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 24
       - name: "ripe yellow peaches"
-        pct: 20
+        pct: 21
       - name: "light brown sugar"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 39
-    copper: 23
-    vitE: 22
-    niacin: 19
+    manganese: 48
+    copper: 26
+    vitE: 23
+    niacin: 20
     vitC: 12
+    pantothenicAcid: 12
     magnesium: 12
+    thiamin: 11
     vitK: 10
-    pantothenicAcid: 10
+    vitB6: 10
+    phosphorus: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -191,33 +195,37 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.976
-    estimatedShare: 0.918
+    load: 3.988
+    estimatedShare: 0.914
     ratios:
-      oligos: 3.976
+      oligos: 3.988
       fructose: 0.012
       polyols: 3
       lactose: 0
     perServing:
-      fructan_g: 0.786
-      gos_g: 0.039
+      fructan_g: 0.79
+      gos_g: 0.038
       excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0.6
       mannitol_g: 0.247
-      total_g: 1.674
+      total_g: 1.677
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

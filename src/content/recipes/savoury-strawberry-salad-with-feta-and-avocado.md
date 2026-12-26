@@ -38,7 +38,7 @@ ingredients:
     quantity: 10
     item: strawberries
     grams: 120
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: ½ avocado
@@ -54,7 +54,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g feta cheese
@@ -107,23 +107,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1884
-    protein_g: 13.7
+    energyKcal: 460
+    energyKj: 1924
+    protein_g: 13.8
     fat_g: 37.2
     satFat_g: 10.8
-    carbs_g: 19.3
-    fiber_g: 7.9
-    sugar_g: 10.4
-    sodium_mg: 1039
-    availableCarb_g: 11.3
+    carbs_g: 21.6
+    fiber_g: 8.3
+    sugar_g: 11.8
+    sodium_mg: 1037
+    availableCarb_g: 13.2
   glycemic:
-    gi: 37
-    gl: 4
+    gi: 36
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 86
   nutriScore:
     grade: C
     points: 3
@@ -131,75 +131,75 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 41
-    nr: 64.3
-    lim: 23.3
+    nrf: 46.2
+    nr: 69
+    lim: 22.8
     penalties:
-      satFat: 12
+      satFat: 11.7
       freeSugar: 1.3
-      sodium: 10
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "feta cheese"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 26
       - name: "pecans"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 78
+    vitC: 95
     manganese: 57
     riboflavin: 48
     copper: 41
+    vitE: 35
     vitB12: 35
     folate: 34
-    vitE: 31
+    vitA: 33
     pantothenicAcid: 30
     magnesium: 30
     vitB6: 29
-    vitA: 28
     zinc: 27
     niacin: 26
     calcium: 26
     phosphorus: 25
-    potassium: 23
+    potassium: 24
     thiamin: 20
-    iron: 18
+    iron: 17
     selenium: 16
     vitK: 15
   processing:
-    minimallyProcessedPct: 70
+    minimallyProcessedPct: 70.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.078
+    load: 3.493
     estimatedShare: 0
     ratios:
-      oligos: 0.301
-      fructose: 4.728
-      polyols: 0.35
+      oligos: 0.306
+      fructose: 3.328
+      polyols: 0.165
       lactose: 0.015
     perServing:
-      fructan_g: 0.067
+      fructan_g: 0.068
       gos_g: 0.017
-      excessFructose_g: 0.709
+      excessFructose_g: 0.499
       lactose_g: 0.015
-      sorbitol_g: 0.07
-      mannitol_g: 0.05
-      total_g: 0.929
+      sorbitol_g: 0.033
+      mannitol_g: 0
+      total_g: 0.633
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

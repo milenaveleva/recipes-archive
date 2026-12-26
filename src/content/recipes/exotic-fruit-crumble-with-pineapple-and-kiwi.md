@@ -100,8 +100,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1736
+    energyKcal: 414
+    energyKj: 1731
     protein_g: 7.2
     fat_g: 17
     satFat_g: 2.4
@@ -124,14 +124,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 30.9
-    nr: 41.1
+    nrf: 31
+    nr: 41.2
     lim: 10.2
     penalties:
       satFat: 2.9
@@ -142,9 +142,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 34
       - name: "whole-wheat flour"
-        pct: 19
+        pct: 18
       - name: "whole-wheat semolina"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

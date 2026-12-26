@@ -55,8 +55,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1091
-    energyKj: 4565
+    energyKcal: 1071
+    energyKj: 4483
     protein_g: 36.3
     fat_g: 59.8
     satFat_g: 19.2
@@ -79,25 +79,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 16.5
-    nr: 32
-    lim: 15.5
+    score: 5
+    band: moderate
+    nrf: 16.8
+    nr: 32.6
+    lim: 15.8
     penalties:
-      satFat: 8.8
-      freeSugar: 5.6
+      satFat: 8.9
+      freeSugar: 5.7
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "chocolate-coated quark bars"
-        pct: 40
+        pct: 39
       - name: "plant-based cooking cream"
-        pct: 28
+        pct: 29
       - name: "oat milk"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -121,8 +121,8 @@ nutrition:
     vitB6: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 11.5
-    ultraProcessedPct: 67.7
+    minimallyProcessedPct: 11
+    ultraProcessedPct: 67.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

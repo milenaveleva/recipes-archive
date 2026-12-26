@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 628
-    energyKj: 2627
+    energyKcal: 620
+    energyKj: 2594
     protein_g: 44
     fat_g: 45.3
     satFat_g: 24.6
@@ -93,18 +93,18 @@ nutrition:
     score: 3
     band: low
     nrf: 2.6
-    nr: 32.9
-    lim: 30.3
+    nr: 33.3
+    lim: 30.7
     penalties:
-      satFat: 19.6
+      satFat: 19.9
       freeSugar: 0
-      sodium: 10.7
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 55
+        pct: 56
       - name: "smoked salmon slices"
-        pct: 33
+        pct: 32
       - name: "ricotta"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -128,7 +128,7 @@ nutrition:
     zinc: 12
   processing:
     minimallyProcessedPct: 0.1
-    ultraProcessedPct: 67.3
+    ultraProcessedPct: 68.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

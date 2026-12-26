@@ -73,8 +73,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 302
+    energyKcal: 79
+    energyKj: 329
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -97,19 +97,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 1
     band: poor
-    nrf: -21
-    nr: 28.5
-    lim: 49.5
+    nrf: -19.3
+    nr: 26.1
+    lim: 45.4
     penalties:
       satFat: 0.2
-      freeSugar: 48.9
+      freeSugar: 44.8
       sodium: 0.4
     coverage: 1
     energySources:
@@ -118,7 +118,7 @@ nutrition:
       - name: "ground turmeric"
         pct: 6
       - name: "lemon juice"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

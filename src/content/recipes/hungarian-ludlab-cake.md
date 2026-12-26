@@ -121,14 +121,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 382
-    energyKj: 1596
+    energyKcal: 381
+    energyKj: 1592
     protein_g: 5.5
     fat_g: 28.6
     satFat_g: 7.5
     carbs_g: 27
     fiber_g: 3.4
-    sugar_g: 17.5
+    sugar_g: 17.4
     sodium_mg: 34
     availableCarb_g: 23.5
   glycemic:
@@ -152,8 +152,8 @@ nutrition:
     score: 4
     band: low
     nrf: 10.5
-    nr: 28.4
-    lim: 17.9
+    nr: 28.5
+    lim: 18
     penalties:
       satFat: 9.9
       freeSugar: 7.7
@@ -163,9 +163,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 37
       - name: "dark chocolate"
-        pct: 26
+        pct: 25
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -180,8 +180,8 @@ nutrition:
     vitK: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 67.2
-    ultraProcessedPct: 32.8
+    minimallyProcessedPct: 68
+    ultraProcessedPct: 32
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,28 +192,27 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.968
-    estimatedShare: 0.038
+    load: 6.278
+    estimatedShare: 0.376
     ratios:
       oligos: 0.911
       fructose: 4.325
-      polyols: 1.643
+      polyols: 1.953
       lactose: 0
     perServing:
       fructan_g: 0.13
       gos_g: 0.107
       excessFructose_g: 0.649
       lactose_g: 0
-      sorbitol_g: 0.329
+      sorbitol_g: 0.391
       mannitol_g: 0
-      total_g: 1.214
+      total_g: 1.277
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

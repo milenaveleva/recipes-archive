@@ -195,19 +195,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 895
-    energyKj: 3744
-    protein_g: 53
-    fat_g: 31.4
-    satFat_g: 4.4
-    carbs_g: 110.9
-    fiber_g: 22.2
-    sugar_g: 12.3
+    energyKcal: 922
+    energyKj: 3858
+    protein_g: 52.5
+    fat_g: 31.2
+    satFat_g: 4.3
+    carbs_g: 118.9
+    fiber_g: 22
+    sugar_g: 10.9
     sodium_mg: 1141
-    availableCarb_g: 88.7
+    availableCarb_g: 96.9
   glycemic:
-    gi: 41
-    gl: 36
+    gi: 39
+    gl: 37
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -226,21 +226,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38
-    nr: 46.6
-    lim: 8.7
+    nrf: 36.9
+    nr: 45.4
+    lim: 8.5
     penalties:
-      satFat: 2.4
-      freeSugar: 0.7
-      sodium: 5.5
+      satFat: 2.3
+      freeSugar: 0.8
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 40
+        pct: 43
       - name: "black rice"
-        pct: 32
+        pct: 30
       - name: "chickpeas"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -255,14 +255,14 @@ nutrition:
     zinc: 45
     thiamin: 44
     iron: 42
-    vitE: 39
+    vitE: 38
     folate: 38
-    potassium: 33
+    potassium: 34
     pantothenicAcid: 24
-    vitC: 20
+    vitC: 22
     calcium: 20
   processing:
-    minimallyProcessedPct: 97.1
+    minimallyProcessedPct: 97.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -271,21 +271,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.149
-    estimatedShare: 0.108
+    load: 4.168
+    estimatedShare: 0.111
     ratios:
-      oligos: 4.149
+      oligos: 4.168
       fructose: 2.334
-      polyols: 0.375
+      polyols: 0.027
       lactose: 0
     perServing:
-      fructan_g: 0.741
-      gos_g: 0.352
+      fructan_g: 0.744
+      gos_g: 0.353
       excessFructose_g: 0.35
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.075
-      total_g: 1.518
+      mannitol_g: 0.005
+      total_g: 1.452
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -293,12 +293,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

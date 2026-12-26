@@ -162,8 +162,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2585
+    energyKcal: 606
+    energyKj: 2537
     protein_g: 13.1
     fat_g: 32.6
     satFat_g: 8.1
@@ -192,21 +192,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.4
-    nr: 27.8
-    lim: 13.4
+    nrf: 14.6
+    nr: 28.3
+    lim: 13.7
     penalties:
-      satFat: 6.6
-      freeSugar: 6.5
+      satFat: 6.7
+      freeSugar: 6.7
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 32
       - name: "dark chocolate"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -227,8 +227,8 @@ nutrition:
     folate: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 82.4
-    ultraProcessedPct: 15.7
+    minimallyProcessedPct: 82.7
+    ultraProcessedPct: 15.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -238,12 +238,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.881
+    load: 6.878
     estimatedShare: 0
     ratios:
       oligos: 2.841
       fructose: 6.878
-      polyols: 0.002
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.637

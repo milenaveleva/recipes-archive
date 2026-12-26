@@ -30,7 +30,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 4 eggs, at room temperature
@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 919
+    energyKcal: 219
+    energyKj: 918
     protein_g: 4.2
     fat_g: 11.2
     satFat_g: 4
@@ -110,18 +110,18 @@ nutrition:
     score: 1
     band: poor
     nrf: -6.5
-    nr: 23.8
+    nr: 23.9
     lim: 30.3
     penalties:
-      satFat: 9
+      satFat: 9.1
       freeSugar: 20.5
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 35
+        pct: 36
       - name: "dark chocolate (65–75 %)"
-        pct: 31
+        pct: 30
       - name: "plant-based whipping cream"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -133,8 +133,8 @@ nutrition:
     vitE: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 52.1
-    ultraProcessedPct: 47.9
+    minimallyProcessedPct: 53
+    ultraProcessedPct: 47
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -165,6 +165,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

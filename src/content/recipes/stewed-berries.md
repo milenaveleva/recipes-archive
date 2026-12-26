@@ -70,26 +70,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 948
+    energyKcal: 197
+    energyKj: 824
     protein_g: 1.7
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 55.8
-    fiber_g: 12.9
-    sugar_g: 39.4
+    carbs_g: 50
+    fiber_g: 10.4
+    sugar_g: 36.7
     sodium_mg: 6
-    availableCarb_g: 41.2
+    availableCarb_g: 38.2
   glycemic:
-    gi: 54
-    gl: 23
+    gi: 55
+    gl: 22
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -100,21 +100,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.6
-    nr: 50.7
-    lim: 23.1
+    nrf: 27.2
+    nr: 53.7
+    lim: 26.6
     penalties:
       satFat: 0.1
-      freeSugar: 22.8
+      freeSugar: 26.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 42
+        pct: 53
       - name: "frozen wild blueberries"
-        pct: 26
-      - name: "raspberries"
         pct: 21
+      - name: "raspberries"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -135,21 +135,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.368
-    estimatedShare: 0
+    load: 23.32
+    estimatedShare: 0.341
     ratios:
       oligos: 0
       fructose: 16.8
-      polyols: 8.568
+      polyols: 6.52
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 2.52
       lactose_g: 0
-      sorbitol_g: 1.714
+      sorbitol_g: 1.304
       mannitol_g: 0.093
-      total_g: 4.326
+      total_g: 3.916
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

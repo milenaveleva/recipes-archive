@@ -177,8 +177,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 718
-    energyKj: 3005
+    energyKcal: 731
+    energyKj: 3059
     protein_g: 8.5
     fat_g: 22.4
     satFat_g: 3.3
@@ -208,19 +208,19 @@ nutrition:
     score: 3
     band: low
     nrf: 1.2
-    nr: 19.1
-    lim: 17.8
+    nr: 18.7
+    lim: 17.5
     penalties:
-      satFat: 2.3
-      freeSugar: 15.5
+      satFat: 2.2
+      freeSugar: 15.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 28
-      - name: "gluten-free oat flour"
-        pct: 22
+        pct: 30
       - name: "extra virgin olive oil"
+        pct: 21
+      - name: "gluten-free oat flour"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -249,21 +249,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 62.611
+    load: 63.606
     estimatedShare: 0
     ratios:
       oligos: 1.054
       fructose: 60.411
-      polyols: 2.2
+      polyols: 3.195
       lactose: 0
     perServing:
-      fructan_g: 0.163
+      fructan_g: 0.164
       gos_g: 0.151
       excessFructose_g: 9.062
       lactose_g: 0
-      sorbitol_g: 0.44
+      sorbitol_g: 0.639
       mannitol_g: 0
-      total_g: 9.816
+      total_g: 10.015
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -274,6 +274,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

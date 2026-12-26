@@ -138,8 +138,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 402
-    energyKj: 1682
+    energyKcal: 403
+    energyKj: 1684
     protein_g: 14.3
     fat_g: 2.1
     satFat_g: 0.4
@@ -169,8 +169,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 103.3
-    nr: 112.4
+    nrf: 103.1
+    nr: 112.2
     lim: 9.1
     penalties:
       satFat: 0.5
@@ -179,9 +179,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 49
+        pct: 47
       - name: "plum tomatoes"
-        pct: 30
+        pct: 31
       - name: "shallots"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -207,8 +207,8 @@ nutrition:
     choline: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 97.8
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

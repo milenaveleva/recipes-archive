@@ -81,8 +81,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1265
+    energyKcal: 301
+    energyKj: 1260
     protein_g: 10.6
     fat_g: 17.1
     satFat_g: 2.5
@@ -112,26 +112,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 50.4
+    nrf: 43.5
+    nr: 50.5
     lim: 7
     penalties:
       satFat: 4.1
       freeSugar: 0.1
       sodium: 2.8
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
         pct: 40
       - name: "fingerling potatoes"
-        pct: 39
+        pct: 38
       - name: "trout roe"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 35
-    vitE: 33
+    vitE: 32
     vitB6: 26
     copper: 22
     niacin: 21
@@ -141,8 +141,8 @@ nutrition:
     manganese: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 79.6
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 78.5
+    ultraProcessedPct: 4.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,7 +174,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

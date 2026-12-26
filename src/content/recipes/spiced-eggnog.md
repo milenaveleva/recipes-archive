@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1416
+    energyKcal: 341
+    energyKj: 1428
     protein_g: 7.1
     fat_g: 17.5
     satFat_g: 3.8
@@ -110,11 +110,11 @@ nutrition:
     score: 3
     band: low
     nrf: 1.1
-    nr: 22.9
-    lim: 21.8
+    nr: 22.8
+    lim: 21.6
     penalties:
       satFat: 5.5
-      freeSugar: 15.3
+      freeSugar: 15.2
       sodium: 0.9
     coverage: 1
     energySources:
@@ -139,7 +139,7 @@ nutrition:
     riboflavin: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 55.1
+    minimallyProcessedPct: 55.3
     ultraProcessedPct: 28.1
     band: highly-processed
     containsUltraProcessed: true
@@ -171,6 +171,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

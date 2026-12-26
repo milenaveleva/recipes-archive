@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1119
+    energyKcal: 258
+    energyKj: 1081
     protein_g: 17.7
     fat_g: 13.4
     satFat_g: 3.8
@@ -86,27 +86,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 32.5
-    nr: 46
-    lim: 13.4
+    nrf: 33.7
+    nr: 47.6
+    lim: 13.9
     penalties:
-      satFat: 7
-      freeSugar: 1.1
-      sodium: 5.3
+      satFat: 7.3
+      freeSugar: 1.2
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 53
+        pct: 54
       - name: "whole-wheat sandwich bread"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -131,8 +131,8 @@ nutrition:
     calcium: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 62.3
-    ultraProcessedPct: 37.7
+    minimallyProcessedPct: 62.8
+    ultraProcessedPct: 37.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

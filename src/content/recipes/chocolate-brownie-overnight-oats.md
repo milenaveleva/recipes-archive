@@ -65,7 +65,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 27
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 24 g chia seeds
@@ -99,15 +99,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 592
-    energyKj: 2475
-    protein_g: 16.7
-    fat_g: 32.9
+    energyKj: 2478
+    protein_g: 16.6
+    fat_g: 32.8
     satFat_g: 6.2
-    carbs_g: 59.4
+    carbs_g: 59
     fiber_g: 17.7
-    sugar_g: 19.7
+    sugar_g: 19.6
     sodium_mg: 202
-    availableCarb_g: 41.7
+    availableCarb_g: 41.3
   glycemic:
     gi: 45
     gl: 18
@@ -128,9 +128,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.7
-    nr: 46.3
-    lim: 11.7
+    nrf: 34.1
+    nr: 45.7
+    lim: 11.6
     penalties:
       satFat: 5.3
       freeSugar: 4.9
@@ -146,24 +146,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 147
-    manganese: 128
-    magnesium: 64
-    iron: 39
+    manganese: 159
+    copper: 157
+    magnesium: 63
+    phosphorus: 42
     riboflavin: 38
+    niacin: 38
+    iron: 38
+    zinc: 38
     vitE: 37
-    niacin: 36
-    phosphorus: 35
-    zinc: 32
     calcium: 21
+    thiamin: 18
     potassium: 16
-    selenium: 11
-    thiamin: 10
-    folate: 10
+    selenium: 14
+    pantothenicAcid: 12
+    folate: 11
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 10.1
-    band: moderately-processed
+    minimallyProcessedPct: 83.5
+    ultraProcessedPct: 9.7
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "dark chocolate"
@@ -172,21 +173,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.74
-    estimatedShare: 0.474
+    load: 2.78
+    estimatedShare: 0.467
     ratios:
-      oligos: 2.74
+      oligos: 2.78
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.455
-      gos_g: 0.367
+      fructan_g: 0.468
+      gos_g: 0.365
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.822
+      total_g: 0.834
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -201,8 +202,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

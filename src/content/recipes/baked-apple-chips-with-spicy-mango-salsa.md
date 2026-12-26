@@ -116,8 +116,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1309
+    energyKcal: 319
+    energyKj: 1336
     protein_g: 3.3
     fat_g: 1.5
     satFat_g: 0.3
@@ -147,8 +147,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.9
-    nr: 90.9
+    nrf: 88.1
+    nr: 89
     lim: 1
     penalties:
       satFat: 0.5
@@ -157,9 +157,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red apples"
-        pct: 60
+        pct: 58
       - name: "diced mango"
-        pct: 32
+        pct: 33
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -187,31 +187,31 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 118.994
+    load: 121.437
     estimatedShare: 0.001
     ratios:
       oligos: 5.523
       fructose: 113.51
-      polyols: 5.484
+      polyols: 7.927
       lactose: 0
     perServing:
       fructan_g: 1.052
       gos_g: 0.052
       excessFructose_g: 17.027
       lactose_g: 0
-      sorbitol_g: 1.097
+      sorbitol_g: 1.585
       mannitol_g: 0
-      total_g: 19.228
+      total_g: 19.716
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

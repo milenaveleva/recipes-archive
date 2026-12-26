@@ -149,9 +149,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 568
-    energyKj: 2377
-    protein_g: 17.9
+    energyKcal: 569
+    energyKj: 2379
+    protein_g: 17.3
     fat_g: 32.6
     satFat_g: 9.8
     carbs_g: 54.1
@@ -180,8 +180,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.9
-    nr: 37.2
+    nrf: 19
+    nr: 36.2
     lim: 17.3
     penalties:
       satFat: 8.7
@@ -190,7 +190,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 26
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 24
       - name: "brie"
@@ -201,11 +201,11 @@ nutrition:
     selenium: 95
     copper: 90
     riboflavin: 69
-    niacin: 60
+    niacin: 59
     vitK: 47
     thiamin: 44
-    vitE: 43
     folate: 42
+    vitE: 39
     pantothenicAcid: 37
     manganese: 32
     vitB6: 31
@@ -219,8 +219,8 @@ nutrition:
     potassium: 18
     vitC: 13
   processing:
-    minimallyProcessedPct: 38.1
-    ultraProcessedPct: 11.9
+    minimallyProcessedPct: 39
+    ultraProcessedPct: 12.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -236,7 +236,7 @@ nutrition:
     ratios:
       oligos: 31.03
       fructose: 2.458
-      polyols: 8.397
+      polyols: 8.966
       lactose: 0
     perServing:
       fructan_g: 5.876
@@ -244,8 +244,8 @@ nutrition:
       excessFructose_g: 0.369
       lactose_g: 0
       sorbitol_g: 0.092
-      mannitol_g: 1.679
-      total_g: 8.509
+      mannitol_g: 1.793
+      total_g: 8.623
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

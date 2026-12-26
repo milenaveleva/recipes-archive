@@ -49,7 +49,7 @@ ingredients:
     item: red chilli
     note: 20 g
     grams: 20
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 30 g fresh ginger or galangal (about 10 slices)
@@ -164,19 +164,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 518
-    energyKj: 2169
-    protein_g: 35.7
-    fat_g: 10.9
-    satFat_g: 1.3
-    carbs_g: 73
+    energyKcal: 463
+    energyKj: 1936
+    protein_g: 34.5
+    fat_g: 5.9
+    satFat_g: 0.5
+    carbs_g: 70.6
     fiber_g: 5.4
-    sugar_g: 8.4
+    sugar_g: 8.7
     sodium_mg: 2991
-    availableCarb_g: 67.6
+    availableCarb_g: 65.2
   glycemic:
     gi: 50
-    gl: 33
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -188,46 +188,47 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 5
     band: moderate
-    nrf: 19.8
-    nr: 46.9
-    lim: 27.1
+    nrf: 23.7
+    nr: 53.2
+    lim: 29.5
     penalties:
-      satFat: 1.2
-      freeSugar: 0.8
-      sodium: 25.1
+      satFat: 0.5
+      freeSugar: 0.9
+      sodium: 28.1
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
-        pct: 52
+        pct: 56
       - name: "whole shell-on shrimp"
-        pct: 20
-      - name: "red chilli"
-        pct: 9
+        pct: 22
+      - name: "vegetable oil"
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 72
-    niacin: 49
     magnesium: 49
+    niacin: 48
+    vitC: 36
     vitK: 32
-    vitC: 28
     phosphorus: 26
-    vitE: 24
-    vitB6: 20
+    vitB6: 22
+    vitE: 20
     potassium: 20
     zinc: 20
     manganese: 18
     iron: 15
     folate: 11
+    calcium: 10
   processing:
-    minimallyProcessedPct: 88.9
+    minimallyProcessedPct: 97.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -240,17 +241,17 @@ nutrition:
     estimatedShare: 0.009
     ratios:
       oligos: 8.169
-      fructose: 2.376
-      polyols: 0.11
+      fructose: 2.434
+      polyols: 0.013
       lactose: 0
     perServing:
       fructan_g: 1.557
       gos_g: 0.093
-      excessFructose_g: 0.356
+      excessFructose_g: 0.365
       lactose_g: 0
-      sorbitol_g: 0.022
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 2.028
+      total_g: 2.017
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

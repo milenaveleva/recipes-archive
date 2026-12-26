@@ -112,14 +112,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1811
-    protein_g: 18.2
+    energyKcal: 421
+    energyKj: 1762
+    protein_g: 17.9
     fat_g: 23.2
     satFat_g: 8
     carbs_g: 37.8
     fiber_g: 5.4
-    sugar_g: 2.3
+    sugar_g: 2.2
     sodium_mg: 876
     availableCarb_g: 32.4
   glycemic:
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20
-    nr: 38.1
-    lim: 18
+    nrf: 20.4
+    nr: 39
+    lim: 18.6
     penalties:
-      satFat: 9.2
+      satFat: 9.5
       freeSugar: 0
-      sodium: 8.8
+      sodium: 9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 38
+        pct: 37
       - name: "sheep's curd cheese"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,8 +181,8 @@ nutrition:
     vitA: 12
     folate: 12
   processing:
-    minimallyProcessedPct: 68.8
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 68.4
+    ultraProcessedPct: 3.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

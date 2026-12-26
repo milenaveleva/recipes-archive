@@ -128,8 +128,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 338
+    energyKcal: 80
+    energyKj: 333
     protein_g: 0.6
     fat_g: 6.3
     satFat_g: 0.5
@@ -144,7 +144,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: 0
@@ -158,21 +158,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.9
-    nr: 68.8
-    lim: 10
+    nrf: 59.6
+    nr: 69.8
+    lim: 10.1
     penalties:
       satFat: 2.9
-      freeSugar: 5.7
-      sodium: 1.3
+      freeSugar: 5.8
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 68
+        pct: 69
       - name: "sugar"
-        pct: 11
+        pct: 12
       - name: "red cabbage"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -188,21 +188,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.31
-    estimatedShare: 0.04
+    load: 0.345
+    estimatedShare: 0.155
     ratios:
-      oligos: 0.102
+      oligos: 0.103
       fructose: 0.2
-      polyols: 0.109
+      polyols: 0.339
       lactose: 0
     perServing:
       fructan_g: 0.015
       gos_g: 0.005
       excessFructose_g: 0.03
       lactose_g: 0
-      sorbitol_g: 0.022
-      mannitol_g: 0.013
-      total_g: 0.085
+      sorbitol_g: 0.029
+      mannitol_g: 0.068
+      total_g: 0.147
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

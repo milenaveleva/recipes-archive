@@ -221,19 +221,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1040
-    energyKj: 4349
-    protein_g: 29.2
-    fat_g: 53.4
-    satFat_g: 8.6
-    carbs_g: 129.7
-    fiber_g: 23.3
-    sugar_g: 44.2
+    energyKcal: 1048
+    energyKj: 4384
+    protein_g: 28.6
+    fat_g: 52.9
+    satFat_g: 8.5
+    carbs_g: 127.9
+    fiber_g: 24.4
+    sugar_g: 44.1
     sodium_mg: 43
-    availableCarb_g: 102.8
+    availableCarb_g: 99.9
   glycemic:
     gi: 50
-    gl: 50
+    gl: 49
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -252,21 +252,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.3
-    nr: 53
-    lim: 4.8
+    nrf: 48.2
+    nr: 52.9
+    lim: 4.7
     penalties:
       satFat: 4.1
       freeSugar: 0.4
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "quinoa"
-        pct: 27
       - name: "raw cashews"
-        pct: 27
+        pct: 28
+      - name: "quinoa"
+        pct: 25
       - name: "dried cherries"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -278,7 +278,7 @@ nutrition:
     vitB6: 64
     folate: 64
     zinc: 63
-    niacin: 62
+    niacin: 61
     phosphorus: 59
     thiamin: 58
     pantothenicAcid: 56
@@ -300,21 +300,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.164
-    estimatedShare: 0.011
+    load: 19.256
+    estimatedShare: 0.016
     ratios:
-      oligos: 18.037
-      fructose: 2.284
-      polyols: 16.88
+      oligos: 18.039
+      fructose: 2.279
+      polyols: 16.977
       lactose: 0
     perServing:
-      fructan_g: 2.553
+      fructan_g: 2.554
       gos_g: 1.734
-      excessFructose_g: 0.343
+      excessFructose_g: 0.342
       lactose_g: 0
-      sorbitol_g: 3.376
-      mannitol_g: 0.111
-      total_g: 8.117
+      sorbitol_g: 3.395
+      mannitol_g: 0.262
+      total_g: 8.287
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

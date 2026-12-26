@@ -112,9 +112,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2230
-    protein_g: 22.2
+    energyKcal: 524
+    energyKj: 2191
+    protein_g: 21.8
     fat_g: 23.3
     satFat_g: 9.4
     carbs_g: 60.3
@@ -142,17 +142,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.3
-    nr: 34.5
-    lim: 15.2
+    nrf: 19.4
+    nr: 34.9
+    lim: 15.5
     penalties:
-      satFat: 8.8
+      satFat: 9
       freeSugar: 0
-      sodium: 6.4
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "cornmeal"
-        pct: 32
+        pct: 33
       - name: "bryndza"
         pct: 19
       - name: "whole-wheat flour"
@@ -181,8 +181,8 @@ nutrition:
     folate: 13
     potassium: 11
   processing:
-    minimallyProcessedPct: 76.8
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 76.9
+    ultraProcessedPct: 4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

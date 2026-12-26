@@ -176,19 +176,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1158
+    energyKcal: 269
+    energyKj: 1125
     protein_g: 9.9
     fat_g: 6.2
     satFat_g: 0.9
     carbs_g: 48.3
     fiber_g: 9.9
     sugar_g: 11.4
-    sodium_mg: 190
-    availableCarb_g: 37.4
+    sodium_mg: 192
+    availableCarb_g: 38.4
   glycemic:
     gi: 62
-    gl: 22
+    gl: 23
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -206,13 +206,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.6
-    nr: 67
-    lim: 5.4
+    nrf: 64.6
+    nr: 70.2
+    lim: 5.6
     penalties:
       satFat: 1.6
       freeSugar: 0.8
-      sodium: 3
+      sodium: 3.1
     coverage: 0.99
     energySources:
       - name: "parsnips"
@@ -225,27 +225,27 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 100
-    manganese: 48
-    vitC: 38
+    manganese: 49
+    vitC: 40
     niacin: 36
-    copper: 33
+    copper: 34
+    folate: 29
     vitB6: 26
-    folate: 26
-    potassium: 22
+    potassium: 24
     thiamin: 21
     magnesium: 21
+    pantothenicAcid: 17
     phosphorus: 17
     selenium: 16
-    vitE: 15
-    pantothenicAcid: 14
+    iron: 14
+    vitE: 13
     riboflavin: 13
-    iron: 13
     zinc: 13
     vitA: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 64.6
-    ultraProcessedPct: 8.1
+    minimallyProcessedPct: 65.4
+    ultraProcessedPct: 7.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -255,33 +255,33 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.614
+    load: 10.616
     estimatedShare: 0.168
     ratios:
-      oligos: 10.614
-      fructose: 0.367
-      polyols: 0.51
+      oligos: 10.616
+      fructose: 0.37
+      polyols: 0.519
       lactose: 0.093
     perServing:
       fructan_g: 1.967
       gos_g: 0.231
-      excessFructose_g: 0.055
+      excessFructose_g: 0.056
       lactose_g: 0.093
-      sorbitol_g: 0.007
-      mannitol_g: 0.102
-      total_g: 2.454
+      sorbitol_g: 0.018
+      mannitol_g: 0.104
+      total_g: 2.467
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

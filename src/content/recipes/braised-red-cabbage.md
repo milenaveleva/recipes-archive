@@ -74,15 +74,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1204
+    energyKcal: 293
+    energyKj: 1227
     protein_g: 4
     fat_g: 13.6
     satFat_g: 1.9
     carbs_g: 41.5
     fiber_g: 5.9
     sugar_g: 31.2
-    sodium_mg: 67
+    sodium_mg: 70
     availableCarb_g: 35.7
   glycemic:
     gi: 51
@@ -104,36 +104,37 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53
-    nr: 71.6
-    lim: 18.6
+    nrf: 56.6
+    nr: 74.9
+    lim: 18.3
     penalties:
       satFat: 3.3
-      freeSugar: 14.3
+      freeSugar: 14
       sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 40
       - name: "red cabbage"
-        pct: 27
+        pct: 28
       - name: "honey"
-        pct: 26
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 97
+    vitC: 113
     vitK: 86
-    vitB6: 30
-    manganese: 27
-    vitE: 22
+    vitB6: 31
+    manganese: 29
+    vitE: 17
     vitA: 15
     riboflavin: 14
-    potassium: 13
+    potassium: 14
     thiamin: 12
     iron: 12
     niacin: 11
-    magnesium: 10
+    magnesium: 11
+    calcium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

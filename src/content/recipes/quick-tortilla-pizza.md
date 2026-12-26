@@ -140,23 +140,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 935
-    energyKj: 3914
-    protein_g: 52.3
+    energyKcal: 907
+    energyKj: 3796
+    protein_g: 50
     fat_g: 66.8
     satFat_g: 34.7
     carbs_g: 30
     fiber_g: 6.3
-    sugar_g: 3.6
+    sugar_g: 4.1
     sodium_mg: 1788
-    availableCarb_g: 23.7
+    availableCarb_g: 23.2
   glycemic:
-    gi: 48
+    gi: 49
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: E
     points: 19
@@ -171,47 +171,47 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16
-    nr: 43.1
-    lim: 27.1
+    nrf: 16.1
+    nr: 44.1
+    lim: 28.1
     penalties:
-      satFat: 18.6
-      freeSugar: 0.2
-      sodium: 8.3
+      satFat: 19.1
+      freeSugar: 0.4
+      sodium: 8.6
     coverage: 1
     energySources:
       - name: "grated Edam cheese"
         pct: 48
-      - name: "whole-wheat tortillas"
-        pct: 17
       - name: "mozzarella"
         pct: 17
+      - name: "whole-wheat tortillas"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 107
     phosphorus: 85
     riboflavin: 80
-    niacin: 80
     selenium: 80
+    niacin: 77
     vitB12: 69
     zinc: 69
-    vitA: 49
+    vitA: 50
     thiamin: 42
     copper: 38
-    vitC: 34
-    vitE: 34
+    vitC: 36
+    vitE: 32
     folate: 27
     magnesium: 27
     vitB6: 26
     vitK: 19
     pantothenicAcid: 18
+    potassium: 14
     iron: 13
-    potassium: 12
     manganese: 11
   processing:
-    minimallyProcessedPct: 17.1
-    ultraProcessedPct: 64.7
+    minimallyProcessedPct: 17.6
+    ultraProcessedPct: 64.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -222,21 +222,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.546
-    estimatedShare: 0.022
+    load: 6.565
+    estimatedShare: 0.025
     ratios:
-      oligos: 6.546
+      oligos: 6.565
       fructose: 0.365
-      polyols: 2.342
+      polyols: 1.979
       lactose: 0.221
     perServing:
-      fructan_g: 1.241
-      gos_g: 0.154
+      fructan_g: 1.244
+      gos_g: 0.155
       excessFructose_g: 0.055
       lactose_g: 0.221
-      sorbitol_g: 0.034
-      mannitol_g: 0.468
-      total_g: 2.173
+      sorbitol_g: 0.033
+      mannitol_g: 0.396
+      total_g: 2.103
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -244,7 +244,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

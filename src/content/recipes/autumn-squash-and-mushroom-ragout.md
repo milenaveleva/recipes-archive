@@ -118,15 +118,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 725
+    energyKcal: 181
+    energyKj: 758
     protein_g: 4.1
     fat_g: 7.4
     satFat_g: 0.8
     carbs_g: 27.3
     fiber_g: 5.5
     sugar_g: 7.2
-    sodium_mg: 33
+    sodium_mg: 34
     availableCarb_g: 21.9
   glycemic:
     gi: 52
@@ -149,42 +149,42 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 149.7
-    nr: 152.8
-    lim: 3.1
+    nrf: 145.9
+    nr: 148.9
+    lim: 3
     penalties:
-      satFat: 2.3
+      satFat: 2.2
       freeSugar: 0
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "winter squash"
-        pct: 39
+        pct: 40
       - name: "sunflower oil"
-        pct: 35
+        pct: 34
       - name: "cremini mushrooms"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 111
-    copper: 49
+    vitA: 115
+    copper: 52
     vitK: 40
-    vitE: 38
-    vitC: 35
-    niacin: 31
-    selenium: 29
+    vitC: 37
+    vitE: 33
+    niacin: 32
+    selenium: 32
+    pantothenicAcid: 31
     riboflavin: 28
-    pantothenicAcid: 24
     vitB6: 24
-    manganese: 21
-    potassium: 20
-    thiamin: 18
-    magnesium: 15
-    folate: 13
+    manganese: 23
+    potassium: 21
+    thiamin: 19
+    magnesium: 16
+    folate: 15
+    phosphorus: 12
     iron: 11
-    phosphorus: 11
-    zinc: 10
+    zinc: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -195,32 +195,31 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.204
-    estimatedShare: 0.643
+    load: 16.816
+    estimatedShare: 0.676
     ratios:
-      oligos: 7.843
+      oligos: 7.847
       fructose: 0.493
-      polyols: 15.204
+      polyols: 16.816
       lactose: 0
     perServing:
       fructan_g: 1.48
       gos_g: 0.089
       excessFructose_g: 0.074
       lactose_g: 0
-      sorbitol_g: 0.064
-      mannitol_g: 3.041
-      total_g: 4.748
+      sorbitol_g: 0.096
+      mannitol_g: 3.363
+      total_g: 5.103
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

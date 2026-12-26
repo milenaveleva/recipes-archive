@@ -176,16 +176,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 314
-    energyKj: 1314
+    energyKcal: 318
+    energyKj: 1329
     protein_g: 3.8
     fat_g: 7.9
     satFat_g: 1
-    carbs_g: 58.1
+    carbs_g: 58
     fiber_g: 1.3
     sugar_g: 33.7
     sodium_mg: 136
-    availableCarb_g: 56.8
+    availableCarb_g: 56.7
   glycemic:
     gi: 70
     gl: 40
@@ -206,21 +206,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.8
-    nr: 14.8
-    lim: 24.6
+    nrf: -9.7
+    nr: 14.7
+    lim: 24.4
     penalties:
       satFat: 1.6
-      freeSugar: 21.2
+      freeSugar: 20.9
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 32
+        pct: 31
       - name: "powdered sugar"
         pct: 21
       - name: "sugar"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -231,8 +231,8 @@ nutrition:
     copper: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 96.2
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 96.5
+    ultraProcessedPct: 2.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

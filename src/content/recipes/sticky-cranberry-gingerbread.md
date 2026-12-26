@@ -50,7 +50,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 141 g light brown sugar
@@ -172,23 +172,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 244
-    energyKj: 1021
+    energyKcal: 245
+    energyKj: 1024
     protein_g: 2.5
     fat_g: 6.3
-    satFat_g: 1
-    carbs_g: 45.3
-    fiber_g: 1.2
-    sugar_g: 33.6
+    satFat_g: 1.1
+    carbs_g: 45
+    fiber_g: 1.1
+    sugar_g: 33.4
     sodium_mg: 51
-    availableCarb_g: 44.2
+    availableCarb_g: 43.9
   glycemic:
     gi: 73
     gl: 32
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: D
     points: 16
@@ -203,12 +203,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -13.1
+    nrf: -13.2
     nr: 16.6
-    lim: 29.7
+    lim: 29.8
     penalties:
-      satFat: 2.1
-      freeSugar: 26.7
+      satFat: 2.3
+      freeSugar: 26.6
       sodium: 0.9
     coverage: 1
     energySources:
@@ -235,26 +235,25 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.325
+    load: 0.323
     estimatedShare: 0
     ratios:
       oligos: 0.043
-      fructose: 0.325
+      fructose: 0.322
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.003
       gos_g: 0.01
-      excessFructose_g: 0.049
+      excessFructose_g: 0.048
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.062
+      total_g: 0.061
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

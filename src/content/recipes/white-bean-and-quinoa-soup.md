@@ -196,23 +196,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1815
-    protein_g: 20.2
-    fat_g: 5.9
+    energyKcal: 411
+    energyKj: 1718
+    protein_g: 19.6
+    fat_g: 5.6
     satFat_g: 0.7
-    carbs_g: 83.4
-    fiber_g: 19.2
-    sugar_g: 21.3
+    carbs_g: 80.5
+    fiber_g: 19.1
+    sugar_g: 21
     sodium_mg: 650
-    availableCarb_g: 63.4
+    availableCarb_g: 60.6
   glycemic:
-    gi: 39
-    gl: 24
+    gi: 38
+    gl: 22
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -1
@@ -227,17 +227,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.8
-    nr: 93.4
-    lim: 8.6
+    nrf: 89.4
+    nr: 98.5
+    lim: 9.1
     penalties:
       satFat: 0.8
-      freeSugar: 1.3
-      sodium: 6.5
+      freeSugar: 1.4
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 47
+        pct: 46
       - name: "cannellini beans"
         pct: 19
       - name: "canned diced tomatoes"
@@ -245,14 +245,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 105
+    manganese: 106
     copper: 86
     vitK: 66
-    vitC: 63
+    vitC: 64
     vitA: 61
     thiamin: 54
     magnesium: 50
-    folate: 45
+    folate: 46
     potassium: 42
     vitB6: 39
     phosphorus: 39
@@ -266,8 +266,8 @@ nutrition:
     selenium: 18
     choline: 14
   processing:
-    minimallyProcessedPct: 85.9
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 86.1
+    ultraProcessedPct: 2.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -277,21 +277,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.599
-    estimatedShare: 0.189
+    load: 20.597
+    estimatedShare: 0.188
     ratios:
-      oligos: 20.599
+      oligos: 20.597
       fructose: 1.472
-      polyols: 4.542
+      polyols: 7.095
       lactose: 0
     perServing:
       fructan_g: 3.774
-      gos_g: 0.564
+      gos_g: 0.563
       excessFructose_g: 0.221
       lactose_g: 0
-      sorbitol_g: 0.033
-      mannitol_g: 0.908
-      total_g: 5.5
+      sorbitol_g: 0.097
+      mannitol_g: 1.419
+      total_g: 6.075
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -301,7 +301,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

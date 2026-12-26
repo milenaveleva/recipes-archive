@@ -135,19 +135,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 577
-    energyKj: 2412
-    protein_g: 32.4
-    fat_g: 18.2
-    satFat_g: 5.1
-    carbs_g: 69.2
-    fiber_g: 5.2
-    sugar_g: 4.8
+    energyKcal: 556
+    energyKj: 2328
+    protein_g: 32.1
+    fat_g: 18
+    satFat_g: 5
+    carbs_g: 67.6
+    fiber_g: 5.1
+    sugar_g: 4.6
     sodium_mg: 303
-    availableCarb_g: 65.5
+    availableCarb_g: 62.6
   glycemic:
     gi: 71
-    gl: 46
+    gl: 44
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -165,21 +165,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.6
-    nr: 45.4
-    lim: 7.8
+    nrf: 38.8
+    nr: 46.9
+    lim: 8
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 1.1
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "short-grain brown sushi rice"
-        pct: 50
+        pct: 48
       - name: "sushi-grade raw tuna"
-        pct: 31
+        pct: 33
       - name: "ripe avocado flesh"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -202,7 +202,7 @@ nutrition:
     riboflavin: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 95.6
+    minimallyProcessedPct: 95.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -216,7 +216,7 @@ nutrition:
     ratios:
       oligos: 0.772
       fructose: 0.513
-      polyols: 0.125
+      polyols: 0.009
       lactose: 0
     perServing:
       fructan_g: 0.114
@@ -224,14 +224,13 @@ nutrition:
       excessFructose_g: 0.077
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.025
-      total_g: 0.291
+      mannitol_g: 0.002
+      total_g: 0.267
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

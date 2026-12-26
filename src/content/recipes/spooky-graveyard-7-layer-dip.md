@@ -95,8 +95,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 101
-    energyKj: 421
+    energyKcal: 99
+    energyKj: 414
     protein_g: 4.5
     fat_g: 6.1
     satFat_g: 2
@@ -119,32 +119,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 26.4
-    nr: 56.8
-    lim: 30.4
+    nrf: 26.7
+    nr: 57.5
+    lim: 30.9
     penalties:
-      satFat: 9.9
-      freeSugar: 1.9
-      sodium: 18.6
+      satFat: 10
+      freeSugar: 2
+      sodium: 18.9
     coverage: 1
     energySources:
       - name: "guacamole"
         pct: 30
       - name: "cheddar"
-        pct: 28
+        pct: 29
       - name: "plant-based sour cream"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 1.7
-    ultraProcessedPct: 64.2
+    minimallyProcessedPct: 1.8
+    ultraProcessedPct: 64.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

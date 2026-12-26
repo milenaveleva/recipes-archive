@@ -156,15 +156,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1496
+    energyKcal: 359
+    energyKj: 1504
     protein_g: 4.3
     fat_g: 29.6
     satFat_g: 8.5
     carbs_g: 22.4
     fiber_g: 6.9
     sugar_g: 13.9
-    sodium_mg: 139
+    sodium_mg: 146
     availableCarb_g: 15.5
   glycemic:
     gi: 56
@@ -180,20 +180,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.015
   balance:
     score: 5
     band: moderate
-    nrf: 29.1
-    nr: 42.7
+    nrf: 26.1
+    nr: 39.8
     lim: 13.6
     penalties:
       satFat: 11.9
       freeSugar: 0
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -201,24 +201,25 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 25
       - name: "fresh beetroot"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 58
-    vitE: 54
-    folate: 36
-    copper: 28
+    manganese: 61
+    vitE: 41
+    folate: 41
+    copper: 29
     vitK: 18
-    iron: 16
-    magnesium: 15
-    potassium: 15
-    vitC: 12
+    iron: 17
+    magnesium: 16
+    potassium: 16
+    vitC: 13
     niacin: 11
     vitB6: 11
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 82.1
+    ultraProcessedPct: 17.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -232,22 +233,21 @@ nutrition:
     estimatedShare: 0.026
     ratios:
       oligos: 10.146
-      fructose: 2.525
+      fructose: 2.516
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.866
       gos_g: 0.184
-      excessFructose_g: 0.379
+      excessFructose_g: 0.377
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.429
+      total_g: 2.428
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

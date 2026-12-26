@@ -94,16 +94,16 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 757
+    energyKcal: 179
+    energyKj: 748
     protein_g: 3.4
     fat_g: 8.3
     satFat_g: 1.5
-    carbs_g: 26.9
-    fiber_g: 9.4
+    carbs_g: 27.7
+    fiber_g: 10.3
     sugar_g: 14.2
     sodium_mg: 24
-    availableCarb_g: 17.5
+    availableCarb_g: 17.4
   glycemic:
     gi: 53
     gl: 9
@@ -125,21 +125,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.6
-    nr: 90.4
-    lim: 8.8
+    nrf: 84.4
+    nr: 93.3
+    lim: 8.9
     penalties:
-      satFat: 4.1
-      freeSugar: 4
+      satFat: 4.2
+      freeSugar: 4.1
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 44
+        pct: 46
       - name: "fresh figs"
-        pct: 31
+        pct: 32
       - name: "frozen raspberries"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -167,26 +167,25 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.133
+    load: 2.12
     estimatedShare: 0
     ratios:
       oligos: 0.254
-      fructose: 2.051
+      fructose: 2.037
       polyols: 0.3
       lactose: 0
     perServing:
       fructan_g: 0.038
       gos_g: 0.013
-      excessFructose_g: 0.308
+      excessFructose_g: 0.306
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 0.06
-      total_g: 0.435
+      total_g: 0.433
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

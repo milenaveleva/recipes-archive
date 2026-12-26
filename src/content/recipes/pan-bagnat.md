@@ -23,7 +23,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp red wine vinegar
@@ -166,23 +166,23 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 461
-    energyKj: 1929
+    energyKcal: 454
+    energyKj: 1900
     protein_g: 24.3
     fat_g: 29.6
-    satFat_g: 4.6
-    carbs_g: 24.4
+    satFat_g: 4.9
+    carbs_g: 24.6
     fiber_g: 3.9
     sugar_g: 1.5
     sodium_mg: 1193
-    availableCarb_g: 20.5
+    availableCarb_g: 20.7
   glycemic:
     gi: 72
     gl: 14
     giBand: high
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 6
@@ -197,21 +197,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.8
-    nr: 39.1
-    lim: 16.3
+    nrf: 23.3
+    nr: 40.2
+    lim: 16.9
     penalties:
-      satFat: 5
+      satFat: 5.4
       freeSugar: 0
-      sodium: 11.3
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 35
+        pct: 36
       - name: "tuna canned in oil"
         pct: 24
       - name: "piece crusty whole-wheat baguette"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -219,7 +219,7 @@ nutrition:
     selenium: 115
     niacin: 85
     vitB12: 58
-    vitE: 33
+    vitE: 36
     vitC: 26
     phosphorus: 24
     thiamin: 23
@@ -235,7 +235,7 @@ nutrition:
     choline: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 42.8
+    minimallyProcessedPct: 43.5
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -263,10 +263,10 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

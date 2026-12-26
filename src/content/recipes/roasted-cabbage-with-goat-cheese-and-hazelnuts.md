@@ -82,7 +82,7 @@ ingredients:
     milliliters: 29.5736
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.1
+    eatenFraction: 0.013
     cooking: fried
   - raw: 1 tsp chilli flakes
     group: Pantry
@@ -106,10 +106,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 559
-    energyKj: 2340
+    energyKcal: 560
+    energyKj: 2344
     protein_g: 20.9
-    fat_g: 41.3
+    fat_g: 40.7
     satFat_g: 15
     carbs_g: 31.6
     fiber_g: 8
@@ -136,9 +136,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.7
-    nr: 54.8
-    lim: 20.1
+    nrf: 34.4
+    nr: 54.4
+    lim: 20
     penalties:
       satFat: 13.4
       freeSugar: 4.7
@@ -150,7 +150,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 21
       - name: "hazelnuts"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -160,7 +160,7 @@ nutrition:
     manganese: 66
     riboflavin: 55
     calcium: 44
-    vitE: 42
+    vitE: 40
     phosphorus: 37
     niacin: 35
     vitA: 29
@@ -173,7 +173,7 @@ nutrition:
     zinc: 15
     potassium: 12
   processing:
-    minimallyProcessedPct: 59.6
+    minimallyProcessedPct: 59.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

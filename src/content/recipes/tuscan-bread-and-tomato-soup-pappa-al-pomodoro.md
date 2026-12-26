@@ -100,8 +100,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1825
+    energyKcal: 426
+    energyKj: 1782
     protein_g: 15.5
     fat_g: 17.5
     satFat_g: 2.7
@@ -131,31 +131,31 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.4
-    nr: 54
-    lim: 16.6
+    nrf: 37.1
+    nr: 54.1
+    lim: 17
     penalties:
-      satFat: 3.1
-      freeSugar: 1.9
-      sodium: 11.5
+      satFat: 3.2
+      freeSugar: 2
+      sodium: 11.8
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
-        pct: 58
+        pct: 56
       - name: "extra virgin olive oil"
         pct: 28
       - name: "ripe tomatoes"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 112
+    manganese: 113
+    vitK: 54
     niacin: 53
-    vitK: 52
     selenium: 48
     copper: 47
-    vitE: 45
     thiamin: 44
+    vitE: 40
     vitC: 33
     vitB6: 28
     magnesium: 26
@@ -169,8 +169,8 @@ nutrition:
     calcium: 16
     vitA: 14
   processing:
-    minimallyProcessedPct: 39.6
-    ultraProcessedPct: 60.4
+    minimallyProcessedPct: 40.7
+    ultraProcessedPct: 59.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -98,8 +98,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 694
+    energyKcal: 167
+    energyKj: 701
     protein_g: 3.9
     fat_g: 13.4
     satFat_g: 1.2
@@ -107,7 +107,7 @@ nutrition:
     fiber_g: 2.4
     sugar_g: 3.8
     sodium_mg: 108
-    availableCarb_g: 6.6
+    availableCarb_g: 6.5
   glycemic:
     gi: 58
     gl: 3
@@ -129,9 +129,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.4
-    nr: 35.3
-    lim: 6.9
+    nrf: 28.1
+    nr: 34.9
+    lim: 6.8
     penalties:
       satFat: 3.7
       freeSugar: 0.3
@@ -139,7 +139,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 83
+        pct: 82
       - name: "Medjool date"
         pct: 7
       - name: "white miso"
@@ -153,7 +153,7 @@ nutrition:
     vitC: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 94.6
+    minimallyProcessedPct: 94.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

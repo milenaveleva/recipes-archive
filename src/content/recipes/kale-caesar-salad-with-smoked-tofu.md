@@ -136,50 +136,50 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1109
+    energyKcal: 272
+    energyKj: 1139
     protein_g: 15
     fat_g: 18.6
     satFat_g: 4.5
-    carbs_g: 13.3
+    carbs_g: 13.2
     fiber_g: 4
     sugar_g: 3
     sodium_mg: 427
-    availableCarb_g: 9.4
+    availableCarb_g: 9.2
   glycemic:
-    gi: 47
+    gi: 48
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 64
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 7
     band: moderate
-    nrf: 59.1
-    nr: 75.8
-    lim: 16.8
+    nrf: 57.1
+    nr: 73.4
+    lim: 16.3
     penalties:
-      satFat: 8.5
+      satFat: 8.3
       freeSugar: 1.2
-      sodium: 7
+      sodium: 6.8
     coverage: 1
     energySources:
-      - name: "smoked tofu"
-        pct: 28
       - name: "hulled hemp seeds"
-        pct: 26
+        pct: 27
+      - name: "smoked tofu"
+        pct: 27
       - name: "vegan parmesan"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -201,11 +201,11 @@ nutrition:
     vitB6: 14
     calcium: 12
     potassium: 12
-    vitE: 11
     pantothenicAcid: 11
+    vitE: 10
   processing:
-    minimallyProcessedPct: 52.9
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 53.6
+    ultraProcessedPct: 16.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -220,16 +220,16 @@ nutrition:
     ratios:
       oligos: 3.488
       fructose: 0.275
-      polyols: 0.217
+      polyols: 0.207
       lactose: 0.009
     perServing:
       fructan_g: 0.511
       gos_g: 0.285
       excessFructose_g: 0.041
       lactose_g: 0.009
-      sorbitol_g: 0.043
+      sorbitol_g: 0.041
       mannitol_g: 0
-      total_g: 0.889
+      total_g: 0.887
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -237,12 +237,12 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

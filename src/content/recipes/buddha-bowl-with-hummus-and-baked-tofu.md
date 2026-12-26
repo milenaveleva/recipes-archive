@@ -85,7 +85,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 lime, in wedges (about 30 ml juice)
@@ -120,17 +120,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 864
-    energyKj: 3615
-    protein_g: 32.2
-    fat_g: 47.7
+    energyKj: 3617
+    protein_g: 31.9
+    fat_g: 47.3
     satFat_g: 6.9
-    carbs_g: 87.2
-    fiber_g: 19
-    sugar_g: 12.1
-    sodium_mg: 633
-    availableCarb_g: 68.2
+    carbs_g: 87.6
+    fiber_g: 19.7
+    sugar_g: 13
+    sodium_mg: 631
+    availableCarb_g: 67.9
   glycemic:
-    gi: 46
+    gi: 45
     gl: 30
     giBand: low
     glBand: high
@@ -143,15 +143,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 52.5
-    nr: 59.7
-    lim: 7.3
+    nrf: 54.3
+    nr: 61.6
+    lim: 7.2
     penalties:
       satFat: 4
       freeSugar: 0.1
@@ -159,7 +159,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white quinoa"
-        pct: 33
+        pct: 31
       - name: "hummus"
         pct: 20
       - name: "avocado"
@@ -169,26 +169,26 @@ nutrition:
   micronutrients:
     manganese: 219
     copper: 123
-    vitC: 104
-    magnesium: 98
+    vitC: 110
+    magnesium: 97
     vitK: 79
     folate: 78
     phosphorus: 59
     niacin: 57
+    vitE: 56
     pantothenicAcid: 54
-    vitE: 52
     zinc: 52
-    iron: 49
     vitB6: 48
+    iron: 48
     thiamin: 47
     riboflavin: 47
     potassium: 44
     selenium: 28
-    vitA: 18
+    vitA: 24
     calcium: 18
     choline: 12
   processing:
-    minimallyProcessedPct: 67.2
+    minimallyProcessedPct: 67
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -197,29 +197,27 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.596
-    estimatedShare: 0.839
+    load: 5.601
+    estimatedShare: 0.838
     ratios:
-      oligos: 5.596
+      oligos: 5.601
       fructose: 3.01
-      polyols: 0.375
+      polyols: 0.336
       lactose: 0
     perServing:
-      fructan_g: 0.988
+      fructan_g: 0.989
       gos_g: 0.678
       excessFructose_g: 0.451
       lactose_g: 0
       sorbitol_g: 0.067
-      mannitol_g: 0.075
-      total_g: 2.259
+      mannitol_g: 0.005
+      total_g: 2.191
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

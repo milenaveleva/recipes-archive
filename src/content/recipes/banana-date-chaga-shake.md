@@ -100,8 +100,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 710
-    energyKj: 2969
+    energyKcal: 743
+    energyKj: 3108
     protein_g: 8.9
     fat_g: 4.9
     satFat_g: 0.6
@@ -130,17 +130,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.5
-    nr: 40.3
-    lim: 10.8
+    nrf: 28.2
+    nr: 38.5
+    lim: 10.3
     penalties:
       satFat: 0.4
-      freeSugar: 8.6
-      sodium: 1.8
+      freeSugar: 8.2
+      sodium: 1.7
     coverage: 0.99
     energySources:
       - name: "Medjool dates"
-        pct: 52
+        pct: 53
       - name: "frozen bananas"
         pct: 34
       - name: "almond milk"
@@ -165,7 +165,7 @@ nutrition:
     thiamin: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 91.7
+    minimallyProcessedPct: 92
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -178,23 +178,24 @@ nutrition:
     estimatedShare: 0.12
     ratios:
       oligos: 6.236
-      fructose: 0.283
-      polyols: 2.548
+      fructose: 0.284
+      polyols: 2.741
       lactose: 0
     perServing:
       fructan_g: 1.169
       gos_g: 0.127
       excessFructose_g: 0.043
       lactose_g: 0
-      sorbitol_g: 0.51
-      mannitol_g: 0.067
-      total_g: 1.915
+      sorbitol_g: 0.548
+      mannitol_g: 0.053
+      total_g: 1.939
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

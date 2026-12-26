@@ -76,23 +76,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 126
-    energyKj: 529
+    energyKcal: 134
+    energyKj: 559
     protein_g: 4.1
     fat_g: 7.9
     satFat_g: 1.1
-    carbs_g: 11.9
+    carbs_g: 12.5
     fiber_g: 1.9
-    sugar_g: 3.6
+    sugar_g: 5.1
     sodium_mg: 15
-    availableCarb_g: 10
+    availableCarb_g: 10.6
   glycemic:
     gi: 38
-    gl: 3
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 72
   nutriScore:
     grade: B
     points: 2
@@ -107,19 +107,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.8
-    nr: 33.7
-    lim: 7.9
+    nrf: 24.4
+    nr: 31.9
+    lim: 7.5
     penalties:
-      satFat: 4.4
-      freeSugar: 2.9
+      satFat: 4.2
+      freeSugar: 2.8
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 68
+        pct: 66
       - name: "plant-based yogurt"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -128,8 +128,8 @@ nutrition:
     manganese: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 75.8
-    ultraProcessedPct: 24.2
+    minimallyProcessedPct: 75.3
+    ultraProcessedPct: 24.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

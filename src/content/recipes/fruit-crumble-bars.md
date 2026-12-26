@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 149
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 180 g brown rice flour
@@ -81,7 +81,7 @@ ingredients:
     item: olive oil
     grams: 162
     milliliters: 177.4416
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 216 g strawberry jam
@@ -106,24 +106,24 @@ ingredients:
     item: strawberries
     note: sliced
     grams: 166
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1737
-    protein_g: 3.7
-    fat_g: 18.1
-    satFat_g: 2.4
-    carbs_g: 61.7
+    energyKcal: 414
+    energyKj: 1734
+    protein_g: 3.6
+    fat_g: 18
+    satFat_g: 2.6
+    carbs_g: 61.1
     fiber_g: 2.9
     sugar_g: 32.8
     sodium_mg: 61
-    availableCarb_g: 58.8
+    availableCarb_g: 58.2
   glycemic:
     gi: 66
-    gl: 39
+    gl: 38
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -141,11 +141,11 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -2.4
-    nr: 15.9
-    lim: 18.4
+    nrf: -2.2
+    nr: 16.4
+    lim: 18.6
     penalties:
-      satFat: 2.9
+      satFat: 3.2
       freeSugar: 14.8
       sodium: 0.6
     coverage: 1
@@ -159,15 +159,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 38
-    vitE: 16
-    copper: 16
-    magnesium: 11
-    vitC: 10
-    niacin: 10
+    manganese: 53
+    copper: 20
+    vitE: 18
+    vitC: 12
+    niacin: 11
+    vitB6: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 87.9
-    ultraProcessedPct: 12.1
+    minimallyProcessedPct: 88
+    ultraProcessedPct: 12
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -177,21 +178,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.478
-    estimatedShare: 0
+    load: 0.402
+    estimatedShare: 0.198
     ratios:
-      oligos: 0.384
-      fructose: 0.478
+      oligos: 0.402
+      fructose: 0.155
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.061
-      gos_g: 0.054
-      excessFructose_g: 0.072
+      fructan_g: 0.067
+      gos_g: 0.053
+      excessFructose_g: 0.023
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.187
+      total_g: 0.144
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -207,8 +208,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

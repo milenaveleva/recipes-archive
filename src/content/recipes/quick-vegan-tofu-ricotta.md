@@ -78,8 +78,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 91
-    energyKj: 379
+    energyKcal: 95
+    energyKj: 399
     protein_g: 7.1
     fat_g: 5.5
     satFat_g: 0.9
@@ -102,28 +102,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
     score: 7
     band: moderate
-    nrf: 57.4
-    nr: 66.4
-    lim: 9
+    nrf: 53.6
+    nr: 62.1
+    lim: 8.5
     penalties:
-      satFat: 4.9
-      freeSugar: 0.6
-      sodium: 3.6
+      satFat: 4.6
+      freeSugar: 0.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 53
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
       - name: "yellow onion"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -135,7 +135,7 @@ nutrition:
     pantothenicAcid: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 40
+    minimallyProcessedPct: 38.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -149,16 +149,16 @@ nutrition:
     ratios:
       oligos: 4.268
       fructose: 0.089
-      polyols: 0.004
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.78
       gos_g: 0.097
       excessFructose_g: 0.013
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.892
+      total_g: 0.891
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

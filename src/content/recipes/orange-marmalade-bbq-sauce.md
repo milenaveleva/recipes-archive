@@ -158,7 +158,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 74
-    energyKj: 310
+    energyKj: 309
     protein_g: 0.6
     fat_g: 0.1
     satFat_g: 0
@@ -187,12 +187,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -26.1
-    nr: 19.7
-    lim: 45.8
+    nrf: -27.2
+    nr: 18.7
+    lim: 45.9
     penalties:
       satFat: 0.1
-      freeSugar: 34
+      freeSugar: 34.1
       sodium: 11.7
     coverage: 1
     energySources:
@@ -206,7 +206,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 18.9
-    ultraProcessedPct: 77.9
+    ultraProcessedPct: 77.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -243,7 +243,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

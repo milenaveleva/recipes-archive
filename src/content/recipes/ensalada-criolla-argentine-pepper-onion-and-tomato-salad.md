@@ -91,8 +91,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2431
+    energyKcal: 573
+    energyKj: 2398
     protein_g: 3.5
     fat_g: 53.9
     satFat_g: 7.7
@@ -120,21 +120,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 7
-    band: moderate
-    nrf: 74.5
-    nr: 81.1
-    lim: 6.7
+    score: 8
+    band: high
+    nrf: 75.5
+    nr: 82.2
+    lim: 6.8
     penalties:
-      satFat: 6.6
+      satFat: 6.7
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 83
+        pct: 84
       - name: "red bell pepper"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -183,7 +183,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

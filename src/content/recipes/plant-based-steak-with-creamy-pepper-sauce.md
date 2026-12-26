@@ -126,9 +126,9 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 854
-    energyKj: 3575
-    protein_g: 19.6
+    energyKcal: 853
+    energyKj: 3567
+    protein_g: 19.5
     fat_g: 75.1
     satFat_g: 9.4
     carbs_g: 28.9
@@ -157,9 +157,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.6
-    nr: 38.3
-    lim: 10.7
+    nrf: 25.1
+    nr: 35.8
+    lim: 10.8
     penalties:
       satFat: 5.5
       freeSugar: 0.1
@@ -171,11 +171,11 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 22
       - name: "plant-based fillet steaks"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 151
+    vitE: 129
     copper: 82
     manganese: 79
     vitK: 38
@@ -193,8 +193,8 @@ nutrition:
     vitC: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 56
-    ultraProcessedPct: 44
+    minimallyProcessedPct: 56.5
+    ultraProcessedPct: 43.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

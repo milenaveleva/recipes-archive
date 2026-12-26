@@ -61,8 +61,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 50
-    energyKj: 209
+    energyKcal: 51
+    energyKj: 215
     protein_g: 0.3
     fat_g: 0
     satFat_g: 0
@@ -91,19 +91,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.7
-    nr: 56.7
-    lim: 37
+    nrf: 19.2
+    nr: 55.3
+    lim: 36.1
     penalties:
-      satFat: 0.1
-      freeSugar: 36.7
+      satFat: 0
+      freeSugar: 35.8
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 71
+        pct: 72
       - name: "navel orange segments"
-        pct: 28
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -140,6 +140,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -131,15 +131,15 @@ ingredients:
     milliliters: 500
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.1
+    eatenFraction: 0.169
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 919
-    energyKj: 3847
-    protein_g: 37.6
-    fat_g: 42.4
-    satFat_g: 16.1
+    energyKcal: 961
+    energyKj: 4021
+    protein_g: 36.7
+    fat_g: 50.3
+    satFat_g: 16.9
     carbs_g: 97.7
     fiber_g: 14.7
     sugar_g: 2.7
@@ -166,30 +166,30 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.2
-    nr: 38.1
-    lim: 12
+    nrf: 25.1
+    nr: 36.9
+    lim: 11.9
     penalties:
-      satFat: 8.7
+      satFat: 8.8
       freeSugar: 0.2
-      sodium: 3
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
-      - name: "mozzarella"
-        pct: 17
+        pct: 45
       - name: "sunflower oil"
-        pct: 11
+        pct: 18
+      - name: "mozzarella"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 200
-    niacin: 87
+    niacin: 86
     copper: 71
     selenium: 65
+    vitE: 62
     thiamin: 60
-    vitE: 56
     zinc: 56
     phosphorus: 55
     magnesium: 49
@@ -202,10 +202,10 @@ nutrition:
     pantothenicAcid: 24
     folate: 23
     potassium: 20
-    vitK: 11
+    vitK: 12
   processing:
-    minimallyProcessedPct: 69.1
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 71
+    ultraProcessedPct: 5.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -220,16 +220,16 @@ nutrition:
     ratios:
       oligos: 5.943
       fructose: 0.329
-      polyols: 0.005
+      polyols: 0
       lactose: 1.83
     perServing:
       fructan_g: 1.34
       gos_g: 0.44
       excessFructose_g: 0.049
       lactose_g: 1.83
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.661
+      total_g: 3.66
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

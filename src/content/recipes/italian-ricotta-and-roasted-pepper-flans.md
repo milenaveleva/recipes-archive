@@ -122,9 +122,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 360
-    energyKj: 1505
-    protein_g: 17.1
+    energyKcal: 356
+    energyKj: 1491
+    protein_g: 16.6
     fat_g: 25.2
     satFat_g: 9
     carbs_g: 17.3
@@ -146,20 +146,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 8
     band: high
-    nrf: 79.6
-    nr: 96.7
-    lim: 17.1
+    nrf: 80
+    nr: 97.3
+    lim: 17.3
     penalties:
-      satFat: 12.6
+      satFat: 12.7
       freeSugar: 0.1
-      sodium: 4.4
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "ricotta"
@@ -193,8 +193,8 @@ nutrition:
     thiamin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 44.9
-    ultraProcessedPct: 40.7
+    minimallyProcessedPct: 45
+    ultraProcessedPct: 40.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,21 +206,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.7
-    estimatedShare: 0.993
+    load: 2.794
+    estimatedShare: 1
     ratios:
       oligos: 1.901
       fructose: 1.838
       polyols: 0.222
-      lactose: 2.7
+      lactose: 2.794
     perServing:
       fructan_g: 0.286
       gos_g: 0.15
       excessFructose_g: 0.276
-      lactose_g: 2.7
+      lactose_g: 2.794
       sorbitol_g: 0.044
       mannitol_g: 0
-      total_g: 3.456
+      total_g: 3.55
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

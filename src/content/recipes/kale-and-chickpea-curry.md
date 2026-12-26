@@ -154,16 +154,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 566
+    energyKcal: 567
     energyKj: 2370
-    protein_g: 16
+    protein_g: 15.9
     fat_g: 20
     satFat_g: 9.4
-    carbs_g: 86.9
+    carbs_g: 86
     fiber_g: 10.3
-    sugar_g: 8.3
-    sodium_mg: 133
-    availableCarb_g: 76.6
+    sugar_g: 8.1
+    sodium_mg: 134
+    availableCarb_g: 75.7
   glycemic:
     gi: 65
     gl: 48
@@ -185,8 +185,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.6
-    nr: 45.9
+    nrf: 37.2
+    nr: 46.6
     lim: 9.3
     penalties:
       satFat: 8.3
@@ -196,35 +196,35 @@ nutrition:
     energySources:
       - name: "brown basmati rice"
         pct: 50
-      - name: "chickpeas"
-        pct: 14
       - name: "reduced-fat coconut milk"
-        pct: 14
+        pct: 15
+      - name: "chickpeas"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 217
-    manganese: 148
+    manganese: 151
     copper: 73
     niacin: 63
-    vitC: 41
+    vitC: 46
+    iron: 39
     magnesium: 39
-    iron: 38
-    thiamin: 36
+    thiamin: 37
+    pantothenicAcid: 31
     phosphorus: 31
-    folate: 29
+    folate: 30
     selenium: 27
-    pantothenicAcid: 26
-    zinc: 25
-    vitE: 24
-    vitB6: 24
+    zinc: 26
+    vitB6: 25
     riboflavin: 22
+    vitE: 21
+    potassium: 19
     vitA: 18
-    potassium: 18
-    calcium: 13
+    calcium: 14
   processing:
-    minimallyProcessedPct: 83.1
-    ultraProcessedPct: 14.1
+    minimallyProcessedPct: 81.8
+    ultraProcessedPct: 15.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -238,17 +238,17 @@ nutrition:
     estimatedShare: 0.039
     ratios:
       oligos: 8.367
-      fructose: 1.105
+      fructose: 1.072
       polyols: 0.258
       lactose: 0
     perServing:
       fructan_g: 1.534
       gos_g: 0.298
-      excessFructose_g: 0.166
+      excessFructose_g: 0.161
       lactose_g: 0
       sorbitol_g: 0.052
       mannitol_g: 0
-      total_g: 2.05
+      total_g: 2.045
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -258,7 +258,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -144,7 +144,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 7
-    energyKj: 27
+    energyKj: 29
     protein_g: 0.3
     fat_g: 0.3
     satFat_g: 0.1
@@ -165,30 +165,30 @@ nutrition:
     points: 10
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.97
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 10
     band: excellent
-    nrf: 187.6
-    nr: 199.8
-    lim: 12.2
+    nrf: 175.8
+    nr: 187.2
+    lim: 11.4
     penalties:
-      satFat: 4.1
+      satFat: 3.9
       freeSugar: 0
-      sodium: 8
-    coverage: 1
+      sodium: 7.6
+    coverage: 0.9
     energySources:
-      - name: "chili powder"
-        pct: 23
       - name: "ground cayenne pepper"
-        pct: 22
+        pct: 24
+      - name: "chili powder"
+        pct: 21
       - name: "paprika"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

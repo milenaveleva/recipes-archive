@@ -184,7 +184,7 @@ ingredients:
     grams: 43
     fdcId: 170556
     matchConfidence: high
-    cooking: raw
+    cooking: baked
   - raw: 8 g basil leaves, fresh, roughly chopped
     group: Salad
     quantity: 8
@@ -207,16 +207,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1479
-    protein_g: 14
+    energyKcal: 359
+    energyKj: 1504
+    protein_g: 13.9
     fat_g: 21.7
     satFat_g: 3.9
-    carbs_g: 31.4
-    fiber_g: 9
-    sugar_g: 9.5
-    sodium_mg: 15
-    availableCarb_g: 22.5
+    carbs_g: 32.3
+    fiber_g: 10.1
+    sugar_g: 9.3
+    sodium_mg: 18
+    availableCarb_g: 22.2
   glycemic:
     gi: 39
     gl: 8
@@ -226,7 +226,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -239,19 +239,19 @@ nutrition:
     score: 6
     band: moderate
     nrf: 45.4
-    nr: 51.2
+    nr: 51
     lim: 5.7
     penalties:
-      satFat: 5.5
+      satFat: 5.4
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 30
+        pct: 31
       - name: "ears sweet corn"
-        pct: 19
-      - name: "silken tofu"
+        pct: 20
+      - name: "roasted pumpkin seeds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -265,15 +265,15 @@ nutrition:
     thiamin: 26
     pantothenicAcid: 26
     vitK: 25
-    phosphorus: 25
+    phosphorus: 23
     zinc: 23
     potassium: 22
     riboflavin: 21
     vitC: 19
-    vitE: 19
+    vitE: 17
     iron: 16
   processing:
-    minimallyProcessedPct: 85.4
+    minimallyProcessedPct: 86.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -287,7 +287,7 @@ nutrition:
     ratios:
       oligos: 7.154
       fructose: 0.539
-      polyols: 1.716
+      polyols: 1.714
       lactose: 0
     perServing:
       fructan_g: 1.117
@@ -303,7 +303,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

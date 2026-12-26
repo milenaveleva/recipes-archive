@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 27
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 30 g hulled hemp seeds
@@ -96,16 +96,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 574
-    energyKj: 2402
-    protein_g: 20.4
-    fat_g: 31.7
+    energyKcal: 589
+    energyKj: 2466
+    protein_g: 20.3
+    fat_g: 31.6
     satFat_g: 4
-    carbs_g: 60.1
+    carbs_g: 59.7
     fiber_g: 12.1
-    sugar_g: 26.8
+    sugar_g: 26.7
     sodium_mg: 208
-    availableCarb_g: 47.3
+    availableCarb_g: 46.9
   glycemic:
     gi: 46
     gl: 21
@@ -126,40 +126,41 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.3
-    nr: 44.6
-    lim: 9.3
+    nrf: 33.8
+    nr: 42.9
+    lim: 9
     penalties:
-      satFat: 3.5
-      freeSugar: 4.2
-      sodium: 1.6
+      satFat: 3.4
+      freeSugar: 4.1
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 29
+        pct: 30
       - name: "rolled oats"
-        pct: 18
+        pct: 17
       - name: "natural peanut butter"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 171
-    copper: 94
-    magnesium: 81
-    niacin: 59
-    phosphorus: 55
-    zinc: 41
-    thiamin: 39
+    manganese: 202
+    copper: 104
+    magnesium: 80
+    niacin: 61
+    phosphorus: 61
+    thiamin: 48
+    zinc: 47
     riboflavin: 33
-    iron: 32
+    iron: 31
     vitE: 23
-    vitB6: 18
+    vitB6: 21
     potassium: 18
-    folate: 15
+    folate: 16
+    pantothenicAcid: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 92.8
+    minimallyProcessedPct: 92.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -168,28 +169,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.393
+    load: 23.004
     estimatedShare: 0
     ratios:
-      oligos: 3.624
+      oligos: 3.664
       fructose: 21.043
-      polyols: 1.35
+      polyols: 1.961
       lactose: 0.021
     perServing:
-      fructan_g: 0.568
-      gos_g: 0.52
+      fructan_g: 0.582
+      gos_g: 0.518
       excessFructose_g: 3.156
       lactose_g: 0.021
-      sorbitol_g: 0.27
+      sorbitol_g: 0.392
       mannitol_g: 0
-      total_g: 4.535
+      total_g: 4.669
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -197,8 +197,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

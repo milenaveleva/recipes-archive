@@ -116,8 +116,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 617
-    energyKj: 2580
+    energyKcal: 634
+    energyKj: 2654
     protein_g: 12.2
     fat_g: 46.6
     satFat_g: 7.4
@@ -140,24 +140,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
-    nrf: 38
-    nr: 46.6
-    lim: 8.5
+    nrf: 37
+    nr: 45.3
+    lim: 8.3
     penalties:
-      satFat: 6
+      satFat: 5.8
       freeSugar: 0
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 28
       - name: "spaghetti squash"
         pct: 25
       - name: "pine nuts"
@@ -184,8 +184,8 @@ nutrition:
     folate: 18
     vitA: 11
   processing:
-    minimallyProcessedPct: 68.9
-    ultraProcessedPct: 12.3
+    minimallyProcessedPct: 68.8
+    ultraProcessedPct: 12.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,15 +201,15 @@ nutrition:
       oligos: 5.275
       fructose: 3.869
       polyols: 19.895
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 0.824
       gos_g: 0.356
       excessFructose_g: 0.58
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 3.979
-      total_g: 5.755
+      total_g: 5.83
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

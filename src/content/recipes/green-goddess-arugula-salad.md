@@ -147,23 +147,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1706
-    protein_g: 21.7
+    energyKcal: 417
+    energyKj: 1744
+    protein_g: 21.6
     fat_g: 23.4
     satFat_g: 3.2
-    carbs_g: 35.6
+    carbs_g: 34.8
     fiber_g: 9.8
-    sugar_g: 7
+    sugar_g: 6.8
     sodium_mg: 148
-    availableCarb_g: 25.7
+    availableCarb_g: 25
   glycemic:
     gi: 35
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -4
@@ -178,17 +178,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.8
-    nr: 71.4
-    lim: 5.6
+    nrf: 64.3
+    nr: 69.8
+    lim: 5.5
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 0.2
-      sodium: 1.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 28
+        pct: 25
       - name: "tahini"
         pct: 21
       - name: "pumpkin seeds"
@@ -213,6 +213,7 @@ nutrition:
     vitB6: 20
     vitA: 17
     calcium: 17
+    selenium: 11
   processing:
     minimallyProcessedPct: 98
     ultraProcessedPct: 0
@@ -236,8 +237,8 @@ nutrition:
       excessFructose_g: 0.093
       lactose_g: 0.009
       sorbitol_g: 0.161
-      mannitol_g: 0.053
-      total_g: 1.659
+      mannitol_g: 0.004
+      total_g: 1.611
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -247,7 +248,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -80,16 +80,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1946
+    energyKcal: 464
+    energyKj: 1943
     protein_g: 5.6
     fat_g: 14.3
     satFat_g: 1.1
-    carbs_g: 82.7
+    carbs_g: 82.3
     fiber_g: 8.1
     sugar_g: 16.4
     sodium_mg: 124
-    availableCarb_g: 74.6
+    availableCarb_g: 74.2
   glycemic:
     gi: 88
     gl: 65
@@ -111,8 +111,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.7
-    nr: 71.2
+    nrf: 68.8
+    nr: 71.3
     lim: 2.4
     penalties:
       satFat: 1.2
@@ -125,7 +125,7 @@ nutrition:
       - name: "rapeseed oil"
         pct: 26
       - name: "cornstarch"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

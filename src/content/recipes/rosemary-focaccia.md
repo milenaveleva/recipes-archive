@@ -74,8 +74,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 960
+    energyKcal: 221
+    energyKj: 923
     protein_g: 6.4
     fat_g: 9.3
     satFat_g: 1.3
@@ -104,19 +104,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.2
-    nr: 31.2
-    lim: 2.9
+    nrf: 29.3
+    nr: 32.4
+    lim: 3.1
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0
       sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 67
+        pct: 66
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -144,7 +144,7 @@ nutrition:
     ratios:
       oligos: 1.973
       fructose: 0
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.445

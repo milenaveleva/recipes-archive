@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: baked
   - raw: 1 red onion
@@ -69,7 +69,7 @@ ingredients:
     unit: tbsp
     item: olive oil
     grams: 13.7
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g cottage cheese
@@ -132,23 +132,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1385
-    protein_g: 15.1
+    energyKcal: 340
+    energyKj: 1421
+    protein_g: 15.2
     fat_g: 20.5
-    satFat_g: 2.9
-    carbs_g: 26.6
-    fiber_g: 7.6
-    sugar_g: 14.4
-    sodium_mg: 663
-    availableCarb_g: 18
+    satFat_g: 3
+    carbs_g: 27.6
+    fiber_g: 7.4
+    sugar_g: 14.9
+    sodium_mg: 662
+    availableCarb_g: 19.1
   glycemic:
-    gi: 28
-    gl: 5
+    gi: 29
+    gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 40
   nutriScore:
     grade: A
     points: -1
@@ -163,29 +163,29 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 108.9
-    nr: 122.2
-    lim: 13.3
+    nrf: 108.4
+    nr: 121.6
+    lim: 13.1
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 0.2
-      sodium: 8.7
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "cottage cheese"
-        pct: 20
+        pct: 19
       - name: "hazelnuts"
         pct: 19
       - name: "almonds"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 164
+    vitC: 167
     manganese: 67
-    vitA: 59
+    vitA: 62
     copper: 57
-    vitE: 46
+    vitE: 49
     riboflavin: 37
     vitB6: 36
     niacin: 33
@@ -195,15 +195,15 @@ nutrition:
     folate: 24
     magnesium: 24
     phosphorus: 24
-    potassium: 21
-    iron: 17
+    potassium: 22
     zinc: 17
     calcium: 16
+    iron: 16
     selenium: 14
     vitB12: 12
   processing:
-    minimallyProcessedPct: 78.1
-    ultraProcessedPct: 21.9
+    minimallyProcessedPct: 78.8
+    ultraProcessedPct: 21.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -214,30 +214,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.175
+    load: 10.18
     estimatedShare: 0.193
     ratios:
-      oligos: 10.175
+      oligos: 10.18
       fructose: 3.832
-      polyols: 0.4
+      polyols: 2.074
       lactose: 1.78
     perServing:
-      fructan_g: 1.962
+      fructan_g: 1.963
       gos_g: 0.139
       excessFructose_g: 0.575
       lactose_g: 1.78
-      sorbitol_g: 0.037
-      mannitol_g: 0.08
-      total_g: 4.573
+      sorbitol_g: 0.08
+      mannitol_g: 0.415
+      total_g: 4.951
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -111,8 +111,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1183
+    energyKcal: 299
+    energyKj: 1253
     protein_g: 24.1
     fat_g: 15.4
     satFat_g: 3.4
@@ -142,19 +142,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.3
-    nr: 66.8
-    lim: 20.5
+    nrf: 43.7
+    nr: 63
+    lim: 19.4
     penalties:
-      satFat: 6.1
-      freeSugar: 6.2
-      sodium: 8.2
+      satFat: 5.7
+      freeSugar: 5.9
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 68
+        pct: 69
       - name: "honey"
-        pct: 11
+        pct: 12
       - name: "reduced-fat coconut milk"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,7 +174,7 @@ nutrition:
     folate: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 20.6
+    minimallyProcessedPct: 20.1
     ultraProcessedPct: 5.7
     band: moderately-processed
     containsUltraProcessed: true
@@ -185,21 +185,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.285
+    load: 4.284
     estimatedShare: 0.55
     ratios:
-      oligos: 4.285
-      fructose: 3.728
+      oligos: 4.284
+      fructose: 3.694
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.716
       gos_g: 0.246
-      excessFructose_g: 0.559
+      excessFructose_g: 0.554
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.521
+      total_g: 1.516
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

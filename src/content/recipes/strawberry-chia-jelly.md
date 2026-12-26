@@ -22,7 +22,7 @@ ingredients:
     item: strawberries
     note: hulled
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp chia seeds
@@ -56,16 +56,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 31
-    energyKj: 131
+    energyKcal: 30
+    energyKj: 128
     protein_g: 0.6
-    fat_g: 1
+    fat_g: 0.9
     satFat_g: 0.1
-    carbs_g: 5.8
+    carbs_g: 5.5
     fiber_g: 1.3
-    sugar_g: 4
+    sugar_g: 3.9
     sodium_mg: 1
-    availableCarb_g: 4.4
+    availableCarb_g: 4.2
   glycemic:
     gi: 51
     gl: 2
@@ -75,36 +75,37 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 51.3
-    nr: 72.1
-    lim: 20.8
+    nrf: 60.2
+    nr: 81.5
+    lim: 21.3
     penalties:
       satFat: 1.4
-      freeSugar: 19.4
+      freeSugar: 19.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pure maple syrup"
-        pct: 42
+        pct: 44
       - name: "chia seeds"
-        pct: 39
+        pct: 40
       - name: "strawberries"
-        pct: 19
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 14
+    vitC: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -112,24 +113,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.563
-    estimatedShare: 0
+    load: 0.145
+    estimatedShare: 0.453
     ratios:
       oligos: 0.145
-      fructose: 0.563
+      fructose: 0.125
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.02
       gos_g: 0.024
-      excessFructose_g: 0.084
+      excessFructose_g: 0.019
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.128
+      total_g: 0.062
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -114,14 +114,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 179
-    energyKj: 750
+    energyKj: 749
     protein_g: 5.1
     fat_g: 8.1
     satFat_g: 1
     carbs_g: 23.6
     fiber_g: 3.8
     sugar_g: 6.8
-    sodium_mg: 80
+    sodium_mg: 84
     availableCarb_g: 19
   glycemic:
     gi: 41
@@ -143,9 +143,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 95.1
-    nr: 100.3
-    lim: 5.2
+    nrf: 97.1
+    nr: 102.3
+    lim: 5.3
     penalties:
       satFat: 2.8
       freeSugar: 0.5
@@ -153,28 +153,28 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 42
+        pct: 43
       - name: "parsley root"
-        pct: 13
+        pct: 12
       - name: "carrots"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 46
-    vitC: 33
+    vitC: 35
     vitE: 25
-    manganese: 24
+    manganese: 25
     vitB6: 20
-    copper: 18
+    copper: 19
     vitK: 17
-    potassium: 16
+    potassium: 17
     iron: 14
+    magnesium: 14
     niacin: 13
-    magnesium: 13
   processing:
-    minimallyProcessedPct: 57.6
-    ultraProcessedPct: 42.4
+    minimallyProcessedPct: 57.1
+    ultraProcessedPct: 42.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,34 +184,31 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.296
+    load: 6.302
     estimatedShare: 0.002
     ratios:
-      oligos: 6.296
-      fructose: 0.433
-      polyols: 4.788
+      oligos: 6.302
+      fructose: 0.613
+      polyols: 5.342
       lactose: 0
     perServing:
-      fructan_g: 1.021
+      fructan_g: 1.022
       gos_g: 0.332
-      excessFructose_g: 0.065
+      excessFructose_g: 0.092
       lactose_g: 0
-      sorbitol_g: 0.055
-      mannitol_g: 0.958
-      total_g: 2.431
+      sorbitol_g: 0.084
+      mannitol_g: 1.069
+      total_g: 2.599
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

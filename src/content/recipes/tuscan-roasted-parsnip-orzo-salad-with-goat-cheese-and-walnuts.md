@@ -124,19 +124,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2906
+    energyKcal: 687
+    energyKj: 2874
     protein_g: 21.8
     fat_g: 35.2
     satFat_g: 9
-    carbs_g: 79.8
+    carbs_g: 77.2
     fiber_g: 12.9
-    sugar_g: 12.1
+    sugar_g: 12
     sodium_mg: 185
-    availableCarb_g: 66.1
+    availableCarb_g: 64.4
   glycemic:
     gi: 50
-    gl: 32
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -148,24 +148,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 5
     band: moderate
-    nrf: 23.3
-    nr: 31.4
-    lim: 8.1
+    nrf: 23.5
+    nr: 31.7
+    lim: 8.2
     penalties:
-      satFat: 6.5
+      satFat: 6.6
       freeSugar: 0.4
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 41
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 17
       - name: "soft goat cheese"
@@ -192,7 +192,7 @@ nutrition:
     vitA: 14
     vitC: 11
   processing:
-    minimallyProcessedPct: 84.5
+    minimallyProcessedPct: 84.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

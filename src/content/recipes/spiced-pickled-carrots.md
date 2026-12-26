@@ -109,8 +109,8 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 24
-    energyKj: 99
+    energyKcal: 17
+    energyKj: 72
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -133,28 +133,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 9
-    band: high
-    nrf: 138
-    nr: 151.4
-    lim: 13.4
+    score: 10
+    band: excellent
+    nrf: 172.3
+    nr: 190.7
+    lim: 18.4
     penalties:
-      satFat: 0.4
-      freeSugar: 9.8
-      sodium: 3.2
+      satFat: 0.6
+      freeSugar: 13.5
+      sodium: 4.3
     coverage: 0.99
     energySources:
       - name: "carrots"
-        pct: 37
-      - name: "apple cider vinegar"
-        pct: 32
+        pct: 48
       - name: "honey"
-        pct: 18
+        pct: 27
+      - name: "apple cider vinegar"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -170,21 +170,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.035
-    estimatedShare: 0.008
+    load: 1.152
+    estimatedShare: 0.137
     ratios:
-      oligos: 0.266
+      oligos: 0.269
       fructose: 1.029
-      polyols: 0.216
+      polyols: 1.12
       lactose: 0
     perServing:
-      fructan_g: 0.051
+      fructan_g: 0.052
       gos_g: 0.002
       excessFructose_g: 0.154
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.043
-      total_g: 0.253
+      sorbitol_g: 0.024
+      mannitol_g: 0.224
+      total_g: 0.457
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -192,7 +192,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

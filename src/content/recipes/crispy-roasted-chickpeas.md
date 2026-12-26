@@ -34,7 +34,7 @@ ingredients:
     item: olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch garlic powder
@@ -57,16 +57,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 403
-    protein_g: 4.4
+    energyKcal: 91
+    energyKj: 381
+    protein_g: 4.3
     fat_g: 3
     satFat_g: 0.4
-    carbs_g: 13.6
+    carbs_g: 13
     fiber_g: 2.6
-    sugar_g: 2.3
+    sugar_g: 2.2
     sodium_mg: 5
-    availableCarb_g: 10.9
+    availableCarb_g: 10.4
   glycemic:
     gi: 37
     gl: 4
@@ -81,26 +81,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
-    nr: 33.3
-    lim: 2.1
+    nrf: 33
+    nr: 35.3
+    lim: 2.4
     penalties:
-      satFat: 1.9
+      satFat: 2.1
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 84
+        pct: 83
       - name: "olive oil"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -138,6 +138,7 @@ nutrition:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

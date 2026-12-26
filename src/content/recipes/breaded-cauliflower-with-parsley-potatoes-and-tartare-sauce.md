@@ -109,7 +109,7 @@ ingredients:
     milliliters: 500
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.1
+    eatenFraction: 0.163
     cooking: fried
   - raw: 1 tsp ground black pepper
     group: For frying and seasoning
@@ -123,26 +123,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 705
-    energyKj: 2951
-    protein_g: 27.9
-    fat_g: 30.7
-    satFat_g: 5.4
-    carbs_g: 84.4
-    fiber_g: 14.9
-    sugar_g: 11.1
+    energyKcal: 741
+    energyKj: 3100
+    protein_g: 27.5
+    fat_g: 38
+    satFat_g: 6.1
+    carbs_g: 81
+    fiber_g: 14.6
+    sugar_g: 10.9
     sodium_mg: 355
-    availableCarb_g: 66
+    availableCarb_g: 62.9
   glycemic:
-    gi: 64
-    gl: 44
+    gi: 63
+    gl: 42
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -154,21 +154,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.6
-    nr: 66.2
-    lim: 6.6
+    nrf: 56.4
+    nr: 63.2
+    lim: 6.7
     penalties:
-      satFat: 3.8
-      freeSugar: 0.6
-      sodium: 2.2
+      satFat: 4.1
+      freeSugar: 0.5
+      sodium: 2.1
     coverage: 1
     energySources:
-      - name: "potatoes"
-        pct: 22
-      - name: "whole-wheat breadcrumbs"
-        pct: 19
       - name: "sunflower oil"
-        pct: 14
+        pct: 23
+      - name: "potatoes"
+        pct: 18
+      - name: "whole-wheat breadcrumbs"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -176,10 +176,10 @@ nutrition:
     vitK: 116
     manganese: 111
     vitB6: 72
-    niacin: 70
+    niacin: 69
+    vitE: 65
     copper: 65
     selenium: 64
-    vitE: 62
     pantothenicAcid: 60
     riboflavin: 45
     folate: 45
@@ -193,9 +193,9 @@ nutrition:
     vitB12: 24
     calcium: 19
   processing:
-    minimallyProcessedPct: 78.5
-    ultraProcessedPct: 21.5
-    band: highly-processed
+    minimallyProcessedPct: 80.5
+    ultraProcessedPct: 19.5
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat breadcrumbs"
@@ -208,18 +208,18 @@ nutrition:
     load: 35.213
     estimatedShare: 0
     ratios:
-      oligos: 3.006
+      oligos: 3.024
       fructose: 1.483
       polyols: 35.213
-      lactose: 1.046
+      lactose: 1.568
     perServing:
-      fructan_g: 0.51
+      fructan_g: 0.514
       gos_g: 0.273
       excessFructose_g: 0.222
-      lactose_g: 1.046
+      lactose_g: 1.568
       sorbitol_g: 0
       mannitol_g: 7.043
-      total_g: 9.093
+      total_g: 9.619
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -231,9 +231,9 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

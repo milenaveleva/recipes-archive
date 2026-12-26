@@ -140,9 +140,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 191
-    energyKj: 798
-    protein_g: 6.4
+    energyKcal: 192
+    energyKj: 805
+    protein_g: 6.3
     fat_g: 7.8
     satFat_g: 2.7
     carbs_g: 24.5
@@ -170,19 +170,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.2
-    nr: 33.5
-    lim: 21.3
+    nrf: 12.1
+    nr: 33.2
+    lim: 21.1
     penalties:
       satFat: 7.1
-      freeSugar: 9.4
+      freeSugar: 9.3
       sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
         pct: 32
       - name: "honey"
-        pct: 17
+        pct: 18
       - name: "quark"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,8 +190,8 @@ nutrition:
   micronutrients:
     vitA: 11
   processing:
-    minimallyProcessedPct: 89.8
-    ultraProcessedPct: 10.2
+    minimallyProcessedPct: 90
+    ultraProcessedPct: 10
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -202,28 +202,27 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.604
-    estimatedShare: 0
+    load: 3.654
+    estimatedShare: 0.018
     ratios:
-      oligos: 1.021
+      oligos: 1.022
       fructose: 3.604
-      polyols: 0.092
+      polyols: 0.475
       lactose: 0.985
     perServing:
       fructan_g: 0.189
       gos_g: 0.106
       excessFructose_g: 0.541
       lactose_g: 0.985
-      sorbitol_g: 0
-      mannitol_g: 0.018
-      total_g: 1.839
+      sorbitol_g: 0.01
+      mannitol_g: 0.095
+      total_g: 1.926
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

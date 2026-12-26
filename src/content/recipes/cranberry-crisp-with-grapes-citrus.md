@@ -97,7 +97,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 35
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: ¼ tsp ground cinnamon
@@ -113,15 +113,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 214
-    energyKj: 895
-    protein_g: 1.8
+    energyKj: 897
+    protein_g: 1.7
     fat_g: 5.6
     satFat_g: 0.8
-    carbs_g: 41.1
+    carbs_g: 40.8
     fiber_g: 3.1
     sugar_g: 29.3
-    sodium_mg: 2
-    availableCarb_g: 38
+    sodium_mg: 3
+    availableCarb_g: 37.8
   glycemic:
     gi: 63
     gl: 24
@@ -142,9 +142,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15
-    nr: 34.8
-    lim: 19.8
+    nrf: 14.7
+    nr: 34.5
+    lim: 19.7
     penalties:
       satFat: 1.9
       freeSugar: 17.8
@@ -152,7 +152,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 35
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 21
       - name: "navel oranges"
@@ -161,7 +161,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 33
-    manganese: 14
+    manganese: 19
     vitE: 10
   processing:
     minimallyProcessedPct: 100
@@ -176,18 +176,18 @@ nutrition:
     load: 1.257
     estimatedShare: 0
     ratios:
-      oligos: 0.309
+      oligos: 0.316
       fructose: 1.257
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.055
+      fructan_g: 0.058
       gos_g: 0.017
       excessFructose_g: 0.189
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.261
+      total_g: 0.263
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -203,6 +203,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

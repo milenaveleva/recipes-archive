@@ -132,9 +132,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 657
-    energyKj: 2748
-    protein_g: 20.8
+    energyKcal: 642
+    energyKj: 2687
+    protein_g: 20.4
     fat_g: 42
     satFat_g: 12.3
     carbs_g: 49.4
@@ -163,21 +163,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.2
-    nr: 31.9
-    lim: 14.7
+    nrf: 17.5
+    nr: 32.5
+    lim: 15
     penalties:
-      satFat: 9.4
+      satFat: 9.6
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 37
       - name: "whole-wheat flour"
-        pct: 35
+        pct: 34
       - name: "feta"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -202,8 +202,8 @@ nutrition:
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 76
-    ultraProcessedPct: 8.6
+    minimallyProcessedPct: 75.7
+    ultraProcessedPct: 8.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -213,15 +213,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.967
+    load: 3.965
     estimatedShare: 0
     ratios:
-      oligos: 3.967
+      oligos: 3.965
       fructose: 1.043
       polyols: 0
       lactose: 1.62
     perServing:
-      fructan_g: 0.867
+      fructan_g: 0.866
       gos_g: 0.223
       excessFructose_g: 0.157
       lactose_g: 1.62

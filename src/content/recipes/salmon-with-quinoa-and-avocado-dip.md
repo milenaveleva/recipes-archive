@@ -103,26 +103,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 656
-    energyKj: 2746
-    protein_g: 34.2
-    fat_g: 31.9
-    satFat_g: 5.7
-    carbs_g: 62.6
-    fiber_g: 9.6
-    sugar_g: 6.2
+    energyKcal: 612
+    energyKj: 2559
+    protein_g: 32.6
+    fat_g: 28.7
+    satFat_g: 5.1
+    carbs_g: 60.6
+    fiber_g: 10
+    sugar_g: 5.5
     sodium_mg: 88
-    availableCarb_g: 53
+    availableCarb_g: 50.6
   glycemic:
     gi: 50
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -132,13 +132,13 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 46.2
-    nr: 51.2
-    lim: 5
+    nrf: 49.8
+    nr: 54.6
+    lim: 4.8
     penalties:
-      satFat: 4.4
+      satFat: 4.1
       freeSugar: 0.1
       sodium: 0.6
     coverage: 1
@@ -146,15 +146,15 @@ nutrition:
       - name: "white quinoa"
         pct: 44
       - name: "salmon fillet"
-        pct: 32
+        pct: 28
       - name: "avocado"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 138
     vitB12: 117
-    niacin: 101
+    niacin: 100
     vitK: 66
     folate: 66
     copper: 64
@@ -189,16 +189,16 @@ nutrition:
     ratios:
       oligos: 0.918
       fructose: 0.606
-      polyols: 0.375
-      lactose: 0.196
+      polyols: 0.027
+      lactose: 0.3
     perServing:
       fructan_g: 0.163
       gos_g: 0.088
       excessFructose_g: 0.091
-      lactose_g: 0.196
+      lactose_g: 0.3
       sorbitol_g: 0
-      mannitol_g: 0.075
-      total_g: 0.612
+      mannitol_g: 0.005
+      total_g: 0.647
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -211,7 +211,6 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

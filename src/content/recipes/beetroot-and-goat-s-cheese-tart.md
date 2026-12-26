@@ -80,9 +80,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2109
-    protein_g: 12.1
+    energyKcal: 498
+    energyKj: 2084
+    protein_g: 11.7
     fat_g: 32.7
     satFat_g: 10.6
     carbs_g: 41.4
@@ -111,21 +111,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9
-    nr: 23.3
-    lim: 14.3
+    nrf: 8.8
+    nr: 23.2
+    lim: 14.4
     penalties:
-      satFat: 10.6
+      satFat: 10.7
       freeSugar: 0
       sodium: 3.7
     coverage: 1
     energySources:
       - name: "puff pastry"
-        pct: 68
+        pct: 69
       - name: "bloomy-rind goat's cheese"
         pct: 16
       - name: "fresh beetroot"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -142,8 +142,8 @@ nutrition:
     potassium: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 15.4
-    ultraProcessedPct: 68.3
+    minimallyProcessedPct: 14.9
+    ultraProcessedPct: 69
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,7 +174,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

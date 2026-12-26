@@ -111,19 +111,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 605
-    energyKj: 2532
-    protein_g: 21
-    fat_g: 27.3
+    energyKcal: 602
+    energyKj: 2520
+    protein_g: 20.3
+    fat_g: 27.1
     satFat_g: 6.1
-    carbs_g: 78
-    fiber_g: 12
-    sugar_g: 16.5
+    carbs_g: 75.2
+    fiber_g: 11.7
+    sugar_g: 16.2
     sodium_mg: 416
-    availableCarb_g: 66.1
+    availableCarb_g: 63.5
   glycemic:
-    gi: 57
-    gl: 36
+    gi: 56
+    gl: 35
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -142,8 +142,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
-    nr: 47.8
+    nrf: 39.3
+    nr: 47.5
     lim: 8.1
     penalties:
       satFat: 5.1
@@ -152,7 +152,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 20
       - name: "aged pecorino"
@@ -162,24 +162,24 @@ nutrition:
   micronutrients:
     manganese: 128
     copper: 91
-    niacin: 67
+    niacin: 66
     vitK: 57
     magnesium: 46
     vitE: 45
     zinc: 38
-    thiamin: 35
+    thiamin: 34
     phosphorus: 34
     iron: 31
     riboflavin: 29
     potassium: 28
     pantothenicAcid: 26
-    vitC: 24
+    vitC: 23
     vitB6: 23
     calcium: 22
     selenium: 21
     folate: 18
   processing:
-    minimallyProcessedPct: 88.6
+    minimallyProcessedPct: 88.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

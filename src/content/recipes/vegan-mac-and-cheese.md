@@ -128,24 +128,24 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1604
-    protein_g: 16.9
+    energyKcal: 371
+    energyKj: 1551
+    protein_g: 16.8
     fat_g: 2.8
     satFat_g: 0.4
-    carbs_g: 79.3
+    carbs_g: 75.5
     fiber_g: 11.9
-    sugar_g: 4.3
+    sugar_g: 4
     sodium_mg: 30
-    availableCarb_g: 67.4
+    availableCarb_g: 63.6
   glycemic:
     gi: 50
-    gl: 33
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -164,19 +164,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 43.3
+    nrf: 43.9
+    nr: 44.9
     lim: 1
     penalties:
       satFat: 0.6
       freeSugar: 0.1
-      sodium: 0.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 73
+        pct: 74
       - name: "potatoes"
-        pct: 10
+        pct: 9
       - name: "white beans"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -195,7 +195,7 @@ nutrition:
     pantothenicAcid: 22
     iron: 19
     riboflavin: 17
-    vitC: 12
+    vitC: 13
     potassium: 12
   processing:
     minimallyProcessedPct: 99.9
@@ -207,21 +207,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.017
+    load: 5.02
     estimatedShare: 0.123
     ratios:
-      oligos: 5.017
-      fructose: 0.393
-      polyols: 0.107
+      oligos: 5.02
+      fructose: 0.398
+      polyols: 0.553
       lactose: 0
     perServing:
-      fructan_g: 0.966
+      fructan_g: 0.967
       gos_g: 0.173
-      excessFructose_g: 0.059
+      excessFructose_g: 0.06
       lactose_g: 0
-      sorbitol_g: 0.004
-      mannitol_g: 0.021
-      total_g: 1.223
+      sorbitol_g: 0.012
+      mannitol_g: 0.111
+      total_g: 1.322
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -233,7 +233,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

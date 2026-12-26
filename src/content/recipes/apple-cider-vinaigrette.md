@@ -30,7 +30,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 80 ml apple cider vinegar
@@ -89,7 +89,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -101,11 +101,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.2
-    nr: 14.5
-    lim: 8.3
+    nrf: 6.4
+    nr: 15.2
+    lim: 8.8
     penalties:
-      satFat: 7.6
+      satFat: 8.1
       freeSugar: 0.7
       sodium: 0
     coverage: 1
@@ -113,7 +113,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 49
       - name: "garlic-infused olive oil"
-        pct: 48
+        pct: 49
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -127,7 +127,7 @@ nutrition:
     band: low
     lowFodmap: true
     load: 0.042
-    estimatedShare: 0
+    estimatedShare: 0.002
     ratios:
       oligos: 0
       fructose: 0.042
@@ -146,7 +146,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

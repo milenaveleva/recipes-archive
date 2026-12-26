@@ -98,50 +98,50 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 101
-    energyKj: 424
+    energyKcal: 97
+    energyKj: 408
     protein_g: 5.2
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 18.7
-    fiber_g: 9
-    sugar_g: 1.8
+    carbs_g: 18.6
+    fiber_g: 3.5
+    sugar_g: 1.7
     sodium_mg: 44
-    availableCarb_g: 9.7
+    availableCarb_g: 15.1
   glycemic:
-    gi: 40
-    gl: 4
-    giBand: low
+    gi: 62
+    gl: 9
+    giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -6
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 8
-    band: high
-    nrf: 78.4
-    nr: 81
-    lim: 2.6
+    score: 7
+    band: moderate
+    nrf: 61.3
+    nr: 64
+    lim: 2.7
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 1.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 35
+        pct: 34
       - name: "Yukon Gold potatoes"
-        pct: 32
+        pct: 33
       - name: "white beans"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,7 +155,7 @@ nutrition:
     niacin: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -164,28 +164,26 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.324
+    load: 2.842
     estimatedShare: 0
     ratios:
-      oligos: 3.324
+      oligos: 2.842
       fructose: 0.358
-      polyols: 0.002
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.594
+      fructan_g: 0.45
       gos_g: 0.209
       excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.857
+      total_g: 0.712
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

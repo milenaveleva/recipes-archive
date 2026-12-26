@@ -68,7 +68,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -104,11 +104,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 95
-    energyKj: 396
+    energyKcal: 96
+    energyKj: 401
     protein_g: 2.6
-    fat_g: 3.8
-    satFat_g: 0.9
+    fat_g: 3.7
+    satFat_g: 0.8
     carbs_g: 13.9
     fiber_g: 1.4
     sugar_g: 7.2
@@ -134,27 +134,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.9
-    nr: 36.6
-    lim: 9.7
+    nrf: 26
+    nr: 35.5
+    lim: 9.5
     penalties:
-      satFat: 4.5
-      freeSugar: 3.1
-      sodium: 2.2
+      satFat: 4.4
+      freeSugar: 3
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 37
+        pct: 38
       - name: "eggs"
-        pct: 13
-      - name: "extra virgin olive oil"
         pct: 12
+      - name: "hazelnuts"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 10
   processing:
-    minimallyProcessedPct: 96.8
+    minimallyProcessedPct: 96.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -168,16 +168,16 @@ nutrition:
     ratios:
       oligos: 0.843
       fructose: 0.611
-      polyols: 0
+      polyols: 0.028
       lactose: 0.369
     perServing:
       fructan_g: 0.172
       gos_g: 0.015
       excessFructose_g: 0.092
       lactose_g: 0.369
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 0.647
+      total_g: 0.653
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

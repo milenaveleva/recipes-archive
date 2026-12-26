@@ -92,8 +92,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 49
-    energyKj: 203
+    energyKcal: 45
+    energyKj: 190
     protein_g: 2.7
     fat_g: 0.8
     satFat_g: 0.1
@@ -123,17 +123,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.7
-    nr: 51.3
-    lim: 1.7
+    nrf: 53.1
+    nr: 54.8
+    lim: 1.8
     penalties:
-      satFat: 0.9
+      satFat: 1
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 92
+        pct: 91
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -147,31 +147,29 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.555
+    load: 1.953
     estimatedShare: 0
     ratios:
-      oligos: 2.555
+      oligos: 1.953
       fructose: 0.03
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.457
+      fructan_g: 0.277
       gos_g: 0.174
       excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.636
+      total_g: 0.455
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

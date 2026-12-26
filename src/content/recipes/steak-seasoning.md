@@ -82,7 +82,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 4
-    energyKj: 18
+    energyKj: 19
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
@@ -110,23 +110,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.008
   balance:
-    score: 9
+    score: 8
     band: high
-    nrf: 113.4
-    nr: 133.6
-    lim: 20.1
+    nrf: 106.8
+    nr: 125.7
+    lim: 19
     penalties:
-      satFat: 1.9
-      freeSugar: 17.6
+      satFat: 1.8
+      freeSugar: 16.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "dark brown sugar"
         pct: 34
       - name: "black pepper"
-        pct: 26
+        pct: 27
       - name: "smoked paprika"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -162,7 +162,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -103,26 +103,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 666
-    energyKj: 2787
-    protein_g: 25.7
+    energyKcal: 654
+    energyKj: 2736
+    protein_g: 25.6
     fat_g: 33.8
     satFat_g: 10.4
-    carbs_g: 70.9
-    fiber_g: 11.2
-    sugar_g: 9.4
+    carbs_g: 67.5
+    fiber_g: 11
+    sugar_g: 8.6
     sodium_mg: 513
-    availableCarb_g: 59.7
+    availableCarb_g: 56.5
   glycemic:
     gi: 51
-    gl: 30
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.9
-    nr: 33.1
-    lim: 11.2
+    nrf: 22.1
+    nr: 33.5
+    lim: 11.4
     penalties:
-      satFat: 7.8
+      satFat: 8
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
@@ -170,7 +170,7 @@ nutrition:
     vitA: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 75.9
+    minimallyProcessedPct: 75.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -185,15 +185,15 @@ nutrition:
       oligos: 5.011
       fructose: 1.687
       polyols: 0
-      lactose: 0.015
+      lactose: 0.09
     perServing:
       fructan_g: 0.958
       gos_g: 0.121
       excessFructose_g: 0.253
-      lactose_g: 0.015
+      lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.347
+      total_g: 1.422
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

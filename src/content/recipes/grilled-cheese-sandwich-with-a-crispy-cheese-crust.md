@@ -51,7 +51,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -76,23 +76,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1199
-    energyKj: 5015
-    protein_g: 72.5
-    fat_g: 85.5
-    satFat_g: 46.7
-    carbs_g: 35.1
+    energyKcal: 1169
+    energyKj: 4889
+    protein_g: 69.4
+    fat_g: 84.4
+    satFat_g: 46.6
+    carbs_g: 35.4
     fiber_g: 5.3
     sugar_g: 4
     sodium_mg: 1722
-    availableCarb_g: 29.8
+    availableCarb_g: 30.1
   glycemic:
-    gi: 74
+    gi: 73
     gl: 22
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: E
     points: 20
@@ -106,45 +106,45 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.4
+    nrf: 14.8
     nr: 41.6
-    lim: 26.2
+    lim: 26.8
     penalties:
-      satFat: 19.5
+      satFat: 19.9
       freeSugar: 0.5
-      sodium: 6.2
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "Comté"
-        pct: 34
+        pct: 35
       - name: "Gruyère"
         pct: 26
       - name: "slices whole-grain sourdough bread"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 157
     phosphorus: 119
     vitB12: 111
-    niacin: 99
+    niacin: 96
     copper: 93
     zinc: 91
     manganese: 80
     selenium: 78
     riboflavin: 76
     vitA: 73
-    vitE: 40
     magnesium: 35
+    vitE: 34
     thiamin: 31
-    vitK: 26
+    vitK: 25
     pantothenicAcid: 20
     vitB6: 17
     folate: 16
     iron: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 8.5
+    minimallyProcessedPct: 7.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -175,7 +175,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

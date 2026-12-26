@@ -68,16 +68,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1107
-    protein_g: 13.7
-    fat_g: 13.8
-    satFat_g: 1.7
-    carbs_g: 29.6
-    fiber_g: 10.4
-    sugar_g: 20.8
+    energyKcal: 269
+    energyKj: 1127
+    protein_g: 13.2
+    fat_g: 13.7
+    satFat_g: 1.6
+    carbs_g: 28.3
+    fiber_g: 10
+    sugar_g: 19.8
     sodium_mg: 64
-    availableCarb_g: 19.2
+    availableCarb_g: 18.3
   glycemic:
     gi: 2
     gl: 0
@@ -92,28 +92,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 9
     band: high
-    nrf: 138.6
-    nr: 142.8
-    lim: 4.2
+    nrf: 135.1
+    nr: 139.2
+    lim: 4.1
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 0
-      sodium: 1.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "zucchini"
         pct: 51
       - name: "almonds"
-        pct: 39
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -126,7 +126,7 @@ nutrition:
     magnesium: 46
     folate: 43
     vitE: 41
-    niacin: 40
+    niacin: 39
     thiamin: 34
     phosphorus: 32
     vitK: 29
@@ -148,18 +148,18 @@ nutrition:
     load: 16.574
     estimatedShare: 0
     ratios:
-      oligos: 8.483
+      oligos: 8.451
       fructose: 16.574
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.708
+      fructan_g: 1.701
       gos_g: 0.032
       excessFructose_g: 2.486
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.226
+      total_g: 4.219
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

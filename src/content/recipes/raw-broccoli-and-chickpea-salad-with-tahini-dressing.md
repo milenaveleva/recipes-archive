@@ -155,23 +155,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 444
-    energyKj: 1859
-    protein_g: 22.6
+    energyKcal: 455
+    energyKj: 1905
+    protein_g: 22.5
     fat_g: 21
     satFat_g: 2.5
-    carbs_g: 53.5
-    fiber_g: 16.6
-    sugar_g: 17.9
+    carbs_g: 52.8
+    fiber_g: 17.4
+    sugar_g: 16.6
     sodium_mg: 302
-    availableCarb_g: 36.9
+    availableCarb_g: 35.4
   glycemic:
     gi: 38
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: -6
@@ -186,21 +186,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 133
-    nr: 141.5
-    lim: 8.5
+    nrf: 130.4
+    nr: 138.7
+    lim: 8.3
     penalties:
       satFat: 2.8
       freeSugar: 2.7
-      sodium: 3
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 34
+        pct: 35
       - name: "chickpeas"
-        pct: 24
-      - name: "sliced almonds"
-        pct: 13
+        pct: 22
+      - name: "broccoli florets"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -209,7 +209,7 @@ nutrition:
     vitK: 90
     copper: 82
     vitE: 59
-    niacin: 43
+    niacin: 42
     thiamin: 41
     folate: 34
     magnesium: 32
@@ -222,6 +222,7 @@ nutrition:
     calcium: 20
     vitA: 16
     pantothenicAcid: 15
+    selenium: 12
   processing:
     minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
@@ -258,6 +259,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

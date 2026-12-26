@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp nutritional yeast
@@ -187,16 +187,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 557
-    energyKj: 2329
-    protein_g: 19.9
+    energyKcal: 555
+    energyKj: 2324
+    protein_g: 19.7
     fat_g: 28.3
-    satFat_g: 3.6
-    carbs_g: 63.9
+    satFat_g: 3.7
+    carbs_g: 63.3
     fiber_g: 15.6
     sugar_g: 10.2
     sodium_mg: 81
-    availableCarb_g: 48.3
+    availableCarb_g: 47.6
   glycemic:
     gi: 55
     gl: 25
@@ -218,11 +218,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66
-    nr: 71.4
-    lim: 5.4
+    nrf: 66.1
+    nr: 71.7
+    lim: 5.6
     penalties:
-      satFat: 3.2
+      satFat: 3.4
       freeSugar: 1.6
       sodium: 0.6
     coverage: 1
@@ -232,7 +232,7 @@ nutrition:
       - name: "French lentils"
         pct: 21
       - name: "Yukon Gold potatoes"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -243,9 +243,9 @@ nutrition:
     thiamin: 45
     copper: 42
     niacin: 40
-    vitE: 37
+    vitE: 38
     potassium: 31
-    iron: 27
+    iron: 26
     magnesium: 26
     folate: 25
     phosphorus: 24
@@ -268,7 +268,7 @@ nutrition:
     ratios:
       oligos: 11.034
       fructose: 1.89
-      polyols: 0.907
+      polyols: 0.905
       lactose: 0
     perServing:
       fructan_g: 2.262

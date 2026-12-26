@@ -67,26 +67,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 678
+    energyKcal: 159
+    energyKj: 666
     protein_g: 6.5
     fat_g: 3.2
     satFat_g: 0.4
-    carbs_g: 27.4
+    carbs_g: 26.4
     fiber_g: 1.7
-    sugar_g: 22.7
+    sugar_g: 21.9
     sodium_mg: 57
-    availableCarb_g: 25.6
+    availableCarb_g: 24.7
   glycemic:
     gi: 50
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 86
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -97,21 +97,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.3
-    nr: 51.9
-    lim: 28.5
+    nrf: 24.4
+    nr: 52.6
+    lim: 28.2
     penalties:
-      satFat: 1.1
-      freeSugar: 25.9
+      satFat: 1.2
+      freeSugar: 25.5
       sodium: 1.5
     coverage: 1
     energySources:
-      - name: "plant-based sour cream"
-        pct: 45
       - name: "honey"
-        pct: 40
+        pct: 44
+      - name: "plant-based sour cream"
+        pct: 43
       - name: "orange juice"
-        pct: 12
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -120,8 +120,8 @@ nutrition:
     manganese: 17
     folate: 10
   processing:
-    minimallyProcessedPct: 55.2
-    ultraProcessedPct: 44.8
+    minimallyProcessedPct: 57.2
+    ultraProcessedPct: 42.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -131,21 +131,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.51
+    load: 8.499
     estimatedShare: 0
     ratios:
       oligos: 1.455
-      fructose: 8.51
+      fructose: 8.499
       polyols: 0
       lactose: 0.293
     perServing:
       fructan_g: 0.048
       gos_g: 0.376
-      excessFructose_g: 1.277
+      excessFructose_g: 1.275
       lactose_g: 0.293
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.993
+      total_g: 1.991
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

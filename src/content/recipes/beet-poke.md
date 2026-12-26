@@ -116,23 +116,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2234
-    protein_g: 13.4
+    energyKcal: 521
+    energyKj: 2180
+    protein_g: 12.7
     fat_g: 26.9
     satFat_g: 4.3
-    carbs_g: 69.6
-    fiber_g: 19.9
-    sugar_g: 42.5
+    carbs_g: 67.3
+    fiber_g: 20.3
+    sugar_g: 39.7
     sodium_mg: 685
-    availableCarb_g: 49.7
+    availableCarb_g: 46.9
   glycemic:
     gi: 56
-    gl: 25
+    gl: 24
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -3
@@ -146,21 +146,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.1
-    nr: 80.3
-    lim: 11.1
+    nrf: 71
+    nr: 82.4
+    lim: 11.4
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 1.5
-      sodium: 5.6
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "beets"
-        pct: 33
+        pct: 29
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "avocado"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -170,11 +170,11 @@ nutrition:
     manganese: 85
     copper: 83
     potassium: 51
-    magnesium: 49
+    magnesium: 50
     vitE: 45
     vitB6: 41
     pantothenicAcid: 39
-    niacin: 38
+    niacin: 37
     vitA: 36
     riboflavin: 34
     iron: 34
@@ -183,7 +183,7 @@ nutrition:
     phosphorus: 23
     calcium: 18
   processing:
-    minimallyProcessedPct: 96.7
+    minimallyProcessedPct: 96.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -192,28 +192,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.586
+    load: 17.512
     estimatedShare: 0
     ratios:
       oligos: 17.02
       fructose: 17.369
-      polyols: 0.217
+      polyols: 0.143
       lactose: 0
     perServing:
       fructan_g: 3.043
       gos_g: 0.383
       excessFructose_g: 2.605
       lactose_g: 0
-      sorbitol_g: 0.043
-      mannitol_g: 0.02
-      total_g: 6.095
+      sorbitol_g: 0.029
+      mannitol_g: 0
+      total_g: 6.06
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

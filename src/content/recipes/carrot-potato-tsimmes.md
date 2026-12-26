@@ -76,7 +76,7 @@ ingredients:
     item: lemon zest
     grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -116,23 +116,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 430
-    protein_g: 1.7
+    energyKcal: 94
+    energyKj: 393
+    protein_g: 1.6
     fat_g: 2.8
     satFat_g: 0.2
-    carbs_g: 18.8
-    fiber_g: 2.4
-    sugar_g: 7.1
+    carbs_g: 16.7
+    fiber_g: 2.2
+    sugar_g: 6.2
     sodium_mg: 192
-    availableCarb_g: 16.4
+    availableCarb_g: 14.5
   glycemic:
     gi: 62
-    gl: 10
+    gl: 9
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: B
     points: 2
@@ -147,19 +147,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.1
-    nr: 65.4
-    lim: 12.4
+    nrf: 57.4
+    nr: 70.9
+    lim: 13.5
     penalties:
-      satFat: 1.2
-      freeSugar: 3.1
-      sodium: 8.1
+      satFat: 1.3
+      freeSugar: 3.4
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "small waxy potatoes"
-        pct: 43
+        pct: 41
       - name: "canola oil"
-        pct: 23
+        pct: 25
       - name: "dark raisins"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,8 +171,8 @@ nutrition:
     vitB6: 12
     copper: 12
   processing:
-    minimallyProcessedPct: 97.3
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 96.8
+    ultraProcessedPct: 3.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -182,17 +182,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.263
+    load: 2.26
     estimatedShare: 0.072
     ratios:
-      oligos: 0.379
-      fructose: 2.139
+      oligos: 0.38
+      fructose: 2.135
       polyols: 1.202
       lactose: 0
     perServing:
       fructan_g: 0.069
       gos_g: 0.007
-      excessFructose_g: 0.321
+      excessFructose_g: 0.32
       lactose_g: 0
       sorbitol_g: 0.025
       mannitol_g: 0.24
@@ -205,7 +205,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -86,8 +86,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 973
+    energyKcal: 227
+    energyKj: 951
     protein_g: 13.4
     fat_g: 4.1
     satFat_g: 0.6
@@ -117,39 +117,39 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.9
-    nr: 41.4
-    lim: 17.5
+    nrf: 24.8
+    nr: 42.7
+    lim: 17.9
     penalties:
       satFat: 1.4
       freeSugar: 0.5
-      sodium: 15.6
+      sodium: 16
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 76
+        pct: 75
       - name: "extra virgin olive oil"
         pct: 13
       - name: "vegetable stock"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
-    copper: 32
-    thiamin: 28
-    folate: 28
+    copper: 34
+    folate: 31
+    thiamin: 29
     niacin: 22
+    pantothenicAcid: 20
     vitK: 19
-    pantothenicAcid: 16
-    iron: 16
-    vitB6: 15
-    zinc: 14
+    iron: 17
+    vitB6: 16
+    zinc: 15
+    phosphorus: 12
     riboflavin: 11
-    phosphorus: 11
   processing:
-    minimallyProcessedPct: 94
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 93.5
+    ultraProcessedPct: 6.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -178,13 +178,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

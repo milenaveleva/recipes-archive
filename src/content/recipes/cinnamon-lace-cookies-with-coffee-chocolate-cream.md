@@ -104,8 +104,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 106
-    energyKj: 443
+    energyKcal: 105
+    energyKj: 438
     protein_g: 1.9
     fat_g: 5.9
     satFat_g: 1.6
@@ -135,16 +135,16 @@ nutrition:
     score: 3
     band: low
     nrf: 6
-    nr: 23.7
-    lim: 17.8
+    nr: 24
+    lim: 18
     penalties:
-      satFat: 7.4
-      freeSugar: 10
+      satFat: 7.5
+      freeSugar: 10.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 28
+        pct: 27
       - name: "milk chocolate"
         pct: 26
       - name: "extra virgin olive oil"
@@ -154,8 +154,8 @@ nutrition:
   micronutrients:
     manganese: 15
   processing:
-    minimallyProcessedPct: 69.4
-    ultraProcessedPct: 30.6
+    minimallyProcessedPct: 69.3
+    ultraProcessedPct: 30.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

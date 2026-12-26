@@ -93,7 +93,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 75
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 34 g black olives, pitted and halved (optional)
@@ -157,23 +157,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 788
-    protein_g: 9.1
-    fat_g: 4.6
+    energyKcal: 202
+    energyKj: 845
+    protein_g: 9.2
+    fat_g: 4.7
     satFat_g: 0.8
-    carbs_g: 34.9
-    fiber_g: 9.3
-    sugar_g: 22.8
-    sodium_mg: 192
-    availableCarb_g: 25.5
+    carbs_g: 35.6
+    fiber_g: 9.2
+    sugar_g: 23.8
+    sodium_mg: 191
+    availableCarb_g: 25.7
   glycemic:
-    gi: 25
-    gl: 6
+    gi: 26
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: -4
@@ -181,20 +181,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
     score: 9
     band: high
-    nrf: 156.2
-    nr: 167.8
-    lim: 11.6
+    nrf: 148.5
+    nr: 159.4
+    lim: 10.9
     penalties:
-      satFat: 2
-      freeSugar: 5.2
-      sodium: 4.4
+      satFat: 1.9
+      freeSugar: 4.8
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "tomato paste"
@@ -202,11 +202,11 @@ nutrition:
       - name: "zucchini"
         pct: 27
       - name: "black olives, pitted and halved"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 106
+    vitC: 108
     copper: 72
     vitB6: 46
     manganese: 45
@@ -214,19 +214,19 @@ nutrition:
     niacin: 43
     potassium: 41
     vitK: 37
-    vitE: 33
+    vitE: 35
     iron: 33
     pantothenicAcid: 27
     magnesium: 26
     folate: 24
     thiamin: 22
+    vitA: 19
     phosphorus: 19
     zinc: 17
-    vitA: 16
     selenium: 14
     choline: 12
   processing:
-    minimallyProcessedPct: 84.4
+    minimallyProcessedPct: 85
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -235,21 +235,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.221
-    estimatedShare: 0.024
+    load: 11.218
+    estimatedShare: 0.006
     ratios:
-      oligos: 4.659
+      oligos: 4.649
       fructose: 11.016
-      polyols: 2.81
+      polyols: 2.374
       lactose: 0
     perServing:
-      fructan_g: 0.903
+      fructan_g: 0.901
       gos_g: 0.029
       excessFructose_g: 1.652
       lactose_g: 0
-      sorbitol_g: 0.041
-      mannitol_g: 0.562
-      total_g: 3.187
+      sorbitol_g: 0.04
+      mannitol_g: 0.475
+      total_g: 3.098
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -259,6 +259,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

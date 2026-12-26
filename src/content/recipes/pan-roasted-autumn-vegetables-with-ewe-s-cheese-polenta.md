@@ -172,9 +172,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 517
-    energyKj: 2163
-    protein_g: 17.3
+    energyKcal: 524
+    energyKj: 2193
+    protein_g: 17.2
     fat_g: 28.5
     satFat_g: 8.3
     carbs_g: 54.2
@@ -203,20 +203,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.6
-    nr: 61.6
-    lim: 14
+    nrf: 46
+    nr: 59.8
+    lim: 13.8
     penalties:
-      satFat: 8
+      satFat: 7.9
       freeSugar: 0
-      sodium: 6
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
         pct: 33
       - name: "bryndza"
-        pct: 20
-      - name: "extra virgin olive oil"
+        pct: 19
+      - name: "sunflower oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -225,11 +225,11 @@ nutrition:
     copper: 76
     vitC: 69
     riboflavin: 63
-    niacin: 52
+    niacin: 51
     selenium: 51
     manganese: 51
     vitA: 46
-    vitE: 44
+    vitE: 39
     pantothenicAcid: 37
     phosphorus: 37
     vitB6: 35
@@ -242,8 +242,8 @@ nutrition:
     folate: 19
     calcium: 16
   processing:
-    minimallyProcessedPct: 78.3
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 78.6
+    ultraProcessedPct: 2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -253,26 +253,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.198
-    estimatedShare: 0.096
+    load: 7.467
+    estimatedShare: 0.423
     ratios:
       oligos: 7.198
-      fructose: 0.742
-      polyols: 7.183
+      fructose: 1.742
+      polyols: 7.467
       lactose: 0.056
     perServing:
       fructan_g: 1.31
       gos_g: 0.192
-      excessFructose_g: 0.111
+      excessFructose_g: 0.261
       lactose_g: 0.056
-      sorbitol_g: 0.13
-      mannitol_g: 1.437
-      total_g: 3.236
+      sorbitol_g: 0.061
+      mannitol_g: 1.493
+      total_g: 3.374
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -280,6 +279,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

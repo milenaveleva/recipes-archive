@@ -118,23 +118,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 750
-    energyKj: 3137
-    protein_g: 33
+    energyKcal: 747
+    energyKj: 3125
+    protein_g: 32.8
     fat_g: 33.8
     satFat_g: 6.2
-    carbs_g: 89.2
+    carbs_g: 88.1
     fiber_g: 17.6
-    sugar_g: 17
+    sugar_g: 16.9
     sodium_mg: 292
-    availableCarb_g: 68.1
+    availableCarb_g: 67
   glycemic:
     gi: 36
     gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -3
@@ -148,8 +148,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53
-    nr: 59.4
+    nrf: 53.1
+    nr: 59.5
     lim: 6.4
     penalties:
       satFat: 4.1
@@ -162,7 +162,7 @@ nutrition:
       - name: "whole-wheat pitas"
         pct: 23
       - name: "lentils"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -170,8 +170,8 @@ nutrition:
     vitC: 148
     manganese: 107
     copper: 93
+    selenium: 74
     folate: 72
-    selenium: 68
     thiamin: 66
     niacin: 66
     pantothenicAcid: 62
@@ -187,8 +187,8 @@ nutrition:
     vitB12: 23
     calcium: 23
   processing:
-    minimallyProcessedPct: 77.4
-    ultraProcessedPct: 22.6
+    minimallyProcessedPct: 76.9
+    ultraProcessedPct: 23.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,18 +201,18 @@ nutrition:
     load: 35.213
     estimatedShare: 0
     ratios:
-      oligos: 4.479
+      oligos: 4.496
       fructose: 6.399
       polyols: 35.213
-      lactose: 1.964
+      lactose: 3.008
     perServing:
-      fructan_g: 0.662
+      fructan_g: 0.665
       gos_g: 0.553
       excessFructose_g: 0.96
-      lactose_g: 1.964
+      lactose_g: 3.008
       sorbitol_g: 0
       mannitol_g: 7.043
-      total_g: 11.182
+      total_g: 12.23
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -225,6 +225,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

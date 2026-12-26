@@ -38,7 +38,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 30 g Parmesan, grated
@@ -61,7 +61,7 @@ ingredients:
   - raw: zest of ½ lemon
     item: zest of ½ lemon
     grams: 3
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 40 ml lemon juice
@@ -145,80 +145,80 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 703
-    energyKj: 2943
-    protein_g: 53.5
-    fat_g: 46.6
-    satFat_g: 11.3
-    carbs_g: 17.3
+    energyKcal: 640
+    energyKj: 2679
+    protein_g: 51.2
+    fat_g: 41.3
+    satFat_g: 10.1
+    carbs_g: 18.6
     fiber_g: 5.3
-    sugar_g: 7.7
-    sodium_mg: 409
-    availableCarb_g: 12
+    sugar_g: 8.3
+    sodium_mg: 408
+    availableCarb_g: 13.3
   glycemic:
     gi: 33
-    gl: 3
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 31
+    measuredGiPct: 38
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 51.4
-    lim: 10.7
+    nrf: 45.7
+    nr: 56.5
+    lim: 10.8
     penalties:
-      satFat: 8
-      freeSugar: 0.1
-      sodium: 2.5
+      satFat: 7.9
+      freeSugar: 0.2
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 59
+        pct: 54
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 19
       - name: "Parmesan"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 240
-    niacin: 172
+    niacin: 169
     selenium: 101
     vitD: 90
-    vitB6: 84
+    vitB6: 85
     vitK: 82
-    vitE: 64
+    vitE: 61
     pantothenicAcid: 61
+    vitC: 60
     phosphorus: 57
-    vitC: 55
     thiamin: 44
     riboflavin: 44
     choline: 33
     copper: 33
-    magnesium: 28
-    potassium: 27
+    potassium: 28
+    magnesium: 27
     manganese: 27
     folate: 26
+    vitA: 24
     calcium: 23
-    vitA: 21
     zinc: 18
     iron: 17
   processing:
-    minimallyProcessedPct: 88
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 87.3
+    ultraProcessedPct: 3.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -228,21 +228,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.641
+    load: 4.642
     estimatedShare: 0
     ratios:
-      oligos: 4.641
-      fructose: 1.212
+      oligos: 4.642
+      fructose: 1.221
       polyols: 0.956
-      lactose: 0.634
+      lactose: 1.025
     perServing:
       fructan_g: 0.833
       gos_g: 0.136
-      excessFructose_g: 0.182
-      lactose_g: 0.634
+      excessFructose_g: 0.183
+      lactose_g: 1.025
       sorbitol_g: 0.191
       mannitol_g: 0.127
-      total_g: 2.103
+      total_g: 2.496
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -255,6 +255,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

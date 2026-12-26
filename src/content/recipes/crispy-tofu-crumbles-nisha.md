@@ -119,16 +119,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 948
-    protein_g: 19.7
+    energyKcal: 236
+    energyKj: 988
+    protein_g: 19.6
     fat_g: 12.3
     satFat_g: 1.8
-    carbs_g: 13.5
+    carbs_g: 13.4
     fiber_g: 3.2
     sugar_g: 6.3
     sodium_mg: 810
-    availableCarb_g: 10.3
+    availableCarb_g: 10.2
   glycemic:
     gi: 68
     gl: 6
@@ -143,24 +143,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 48.9
-    nr: 72.1
-    lim: 23.2
+    nrf: 46.8
+    nr: 69
+    lim: 22.3
     penalties:
-      satFat: 3.9
-      freeSugar: 3.8
-      sodium: 15.5
+      satFat: 3.7
+      freeSugar: 3.6
+      sodium: 14.9
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 64
+        pct: 65
       - name: "sesame oil"
         pct: 13
       - name: "honey"
@@ -183,8 +183,8 @@ nutrition:
     vitB6: 12
     folate: 12
   processing:
-    minimallyProcessedPct: 29.6
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 28.1
+    ultraProcessedPct: 2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -111,15 +111,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 696
+    energyKcal: 169
+    energyKj: 709
     protein_g: 13.3
     fat_g: 4.2
     satFat_g: 0.6
     carbs_g: 24.2
     fiber_g: 8.9
     sugar_g: 6.2
-    sodium_mg: 1136
+    sodium_mg: 1158
     availableCarb_g: 15.2
   glycemic:
     gi: 63
@@ -141,44 +141,44 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.8
-    nr: 104.2
+    nrf: 73.1
+    nr: 104.6
     lim: 31.4
     penalties:
-      satFat: 1.8
+      satFat: 1.7
       freeSugar: 0
       sodium: 29.7
     coverage: 1
     energySources:
       - name: "white (shiro) miso paste"
         pct: 22
+      - name: "soft tofu"
+        pct: 20
       - name: "frozen shelled edamame"
         pct: 19
-      - name: "soft tofu"
-        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 50
-    copper: 39
-    manganese: 34
-    folate: 30
+    niacin: 52
+    copper: 40
+    manganese: 36
+    folate: 35
     vitA: 29
-    vitK: 28
+    vitK: 29
+    pantothenicAcid: 29
+    iron: 26
     riboflavin: 25
-    iron: 25
-    pantothenicAcid: 22
-    magnesium: 21
+    magnesium: 22
     vitB6: 19
-    phosphorus: 18
-    thiamin: 17
-    zinc: 15
-    selenium: 15
-    potassium: 14
-    calcium: 12
+    phosphorus: 19
+    thiamin: 18
+    zinc: 16
+    selenium: 16
+    potassium: 15
+    calcium: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 56.6
+    minimallyProcessedPct: 55.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -187,31 +187,30 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.199
+    load: 9.202
     estimatedShare: 0.001
     ratios:
-      oligos: 9.199
+      oligos: 9.202
       fructose: 1.105
-      polyols: 1.243
+      polyols: 2.428
       lactose: 0
     perServing:
-      fructan_g: 1.618
+      fructan_g: 1.619
       gos_g: 0.327
       excessFructose_g: 0.166
       lactose_g: 0
-      sorbitol_g: 0.031
-      mannitol_g: 0.249
-      total_g: 2.391
+      sorbitol_g: 0.064
+      mannitol_g: 0.486
+      total_g: 2.661
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

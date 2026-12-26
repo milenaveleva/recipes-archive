@@ -101,7 +101,7 @@ ingredients:
     note: from 2 lemons
     grams: 8
     milliliters: 19.71568
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -127,8 +127,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 727
+    energyKcal: 176
+    energyKj: 735
     protein_g: 1.8
     fat_g: 5.6
     satFat_g: 0.6
@@ -136,7 +136,7 @@ nutrition:
     fiber_g: 0.8
     sugar_g: 16.5
     sodium_mg: 68
-    availableCarb_g: 29.1
+    availableCarb_g: 29
   glycemic:
     gi: 71
     gl: 20
@@ -158,11 +158,11 @@ nutrition:
     score: 1
     band: poor
     nrf: -5.4
-    nr: 16.6
-    lim: 22
+    nr: 16.4
+    lim: 21.7
     penalties:
       satFat: 1.7
-      freeSugar: 18.6
+      freeSugar: 18.4
       sodium: 1.7
     coverage: 1
     energySources:
@@ -171,7 +171,7 @@ nutrition:
       - name: "sugar"
         pct: 28
       - name: "canola oil"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -186,11 +186,11 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.235
+    load: 0.231
     estimatedShare: 0
     ratios:
-      oligos: 0.109
-      fructose: 0.235
+      oligos: 0.107
+      fructose: 0.231
       polyols: 0
       lactose: 0
     perServing:
@@ -200,7 +200,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.061
+      total_g: 0.059
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -209,7 +209,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

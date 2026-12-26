@@ -103,14 +103,14 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1834
-    protein_g: 29.6
+    energyKcal: 432
+    energyKj: 1807
+    protein_g: 28.8
     fat_g: 32.7
     satFat_g: 14.5
     carbs_g: 6.1
     fiber_g: 1.2
-    sugar_g: 3.7
+    sugar_g: 3.4
     sodium_mg: 380
     availableCarb_g: 4.9
   glycemic:
@@ -122,7 +122,7 @@ nutrition:
     measuredGiPct: 53
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -134,21 +134,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23
-    nr: 43.4
-    lim: 20.4
+    nrf: 22.4
+    nr: 43.1
+    lim: 20.7
     penalties:
-      satFat: 16.6
+      satFat: 16.8
       freeSugar: 0
       sodium: 3.8
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 33
+        pct: 32
       - name: "quark"
         pct: 26
       - name: "trappista cheese"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -163,7 +163,7 @@ nutrition:
     pantothenicAcid: 27
     calcium: 27
     zinc: 23
-    vitE: 21
+    vitE: 18
     iron: 18
     folate: 16
     copper: 15
@@ -173,8 +173,8 @@ nutrition:
     manganese: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 75
-    ultraProcessedPct: 25
+    minimallyProcessedPct: 75.1
+    ultraProcessedPct: 24.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

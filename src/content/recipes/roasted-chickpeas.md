@@ -38,16 +38,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 558
-    protein_g: 4.8
+    energyKcal: 127
+    energyKj: 532
+    protein_g: 4.7
     fat_g: 6.4
     satFat_g: 0.8
-    carbs_g: 14.7
+    carbs_g: 14.1
     fiber_g: 2.9
-    sugar_g: 2.5
+    sugar_g: 2.4
     sodium_mg: 5
-    availableCarb_g: 11.9
+    availableCarb_g: 11.3
   glycemic:
     gi: 37
     gl: 4
@@ -68,19 +68,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.9
-    nr: 30.2
-    lim: 3.3
+    nrf: 28
+    nr: 31.5
+    lim: 3.5
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 66
+        pct: 65
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -119,6 +119,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

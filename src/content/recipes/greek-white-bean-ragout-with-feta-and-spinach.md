@@ -48,9 +48,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 250 g whole-wheat pita bread
@@ -74,7 +74,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -103,7 +103,7 @@ ingredients:
     item: grated lemon zest
     grams: 3
     milliliters: 7.3934
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -128,16 +128,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 430
-    energyKj: 1797
-    protein_g: 24.4
-    fat_g: 6.8
+    energyKcal: 434
+    energyKj: 1816
+    protein_g: 24.3
+    fat_g: 6.9
     satFat_g: 3.4
-    carbs_g: 77.2
-    fiber_g: 15.9
-    sugar_g: 12.8
+    carbs_g: 76.9
+    fiber_g: 15.7
+    sugar_g: 12.7
     sodium_mg: 726
-    availableCarb_g: 60.5
+    availableCarb_g: 60.4
   glycemic:
     gi: 41
     gl: 24
@@ -159,9 +159,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 88.4
-    nr: 100.6
-    lim: 12.1
+    nrf: 91.4
+    nr: 103.5
+    lim: 12
     penalties:
       satFat: 4
       freeSugar: 0.8
@@ -169,38 +169,38 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 38
+        pct: 37
       - name: "whole-wheat pita bread"
         pct: 31
       - name: "feta cheese"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 172
-    vitC: 135
-    manganese: 110
-    copper: 84
+    vitC: 146
+    manganese: 112
+    copper: 85
     selenium: 60
-    folate: 54
-    niacin: 50
+    folate: 57
+    niacin: 51
     vitB6: 48
-    thiamin: 42
+    thiamin: 43
+    vitA: 41
     iron: 39
     magnesium: 39
     riboflavin: 38
-    vitA: 37
     zinc: 34
-    phosphorus: 30
-    potassium: 30
-    pantothenicAcid: 27
-    vitE: 25
+    phosphorus: 31
+    potassium: 31
+    pantothenicAcid: 28
+    vitE: 27
     calcium: 21
     vitB12: 14
     choline: 14
   processing:
-    minimallyProcessedPct: 50.6
-    ultraProcessedPct: 30.8
+    minimallyProcessedPct: 50.2
+    ultraProcessedPct: 31
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -210,26 +210,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.394
+    load: 6.396
     estimatedShare: 0.019
     ratios:
-      oligos: 6.394
-      fructose: 5.487
+      oligos: 6.396
+      fructose: 5.483
       polyols: 0.142
       lactose: 0.013
     perServing:
       fructan_g: 1.129
       gos_g: 0.515
-      excessFructose_g: 0.823
+      excessFructose_g: 0.822
       lactose_g: 0.013
       sorbitol_g: 0.028
       mannitol_g: 0
-      total_g: 2.508
+      total_g: 2.507
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

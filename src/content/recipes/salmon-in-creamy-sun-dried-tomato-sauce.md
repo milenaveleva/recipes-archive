@@ -69,7 +69,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 11
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -111,23 +111,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2361
-    protein_g: 38.8
-    fat_g: 40
-    satFat_g: 16
-    carbs_g: 13.8
-    fiber_g: 3.1
-    sugar_g: 6.5
+    energyKcal: 560
+    energyKj: 2343
+    protein_g: 37.2
+    fat_g: 40.5
+    satFat_g: 16.1
+    carbs_g: 13
+    fiber_g: 2.9
+    sugar_g: 6
     sodium_mg: 416
-    availableCarb_g: 10.7
+    availableCarb_g: 10.1
   glycemic:
     gi: 26
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 69
   nutriScore:
     grade: C
     points: 3
@@ -142,49 +142,49 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34
-    nr: 51.4
-    lim: 17.4
+    nrf: 32.8
+    nr: 50.4
+    lim: 17.6
     penalties:
-      satFat: 14.2
+      satFat: 14.4
       freeSugar: 0
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 46
+        pct: 44
       - name: "Parmesan"
         pct: 17
       - name: "reduced-fat coconut milk"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 186
     vitB12: 133
-    niacin: 119
+    niacin: 117
     selenium: 68
     vitD: 56
     vitB6: 56
     phosphorus: 47
-    copper: 47
+    copper: 46
     manganese: 46
-    vitE: 40
     pantothenicAcid: 40
+    vitE: 38
     vitA: 33
     riboflavin: 32
-    thiamin: 29
     calcium: 29
-    magnesium: 29
-    potassium: 27
+    thiamin: 28
+    magnesium: 28
+    potassium: 26
     iron: 24
     folate: 23
     choline: 23
-    vitC: 21
-    zinc: 18
+    vitC: 20
+    zinc: 17
   processing:
-    minimallyProcessedPct: 68.5
-    ultraProcessedPct: 14.2
+    minimallyProcessedPct: 67.7
+    ultraProcessedPct: 15.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -213,7 +213,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -221,6 +220,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

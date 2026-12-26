@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 40 g spring onion greens, finely chopped
@@ -71,11 +71,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 28
-    energyKj: 118
+    energyKj: 119
     protein_g: 0.3
     fat_g: 2.2
-    satFat_g: 0.3
-    carbs_g: 2
+    satFat_g: 0.4
+    carbs_g: 1.9
     fiber_g: 0.2
     sugar_g: 0.2
     sodium_mg: 84
@@ -94,32 +94,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 3.5
-    nr: 22.4
-    lim: 18.9
+    nrf: 1.6
+    nr: 21
+    lim: 19.4
     penalties:
-      satFat: 5.6
+      satFat: 6.2
       freeSugar: 0.4
-      sodium: 12.9
+      sodium: 12.8
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 66
+        pct: 67
       - name: "brown rice flour"
-        pct: 24
+        pct: 23
       - name: "low-FODMAP vegetable stock"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 95
-    ultraProcessedPct: 5
+    minimallyProcessedPct: 94.8
+    ultraProcessedPct: 5.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -134,7 +134,7 @@ nutrition:
     ratios:
       oligos: 0.026
       fructose: 0.032
-      polyols: 0.028
+      polyols: 0.035
       lactose: 0
     perServing:
       fructan_g: 0.004
@@ -142,13 +142,13 @@ nutrition:
       excessFructose_g: 0.005
       lactose_g: 0
       sorbitol_g: 0.001
-      mannitol_g: 0.006
-      total_g: 0.018
+      mannitol_g: 0.007
+      total_g: 0.019
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

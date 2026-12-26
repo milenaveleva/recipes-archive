@@ -115,23 +115,23 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1861
-    protein_g: 19.8
+    energyKcal: 436
+    energyKj: 1824
+    protein_g: 19.7
     fat_g: 17.4
     satFat_g: 2.9
-    carbs_g: 58.1
+    carbs_g: 56.3
     fiber_g: 12.1
     sugar_g: 6.8
-    sodium_mg: 1754
-    availableCarb_g: 46.1
+    sodium_mg: 1799
+    availableCarb_g: 44.2
   glycemic:
     gi: 44
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 2
@@ -146,17 +146,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 48.9
-    nr: 69.7
-    lim: 20.8
+    nrf: 50.2
+    nr: 71.8
+    lim: 21.6
     penalties:
       satFat: 3.3
       freeSugar: 0.4
-      sodium: 17.1
+      sodium: 17.9
     coverage: 1
     energySources:
       - name: "whole-wheat udon noodles"
-        pct: 46
+        pct: 45
       - name: "eggs"
         pct: 16
       - name: "rapeseed oil"
@@ -167,27 +167,27 @@ nutrition:
     vitK: 325
     vitA: 63
     riboflavin: 58
-    iron: 50
-    folate: 41
+    iron: 52
+    folate: 45
     niacin: 40
-    vitB6: 38
-    magnesium: 37
-    selenium: 34
+    vitB6: 39
+    magnesium: 38
+    selenium: 35
+    manganese: 31
+    copper: 30
     choline: 29
-    copper: 29
-    manganese: 29
-    vitE: 27
-    potassium: 19
+    vitE: 25
+    potassium: 20
+    vitC: 18
     pantothenicAcid: 18
     phosphorus: 18
-    vitC: 17
     zinc: 17
     vitB12: 16
     thiamin: 15
     calcium: 15
   processing:
-    minimallyProcessedPct: 45.3
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 46
+    ultraProcessedPct: 3.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -198,28 +198,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.306
+    load: 11.309
     estimatedShare: 0.22
     ratios:
-      oligos: 11.306
+      oligos: 11.309
       fructose: 0.423
-      polyols: 0.348
+      polyols: 1.555
       lactose: 0
     perServing:
       fructan_g: 2.165
       gos_g: 0.164
       excessFructose_g: 0.064
       lactose_g: 0
-      sorbitol_g: 0.07
-      mannitol_g: 0.06
-      total_g: 2.522
+      sorbitol_g: 0.102
+      mannitol_g: 0.311
+      total_g: 2.806
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

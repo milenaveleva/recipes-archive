@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: frozen strawberries
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -92,13 +92,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 170
-    energyKj: 711
-    protein_g: 4.1
+    energyKj: 712
+    protein_g: 4.2
     fat_g: 3.9
     satFat_g: 0.4
     carbs_g: 34.1
-    fiber_g: 8.9
-    sugar_g: 18.5
+    fiber_g: 9
+    sugar_g: 18.8
     sodium_mg: 111
     availableCarb_g: 25.1
   glycemic:
@@ -119,28 +119,28 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 7
-    band: moderate
-    nrf: 70.9
-    nr: 80.1
+    score: 8
+    band: high
+    nrf: 75.2
+    nr: 84.4
     lim: 9.2
     penalties:
       satFat: 1.2
-      freeSugar: 5.1
+      freeSugar: 5.2
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 36
+        pct: 37
       - name: "red beets"
-        pct: 20
+        pct: 19
       - name: "chia seeds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 57
-    vitC: 42
+    vitC: 49
     copper: 36
     folate: 23
     vitB6: 20
@@ -151,7 +151,7 @@ nutrition:
     pantothenicAcid: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 88.3
+    minimallyProcessedPct: 88.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -160,27 +160,26 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.296
-    estimatedShare: 0
+    load: 4.061
+    estimatedShare: 0.085
     ratios:
       oligos: 4.061
-      fructose: 4.296
+      fructose: 3.421
       polyols: 0.156
       lactose: 0
     perServing:
       fructan_g: 0.728
       gos_g: 0.133
-      excessFructose_g: 0.644
+      excessFructose_g: 0.513
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.01
       mannitol_g: 0.031
-      total_g: 1.537
+      total_g: 1.415
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

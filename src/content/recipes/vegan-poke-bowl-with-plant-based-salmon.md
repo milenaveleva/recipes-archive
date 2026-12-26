@@ -111,19 +111,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 463
-    energyKj: 1937
-    protein_g: 18
-    fat_g: 13.8
-    satFat_g: 2.3
-    carbs_g: 69.3
-    fiber_g: 4.8
-    sugar_g: 2.2
+    energyKcal: 446
+    energyKj: 1864
+    protein_g: 17.4
+    fat_g: 13.4
+    satFat_g: 2.2
+    carbs_g: 66.3
+    fiber_g: 4.9
+    sugar_g: 2.1
     sodium_mg: 447
-    availableCarb_g: 64.5
+    availableCarb_g: 61.3
   glycemic:
     gi: 68
-    gl: 44
+    gl: 42
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -139,22 +139,22 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.3
-    nr: 36
-    lim: 6.7
+    nrf: 30.3
+    nr: 37.2
+    lim: 6.9
     penalties:
       satFat: 2.5
       freeSugar: 0
-      sodium: 4.2
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 63
+        pct: 62
       - name: "plant-based salmon"
-        pct: 16
-      - name: "frozen shelled edamame"
+        pct: 17
+      - name: "avocado"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -172,7 +172,7 @@ nutrition:
     pantothenicAcid: 12
     vitE: 10
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 82.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -181,27 +181,26 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.084
+    load: 1.085
     estimatedShare: 0.278
     ratios:
-      oligos: 1.084
+      oligos: 1.085
       fructose: 0.545
-      polyols: 0.169
+      polyols: 0.396
       lactose: 0
     perServing:
       fructan_g: 0.085
       gos_g: 0.231
       excessFructose_g: 0.082
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.034
-      total_g: 0.431
+      sorbitol_g: 0.008
+      mannitol_g: 0.079
+      total_g: 0.485
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -168,9 +168,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 681
-    energyKj: 2851
-    protein_g: 24.4
+    energyKcal: 687
+    energyKj: 2875
+    protein_g: 24.3
     fat_g: 19.6
     satFat_g: 9.4
     carbs_g: 109.4
@@ -187,7 +187,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -199,11 +199,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.8
-    nr: 39
+    nrf: 30.4
+    nr: 38.6
     lim: 8.2
     penalties:
-      satFat: 6.9
+      satFat: 6.8
       freeSugar: 0
       sodium: 1.3
     coverage: 1
@@ -211,32 +211,32 @@ nutrition:
       - name: "brown basmati rice"
         pct: 41
       - name: "red lentils"
-        pct: 26
+        pct: 25
       - name: "reduced-fat coconut milk"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 159
+    copper: 162
     manganese: 136
     niacin: 89
     selenium: 63
-    iron: 53
-    thiamin: 48
-    pantothenicAcid: 45
+    iron: 54
+    thiamin: 49
+    pantothenicAcid: 49
     phosphorus: 44
-    magnesium: 42
-    zinc: 41
-    riboflavin: 35
-    vitB6: 32
+    magnesium: 43
+    zinc: 42
+    riboflavin: 36
+    vitB6: 33
+    folate: 27
     potassium: 27
-    folate: 26
-    vitE: 24
-    vitK: 19
+    vitE: 22
+    vitK: 20
     vitC: 18
   processing:
-    minimallyProcessedPct: 83.6
-    ultraProcessedPct: 11.7
+    minimallyProcessedPct: 82.5
+    ultraProcessedPct: 12.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -250,17 +250,17 @@ nutrition:
     estimatedShare: 0.36
     ratios:
       oligos: 11.946
-      fructose: 2.13
-      polyols: 6.297
+      fructose: 2.105
+      polyols: 6.725
       lactose: 0
     perServing:
       fructan_g: 2.006
       gos_g: 0.732
-      excessFructose_g: 0.319
+      excessFructose_g: 0.316
       lactose_g: 0
       sorbitol_g: 0.069
-      mannitol_g: 1.259
-      total_g: 4.387
+      mannitol_g: 1.345
+      total_g: 4.468
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -128,9 +128,9 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1496
-    protein_g: 9.4
+    energyKcal: 354
+    energyKj: 1481
+    protein_g: 9.3
     fat_g: 18.4
     satFat_g: 2.3
     carbs_g: 41.3
@@ -159,19 +159,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.2
-    nr: 35.5
-    lim: 14.2
+    nrf: 20.1
+    nr: 34.5
+    lim: 14.4
     penalties:
       satFat: 3.3
       freeSugar: 0.3
-      sodium: 10.7
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 30
       - name: "plant-based whipping cream"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,9 +181,9 @@ nutrition:
     selenium: 47
     copper: 40
     thiamin: 34
-    vitE: 32
     riboflavin: 32
     pantothenicAcid: 32
+    vitE: 28
     vitB6: 28
     folate: 25
     manganese: 22
@@ -193,8 +193,8 @@ nutrition:
     potassium: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 39.3
-    ultraProcessedPct: 18.9
+    minimallyProcessedPct: 39.8
+    ultraProcessedPct: 19.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -210,7 +210,7 @@ nutrition:
     ratios:
       oligos: 12.443
       fructose: 0.358
-      polyols: 0.804
+      polyols: 0.628
       lactose: 0
     perServing:
       fructan_g: 2.281
@@ -218,8 +218,8 @@ nutrition:
       excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0.024
-      mannitol_g: 0.161
-      total_g: 2.89
+      mannitol_g: 0.126
+      total_g: 2.855
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

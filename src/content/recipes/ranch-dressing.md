@@ -90,7 +90,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 25
-    energyKj: 104
+    energyKj: 103
     protein_g: 2.2
     fat_g: 1.2
     satFat_g: 0.5
@@ -120,11 +120,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.5
-    nr: 45.2
+    nrf: 32.6
+    nr: 45.3
     lim: 12.7
     penalties:
-      satFat: 10.8
+      satFat: 10.9
       freeSugar: 0
       sodium: 1.9
     coverage: 1
@@ -142,31 +142,29 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.554
-    estimatedShare: 0
+    load: 0.85
+    estimatedShare: 1
     ratios:
       oligos: 0.374
       fructose: 0.035
       polyols: 0.001
-      lactose: 0.554
+      lactose: 0.85
     perServing:
       fructan_g: 0.049
       gos_g: 0.043
       excessFructose_g: 0.005
-      lactose_g: 0.554
+      lactose_g: 0.85
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.652
+      total_g: 0.948
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

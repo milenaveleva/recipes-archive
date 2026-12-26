@@ -133,8 +133,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1305
+    energyKcal: 305
+    energyKj: 1274
     protein_g: 10.5
     fat_g: 16.4
     satFat_g: 2.9
@@ -164,17 +164,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.9
-    nr: 37.6
-    lim: 18.7
+    nrf: 17.8
+    nr: 36.9
+    lim: 19.1
     penalties:
-      satFat: 4.7
+      satFat: 4.8
       freeSugar: 1.3
-      sodium: 12.7
+      sodium: 13
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "slices whole-wheat sourdough bread"
         pct: 32
       - name: "eggs"
@@ -184,8 +184,8 @@ nutrition:
   micronutrients:
     manganese: 57
     selenium: 37
-    vitE: 28
     niacin: 26
+    vitE: 23
     copper: 23
     thiamin: 22
     riboflavin: 20
@@ -198,8 +198,8 @@ nutrition:
     vitK: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 63.9
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 64.4
+    ultraProcessedPct: 4.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -230,7 +230,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

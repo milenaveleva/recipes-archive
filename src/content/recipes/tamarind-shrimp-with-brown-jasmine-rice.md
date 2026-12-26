@@ -55,7 +55,7 @@ ingredients:
     item: red chilli
     note: chopped
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 6 tbsp tamarind paste
@@ -117,16 +117,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 739
-    energyKj: 3091
-    protein_g: 48.6
-    fat_g: 14.5
-    satFat_g: 1.8
-    carbs_g: 105.9
-    fiber_g: 4.4
-    sugar_g: 38.1
+    energyKcal: 699
+    energyKj: 2924
+    protein_g: 46.6
+    fat_g: 10.7
+    satFat_g: 1.2
+    carbs_g: 106.2
+    fiber_g: 4.5
+    sugar_g: 38.3
     sodium_mg: 2366
-    availableCarb_g: 101.4
+    availableCarb_g: 101.7
   glycemic:
     gi: 64
     gl: 64
@@ -136,7 +136,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 3
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -148,41 +148,41 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.2
-    nr: 33.4
-    lim: 22.2
+    nrf: 12
+    nr: 35
+    lim: 23.1
     penalties:
-      satFat: 1.2
-      freeSugar: 7.1
-      sodium: 13.9
+      satFat: 0.9
+      freeSugar: 7.5
+      sodium: 14.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 40
+        pct: 41
       - name: "peeled raw shrimp"
         pct: 23
       - name: "honey"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 118
+    copper: 119
     manganese: 107
-    niacin: 90
-    magnesium: 56
+    niacin: 88
+    magnesium: 57
     phosphorus: 56
-    zinc: 41
+    zinc: 42
     thiamin: 37
+    vitB6: 31
     selenium: 31
-    vitB6: 30
-    vitE: 27
+    vitE: 23
     potassium: 21
-    pantothenicAcid: 15
+    pantothenicAcid: 18
     iron: 15
     calcium: 13
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 94.2
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -191,21 +191,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.107
-    estimatedShare: 0.01
+    load: 11.105
+    estimatedShare: 0.001
     ratios:
       oligos: 6.041
-      fructose: 11.024
-      polyols: 0.082
+      fructose: 11.095
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 1.159
       gos_g: 0.066
-      excessFructose_g: 1.654
+      excessFructose_g: 1.664
       lactose_g: 0
-      sorbitol_g: 0.016
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.895
+      total_g: 2.891
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

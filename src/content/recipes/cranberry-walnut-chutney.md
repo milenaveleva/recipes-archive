@@ -189,26 +189,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 61
-    energyKj: 253
+    energyKcal: 57
+    energyKj: 240
     protein_g: 0.4
     fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 14.1
-    fiber_g: 0.9
-    sugar_g: 11.9
+    carbs_g: 12.7
+    fiber_g: 0.7
+    sugar_g: 11
     sodium_mg: 3
-    availableCarb_g: 13.2
+    availableCarb_g: 12
   glycemic:
-    gi: 58
-    gl: 8
+    gi: 59
+    gl: 7
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 7
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -220,21 +220,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -1.6
-    nr: 24.3
-    lim: 25.9
+    nrf: -2.3
+    nr: 24.8
+    lim: 27.1
     penalties:
       satFat: 0.6
-      freeSugar: 25.2
+      freeSugar: 26.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 32
+        pct: 35
       - name: "raisins"
-        pct: 26
+        pct: 24
       - name: "honey"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -247,21 +247,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.478
+    load: 3.5
     estimatedShare: 0
     ratios:
       oligos: 0.259
-      fructose: 3.424
-      polyols: 0.054
+      fructose: 3.421
+      polyols: 0.079
       lactose: 0
     perServing:
       fructan_g: 0.047
       gos_g: 0.006
-      excessFructose_g: 0.514
+      excessFructose_g: 0.513
       lactose_g: 0
-      sorbitol_g: 0.011
+      sorbitol_g: 0.016
       mannitol_g: 0
-      total_g: 0.578
+      total_g: 0.582
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

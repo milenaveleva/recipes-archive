@@ -134,9 +134,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 664
-    energyKj: 2778
-    protein_g: 24
+    energyKcal: 667
+    energyKj: 2793
+    protein_g: 23.8
     fat_g: 27.7
     satFat_g: 4.9
     carbs_g: 88.5
@@ -153,20 +153,20 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
     score: 7
     band: moderate
-    nrf: 54.8
-    nr: 60.2
+    nrf: 53.7
+    nr: 59.1
     lim: 5.4
     penalties:
       satFat: 3.7
@@ -195,16 +195,16 @@ nutrition:
     thiamin: 35
     vitB6: 32
     iron: 32
-    vitE: 28
+    pantothenicAcid: 26
     folate: 26
-    pantothenicAcid: 25
+    vitE: 23
     riboflavin: 22
     calcium: 21
     selenium: 19
     choline: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 92.6
+    minimallyProcessedPct: 92.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 517
+    energyKcal: 123
+    energyKj: 515
     protein_g: 3.7
     fat_g: 6.4
     satFat_g: 0.9
     carbs_g: 13.3
     fiber_g: 1.3
     sugar_g: 4.1
-    sodium_mg: 1341
-    availableCarb_g: 11.8
+    sodium_mg: 1342
+    availableCarb_g: 12
   glycemic:
     gi: 43
     gl: 5
@@ -134,21 +134,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.8
-    nr: 44.5
-    lim: 52.2
+    nrf: -7.4
+    nr: 45.1
+    lim: 52.5
     penalties:
       satFat: 3.6
       freeSugar: 1.5
-      sodium: 47.2
+      sodium: 47.4
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 34
+        pct: 35
       - name: "whole-wheat matzo meal"
-        pct: 20
+        pct: 19
       - name: "low-FODMAP vegetable stock"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -156,12 +156,12 @@ nutrition:
     riboflavin: 14
     thiamin: 11
     niacin: 11
+    pantothenicAcid: 11
     selenium: 11
     vitK: 10
-    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 82.1
-    ultraProcessedPct: 17.9
+    minimallyProcessedPct: 80.9
+    ultraProcessedPct: 19.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -171,30 +171,29 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.598
-    estimatedShare: 0.475
+    load: 0.599
+    estimatedShare: 0.474
     ratios:
-      oligos: 0.598
+      oligos: 0.599
       fructose: 0
-      polyols: 0.1
+      polyols: 0.518
       lactose: 0
     perServing:
-      fructan_g: 0.109
+      fructan_g: 0.11
       gos_g: 0.025
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.02
-      total_g: 0.154
+      sorbitol_g: 0.011
+      mannitol_g: 0.104
+      total_g: 0.249
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

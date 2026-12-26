@@ -84,23 +84,23 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 105
-    energyKj: 438
+    energyKcal: 107
+    energyKj: 448
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 26.7
-    fiber_g: 0.8
+    carbs_g: 26.5
+    fiber_g: 0.7
     sugar_g: 25.1
     sodium_mg: 4
-    availableCarb_g: 25.9
+    availableCarb_g: 25.7
   glycemic:
     gi: 65
     gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
     grade: E
     points: 17
@@ -114,19 +114,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -32.8
-    nr: 14.8
-    lim: 47.6
+    nrf: -32.4
+    nr: 14.1
+    lim: 46.5
     penalties:
       satFat: 0.1
-      freeSugar: 47.3
+      freeSugar: 46.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 91
+        pct: 92
       - name: "rhubarb"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -139,27 +139,27 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.036
-    estimatedShare: 0.706
+    load: 0.192
+    estimatedShare: 0.001
     ratios:
       oligos: 0.036
-      fructose: 0
+      fructose: 0.192
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0.002
-      excessFructose_g: 0
+      excessFructose_g: 0.029
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.007
+      total_g: 0.036
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

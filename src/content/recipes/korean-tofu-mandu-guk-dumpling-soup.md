@@ -112,15 +112,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1094
+    energyKcal: 263
+    energyKj: 1100
     protein_g: 13.4
     fat_g: 7.8
     satFat_g: 1.3
     carbs_g: 36
     fiber_g: 2.5
     sugar_g: 4
-    sodium_mg: 1411
+    sodium_mg: 1412
     availableCarb_g: 33.5
   glycemic:
     gi: 49
@@ -143,32 +143,32 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.2
-    nr: 42.1
-    lim: 26.9
+    nrf: 15.8
+    nr: 42.6
+    lim: 26.8
     penalties:
       satFat: 2.5
       freeSugar: 1
-      sodium: 23.5
+      sodium: 23.3
     coverage: 1
     energySources:
       - name: "wonton wrappers"
-        pct: 56
+        pct: 53
       - name: "tofu"
-        pct: 20
+        pct: 21
       - name: "sesame oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    manganese: 43
     selenium: 42
-    manganese: 42
     vitK: 36
     niacin: 36
     thiamin: 31
     copper: 30
+    folate: 26
     riboflavin: 25
-    folate: 25
     iron: 20
     calcium: 19
     pantothenicAcid: 16
@@ -176,10 +176,10 @@ nutrition:
     magnesium: 12
     phosphorus: 12
     zinc: 12
-    vitC: 10
+    vitC: 11
   processing:
-    minimallyProcessedPct: 17.4
-    ultraProcessedPct: 61
+    minimallyProcessedPct: 17.8
+    ultraProcessedPct: 59
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -194,22 +194,21 @@ nutrition:
     estimatedShare: 0.322
     ratios:
       oligos: 7.234
-      fructose: 0.144
+      fructose: 0.119
       polyols: 0.074
       lactose: 0
     perServing:
       fructan_g: 1.343
       gos_g: 0.225
-      excessFructose_g: 0.022
+      excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0.015
       mannitol_g: 0
-      total_g: 1.604
+      total_g: 1.6
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

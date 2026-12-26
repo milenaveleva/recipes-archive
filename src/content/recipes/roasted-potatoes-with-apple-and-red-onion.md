@@ -83,8 +83,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1527
+    energyKcal: 359
+    energyKj: 1501
     protein_g: 6.3
     fat_g: 10.5
     satFat_g: 1.6
@@ -114,17 +114,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 48
+    nrf: 46.4
+    nr: 48.8
     lim: 2.4
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 53
+        pct: 52
       - name: "extra virgin olive oil"
         pct: 25
       - name: "apples"
@@ -156,21 +156,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.674
+    load: 25.352
     estimatedShare: 0
     ratios:
       oligos: 13.278
       fructose: 23.174
-      polyols: 1.5
+      polyols: 2.179
       lactose: 0
     perServing:
       fructan_g: 2.524
       gos_g: 0.132
       excessFructose_g: 3.476
       lactose_g: 0
-      sorbitol_g: 0.3
+      sorbitol_g: 0.436
       mannitol_g: 0
-      total_g: 6.432
+      total_g: 6.567
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -183,6 +183,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -119,19 +119,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 435
-    energyKj: 1819
+    energyKcal: 427
+    energyKj: 1786
     protein_g: 13.5
     fat_g: 4.1
     satFat_g: 0.2
-    carbs_g: 92.3
+    carbs_g: 89.2
     fiber_g: 10.5
     sugar_g: 14.9
     sodium_mg: 79
-    availableCarb_g: 81.7
+    availableCarb_g: 78.6
   glycemic:
     gi: 46
-    gl: 36
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -148,10 +148,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 7
-    band: moderate
-    nrf: 74.5
-    nr: 75.5
+    score: 8
+    band: high
+    nrf: 75.9
+    nr: 77
     lim: 1.1
     penalties:
       satFat: 0.3
@@ -160,9 +160,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice pasta"
-        pct: 68
+        pct: 67
       - name: "cherry tomatoes"
-        pct: 9
+        pct: 10
       - name: "carrot"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,8 +173,8 @@ nutrition:
     vitC: 61
     copper: 49
     manganese: 45
+    magnesium: 39
     vitB6: 38
-    magnesium: 38
     niacin: 33
     folate: 30
     potassium: 30
@@ -196,21 +196,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.061
-    estimatedShare: 0.19
+    load: 33.023
+    estimatedShare: 0.189
     ratios:
-      oligos: 33.061
+      oligos: 33.023
       fructose: 4.91
-      polyols: 0.944
+      polyols: 3.632
       lactose: 0
     perServing:
-      fructan_g: 6.35
+      fructan_g: 6.342
       gos_g: 0.279
       excessFructose_g: 0.737
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.189
-      total_g: 7.555
+      sorbitol_g: 0.07
+      mannitol_g: 0.726
+      total_g: 8.154
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

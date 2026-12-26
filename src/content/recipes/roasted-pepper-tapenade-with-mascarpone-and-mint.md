@@ -42,7 +42,7 @@ ingredients:
     note: for roasting
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 7.5 tbsp extra virgin olive oil, for the dressing
@@ -105,11 +105,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2230
+    energyKcal: 532
+    energyKj: 2226
     protein_g: 8.8
     fat_g: 41.1
-    satFat_g: 11.1
+    satFat_g: 11.2
     carbs_g: 35
     fiber_g: 5.4
     sugar_g: 13.1
@@ -136,11 +136,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 87
-    nr: 99.6
-    lim: 12.5
+    nrf: 87.2
+    nr: 99.8
+    lim: 12.6
     penalties:
-      satFat: 10.4
+      satFat: 10.5
       freeSugar: 0.6
       sodium: 1.6
     coverage: 1
@@ -148,14 +148,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 42
       - name: "slices whole-wheat ciabatta"
-        pct: 19
+        pct: 18
       - name: "mascarpone"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 332
-    vitE: 79
+    vitE: 80
     manganese: 55
     vitB6: 48
     niacin: 35
@@ -173,8 +173,8 @@ nutrition:
     iron: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 63.8
-    ultraProcessedPct: 18.9
+    minimallyProcessedPct: 64.6
+    ultraProcessedPct: 18.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -205,7 +205,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

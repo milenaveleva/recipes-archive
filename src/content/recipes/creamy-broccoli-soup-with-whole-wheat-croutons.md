@@ -89,28 +89,28 @@ ingredients:
     quantity: 2
     item: slices whole-wheat sandwich bread
     grams: 56
-    fdcId: 87003709
+    fdcId: 172688
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 750
-    protein_g: 7.5
-    fat_g: 8.7
+    energyKcal: 177
+    energyKj: 741
+    protein_g: 7.6
+    fat_g: 9
     satFat_g: 1.6
-    carbs_g: 20.7
+    carbs_g: 19
     fiber_g: 4.7
-    sugar_g: 4.8
-    sodium_mg: 591
-    availableCarb_g: 15.6
+    sugar_g: 4.9
+    sodium_mg: 608
+    availableCarb_g: 13.8
   glycemic:
-    gi: 43
+    gi: 49
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 41
   nutriScore:
     grade: B
     points: 1
@@ -125,44 +125,43 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.6
-    nr: 109.3
-    lim: 19.6
+    nrf: 94.8
+    nr: 115.3
+    lim: 20.5
     penalties:
-      satFat: 4.4
-      freeSugar: 0.9
-      sodium: 14.3
+      satFat: 4.6
+      freeSugar: 1
+      sodium: 14.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
       - name: "broccoli florets"
-        pct: 24
+        pct: 25
       - name: "slices whole-wheat sandwich bread"
-        pct: 21
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 102
-    vitK: 100
-    manganese: 25
-    selenium: 24
-    vitB6: 20
-    riboflavin: 19
-    vitE: 18
-    pantothenicAcid: 18
-    folate: 17
-    niacin: 16
-    copper: 16
+    vitK: 112
+    vitC: 108
+    manganese: 29
+    riboflavin: 20
+    pantothenicAcid: 20
+    folate: 20
+    selenium: 20
+    vitB6: 19
+    niacin: 18
+    vitE: 17
     thiamin: 15
+    copper: 15
+    phosphorus: 12
     choline: 11
-    phosphorus: 11
-    iron: 10
+    potassium: 11
     magnesium: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 74.7
-    ultraProcessedPct: 25.3
+    minimallyProcessedPct: 76.1
+    ultraProcessedPct: 23.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -173,28 +172,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.967
-    estimatedShare: 0.245
+    load: 8.936
+    estimatedShare: 0.246
     ratios:
-      oligos: 8.967
-      fructose: 2.016
-      polyols: 2.5
+      oligos: 8.936
+      fructose: 2.674
+      polyols: 2.306
       lactose: 0.264
     perServing:
-      fructan_g: 1.528
-      gos_g: 0.29
-      excessFructose_g: 0.302
+      fructan_g: 1.522
+      gos_g: 0.286
+      excessFructose_g: 0.401
       lactose_g: 0.264
-      sorbitol_g: 0.5
+      sorbitol_g: 0.461
       mannitol_g: 0
-      total_g: 2.884
+      total_g: 2.934
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

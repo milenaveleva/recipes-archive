@@ -123,23 +123,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 652
-    energyKj: 2729
+    energyKcal: 649
+    energyKj: 2715
     protein_g: 23.2
     fat_g: 33.9
     satFat_g: 10
-    carbs_g: 70.7
+    carbs_g: 68.1
     fiber_g: 10
-    sugar_g: 9.2
+    sugar_g: 9.1
     sodium_mg: 425
-    availableCarb_g: 59.6
+    availableCarb_g: 57
   glycemic:
     gi: 48
-    gl: 29
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 2
@@ -154,17 +154,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.6
-    nr: 61.1
+    nrf: 50.8
+    nr: 61.4
     lim: 10.5
     penalties:
-      satFat: 7.6
+      satFat: 7.7
       freeSugar: 0
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 43
+        pct: 42
       - name: "mozzarella"
         pct: 20
       - name: "extra virgin olive oil"
@@ -193,7 +193,7 @@ nutrition:
     iron: 19
     potassium: 10
   processing:
-    minimallyProcessedPct: 76.1
+    minimallyProcessedPct: 76
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -229,6 +229,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

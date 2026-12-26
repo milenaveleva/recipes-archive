@@ -137,15 +137,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1569
+    energyKcal: 377
+    energyKj: 1576
     protein_g: 16.1
     fat_g: 25.9
     satFat_g: 7
     carbs_g: 21.6
     fiber_g: 3.7
-    sugar_g: 10.2
-    sodium_mg: 592
+    sugar_g: 10.1
+    sodium_mg: 593
     availableCarb_g: 17.9
   glycemic:
     gi: 36
@@ -168,13 +168,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.9
-    nr: 51.4
-    lim: 16.5
+    nrf: 34.8
+    nr: 51.2
+    lim: 16.4
     penalties:
-      satFat: 9.4
+      satFat: 9.3
       freeSugar: 0.2
-      sodium: 6.9
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "quark"
@@ -186,20 +186,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 41
-    manganese: 40
-    vitE: 36
+    vitC: 43
+    manganese: 42
+    vitE: 33
+    copper: 28
     niacin: 27
-    copper: 27
     vitB6: 26
     riboflavin: 23
     magnesium: 18
-    potassium: 17
-    thiamin: 16
-    vitK: 15
-    pantothenicAcid: 15
-    folate: 15
-    phosphorus: 14
+    potassium: 18
+    thiamin: 17
+    folate: 17
+    vitK: 16
+    pantothenicAcid: 16
+    phosphorus: 15
     vitA: 13
     zinc: 13
     selenium: 13
@@ -207,8 +207,8 @@ nutrition:
     calcium: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 77.4
-    ultraProcessedPct: 22.6
+    minimallyProcessedPct: 77.2
+    ultraProcessedPct: 22.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -219,28 +219,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.155
+    load: 10.147
     estimatedShare: 0.127
     ratios:
-      oligos: 10.155
+      oligos: 10.147
       fructose: 4.157
       polyols: 0
       lactose: 1.875
     perServing:
-      fructan_g: 1.798
+      fructan_g: 1.797
       gos_g: 0.374
       excessFructose_g: 0.624
       lactose_g: 1.875
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.671
+      total_g: 4.67
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

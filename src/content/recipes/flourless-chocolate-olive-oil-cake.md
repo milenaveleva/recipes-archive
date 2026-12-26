@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 135
     milliliters: 147.868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 50 g cocoa powder, sifted
@@ -97,11 +97,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1189
+    energyKcal: 285
+    energyKj: 1194
     protein_g: 5.3
-    fat_g: 20.1
-    satFat_g: 3
+    fat_g: 20
+    satFat_g: 3.2
     carbs_g: 22
     fiber_g: 2.9
     sugar_g: 17.8
@@ -127,11 +127,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13
-    nr: 31.2
-    lim: 18.1
+    nrf: 13.1
+    nr: 31.5
+    lim: 18.4
     penalties:
-      satFat: 5.3
+      satFat: 5.6
       freeSugar: 11.7
       sodium: 1.1
     coverage: 1
@@ -145,7 +145,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 33
+    vitE: 35
     copper: 33
     manganese: 20
     magnesium: 14
@@ -180,9 +180,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

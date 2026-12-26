@@ -141,19 +141,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 721
-    energyKj: 3015
-    protein_g: 31.1
-    fat_g: 31.8
-    satFat_g: 4.3
-    carbs_g: 83.7
-    fiber_g: 7.5
-    sugar_g: 9.3
+    energyKcal: 713
+    energyKj: 2984
+    protein_g: 30.7
+    fat_g: 31.6
+    satFat_g: 4.2
+    carbs_g: 80.3
+    fiber_g: 7.3
+    sugar_g: 9.2
     sodium_mg: 767
-    availableCarb_g: 75.8
+    availableCarb_g: 72.6
   glycemic:
     gi: 70
-    gl: 52
+    gl: 50
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -172,19 +172,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 50.3
-    lim: 8.9
+    nrf: 40.7
+    nr: 49.7
+    lim: 9
     penalties:
       satFat: 3
       freeSugar: 1.3
-      sodium: 4.6
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 40
+        pct: 37
       - name: "firm tofu"
-        pct: 25
+        pct: 27
       - name: "sunflower oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -193,7 +193,7 @@ nutrition:
     manganese: 212
     copper: 89
     calcium: 70
-    niacin: 63
+    niacin: 62
     vitC: 55
     magnesium: 53
     vitK: 47
@@ -201,15 +201,15 @@ nutrition:
     selenium: 43
     vitB6: 41
     phosphorus: 41
-    vitE: 40
     zinc: 38
+    vitE: 33
     iron: 32
     pantothenicAcid: 26
     riboflavin: 22
     folate: 21
     potassium: 16
   processing:
-    minimallyProcessedPct: 73.4
+    minimallyProcessedPct: 71.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -222,17 +222,17 @@ nutrition:
     estimatedShare: 0.133
     ratios:
       oligos: 8.053
-      fructose: 2.814
+      fructose: 2.772
       polyols: 0.067
       lactose: 0
     perServing:
       fructan_g: 1.407
       gos_g: 0.345
-      excessFructose_g: 0.422
+      excessFructose_g: 0.416
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0
-      total_g: 2.187
+      total_g: 2.18
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

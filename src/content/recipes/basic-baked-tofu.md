@@ -67,7 +67,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp cornstarch
@@ -81,18 +81,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 204
-    energyKj: 853
+    energyKcal: 215
+    energyKj: 901
     protein_g: 21.2
     fat_g: 12.3
     satFat_g: 1.8
-    carbs_g: 6.7
+    carbs_g: 6.6
     fiber_g: 3.2
     sugar_g: 1.9
     sodium_mg: 314
     availableCarb_g: 3.4
   glycemic:
-    gi: 59
+    gi: 58
     gl: 2
     giBand: medium
     glBand: low
@@ -105,26 +105,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 7
     band: moderate
-    nrf: 68.2
-    nr: 79.5
-    lim: 11.3
+    nrf: 64.6
+    nr: 75.4
+    lim: 10.8
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 0.3
-      sodium: 6.7
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 80
+        pct: 81
       - name: "olive oil"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -141,8 +141,8 @@ nutrition:
     folate: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 16.8
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 15.9
+    ultraProcessedPct: 1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -157,21 +157,22 @@ nutrition:
     ratios:
       oligos: 2.864
       fructose: 0.256
-      polyols: 0.005
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.459
       gos_g: 0.202
       excessFructose_g: 0.038
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.7
+      total_g: 0.699
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

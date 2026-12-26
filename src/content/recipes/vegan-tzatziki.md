@@ -78,55 +78,55 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 61
-    energyKj: 256
+    energyKcal: 67
+    energyKj: 279
     protein_g: 2.6
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 10.9
+    carbs_g: 11.9
     fiber_g: 1
-    sugar_g: 3.8
+    sugar_g: 6.3
     sodium_mg: 18
-    availableCarb_g: 9.9
+    availableCarb_g: 10.9
   glycemic:
     gi: 37
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 6
     band: moderate
-    nrf: 43.9
-    nr: 47.1
-    lim: 3.2
+    nrf: 40.3
+    nr: 43.3
+    lim: 3
     penalties:
-      satFat: 1.7
-      freeSugar: 0.3
-      sodium: 1.3
+      satFat: 1.5
+      freeSugar: 0.2
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "plain unsweetened cashew yogurt"
-        pct: 82
+        pct: 81
       - name: "cucumber"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 16.8
-    ultraProcessedPct: 82.2
+    minimallyProcessedPct: 17.6
+    ultraProcessedPct: 81.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -141,7 +141,7 @@ nutrition:
     ratios:
       oligos: 0.543
       fructose: 0.441
-      polyols: 0.28
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 0.107
@@ -149,8 +149,8 @@ nutrition:
       excessFructose_g: 0.066
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.056
-      total_g: 0.231
+      mannitol_g: 0.004
+      total_g: 0.179
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

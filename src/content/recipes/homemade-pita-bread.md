@@ -52,8 +52,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 202
-    energyKj: 845
+    energyKcal: 191
+    energyKj: 798
     protein_g: 8.4
     fat_g: 1.5
     satFat_g: 0.2
@@ -76,23 +76,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 36.5
-    nr: 37.7
-    lim: 1.2
+    nrf: 38.6
+    nr: 39.9
+    lim: 1.3
     penalties:
       satFat: 0.6
-      freeSugar: 0.5
+      freeSugar: 0.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 98
+        pct: 97
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -121,7 +121,7 @@ nutrition:
     ratios:
       oligos: 2.526
       fructose: 0.231
-      polyols: 0.002
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.57
@@ -130,7 +130,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.793
+      total_g: 0.792
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

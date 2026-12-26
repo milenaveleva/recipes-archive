@@ -53,7 +53,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml lemon juice
@@ -76,8 +76,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 104
-    energyKj: 436
+    energyKcal: 106
+    energyKj: 441
     protein_g: 1.8
     fat_g: 4.4
     satFat_g: 3.8
@@ -106,11 +106,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.9
-    nr: 77.7
-    lim: 18.8
+    nrf: 58.3
+    nr: 76.9
+    lim: 18.6
     penalties:
-      satFat: 18.3
+      satFat: 18.1
       freeSugar: 0.1
       sodium: 0.4
     coverage: 1
@@ -118,7 +118,7 @@ nutrition:
       - name: "shredded coconut"
         pct: 42
       - name: "dried white mulberries"
-        pct: 33
+        pct: 34
       - name: "pitted dates"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -136,28 +136,27 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.945
-    estimatedShare: 0.506
+    load: 0.935
+    estimatedShare: 0.512
     ratios:
-      oligos: 0.238
-      fructose: 0.828
+      oligos: 0.237
+      fructose: 0.818
       polyols: 0.117
       lactose: 0
     perServing:
       fructan_g: 0.052
       gos_g: 0.012
-      excessFructose_g: 0.124
+      excessFructose_g: 0.123
       lactose_g: 0
       sorbitol_g: 0.023
       mannitol_g: 0
-      total_g: 0.212
+      total_g: 0.21
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

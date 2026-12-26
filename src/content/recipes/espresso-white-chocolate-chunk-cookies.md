@@ -105,8 +105,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 725
+    energyKcal: 176
+    energyKj: 735
     protein_g: 2
     fat_g: 9.6
     satFat_g: 2.2
@@ -135,12 +135,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.5
-    nr: 17.2
-    lim: 21.6
+    nrf: -4.4
+    nr: 16.9
+    lim: 21.3
     penalties:
-      satFat: 6.3
-      freeSugar: 14.2
+      satFat: 6.2
+      freeSugar: 14
       sodium: 1.1
     coverage: 1
     energySources:
@@ -149,7 +149,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 20
       - name: "white chocolate"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -157,8 +157,8 @@ nutrition:
     vitE: 12
     copper: 11
   processing:
-    minimallyProcessedPct: 80.6
-    ultraProcessedPct: 19.4
+    minimallyProcessedPct: 80.5
+    ultraProcessedPct: 19.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

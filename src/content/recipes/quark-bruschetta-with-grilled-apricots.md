@@ -73,8 +73,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2327
+    energyKcal: 553
+    energyKj: 2315
     protein_g: 23.4
     fat_g: 26.3
     satFat_g: 9.1
@@ -104,19 +104,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.8
-    nr: 31.5
-    lim: 18.6
+    nrf: 12.9
+    nr: 31.6
+    lim: 18.7
     penalties:
       satFat: 8.2
-      freeSugar: 7.3
+      freeSugar: 7.4
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "slices whole-grain sourdough bread"
-        pct: 36
+        pct: 35
       - name: "quark"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -140,7 +140,7 @@ nutrition:
     folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 36.4
+    minimallyProcessedPct: 37.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

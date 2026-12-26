@@ -74,7 +74,7 @@ ingredients:
     milliliters: 50
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.3
+    eatenFraction: 0.213
     cooking: fried
   - raw: 80 ml lime juice (2–3 limes)
     quantity: 80
@@ -124,11 +124,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2241
+    energyKcal: 537
+    energyKj: 2245
     protein_g: 13.2
-    fat_g: 35.6
-    satFat_g: 5.4
+    fat_g: 34.6
+    satFat_g: 5.3
     carbs_g: 47.2
     fiber_g: 8.3
     sugar_g: 15.6
@@ -148,17 +148,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 71.1
-    nr: 78.1
-    lim: 7.1
+    nrf: 70.2
+    nr: 77.2
+    lim: 6.9
     penalties:
-      satFat: 5.1
+      satFat: 5
       freeSugar: 1.7
       sodium: 0.3
     coverage: 1
@@ -168,14 +168,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 28
       - name: "butternut squash flesh"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 142
     vitC: 68
-    vitE: 62
     copper: 62
+    vitE: 58
     vitB6: 51
     manganese: 42
     thiamin: 38
@@ -208,15 +208,15 @@ nutrition:
       oligos: 11.149
       fructose: 2.273
       polyols: 16.094
-      lactose: 1.304
+      lactose: 2
     perServing:
       fructan_g: 1.45
       gos_g: 1.205
       excessFructose_g: 0.341
-      lactose_g: 1.304
+      lactose_g: 2
       sorbitol_g: 0.008
       mannitol_g: 3.219
-      total_g: 7.527
+      total_g: 8.223
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

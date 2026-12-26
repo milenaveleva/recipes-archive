@@ -43,7 +43,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for the sauce
-    grams: 30
+    grams: 27
     milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: medium
@@ -99,11 +99,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2430
-    protein_g: 39.4
-    fat_g: 40.8
-    satFat_g: 6.2
+    energyKcal: 537
+    energyKj: 2246
+    protein_g: 37.6
+    fat_g: 37.8
+    satFat_g: 5.6
     carbs_g: 13.3
     fiber_g: 2.8
     sugar_g: 4.4
@@ -123,27 +123,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 56.1
-    nr: 62.3
+    nrf: 58.9
+    nr: 65
     lim: 6.2
     penalties:
       satFat: 5.3
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "carp fillets"
-        pct: 44
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 36
       - name: "plant-based cooking cream"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -151,8 +151,8 @@ nutrition:
     vitB12: 108
     vitC: 103
     phosphorus: 73
-    vitE: 71
-    niacin: 71
+    niacin: 69
+    vitE: 61
     selenium: 49
     vitB6: 39
     zinc: 33
@@ -166,11 +166,11 @@ nutrition:
     magnesium: 22
     riboflavin: 21
     potassium: 21
-    vitK: 19
+    vitK: 18
     folate: 17
   processing:
-    minimallyProcessedPct: 88.2
-    ultraProcessedPct: 11.8
+    minimallyProcessedPct: 87.1
+    ultraProcessedPct: 12.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

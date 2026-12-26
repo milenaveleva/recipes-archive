@@ -131,8 +131,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 180
-    energyKj: 753
+    energyKcal: 189
+    energyKj: 793
     protein_g: 9
     fat_g: 8.6
     satFat_g: 1.6
@@ -162,19 +162,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 221
-    nr: 228.9
-    lim: 7.8
+    nrf: 210
+    nr: 217.5
+    lim: 7.4
     penalties:
-      satFat: 4.3
+      satFat: 4.1
       freeSugar: 0.3
-      sodium: 3.2
+      sodium: 3
     coverage: 1
     energySources:
       - name: "cashews"
         pct: 54
       - name: "spinach"
-        pct: 15
+        pct: 16
       - name: "carrot"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -209,21 +209,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.641
+    load: 4.642
     estimatedShare: 0.612
     ratios:
-      oligos: 4.641
+      oligos: 4.642
       fructose: 2.792
-      polyols: 0.485
+      polyols: 1.671
       lactose: 0
     perServing:
       fructan_g: 0.624
       gos_g: 0.503
       excessFructose_g: 0.419
       lactose_g: 0
-      sorbitol_g: 0.026
-      mannitol_g: 0.097
-      total_g: 1.669
+      sorbitol_g: 0.06
+      mannitol_g: 0.334
+      total_g: 1.94
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

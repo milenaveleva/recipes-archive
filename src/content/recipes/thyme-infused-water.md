@@ -47,7 +47,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1
-    energyKj: 3
+    energyKj: 5
     protein_g: 0
     fat_g: 0
     satFat_g: 0
@@ -69,13 +69,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 275.5
-    nr: 324.6
-    lim: 49
+    nrf: 282.4
+    nr: 317.7
+    lim: 35.3
     penalties:
-      satFat: 0.9
-      freeSugar: 22.9
-      sodium: 25.2
+      satFat: 0.7
+      freeSugar: 16.5
+      sodium: 18.1
     coverage: 1
     energySources:
       - name: "fresh lemon juice"

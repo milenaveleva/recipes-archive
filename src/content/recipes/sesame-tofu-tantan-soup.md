@@ -124,15 +124,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2275
+    energyKcal: 570
+    energyKj: 2386
     protein_g: 36.4
     fat_g: 38.2
     satFat_g: 5.5
     carbs_g: 25
     fiber_g: 9.4
     sugar_g: 6.4
-    sodium_mg: 1658
+    sodium_mg: 1659
     availableCarb_g: 15.6
   glycemic:
     gi: 16
@@ -148,24 +148,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: moderate
-    nrf: 51.1
-    nr: 69.7
-    lim: 18.6
+    nrf: 49.6
+    nr: 67.4
+    lim: 17.8
     penalties:
-      satFat: 5.1
+      satFat: 4.8
       freeSugar: 0.3
-      sodium: 13.3
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 40
+        pct: 41
       - name: "tahini"
         pct: 31
       - name: "sesame oil"
@@ -174,26 +174,26 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 139
-    manganese: 121
+    manganese: 122
     calcium: 97
+    thiamin: 69
+    selenium: 63
     niacin: 59
-    thiamin: 58
-    selenium: 52
     phosphorus: 50
+    vitB6: 48
+    riboflavin: 44
     zinc: 43
     vitA: 42
     magnesium: 41
-    folate: 36
+    folate: 38
+    vitC: 36
     iron: 35
-    riboflavin: 33
-    vitC: 32
     vitK: 29
     potassium: 21
-    vitB6: 20
     pantothenicAcid: 15
   processing:
-    minimallyProcessedPct: 55.4
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 54.6
+    ultraProcessedPct: 3.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -207,22 +207,21 @@ nutrition:
     estimatedShare: 0.43
     ratios:
       oligos: 11.317
-      fructose: 0.358
+      fructose: 0.308
       polyols: 0.257
       lactose: 0
     perServing:
       fructan_g: 1.909
       gos_g: 0.68
-      excessFructose_g: 0.054
+      excessFructose_g: 0.046
       lactose_g: 0
       sorbitol_g: 0.051
       mannitol_g: 0
-      total_g: 2.695
+      total_g: 2.687
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

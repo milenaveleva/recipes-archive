@@ -59,10 +59,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp cornstarch
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: cornstarch
-    grams: 9.4
-    milliliters: 14.7868
+    grams: 10.8
+    milliliters: 20
     fdcId: 169698
     matchConfidence: high
     cooking: baked
@@ -86,16 +86,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1046
+    energyKcal: 251
+    energyKj: 1052
     protein_g: 3.9
     fat_g: 16.1
     satFat_g: 2
-    carbs_g: 23.1
+    carbs_g: 23.3
     fiber_g: 1.8
     sugar_g: 18.9
     sodium_mg: 14
-    availableCarb_g: 21.4
+    availableCarb_g: 21.5
   glycemic:
     gi: 65
     gl: 14
@@ -116,12 +116,12 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.4
-    nr: 28.4
-    lim: 17
+    nrf: 11.3
+    nr: 28.2
+    lim: 16.9
     penalties:
       satFat: 4
-      freeSugar: 12.7
+      freeSugar: 12.6
       sodium: 0.2
     coverage: 1
     energySources:

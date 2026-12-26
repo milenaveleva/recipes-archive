@@ -141,9 +141,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1559
-    protein_g: 6.8
+    energyKcal: 369
+    energyKj: 1545
+    protein_g: 6.7
     fat_g: 24.5
     satFat_g: 3.2
     carbs_g: 37.1
@@ -172,21 +172,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.8
-    nr: 57.8
-    lim: 11.9
+    nrf: 46.2
+    nr: 58.2
+    lim: 12
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 0.8
-      sodium: 6.9
+      sodium: 7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "aubergines"
-        pct: 20
+        pct: 19
       - name: "pine nuts"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -221,16 +221,16 @@ nutrition:
     ratios:
       oligos: 23.325
       fructose: 1.634
-      polyols: 1.65
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 4.437
       gos_g: 0.246
       excessFructose_g: 0.245
       lactose_g: 0
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.259
+      total_g: 4.929
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

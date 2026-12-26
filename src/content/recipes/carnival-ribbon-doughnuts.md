@@ -67,7 +67,7 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45
+    grams: 47.3
     milliliters: 51.7538
     fdcId: 92008112
     matchConfidence: high
@@ -77,7 +77,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 6
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: fried
   - raw: sunflower oil, for frying (about 60 g absorbed)
@@ -100,15 +100,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 814
-    energyKj: 3407
-    protein_g: 22.7
-    fat_g: 34.7
-    satFat_g: 5.3
-    carbs_g: 103.5
-    fiber_g: 13.9
-    sugar_g: 10.8
-    sodium_mg: 32
+    energyKcal: 797
+    energyKj: 3336
+    protein_g: 22.6
+    fat_g: 35.3
+    satFat_g: 5.4
+    carbs_g: 103.6
+    fiber_g: 14
+    sugar_g: 10.9
+    sodium_mg: 33
     availableCarb_g: 89.6
   glycemic:
     gi: 73
@@ -118,42 +118,42 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 26.6
-    nr: 32.1
-    lim: 5.5
+    nrf: 25.7
+    nr: 31.3
+    lim: 5.6
     penalties:
-      satFat: 3.3
-      freeSugar: 2
+      satFat: 3.4
+      freeSugar: 2.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 57
+        pct: 55
       - name: "sunflower oil, for frying"
-        pct: 16
+        pct: 17
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 198
     selenium: 72
     niacin: 69
-    vitE: 68
     copper: 68
     thiamin: 55
+    vitE: 54
     zinc: 48
     phosphorus: 44
     magnesium: 42
@@ -175,21 +175,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.04
+    load: 6.043
     estimatedShare: 0
     ratios:
-      oligos: 6.04
-      fructose: 3.46
-      polyols: 0.007
+      oligos: 6.043
+      fructose: 3.47
+      polyols: 0
       lactose: 0.012
     perServing:
       fructan_g: 1.355
       gos_g: 0.457
-      excessFructose_g: 0.519
+      excessFructose_g: 0.52
       lactose_g: 0.012
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.344
+      total_g: 2.345
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

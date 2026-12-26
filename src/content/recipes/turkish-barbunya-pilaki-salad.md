@@ -122,26 +122,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1460
-    protein_g: 13.1
+    energyKcal: 323
+    energyKj: 1353
+    protein_g: 12.8
     fat_g: 15.9
     satFat_g: 2.3
-    carbs_g: 40.9
-    fiber_g: 14.8
-    sugar_g: 6.7
+    carbs_g: 39.7
+    fiber_g: 14.7
+    sugar_g: 6.4
     sodium_mg: 36
-    availableCarb_g: 26.1
+    availableCarb_g: 24.9
   glycemic:
     gi: 43
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -153,19 +153,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.1
-    nr: 62.7
-    lim: 4.5
+    nrf: 60.7
+    nr: 65.6
+    lim: 4.9
     penalties:
-      satFat: 3.3
-      freeSugar: 0.7
-      sodium: 0.4
+      satFat: 3.6
+      freeSugar: 0.8
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "borlotti beans"
-        pct: 48
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 42
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -174,8 +174,8 @@ nutrition:
     copper: 38
     vitA: 33
     manganese: 31
-    vitE: 27
     thiamin: 23
+    vitE: 22
     vitC: 21
     niacin: 21
     magnesium: 18
@@ -196,21 +196,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.381
+    load: 10.385
     estimatedShare: 0
     ratios:
-      oligos: 10.381
+      oligos: 10.385
       fructose: 0.501
-      polyols: 0.35
+      polyols: 1.815
       lactose: 0
     perServing:
-      fructan_g: 1.9
+      fructan_g: 1.901
       gos_g: 0.435
       excessFructose_g: 0.075
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.07
-      total_g: 2.48
+      sorbitol_g: 0.038
+      mannitol_g: 0.363
+      total_g: 2.811
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -218,11 +218,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

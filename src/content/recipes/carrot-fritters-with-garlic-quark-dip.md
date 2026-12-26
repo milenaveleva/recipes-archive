@@ -97,14 +97,15 @@ ingredients:
     milliliters: 29.5736
     fdcId: 84006159
     matchConfidence: medium
+    eatenFraction: 0.885
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1890
-    protein_g: 21.1
-    fat_g: 27.3
-    satFat_g: 7.7
+    energyKcal: 428
+    energyKj: 1790
+    protein_g: 21
+    fat_g: 25.6
+    satFat_g: 7.6
     carbs_g: 31.2
     fiber_g: 5.9
     sugar_g: 7.1
@@ -131,33 +132,33 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.1
-    nr: 55.3
-    lim: 10.1
+    nrf: 46.5
+    nr: 57
+    lim: 10.6
     penalties:
-      satFat: 8.5
+      satFat: 8.9
       freeSugar: 0
-      sodium: 1.6
+      sodium: 1.7
     coverage: 1
     energySources:
-      - name: "rapeseed oil"
-        pct: 28
       - name: "semi-fat quark"
-        pct: 25
+        pct: 27
+      - name: "rapeseed oil"
+        pct: 26
       - name: "whole-wheat flour"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 134
+    vitK: 133
     vitA: 85
     manganese: 49
     selenium: 40
     niacin: 36
     choline: 26
-    vitE: 25
     riboflavin: 25
     copper: 25
+    vitE: 20
     pantothenicAcid: 20
     vitB6: 19
     phosphorus: 19
@@ -180,21 +181,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.044
+    load: 7.054
     estimatedShare: 0
     ratios:
-      oligos: 7.044
+      oligos: 7.054
       fructose: 0.113
-      polyols: 0.9
+      polyols: 4.666
       lactose: 2.25
     perServing:
-      fructan_g: 1.404
+      fructan_g: 1.406
       gos_g: 0.123
       excessFructose_g: 0.017
       lactose_g: 2.25
-      sorbitol_g: 0
-      mannitol_g: 0.18
-      total_g: 3.974
+      sorbitol_g: 0.097
+      mannitol_g: 0.933
+      total_g: 4.826
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -202,11 +203,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

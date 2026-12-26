@@ -128,44 +128,44 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 540
-    energyKj: 2261
-    protein_g: 17.5
+    energyKcal: 546
+    energyKj: 2283
+    protein_g: 17.4
     fat_g: 21.7
     satFat_g: 4.8
-    carbs_g: 74.7
-    fiber_g: 9
+    carbs_g: 76.8
+    fiber_g: 13.4
     sugar_g: 6.9
     sodium_mg: 705
-    availableCarb_g: 65.7
+    availableCarb_g: 63.4
   glycemic:
     gi: 33
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 92
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
-    nrf: 34
-    nr: 44.2
-    lim: 10.3
+    nrf: 36.3
+    nr: 46.5
+    lim: 10.2
     penalties:
       satFat: 4.4
       freeSugar: 0.1
-      sodium: 5.7
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "pearl barley"
@@ -177,27 +177,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    copper: 78
     niacin: 77
-    copper: 77
     vitD: 71
-    manganese: 63
-    vitA: 48
+    manganese: 64
+    vitA: 50
     selenium: 34
     phosphorus: 32
-    vitE: 30
     magnesium: 30
     riboflavin: 26
+    vitE: 25
+    zinc: 25
     thiamin: 24
-    zinc: 24
     iron: 20
     vitB6: 19
     potassium: 18
+    pantothenicAcid: 16
     calcium: 15
-    pantothenicAcid: 14
-    vitC: 11
+    vitC: 12
   processing:
-    minimallyProcessedPct: 89.2
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -211,17 +211,17 @@ nutrition:
     estimatedShare: 0.144
     ratios:
       oligos: 14.863
-      fructose: 0.03
-      polyols: 4.584
+      fructose: 1.363
+      polyols: 4.451
       lactose: 0.179
     perServing:
       fructan_g: 3.436
       gos_g: 0.21
-      excessFructose_g: 0.005
+      excessFructose_g: 0.205
       lactose_g: 0.179
       sorbitol_g: 0.018
-      mannitol_g: 0.917
-      total_g: 4.764
+      mannitol_g: 0.89
+      total_g: 4.937
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -229,7 +229,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

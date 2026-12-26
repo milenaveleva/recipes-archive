@@ -115,19 +115,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 548
-    energyKj: 2292
-    protein_g: 23.5
-    fat_g: 28.2
+    energyKcal: 519
+    energyKj: 2170
+    protein_g: 22.9
+    fat_g: 28.1
     satFat_g: 11.3
-    carbs_g: 50.7
-    fiber_g: 6.4
-    sugar_g: 3.1
+    carbs_g: 46.5
+    fiber_g: 6.1
+    sugar_g: 2.9
     sodium_mg: 446
-    availableCarb_g: 44.3
+    availableCarb_g: 40.4
   glycemic:
     gi: 71
-    gl: 31
+    gl: 28
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -139,27 +139,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 32
-    nr: 46
-    lim: 14
+    nrf: 33.3
+    nr: 48.1
+    lim: 14.8
     penalties:
-      satFat: 10.3
+      satFat: 10.9
       freeSugar: 0.2
-      sodium: 3.5
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 35
+        pct: 33
       - name: "trappista cheese"
-        pct: 27
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -167,7 +167,7 @@ nutrition:
     vitC: 49
     vitK: 47
     selenium: 46
-    niacin: 44
+    niacin: 43
     copper: 43
     phosphorus: 39
     riboflavin: 34
@@ -185,8 +185,8 @@ nutrition:
     folate: 18
     vitA: 17
   processing:
-    minimallyProcessedPct: 63.7
-    ultraProcessedPct: 36.3
+    minimallyProcessedPct: 62.5
+    ultraProcessedPct: 37.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -217,13 +217,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

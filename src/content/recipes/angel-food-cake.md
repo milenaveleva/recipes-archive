@@ -69,8 +69,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 647
+    energyKcal: 153
+    energyKj: 642
     protein_g: 4.1
     fat_g: 0.3
     satFat_g: 0.1
@@ -99,17 +99,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -22
-    nr: 11.7
-    lim: 33.7
+    nrf: -22.2
+    nr: 11.8
+    lim: 33.9
     penalties:
       satFat: 0.2
-      freeSugar: 32
+      freeSugar: 32.3
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "superfine sugar"
-        pct: 64
+        pct: 65
       - name: "brown rice flour"
         pct: 24
       - name: "egg whites"

@@ -133,8 +133,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 640
-    energyKj: 2676
+    energyKcal: 636
+    energyKj: 2662
     protein_g: 18.6
     fat_g: 30.4
     satFat_g: 6.6
@@ -152,7 +152,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -164,9 +164,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.3
-    nr: 31.5
-    lim: 7.2
+    nrf: 24.4
+    nr: 31.7
+    lim: 7.3
     penalties:
       satFat: 5.2
       freeSugar: 0.5
@@ -196,10 +196,10 @@ nutrition:
     iron: 19
     potassium: 18
     thiamin: 17
-    pantothenicAcid: 11
+    pantothenicAcid: 12
     selenium: 10
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 89.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

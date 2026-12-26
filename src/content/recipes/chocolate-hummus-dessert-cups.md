@@ -74,7 +74,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 30 g pistachios
@@ -104,16 +104,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 791
-    energyKj: 3311
-    protein_g: 29
-    fat_g: 40.8
+    energyKcal: 797
+    energyKj: 3335
+    protein_g: 28.9
+    fat_g: 40.7
     satFat_g: 8.3
-    carbs_g: 88.6
-    fiber_g: 17.4
-    sugar_g: 34.3
-    sodium_mg: 144
-    availableCarb_g: 71.2
+    carbs_g: 87.5
+    fiber_g: 17.5
+    sugar_g: 34.4
+    sodium_mg: 143
+    availableCarb_g: 70
   glycemic:
     gi: 45
     gl: 31
@@ -122,8 +122,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.8
-    nr: 42.1
-    lim: 10.4
+    nrf: 33.3
+    nr: 43.6
+    lim: 10.3
     penalties:
       satFat: 5.2
-      freeSugar: 4.4
+      freeSugar: 4.3
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 39
+        pct: 40
       - name: "chickpeas"
-        pct: 21
+        pct: 19
       - name: "pistachios"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,23 +155,23 @@ nutrition:
     manganese: 157
     copper: 124
     niacin: 80
-    vitC: 57
-    magnesium: 54
+    vitC: 72
+    magnesium: 53
     folate: 46
-    vitE: 40
     vitB6: 40
+    vitE: 39
     phosphorus: 36
     zinc: 33
     thiamin: 30
     iron: 30
     pantothenicAcid: 24
-    potassium: 23
+    potassium: 24
     riboflavin: 18
     choline: 15
     selenium: 10
   processing:
-    minimallyProcessedPct: 89.6
-    ultraProcessedPct: 9.8
+    minimallyProcessedPct: 89.8
+    ultraProcessedPct: 9.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -181,21 +181,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.77
+    load: 8.992
     estimatedShare: 0
     ratios:
       oligos: 6.488
-      fructose: 10.753
+      fructose: 8.975
       polyols: 0.016
       lactose: 0
     perServing:
       fructan_g: 0.86
       gos_g: 1.086
-      excessFructose_g: 1.613
+      excessFructose_g: 1.346
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 3.563
+      total_g: 3.296
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -122,9 +122,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 848
-    energyKj: 3547
-    protein_g: 33
+    energyKcal: 815
+    energyKj: 3411
+    protein_g: 32.6
     fat_g: 30
     satFat_g: 9.8
     carbs_g: 113.1
@@ -151,29 +151,29 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29
-    nr: 41
-    lim: 11.9
+    nrf: 30.1
+    nr: 42.5
+    lim: 12.4
     penalties:
-      satFat: 5.8
+      satFat: 6
       freeSugar: 0.5
-      sodium: 5.7
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 55
+        pct: 53
       - name: "aged pecorino"
         pct: 17
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 229
     copper: 92
-    niacin: 90
+    niacin: 89
     thiamin: 70
     selenium: 64
     magnesium: 55
@@ -191,8 +191,8 @@ nutrition:
     vitC: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 73.1
-    ultraProcessedPct: 5.7
+    minimallyProcessedPct: 72.8
+    ultraProcessedPct: 5.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -207,16 +207,16 @@ nutrition:
     ratios:
       oligos: 15.578
       fructose: 2.681
-      polyols: 0.005
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 3.153
       gos_g: 0.583
       excessFructose_g: 0.402
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.139
+      total_g: 4.138
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -225,7 +225,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

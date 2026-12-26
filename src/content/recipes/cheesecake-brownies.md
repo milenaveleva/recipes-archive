@@ -114,9 +114,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1723
-    protein_g: 17.6
+    energyKcal: 410
+    energyKj: 1717
+    protein_g: 17.2
     fat_g: 16.8
     satFat_g: 6.2
     carbs_g: 49.2
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.2
-    nr: 29.6
+    nrf: 17
+    nr: 29.5
     lim: 12.5
     penalties:
       satFat: 7.6
       freeSugar: 3.7
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 41
+        pct: 40
       - name: "semi-fat quark"
         pct: 23
       - name: "extra virgin olive oil"

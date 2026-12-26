@@ -22,7 +22,7 @@ ingredients:
     item: strawberries
     note: hulled
     grams: 910
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 36 g sugar
@@ -35,16 +35,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 54
-    energyKj: 225
+    energyKcal: 53
+    energyKj: 224
     protein_g: 0.8
-    fat_g: 0.3
+    fat_g: 0.2
     satFat_g: 0
-    carbs_g: 13.2
-    fiber_g: 2.3
-    sugar_g: 10.1
-    sodium_mg: 1
-    availableCarb_g: 11
+    carbs_g: 13.3
+    fiber_g: 2.4
+    sugar_g: 10.7
+    sodium_mg: 0
+    availableCarb_g: 10.9
   glycemic:
     gi: 51
     gl: 6
@@ -59,29 +59,29 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 9
     band: high
-    nrf: 125.3
-    nr: 142.3
-    lim: 16.9
+    nrf: 127.1
+    nr: 143.9
+    lim: 16.8
     penalties:
-      satFat: 0.2
-      freeSugar: 16.7
-      sodium: 0.1
+      satFat: 0
+      freeSugar: 16.8
+      sodium: 0
     coverage: 1
     energySources:
       - name: "strawberries"
-        pct: 68
+        pct: 66
       - name: "sugar"
-        pct: 32
+        pct: 34
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 59
+    vitC: 77
     manganese: 19
   processing:
     minimallyProcessedPct: 100
@@ -90,24 +90,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.28
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.284
     estimatedShare: 0
     ratios:
       oligos: 0
-      fructose: 1.28
+      fructose: 0.284
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.512
+      excessFructose_g: 0.114
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.512
+      total_g: 0.114
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

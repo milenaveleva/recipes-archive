@@ -48,7 +48,7 @@ ingredients:
     milliliters: 81.3274
     fdcId: 92008112
     matchConfidence: high
-    eatenFraction: 0.3
+    eatenFraction: 0.087
     cooking: fried
   - raw: 30 g fresh yeast
     quantity: 30
@@ -90,11 +90,11 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 694
+    energyKcal: 154
+    energyKj: 644
     protein_g: 5.7
-    fat_g: 2
-    satFat_g: 0.3
+    fat_g: 1.3
+    satFat_g: 0.2
     carbs_g: 32.7
     fiber_g: 5.9
     sugar_g: 1.6
@@ -120,19 +120,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.4
-    nr: 39.3
-    lim: 0.9
+    nrf: 41
+    nr: 41.7
+    lim: 0.7
     penalties:
-      satFat: 0.9
+      satFat: 0.6
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 56
+        pct: 57
       - name: "whole-grain rye flour"
-        pct: 31
+        pct: 34
       - name: "onions"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,7 +159,7 @@ nutrition:
     ratios:
       oligos: 8.181
       fructose: 0.014
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.803

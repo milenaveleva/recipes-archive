@@ -70,16 +70,16 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1900
+    energyKcal: 479
+    energyKj: 2006
     protein_g: 18.9
     fat_g: 31.3
     satFat_g: 2.8
-    carbs_g: 34.4
+    carbs_g: 34.3
     fiber_g: 7.7
     sugar_g: 20.4
     sodium_mg: 207
-    availableCarb_g: 26.8
+    availableCarb_g: 26.6
   glycemic:
     gi: 66
     gl: 17
@@ -94,25 +94,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
-    nrf: 76.2
-    nr: 83
-    lim: 6.9
+    score: 7
+    band: moderate
+    nrf: 72.2
+    nr: 78.7
+    lim: 6.5
     penalties:
-      satFat: 3
-      freeSugar: 1.9
-      sodium: 2
+      satFat: 2.9
+      freeSugar: 1.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
         pct: 49
       - name: "almond butter"
-        pct: 22
+        pct: 21
       - name: "frozen pineapple"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -136,7 +136,7 @@ nutrition:
     calcium: 13
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 91.2
+    minimallyProcessedPct: 91.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -166,9 +166,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

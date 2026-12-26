@@ -23,7 +23,7 @@ ingredients:
     unit: g
     item: brown button mushrooms
     grams: 250
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -162,16 +162,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2574
-    protein_g: 17.4
-    fat_g: 20.5
+    energyKcal: 612
+    energyKj: 2562
+    protein_g: 17.1
+    fat_g: 20.4
     satFat_g: 9.3
-    carbs_g: 94.8
-    fiber_g: 10.8
-    sugar_g: 8.9
+    carbs_g: 95.4
+    fiber_g: 10.1
+    sugar_g: 10
     sodium_mg: 118
-    availableCarb_g: 84
+    availableCarb_g: 84.4
   glycemic:
     gi: 59
     gl: 48
@@ -180,58 +180,58 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 5
     band: moderate
-    nrf: 24.7
-    nr: 33.1
-    lim: 8.4
+    nrf: 24.4
+    nr: 32.9
+    lim: 8.5
     penalties:
-      satFat: 7.5
+      satFat: 7.6
       freeSugar: 0.1
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 48
+        pct: 47
       - name: "chickpeas"
-        pct: 21
+        pct: 20
       - name: "reduced-fat coconut milk"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 194
-    copper: 94
+    copper: 92
     niacin: 73
-    selenium: 48
-    thiamin: 46
-    vitB6: 41
+    thiamin: 48
+    pantothenicAcid: 47
+    vitB6: 42
     magnesium: 38
-    pantothenicAcid: 37
-    phosphorus: 35
-    riboflavin: 33
-    folate: 31
+    selenium: 38
+    phosphorus: 36
+    folate: 34
+    riboflavin: 32
+    iron: 31
     zinc: 31
-    iron: 30
-    vitE: 23
-    potassium: 20
+    potassium: 21
+    vitE: 20
     vitK: 16
+    vitC: 14
     choline: 14
-    vitC: 13
   processing:
-    minimallyProcessedPct: 84.6
-    ultraProcessedPct: 12.8
+    minimallyProcessedPct: 83.4
+    ultraProcessedPct: 13.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -245,17 +245,17 @@ nutrition:
     estimatedShare: 0.035
     ratios:
       oligos: 8.986
-      fructose: 1.108
-      polyols: 4.063
+      fructose: 1.074
+      polyols: 4.122
       lactose: 0
     perServing:
       fructan_g: 1.641
       gos_g: 0.381
-      excessFructose_g: 0.166
+      excessFructose_g: 0.161
       lactose_g: 0
-      sorbitol_g: 0.045
-      mannitol_g: 0.813
-      total_g: 3.045
+      sorbitol_g: 0.053
+      mannitol_g: 0.824
+      total_g: 3.06
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

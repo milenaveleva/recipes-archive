@@ -85,7 +85,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -102,26 +102,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2185
-    protein_g: 19.3
-    fat_g: 21.8
-    satFat_g: 4.8
-    carbs_g: 68.1
+    energyKcal: 509
+    energyKj: 2131
+    protein_g: 19.1
+    fat_g: 21.3
+    satFat_g: 4.7
+    carbs_g: 65.5
     fiber_g: 10.2
-    sugar_g: 6.2
+    sugar_g: 6.1
     sodium_mg: 204
-    availableCarb_g: 57.7
+    availableCarb_g: 55.2
   glycemic:
     gi: 49
-    gl: 28
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -133,9 +133,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 47.1
-    lim: 6.3
+    nrf: 40.5
+    nr: 46.9
+    lim: 6.4
     penalties:
       satFat: 4.6
       freeSugar: 0.1
@@ -158,10 +158,10 @@ nutrition:
     niacin: 52
     phosphorus: 32
     magnesium: 28
-    vitE: 27
     zinc: 26
     vitB6: 24
     thiamin: 23
+    vitE: 20
     pantothenicAcid: 18
     calcium: 18
     riboflavin: 16
@@ -169,7 +169,7 @@ nutrition:
     folate: 14
     potassium: 12
   processing:
-    minimallyProcessedPct: 88.7
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

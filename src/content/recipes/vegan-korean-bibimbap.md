@@ -181,23 +181,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1884
-    protein_g: 11.6
-    fat_g: 11
+    energyKcal: 432
+    energyKj: 1808
+    protein_g: 11.2
+    fat_g: 10.7
     satFat_g: 1.7
-    carbs_g: 79.6
-    fiber_g: 7.7
+    carbs_g: 76.6
+    fiber_g: 7.6
     sugar_g: 10.5
     sodium_mg: 322
-    availableCarb_g: 71.6
+    availableCarb_g: 68.7
   glycemic:
     gi: 66
-    gl: 47
+    gl: 44
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -1
@@ -212,26 +212,26 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.7
-    nr: 59.5
-    lim: 6.8
+    nrf: 54.7
+    nr: 61.7
+    lim: 7
     penalties:
       satFat: 1.9
-      freeSugar: 1.7
-      sodium: 3.1
+      freeSugar: 1.8
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 65
+        pct: 62
       - name: "sesame oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 221
     manganese: 136
     vitC: 69
-    niacin: 59
+    niacin: 58
     copper: 54
     vitB6: 47
     vitA: 42
@@ -249,7 +249,7 @@ nutrition:
     vitB12: 12
   processing:
     minimallyProcessedPct: 97.3
-    ultraProcessedPct: 2.2
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -259,28 +259,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.803
+    load: 6.802
     estimatedShare: 0.046
     ratios:
-      oligos: 6.803
+      oligos: 6.802
       fructose: 3.891
-      polyols: 0.538
+      polyols: 0.948
       lactose: 0
     perServing:
       fructan_g: 1.299
       gos_g: 0.091
       excessFructose_g: 0.584
       lactose_g: 0
-      sorbitol_g: 0.017
-      mannitol_g: 0.108
-      total_g: 2.098
+      sorbitol_g: 0.033
+      mannitol_g: 0.19
+      total_g: 2.196
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

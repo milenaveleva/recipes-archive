@@ -128,39 +128,39 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 910
-    energyKj: 3808
-    protein_g: 19
+    energyKcal: 911
+    energyKj: 3814
+    protein_g: 18.8
     fat_g: 59.8
     satFat_g: 12
-    carbs_g: 76.9
-    fiber_g: 4.4
+    carbs_g: 76.7
+    fiber_g: 4.3
     sugar_g: 5.9
     sodium_mg: 2067
-    availableCarb_g: 72.6
+    availableCarb_g: 72.5
   glycemic:
     gi: 64
     gl: 44
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.024
   balance:
-    score: 5
-    band: moderate
-    nrf: 18.5
-    nr: 35.3
+    score: 4
+    band: low
+    nrf: 16.3
+    nr: 33.1
     lim: 16.8
     penalties:
       satFat: 6.6
@@ -178,7 +178,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 280
-    vitE: 87
+    vitE: 68
     vitA: 45
     magnesium: 44
     phosphorus: 39
@@ -198,8 +198,8 @@ nutrition:
     selenium: 13
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 85.7
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 85.6
+    ultraProcessedPct: 3.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,15 +215,15 @@ nutrition:
       oligos: 19.22
       fructose: 0.791
       polyols: 0
-      lactose: 0.038
+      lactose: 0.225
     perServing:
       fructan_g: 3.709
       gos_g: 0.152
       excessFructose_g: 0.119
-      lactose_g: 0.038
+      lactose_g: 0.225
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.017
+      total_g: 4.205
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -231,7 +231,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

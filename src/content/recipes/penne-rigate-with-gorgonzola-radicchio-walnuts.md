@@ -41,7 +41,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 455 g radicchio, cut into 2.5 cm ribbons
@@ -99,19 +99,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2604
+    energyKcal: 618
+    energyKj: 2587
     protein_g: 21.7
     fat_g: 33.5
-    satFat_g: 8.4
-    carbs_g: 65
+    satFat_g: 8.5
+    carbs_g: 62.4
     fiber_g: 9.4
-    sugar_g: 3.2
+    sugar_g: 3.1
     sodium_mg: 332
-    availableCarb_g: 55.5
+    availableCarb_g: 52.9
   glycemic:
     gi: 49
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -130,11 +130,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.1
+    nrf: 22.9
     nr: 32.1
-    lim: 9.1
+    lim: 9.2
     penalties:
-      satFat: 6.7
+      satFat: 6.9
       freeSugar: 0
       sodium: 2.3
     coverage: 1
@@ -144,7 +144,7 @@ nutrition:
       - name: "walnuts"
         pct: 21
       - name: "Gorgonzola"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -158,17 +158,17 @@ nutrition:
     phosphorus: 32
     folate: 26
     thiamin: 25
-    vitE: 24
+    vitE: 23
     pantothenicAcid: 23
     riboflavin: 21
     vitB6: 21
-    iron: 19
+    iron: 18
     calcium: 17
     vitA: 11
     vitC: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 82.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -181,7 +181,7 @@ nutrition:
     estimatedShare: 0.933
     ratios:
       oligos: 1.629
-      fructose: 1.012
+      fructose: 1.011
       polyols: 0
       lactose: 0
     perServing:

@@ -57,7 +57,7 @@ ingredients:
     quantity: 4.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 64
+    grams: 60.8
     milliliters: 66.5406
     fdcId: 92008112
     matchConfidence: high
@@ -87,26 +87,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 528
-    energyKj: 2209
+    energyKcal: 517
+    energyKj: 2162
     protein_g: 17.1
-    fat_g: 26.5
-    satFat_g: 4.8
-    carbs_g: 60.8
+    fat_g: 25.7
+    satFat_g: 4.7
+    carbs_g: 58.2
     fiber_g: 7.9
-    sugar_g: 2.5
+    sugar_g: 2.4
     sodium_mg: 150
-    availableCarb_g: 52.9
+    availableCarb_g: 50.3
   glycemic:
     gi: 49
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -118,19 +118,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.1
-    nr: 31.9
+    nrf: 26.6
+    nr: 32.4
     lim: 5.8
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 53
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 26
       - name: "pine nuts"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,7 +141,7 @@ nutrition:
     copper: 57
     vitK: 55
     niacin: 49
-    vitE: 32
+    vitE: 31
     phosphorus: 30
     zinc: 30
     magnesium: 28
@@ -153,7 +153,7 @@ nutrition:
     vitB6: 14
     folate: 13
   processing:
-    minimallyProcessedPct: 90.7
+    minimallyProcessedPct: 90.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -189,6 +189,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

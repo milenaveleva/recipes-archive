@@ -137,26 +137,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 497
-    energyKj: 2079
-    protein_g: 44.7
-    fat_g: 27.4
-    satFat_g: 4.6
-    carbs_g: 21.6
+    energyKcal: 467
+    energyKj: 1955
+    protein_g: 42.5
+    fat_g: 24.7
+    satFat_g: 4.1
+    carbs_g: 21.5
     fiber_g: 5.2
-    sugar_g: 11.2
+    sugar_g: 11.1
     sodium_mg: 406
-    availableCarb_g: 15.9
+    availableCarb_g: 15.8
   glycemic:
     gi: 33
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 41
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -166,33 +166,33 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 7
-    band: moderate
-    nrf: 73.2
-    nr: 81.5
+    score: 8
+    band: high
+    nrf: 76.4
+    nr: 84.6
     lim: 8.2
     penalties:
-      satFat: 4.6
+      satFat: 4.4
       freeSugar: 0.1
-      sodium: 3.6
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
-        pct: 57
+        pct: 54
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 26
       - name: "canned chopped tomatoes"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 224
-    niacin: 153
+    niacin: 151
     vitC: 148
     vitB6: 78
     vitK: 70
-    vitE: 48
     phosphorus: 47
+    vitE: 43
     potassium: 35
     copper: 33
     thiamin: 27
@@ -207,7 +207,7 @@ nutrition:
     folate: 15
     zinc: 14
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 92.2
     ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -237,13 +237,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

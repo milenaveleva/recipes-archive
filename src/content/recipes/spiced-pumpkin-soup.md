@@ -139,8 +139,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 670
+    energyKcal: 174
+    energyKj: 727
     protein_g: 5.1
     fat_g: 7.7
     satFat_g: 5.1
@@ -168,19 +168,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.031
   balance:
-    score: 9
+    score: 8
     band: high
-    nrf: 112.9
-    nr: 138.5
-    lim: 25.6
+    nrf: 109.5
+    nr: 133
+    lim: 23.5
     penalties:
-      satFat: 16
+      satFat: 14.7
       freeSugar: 0.3
-      sodium: 9.3
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "pumpkin"
-        pct: 37
+        pct: 39
       - name: "reduced-fat coconut milk"
         pct: 30
       - name: "pumpkin seeds"
@@ -188,24 +188,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 99
-    copper: 48
-    manganese: 34
-    vitC: 22
+    vitA: 105
+    copper: 50
+    manganese: 35
+    vitC: 23
     riboflavin: 22
-    iron: 20
+    iron: 21
+    potassium: 21
     vitE: 19
-    potassium: 19
     niacin: 17
     magnesium: 17
+    pantothenicAcid: 16
+    phosphorus: 16
     vitB6: 15
-    phosphorus: 15
     thiamin: 14
-    pantothenicAcid: 13
     zinc: 12
+    folate: 11
   processing:
-    minimallyProcessedPct: 66.5
-    ultraProcessedPct: 33.5
+    minimallyProcessedPct: 67
+    ultraProcessedPct: 33
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -220,22 +221,21 @@ nutrition:
     estimatedShare: 0.207
     ratios:
       oligos: 12.214
-      fructose: 0.228
+      fructose: 3.218
       polyols: 8.953
       lactose: 0
     perServing:
       fructan_g: 2.305
       gos_g: 0.174
-      excessFructose_g: 0.034
+      excessFructose_g: 0.483
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 1.791
-      total_g: 4.307
+      total_g: 4.756
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

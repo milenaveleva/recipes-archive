@@ -204,23 +204,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 562
-    energyKj: 2350
+    energyKcal: 585
+    energyKj: 2449
     protein_g: 12.5
     fat_g: 5.7
     satFat_g: 1.1
-    carbs_g: 128
+    carbs_g: 131.1
     fiber_g: 15.8
-    sugar_g: 32.6
+    sugar_g: 32.4
     sodium_mg: 150
-    availableCarb_g: 106.9
+    availableCarb_g: 110
   glycemic:
     gi: 58
-    gl: 62
+    gl: 65
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -1
@@ -228,28 +228,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 7
     band: moderate
-    nrf: 65.7
-    nr: 74.6
-    lim: 9
+    nrf: 63
+    nr: 71.6
+    lim: 8.6
     penalties:
       satFat: 1
-      freeSugar: 6.8
-      sodium: 1.2
+      freeSugar: 6.5
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 51
+        pct: 52
       - name: "head cauliflower"
         pct: 12
       - name: "raw honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -286,18 +286,18 @@ nutrition:
     load: 46.846
     estimatedShare: 0.001
     ratios:
-      oligos: 15.275
+      oligos: 15.293
       fructose: 11.422
       polyols: 46.846
       lactose: 0
     perServing:
-      fructan_g: 2.761
+      fructan_g: 2.764
       gos_g: 0.402
       excessFructose_g: 1.713
       lactose_g: 0
       sorbitol_g: 0.01
       mannitol_g: 9.369
-      total_g: 14.255
+      total_g: 14.259
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

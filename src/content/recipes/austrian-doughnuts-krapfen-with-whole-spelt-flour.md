@@ -78,7 +78,7 @@ ingredients:
     unit: g
     item: frozen strawberries
     grams: 350
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp honey
@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 545
-    energyKj: 2281
+    energyKcal: 544
+    energyKj: 2276
     protein_g: 14.1
-    fat_g: 15
+    fat_g: 14.9
     satFat_g: 2.1
-    carbs_g: 95.1
-    fiber_g: 11.7
-    sugar_g: 23.5
-    sodium_mg: 34
-    availableCarb_g: 83.4
+    carbs_g: 94.2
+    fiber_g: 11.5
+    sugar_g: 23.2
+    sodium_mg: 33
+    availableCarb_g: 82.7
   glycemic:
     gi: 60
     gl: 50
@@ -132,7 +132,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -143,12 +143,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.4
-    nr: 35.2
+    nrf: 27.8
+    nr: 36.7
     lim: 8.8
     penalties:
       satFat: 1.9
-      freeSugar: 6.6
+      freeSugar: 6.7
       sodium: 0.3
     coverage: 1
     energySources:
@@ -157,16 +157,16 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 14
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitC: 35
     magnesium: 31
-    vitC: 28
-    iron: 24
+    iron: 25
     manganese: 24
     niacin: 23
-    vitE: 21
+    vitE: 20
     copper: 17
     folate: 15
     thiamin: 13
@@ -184,21 +184,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.381
-    estimatedShare: 0.001
+    load: 8.014
+    estimatedShare: 0
     ratios:
       oligos: 4.465
-      fructose: 9.375
-      polyols: 0.005
+      fructose: 8.014
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.907
       gos_g: 0.432
-      excessFructose_g: 1.406
+      excessFructose_g: 1.202
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.747
+      total_g: 2.541
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -128,9 +128,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 409
-    energyKj: 1712
-    protein_g: 9.2
+    energyKcal: 395
+    energyKj: 1653
+    protein_g: 9.1
     fat_g: 2.9
     satFat_g: 0.6
     carbs_g: 86.7
@@ -147,7 +147,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -157,15 +157,15 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.6
-    nr: 37.4
-    lim: 7.8
+    nrf: 30.6
+    nr: 38.6
+    lim: 8
     penalties:
       satFat: 0.7
-      freeSugar: 1.6
-      sodium: 5.4
+      freeSugar: 1.7
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -178,7 +178,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 113
-    niacin: 48
+    niacin: 47
     thiamin: 38
     copper: 37
     vitB6: 32
@@ -187,16 +187,16 @@ nutrition:
     vitA: 26
     phosphorus: 24
     vitK: 23
+    pantothenicAcid: 20
     zinc: 20
     vitC: 18
-    pantothenicAcid: 16
     potassium: 14
     riboflavin: 11
     iron: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 86.9
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 87
+    ultraProcessedPct: 8.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,29 +206,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.568
+    load: 14.572
     estimatedShare: 0.012
     ratios:
-      oligos: 14.568
-      fructose: 0.54
-      polyols: 0.317
+      oligos: 14.572
+      fructose: 0.527
+      polyols: 1.642
       lactose: 0
     perServing:
-      fructan_g: 2.735
+      fructan_g: 2.736
       gos_g: 0.203
-      excessFructose_g: 0.081
+      excessFructose_g: 0.079
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.063
-      total_g: 3.082
+      sorbitol_g: 0.034
+      mannitol_g: 0.328
+      total_g: 3.38
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

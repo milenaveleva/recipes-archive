@@ -100,8 +100,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1446
+    energyKcal: 336
+    energyKj: 1406
     protein_g: 8.7
     fat_g: 11.5
     satFat_g: 1.6
@@ -131,9 +131,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68
-    nr: 72
-    lim: 4
+    nrf: 69.9
+    nr: 74
+    lim: 4.2
     penalties:
       satFat: 2.4
       freeSugar: 0
@@ -143,7 +143,7 @@ nutrition:
       - name: "potatoes"
         pct: 45
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "beetroot"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -167,8 +167,8 @@ nutrition:
     zinc: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 93.5
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 6.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -178,21 +178,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.201
+    load: 16.208
     estimatedShare: 0
     ratios:
-      oligos: 16.201
+      oligos: 16.208
       fructose: 1.05
-      polyols: 0.625
+      polyols: 3.241
       lactose: 0.09
     perServing:
-      fructan_g: 2.979
+      fructan_g: 2.981
       gos_g: 0.302
       excessFructose_g: 0.158
       lactose_g: 0.09
-      sorbitol_g: 0
-      mannitol_g: 0.125
-      total_g: 3.653
+      sorbitol_g: 0.067
+      mannitol_g: 0.648
+      total_g: 4.245
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

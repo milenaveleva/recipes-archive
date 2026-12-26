@@ -30,9 +30,9 @@ ingredients:
     unit: tsp
     item: olive oil
     note: for greasing
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 120 ml low-FODMAP marinara sauce
@@ -55,19 +55,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 850
-    protein_g: 8.5
+    energyKcal: 196
+    energyKj: 820
+    protein_g: 8.1
     fat_g: 8.2
     satFat_g: 4.2
-    carbs_g: 24.9
-    fiber_g: 3.3
+    carbs_g: 23.9
+    fiber_g: 3.2
     sugar_g: 3.5
     sodium_mg: 819
-    availableCarb_g: 21.6
+    availableCarb_g: 20.7
   glycemic:
     gi: 60
-    gl: 13
+    gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -85,21 +85,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 7.9
-    nr: 38
-    lim: 30.2
+    nrf: 7.6
+    nr: 39
+    lim: 31.3
     penalties:
-      satFat: 10.3
-      freeSugar: 2.4
-      sodium: 17.5
+      satFat: 10.7
+      freeSugar: 2.5
+      sodium: 18.2
     coverage: 1
     energySources:
       - name: "prepared polenta log"
-        pct: 44
+        pct: 43
       - name: "mozzarella"
-        pct: 35
+        pct: 36
       - name: "low-FODMAP marinara sauce"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -111,7 +111,7 @@ nutrition:
     calcium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 4.8
+    minimallyProcessedPct: 5.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -140,7 +140,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

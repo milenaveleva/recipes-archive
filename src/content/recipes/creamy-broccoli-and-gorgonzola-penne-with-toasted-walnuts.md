@@ -70,7 +70,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: medium
@@ -115,26 +115,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 930
-    energyKj: 3893
-    protein_g: 38.1
-    fat_g: 56.9
-    satFat_g: 16.5
-    carbs_g: 75
-    fiber_g: 13
-    sugar_g: 6.6
+    energyKcal: 927
+    energyKj: 3880
+    protein_g: 37.6
+    fat_g: 57.5
+    satFat_g: 16.6
+    carbs_g: 71.5
+    fiber_g: 12.7
+    sugar_g: 6.2
     sodium_mg: 671
-    availableCarb_g: 61.4
+    availableCarb_g: 58.3
   glycemic:
     gi: 47
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 86
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -146,9 +146,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.8
-    nr: 48.8
-    lim: 12
+    nrf: 36.4
+    nr: 48.5
+    lim: 12.1
     penalties:
       satFat: 8.9
       freeSugar: 0
@@ -171,8 +171,8 @@ nutrition:
     copper: 97
     niacin: 86
     phosphorus: 58
-    vitE: 53
     zinc: 51
+    vitE: 50
     riboflavin: 44
     magnesium: 43
     calcium: 41
@@ -185,8 +185,8 @@ nutrition:
     vitB12: 18
     potassium: 17
   processing:
-    minimallyProcessedPct: 60.9
-    ultraProcessedPct: 12.3
+    minimallyProcessedPct: 60.7
+    ultraProcessedPct: 12.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,16 +201,16 @@ nutrition:
     ratios:
       oligos: 7.071
       fructose: 2.274
-      polyols: 3
+      polyols: 2.768
       lactose: 0.332
     perServing:
       fructan_g: 0.952
       gos_g: 0.693
       excessFructose_g: 0.341
       lactose_g: 0.332
-      sorbitol_g: 0.6
+      sorbitol_g: 0.554
       mannitol_g: 0
-      total_g: 2.917
+      total_g: 2.871
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

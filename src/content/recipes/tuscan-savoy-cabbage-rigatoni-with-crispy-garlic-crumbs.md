@@ -113,26 +113,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2363
+    energyKcal: 556
+    energyKj: 2326
     protein_g: 21.4
     fat_g: 22.8
     satFat_g: 5.3
-    carbs_g: 74.8
+    carbs_g: 72.3
     fiber_g: 11.8
-    sugar_g: 5.7
+    sugar_g: 5.5
     sodium_mg: 372
-    availableCarb_g: 62.9
+    availableCarb_g: 60.3
   glycemic:
     gi: 52
-    gl: 32
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -144,11 +144,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.3
-    nr: 42.2
-    lim: 7.9
+    nrf: 33.8
+    nr: 41.8
+    lim: 8
     penalties:
-      satFat: 4.7
+      satFat: 4.8
       freeSugar: 0.3
       sodium: 2.9
     coverage: 1
@@ -171,17 +171,17 @@ nutrition:
     vitC: 33
     magnesium: 33
     zinc: 32
-    vitE: 31
     thiamin: 30
     folate: 29
     vitB6: 27
+    vitE: 25
     calcium: 21
     pantothenicAcid: 20
     riboflavin: 19
     iron: 18
   processing:
-    minimallyProcessedPct: 80.4
-    ultraProcessedPct: 8.5
+    minimallyProcessedPct: 80.6
+    ultraProcessedPct: 8.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,16 +196,16 @@ nutrition:
     ratios:
       oligos: 3.543
       fructose: 0.419
-      polyols: 0.651
-      lactose: 0.023
+      polyols: 0.446
+      lactose: 0.135
     perServing:
       fructan_g: 0.719
       gos_g: 0.074
       excessFructose_g: 0.063
-      lactose_g: 0.023
-      sorbitol_g: 0.13
+      lactose_g: 0.135
+      sorbitol_g: 0.089
       mannitol_g: 0
-      total_g: 1.008
+      total_g: 1.08
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -217,6 +217,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

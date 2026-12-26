@@ -104,8 +104,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1467
+    energyKcal: 369
+    energyKj: 1543
     protein_g: 30.3
     fat_g: 20.5
     satFat_g: 2.7
@@ -128,24 +128,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 7
     band: moderate
-    nrf: 69.3
-    nr: 91
-    lim: 21.7
+    nrf: 64.6
+    nr: 85.2
+    lim: 20.7
     penalties:
-      satFat: 3.9
-      freeSugar: 0.4
-      sodium: 17.5
+      satFat: 3.7
+      freeSugar: 0.3
+      sodium: 16.6
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 62
+        pct: 63
       - name: "sunflower oil"
         pct: 17
       - name: "tomatoes"
@@ -153,10 +153,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 98
+    manganese: 99
     copper: 84
     calcium: 83
-    vitK: 56
+    vitK: 57
     selenium: 49
     niacin: 45
     thiamin: 33
@@ -165,15 +165,15 @@ nutrition:
     magnesium: 30
     phosphorus: 30
     zinc: 27
-    vitE: 26
     vitB6: 25
     riboflavin: 23
+    vitE: 22
     folate: 21
     potassium: 21
     vitA: 14
-    pantothenicAcid: 13
+    pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 31.9
+    minimallyProcessedPct: 30.8
     ultraProcessedPct: 4.3
     band: moderately-processed
     containsUltraProcessed: true

@@ -103,8 +103,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1457
+    energyKcal: 355
+    energyKj: 1487
     protein_g: 10.3
     fat_g: 16.3
     satFat_g: 1.9
@@ -127,17 +127,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 39.3
-    nr: 46.7
-    lim: 7.4
+    nrf: 38.5
+    nr: 45.8
+    lim: 7.3
     penalties:
-      satFat: 2.8
+      satFat: 2.7
       freeSugar: 4.1
       sodium: 0.5
     coverage: 1
@@ -145,7 +145,7 @@ nutrition:
       - name: "chia seeds"
         pct: 28
       - name: "Medjool dates"
-        pct: 19
+        pct: 20
       - name: "granola"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,14 +159,14 @@ nutrition:
     iron: 17
     calcium: 16
     zinc: 16
-    vitE: 14
     riboflavin: 14
+    vitE: 13
     potassium: 13
     thiamin: 11
     vitB6: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 76.5
+    minimallyProcessedPct: 77.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -175,21 +175,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.843
-    estimatedShare: 0.033
+    load: 18.255
+    estimatedShare: 0.032
     ratios:
       oligos: 3.463
       fructose: 16.482
-      polyols: 1.361
+      polyols: 1.772
       lactose: 0
     perServing:
       fructan_g: 0.36
       gos_g: 0.658
       excessFructose_g: 2.472
       lactose_g: 0
-      sorbitol_g: 0.272
+      sorbitol_g: 0.354
       mannitol_g: 0
-      total_g: 3.762
+      total_g: 3.845
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

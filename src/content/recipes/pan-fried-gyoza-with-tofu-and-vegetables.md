@@ -145,18 +145,18 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1619
-    protein_g: 17.3
+    energyKcal: 389
+    energyKj: 1629
+    protein_g: 17.2
     fat_g: 16.1
     satFat_g: 1.8
     carbs_g: 48.2
     fiber_g: 8.4
     sugar_g: 2.5
     sodium_mg: 267
-    availableCarb_g: 38.6
+    availableCarb_g: 39.8
   glycemic:
-    gi: 61
+    gi: 62
     gl: 24
     giBand: medium
     glBand: high
@@ -176,8 +176,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 47.6
+    nrf: 41.3
+    nr: 46.7
     lim: 5.4
     penalties:
       satFat: 2.4
@@ -186,11 +186,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "plain firm tofu"
-        pct: 19
-      - name: "rapeseed oil"
-        pct: 16
+        pct: 20
+      - name: "dried shiitake mushrooms"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -211,10 +211,9 @@ nutrition:
     folate: 15
     potassium: 14
     vitA: 12
-    vitE: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 80.4
+    minimallyProcessedPct: 79.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -223,26 +222,25 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.324
+    load: 4.326
     estimatedShare: 0.079
     ratios:
-      oligos: 4.324
+      oligos: 4.326
       fructose: 0.05
-      polyols: 2.423
+      polyols: 2.552
       lactose: 0
     perServing:
       fructan_g: 0.853
       gos_g: 0.232
       excessFructose_g: 0.007
       lactose_g: 0
-      sorbitol_g: 0.076
-      mannitol_g: 0.485
-      total_g: 1.652
+      sorbitol_g: 0.092
+      mannitol_g: 0.51
+      total_g: 1.695
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

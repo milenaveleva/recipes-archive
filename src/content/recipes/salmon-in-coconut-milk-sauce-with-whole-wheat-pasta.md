@@ -87,7 +87,7 @@ ingredients:
     item: olive oil
     note: 1 tbsp
     grams: 13.7
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp ground black pepper
@@ -101,19 +101,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 917
-    energyKj: 3836
-    protein_g: 56
-    fat_g: 49.9
-    satFat_g: 22.1
-    carbs_g: 67
+    energyKcal: 856
+    energyKj: 3580
+    protein_g: 53.9
+    fat_g: 44.6
+    satFat_g: 20.9
+    carbs_g: 64.5
     fiber_g: 9.5
-    sugar_g: 5.7
-    sodium_mg: 174
-    availableCarb_g: 57.5
+    sugar_g: 5.5
+    sodium_mg: 173
+    availableCarb_g: 55
   glycemic:
     gi: 47
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -130,30 +130,30 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.8
-    nr: 42.7
-    lim: 12.9
+    nrf: 32.2
+    nr: 45.3
+    lim: 13.1
     penalties:
-      satFat: 12
+      satFat: 12.2
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 45
+        pct: 41
       - name: "whole wheat pasta"
-        pct: 31
+        pct: 32
       - name: "reduced-fat coconut milk"
-        pct: 17
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 229
     vitK: 205
     selenium: 203
-    niacin: 201
+    niacin: 199
     manganese: 161
     vitB6: 90
     vitD: 88
@@ -161,19 +161,19 @@ nutrition:
     pantothenicAcid: 67
     phosphorus: 67
     thiamin: 57
+    vitE: 53
     magnesium: 53
-    vitE: 52
     folate: 44
     riboflavin: 43
-    iron: 41
+    iron: 40
     vitA: 37
     zinc: 36
     choline: 32
     potassium: 30
     vitC: 23
   processing:
-    minimallyProcessedPct: 82.8
-    ultraProcessedPct: 17.2
+    minimallyProcessedPct: 80.3
+    ultraProcessedPct: 19.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

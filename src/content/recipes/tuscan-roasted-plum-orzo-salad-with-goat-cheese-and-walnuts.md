@@ -104,26 +104,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 608
-    energyKj: 2543
+    energyKcal: 603
+    energyKj: 2523
     protein_g: 19.2
     fat_g: 28.2
     satFat_g: 7.2
-    carbs_g: 75.9
+    carbs_g: 73.3
     fiber_g: 9.7
-    sugar_g: 16.3
+    sugar_g: 16.2
     sodium_mg: 138
-    availableCarb_g: 65.2
+    availableCarb_g: 62.6
   glycemic:
     gi: 49
-    gl: 31
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -135,8 +135,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.9
-    nr: 29.3
+    nrf: 21.1
+    nr: 29.5
     lim: 8.4
     penalties:
       satFat: 6
@@ -146,10 +146,10 @@ nutrition:
     energySources:
       - name: "whole-wheat orzo"
         pct: 46
+      - name: "walnuts"
+        pct: 15
       - name: "extra virgin olive oil"
         pct: 15
-      - name: "soft goat cheese"
-        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -170,7 +170,7 @@ nutrition:
     iron: 17
     vitA: 13
   processing:
-    minimallyProcessedPct: 85.8
+    minimallyProcessedPct: 85.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -208,7 +208,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

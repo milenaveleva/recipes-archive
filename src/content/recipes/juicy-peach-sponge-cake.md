@@ -87,7 +87,7 @@ ingredients:
     item: organic lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 30 g flaked almonds
@@ -112,12 +112,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 390
-    energyKj: 1632
+    energyKcal: 393
+    energyKj: 1645
     protein_g: 11.1
     fat_g: 14.5
     satFat_g: 2.2
-    carbs_g: 57
+    carbs_g: 57.1
     fiber_g: 5.5
     sugar_g: 31
     sodium_mg: 181
@@ -143,20 +143,20 @@ nutrition:
     score: 5
     band: moderate
     nrf: 20.1
-    nr: 37
-    lim: 16.8
+    nr: 36.8
+    lim: 16.7
     penalties:
       satFat: 2.8
-      freeSugar: 12
+      freeSugar: 11.9
       sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 30
       - name: "honey"
-        pct: 22
+        pct: 24
       - name: "sunflower oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -186,11 +186,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.123
+    load: 11.125
     estimatedShare: 0
     ratios:
-      oligos: 3.232
-      fructose: 9.873
+      oligos: 3.233
+      fructose: 9.875
       polyols: 1.25
       lactose: 0
     perServing:
@@ -200,16 +200,13 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.25
       mannitol_g: 0.103
-      total_g: 2.65
+      total_g: 2.651
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

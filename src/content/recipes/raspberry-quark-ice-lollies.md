@@ -65,8 +65,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 107
-    energyKj: 448
+    energyKcal: 105
+    energyKj: 439
     protein_g: 2.9
     fat_g: 6.7
     satFat_g: 3.9
@@ -95,29 +95,29 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.8
-    nr: 43.9
-    lim: 21.1
+    nrf: 23.2
+    nr: 44.7
+    lim: 21.5
     penalties:
-      satFat: 18.1
-      freeSugar: 2.5
+      satFat: 18.5
+      freeSugar: 2.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "full-fat quark"
-        pct: 53
+        pct: 54
       - name: "dark chocolate"
         pct: 21
       - name: "banana"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 79
-    ultraProcessedPct: 21
+    minimallyProcessedPct: 79.4
+    ultraProcessedPct: 20.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -131,7 +131,7 @@ nutrition:
     estimatedShare: 1
     ratios:
       oligos: 0.254
-      fructose: 0.823
+      fructose: 0.819
       polyols: 0.113
       lactose: 1
     perServing:
@@ -139,9 +139,9 @@ nutrition:
       gos_g: 0
       excessFructose_g: 0.123
       lactose_g: 1
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0.023
-      total_g: 1.197
+      total_g: 1.198
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -149,6 +149,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -103,19 +103,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1027
+    energyKcal: 224
+    energyKj: 939
     protein_g: 11.6
     fat_g: 1.9
     satFat_g: 0.3
-    carbs_g: 45.6
+    carbs_g: 43.7
     fiber_g: 7
     sugar_g: 0.7
     sodium_mg: 43
-    availableCarb_g: 38.6
+    availableCarb_g: 36.7
   glycemic:
     gi: 74
-    gl: 28
+    gl: 26
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -127,15 +127,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 39.2
-    nr: 40.7
-    lim: 1.4
+    nrf: 43
+    nr: 44.5
+    lim: 1.6
     penalties:
       satFat: 0.7
       freeSugar: 0
@@ -160,7 +160,7 @@ nutrition:
     pantothenicAcid: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 99.8
+    minimallyProcessedPct: 99.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -174,16 +174,16 @@ nutrition:
     ratios:
       oligos: 2.979
       fructose: 0.075
-      polyols: 0.011
-      lactose: 0.049
+      polyols: 0.008
+      lactose: 0.075
     perServing:
       fructan_g: 0.671
       gos_g: 0.222
       excessFructose_g: 0.011
-      lactose_g: 0.049
+      lactose_g: 0.075
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.955
+      total_g: 0.981
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

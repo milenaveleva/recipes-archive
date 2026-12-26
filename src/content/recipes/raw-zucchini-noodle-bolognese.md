@@ -137,18 +137,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1562
-    protein_g: 20.5
+    energyKcal: 393
+    energyKj: 1646
+    protein_g: 20.4
     fat_g: 7
     satFat_g: 1.2
-    carbs_g: 72
-    fiber_g: 17.9
-    sugar_g: 49
+    carbs_g: 71.8
+    fiber_g: 18
+    sugar_g: 50.6
     sodium_mg: 161
-    availableCarb_g: 54
+    availableCarb_g: 52.3
   glycemic:
-    gi: 25
+    gi: 26
     gl: 13
     giBand: low
     glBand: medium
@@ -168,20 +168,20 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 147.6
-    nr: 151.1
-    lim: 3.5
+    nrf: 140.1
+    nr: 143.4
+    lim: 3.4
     penalties:
-      satFat: 1.7
+      satFat: 1.6
       freeSugar: 0
-      sodium: 1.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "dry-packed sun-dried tomatoes"
-        pct: 38
+        pct: 39
       - name: "zucchini"
-        pct: 27
-      - name: "tomatoes"
+        pct: 28
+      - name: "medjool date"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -198,7 +198,7 @@ nutrition:
     thiamin: 65
     magnesium: 63
     folate: 60
-    iron: 55
+    iron: 56
     phosphorus: 47
     zinc: 38
     choline: 27
@@ -216,21 +216,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 42.435
-    estimatedShare: 0.022
+    load: 42.427
+    estimatedShare: 0.008
     ratios:
-      oligos: 7.285
+      oligos: 7.261
       fructose: 41.723
-      polyols: 8.196
+      polyols: 6.925
       lactose: 0
     perServing:
-      fructan_g: 1.435
+      fructan_g: 1.43
       gos_g: 0.022
       excessFructose_g: 6.258
       lactose_g: 0
-      sorbitol_g: 0.142
-      mannitol_g: 1.639
-      total_g: 9.497
+      sorbitol_g: 0.141
+      mannitol_g: 1.385
+      total_g: 9.236
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

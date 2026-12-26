@@ -149,9 +149,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1568
-    protein_g: 8.2
+    energyKcal: 379
+    energyKj: 1585
+    protein_g: 8
     fat_g: 26.9
     satFat_g: 5.3
     carbs_g: 27.5
@@ -180,17 +180,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.9
-    nr: 26.1
-    lim: 14.2
+    nrf: 11
+    nr: 25
+    lim: 14
     penalties:
-      satFat: 7
+      satFat: 6.9
       freeSugar: 0.2
-      sodium: 6.9
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "sheet whole-wheat puff pastry"
-        pct: 51
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 18
       - name: "plant-based cooking cream"
@@ -201,11 +201,11 @@ nutrition:
     vitD: 71
     copper: 69
     selenium: 57
-    niacin: 54
+    niacin: 53
     riboflavin: 48
     pantothenicAcid: 28
     thiamin: 27
-    vitE: 26
+    vitE: 24
     manganese: 21
     folate: 19
     phosphorus: 16
@@ -216,8 +216,8 @@ nutrition:
     iron: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 32.1
-    ultraProcessedPct: 67.9
+    minimallyProcessedPct: 32.6
+    ultraProcessedPct: 67.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -235,7 +235,7 @@ nutrition:
     ratios:
       oligos: 10.047
       fructose: 0.298
-      polyols: 6.902
+      polyols: 7.196
       lactose: 0.165
     perServing:
       fructan_g: 1.817
@@ -243,8 +243,8 @@ nutrition:
       excessFructose_g: 0.045
       lactose_g: 0.165
       sorbitol_g: 0.087
-      mannitol_g: 1.38
-      total_g: 3.835
+      mannitol_g: 1.439
+      total_g: 3.893
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

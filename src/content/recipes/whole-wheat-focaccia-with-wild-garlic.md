@@ -98,13 +98,13 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1324
+    energyKcal: 304
+    energyKj: 1271
     protein_g: 11.2
     fat_g: 7.2
     satFat_g: 1.1
     carbs_g: 52.7
-    fiber_g: 8.3
+    fiber_g: 8.2
     sugar_g: 3.6
     sodium_mg: 63
     availableCarb_g: 44.5
@@ -122,15 +122,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 36.1
-    nr: 39.2
-    lim: 3.1
+    nrf: 37.5
+    nr: 40.8
+    lim: 3.3
     penalties:
       satFat: 1.7
       freeSugar: 0.6
@@ -138,9 +138,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 78
+        pct: 77
       - name: "extra virgin olive oil"
         pct: 13
+      - name: "sun-dried tomatoes"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,7 +150,7 @@ nutrition:
     copper: 43
     niacin: 37
     selenium: 30
-    thiamin: 28
+    thiamin: 27
     magnesium: 25
     zinc: 22
     phosphorus: 21
@@ -156,12 +158,12 @@ nutrition:
     vitK: 15
     vitB6: 12
     vitE: 11
+    folate: 11
     riboflavin: 10
     pantothenicAcid: 10
-    folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -175,7 +177,7 @@ nutrition:
     ratios:
       oligos: 6.035
       fructose: 2.958
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.272
@@ -184,7 +186,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.967
+      total_g: 1.966
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

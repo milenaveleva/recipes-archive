@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice, plus the zest of 1 lemon
@@ -150,26 +150,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1205
+    energyKcal: 289
+    energyKj: 1209
     protein_g: 9.7
     fat_g: 16.8
     satFat_g: 1.9
-    carbs_g: 28.7
-    fiber_g: 5.5
-    sugar_g: 14.2
+    carbs_g: 28.4
+    fiber_g: 7.2
+    sugar_g: 11.9
     sodium_mg: 362
-    availableCarb_g: 23.2
+    availableCarb_g: 21.1
   glycemic:
-    gi: 56
-    gl: 12
+    gi: 58
+    gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 31
+    measuredGiPct: 34
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -181,21 +181,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.1
-    nr: 59.6
+    nrf: 48.1
+    nr: 61.6
     lim: 13.5
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 4.7
-      sodium: 5.5
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "sunflower seeds"
         pct: 23
       - name: "tahini"
-        pct: 22
+        pct: 23
       - name: "hemp seeds"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -229,17 +229,17 @@ nutrition:
     estimatedShare: 0.13
     ratios:
       oligos: 8.449
-      fructose: 3.174
+      fructose: 3.166
       polyols: 0.103
       lactose: 0.005
     perServing:
       fructan_g: 1.61
       gos_g: 0.225
-      excessFructose_g: 0.476
+      excessFructose_g: 0.475
       lactose_g: 0.005
       sorbitol_g: 0.021
       mannitol_g: 0
-      total_g: 2.337
+      total_g: 2.336
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -249,7 +249,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

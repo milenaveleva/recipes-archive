@@ -136,9 +136,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2244
-    protein_g: 14.4
+    energyKcal: 530
+    energyKj: 2216
+    protein_g: 14
     fat_g: 27.8
     satFat_g: 7.4
     carbs_g: 58.9
@@ -160,24 +160,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 4
     band: low
-    nrf: 13.1
-    nr: 29.4
-    lim: 16.3
+    nrf: 12.1
+    nr: 28.6
+    lim: 16.5
     penalties:
-      satFat: 6.9
+      satFat: 7
       freeSugar: 1.8
-      sodium: 7.6
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 24
       - name: "goat cheese"
@@ -187,8 +187,8 @@ nutrition:
   micronutrients:
     selenium: 44
     thiamin: 39
-    vitE: 37
     niacin: 33
+    vitE: 31
     vitB6: 31
     copper: 31
     folate: 30
@@ -202,8 +202,8 @@ nutrition:
     vitK: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 43.7
-    ultraProcessedPct: 12.4
+    minimallyProcessedPct: 43.9
+    ultraProcessedPct: 12.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

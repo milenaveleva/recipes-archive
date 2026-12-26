@@ -111,14 +111,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 285
-    energyKj: 1192
-    protein_g: 17
+    energyKcal: 279
+    energyKj: 1169
+    protein_g: 16.4
     fat_g: 19.1
     satFat_g: 9
     carbs_g: 11.3
     fiber_g: 1.7
-    sugar_g: 2.7
+    sugar_g: 2.5
     sodium_mg: 520
     availableCarb_g: 9.6
   glycemic:
@@ -129,8 +129,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: C
-    points: 6
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -142,17 +142,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.5
-    nr: 37.2
-    lim: 23.7
+    nrf: 12.6
+    nr: 36.8
+    lim: 24.2
     penalties:
-      satFat: 15.8
+      satFat: 16.1
       freeSugar: 0
-      sodium: 7.9
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 33
+        pct: 34
       - name: "sheep's curd cheese"
         pct: 24
       - name: "extra virgin olive oil"
@@ -170,10 +170,9 @@ nutrition:
     phosphorus: 14
     zinc: 13
     copper: 12
-    vitE: 11
   processing:
-    minimallyProcessedPct: 70.4
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 70.5
+    ultraProcessedPct: 5.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

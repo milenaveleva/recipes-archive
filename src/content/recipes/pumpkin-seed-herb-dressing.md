@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1157
+    energyKcal: 289
+    energyKj: 1210
     protein_g: 11.1
     fat_g: 22.6
     satFat_g: 3.5
     carbs_g: 12.5
-    fiber_g: 4.6
-    sugar_g: 1
+    fiber_g: 4.5
+    sugar_g: 0.9
     sodium_mg: 229
-    availableCarb_g: 7.9
+    availableCarb_g: 8
   glycemic:
     gi: 36
     gl: 2
@@ -145,17 +145,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.1
-    nr: 48.2
-    lim: 10
+    nrf: 35.6
+    nr: 45.2
+    lim: 9.6
     penalties:
-      satFat: 6.3
+      satFat: 6
       freeSugar: 0.1
-      sodium: 3.6
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 62
+        pct: 61
       - name: "pumpkin seeds"
         pct: 33
     version: NRF9.3 (vitamin E, free sugars)
@@ -169,9 +169,10 @@ nutrition:
     magnesium: 32
     niacin: 29
     zinc: 26
-    iron: 19
+    iron: 17
     vitC: 16
     riboflavin: 16
+    selenium: 15
     folate: 14
     calcium: 12
   processing:

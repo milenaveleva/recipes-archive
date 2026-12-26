@@ -101,12 +101,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 371
+    energyKcal: 91
+    energyKj: 380
     protein_g: 0.9
     fat_g: 6.9
     satFat_g: 0.8
-    carbs_g: 6.7
+    carbs_g: 6.8
     fiber_g: 1
     sugar_g: 5.7
     sodium_mg: 16
@@ -131,19 +131,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.4
-    nr: 47.6
-    lim: 12.2
+    nrf: 34.6
+    nr: 46.6
+    lim: 11.9
     penalties:
-      satFat: 4.4
-      freeSugar: 7
+      satFat: 4.3
+      freeSugar: 6.9
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "pecan halves"
-        pct: 37
+        pct: 38
       - name: "extra-virgin olive oil"
-        pct: 34
+        pct: 33
       - name: "grapefruit"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,10 +183,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

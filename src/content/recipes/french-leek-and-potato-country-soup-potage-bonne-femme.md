@@ -119,16 +119,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 270
-    energyKj: 1130
+    energyKcal: 269
+    energyKj: 1123
     protein_g: 5.5
     fat_g: 11.1
     satFat_g: 1.5
     carbs_g: 39.4
     fiber_g: 5.5
     sugar_g: 8.8
-    sodium_mg: 758
-    availableCarb_g: 33.9
+    sodium_mg: 761
+    availableCarb_g: 34
   glycemic:
     gi: 54
     gl: 15
@@ -149,17 +149,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.7
-    nr: 78.1
-    lim: 15.4
+    nrf: 64.1
+    nr: 79.6
+    lim: 15.5
     penalties:
       satFat: 2.8
       freeSugar: 0.4
-      sodium: 12.2
+      sodium: 12.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 29
+        pct: 28
       - name: "leeks"
         pct: 23
       - name: "extra virgin olive oil"
@@ -169,23 +169,23 @@ nutrition:
   micronutrients:
     vitK: 121
     vitA: 57
-    vitC: 36
+    vitC: 38
     vitB6: 36
-    copper: 33
-    manganese: 31
-    vitE: 28
+    copper: 35
+    manganese: 34
+    vitE: 25
+    folate: 21
+    iron: 20
     niacin: 19
-    folate: 19
-    iron: 19
+    potassium: 19
     thiamin: 17
-    potassium: 17
-    magnesium: 15
+    magnesium: 16
+    pantothenicAcid: 14
     riboflavin: 11
-    pantothenicAcid: 11
-    phosphorus: 10
+    phosphorus: 11
   processing:
-    minimallyProcessedPct: 81.6
-    ultraProcessedPct: 18.4
+    minimallyProcessedPct: 81.1
+    ultraProcessedPct: 18.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,21 +196,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.486
+    load: 31.492
     estimatedShare: 0.058
     ratios:
-      oligos: 31.486
+      oligos: 31.492
       fructose: 2.667
-      polyols: 0.5
+      polyols: 2.593
       lactose: 0
     perServing:
-      fructan_g: 6.019
+      fructan_g: 6.02
       gos_g: 0.325
       excessFructose_g: 0.4
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.1
-      total_g: 6.844
+      sorbitol_g: 0.054
+      mannitol_g: 0.519
+      total_g: 7.318
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -218,10 +218,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -30,7 +30,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -114,10 +114,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 778
-    protein_g: 4.9
-    fat_g: 14.6
+    energyKcal: 183
+    energyKj: 767
+    protein_g: 4.8
+    fat_g: 14.4
     satFat_g: 6
     carbs_g: 9.2
     fiber_g: 1.4
@@ -138,19 +138,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 4
-    nr: 25.6
-    lim: 21.7
+    nrf: 3.8
+    nr: 25.7
+    lim: 21.9
     penalties:
-      satFat: 16.1
+      satFat: 16.3
       freeSugar: 3.4
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "plain cream cheese"
@@ -158,12 +158,12 @@ nutrition:
       - name: "gluten-free oat and orange biscuits"
         pct: 27
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 27
-    ultraProcessedPct: 46.1
+    minimallyProcessedPct: 26.5
+    ultraProcessedPct: 46.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,21 +174,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.115
-    estimatedShare: 0
+    load: 1.282
+    estimatedShare: 0.374
     ratios:
       oligos: 0.19
       fructose: 0.937
       polyols: 0
-      lactose: 1.115
+      lactose: 1.282
     perServing:
       fructan_g: 0.017
       gos_g: 0.039
       excessFructose_g: 0.141
-      lactose_g: 1.115
+      lactose_g: 1.282
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.311
+      total_g: 1.478
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

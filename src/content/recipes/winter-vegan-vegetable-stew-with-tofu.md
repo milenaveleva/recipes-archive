@@ -55,8 +55,8 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: olive oil
-    grams: 45.6
-    fdcId: 171413
+    grams: 47.3
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: ¾ tsp black pepper
@@ -70,11 +70,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 789
+    energyKcal: 201
+    energyKj: 843
     protein_g: 10.2
-    fat_g: 16.7
-    satFat_g: 2.5
+    fat_g: 17.1
+    satFat_g: 2.8
     carbs_g: 2.2
     fiber_g: 1.2
     sugar_g: 1
@@ -101,19 +101,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.5
-    nr: 47.6
+    nrf: 35.3
+    nr: 45.5
     lim: 10.1
     penalties:
-      satFat: 6.7
+      satFat: 6.9
       freeSugar: 0.1
-      sodium: 3.3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 53
       - name: "tofu"
-        pct: 44
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -123,12 +123,12 @@ nutrition:
     copper: 24
     calcium: 22
     pantothenicAcid: 18
+    vitE: 13
     niacin: 13
     iron: 13
-    vitE: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 54.7
+    minimallyProcessedPct: 54.1
     ultraProcessedPct: 1.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -158,9 +158,10 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

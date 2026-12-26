@@ -73,8 +73,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 600
+    energyKcal: 151
+    energyKj: 632
     protein_g: 5
     fat_g: 10.4
     satFat_g: 1.8
@@ -104,13 +104,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.2
-    nr: 42.2
-    lim: 10.1
+    nrf: 30.5
+    nr: 40
+    lim: 9.5
     penalties:
-      satFat: 6.4
-      freeSugar: 0.4
-      sodium: 3.3
+      satFat: 6.1
+      freeSugar: 0.3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "cashews"
@@ -128,7 +128,7 @@ nutrition:
     phosphorus: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 93.8
+    minimallyProcessedPct: 94.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -158,6 +158,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

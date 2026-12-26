@@ -135,8 +135,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 285
+    energyKcal: 64
+    energyKj: 269
     protein_g: 3.7
     fat_g: 1.1
     satFat_g: 0.1
@@ -147,11 +147,11 @@ nutrition:
     availableCarb_g: 8.8
   glycemic:
     gi: 56
-    gl: 4
+    gl: 5
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -1
@@ -164,19 +164,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 7
-    band: moderate
-    nrf: 72.6
-    nr: 76.4
-    lim: 3.7
+    score: 8
+    band: high
+    nrf: 77
+    nr: 80.9
+    lim: 4
     penalties:
-      satFat: 0.9
-      freeSugar: 0
-      sodium: 2.8
+      satFat: 1
+      freeSugar: 0.1
+      sodium: 3
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 85
+        pct: 84
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -191,30 +191,29 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.974
+    load: 3.189
     estimatedShare: 0
     ratios:
-      oligos: 3.974
+      oligos: 3.189
       fructose: 0.288
-      polyols: 0.036
+      polyols: 0.186
       lactose: 0
     perServing:
-      fructan_g: 0.713
+      fructan_g: 0.478
       gos_g: 0.238
       excessFructose_g: 0.043
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.007
-      total_g: 1.005
+      sorbitol_g: 0.007
+      mannitol_g: 0.037
+      total_g: 0.804
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

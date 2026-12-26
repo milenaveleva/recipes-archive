@@ -91,11 +91,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1796
-    protein_g: 36.9
-    fat_g: 23.5
-    satFat_g: 5.3
+    energyKcal: 373
+    energyKj: 1563
+    protein_g: 35.2
+    fat_g: 18.9
+    satFat_g: 4.3
     carbs_g: 16.4
     fiber_g: 1.5
     sugar_g: 8.5
@@ -122,26 +122,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.7
-    nr: 39.7
-    lim: 16
+    nrf: 27.7
+    nr: 44.6
+    lim: 17
     penalties:
-      satFat: 6.2
-      freeSugar: 3.2
-      sodium: 6.6
+      satFat: 5.7
+      freeSugar: 3.7
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 82
+        pct: 79
       - name: "white miso"
-        pct: 10
+        pct: 12
       - name: "light brown sugar"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 172
-    niacin: 133
+    niacin: 131
     vitD: 75
     selenium: 75
     vitB6: 59
@@ -158,7 +158,7 @@ nutrition:
     vitA: 10
     vitC: 10
   processing:
-    minimallyProcessedPct: 89.6
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -173,26 +173,28 @@ nutrition:
     estimatedShare: 0.066
     ratios:
       oligos: 0.033
-      fructose: 0.014
+      fructose: 0.007
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.006
       gos_g: 0
-      excessFructose_g: 0.002
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.009
+      total_g: 0.008
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

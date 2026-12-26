@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 40
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 27 g sun-dried tomatoes, chopped
@@ -116,23 +116,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 202
-    energyKj: 847
-    protein_g: 10.5
-    fat_g: 2
+    energyKcal: 193
+    energyKj: 809
+    protein_g: 10.2
+    fat_g: 1.9
     satFat_g: 0.3
-    carbs_g: 39.3
+    carbs_g: 38.1
     fiber_g: 8.5
     sugar_g: 8.8
     sodium_mg: 94
-    availableCarb_g: 30.8
+    availableCarb_g: 29.7
   glycemic:
     gi: 36
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -9
@@ -140,48 +140,47 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
     score: 7
     band: moderate
-    nrf: 69.1
-    nr: 73.2
-    lim: 4.1
+    nrf: 71
+    nr: 75.3
+    lim: 4.2
     penalties:
       satFat: 0.8
-      freeSugar: 1.2
-      sodium: 2
+      freeSugar: 1.3
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 37
+        pct: 35
       - name: "rolled oats"
-        pct: 25
+        pct: 24
       - name: "sun-dried tomatoes"
-        pct: 11
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    thiamin: 42
-    copper: 42
-    manganese: 27
+    copper: 47
+    thiamin: 45
+    manganese: 43
     iron: 26
-    niacin: 24
-    magnesium: 21
+    niacin: 25
+    magnesium: 20
     potassium: 20
-    folate: 17
-    phosphorus: 15
+    folate: 18
+    phosphorus: 18
+    pantothenicAcid: 13
+    zinc: 13
     riboflavin: 11
-    vitC: 10
-    pantothenicAcid: 10
-    vitB6: 10
-    zinc: 10
+    vitB6: 11
   processing:
-    minimallyProcessedPct: 97
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 96.8
+    ultraProcessedPct: 3.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -191,21 +190,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.197
+    load: 12.217
     estimatedShare: 0.008
     ratios:
-      oligos: 12.197
+      oligos: 12.217
       fructose: 5.048
-      polyols: 0.037
+      polyols: 0.03
       lactose: 0
     perServing:
-      fructan_g: 2.272
-      gos_g: 0.311
+      fructan_g: 2.279
+      gos_g: 0.31
       excessFructose_g: 0.757
       lactose_g: 0
-      sorbitol_g: 0.007
+      sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 3.348
+      total_g: 3.352
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -221,7 +220,9 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

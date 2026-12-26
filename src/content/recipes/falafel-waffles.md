@@ -113,7 +113,7 @@ ingredients:
     item: cherry tomatoes
     note: roughly chopped, to serve
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp red pepper flakes, to serve (optional)
@@ -190,19 +190,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1645
-    protein_g: 16.4
-    fat_g: 3.3
+    energyKcal: 378
+    energyKj: 1581
+    protein_g: 16.1
+    fat_g: 3.4
     satFat_g: 0.4
-    carbs_g: 79.4
-    fiber_g: 13.9
-    sugar_g: 14
-    sodium_mg: 45
-    availableCarb_g: 64
+    carbs_g: 78
+    fiber_g: 13.3
+    sugar_g: 14.5
+    sodium_mg: 43
+    availableCarb_g: 63.3
   glycemic:
     gi: 61
-    gl: 38
+    gl: 37
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -214,47 +214,48 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 8
     band: high
-    nrf: 78.4
-    nr: 81
-    lim: 2.6
+    nrf: 84.2
+    nr: 86.9
+    lim: 2.7
     penalties:
       satFat: 0.5
-      freeSugar: 1.6
+      freeSugar: 1.7
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 44
+        pct: 42
       - name: "chickpeas"
-        pct: 24
+        pct: 23
       - name: "chickpea flour"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 120
+    vitC: 125
     manganese: 83
     vitK: 74
     vitB6: 65
     copper: 65
     folate: 56
-    niacin: 41
+    niacin: 40
     potassium: 37
     pantothenicAcid: 34
     thiamin: 33
-    iron: 30
+    iron: 29
     magnesium: 29
     phosphorus: 25
     zinc: 21
     choline: 19
     riboflavin: 17
+    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -268,18 +269,18 @@ nutrition:
     load: 15.141
     estimatedShare: 0.001
     ratios:
-      oligos: 13.056
+      oligos: 12.466
       fructose: 3.704
       polyols: 15.141
       lactose: 0
     perServing:
-      fructan_g: 2.415
+      fructan_g: 2.237
       gos_g: 0.516
       excessFructose_g: 0.556
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 3.028
-      total_g: 6.517
+      total_g: 6.339
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

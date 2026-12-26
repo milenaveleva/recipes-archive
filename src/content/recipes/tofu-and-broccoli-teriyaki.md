@@ -125,23 +125,23 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1621
+    energyKcal: 410
+    energyKj: 1717
     protein_g: 33.9
     fat_g: 15.6
     satFat_g: 2.2
-    carbs_g: 38.5
+    carbs_g: 38.1
     fiber_g: 10.4
     sugar_g: 21
     sodium_mg: 1347
-    availableCarb_g: 28.1
+    availableCarb_g: 27.8
   glycemic:
     gi: 66
     gl: 18
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 58
   nutriScore:
     grade: C
     points: 3
@@ -156,13 +156,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 99.3
-    nr: 125.8
-    lim: 26.5
+    nrf: 93.7
+    nr: 118.7
+    lim: 25
     penalties:
-      satFat: 2.9
-      freeSugar: 8.5
-      sodium: 15.1
+      satFat: 2.7
+      freeSugar: 8.1
+      sodium: 14.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -170,7 +170,7 @@ nutrition:
       - name: "honey"
         pct: 15
       - name: "broccoli florets"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -192,7 +192,7 @@ nutrition:
     folate: 14
     vitA: 11
   processing:
-    minimallyProcessedPct: 42.6
+    minimallyProcessedPct: 42.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -201,21 +201,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.194
+    load: 14.187
     estimatedShare: 0.277
     ratios:
       oligos: 6.26
-      fructose: 11.021
+      fructose: 11.014
       polyols: 3.173
       lactose: 0
     perServing:
       fructan_g: 0.882
       gos_g: 0.502
-      excessFructose_g: 1.653
+      excessFructose_g: 1.652
       lactose_g: 0
       sorbitol_g: 0.635
       mannitol_g: 0
-      total_g: 3.672
+      total_g: 3.671
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

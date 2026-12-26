@@ -59,7 +59,7 @@ ingredients:
     item: lemon
     note: with peel
     grams: 54
-    fdcId: 167746
+    fdcId: 81007155
     matchConfidence: high
     cooking: raw
     prep: blended
@@ -75,18 +75,18 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 37
-    energyKj: 155
-    protein_g: 1.8
-    fat_g: 0.4
+    energyKcal: 42
+    energyKj: 175
+    protein_g: 1.7
+    fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 9.3
-    fiber_g: 3.9
-    sugar_g: 2.7
+    carbs_g: 10.2
+    fiber_g: 4.5
+    sugar_g: 2.8
     sodium_mg: 73
-    availableCarb_g: 4.8
+    availableCarb_g: 5.1
   glycemic:
-    gi: 37
+    gi: 38
     gl: 2
     giBand: low
     glBand: low
@@ -99,41 +99,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 10
     band: excellent
-    nrf: 315.5
-    nr: 328.7
-    lim: 13.2
+    nrf: 301.5
+    nr: 313.3
+    lim: 11.8
     penalties:
       satFat: 0.9
-      freeSugar: 3.7
-      sodium: 8.6
+      freeSugar: 3.3
+      sodium: 7.6
     coverage: 1
     energySources:
-      - name: "celery stalks"
-        pct: 24
+      - name: "lemon"
+        pct: 32
       - name: "cucumber"
         pct: 24
-      - name: "lemon"
-        pct: 21
+      - name: "celery stalks"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 52
+    vitC: 66
     manganese: 25
     vitK: 24
     iron: 18
     vitA: 15
-    copper: 15
+    copper: 14
     potassium: 12
     riboflavin: 11
-    pantothenicAcid: 10
-    calcium: 10
+    calcium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -141,33 +140,33 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.5
-    estimatedShare: 0
+    load: 3.221
+    estimatedShare: 0.007
     ratios:
-      oligos: 0.101
-      fructose: 0.473
-      polyols: 3.5
+      oligos: 0.124
+      fructose: 0.44
+      polyols: 3.221
       lactose: 0
     perServing:
-      fructan_g: 0.014
+      fructan_g: 0.018
       gos_g: 0.007
-      excessFructose_g: 0.071
+      excessFructose_g: 0.066
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.7
-      total_g: 0.791
+      mannitol_g: 0.644
+      total_g: 0.735
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

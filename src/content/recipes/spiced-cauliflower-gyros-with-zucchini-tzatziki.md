@@ -203,7 +203,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 50
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 35 g cucumber, thinly sliced
@@ -247,20 +247,20 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1675
-    protein_g: 13.1
-    fat_g: 6.6
-    satFat_g: 1.2
-    carbs_g: 80
-    fiber_g: 11.9
-    sugar_g: 29.2
+    energyKcal: 399
+    energyKj: 1669
+    protein_g: 12.9
+    fat_g: 6.4
+    satFat_g: 1.1
+    carbs_g: 79.1
+    fiber_g: 11.6
+    sugar_g: 29.5
     sodium_mg: 91
-    availableCarb_g: 65.9
+    availableCarb_g: 65.3
   glycemic:
-    gi: 56
+    gi: 55
     gl: 35
-    giBand: medium
+    giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 71
@@ -278,32 +278,32 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.3
-    nr: 77.2
+    nrf: 65.3
+    nr: 78.2
     lim: 12.9
     penalties:
-      satFat: 1.5
-      freeSugar: 10.4
+      satFat: 1.4
+      freeSugar: 10.5
       sodium: 1
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 38
+        pct: 34
       - name: "raw honey"
-        pct: 19
+        pct: 21
       - name: "small cauliflower florets"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 117
+    vitC: 119
     manganese: 94
     vitK: 81
     copper: 58
     vitB6: 39
     pantothenicAcid: 37
     folate: 37
-    iron: 35
+    iron: 34
     magnesium: 32
     thiamin: 29
     phosphorus: 28
@@ -313,7 +313,7 @@ nutrition:
     zinc: 25
     riboflavin: 23
     choline: 16
-    vitA: 11
+    vitA: 13
     calcium: 11
   processing:
     minimallyProcessedPct: 97.9
@@ -325,21 +325,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.624
+    load: 22.542
     estimatedShare: 0.001
     ratios:
-      oligos: 15.986
+      oligos: 15.995
       fructose: 12.701
-      polyols: 22.624
+      polyols: 22.542
       lactose: 0
     perServing:
-      fructan_g: 2.965
+      fructan_g: 2.967
       gos_g: 0.363
       excessFructose_g: 1.905
       lactose_g: 0
       sorbitol_g: 0.005
-      mannitol_g: 4.525
-      total_g: 9.763
+      mannitol_g: 4.508
+      total_g: 9.748
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

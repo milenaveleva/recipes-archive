@@ -113,9 +113,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 704
-    energyKj: 2945
-    protein_g: 48.6
+    energyKcal: 741
+    energyKj: 3099
+    protein_g: 48.5
     fat_g: 51.2
     satFat_g: 7.4
     carbs_g: 27.3
@@ -137,24 +137,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 7
     band: moderate
-    nrf: 56.9
-    nr: 67
-    lim: 10.1
+    nrf: 52.7
+    nr: 62.4
+    lim: 9.6
     penalties:
-      satFat: 5.3
+      satFat: 5
       freeSugar: 0.1
-      sodium: 4.8
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 41
+        pct: 42
       - name: "smooth peanut butter"
         pct: 20
       - name: "sunflower oil"
@@ -168,7 +168,7 @@ nutrition:
     niacin: 93
     vitK: 84
     selenium: 70
-    vitE: 65
+    vitE: 56
     magnesium: 56
     phosphorus: 48
     thiamin: 47
@@ -181,7 +181,7 @@ nutrition:
     pantothenicAcid: 24
     potassium: 24
   processing:
-    minimallyProcessedPct: 57.4
+    minimallyProcessedPct: 56.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

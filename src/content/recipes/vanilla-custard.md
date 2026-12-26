@@ -72,7 +72,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 178
-    energyKj: 746
+    energyKj: 745
     protein_g: 4.6
     fat_g: 12.2
     satFat_g: 2.5
@@ -113,7 +113,7 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 43
       - name: "egg yolks"
-        pct: 31
+        pct: 30
       - name: "caster sugar"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -126,8 +126,8 @@ nutrition:
     vitA: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 48.9
-    ultraProcessedPct: 42.6
+    minimallyProcessedPct: 48.4
+    ultraProcessedPct: 43.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 large yellow onion, chopped
@@ -157,16 +157,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1147
-    protein_g: 13.4
+    energyKcal: 266
+    energyKj: 1112
+    protein_g: 13.1
     fat_g: 5.2
-    satFat_g: 0.7
-    carbs_g: 47.5
+    satFat_g: 0.8
+    carbs_g: 47.1
     fiber_g: 10.7
-    sugar_g: 11.7
+    sugar_g: 12.9
     sodium_mg: 25
-    availableCarb_g: 36.8
+    availableCarb_g: 36.3
   glycemic:
     gi: 39
     gl: 13
@@ -188,21 +188,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.7
-    nr: 66.4
-    lim: 4.6
+    nrf: 63.2
+    nr: 68.1
+    lim: 4.9
     penalties:
-      satFat: 1.3
-      freeSugar: 2.9
+      satFat: 1.5
+      freeSugar: 3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "kidney beans"
-        pct: 53
+        pct: 49
       - name: "olive oil"
         pct: 11
       - name: "plain soy yogurt"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -223,9 +223,9 @@ nutrition:
     riboflavin: 12
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 18.6
-    band: moderately-processed
+    minimallyProcessedPct: 79.4
+    ultraProcessedPct: 20.6
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plain soy yogurt"
@@ -239,17 +239,17 @@ nutrition:
     estimatedShare: 0.06
     ratios:
       oligos: 11.783
-      fructose: 1.562
+      fructose: 1.552
       polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 2.174
       gos_g: 0.406
-      excessFructose_g: 0.234
+      excessFructose_g: 0.233
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 2.815
+      total_g: 2.813
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

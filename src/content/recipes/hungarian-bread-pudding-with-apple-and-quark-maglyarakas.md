@@ -117,9 +117,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1134
-    energyKj: 4744
-    protein_g: 25.5
+    energyKcal: 1151
+    energyKj: 4817
+    protein_g: 25
     fat_g: 41.8
     satFat_g: 10.2
     carbs_g: 173.5
@@ -147,26 +147,26 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 3.6
-    nr: 23.6
-    lim: 20
+    nrf: 3.5
+    nr: 23.2
+    lim: 19.7
     penalties:
-      satFat: 4.5
-      freeSugar: 13.2
+      satFat: 4.4
+      freeSugar: 13
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat bread rolls"
         pct: 29
       - name: "honey"
-        pct: 22
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 77
-    niacin: 30
+    niacin: 29
     magnesium: 28
     selenium: 28
     calcium: 24
@@ -177,14 +177,14 @@ nutrition:
     copper: 20
     potassium: 16
     vitK: 14
-    pantothenicAcid: 14
+    pantothenicAcid: 13
     vitB12: 12
     phosphorus: 12
-    thiamin: 11
+    thiamin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 63.1
-    ultraProcessedPct: 29.4
+    minimallyProcessedPct: 64
+    ultraProcessedPct: 28.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -194,21 +194,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 62.807
+    load: 63.655
     estimatedShare: 0
     ratios:
       oligos: 2.338
       fructose: 60.931
-      polyols: 1.875
+      polyols: 2.723
       lactose: 1.904
     perServing:
       fructan_g: 0.396
       gos_g: 0.294
       excessFructose_g: 9.14
       lactose_g: 1.904
-      sorbitol_g: 0.375
+      sorbitol_g: 0.545
       mannitol_g: 0
-      total_g: 12.109
+      total_g: 12.278
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -216,7 +216,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

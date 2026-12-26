@@ -65,7 +65,7 @@ ingredients:
     item: grated lemon zest
     grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: ½ tsp black pepper
@@ -80,23 +80,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 870
-    protein_g: 13.1
+    energyKcal: 205
+    energyKj: 856
+    protein_g: 12.8
     fat_g: 11.5
     satFat_g: 3.5
-    carbs_g: 16.7
+    carbs_g: 16.6
     fiber_g: 8.1
     sugar_g: 5.7
     sodium_mg: 206
-    availableCarb_g: 8.4
+    availableCarb_g: 8.3
   glycemic:
     gi: 38
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 8
+    measuredGiPct: 7
   nutriScore:
     grade: A
     points: -6
@@ -111,19 +111,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 146.9
-    nr: 159.6
-    lim: 12.8
+    nrf: 148.8
+    nr: 161.8
+    lim: 13
     penalties:
-      satFat: 8.4
+      satFat: 8.6
       freeSugar: 0
-      sodium: 4.3
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "Brussels sprouts"
         pct: 38
       - name: "Parmesan"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 29
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,7 +148,7 @@ nutrition:
     magnesium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 68.6
+    minimallyProcessedPct: 69.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -157,11 +157,11 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.459
+    load: 3.458
     estimatedShare: 0.471
     ratios:
-      oligos: 3.459
-      fructose: 0.041
+      oligos: 3.458
+      fructose: 0.037
       polyols: 1.325
       lactose: 0.018
     perServing:
@@ -171,14 +171,13 @@ nutrition:
       lactose_g: 0.018
       sorbitol_g: 0.265
       mannitol_g: 0
-      total_g: 0.981
+      total_g: 0.98
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

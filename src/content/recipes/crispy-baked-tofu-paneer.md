@@ -77,8 +77,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 850
+    energyKcal: 210
+    energyKj: 879
     protein_g: 18.5
     fat_g: 8.3
     satFat_g: 1.2
@@ -108,21 +108,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.9
-    nr: 70.4
-    lim: 5.5
+    nrf: 62.7
+    nr: 68.1
+    lim: 5.4
     penalties:
-      satFat: 3
+      satFat: 2.9
       freeSugar: 0.5
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 60
+        pct: 62
       - name: "whole-wheat breadcrumbs"
-        pct: 17
+        pct: 16
       - name: "arrowroot flour"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -139,8 +139,8 @@ nutrition:
     magnesium: 16
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 21.4
-    ultraProcessedPct: 17.1
+    minimallyProcessedPct: 20.8
+    ultraProcessedPct: 15.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -155,16 +155,16 @@ nutrition:
     ratios:
       oligos: 0.94
       fructose: 0
-      polyols: 0.013
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.103
       gos_g: 0.179
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.003
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.285
+      total_g: 0.282
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

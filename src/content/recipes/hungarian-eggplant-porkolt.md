@@ -138,23 +138,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 916
-    protein_g: 5.8
+    energyKcal: 211
+    energyKj: 882
+    protein_g: 5.5
     fat_g: 12.1
     satFat_g: 1.3
-    carbs_g: 26
-    fiber_g: 10.4
-    sugar_g: 13
+    carbs_g: 25
+    fiber_g: 10
+    sugar_g: 12.3
     sodium_mg: 771
-    availableCarb_g: 15.4
+    availableCarb_g: 14.9
   glycemic:
     gi: 31
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 13
   nutriScore:
     grade: A
     points: 0
@@ -169,19 +169,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.4
-    nr: 100.9
-    lim: 18.5
+    nrf: 81.3
+    nr: 100.4
+    lim: 19.2
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 0.1
-      sodium: 15.3
+      sodium: 15.9
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 41
+        pct: 44
       - name: "eggplant"
-        pct: 23
+        pct: 20
       - name: "onions"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,8 +189,8 @@ nutrition:
   micronutrients:
     vitC: 66
     vitK: 49
-    vitE: 42
     manganese: 36
+    vitE: 35
     copper: 33
     vitB6: 21
     niacin: 19
@@ -203,8 +203,8 @@ nutrition:
     thiamin: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 91
-    ultraProcessedPct: 9
+    minimallyProcessedPct: 91.1
+    ultraProcessedPct: 8.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -220,27 +220,27 @@ nutrition:
     ratios:
       oligos: 12.131
       fructose: 1.435
-      polyols: 1.221
+      polyols: 0.121
       lactose: 0.068
     perServing:
       fructan_g: 2.249
       gos_g: 0.208
       excessFructose_g: 0.215
       lactose_g: 0.068
-      sorbitol_g: 0.244
+      sorbitol_g: 0.024
       mannitol_g: 0
-      total_g: 2.984
+      total_g: 2.764
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

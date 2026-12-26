@@ -151,8 +151,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 139
-    energyKj: 583
+    energyKcal: 136
+    energyKj: 567
     protein_g: 9.4
     fat_g: 3.8
     satFat_g: 0.9
@@ -181,17 +181,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.2
-    nr: 35.9
-    lim: 11.6
+    nrf: 24.9
+    nr: 36.9
+    lim: 12
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 0.1
-      sodium: 8.3
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 54
+        pct: 53
       - name: "tuna in oil"
         pct: 18
       - name: "cottage cheese"
@@ -208,8 +208,8 @@ nutrition:
     phosphorus: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 14.7
-    ultraProcessedPct: 8.8
+    minimallyProcessedPct: 15
+    ultraProcessedPct: 8.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -225,15 +225,15 @@ nutrition:
       oligos: 0.852
       fructose: 0.061
       polyols: 0
-      lactose: 0.497
+      lactose: 0.584
     perServing:
       fructan_g: 0.152
       gos_g: 0.064
       excessFructose_g: 0.009
-      lactose_g: 0.497
+      lactose_g: 0.584
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.722
+      total_g: 0.809
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -29,7 +29,7 @@ ingredients:
     quantity: 6
     item: whole-wheat crescent rolls
     grams: 270
-    fdcId: 89000125
+    fdcId: 172688
     matchConfidence: medium
     cooking: baked
   - raw: 500 ml oat milk, unsweetened
@@ -110,19 +110,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 484
-    energyKj: 2025
-    protein_g: 12
-    fat_g: 17.5
-    satFat_g: 2.8
-    carbs_g: 72.4
-    fiber_g: 4.7
-    sugar_g: 32.7
-    sodium_mg: 86
-    availableCarb_g: 66.4
+    energyKcal: 457
+    energyKj: 1910
+    protein_g: 12.5
+    fat_g: 18.3
+    satFat_g: 3
+    carbs_g: 62.4
+    fiber_g: 5
+    sugar_g: 34.5
+    sodium_mg: 291
+    availableCarb_g: 56.2
   glycemic:
-    gi: 57
-    gl: 38
+    gi: 63
+    gl: 35
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -134,70 +134,76 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 12.4
-    nr: 23.8
-    lim: 11.5
+    nrf: 13.6
+    nr: 28.7
+    lim: 15.1
     penalties:
-      satFat: 2.8
-      freeSugar: 7.8
-      sodium: 0.8
+      satFat: 3.3
+      freeSugar: 9
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat crescent rolls"
-        pct: 29
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 13
       - name: "walnuts"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 29
-    manganese: 24
-    selenium: 20
-    vitE: 19
-    riboflavin: 16
-    niacin: 16
-    choline: 15
-    pantothenicAcid: 13
+    manganese: 67
+    selenium: 41
+    copper: 41
+    niacin: 29
+    vitE: 25
+    thiamin: 22
+    riboflavin: 22
+    pantothenicAcid: 19
+    phosphorus: 18
+    choline: 17
+    zinc: 16
+    magnesium: 15
+    vitB6: 14
     iron: 13
-    magnesium: 12
+    vitK: 12
     vitC: 11
+    folate: 10
     vitB12: 10
-    phosphorus: 10
   processing:
-    minimallyProcessedPct: 82.2
-    ultraProcessedPct: 10
-    band: moderately-processed
+    minimallyProcessedPct: 56.6
+    ultraProcessedPct: 35.1
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
+      - "whole-wheat crescent rolls"
       - "apricot jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.827
+    load: 14.247
     estimatedShare: 0
     ratios:
-      oligos: 1.809
-      fructose: 4.327
+      oligos: 1.613
+      fructose: 7.747
       polyols: 6.5
-      lactose: 0
+      lactose: 0.005
     perServing:
-      fructan_g: 0.296
-      gos_g: 0.186
-      excessFructose_g: 0.649
-      lactose_g: 0
+      fructan_g: 0.262
+      gos_g: 0.161
+      excessFructose_g: 1.162
+      lactose_g: 0.005
       sorbitol_g: 1.3
       mannitol_g: 0
-      total_g: 2.431
+      total_g: 2.89
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

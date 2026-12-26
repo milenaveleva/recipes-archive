@@ -159,8 +159,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1408
+    energyKcal: 343
+    energyKj: 1433
     protein_g: 8.4
     fat_g: 8.1
     satFat_g: 1.4
@@ -190,18 +190,18 @@ nutrition:
     score: 3
     band: low
     nrf: 4.6
-    nr: 28.4
-    lim: 23.8
+    nr: 27.9
+    lim: 23.4
     penalties:
       satFat: 2
-      freeSugar: 20.2
+      freeSugar: 19.8
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 37
+        pct: 40
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 29
       - name: "plant-based cooking cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -221,8 +221,8 @@ nutrition:
     iron: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 84.9
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 85.1
+    ultraProcessedPct: 14.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

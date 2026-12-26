@@ -17,7 +17,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 4 slices whole-wheat bread
@@ -97,23 +97,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1827
-    protein_g: 10.8
-    fat_g: 25.7
-    satFat_g: 3.7
-    carbs_g: 42.5
-    fiber_g: 8.3
-    sugar_g: 14.2
-    sodium_mg: 427
-    availableCarb_g: 34.2
+    energyKcal: 444
+    energyKj: 1857
+    protein_g: 11.1
+    fat_g: 25.9
+    satFat_g: 3.8
+    carbs_g: 45.5
+    fiber_g: 7.9
+    sugar_g: 15.8
+    sodium_mg: 424
+    availableCarb_g: 37.7
   glycemic:
-    gi: 61
-    gl: 20
+    gi: 58
+    gl: 21
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: B
     points: 1
@@ -121,52 +121,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
     score: 7
     band: moderate
-    nrf: 49.7
-    nr: 59.3
-    lim: 9.6
+    nrf: 54.4
+    nr: 63.8
+    lim: 9.4
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 1
-      sodium: 4.3
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 41
       - name: "slices whole-wheat bread"
-        pct: 35
+        pct: 32
       - name: "sun-dried tomatoes in oil"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitC: 86
     manganese: 78
-    vitC: 76
+    vitE: 54
     vitK: 48
-    vitE: 47
     copper: 43
-    niacin: 38
+    niacin: 39
     thiamin: 31
     selenium: 30
     magnesium: 23
+    potassium: 23
     vitB6: 22
-    potassium: 22
     folate: 20
-    iron: 20
     riboflavin: 19
+    vitA: 18
+    iron: 18
     phosphorus: 18
     pantothenicAcid: 17
     zinc: 16
     calcium: 12
   processing:
-    minimallyProcessedPct: 53.2
-    ultraProcessedPct: 34.6
+    minimallyProcessedPct: 54.7
+    ultraProcessedPct: 32.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -179,26 +180,24 @@ nutrition:
     load: 10.337
     estimatedShare: 0
     ratios:
-      oligos: 7.015
+      oligos: 7.024
       fructose: 10.336
       polyols: 0.001
       lactose: 0.006
     perServing:
-      fructan_g: 1.321
+      fructan_g: 1.323
       gos_g: 0.172
       excessFructose_g: 1.55
       lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.049
+      total_g: 3.051
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

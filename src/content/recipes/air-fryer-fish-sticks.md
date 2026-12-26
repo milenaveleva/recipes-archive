@@ -71,23 +71,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 426
-    energyKj: 1784
-    protein_g: 26.7
+    energyKcal: 428
+    energyKj: 1793
+    protein_g: 25.7
     fat_g: 13.8
     satFat_g: 1.7
-    carbs_g: 51.7
+    carbs_g: 52
     fiber_g: 3
-    sugar_g: 9.4
-    sodium_mg: 347
-    availableCarb_g: 48.7
+    sugar_g: 9.6
+    sodium_mg: 372
+    availableCarb_g: 49
   glycemic:
     gi: 62
     gl: 30
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: 0
@@ -95,40 +95,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 23.4
-    nr: 32.8
-    lim: 9.4
+    nrf: 22.4
+    nr: 32.1
+    lim: 9.7
     penalties:
       satFat: 2
-      freeSugar: 3.9
-      sodium: 3.5
+      freeSugar: 4
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "salted potato chips"
-        pct: 48
+        pct: 49
       - name: "cod fillets"
-        pct: 20
+        pct: 19
       - name: "potato starch"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 29
+    niacin: 28
     vitE: 20
-    magnesium: 16
+    magnesium: 15
     selenium: 15
     potassium: 13
     choline: 12
     riboflavin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 41.7
+    minimallyProcessedPct: 39.9
     ultraProcessedPct: 10.7
     band: moderately-processed
     containsUltraProcessed: true
@@ -139,21 +139,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.08
+    load: 1.099
     estimatedShare: 0
     ratios:
-      oligos: 0.552
-      fructose: 1.08
+      oligos: 0.554
+      fructose: 1.099
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.102
+      fructan_g: 0.103
       gos_g: 0.008
-      excessFructose_g: 0.162
+      excessFructose_g: 0.165
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.273
+      total_g: 0.276
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

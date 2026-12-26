@@ -69,8 +69,8 @@ ingredients:
     quantity: 6.5
     unit: tbsp
     item: olive oil
-    grams: 91.3
-    fdcId: 171413
+    grams: 87.8
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 320 g dry whole-wheat pasta
@@ -140,19 +140,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1152
-    energyKj: 4822
-    protein_g: 47.8
-    fat_g: 77.3
-    satFat_g: 19.5
-    carbs_g: 75.6
-    fiber_g: 10.3
-    sugar_g: 6.4
-    sodium_mg: 1301
-    availableCarb_g: 65.3
+    energyKcal: 1146
+    energyKj: 4794
+    protein_g: 47.5
+    fat_g: 76.4
+    satFat_g: 19.7
+    carbs_g: 72.1
+    fiber_g: 10.2
+    sugar_g: 6.1
+    sodium_mg: 1300
+    availableCarb_g: 61.9
   glycemic:
     gi: 47
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -171,11 +171,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.8
-    nr: 36.2
-    lim: 13.4
+    nrf: 22.9
+    nr: 36.5
+    lim: 13.6
     penalties:
-      satFat: 8.5
+      satFat: 8.6
       freeSugar: 0
       sodium: 4.9
     coverage: 1
@@ -183,26 +183,26 @@ nutrition:
       - name: "whole-wheat pasta"
         pct: 24
       - name: "olive oil"
-        pct: 18
+        pct: 17
       - name: "pine nuts"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 226
     selenium: 152
-    vitK: 123
+    vitK: 122
     copper: 101
     niacin: 88
     phosphorus: 82
     calcium: 77
-    vitE: 73
+    vitE: 76
     zinc: 64
     magnesium: 51
     riboflavin: 37
     vitB6: 37
     thiamin: 32
-    iron: 31
+    iron: 30
     vitA: 27
     pantothenicAcid: 26
     vitB12: 24
@@ -211,8 +211,8 @@ nutrition:
     vitC: 12
   processing:
     minimallyProcessedPct: 63.1
-    ultraProcessedPct: 9.9
-    band: minimally-processed
+    ultraProcessedPct: 10
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
@@ -227,15 +227,15 @@ nutrition:
       oligos: 31.927
       fructose: 0.675
       polyols: 0
-      lactose: 0.112
+      lactose: 0.675
     perServing:
       fructan_g: 6.028
       gos_g: 0.616
       excessFructose_g: 0.101
-      lactose_g: 0.112
+      lactose_g: 0.675
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.858
+      total_g: 7.421
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -248,6 +248,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

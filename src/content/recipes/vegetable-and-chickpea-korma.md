@@ -157,15 +157,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 782
-    energyKj: 3274
+    energyKcal: 779
+    energyKj: 3260
     protein_g: 25.3
     fat_g: 29.2
     satFat_g: 9.8
     carbs_g: 111.7
     fiber_g: 15.6
     sugar_g: 12.9
-    sodium_mg: 44
+    sodium_mg: 46
     availableCarb_g: 96.1
   glycemic:
     gi: 59
@@ -175,8 +175,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -188,46 +188,46 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.9
+    nrf: 36
     nr: 42.5
-    lim: 6.5
+    lim: 6.6
     penalties:
       satFat: 6.3
       freeSugar: 0
-      sodium: 0.2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "brown basmati rice"
         pct: 36
       - name: "chickpeas"
-        pct: 26
+        pct: 25
       - name: "sliced almonds"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 209
-    copper: 102
-    niacin: 76
-    vitE: 53
-    magnesium: 51
-    thiamin: 47
-    folate: 47
-    iron: 45
-    phosphorus: 41
-    zinc: 38
-    pantothenicAcid: 29
+    manganese: 210
+    copper: 104
+    niacin: 77
+    folate: 52
+    magnesium: 52
+    vitE: 49
+    thiamin: 48
+    iron: 46
+    phosphorus: 42
+    zinc: 39
+    pantothenicAcid: 37
     vitB6: 29
     vitA: 28
     selenium: 28
     riboflavin: 25
-    vitK: 23
-    vitC: 20
-    potassium: 20
+    vitK: 24
+    vitC: 21
+    potassium: 21
     choline: 15
   processing:
-    minimallyProcessedPct: 89.8
-    ultraProcessedPct: 10.2
+    minimallyProcessedPct: 89
+    ultraProcessedPct: 11
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -237,21 +237,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.116
+    load: 12.119
     estimatedShare: 0.071
     ratios:
-      oligos: 12.116
-      fructose: 0.742
-      polyols: 0.3
+      oligos: 12.119
+      fructose: 0.709
+      polyols: 1.555
       lactose: 0
     perServing:
-      fructan_g: 2.222
+      fructan_g: 2.223
       gos_g: 0.567
-      excessFructose_g: 0.111
+      excessFructose_g: 0.106
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.06
-      total_g: 2.96
+      sorbitol_g: 0.032
+      mannitol_g: 0.311
+      total_g: 3.239
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -259,10 +259,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

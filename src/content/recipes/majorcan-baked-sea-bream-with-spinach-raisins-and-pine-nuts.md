@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 4 cloves garlic
@@ -148,26 +148,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 916
-    energyKj: 3831
-    protein_g: 52.8
-    fat_g: 51.3
-    satFat_g: 7.3
-    carbs_g: 67.5
-    fiber_g: 11.4
-    sugar_g: 19.3
-    sodium_mg: 368
-    availableCarb_g: 56.1
+    energyKcal: 899
+    energyKj: 3760
+    protein_g: 51
+    fat_g: 48.7
+    satFat_g: 6.8
+    carbs_g: 69.5
+    fiber_g: 11.1
+    sugar_g: 20.4
+    sodium_mg: 366
+    availableCarb_g: 58.4
   glycemic:
-    gi: 66
-    gl: 34
+    gi: 64
+    gl: 35
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -179,19 +179,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.2
-    nr: 63.9
-    lim: 5.8
+    nrf: 60.8
+    nr: 66.4
+    lim: 5.6
     penalties:
-      satFat: 4
+      satFat: 3.8
       freeSugar: 0.1
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
-        pct: 31
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "potatoes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -199,19 +199,19 @@ nutrition:
   micronutrients:
     vitK: 565
     vitB12: 224
-    niacin: 173
+    niacin: 172
     manganese: 132
-    vitC: 120
+    vitC: 126
     vitB6: 105
+    vitE: 82
     copper: 80
-    vitE: 77
+    potassium: 66
     phosphorus: 65
-    potassium: 65
-    magnesium: 63
     folate: 62
-    vitA: 55
+    magnesium: 62
+    vitA: 61
     thiamin: 44
-    iron: 44
+    iron: 42
     riboflavin: 38
     zinc: 32
     pantothenicAcid: 31
@@ -231,21 +231,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.082
+    load: 16.088
     estimatedShare: 0.079
     ratios:
-      oligos: 16.082
+      oligos: 16.088
       fructose: 6.563
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.094
+      fructan_g: 3.095
       gos_g: 0.159
       excessFructose_g: 0.984
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.238
+      total_g: 4.239
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

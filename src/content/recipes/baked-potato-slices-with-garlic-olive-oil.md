@@ -46,8 +46,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1880
+    energyKcal: 444
+    energyKj: 1857
     protein_g: 5.2
     fat_g: 28.6
     satFat_g: 4
@@ -77,11 +77,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.4
-    nr: 37
+    nrf: 32.8
+    nr: 37.5
     lim: 4.7
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0
       sodium: 0.1
     coverage: 1
@@ -89,7 +89,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 57
       - name: "all-purpose potatoes"
-        pct: 43
+        pct: 42
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

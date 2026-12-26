@@ -64,7 +64,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 285
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 66 g French lentils, dry
@@ -105,59 +105,59 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1434
-    protein_g: 8.2
-    fat_g: 23.9
-    satFat_g: 3.8
-    carbs_g: 27
-    fiber_g: 7.8
-    sugar_g: 5.8
-    sodium_mg: 10
-    availableCarb_g: 19.1
+    energyKcal: 349
+    energyKj: 1462
+    protein_g: 8.3
+    fat_g: 24
+    satFat_g: 3.9
+    carbs_g: 29.5
+    fiber_g: 8.7
+    sugar_g: 6.8
+    sodium_mg: 8
+    availableCarb_g: 20.8
   glycemic:
-    gi: 21
+    gi: 22
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 48.7
-    lim: 6
+    nrf: 47.5
+    nr: 53.3
+    lim: 5.9
     penalties:
-      satFat: 5.6
+      satFat: 5.5
       freeSugar: 0.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 35
+        pct: 34
       - name: "avocado"
         pct: 31
       - name: "French lentils"
-        pct: 23
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 44
+    vitC: 51
+    vitE: 35
     copper: 35
     folate: 33
-    vitE: 31
     pantothenicAcid: 29
     manganese: 27
     vitK: 26
@@ -165,11 +165,12 @@ nutrition:
     vitB6: 21
     thiamin: 19
     potassium: 17
-    iron: 13
+    iron: 12
     zinc: 12
     riboflavin: 11
     magnesium: 11
     phosphorus: 11
+    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -180,26 +181,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.641
+    load: 8.647
     estimatedShare: 0.164
     ratios:
-      oligos: 8.641
+      oligos: 8.647
       fructose: 2.428
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.556
+      fructan_g: 1.558
       gos_g: 0.272
       excessFructose_g: 0.364
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.193
+      total_g: 2.194
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

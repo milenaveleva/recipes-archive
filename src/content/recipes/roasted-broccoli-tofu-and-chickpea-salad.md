@@ -199,26 +199,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 424
-    energyKj: 1773
-    protein_g: 21
+    energyKcal: 427
+    energyKj: 1788
+    protein_g: 20.9
     fat_g: 26.7
     satFat_g: 3.4
-    carbs_g: 31.5
-    fiber_g: 8.3
-    sugar_g: 11.3
+    carbs_g: 30.9
+    fiber_g: 10
+    sugar_g: 9
     sodium_mg: 109
-    availableCarb_g: 22.7
+    availableCarb_g: 20.5
   glycemic:
-    gi: 40
-    gl: 8
+    gi: 39
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 39
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -230,18 +230,18 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70.1
-    nr: 75.9
-    lim: 5.8
+    nrf: 70.9
+    nr: 76.6
+    lim: 5.7
     penalties:
       satFat: 4
       freeSugar: 0.6
       sodium: 1.1
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 24
       - name: "extra-firm tofu"
+        pct: 24
+      - name: "extra virgin olive oil"
         pct: 23
       - name: "walnuts"
         pct: 16
@@ -267,7 +267,7 @@ nutrition:
     riboflavin: 21
     potassium: 16
   processing:
-    minimallyProcessedPct: 76.6
+    minimallyProcessedPct: 75.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -281,16 +281,16 @@ nutrition:
     ratios:
       oligos: 4.435
       fructose: 2.015
-      polyols: 2.267
+      polyols: 2.092
       lactose: 0.24
     perServing:
       fructan_g: 0.593
       gos_g: 0.452
       excessFructose_g: 0.302
       lactose_g: 0.24
-      sorbitol_g: 0.453
+      sorbitol_g: 0.418
       mannitol_g: 0
-      total_g: 2.041
+      total_g: 2.006
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

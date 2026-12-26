@@ -176,15 +176,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1797
+    energyKcal: 415
+    energyKj: 1735
     protein_g: 22.7
     fat_g: 8.1
     satFat_g: 1.1
     carbs_g: 70.4
     fiber_g: 15.3
-    sugar_g: 4.3
-    sodium_mg: 286
+    sugar_g: 4.4
+    sodium_mg: 287
     availableCarb_g: 55.1
   glycemic:
     gi: 33
@@ -207,41 +207,41 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
-    nr: 49.8
-    lim: 5.3
+    nrf: 46.7
+    nr: 52.3
+    lim: 5.5
     penalties:
-      satFat: 1.3
-      freeSugar: 1.1
-      sodium: 2.9
+      satFat: 1.4
+      freeSugar: 1.2
+      sodium: 3
     coverage: 1
     energySources:
       - name: "red lentils"
         pct: 40
       - name: "steel-cut oats"
-        pct: 35
+        pct: 34
       - name: "nutritional yeast"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 128
-    thiamin: 104
-    copper: 88
-    vitK: 64
+    manganese: 129
+    thiamin: 105
+    copper: 92
+    vitK: 65
     niacin: 47
-    iron: 38
-    zinc: 38
-    phosphorus: 37
-    folate: 35
+    iron: 39
+    zinc: 39
+    phosphorus: 38
+    folate: 37
     magnesium: 33
     selenium: 33
-    vitB6: 22
+    vitB6: 23
+    pantothenicAcid: 17
+    potassium: 17
     riboflavin: 16
-    potassium: 16
-    pantothenicAcid: 15
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 96.7
     ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
@@ -257,16 +257,16 @@ nutrition:
     ratios:
       oligos: 6.391
       fructose: 0.394
-      polyols: 0.141
+      polyols: 0.11
       lactose: 0
     perServing:
       fructan_g: 0.937
       gos_g: 0.77
       excessFructose_g: 0.059
       lactose_g: 0
-      sorbitol_g: 0.009
-      mannitol_g: 0.028
-      total_g: 1.803
+      sorbitol_g: 0.004
+      mannitol_g: 0.022
+      total_g: 1.793
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

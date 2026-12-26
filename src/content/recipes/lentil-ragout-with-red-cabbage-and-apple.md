@@ -136,23 +136,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1829
-    protein_g: 21.8
+    energyKcal: 420
+    energyKj: 1759
+    protein_g: 21.4
     fat_g: 8.4
     satFat_g: 1
-    carbs_g: 73.8
+    carbs_g: 71.8
     fiber_g: 13.4
     sugar_g: 17.3
-    sodium_mg: 522
-    availableCarb_g: 59.7
+    sodium_mg: 523
+    availableCarb_g: 57.7
   glycemic:
     gi: 23
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -2
@@ -165,19 +165,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.8
-    nr: 54.3
-    lim: 6.4
+    nrf: 50.2
+    nr: 56.9
+    lim: 6.7
     penalties:
       satFat: 1.1
       freeSugar: 0.2
-      sodium: 5.2
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 60
+        pct: 58
       - name: "sunflower oil"
         pct: 14
       - name: "apples"
@@ -185,26 +185,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 66
+    manganese: 67
+    vitC: 55
     copper: 52
-    vitC: 48
     folate: 46
     thiamin: 43
     vitK: 39
     niacin: 35
-    vitB6: 33
+    vitB6: 34
     iron: 29
-    pantothenicAcid: 24
-    vitE: 23
+    pantothenicAcid: 25
     zinc: 23
     phosphorus: 20
     riboflavin: 19
+    vitE: 18
     choline: 17
     potassium: 17
     magnesium: 14
   processing:
-    minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 96.4
+    ultraProcessedPct: 3.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,21 +215,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.926
-    estimatedShare: 0.055
+    load: 24.537
+    estimatedShare: 0.053
     ratios:
       oligos: 12.593
       fructose: 22.24
-      polyols: 1.686
+      polyols: 2.297
       lactose: 0.027
     perServing:
       fructan_g: 2.079
       gos_g: 0.793
       excessFructose_g: 3.336
       lactose_g: 0.027
-      sorbitol_g: 0.337
+      sorbitol_g: 0.459
       mannitol_g: 0
-      total_g: 6.572
+      total_g: 6.694
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -240,6 +240,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

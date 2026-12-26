@@ -64,8 +64,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 626
+    energyKcal: 154
+    energyKj: 644
     protein_g: 1.9
     fat_g: 0.7
     satFat_g: 0.2
@@ -88,25 +88,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
-    nr: 50.7
-    lim: 10.6
+    nrf: 38.9
+    nr: 49.2
+    lim: 10.3
     penalties:
       satFat: 0.5
-      freeSugar: 10
+      freeSugar: 9.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 80
+        pct: 82
       - name: "frozen raspberries"
-        pct: 11
+        pct: 9
       - name: "maple syrup"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,15 +142,16 @@ nutrition:
       gos_g: 0
       excessFructose_g: 0.153
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.019
       mannitol_g: 0.031
-      total_g: 0.642
+      total_g: 0.661
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

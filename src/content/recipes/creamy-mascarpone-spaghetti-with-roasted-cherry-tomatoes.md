@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 500
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 200 g mascarpone
@@ -57,7 +57,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -112,18 +112,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 662
-    energyKj: 2768
-    protein_g: 19.4
-    fat_g: 35.6
+    energyKcal: 660
+    energyKj: 2761
+    protein_g: 19.6
+    fat_g: 35.2
     satFat_g: 16.5
-    carbs_g: 71.2
-    fiber_g: 10.3
-    sugar_g: 9.7
-    sodium_mg: 145
-    availableCarb_g: 60.9
+    carbs_g: 71.1
+    fiber_g: 9.9
+    sugar_g: 11
+    sodium_mg: 143
+    availableCarb_g: 61.2
   glycemic:
-    gi: 48
+    gi: 47
     gl: 28
     giBand: low
     glBand: high
@@ -131,33 +131,33 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 5
     band: moderate
-    nrf: 23.2
-    nr: 36.6
+    nrf: 25.4
+    nr: 38.8
     lim: 13.4
     penalties:
       satFat: 12.5
       freeSugar: 0
-      sodium: 1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 43
+        pct: 42
       - name: "mascarpone"
         pct: 28
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -165,21 +165,21 @@ nutrition:
     manganese: 115
     niacin: 53
     copper: 51
-    vitC: 37
+    vitC: 45
+    vitA: 33
     phosphorus: 33
     zinc: 30
     magnesium: 29
-    vitA: 26
-    vitE: 26
+    vitE: 27
     thiamin: 26
     pantothenicAcid: 22
     riboflavin: 21
     vitB6: 20
     calcium: 18
-    iron: 18
     folate: 17
     vitK: 16
-    potassium: 12
+    iron: 16
+    potassium: 13
     vitB12: 11
   processing:
     minimallyProcessedPct: 66.2
@@ -191,26 +191,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.751
+    load: 8.759
     estimatedShare: 0.077
     ratios:
-      oligos: 8.751
+      oligos: 8.759
       fructose: 2.847
       polyols: 0
       lactose: 1.506
     perServing:
-      fructan_g: 1.699
+      fructan_g: 1.701
       gos_g: 0.107
       excessFructose_g: 0.427
       lactose_g: 1.506
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.739
+      total_g: 3.74
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -218,6 +217,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

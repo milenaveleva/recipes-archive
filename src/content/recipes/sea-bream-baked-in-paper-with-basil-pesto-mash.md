@@ -106,56 +106,56 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 775
-    energyKj: 3243
-    protein_g: 41.1
-    fat_g: 46.6
-    satFat_g: 9.4
-    carbs_g: 49.8
-    fiber_g: 6.7
-    sugar_g: 4.1
+    energyKcal: 732
+    energyKj: 3061
+    protein_g: 39.6
+    fat_g: 44.8
+    satFat_g: 9
+    carbs_g: 45.6
+    fiber_g: 6.3
+    sugar_g: 3.9
     sodium_mg: 210
-    availableCarb_g: 43.1
+    availableCarb_g: 39.3
   glycemic:
     gi: 73
-    gl: 31
+    gl: 28
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 37.6
-    nr: 44.8
-    lim: 7.2
+    nrf: 39.5
+    nr: 46.9
+    lim: 7.4
     penalties:
-      satFat: 6
+      satFat: 6.2
       freeSugar: 0
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 33
       - name: "floury potatoes"
-        pct: 25
-      - name: "whole gilthead sea bream"
         pct: 23
+      - name: "whole gilthead sea bream"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 143
-    niacin: 120
+    niacin: 119
     vitE: 77
     vitB6: 76
     copper: 55
@@ -175,7 +175,7 @@ nutrition:
     riboflavin: 14
     selenium: 12
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 86.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -211,7 +211,6 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

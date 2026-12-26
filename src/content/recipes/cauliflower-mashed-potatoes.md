@@ -43,26 +43,26 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: extra virgin olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 949
-    protein_g: 11
+    energyKcal: 212
+    energyKj: 888
+    protein_g: 10.4
     fat_g: 2
     satFat_g: 0.4
-    carbs_g: 47.8
-    fiber_g: 11.1
-    sugar_g: 8.6
+    carbs_g: 45.3
+    fiber_g: 10.4
+    sugar_g: 8.2
     sodium_mg: 33
-    availableCarb_g: 31.7
+    availableCarb_g: 30.1
   glycemic:
     gi: 45
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -81,19 +81,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 146.5
-    nr: 148
-    lim: 1.4
+    nrf: 155
+    nr: 156.5
+    lim: 1.5
     penalties:
-      satFat: 0.8
+      satFat: 0.9
       freeSugar: 0
-      sodium: 0.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 58
+        pct: 57
       - name: "head cauliflower"
-        pct: 36
+        pct: 37
+      - name: "extra virgin olive oil"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -105,7 +107,7 @@ nutrition:
     potassium: 36
     copper: 36
     manganese: 36
-    niacin: 33
+    niacin: 32
     choline: 32
     thiamin: 23
     magnesium: 21
@@ -126,18 +128,18 @@ nutrition:
     load: 49.298
     estimatedShare: 0
     ratios:
-      oligos: 4.352
+      oligos: 4.376
       fructose: 2.117
       polyols: 49.298
       lactose: 0
     perServing:
-      fructan_g: 0.815
+      fructan_g: 0.82
       gos_g: 0.055
       excessFructose_g: 0.318
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 9.86
-      total_g: 11.047
+      total_g: 11.052
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

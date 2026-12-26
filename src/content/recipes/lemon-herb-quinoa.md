@@ -42,7 +42,7 @@ ingredients:
     item: lemon zest
     grams: 0.3
     milliliters: 0.3080575
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp mint, fresh, chopped
@@ -75,19 +75,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 526
-    energyKj: 2202
-    protein_g: 6
-    fat_g: 42.7
+    energyKcal: 518
+    energyKj: 2169
+    protein_g: 5.7
+    fat_g: 42.4
     satFat_g: 5.9
-    carbs_g: 31.7
-    fiber_g: 3.1
+    carbs_g: 30
+    fiber_g: 3
     sugar_g: 4.6
     sodium_mg: 1
-    availableCarb_g: 28.6
+    availableCarb_g: 27
   glycemic:
     gi: 54
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -105,19 +105,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.8
-    nr: 25.7
-    lim: 6.9
+    nrf: 18.9
+    nr: 25.9
+    lim: 7
     penalties:
-      satFat: 5.6
-      freeSugar: 1.2
+      satFat: 5.7
+      freeSugar: 1.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 68
+        pct: 69
       - name: "quinoa"
-        pct: 29
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -165,7 +165,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

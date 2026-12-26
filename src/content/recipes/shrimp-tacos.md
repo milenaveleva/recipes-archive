@@ -95,7 +95,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 8 corn tortillas
@@ -125,16 +125,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1386
-    protein_g: 21.9
+    energyKcal: 332
+    energyKj: 1389
+    protein_g: 21.1
     fat_g: 10.3
-    satFat_g: 2.2
-    carbs_g: 40.9
+    satFat_g: 2.3
+    carbs_g: 41
     fiber_g: 4.6
     sugar_g: 13.8
-    sodium_mg: 257
-    availableCarb_g: 36.3
+    sodium_mg: 264
+    availableCarb_g: 36.4
   glycemic:
     gi: 56
     gl: 20
@@ -149,19 +149,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 55.9
-    lim: 12.8
+    nrf: 43.2
+    nr: 56.2
+    lim: 13.1
     penalties:
-      satFat: 3.3
+      satFat: 3.5
       freeSugar: 6.1
-      sodium: 3.4
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "corn tortillas"
@@ -175,12 +175,12 @@ nutrition:
   micronutrients:
     vitK: 47
     folate: 31
-    niacin: 30
     vitC: 29
+    niacin: 29
+    vitE: 23
     magnesium: 22
     calcium: 21
-    vitE: 20
-    iron: 19
+    iron: 18
     phosphorus: 18
     manganese: 14
     vitB6: 13
@@ -188,8 +188,8 @@ nutrition:
     riboflavin: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 61.3
-    ultraProcessedPct: 38.7
+    minimallyProcessedPct: 61.5
+    ultraProcessedPct: 38.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -200,21 +200,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.399
+    load: 2.404
     estimatedShare: 0
     ratios:
       oligos: 0.292
-      fructose: 2.262
+      fructose: 2.267
       polyols: 0.137
-      lactose: 0.737
+      lactose: 1.13
     perServing:
       fructan_g: 0.047
       gos_g: 0.012
-      excessFructose_g: 0.339
-      lactose_g: 0.737
+      excessFructose_g: 0.34
+      lactose_g: 1.13
       sorbitol_g: 0.027
       mannitol_g: 0
-      total_g: 1.162
+      total_g: 1.556
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -224,7 +224,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
+    - Swiss Food Composition Database (FSVO)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -89,7 +89,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -155,16 +155,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2760
-    protein_g: 19.9
-    fat_g: 19.2
-    satFat_g: 9.2
-    carbs_g: 109.2
+    energyKcal: 656
+    energyKj: 2746
+    protein_g: 19.7
+    fat_g: 19.4
+    satFat_g: 9.3
+    carbs_g: 108.3
     fiber_g: 12.8
-    sugar_g: 13.8
-    sodium_mg: 325
-    availableCarb_g: 93.7
+    sugar_g: 13.6
+    sodium_mg: 331
+    availableCarb_g: 92.8
   glycemic:
     gi: 58
     gl: 54
@@ -174,7 +174,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -186,46 +186,46 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32
-    nr: 41.2
-    lim: 9.2
+    nrf: 32.2
+    nr: 41.5
+    lim: 9.3
     penalties:
-      satFat: 7
+      satFat: 7.1
       freeSugar: 0.1
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
         pct: 43
       - name: "chickpeas"
-        pct: 21
+        pct: 19
       - name: "reduced-fat coconut milk"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 169
-    copper: 97
+    manganese: 170
+    copper: 98
     niacin: 73
     vitK: 63
     iron: 48
-    magnesium: 46
-    thiamin: 43
-    phosphorus: 43
+    magnesium: 47
+    thiamin: 44
+    phosphorus: 44
+    pantothenicAcid: 41
     vitB6: 40
-    folate: 35
-    pantothenicAcid: 34
-    zinc: 31
+    folate: 36
+    zinc: 32
     selenium: 29
-    vitC: 27
-    vitE: 26
-    potassium: 26
+    vitC: 28
+    potassium: 27
+    vitE: 24
     riboflavin: 15
     choline: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 83
-    ultraProcessedPct: 12.1
+    minimallyProcessedPct: 81.7
+    ultraProcessedPct: 13
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -236,20 +236,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 13.75
-    estimatedShare: 0
+    estimatedShare: 0.052
     ratios:
       oligos: 10.938
-      fructose: 2.966
+      fructose: 3.774
       polyols: 13.75
       lactose: 0
     perServing:
       fructan_g: 1.984
       gos_g: 0.44
-      excessFructose_g: 0.445
+      excessFructose_g: 0.566
       lactose_g: 0
-      sorbitol_g: 0.275
+      sorbitol_g: 0.151
       mannitol_g: 2.75
-      total_g: 5.893
+      total_g: 5.891
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

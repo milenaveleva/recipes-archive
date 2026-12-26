@@ -110,7 +110,7 @@ ingredients:
     milliliters: 200
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.2
+    eatenFraction: 0.353
     cooking: fried
   - raw: 1 pinch ground black pepper
     group: Basics
@@ -124,23 +124,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 654
-    energyKj: 2738
-    protein_g: 23.9
-    fat_g: 22.2
-    satFat_g: 3.6
-    carbs_g: 92.4
-    fiber_g: 13.7
-    sugar_g: 7.9
+    energyKcal: 679
+    energyKj: 2842
+    protein_g: 23.5
+    fat_g: 29.2
+    satFat_g: 4.3
+    carbs_g: 89
+    fiber_g: 13.5
+    sugar_g: 7.7
     sodium_mg: 533
-    availableCarb_g: 74.3
+    availableCarb_g: 71.2
   glycemic:
-    gi: 64
-    gl: 49
+    gi: 63
+    gl: 47
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 1
@@ -155,32 +155,32 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46
-    nr: 52.9
-    lim: 6.9
+    nrf: 44.7
+    nr: 51.9
+    lim: 7.2
     penalties:
-      satFat: 2.8
+      satFat: 3.2
       freeSugar: 0.6
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
+      - name: "sunflower oil"
+        pct: 22
       - name: "potatoes"
-        pct: 24
+        pct: 20
       - name: "whole-wheat breadcrumbs"
-        pct: 21
-      - name: "celeriac"
-        pct: 13
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 149
+    vitK: 150
     manganese: 113
     copper: 72
     niacin: 67
     vitB6: 67
+    vitE: 60
     vitC: 59
     selenium: 59
-    vitE: 52
     phosphorus: 50
     thiamin: 43
     pantothenicAcid: 40
@@ -194,8 +194,8 @@ nutrition:
     calcium: 18
     vitB12: 12
   processing:
-    minimallyProcessedPct: 75.1
-    ultraProcessedPct: 24.9
+    minimallyProcessedPct: 77.2
+    ultraProcessedPct: 22.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -207,31 +207,31 @@ nutrition:
     band: high
     lowFodmap: false
     load: 22
-    estimatedShare: 0
+    estimatedShare: 0.052
     ratios:
       oligos: 3.737
-      fructose: 1.353
+      fructose: 2.687
       polyols: 22
       lactose: 0.112
     perServing:
       fructan_g: 0.611
       gos_g: 0.356
-      excessFructose_g: 0.203
+      excessFructose_g: 0.403
       lactose_g: 0.112
-      sorbitol_g: 0.44
+      sorbitol_g: 0.242
       mannitol_g: 4.4
-      total_g: 6.123
+      total_g: 6.124
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

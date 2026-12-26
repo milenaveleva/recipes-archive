@@ -129,8 +129,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1698
+    energyKcal: 418
+    energyKj: 1750
     protein_g: 7.5
     fat_g: 2.7
     satFat_g: 0.5
@@ -158,19 +158,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 9
+    score: 8
     band: high
-    nrf: 114.9
-    nr: 128.8
-    lim: 13.9
+    nrf: 111.1
+    nr: 124.6
+    lim: 13.5
     penalties:
       satFat: 0.6
-      freeSugar: 11.2
+      freeSugar: 10.9
       sodium: 2
     coverage: 1
     energySources:
       - name: "mango"
-        pct: 49
+        pct: 50
       - name: "banana"
         pct: 26
       - name: "orange juice"
@@ -185,7 +185,7 @@ nutrition:
     manganese: 67
     vitB6: 62
     vitA: 57
-    magnesium: 42
+    magnesium: 41
     potassium: 39
     niacin: 35
     vitE: 34
@@ -207,21 +207,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 63.131
+    load: 63.182
     estimatedShare: 0
     ratios:
       oligos: 2.513
-      fructose: 63.131
+      fructose: 63.097
       polyols: 3.012
       lactose: 0
     perServing:
       fructan_g: 0.491
       gos_g: 0.011
-      excessFructose_g: 9.47
+      excessFructose_g: 9.465
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0.602
-      total_g: 10.574
+      total_g: 10.586
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -230,6 +230,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

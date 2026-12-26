@@ -100,8 +100,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 79
-    energyKj: 332
+    energyKcal: 82
+    energyKj: 344
     protein_g: 2.9
     fat_g: 5.9
     satFat_g: 0.8
@@ -129,15 +129,15 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.8
-    nr: 42.5
-    lim: 11.7
+    nrf: 29.7
+    nr: 41
+    lim: 11.3
     penalties:
-      satFat: 5.2
+      satFat: 5
       freeSugar: 0.4
-      sodium: 6.1
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "tahini"
@@ -151,7 +151,7 @@ nutrition:
     thiamin: 21
     manganese: 11
   processing:
-    minimallyProcessedPct: 93
+    minimallyProcessedPct: 93.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -160,21 +160,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.543
-    estimatedShare: 0.682
+    load: 7.517
+    estimatedShare: 0.681
     ratios:
-      oligos: 7.543
+      oligos: 7.517
       fructose: 0.053
-      polyols: 0.002
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.185
+      fructan_g: 1.18
       gos_g: 0.394
       excessFructose_g: 0.008
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.588
+      total_g: 1.582
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

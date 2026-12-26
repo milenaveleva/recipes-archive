@@ -41,8 +41,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 401
+    energyKcal: 100
+    energyKj: 417
     protein_g: 1.5
     fat_g: 2.1
     satFat_g: 1.2
@@ -71,19 +71,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -29.2
-    nr: 14.7
-    lim: 44
+    nrf: -28.1
+    nr: 14.2
+    lim: 42.3
     penalties:
-      satFat: 6.4
-      freeSugar: 36.8
+      satFat: 6.1
+      freeSugar: 35.3
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 63
+        pct: 66
       - name: "dark chocolate"
-        pct: 31
+        pct: 29
       - name: "egg whites"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -91,8 +91,8 @@ nutrition:
   micronutrients:
     copper: 11
   processing:
-    minimallyProcessedPct: 68.8
-    ultraProcessedPct: 31.2
+    minimallyProcessedPct: 71.1
+    ultraProcessedPct: 28.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

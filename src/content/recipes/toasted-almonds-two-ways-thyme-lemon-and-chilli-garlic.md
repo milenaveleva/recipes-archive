@@ -39,7 +39,7 @@ ingredients:
     item: grated lemon zest
     grams: 8
     milliliters: 19.71568
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: fried
   - raw: 30 ml lemon juice
@@ -77,13 +77,13 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1822
+    energyKcal: 447
+    energyKj: 1871
     protein_g: 14.5
     fat_g: 37.8
     satFat_g: 3.2
     carbs_g: 16.6
-    fiber_g: 8.8
+    fiber_g: 8.9
     sugar_g: 3.4
     sodium_mg: 2
     availableCarb_g: 7.8
@@ -108,9 +108,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.8
-    nr: 62.5
-    lim: 3.7
+    nrf: 57.5
+    nr: 61.1
+    lim: 3.6
     penalties:
       satFat: 3.6
       freeSugar: 0.1
@@ -124,7 +124,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 116
+    vitE: 115
     copper: 79
     manganese: 67
     riboflavin: 57
@@ -134,12 +134,12 @@ nutrition:
     zinc: 20
     iron: 15
     calcium: 14
-    vitC: 11
+    vitC: 12
     thiamin: 11
     potassium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 90.8
+    minimallyProcessedPct: 91
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -148,21 +148,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.194
+    load: 5.196
     estimatedShare: 0.4
     ratios:
-      oligos: 5.194
-      fructose: 0.199
+      oligos: 5.196
+      fructose: 0.208
       polyols: 0.013
       lactose: 0
     perServing:
       fructan_g: 1.105
       gos_g: 0.094
-      excessFructose_g: 0.03
+      excessFructose_g: 0.031
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 1.231
+      total_g: 1.233
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -170,7 +170,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

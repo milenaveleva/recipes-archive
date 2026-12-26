@@ -158,9 +158,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 744
-    energyKj: 3111
-    protein_g: 22.8
+    energyKcal: 745
+    energyKj: 3116
+    protein_g: 22.1
     fat_g: 31
     satFat_g: 9.4
     carbs_g: 97.6
@@ -188,8 +188,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.2
-    nr: 36.8
+    nrf: 26.9
+    nr: 36.6
     lim: 9.6
     penalties:
       satFat: 6.3
@@ -198,7 +198,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 48
+        pct: 47
       - name: "low-moisture mozzarella"
         pct: 22
       - name: "extra virgin olive oil"
@@ -227,7 +227,7 @@ nutrition:
     iron: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 75.1
+    minimallyProcessedPct: 75.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -236,21 +236,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.738
-    estimatedShare: 0.047
+    load: 1.729
+    estimatedShare: 0.041
     ratios:
       oligos: 0.234
       fructose: 1.676
-      polyols: 0.061
+      polyols: 0.053
       lactose: 0.63
     perServing:
       fructan_g: 0.006
       gos_g: 0.061
       excessFructose_g: 0.251
       lactose_g: 0.63
-      sorbitol_g: 0.012
+      sorbitol_g: 0.011
       mannitol_g: 0
-      total_g: 0.961
+      total_g: 0.959
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -258,7 +258,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

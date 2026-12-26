@@ -61,8 +61,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 48
-    energyKj: 200
+    energyKcal: 52
+    energyKj: 218
     protein_g: 0.2
     fat_g: 0.2
     satFat_g: 0
@@ -85,26 +85,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 1
     band: poor
-    nrf: -36.1
-    nr: 13.5
-    lim: 49.6
+    nrf: -33
+    nr: 12.4
+    lim: 45.4
     penalties:
       satFat: 0.1
-      freeSugar: 49.4
+      freeSugar: 45.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 90
+        pct: 89
       - name: "mustard powder"
-        pct: 6
+        pct: 5
+      - name: "lemon juice"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

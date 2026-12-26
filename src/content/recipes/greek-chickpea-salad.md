@@ -124,23 +124,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1274
-    protein_g: 11
+    energyKcal: 300
+    energyKj: 1257
+    protein_g: 10.9
     fat_g: 19.2
     satFat_g: 5.5
-    carbs_g: 24.2
+    carbs_g: 23.6
     fiber_g: 5.3
-    sugar_g: 7
+    sugar_g: 6.9
     sodium_mg: 627
-    availableCarb_g: 18.9
+    availableCarb_g: 18.3
   glycemic:
     gi: 37
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -2
@@ -155,21 +155,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.8
-    nr: 43
-    lim: 18.2
+    nrf: 25.1
+    nr: 43.5
+    lim: 18.4
     penalties:
-      satFat: 9.1
+      satFat: 9.2
       freeSugar: 0.1
-      sodium: 8.9
+      sodium: 9.1
     coverage: 1
     energySources:
-      - name: "chickpeas"
-        pct: 31
       - name: "extra virgin olive oil"
         pct: 30
+      - name: "chickpeas"
+        pct: 29
       - name: "feta"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -191,7 +191,7 @@ nutrition:
     magnesium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 71.8
+    minimallyProcessedPct: 71.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -205,7 +205,7 @@ nutrition:
     ratios:
       oligos: 6.979
       fructose: 1.115
-      polyols: 0.313
+      polyols: 0.022
       lactose: 0.008
     perServing:
       fructan_g: 1.279
@@ -213,8 +213,8 @@ nutrition:
       excessFructose_g: 0.167
       lactose_g: 0.008
       sorbitol_g: 0
-      mannitol_g: 0.063
-      total_g: 1.766
+      mannitol_g: 0.004
+      total_g: 1.708
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -225,6 +225,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

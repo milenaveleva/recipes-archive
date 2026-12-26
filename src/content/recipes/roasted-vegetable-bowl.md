@@ -61,7 +61,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: Pinch of garlic powder
@@ -159,23 +159,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 944
-    energyKj: 3952
-    protein_g: 39.1
+    energyKcal: 941
+    energyKj: 3938
+    protein_g: 38.9
     fat_g: 34.2
     satFat_g: 4.9
-    carbs_g: 133.6
-    fiber_g: 25
+    carbs_g: 132.5
+    fiber_g: 25.7
     sugar_g: 14.2
     sodium_mg: 81
-    availableCarb_g: 108.6
+    availableCarb_g: 106.6
   glycemic:
-    gi: 49
-    gl: 52
+    gi: 50
+    gl: 51
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -3
@@ -190,8 +190,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.8
-    nr: 65.8
+    nrf: 63.3
+    nr: 66.3
     lim: 3
     penalties:
       satFat: 2.6
@@ -202,9 +202,9 @@ nutrition:
       - name: "quinoa"
         pct: 30
       - name: "tahini"
-        pct: 22
+        pct: 23
       - name: "Puy lentils"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -214,20 +214,20 @@ nutrition:
     manganese: 174
     thiamin: 107
     folate: 91
-    niacin: 84
+    niacin: 83
     phosphorus: 78
     vitB6: 75
     magnesium: 70
+    pantothenicAcid: 65
     zinc: 65
-    pantothenicAcid: 62
     riboflavin: 57
     vitA: 51
     iron: 48
     potassium: 46
-    vitE: 33
+    vitE: 34
+    selenium: 32
     choline: 27
     calcium: 22
-    selenium: 18
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

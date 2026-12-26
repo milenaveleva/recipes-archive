@@ -41,7 +41,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
@@ -152,16 +152,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1896
-    protein_g: 18.2
-    fat_g: 25.1
-    satFat_g: 3.6
-    carbs_g: 44.8
+    energyKcal: 456
+    energyKj: 1907
+    protein_g: 18.1
+    fat_g: 25.9
+    satFat_g: 3.7
+    carbs_g: 44.3
     fiber_g: 12
-    sugar_g: 13.8
+    sugar_g: 13.6
     sodium_mg: 46
-    availableCarb_g: 31.1
+    availableCarb_g: 30.2
   glycemic:
     gi: 33
     gl: 10
@@ -183,21 +183,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.3
-    nr: 61.9
-    lim: 4.5
+    nrf: 57.1
+    nr: 61.7
+    lim: 4.6
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 0.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 30
+        pct: 28
+      - name: "extra virgin olive oil"
+        pct: 20
       - name: "tahini"
         pct: 19
-      - name: "extra virgin olive oil"
-        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -209,7 +209,7 @@ nutrition:
     thiamin: 36
     niacin: 35
     pantothenicAcid: 33
-    vitE: 31
+    vitE: 32
     riboflavin: 29
     vitB6: 29
     phosphorus: 28
@@ -219,6 +219,7 @@ nutrition:
     choline: 20
     potassium: 20
     calcium: 14
+    selenium: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -232,18 +233,18 @@ nutrition:
     load: 21.128
     estimatedShare: 0
     ratios:
-      oligos: 5.145
+      oligos: 5.155
       fructose: 3.246
       polyols: 21.128
-      lactose: 0.652
+      lactose: 1
     perServing:
-      fructan_g: 0.87
+      fructan_g: 0.872
       gos_g: 0.456
       excessFructose_g: 0.487
-      lactose_g: 0.652
+      lactose_g: 1
       sorbitol_g: 0
       mannitol_g: 4.226
-      total_g: 6.691
+      total_g: 7.041
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

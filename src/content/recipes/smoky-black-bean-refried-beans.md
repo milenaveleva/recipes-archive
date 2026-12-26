@@ -75,16 +75,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 677
-    protein_g: 9.9
+    energyKcal: 146
+    energyKj: 610
+    protein_g: 9.7
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 30.3
+    carbs_g: 29.2
     fiber_g: 7.3
     sugar_g: 1.6
     sodium_mg: 5
-    availableCarb_g: 22.9
+    availableCarb_g: 21.9
   glycemic:
     gi: 20
     gl: 4
@@ -106,13 +106,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.8
-    nr: 60.3
-    lim: 0.5
+    nrf: 66
+    nr: 66.6
+    lim: 0.6
     penalties:
       satFat: 0.4
       freeSugar: 0
-      sodium: 0.1
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "black beans"

@@ -68,12 +68,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 741
+    energyKcal: 165
+    energyKj: 690
     protein_g: 9.2
     fat_g: 4
     satFat_g: 0.5
-    carbs_g: 25.7
+    carbs_g: 25.6
     fiber_g: 5
     sugar_g: 6.5
     sodium_mg: 37
@@ -92,19 +92,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.1
-    nr: 51
-    lim: 4
+    nrf: 50.5
+    nr: 54.8
+    lim: 4.3
     penalties:
-      satFat: 1.3
-      freeSugar: 1.8
-      sodium: 0.9
+      satFat: 1.4
+      freeSugar: 1.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "chickpea flour"
@@ -133,24 +133,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.782
-    estimatedShare: 0.113
+    load: 2.775
+    estimatedShare: 0.203
     ratios:
-      oligos: 4.782
+      oligos: 2.775
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.798
+      fructan_g: 0.196
       gos_g: 0.56
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.358
+      total_g: 0.756
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

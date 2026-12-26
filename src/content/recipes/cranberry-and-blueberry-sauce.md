@@ -79,10 +79,10 @@ ingredients:
     cooking: boiled
   - raw: 2 tbsp water
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: water
-    grams: 29.6
-    milliliters: 29.5736
+    grams: 40.1
+    milliliters: 40
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -99,49 +99,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 29
-    energyKj: 123
+    energyKcal: 24
+    energyKj: 101
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 7.4
-    fiber_g: 0.5
-    sugar_g: 5
+    carbs_g: 6.2
+    fiber_g: 1.1
+    sugar_g: 3.4
     sodium_mg: 1
-    availableCarb_g: 6.9
+    availableCarb_g: 5.2
   glycemic:
-    gi: 54
-    gl: 4
-    giBand: low
+    gi: 56
+    gl: 3
+    giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 49
   nutriScore:
-    grade: C
-    points: 6
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 6.7
-    nr: 20.5
-    lim: 13.9
+    score: 5
+    band: moderate
+    nrf: 17.4
+    nr: 33.9
+    lim: 16.4
     penalties:
       satFat: 0.1
-      freeSugar: 13.7
+      freeSugar: 16.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "dried cranberries"
-        pct: 53
+        pct: 45
       - name: "sugar"
-        pct: 23
+        pct: 28
       - name: "blueberries"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,7 +175,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

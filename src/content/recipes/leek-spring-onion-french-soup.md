@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 125 g leeks, white and light green part, finely chopped
@@ -133,16 +133,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1504
-    protein_g: 16.4
+    energyKcal: 355
+    energyKj: 1486
+    protein_g: 15.7
     fat_g: 23.1
     satFat_g: 9.4
     carbs_g: 22.1
     fiber_g: 2.1
     sugar_g: 3
     sodium_mg: 1115
-    availableCarb_g: 19.9
+    availableCarb_g: 20
   glycemic:
     gi: 61
     gl: 11
@@ -157,26 +157,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 12
-    nr: 38.8
-    lim: 26.8
+    nrf: 10.9
+    nr: 38.1
+    lim: 27.2
     penalties:
-      satFat: 13
+      satFat: 13.2
       freeSugar: 0.3
-      sodium: 13.5
+      sodium: 13.6
     coverage: 1
     energySources:
       - name: "Gruyère"
         pct: 49
       - name: "slices whole-wheat baguette"
-        pct: 20
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,14 +192,14 @@ nutrition:
     riboflavin: 20
     zinc: 20
     vitB12: 16
-    vitE: 15
     folate: 15
     copper: 15
+    vitE: 12
     vitB6: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 28
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 28.5
+    ultraProcessedPct: 3.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -231,9 +231,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

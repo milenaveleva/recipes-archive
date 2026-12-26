@@ -99,8 +99,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 762
+    energyKcal: 183
+    energyKj: 764
     protein_g: 5
     fat_g: 4.5
     satFat_g: 1.1
@@ -130,20 +130,20 @@ nutrition:
     score: 4
     band: low
     nrf: 15.9
-    nr: 31.5
+    nr: 31.4
     lim: 15.5
     penalties:
       satFat: 3
-      freeSugar: 11.7
+      freeSugar: 11.6
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "apples"
-        pct: 29
+        pct: 28
       - name: "honey"
-        pct: 21
+        pct: 23
       - name: "eggs"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -162,21 +162,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.088
+    load: 29.766
     estimatedShare: 0
     ratios:
       oligos: 0.483
       fructose: 27.588
-      polyols: 1.5
+      polyols: 2.179
       lactose: 0
     perServing:
       fructan_g: 0.109
       gos_g: 0.035
       excessFructose_g: 4.138
       lactose_g: 0
-      sorbitol_g: 0.3
+      sorbitol_g: 0.436
       mannitol_g: 0
-      total_g: 4.582
+      total_g: 4.718
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -184,9 +184,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

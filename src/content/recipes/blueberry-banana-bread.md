@@ -86,8 +86,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1084
+    energyKcal: 270
+    energyKj: 1129
     protein_g: 4.5
     fat_g: 8.3
     satFat_g: 0.7
@@ -116,11 +116,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.2
-    nr: 37.9
-    lim: 2.7
+    nrf: 33.8
+    nr: 36.4
+    lim: 2.6
     penalties:
-      satFat: 1.3
+      satFat: 1.2
       freeSugar: 0
       sodium: 1.4
     coverage: 1
@@ -130,7 +130,7 @@ nutrition:
       - name: "Medjool dates"
         pct: 29
       - name: "gluten-free all-purpose flour"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -144,8 +144,8 @@ nutrition:
     vitB6: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 79.1
-    ultraProcessedPct: 20.9
+    minimallyProcessedPct: 79.9
+    ultraProcessedPct: 20.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -160,25 +160,25 @@ nutrition:
     ratios:
       oligos: 1.801
       fructose: 0.099
-      polyols: 0.501
+      polyols: 0.526
       lactose: 0
     perServing:
       fructan_g: 0.388
       gos_g: 0.068
       excessFructose_g: 0.015
       lactose_g: 0
-      sorbitol_g: 0.1
+      sorbitol_g: 0.105
       mannitol_g: 0
-      total_g: 0.571
+      total_g: 0.576
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

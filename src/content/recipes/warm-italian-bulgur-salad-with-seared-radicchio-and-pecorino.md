@@ -95,19 +95,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 888
-    energyKj: 3715
-    protein_g: 21.8
-    fat_g: 58.2
+    energyKcal: 870
+    energyKj: 3638
+    protein_g: 21.3
+    fat_g: 58.1
     satFat_g: 11.5
-    carbs_g: 72.7
-    fiber_g: 8.9
+    carbs_g: 69.8
+    fiber_g: 8.6
     sugar_g: 8.1
     sodium_mg: 688
-    availableCarb_g: 63.8
+    availableCarb_g: 61.1
   glycemic:
     gi: 47
-    gl: 29
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -126,19 +126,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.4
-    nr: 25.9
-    lim: 10.5
+    nrf: 15.5
+    nr: 26.2
+    lim: 10.7
     penalties:
-      satFat: 6.5
+      satFat: 6.6
       freeSugar: 0.7
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "walnuts"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,7 +148,7 @@ nutrition:
     copper: 111
     manganese: 103
     vitE: 54
-    niacin: 53
+    niacin: 52
     zinc: 35
     magnesium: 32
     vitB6: 29
@@ -161,7 +161,7 @@ nutrition:
     pantothenicAcid: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 86.7
+    minimallyProcessedPct: 86.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -200,7 +200,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

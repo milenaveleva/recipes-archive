@@ -106,8 +106,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 701
+    energyKcal: 171
+    energyKj: 715
     protein_g: 6.2
     fat_g: 10.5
     satFat_g: 4.9
@@ -130,26 +130,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 7
     band: moderate
-    nrf: 66.7
-    nr: 84.1
-    lim: 17.4
+    nrf: 65.6
+    nr: 82.7
+    lim: 17.1
     penalties:
-      satFat: 14.7
+      satFat: 14.4
       freeSugar: 0
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "burrata"
-        pct: 49
+        pct: 48
       - name: "cantaloupe"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,7 +164,7 @@ nutrition:
     vitE: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 50.6
+    minimallyProcessedPct: 51.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -178,7 +178,7 @@ nutrition:
     ratios:
       oligos: 1.455
       fructose: 3.145
-      polyols: 0.206
+      polyols: 0.015
       lactose: 0.416
     perServing:
       fructan_g: 0.258
@@ -186,17 +186,15 @@ nutrition:
       excessFructose_g: 0.472
       lactose_g: 0.416
       sorbitol_g: 0
-      mannitol_g: 0.041
-      total_g: 1.22
+      mannitol_g: 0.003
+      total_g: 1.182
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

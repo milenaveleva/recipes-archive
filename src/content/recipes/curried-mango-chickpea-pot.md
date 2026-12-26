@@ -107,19 +107,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2107
-    protein_g: 24.8
+    energyKcal: 482
+    energyKj: 2016
+    protein_g: 24.4
     fat_g: 9.2
     satFat_g: 2.4
-    carbs_g: 87.8
+    carbs_g: 85.3
     fiber_g: 19.8
-    sugar_g: 23.2
+    sugar_g: 22.7
     sodium_mg: 112
-    availableCarb_g: 68.1
+    availableCarb_g: 65.5
   glycemic:
-    gi: 38
-    gl: 24
+    gi: 39
+    gl: 23
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -137,19 +137,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.8
-    nr: 85.5
-    lim: 3.7
+    nrf: 85.3
+    nr: 89.1
+    lim: 3.9
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0.3
       sodium: 1
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 75
+        pct: 73
       - name: "mango"
-        pct: 6
+        pct: 7
+      - name: "red cabbage"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -160,7 +162,7 @@ nutrition:
     copper: 74
     vitA: 62
     vitB6: 44
-    niacin: 42
+    niacin: 41
     iron: 38
     thiamin: 36
     magnesium: 33
@@ -173,8 +175,8 @@ nutrition:
     phosphorus: 24
     calcium: 17
   processing:
-    minimallyProcessedPct: 95.7
-    ultraProcessedPct: 4.3
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 4.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,30 +186,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.618
-    estimatedShare: 0.002
+    load: 9.779
+    estimatedShare: 0.024
     ratios:
-      oligos: 8.61
+      oligos: 8.613
       fructose: 9.368
-      polyols: 0.3
+      polyols: 1.555
       lactose: 0.181
     perServing:
-      fructan_g: 1.394
+      fructan_g: 1.395
       gos_g: 1.123
       excessFructose_g: 1.405
       lactose_g: 0.181
-      sorbitol_g: 0.05
-      mannitol_g: 0.06
-      total_g: 4.213
+      sorbitol_g: 0.082
+      mannitol_g: 0.311
+      total_g: 4.497
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

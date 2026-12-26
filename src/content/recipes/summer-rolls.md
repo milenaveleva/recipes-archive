@@ -260,26 +260,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 838
+    energyKcal: 201
+    energyKj: 841
     protein_g: 5.7
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 42.6
+    carbs_g: 42
     fiber_g: 1
     sugar_g: 21.5
     sodium_mg: 490
-    availableCarb_g: 41.5
+    availableCarb_g: 41
   glycemic:
     gi: 62
-    gl: 26
+    gl: 25
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 77
   nutriScore:
     grade: C
-    points: 8
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -291,18 +291,18 @@ nutrition:
     score: 2
     band: poor
     nrf: -1.6
-    nr: 29.9
-    lim: 31.4
+    nr: 29.7
+    lim: 31.3
     penalties:
       satFat: 0.7
-      freeSugar: 20.1
+      freeSugar: 20
       sodium: 10.6
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 39
+        pct: 40
       - name: "brown rice vermicelli"
-        pct: 25
+        pct: 24
       - name: "rice paper wrappers"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -324,28 +324,26 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.324
-    estimatedShare: 0.34
+    load: 0.532
+    estimatedShare: 0.972
     ratios:
-      oligos: 0.324
-      fructose: 0.306
-      polyols: 0.164
+      oligos: 0.325
+      fructose: 0.305
+      polyols: 0.532
       lactose: 0
     perServing:
       fructan_g: 0.061
       gos_g: 0.012
       excessFructose_g: 0.046
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 0.033
-      total_g: 0.155
+      sorbitol_g: 0.014
+      mannitol_g: 0.106
+      total_g: 0.239
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

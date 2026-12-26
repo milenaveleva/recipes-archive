@@ -103,7 +103,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp sweet paprika
@@ -168,23 +168,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1175
-    protein_g: 3.7
+    energyKcal: 283
+    energyKj: 1183
+    protein_g: 3.5
     fat_g: 22.1
-    satFat_g: 2.7
-    carbs_g: 21.2
-    fiber_g: 6.6
-    sugar_g: 12.2
+    satFat_g: 2.9
+    carbs_g: 21
+    fiber_g: 6.5
+    sugar_g: 12
     sodium_mg: 583
-    availableCarb_g: 14
+    availableCarb_g: 13.8
   glycemic:
     gi: 36
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 20
+    measuredGiPct: 19
   nutriScore:
     grade: A
     points: -4
@@ -192,33 +192,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 8
     band: high
-    nrf: 109.5
-    nr: 123.4
-    lim: 13.9
+    nrf: 104.9
+    nr: 119
+    lim: 14.1
     penalties:
-      satFat: 4.8
+      satFat: 5.1
       freeSugar: 0.1
       sodium: 9
     coverage: 1
     energySources:
       - name: "sunflower oil, for frying"
-        pct: 35
+        pct: 36
       - name: "olive oil"
         pct: 32
       - name: "eggplant"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 198
-    vitE: 61
+    vitE: 52
     vitB6: 36
     copper: 28
     manganese: 28
@@ -239,24 +239,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.651
-    estimatedShare: 0.086
+    load: 3.171
+    estimatedShare: 0.004
     ratios:
       oligos: 3.171
       fructose: 2.779
-      polyols: 0.872
+      polyols: 0.253
       lactose: 0
     perServing:
       fructan_g: 0.62
       gos_g: 0.014
       excessFructose_g: 0.417
       lactose_g: 0
-      sorbitol_g: 0.174
+      sorbitol_g: 0.051
       mannitol_g: 0
-      total_g: 1.225
+      total_g: 1.102
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

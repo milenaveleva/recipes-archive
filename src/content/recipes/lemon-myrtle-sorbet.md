@@ -59,7 +59,7 @@ ingredients:
     item: lemon zest
     grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -84,12 +84,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 804
+    energyKcal: 197
+    energyKj: 823
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 48.9
+    carbs_g: 48.8
     fiber_g: 0.2
     sugar_g: 46.3
     sodium_mg: 1
@@ -114,19 +114,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -34.3
-    nr: 13.8
-    lim: 48.1
+    nrf: -33.6
+    nr: 13.5
+    lim: 47.1
     penalties:
       satFat: 0
-      freeSugar: 48.1
+      freeSugar: 47
       sodium: 0
     coverage: 1
     energySources:
       - name: "caster sugar"
-        pct: 94
+        pct: 92
       - name: "lemon juice"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -141,21 +141,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.317
+    load: 0.314
     estimatedShare: 0
     ratios:
       oligos: 0.097
-      fructose: 0.317
+      fructose: 0.314
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.019
       gos_g: 0
-      excessFructose_g: 0.048
+      excessFructose_g: 0.047
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.067
+      total_g: 0.066
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

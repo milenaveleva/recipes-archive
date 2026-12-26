@@ -142,9 +142,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: grated lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp parsley, fresh, roughly chopped
@@ -182,16 +182,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 627
-    energyKj: 2625
+    energyKcal: 638
+    energyKj: 2671
     protein_g: 15.1
     fat_g: 30.4
     satFat_g: 7.3
-    carbs_g: 79.9
-    fiber_g: 8.8
+    carbs_g: 81.1
+    fiber_g: 9.2
     sugar_g: 16.7
     sodium_mg: 12
-    availableCarb_g: 70.1
+    availableCarb_g: 70.9
   glycemic:
     gi: 61
     gl: 42
@@ -212,11 +212,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.9
-    nr: 28.8
-    lim: 5.9
+    nrf: 22.7
+    nr: 28.5
+    lim: 5.8
     penalties:
-      satFat: 5.8
+      satFat: 5.7
       freeSugar: 0.1
       sodium: 0.1
     coverage: 1
@@ -232,7 +232,7 @@ nutrition:
   micronutrients:
     manganese: 70
     copper: 65
-    vitE: 46
+    vitE: 45
     niacin: 39
     vitK: 35
     pantothenicAcid: 25
@@ -261,7 +261,7 @@ nutrition:
     estimatedShare: 0.311
     ratios:
       oligos: 5.559
-      fructose: 4.402
+      fructose: 4.403
       polyols: 0.006
       lactose: 0
     perServing:

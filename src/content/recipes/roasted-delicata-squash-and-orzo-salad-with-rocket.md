@@ -155,16 +155,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 332
-    energyKj: 1391
+    energyKcal: 339
+    energyKj: 1420
     protein_g: 9.4
     fat_g: 14.9
     satFat_g: 1.9
-    carbs_g: 46.4
+    carbs_g: 45.5
     fiber_g: 7.3
-    sugar_g: 12.1
+    sugar_g: 12
     sodium_mg: 20
-    availableCarb_g: 39.2
+    availableCarb_g: 38.2
   glycemic:
     gi: 51
     gl: 19
@@ -186,17 +186,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 47.1
-    lim: 5
+    nrf: 41.2
+    nr: 46.1
+    lim: 4.9
     penalties:
-      satFat: 2.8
+      satFat: 2.7
       freeSugar: 1.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 31
+        pct: 30
       - name: "tahini"
         pct: 23
       - name: "delicata squash"
@@ -206,7 +206,7 @@ nutrition:
   micronutrients:
     manganese: 70
     copper: 59
-    selenium: 43
+    selenium: 48
     niacin: 31
     thiamin: 26
     riboflavin: 26
@@ -254,11 +254,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

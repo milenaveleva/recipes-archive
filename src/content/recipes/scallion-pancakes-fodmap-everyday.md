@@ -53,7 +53,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp sriracha
@@ -170,23 +170,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1401
+    energyKcal: 332
+    energyKj: 1389
     protein_g: 3.7
-    fat_g: 17.7
+    fat_g: 17.6
     satFat_g: 1.6
-    carbs_g: 41
+    carbs_g: 40.6
     fiber_g: 2.2
     sugar_g: 3.6
     sodium_mg: 367
-    availableCarb_g: 38.7
+    availableCarb_g: 38.4
   glycemic:
     gi: 80
     gl: 31
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: C
     points: 4
@@ -201,11 +201,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12
-    nr: 20.6
-    lim: 8.7
+    nrf: 10.8
+    nr: 19.6
+    lim: 8.8
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 1.5
       sodium: 4.8
     coverage: 1
@@ -213,15 +213,15 @@ nutrition:
       - name: "brown rice flour"
         pct: 40
       - name: "vegetable oil"
-        pct: 38
+        pct: 39
       - name: "cornstarch"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 69
     vitK: 40
-    vitE: 22
+    vitE: 18
     niacin: 18
     vitB6: 17
     magnesium: 13
@@ -231,7 +231,7 @@ nutrition:
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 97.8
-    ultraProcessedPct: 0.6
+    ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -242,30 +242,30 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.939
+    load: 0.929
     estimatedShare: 0
     ratios:
       oligos: 0.682
-      fructose: 0.939
+      fructose: 0.929
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.111
       gos_g: 0.042
-      excessFructose_g: 0.141
+      excessFructose_g: 0.139
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.294
+      total_g: 0.293
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

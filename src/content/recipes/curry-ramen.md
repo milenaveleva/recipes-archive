@@ -190,23 +190,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1810
-    protein_g: 12.6
+    energyKcal: 425
+    energyKj: 1780
+    protein_g: 12.5
     fat_g: 13.3
     satFat_g: 7.8
-    carbs_g: 69.4
-    fiber_g: 5.6
+    carbs_g: 66.8
+    fiber_g: 5.5
     sugar_g: 9.5
     sodium_mg: 1087
-    availableCarb_g: 63.8
+    availableCarb_g: 61.3
   glycemic:
     gi: 48
-    gl: 30
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 3
@@ -221,31 +221,31 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 7.6
-    nr: 30.4
-    lim: 22.8
+    nrf: 7.7
+    nr: 30.9
+    lim: 23.2
     penalties:
-      satFat: 9
+      satFat: 9.2
       freeSugar: 2.9
-      sodium: 10.9
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "whole-grain millet ramen noodles"
-        pct: 63
+        pct: 61
       - name: "reduced-fat coconut milk"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 29
-    magnesium: 28
+    magnesium: 27
     iron: 24
     copper: 23
     vitK: 20
     niacin: 20
   processing:
-    minimallyProcessedPct: 75
-    ultraProcessedPct: 21
+    minimallyProcessedPct: 73.3
+    ultraProcessedPct: 22.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -256,21 +256,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.043
+    load: 7.042
     estimatedShare: 0.478
     ratios:
-      oligos: 7.043
-      fructose: 1.942
+      oligos: 7.042
+      fructose: 1.922
       polyols: 0.347
       lactose: 0
     perServing:
       fructan_g: 1.304
       gos_g: 0.161
-      excessFructose_g: 0.291
+      excessFructose_g: 0.288
       lactose_g: 0
       sorbitol_g: 0.069
-      mannitol_g: 0.014
-      total_g: 1.839
+      mannitol_g: 0.011
+      total_g: 1.833
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

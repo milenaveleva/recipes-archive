@@ -138,9 +138,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 215
-    energyKj: 901
-    protein_g: 7.6
+    energyKcal: 205
+    energyKj: 857
+    protein_g: 7.5
     fat_g: 7.4
     satFat_g: 0.8
     carbs_g: 31
@@ -169,42 +169,42 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.8
-    nr: 76.3
-    lim: 14.5
+    nrf: 65.1
+    nr: 80.4
+    lim: 15.3
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 1.6
-      sodium: 11
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "frozen green peas"
-        pct: 38
+        pct: 35
       - name: "sunflower oil"
-        pct: 28
+        pct: 30
       - name: "potatoes"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 54
-    copper: 31
-    thiamin: 26
-    niacin: 25
-    manganese: 24
+    vitC: 57
+    copper: 32
+    thiamin: 27
+    niacin: 26
+    manganese: 26
+    vitK: 23
     vitB6: 23
-    vitK: 21
-    vitE: 20
-    folate: 17
+    folate: 19
+    vitE: 15
     riboflavin: 15
-    zinc: 14
-    potassium: 13
+    zinc: 15
+    potassium: 14
+    magnesium: 13
+    phosphorus: 13
     iron: 12
-    magnesium: 12
-    phosphorus: 12
   processing:
-    minimallyProcessedPct: 95.9
-    ultraProcessedPct: 4.1
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 4.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -219,16 +219,16 @@ nutrition:
     ratios:
       oligos: 10.926
       fructose: 2.375
-      polyols: 0.315
+      polyols: 0.148
       lactose: 0
     perServing:
       fructan_g: 2.053
       gos_g: 0.132
       excessFructose_g: 0.356
       lactose_g: 0
-      sorbitol_g: 0.063
-      mannitol_g: 0.045
-      total_g: 2.65
+      sorbitol_g: 0.03
+      mannitol_g: 0
+      total_g: 2.571
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -236,7 +236,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -249,16 +249,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 579
-    energyKj: 2422
-    protein_g: 36.6
+    energyKcal: 562
+    energyKj: 2353
+    protein_g: 36.4
     fat_g: 17.9
     satFat_g: 5.9
-    carbs_g: 72.6
+    carbs_g: 71.9
     fiber_g: 15.8
     sugar_g: 11.2
     sodium_mg: 474
-    availableCarb_g: 56.8
+    availableCarb_g: 56.1
   glycemic:
     gi: 40
     gl: 21
@@ -273,28 +273,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 6
     band: moderate
-    nrf: 46.4
-    nr: 55.6
-    lim: 9.2
+    nrf: 47.7
+    nr: 57.1
+    lim: 9.4
     penalties:
-      satFat: 5.1
-      freeSugar: 0.5
-      sodium: 3.6
+      satFat: 5.2
+      freeSugar: 0.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 37
+        pct: 35
       - name: "extra-firm tofu"
-        pct: 19
+        pct: 21
       - name: "French lentils"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -318,8 +318,8 @@ nutrition:
     vitK: 15
     choline: 11
   processing:
-    minimallyProcessedPct: 43
-    ultraProcessedPct: 36.6
+    minimallyProcessedPct: 42.3
+    ultraProcessedPct: 35.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -329,21 +329,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.509
-    estimatedShare: 0.133
+    load: 16.985
+    estimatedShare: 0.139
     ratios:
-      oligos: 17.509
-      fructose: 1.095
+      oligos: 16.985
+      fructose: 1.073
       polyols: 0.001
-      lactose: 1.478
+      lactose: 2.267
     perServing:
-      fructan_g: 3.112
+      fructan_g: 2.955
       gos_g: 0.794
-      excessFructose_g: 0.164
-      lactose_g: 1.478
+      excessFructose_g: 0.161
+      lactose_g: 2.267
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.548
+      total_g: 6.177
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

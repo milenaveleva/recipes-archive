@@ -49,9 +49,9 @@ ingredients:
     quantity: 1
     unit: tsp
     item: grated lemon zest
-    grams: 4.4
+    grams: 2
     milliliters: 4.92892
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -124,26 +124,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1173
+    energyKcal: 285
+    energyKj: 1191
     protein_g: 9.2
     fat_g: 17.1
     satFat_g: 2.4
-    carbs_g: 28.7
-    fiber_g: 7
+    carbs_g: 28.4
+    fiber_g: 7.1
     sugar_g: 14.6
     sodium_mg: 72
-    availableCarb_g: 18.1
+    availableCarb_g: 17.8
   glycemic:
-    gi: 44
+    gi: 43
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 44
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -155,9 +155,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 87.4
-    nr: 99.1
-    lim: 11.7
+    nrf: 86.1
+    nr: 97.6
+    lim: 11.5
     penalties:
       satFat: 4.2
       freeSugar: 6.3
@@ -169,7 +169,7 @@ nutrition:
       - name: "cauliflower"
         pct: 21
       - name: "egg"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -205,18 +205,18 @@ nutrition:
     load: 35.213
     estimatedShare: 0.002
     ratios:
-      oligos: 3.972
-      fructose: 5.892
+      oligos: 3.988
+      fructose: 5.899
       polyols: 35.213
       lactose: 0
     perServing:
-      fructan_g: 0.752
+      fructan_g: 0.755
       gos_g: 0.043
-      excessFructose_g: 0.884
+      excessFructose_g: 0.885
       lactose_g: 0
       sorbitol_g: 0.016
       mannitol_g: 7.043
-      total_g: 8.737
+      total_g: 8.741
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

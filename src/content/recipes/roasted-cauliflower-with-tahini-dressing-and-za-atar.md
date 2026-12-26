@@ -130,8 +130,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1236
+    energyKcal: 299
+    energyKj: 1249
     protein_g: 7.1
     fat_g: 24.8
     satFat_g: 3.6
@@ -161,17 +161,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.8
-    nr: 88.8
-    lim: 8
+    nrf: 79.9
+    nr: 87.8
+    lim: 7.9
     penalties:
-      satFat: 6.1
+      satFat: 6
       freeSugar: 0.3
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 61
+        pct: 60
       - name: "cauliflower"
         pct: 20
       - name: "tahini"
@@ -196,7 +196,7 @@ nutrition:
     magnesium: 13
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 93
+    minimallyProcessedPct: 92.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -208,18 +208,18 @@ nutrition:
     load: 35.213
     estimatedShare: 0
     ratios:
-      oligos: 3.872
+      oligos: 3.889
       fructose: 1.644
       polyols: 35.213
       lactose: 0
     perServing:
-      fructan_g: 0.706
+      fructan_g: 0.709
       gos_g: 0.114
       excessFructose_g: 0.247
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 7.043
-      total_g: 8.109
+      total_g: 8.112
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

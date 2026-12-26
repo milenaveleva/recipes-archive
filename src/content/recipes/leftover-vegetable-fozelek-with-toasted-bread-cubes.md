@@ -134,23 +134,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1619
-    protein_g: 14
-    fat_g: 15.7
+    energyKcal: 374
+    energyKj: 1566
+    protein_g: 13.6
+    fat_g: 15.6
     satFat_g: 2.1
-    carbs_g: 53.3
-    fiber_g: 13.1
-    sugar_g: 12.7
+    carbs_g: 51.3
+    fiber_g: 10.5
+    sugar_g: 11.9
     sodium_mg: 843
-    availableCarb_g: 37.7
+    availableCarb_g: 38.4
   glycemic:
     gi: 55
     gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 58
   nutriScore:
     grade: B
     points: 1
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57
-    nr: 70.4
-    lim: 13.4
+    nrf: 54.5
+    nr: 68.3
+    lim: 13.8
     penalties:
       satFat: 2.8
       freeSugar: 1.2
-      sodium: 9.5
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
-        pct: 33
+        pct: 32
       - name: "mixed vegetables"
         pct: 22
       - name: "sunflower oil"
@@ -185,11 +185,11 @@ nutrition:
   micronutrients:
     vitK: 112
     manganese: 82
-    vitE: 52
     vitA: 50
+    vitE: 46
     niacin: 44
     copper: 40
-    thiamin: 36
+    thiamin: 37
     selenium: 29
     vitC: 28
     magnesium: 23
@@ -203,8 +203,8 @@ nutrition:
     potassium: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 60.7
-    ultraProcessedPct: 39.3
+    minimallyProcessedPct: 61.1
+    ultraProcessedPct: 38.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -219,29 +219,29 @@ nutrition:
     load: 11.903
     estimatedShare: 0
     ratios:
-      oligos: 11.662
+      oligos: 11.689
       fructose: 4.84
       polyols: 11.903
       lactose: 0.073
     perServing:
-      fructan_g: 2.173
+      fructan_g: 2.179
       gos_g: 0.3
       excessFructose_g: 0.726
       lactose_g: 0.073
       sorbitol_g: 0.257
       mannitol_g: 2.381
-      total_g: 5.909
+      total_g: 5.914
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

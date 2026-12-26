@@ -139,12 +139,12 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1588
-    protein_g: 34.7
+    energyKcal: 371
+    energyKj: 1551
+    protein_g: 33.3
     fat_g: 19.9
     satFat_g: 2.7
-    carbs_g: 15.7
+    carbs_g: 16.4
     fiber_g: 3.8
     sugar_g: 3.5
     sodium_mg: 573
@@ -163,34 +163,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.6
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 6
     band: moderate
-    nrf: 43.9
-    nr: 54.7
-    lim: 10.8
+    nrf: 43.2
+    nr: 54.3
+    lim: 11
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 0.6
-      sodium: 6.6
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "cod fillet"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 24
       - name: "flaked almonds"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 76
-    vitE: 46
-    niacin: 46
+    niacin: 45
+    vitE: 42
     manganese: 37
     copper: 25
     magnesium: 24
@@ -205,8 +205,8 @@ nutrition:
     vitB6: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 83.4
+    ultraProcessedPct: 16.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -243,6 +243,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

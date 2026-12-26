@@ -62,8 +62,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1697
+    energyKcal: 420
+    energyKj: 1756
     protein_g: 16.5
     fat_g: 9.6
     satFat_g: 4
@@ -92,21 +92,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.6
-    nr: 55.3
-    lim: 18.7
+    nrf: 35.4
+    nr: 53.4
+    lim: 18.1
     penalties:
-      satFat: 4.9
-      freeSugar: 12.8
-      sodium: 1
+      satFat: 4.8
+      freeSugar: 12.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "mango"
-        pct: 37
+        pct: 38
       - name: "Greek yogurt"
-        pct: 36
+        pct: 35
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -129,7 +129,7 @@ nutrition:
     magnesium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 88.8
+    minimallyProcessedPct: 89.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -144,15 +144,15 @@ nutrition:
       oligos: 0.233
       fructose: 51.835
       polyols: 0
-      lactose: 3.912
+      lactose: 6
     perServing:
       fructan_g: 0.037
       gos_g: 0.033
       excessFructose_g: 7.775
-      lactose_g: 3.912
+      lactose_g: 6
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 11.757
+      total_g: 13.845
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

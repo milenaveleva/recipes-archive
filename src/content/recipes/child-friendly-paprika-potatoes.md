@@ -114,19 +114,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 339
-    energyKj: 1420
-    protein_g: 6.7
-    fat_g: 14.8
+    energyKcal: 322
+    energyKj: 1346
+    protein_g: 6.5
+    fat_g: 14.7
     satFat_g: 1.2
-    carbs_g: 47.8
-    fiber_g: 7.6
-    sugar_g: 6.3
+    carbs_g: 44.4
+    fiber_g: 7.3
+    sugar_g: 6.1
     sodium_mg: 115
-    availableCarb_g: 40.2
+    availableCarb_g: 37.1
   glycemic:
-    gi: 64
-    gl: 25
+    gi: 63
+    gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.9
-    nr: 61.6
-    lim: 3.8
+    nrf: 59.3
+    nr: 63.2
+    lim: 4
     penalties:
-      satFat: 1.7
-      freeSugar: 0.5
-      sodium: 1.5
+      satFat: 1.8
+      freeSugar: 0.6
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "potato"
-        pct: 45
+        pct: 42
       - name: "rapeseed oil"
-        pct: 37
+        pct: 39
       - name: "tomato passata"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -167,9 +167,9 @@ nutrition:
     vitC: 47
     vitB6: 47
     copper: 45
-    vitE: 35
     potassium: 32
-    niacin: 30
+    vitE: 31
+    niacin: 29
     manganese: 26
     iron: 20
     magnesium: 19
@@ -180,7 +180,7 @@ nutrition:
     vitA: 11
     folate: 11
   processing:
-    minimallyProcessedPct: 92.7
+    minimallyProcessedPct: 92.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -208,10 +208,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

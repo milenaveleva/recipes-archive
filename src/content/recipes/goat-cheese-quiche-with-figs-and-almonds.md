@@ -109,12 +109,12 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1123
-    protein_g: 7.4
+    energyKcal: 263
+    energyKj: 1102
+    protein_g: 7.3
     fat_g: 18.3
     satFat_g: 3.8
-    carbs_g: 18.8
+    carbs_g: 19
     fiber_g: 3.2
     sugar_g: 3.6
     sodium_mg: 81
@@ -139,26 +139,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.6
-    nr: 34
-    lim: 8.4
+    nrf: 25.7
+    nr: 34.3
+    lim: 8.6
     penalties:
-      satFat: 7.1
+      satFat: 7.2
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
       - name: "whole-wheat flour"
-        pct: 26
+        pct: 25
       - name: "fresh goat cheese"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
-    vitE: 29
+    vitE: 28
     copper: 17
     niacin: 15
     selenium: 15
@@ -194,11 +194,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

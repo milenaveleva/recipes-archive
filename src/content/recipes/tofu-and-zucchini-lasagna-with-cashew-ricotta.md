@@ -193,23 +193,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2195
-    protein_g: 31.8
+    energyKcal: 536
+    energyKj: 2244
+    protein_g: 31.7
     fat_g: 28.9
     satFat_g: 4.7
-    carbs_g: 42.5
+    carbs_g: 42
     fiber_g: 9.4
     sugar_g: 12.2
     sodium_mg: 368
-    availableCarb_g: 33.1
+    availableCarb_g: 32.6
   glycemic:
     gi: 21
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: 0
@@ -224,21 +224,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54
-    nr: 63.4
-    lim: 9.5
+    nrf: 52.7
+    nr: 62
+    lim: 9.3
     penalties:
-      satFat: 4.5
-      freeSugar: 2
-      sodium: 3.1
+      satFat: 4.4
+      freeSugar: 1.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 44
+        pct: 46
       - name: "extra-firm tofu"
-        pct: 22
+        pct: 23
       - name: "brown lentils"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -262,7 +262,7 @@ nutrition:
     vitC: 17
     vitA: 13
   processing:
-    minimallyProcessedPct: 63.9
+    minimallyProcessedPct: 64
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -271,32 +271,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.469
-    estimatedShare: 0.84
+    load: 10.468
+    estimatedShare: 0.841
     ratios:
-      oligos: 10.469
+      oligos: 10.468
       fructose: 0.958
-      polyols: 0.009
+      polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 1.222
+      fructan_g: 1.221
       gos_g: 1.486
       excessFructose_g: 0.144
       lactose_g: 0.001
-      sorbitol_g: 0.002
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.854
+      total_g: 2.852
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

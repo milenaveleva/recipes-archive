@@ -138,8 +138,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 561
+    energyKcal: 138
+    energyKj: 578
     protein_g: 2.1
     fat_g: 7.3
     satFat_g: 0.8
@@ -169,19 +169,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.4
-    nr: 30.4
-    lim: 20.1
+    nrf: 10.1
+    nr: 29.5
+    lim: 19.5
     penalties:
-      satFat: 3
-      freeSugar: 16.2
+      satFat: 2.9
+      freeSugar: 15.7
       sodium: 0.8
     coverage: 1
     energySources:
-      - name: "almond flour"
-        pct: 32
       - name: "raw honey"
-        pct: 30
+        pct: 32
+      - name: "almond flour"
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -223,7 +223,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

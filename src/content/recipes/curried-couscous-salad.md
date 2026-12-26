@@ -155,9 +155,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp curry powder
@@ -197,7 +197,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic, pressed
@@ -222,19 +222,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 659
-    energyKj: 2757
-    protein_g: 21.7
-    fat_g: 23.6
-    satFat_g: 3.6
-    carbs_g: 96.9
-    fiber_g: 11.1
-    sugar_g: 14.1
+    energyKcal: 651
+    energyKj: 2722
+    protein_g: 21.1
+    fat_g: 23.5
+    satFat_g: 3.8
+    carbs_g: 94.4
+    fiber_g: 11.3
+    sugar_g: 13.8
     sodium_mg: 27
-    availableCarb_g: 85.4
+    availableCarb_g: 82.8
   glycemic:
     gi: 56
-    gl: 46
+    gl: 45
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -253,19 +253,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.4
-    nr: 43.7
-    lim: 4.4
+    nrf: 39.8
+    nr: 44.3
+    lim: 4.5
     penalties:
-      satFat: 2.7
-      freeSugar: 1.4
+      satFat: 2.9
+      freeSugar: 1.5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "couscous"
-        pct: 43
+        pct: 42
       - name: "cashews"
-        pct: 20
+        pct: 21
       - name: "olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -273,19 +273,19 @@ nutrition:
   micronutrients:
     copper: 104
     manganese: 104
-    vitK: 94
+    vitK: 93
     vitC: 76
-    niacin: 51
+    niacin: 50
     magnesium: 36
     thiamin: 30
-    iron: 30
     folate: 29
+    iron: 29
     zinc: 29
     pantothenicAcid: 28
     phosphorus: 28
     vitB6: 26
     vitA: 22
-    vitE: 19
+    vitE: 21
     selenium: 18
     riboflavin: 16
     potassium: 16
@@ -299,21 +299,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.201
+    load: 12.2
     estimatedShare: 0.256
     ratios:
-      oligos: 12.201
-      fructose: 2.867
-      polyols: 0.138
+      oligos: 12.2
+      fructose: 2.861
+      polyols: 0.713
       lactose: 0
     perServing:
       fructan_g: 2.05
       gos_g: 1.158
-      excessFructose_g: 0.43
+      excessFructose_g: 0.429
       lactose_g: 0
-      sorbitol_g: 0.011
-      mannitol_g: 0.028
-      total_g: 3.676
+      sorbitol_g: 0.026
+      mannitol_g: 0.143
+      total_g: 3.805
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

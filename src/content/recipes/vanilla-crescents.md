@@ -67,8 +67,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 505
+    energyKcal: 119
+    energyKj: 500
     protein_g: 2.1
     fat_g: 8.2
     satFat_g: 1.1
@@ -97,21 +97,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13
-    nr: 22.2
-    lim: 9.2
+    nrf: 13.1
+    nr: 22.4
+    lim: 9.3
     penalties:
-      satFat: 4.6
-      freeSugar: 4.5
+      satFat: 4.7
+      freeSugar: 4.6
       sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 41
       - name: "whole-wheat flour"
-        pct: 29
+        pct: 27
       - name: "walnuts"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

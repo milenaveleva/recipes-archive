@@ -68,8 +68,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1271
+    energyKcal: 293
+    energyKj: 1225
     protein_g: 9.9
     fat_g: 11.8
     satFat_g: 3.7
@@ -96,21 +96,21 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.4
-    nr: 62
-    lim: 14.6
+    nrf: 49.2
+    nr: 64.3
+    lim: 15.1
     penalties:
-      satFat: 6.1
+      satFat: 6.3
       freeSugar: 0.7
-      sodium: 7.8
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "whole-wheat tortilla"
-        pct: 61
+        pct: 60
       - name: "hummus"
-        pct: 26
+        pct: 27
       - name: "beefsteak tomato"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,8 +134,8 @@ nutrition:
     calcium: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 13.2
-    ultraProcessedPct: 61.2
+    minimallyProcessedPct: 13.5
+    ultraProcessedPct: 59.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -145,27 +145,25 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.378
+    load: 3.381
     estimatedShare: 0.595
     ratios:
-      oligos: 3.378
+      oligos: 3.381
       fructose: 2.154
-      polyols: 0.55
+      polyols: 1.573
       lactose: 0
     perServing:
       fructan_g: 0.605
       gos_g: 0.366
       excessFructose_g: 0.323
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.11
-      total_g: 1.404
+      sorbitol_g: 0.032
+      mannitol_g: 0.315
+      total_g: 1.641
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

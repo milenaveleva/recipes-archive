@@ -93,8 +93,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 664
+    energyKcal: 158
+    energyKj: 659
     protein_g: 3.3
     fat_g: 10.9
     satFat_g: 4.3
@@ -124,18 +124,18 @@ nutrition:
     score: 4
     band: low
     nrf: 9.2
-    nr: 29.9
-    lim: 20.7
+    nr: 30.1
+    lim: 20.9
     penalties:
-      satFat: 13.6
-      freeSugar: 6.8
+      satFat: 13.7
+      freeSugar: 6.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 53
+        pct: 52
       - name: "tahini"
-        pct: 24
+        pct: 25
       - name: "Greek yogurt"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -146,8 +146,8 @@ nutrition:
     iron: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 46.6
-    ultraProcessedPct: 53.4
+    minimallyProcessedPct: 48.2
+    ultraProcessedPct: 51.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -157,21 +157,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.392
-    estimatedShare: 0.434
+    load: 0.4
+    estimatedShare: 1
     ratios:
       oligos: 0.392
       fructose: 0.075
       polyols: 0
-      lactose: 0.261
+      lactose: 0.4
     perServing:
       fructan_g: 0.051
       gos_g: 0.067
       excessFructose_g: 0.011
-      lactose_g: 0.261
+      lactose_g: 0.4
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.39
+      total_g: 0.529
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

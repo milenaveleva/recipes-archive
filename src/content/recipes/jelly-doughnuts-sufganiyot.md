@@ -126,7 +126,7 @@ ingredients:
     milliliters: 1000
     fdcId: 84006159
     matchConfidence: high
-    eatenFraction: 0.05
+    eatenFraction: 0.032
     cooking: fried
   - raw: 99 g sugar
     group: Topping & Filling
@@ -158,10 +158,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 165
-    energyKj: 689
+    energyKcal: 156
+    energyKj: 652
     protein_g: 2
-    fat_g: 5.8
+    fat_g: 4.7
     satFat_g: 0.6
     carbs_g: 26.6
     fiber_g: 0.8
@@ -188,29 +188,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.2
-    nr: 14.5
-    lim: 19.7
+    nrf: -6.6
+    nr: 13.9
+    lim: 20.6
     penalties:
-      satFat: 1.9
-      freeSugar: 17.3
-      sodium: 0.4
+      satFat: 1.8
+      freeSugar: 18.3
+      sodium: 0.5
     coverage: 1
     energySources:
-      - name: "canola oil"
-        pct: 26
       - name: "brown rice flour"
-        pct: 24
+        pct: 25
       - name: "strawberry jam"
-        pct: 22
+        pct: 23
+      - name: "canola oil"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 20
     thiamin: 10
   processing:
-    minimallyProcessedPct: 75.8
-    ultraProcessedPct: 22.1
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 23.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -225,7 +225,7 @@ nutrition:
     ratios:
       oligos: 0.04
       fructose: 0
-      polyols: 0.002
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.003

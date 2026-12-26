@@ -64,7 +64,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: flaked almonds
-    grams: 20
+    grams: 17.3
     milliliters: 44.3604
     fdcId: 83140870
     matchConfidence: high
@@ -94,12 +94,12 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1368
-    protein_g: 4.9
-    fat_g: 15.4
+    energyKcal: 329
+    energyKj: 1376
+    protein_g: 4.7
+    fat_g: 15.2
     satFat_g: 1.7
-    carbs_g: 43.8
+    carbs_g: 43.9
     fiber_g: 2.1
     sugar_g: 10
     sodium_mg: 14
@@ -122,14 +122,14 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 17.3
-    nr: 25.9
-    lim: 8.6
+    score: 4
+    band: low
+    nrf: 16.7
+    nr: 25.2
+    lim: 8.5
     penalties:
-      satFat: 2.6
-      freeSugar: 5.9
+      satFat: 2.5
+      freeSugar: 5.8
       sodium: 0.2
     coverage: 1
     energySources:
@@ -138,22 +138,22 @@ nutrition:
       - name: "sunflower oil"
         pct: 32
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 79
-    vitE: 41
+    manganese: 78
+    vitE: 40
     niacin: 21
-    copper: 19
     vitB6: 18
+    copper: 18
     magnesium: 15
     thiamin: 14
     phosphorus: 14
     pantothenicAcid: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 96.2
+    minimallyProcessedPct: 96.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -165,18 +165,18 @@ nutrition:
     load: 4.037
     estimatedShare: 0
     ratios:
-      oligos: 0.894
+      oligos: 0.883
       fructose: 4.037
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.066
+      fructan_g: 0.063
       gos_g: 0.202
       excessFructose_g: 0.605
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.874
+      total_g: 0.87
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

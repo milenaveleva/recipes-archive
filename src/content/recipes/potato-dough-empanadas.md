@@ -137,12 +137,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 147
-    energyKj: 615
-    protein_g: 2.6
+    energyKcal: 145
+    energyKj: 605
+    protein_g: 2.5
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 34.6
+    carbs_g: 34.5
     fiber_g: 2.6
     sugar_g: 2.1
     sodium_mg: 7
@@ -161,15 +161,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
     score: 7
     band: moderate
-    nrf: 50.9
-    nr: 51.3
+    nrf: 51.8
+    nr: 52.2
     lim: 0.4
     penalties:
       satFat: 0.2
@@ -178,7 +178,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potato starch"
-        pct: 46
+        pct: 47
       - name: "potatoes"
         pct: 39
       - name: "black beans, dry, soaked and cooked"
@@ -219,12 +219,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

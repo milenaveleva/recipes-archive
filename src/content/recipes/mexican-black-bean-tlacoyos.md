@@ -134,16 +134,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2050
-    protein_g: 16.9
+    energyKcal: 478
+    energyKj: 2001
+    protein_g: 16.7
     fat_g: 16.1
     satFat_g: 5.1
-    carbs_g: 72.5
+    carbs_g: 71.8
     fiber_g: 10.3
     sugar_g: 4.7
     sodium_mg: 481
-    availableCarb_g: 62.1
+    availableCarb_g: 61.5
   glycemic:
     gi: 43
     gl: 26
@@ -165,19 +165,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30
-    nr: 39.6
-    lim: 9.6
+    nrf: 30.2
+    nr: 40
+    lim: 9.8
     penalties:
-      satFat: 5.2
+      satFat: 5.4
       freeSugar: 0.1
-      sodium: 4.3
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "masa harina"
         pct: 47
       - name: "black beans"
-        pct: 19
+        pct: 17
       - name: "feta cheese"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -199,12 +199,12 @@ nutrition:
     calcium: 18
     vitC: 17
     potassium: 16
-    vitE: 15
+    vitE: 12
     pantothenicAcid: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 83.9
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 83.7
+    ultraProcessedPct: 2.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

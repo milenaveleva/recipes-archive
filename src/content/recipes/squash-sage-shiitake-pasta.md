@@ -137,19 +137,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 485
-    energyKj: 2028
-    protein_g: 16.8
+    energyKcal: 484
+    energyKj: 2026
+    protein_g: 16.7
     fat_g: 13.5
     satFat_g: 2.1
-    carbs_g: 83.3
+    carbs_g: 80.7
     fiber_g: 13.4
-    sugar_g: 10.2
+    sugar_g: 10.1
     sodium_mg: 15
-    availableCarb_g: 69.9
+    availableCarb_g: 67.3
   glycemic:
     gi: 51
-    gl: 34
+    gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -168,8 +168,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.2
-    nr: 64.4
+    nrf: 61.6
+    nr: 63.9
     lim: 2.3
     penalties:
       satFat: 2.1
@@ -178,7 +178,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 58
+        pct: 57
       - name: "butternut squash"
         pct: 12
       - name: "extra virgin olive oil"
@@ -196,9 +196,9 @@ nutrition:
     pantothenicAcid: 39
     phosphorus: 37
     zinc: 35
-    thiamin: 33
     vitC: 32
-    vitE: 27
+    thiamin: 32
+    vitE: 25
     iron: 25
     riboflavin: 24
     folate: 21
@@ -213,12 +213,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.449
-    estimatedShare: 0.953
+    load: 8.361
+    estimatedShare: 0.963
     ratios:
       oligos: 8.358
       fructose: 2.269
-      polyols: 8.449
+      polyols: 8.361
       lactose: 0
     perServing:
       fructan_g: 1.59
@@ -226,8 +226,8 @@ nutrition:
       excessFructose_g: 0.34
       lactose_g: 0
       sorbitol_g: 0.016
-      mannitol_g: 1.69
-      total_g: 3.818
+      mannitol_g: 1.672
+      total_g: 3.8
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -239,6 +239,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

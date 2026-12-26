@@ -156,15 +156,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1899
+    energyKcal: 445
+    energyKj: 1860
     protein_g: 35
     fat_g: 16.8
     satFat_g: 3.2
     carbs_g: 41.8
     fiber_g: 6.5
     sugar_g: 9.4
-    sodium_mg: 565
+    sodium_mg: 561
     availableCarb_g: 34.7
   glycemic:
     gi: 60
@@ -187,17 +187,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 88.6
-    nr: 97.7
-    lim: 9.1
+    nrf: 93.5
+    nr: 102.8
+    lim: 9.2
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0.2
-      sodium: 5.4
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "fresh bluefin tuna"
-        pct: 40
+        pct: 39
       - name: "potatoes"
         pct: 25
       - name: "extra virgin olive oil"
@@ -205,30 +205,30 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitB12: 417
-    vitC: 142
-    niacin: 114
-    vitA: 89
-    selenium: 77
-    vitB6: 76
+    vitB12: 467
+    vitC: 150
+    niacin: 121
+    vitA: 98
+    selenium: 86
+    vitB6: 80
     vitK: 67
-    copper: 50
-    thiamin: 40
-    riboflavin: 38
-    vitE: 36
-    pantothenicAcid: 34
-    phosphorus: 34
+    copper: 49
+    thiamin: 43
+    pantothenicAcid: 41
+    riboflavin: 40
+    vitE: 33
     vitD: 32
-    magnesium: 28
-    potassium: 27
-    manganese: 24
-    iron: 22
+    phosphorus: 32
+    potassium: 29
+    magnesium: 27
+    manganese: 25
     choline: 21
-    folate: 15
-    zinc: 15
+    iron: 21
+    folate: 17
+    zinc: 14
   processing:
-    minimallyProcessedPct: 94.9
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 94.5
+    ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -257,7 +257,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -265,6 +264,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

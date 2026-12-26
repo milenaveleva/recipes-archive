@@ -92,14 +92,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 371
-    energyKj: 1554
-    protein_g: 23.3
+    energyKcal: 372
+    energyKj: 1555
+    protein_g: 22.3
     fat_g: 26.2
     satFat_g: 13.2
     carbs_g: 13.2
     fiber_g: 3.3
-    sugar_g: 9
+    sugar_g: 8.9
     sodium_mg: 253
     availableCarb_g: 9.9
   glycemic:
@@ -123,8 +123,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.9
-    nr: 55.6
+    nrf: 34.4
+    nr: 55.1
     lim: 20.7
     penalties:
       satFat: 17.7
@@ -133,7 +133,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 41
+        pct: 40
       - name: "trappista cheese"
         pct: 26
       - name: "extra virgin olive oil"
@@ -145,7 +145,7 @@ nutrition:
     vitC: 51
     riboflavin: 33
     vitB6: 33
-    niacin: 32
+    niacin: 31
     calcium: 27
     manganese: 26
     folate: 20
@@ -159,8 +159,8 @@ nutrition:
     thiamin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 69
-    ultraProcessedPct: 31
+    minimallyProcessedPct: 69.6
+    ultraProcessedPct: 30.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -171,26 +171,25 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.376
+    load: 3.364
     estimatedShare: 0
     ratios:
-      oligos: 3.376
+      oligos: 3.364
       fructose: 3.353
       polyols: 0
       lactose: 3.068
     perServing:
-      fructan_g: 0.614
+      fructan_g: 0.611
       gos_g: 0.092
       excessFructose_g: 0.503
       lactose_g: 3.068
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.276
+      total_g: 4.274
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

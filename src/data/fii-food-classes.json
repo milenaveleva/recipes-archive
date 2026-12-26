@@ -80,6 +80,11 @@
    "fs": 1,
    "fsRule": "juice"
   },
+  "167749": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "fv": true
+  },
   "167750": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -103,8 +108,6 @@
    "fv": true
   },
   "167759": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "167760": {
@@ -113,11 +116,6 @@
    "fv": true
   },
   "167761": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
-  "167762": {
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true
@@ -145,10 +143,6 @@
    "fs": 0.25,
    "fsRule": "puree",
    "fv": true
-  },
-  "167774": {
-   "fs": 1,
-   "fsRule": "juice"
   },
   "167776": {
    "fs": 0,
@@ -395,8 +389,6 @@
    "fv": true
   },
   "168387": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "168389": {
@@ -489,8 +481,6 @@
    "fv": true
   },
   "168427": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "168429": {
@@ -763,8 +753,6 @@
    "fv": true
   },
   "168573": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "168574": {
@@ -1648,10 +1636,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "169593": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
   "169640": {
    "fs": 1,
    "fsRule": "sweetener"
@@ -1760,8 +1744,7 @@
   },
   "169745": {
    "fs": 0,
-   "fsRule": "intact-plant",
-   "trans": "natural"
+   "fsRule": "intact-plant"
   },
   "169747": {
    "fs": 0,
@@ -1851,8 +1834,6 @@
    "fv": true
   },
   "169909": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "169910": {
@@ -2229,8 +2210,6 @@
    "fv": true
   },
   "170059": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "170061": {
@@ -2584,8 +2563,6 @@
    "fv": true
   },
   "170410": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "170412": {
@@ -2633,8 +2610,6 @@
    "fv": true
   },
   "170432": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "170443": {
@@ -3051,8 +3026,6 @@
    "fsRule": "intact-plant"
   },
   "170934": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "aromatic": true
   },
   "170935": {
@@ -3065,9 +3038,6 @@
    "aromatic": true
   },
   "171027": {
-   "trans": "industrial"
-  },
-  "171031": {
    "trans": "industrial"
   },
   "171167": {
@@ -3098,11 +3068,9 @@
   "171245": {
    "fs": 0,
    "fsRule": "plain-dairy",
-   "trans": "natural",
    "matrix": "cheese"
   },
   "171250": {
-   "trans": "natural",
    "matrix": "cheese"
   },
   "171251": {
@@ -3158,10 +3126,6 @@
    "fs": 0,
    "fsRule": "plain-dairy"
   },
-  "171315": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
   "171317": {
    "fs": 0,
    "fsRule": "intact-plant"
@@ -3178,10 +3142,6 @@
    "fs": 0,
    "fsRule": "intact-plant",
    "trans": "natural"
-  },
-  "171322": {
-   "fs": 0,
-   "fsRule": "intact-plant"
   },
   "171323": {
    "fs": 0,
@@ -3502,6 +3462,8 @@
    "trans": "natural"
   },
   "172192": {
+   "fs": 0,
+   "fsRule": "plain-dairy",
    "trans": "natural"
   },
   "172197": {
@@ -3552,9 +3514,6 @@
   "172238": {
    "fs": 0,
    "fsRule": "intact-plant"
-  },
-  "172337": {
-   "trans": "industrial"
   },
   "172420": {
    "fs": 0,
@@ -3746,9 +3705,6 @@
    "fsRule": "step5:grain"
   },
   "173262": {
-   "trans": "natural"
-  },
-  "173412": {
    "trans": "natural"
   },
   "173414": {
@@ -3992,8 +3948,6 @@
    "fsRule": "step5:same-fruit"
   },
   "173963": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "173964": {
@@ -4118,10 +4072,6 @@
    "fsRule": "intact-plant"
   },
   "174294": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
-  "174300": {
    "fs": 0,
    "fsRule": "intact-plant"
   },
@@ -4504,11 +4454,6 @@
   "2647443": {
    "matrix": "cheese"
   },
-  "2685568": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
   "2685569": {
    "fv": true
   },
@@ -4546,8 +4491,7 @@
   },
   "2710828": {
    "fs": 0,
-   "fsRule": "intact-plant",
-   "trans": "natural"
+   "fsRule": "intact-plant"
   },
   "2710830": {
    "fs": 0,
@@ -4734,7 +4678,7 @@
    "fv": true
   },
   "9000121": {
-   "fs": 0.1,
+   "fs": 0.76,
    "fsRule": "step5:vegetable"
   },
   "9000122": {
@@ -4861,8 +4805,6 @@
    "fv": true
   },
   "9000158": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "9000160": {
@@ -4940,6 +4882,11 @@
   "9000184": {
    "fs": 0,
    "fsRule": "intact-plant"
+  },
+  "9000186": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "fv": true
   },
   "81001002": {
    "fs": 0,
@@ -5446,10 +5393,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "81004056": {
-   "fs": 1,
-   "fsRule": "juice"
-  },
   "81004057": {
    "fs": 0,
    "fsRule": "intact-plant"
@@ -5609,10 +5552,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "81005042": {
-   "fs": 0.25,
-   "fsRule": "puree"
-  },
   "81005044": {
    "fs": 0,
    "fsRule": "intact-plant"
@@ -5729,11 +5668,6 @@
   "81006053": {
    "fv": true
   },
-  "81006054": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
   "81006056": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -5743,11 +5677,6 @@
    "fv": true
   },
   "81006060": {
-   "fv": true
-  },
-  "81006061": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "81006063": {
@@ -5867,11 +5796,6 @@
    "fv": true
   },
   "81006117": {
-   "fv": true
-  },
-  "81006119": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "81006120": {
@@ -6007,8 +5931,6 @@
    "fv": true
   },
   "81006179": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "81006180": {
@@ -6110,11 +6032,6 @@
    "fv": true
   },
   "81006232": {
-   "fv": true
-  },
-  "81006233": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "81006235": {
@@ -6290,6 +6207,9 @@
   "81006337": {
    "fs": 0,
    "fsRule": "intact-plant",
+   "fv": true
+  },
+  "81006347": {
    "fv": true
   },
   "81006353": {
@@ -6502,8 +6422,6 @@
    "fv": true
   },
   "81007056": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "81007057": {
@@ -6857,9 +6775,6 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "81008031": {
-   "fv": true
-  },
   "81008033": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -7045,9 +6960,6 @@
   "81009059": {
    "fv": true
   },
-  "81010154": {
-   "trans": "natural"
-  },
   "81010386": {
    "fs": 1,
    "fsRule": "added-to-animal-food"
@@ -7071,8 +6983,7 @@
   },
   "81012013": {
    "fs": 0,
-   "fsRule": "plain-dairy",
-   "trans": "natural"
+   "fsRule": "plain-dairy"
   },
   "81012017": {
    "fs": 0,
@@ -7093,9 +7004,6 @@
    "fsRule": "plain-dairy",
    "trans": "natural",
    "matrix": "fermented-milk"
-  },
-  "81014026": {
-   "trans": "industrial"
   },
   "81016001": {
    "fs": 1,
@@ -7122,10 +7030,6 @@
    "fsRule": "non-dairy-drink"
   },
   "81016012": {
-   "fs": 1,
-   "fsRule": "non-dairy-drink"
-  },
-  "81016016": {
    "fs": 1,
    "fsRule": "non-dairy-drink"
   },
@@ -7241,10 +7145,6 @@
    "fs": 0.25,
    "fsRule": "puree"
   },
-  "81017071": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
   "81017076": {
    "fs": 0.25,
    "fsRule": "puree"
@@ -7306,7 +7206,7 @@
    "fsRule": "step5:vegetable"
   },
   "81017109": {
-   "fs": 0.4,
+   "fs": 0,
    "fsRule": "step5:vegetable"
   },
   "81017111": {
@@ -7553,10 +7453,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "82009570": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
   "82009612": {
    "fs": 0,
    "fsRule": "intact-plant"
@@ -7628,84 +7524,24 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "82011101": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011102": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011105": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011107": {
-   "fs": 0.56,
-   "fsRule": "step5:vegetable"
-  },
-  "82011111": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "82011112": {
    "fs": 0.47,
-   "fsRule": "step5:vegetable"
-  },
-  "82011115": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011120": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011121": {
-   "fs": 0.37,
-   "fsRule": "step5:vegetable"
-  },
-  "82011122": {
-   "fs": 0,
    "fsRule": "step5:vegetable"
   },
   "82011132": {
    "fs": 0.46,
    "fsRule": "step5:vegetable"
   },
-  "82011140": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011158": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "82011159": {
    "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011164": {
-   "fs": 0.03,
    "fsRule": "step5:vegetable"
   },
   "82011166": {
    "fs": 0.15,
    "fsRule": "step5:vegetable"
   },
-  "82011167": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011168": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "82011169": {
    "fs": 0.21,
-   "fsRule": "step5:vegetable"
-  },
-  "82011170": {
-   "fs": 0.52,
    "fsRule": "step5:vegetable"
   },
   "82011171": {
@@ -7720,27 +7556,7 @@
    "fs": 0,
    "fsRule": "step5:vegetable"
   },
-  "82011177": {
-   "fs": 0.51,
-   "fsRule": "step5:vegetable"
-  },
-  "82011178": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "82011179": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011182": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011191": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011192": {
    "fs": 0,
    "fsRule": "step5:vegetable"
   },
@@ -7752,27 +7568,11 @@
    "fs": 0,
    "fsRule": "step5:vegetable"
   },
-  "82011202": {
-   "fs": 0.84,
-   "fsRule": "step5:vegetable"
-  },
   "82011205": {
    "fs": 0,
    "fsRule": "step5:vegetable"
   },
-  "82011207": {
-   "fs": 0.59,
-   "fsRule": "step5:vegetable"
-  },
-  "82011208": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "82011210": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011212": {
    "fs": 0,
    "fsRule": "step5:vegetable"
   },
@@ -7784,31 +7584,11 @@
    "fs": 0,
    "fsRule": "step5:vegetable"
   },
-  "82011240": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011243": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "82011244": {
    "fs": 0,
    "fsRule": "step5:vegetable"
   },
-  "82011245": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011246": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "82011247": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "82011302": {
    "fs": 0,
    "fsRule": "step5:vegetable"
   },
@@ -8067,10 +7847,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "82015052": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
   "82015054": {
    "fs": 0,
    "fsRule": "intact-plant"
@@ -8235,11 +8011,6 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "82020056": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
   "82020062": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -8258,9 +8029,6 @@
   "82020078": {
    "fs": 0,
    "fsRule": "intact-plant",
-   "fv": true
-  },
-  "82020079": {
    "fv": true
   },
   "82020081": {
@@ -8312,11 +8080,6 @@
   "82020170": {
    "fs": 0.25,
    "fsRule": "puree",
-   "fv": true
-  },
-  "82020228": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "82020230": {
@@ -8592,10 +8355,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "82032140": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
   "82039220": {
    "fs": 0,
    "fsRule": "plain-dairy"
@@ -8604,10 +8363,6 @@
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true
-  },
-  "82051502": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "83110715": {
    "fs": 0,
@@ -8998,8 +8753,6 @@
    "fv": true
   },
   "83130332": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "83130334": {
@@ -9121,10 +8874,6 @@
    "fv": true
   },
   "83130837": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
-  "83130857": {
    "fs": 0,
    "fsRule": "intact-plant"
   },
@@ -9372,11 +9121,6 @@
    "fs": 0.46,
    "fsRule": "step5:driedFruit"
   },
-  "83140252": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
   "83140259": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -9613,11 +9357,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "83140826": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "trans": "natural"
-  },
   "83140838": {
    "fs": 0,
    "fsRule": "intact-plant"
@@ -9625,10 +9364,6 @@
   "83140846": {
    "fs": 0,
    "fsRule": "intact-plant"
-  },
-  "83140847": {
-   "fs": 0.25,
-   "fsRule": "puree"
   },
   "83140848": {
    "fs": 0,
@@ -9955,17 +9690,7 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "84000144": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
   "84000149": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
-  "84000155": {
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true
@@ -10051,11 +9776,6 @@
    "fsRule": "step5:grain",
    "trans": "industrial"
   },
-  "84001301": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
   "84001537": {
    "fs": 0.45,
    "fsRule": "step5:grain",
@@ -10090,11 +9810,6 @@
   "84001998": {
    "fs": 0,
    "fsRule": "step5:vegetable",
-   "fv": true
-  },
-  "84002015": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "84002239": {
@@ -10429,12 +10144,6 @@
    "fsRule": "puree",
    "trans": "natural"
   },
-  "84005946": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "trans": "natural",
-   "fv": true
-  },
   "84005972": {
    "fs": 0,
    "fsRule": "step5:vegetable"
@@ -10462,10 +10171,6 @@
    "trans": "natural"
   },
   "84006092": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
-  "84006096": {
    "fs": 0,
    "fsRule": "intact-plant"
   },
@@ -10884,6 +10589,11 @@
    "fsRule": "step5:vegetable",
    "trans": "industrial"
   },
+  "84008952": {
+   "fs": 0,
+   "fsRule": "intact-plant",
+   "fv": true
+  },
   "84008976": {
    "fs": 1,
    "fsRule": "sweetener"
@@ -10919,11 +10629,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "84009076": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "trans": "natural"
-  },
   "84009080": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -10941,11 +10646,6 @@
   },
   "84009176": {
    "trans": "natural"
-  },
-  "84009190": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
   },
   "84009193": {
    "fs": 0,
@@ -10994,10 +10694,6 @@
    "fs": 0,
    "fsRule": "intact-plant",
    "trans": "natural"
-  },
-  "84009536": {
-   "fs": 0,
-   "fsRule": "intact-plant"
   },
   "84009566": {
    "fs": 1,
@@ -11192,8 +10888,7 @@
   },
   "85000066": {
    "fs": 0,
-   "fsRule": "plain-dairy",
-   "trans": "natural"
+   "fsRule": "plain-dairy"
   },
   "85000067": {
    "fs": 0,
@@ -11249,7 +10944,6 @@
    "fsRule": "non-dairy-drink"
   },
   "85000532": {
-   "trans": "natural",
    "matrix": "cheese"
   },
   "85000556": {
@@ -11687,10 +11381,6 @@
    "fs": 0.65,
    "fsRule": "step5:vegetable",
    "trans": "industrial"
-  },
-  "86000480": {
-   "fs": 0,
-   "fsRule": "intact-plant"
   },
   "86000483": {
    "fs": 0,
@@ -12176,11 +11866,6 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "86001858": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
   "86001871": {
    "fs": 1,
    "fsRule": "juice"
@@ -12316,7 +12001,7 @@
    "fsRule": "step5:grain"
   },
   "87003711": {
-   "fs": 0.55,
+   "fs": 0,
    "fsRule": "step5:grain"
   },
   "87003900": {
@@ -12324,7 +12009,7 @@
    "fsRule": "intact-plant"
   },
   "87004065": {
-   "fs": 0.81,
+   "fs": 0.83,
    "fsRule": "step5:grain"
   },
   "87004066": {
@@ -13847,10 +13532,6 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "88714925": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
   "88715421": {
    "fv": true
   },
@@ -13925,9 +13606,6 @@
   "88759657": {
    "fs": 0,
    "fsRule": "step5:vegetable",
-   "trans": "industrial"
-  },
-  "88761244": {
    "trans": "industrial"
   },
   "88761651": {
@@ -14007,10 +13685,6 @@
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true
-  },
-  "88813271": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "88816439": {
    "fv": true
@@ -14411,10 +14085,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "89000153": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
   "89000154": {
    "fs": 0,
    "fsRule": "intact-plant"
@@ -14531,11 +14201,6 @@
    "fv": true
   },
   "89000344": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
-  "89000345": {
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true
@@ -14931,10 +14596,6 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "89011087": {
-   "fs": 0.25,
-   "fsRule": "puree"
-  },
   "89011090": {
    "fs": 0.25,
    "fsRule": "puree"
@@ -15079,11 +14740,6 @@
    "fv": true
   },
   "89028935": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
-  "89028936": {
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true
@@ -15555,7 +15211,7 @@
    "fsRule": "plant-milk-unsweetened"
   },
   "89033553": {
-   "fs": 0.92,
+   "fs": 0.95,
    "fsRule": "step5:vegetable"
   },
   "89033565": {
@@ -15956,11 +15612,6 @@
    "fv": true
   },
   "91000330": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
-  "91000333": {
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true
@@ -16545,10 +16196,6 @@
   "91003140": {
    "fs": 0,
    "fsRule": "intact-plant"
-  },
-  "91003602": {
-   "fs": 0.25,
-   "fsRule": "puree"
   },
   "91003759": {
    "fs": 0,
@@ -17163,11 +16810,6 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "92006068": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
   "92006072": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -17405,11 +17047,6 @@
   "92006741": {
    "fs": 0,
    "fsRule": "intact-plant"
-  },
-  "92006752": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
   },
   "92006791": {
    "fs": 0.25,
@@ -17801,8 +17438,6 @@
    "fv": true
   },
   "93000104": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "93000105": {
@@ -18043,10 +17678,6 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "94018342": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94019175": {
    "fs": 0,
    "fsRule": "plain-dairy"
@@ -18063,10 +17694,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "94028485": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94034164": {
    "fs": 1,
    "fsRule": "non-dairy-drink"
@@ -18074,9 +17701,6 @@
   "94035015": {
    "fs": 0.97,
    "fsRule": "step5:grain"
-  },
-  "94035139": {
-   "trans": "industrial"
   },
   "94037664": {
    "fs": 0,
@@ -18092,10 +17716,6 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "94041453": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94041507": {
    "fs": 0,
    "fsRule": "intact-plant"
@@ -18108,10 +17728,6 @@
   "94042736": {
    "fs": 1,
    "fsRule": "juice"
-  },
-  "94045065": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94046154": {
    "fs": 0,
@@ -18158,10 +17774,6 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "94068091": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
   "94070055": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -18183,10 +17795,6 @@
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true
-  },
-  "94075818": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94078037": {
    "fs": 1,
@@ -18235,10 +17843,6 @@
    "fs": 1,
    "fsRule": "juice"
   },
-  "94118208": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
   "94125538": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -18247,10 +17851,6 @@
   "94125651": {
    "fs": 0,
    "fsRule": "intact-plant"
-  },
-  "94125777": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
   },
   "94128345": {
    "fs": 0,
@@ -18359,10 +17959,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "94181361": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
   "94183107": {
    "fs": 0,
    "fsRule": "intact-plant"
@@ -18395,10 +17991,6 @@
   "94193259": {
    "fs": 1,
    "fsRule": "sweetener"
-  },
-  "94194847": {
-   "fs": 1,
-   "fsRule": "juice"
   },
   "94196707": {
    "fs": 1,
@@ -18500,10 +18092,6 @@
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true
-  },
-  "94229457": {
-   "fs": 0.62,
-   "fsRule": "step5:vegetable"
   },
   "94233731": {
    "fs": 0,
@@ -18609,10 +18197,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "94270931": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94272677": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -18635,22 +18219,10 @@
    "fs": 0,
    "fsRule": "plant-milk-unsweetened"
   },
-  "94286982": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
   "94288078": {
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true
-  },
-  "94292196": {
-   "fs": 0.67,
-   "fsRule": "step5:vegetable"
-  },
-  "94294990": {
-   "fs": 1,
-   "fsRule": "sweetener"
   },
   "94295455": {
    "fs": 0,
@@ -18680,10 +18252,6 @@
   "94305387": {
    "fs": 0,
    "fsRule": "intact-plant"
-  },
-  "94310583": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94311590": {
    "fs": 0,
@@ -18814,7 +18382,7 @@
    "fsRule": "intact-plant"
   },
   "94385687": {
-   "fs": 0.63,
+   "fs": 0.7,
    "fsRule": "step5:grain"
   },
   "94385854": {
@@ -18830,10 +18398,6 @@
    "fs": 0,
    "fsRule": "intact-plant",
    "fv": true
-  },
-  "94391711": {
-   "fs": 1,
-   "fsRule": "sweetener"
   },
   "94398114": {
    "fs": 0,
@@ -18859,14 +18423,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "94414937": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
-  "94415706": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94416866": {
    "fs": 0.78,
    "fsRule": "step5:vegetable",
@@ -18879,10 +18435,6 @@
   "94418941": {
    "fs": 1,
    "fsRule": "juice"
-  },
-  "94419034": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
   },
   "94419884": {
    "fs": 1,
@@ -18910,10 +18462,6 @@
    "fs": 0,
    "fsRule": "intact-plant",
    "trans": "natural"
-  },
-  "94429084": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94430625": {
    "fs": 0.25,
@@ -19054,10 +18602,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "94495419": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94499800": {
    "fs": 0,
    "fsRule": "intact-plant"
@@ -19110,10 +18654,6 @@
    "fs": 0,
    "fsRule": "plain-dairy",
    "matrix": "fermented-milk"
-  },
-  "94533788": {
-   "fs": 0.69,
-   "fsRule": "step5:vegetable"
   },
   "94538426": {
    "fs": 0,
@@ -19209,10 +18749,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "94579639": {
-   "fs": 0.5,
-   "fsRule": "last-resort"
-  },
   "94582357": {
    "fs": 1,
    "fsRule": "non-dairy-drink"
@@ -19221,21 +18757,9 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "94584157": {
-   "fs": 1,
-   "fsRule": "sweetener"
-  },
   "94584277": {
    "fs": 0,
    "fsRule": "intact-plant"
-  },
-  "94592910": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "94594651": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94597498": {
    "fs": 0,
@@ -19410,10 +18934,6 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "94686189": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94686916": {
    "fs": 0,
    "fsRule": "intact-plant"
@@ -19452,11 +18972,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "94708881": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
   "94710221": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -19482,10 +18997,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "94720981": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94730030": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -19506,10 +19017,6 @@
   "94741502": {
    "fs": 0,
    "fsRule": "intact-plant"
-  },
-  "94743468": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94743579": {
    "fs": 0.88,
@@ -19578,10 +19085,6 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "94775166": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94775277": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -19605,10 +19108,6 @@
   "94782659": {
    "fs": 0,
    "fsRule": "step5:grain"
-  },
-  "94783263": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94793608": {
    "fs": 1,
@@ -19694,8 +19193,7 @@
   },
   "94843627": {
    "fs": 0,
-   "fsRule": "intact-plant",
-   "trans": "natural"
+   "fsRule": "intact-plant"
   },
   "94844692": {
    "fs": 0,
@@ -19733,10 +19231,6 @@
    "fs": 0,
    "fsRule": "plain-dairy",
    "matrix": "fermented-milk"
-  },
-  "94857075": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
   },
   "94860438": {
    "fs": 1,
@@ -19897,10 +19391,6 @@
    "fs": 0,
    "fsRule": "intact-plant"
   },
-  "94970454": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
   "94974885": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -19954,8 +19444,6 @@
    "fv": true
   },
   "94993741": {
-   "fs": 0,
-   "fsRule": "intact-plant",
    "fv": true
   },
   "94994274": {
@@ -19967,10 +19455,6 @@
    "fsRule": "intact-plant"
   },
   "94997861": {
-   "fs": 0,
-   "fsRule": "step5:vegetable"
-  },
-  "94999175": {
    "fs": 0,
    "fsRule": "step5:vegetable"
   },
@@ -20262,10 +19746,6 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "95579158": {
-   "fs": 0,
-   "fsRule": "intact-plant"
-  },
   "95582829": {
    "fs": 0,
    "fsRule": "intact-plant"
@@ -20372,10 +19852,6 @@
    "fsRule": "plain-dairy",
    "trans": "natural",
    "matrix": "fermented-milk"
-  },
-  "95723239": {
-   "fs": 0,
-   "fsRule": "intact-plant"
   },
   "95729662": {
    "fs": 0,
@@ -20657,21 +20133,6 @@
    "fsRule": "intact-plant",
    "fv": true
   },
-  "96005620": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
-  "96005630": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
-  "96005640": {
-   "fs": 0,
-   "fsRule": "intact-plant",
-   "fv": true
-  },
   "96006020": {
    "fs": 0,
    "fsRule": "intact-plant",
@@ -20851,8 +20312,7 @@
   },
   "96127120": {
    "fs": 0,
-   "fsRule": "intact-animal",
-   "trans": "natural"
+   "fsRule": "intact-animal"
   },
   "96127150": {
    "fs": 0,

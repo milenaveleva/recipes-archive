@@ -176,19 +176,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2192
-    protein_g: 18
+    energyKcal: 489
+    energyKj: 2046
+    protein_g: 17.6
     fat_g: 8.3
     satFat_g: 2
-    carbs_g: 97.4
-    fiber_g: 18
-    sugar_g: 5.9
+    carbs_g: 94.8
+    fiber_g: 17.8
+    sugar_g: 5.7
     sodium_mg: 539
-    availableCarb_g: 79.4
+    availableCarb_g: 77
   glycemic:
     gi: 55
-    gl: 42
+    gl: 41
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -200,26 +200,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.015
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.6
-    nr: 54.3
-    lim: 6.6
+    nrf: 50.7
+    nr: 57.8
+    lim: 7.1
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 0.3
-      sodium: 4.5
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 34
+        pct: 33
       - name: "tortillas"
-        pct: 29
+        pct: 30
       - name: "potatoes"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -243,8 +243,8 @@ nutrition:
     riboflavin: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 60.4
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 59.2
+    ultraProcessedPct: 2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -80,47 +80,47 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1730
+    energyKcal: 439
+    energyKj: 1836
     protein_g: 14.2
     fat_g: 12.3
     satFat_g: 1.9
-    carbs_g: 69
+    carbs_g: 72.3
     fiber_g: 8.8
-    sugar_g: 41.3
+    sugar_g: 49.6
     sodium_mg: 34
-    availableCarb_g: 60.2
+    availableCarb_g: 63.6
   glycemic:
-    gi: 47
-    gl: 28
+    gi: 46
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 32
-    nr: 38.5
-    lim: 6.5
+    nrf: 30.1
+    nr: 36.2
+    lim: 6.1
     penalties:
-      satFat: 2.2
-      freeSugar: 3.9
-      sodium: 0.4
+      satFat: 2.1
+      freeSugar: 3.6
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "plant-based Greek-style yogurt"
-        pct: 40
+        pct: 41
       - name: "Medjool dates"
         pct: 32
       - name: "hemp hearts"
@@ -140,8 +140,8 @@ nutrition:
     calcium: 14
     vitB6: 13
   processing:
-    minimallyProcessedPct: 56.9
-    ultraProcessedPct: 40.2
+    minimallyProcessedPct: 56.4
+    ultraProcessedPct: 40.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

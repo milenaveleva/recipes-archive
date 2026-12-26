@@ -138,18 +138,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 549
-    energyKj: 2298
-    protein_g: 19.3
+    energyKcal: 547
+    energyKj: 2287
+    protein_g: 19.1
     fat_g: 32.6
     satFat_g: 9.1
-    carbs_g: 49
+    carbs_g: 48.4
     fiber_g: 8.6
-    sugar_g: 6.9
+    sugar_g: 6.8
     sodium_mg: 749
-    availableCarb_g: 40.5
+    availableCarb_g: 39.8
   glycemic:
-    gi: 62
+    gi: 63
     gl: 24
     giBand: medium
     glBand: high
@@ -169,13 +169,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.9
-    nr: 50.2
-    lim: 14.3
+    nrf: 36
+    nr: 50.4
+    lim: 14.4
     penalties:
       satFat: 8.3
       freeSugar: 0.1
-      sodium: 5.9
+      sodium: 6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -183,7 +183,7 @@ nutrition:
       - name: "sweet potatoes"
         pct: 20
       - name: "feta"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -205,10 +205,10 @@ nutrition:
     vitE: 25
     iron: 24
     calcium: 21
+    selenium: 20
     potassium: 19
-    selenium: 15
   processing:
-    minimallyProcessedPct: 81.6
+    minimallyProcessedPct: 81.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

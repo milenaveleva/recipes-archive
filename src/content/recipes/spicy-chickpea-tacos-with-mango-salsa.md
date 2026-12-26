@@ -123,19 +123,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 681
-    energyKj: 2849
-    protein_g: 17.4
+    energyKcal: 678
+    energyKj: 2835
+    protein_g: 17.2
     fat_g: 30.9
     satFat_g: 4.8
-    carbs_g: 91.5
-    fiber_g: 17
-    sugar_g: 21.9
+    carbs_g: 91.8
+    fiber_g: 18.3
+    sugar_g: 21.7
     sodium_mg: 33
-    availableCarb_g: 74.5
+    availableCarb_g: 73.4
   glycemic:
     gi: 44
-    gl: 32
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -154,8 +154,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.6
-    nr: 48.5
+    nrf: 45.5
+    nr: 49.4
     lim: 3.9
     penalties:
       satFat: 3.5
@@ -166,7 +166,7 @@ nutrition:
       - name: "corn tortillas"
         pct: 25
       - name: "chickpeas"
-        pct: 24
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,8 +177,8 @@ nutrition:
     copper: 73
     vitC: 59
     vitE: 48
-    niacin: 45
     vitB6: 45
+    niacin: 44
     vitK: 42
     pantothenicAcid: 40
     iron: 35
@@ -192,8 +192,8 @@ nutrition:
     calcium: 18
     choline: 12
   processing:
-    minimallyProcessedPct: 74.6
-    ultraProcessedPct: 25.4
+    minimallyProcessedPct: 74.5
+    ultraProcessedPct: 25.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

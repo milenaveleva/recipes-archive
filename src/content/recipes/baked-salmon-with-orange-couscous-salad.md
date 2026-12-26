@@ -115,19 +115,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 553
-    energyKj: 2314
-    protein_g: 32.4
-    fat_g: 14.8
-    satFat_g: 3.3
-    carbs_g: 74.4
-    fiber_g: 5.6
+    energyKcal: 510
+    energyKj: 2136
+    protein_g: 30.9
+    fat_g: 12
+    satFat_g: 2.7
+    carbs_g: 72.6
+    fiber_g: 5.8
     sugar_g: 9.3
     sodium_mg: 102
-    availableCarb_g: 68.8
+    availableCarb_g: 66.8
   glycemic:
-    gi: 62
-    gl: 41
+    gi: 61
+    gl: 39
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -139,31 +139,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 34
-    nr: 39
-    lim: 5
+    nrf: 37
+    nr: 41.8
+    lim: 4.9
     penalties:
-      satFat: 3
-      freeSugar: 1.3
-      sodium: 0.8
+      satFat: 2.6
+      freeSugar: 1.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "couscous"
-        pct: 51
+        pct: 54
       - name: "salmon fillet"
-        pct: 38
+        pct: 34
+      - name: "cucumber"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 114
-    niacin: 109
+    niacin: 107
     selenium: 53
     pantothenicAcid: 50
     vitB6: 47
@@ -196,17 +198,17 @@ nutrition:
     estimatedShare: 0.013
     ratios:
       oligos: 9.994
-      fructose: 2.352
-      polyols: 0.7
+      fructose: 2.348
+      polyols: 0.05
       lactose: 0
     perServing:
       fructan_g: 2.027
       gos_g: 0.35
-      excessFructose_g: 0.353
+      excessFructose_g: 0.352
       lactose_g: 0
       sorbitol_g: 0.005
-      mannitol_g: 0.14
-      total_g: 2.876
+      mannitol_g: 0.01
+      total_g: 2.745
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

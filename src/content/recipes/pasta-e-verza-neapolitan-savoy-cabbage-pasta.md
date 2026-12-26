@@ -85,19 +85,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 497
-    energyKj: 2081
+    energyKcal: 489
+    energyKj: 2047
     protein_g: 19.1
     fat_g: 19.6
     satFat_g: 4.5
-    carbs_g: 67.5
+    carbs_g: 64.9
     fiber_g: 11.4
-    sugar_g: 5.1
+    sugar_g: 5
     sodium_mg: 214
-    availableCarb_g: 55.9
+    availableCarb_g: 53.4
   glycemic:
     gi: 49
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -116,19 +116,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.7
-    nr: 45
-    lim: 6.4
+    nrf: 38.3
+    nr: 44.8
+    lim: 6.5
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 57
+        pct: 56
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "parmesan"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -146,14 +146,14 @@ nutrition:
     zinc: 29
     vitB6: 26
     thiamin: 25
-    vitE: 24
+    vitE: 19
     calcium: 19
     pantothenicAcid: 18
     riboflavin: 17
     iron: 16
     vitA: 10
   processing:
-    minimallyProcessedPct: 88.2
+    minimallyProcessedPct: 88.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -167,16 +167,16 @@ nutrition:
     ratios:
       oligos: 2.572
       fructose: 0.363
-      polyols: 0.814
+      polyols: 0.558
       lactose: 0.017
     perServing:
       fructan_g: 0.535
       gos_g: 0.035
       excessFructose_g: 0.054
       lactose_g: 0.017
-      sorbitol_g: 0.163
+      sorbitol_g: 0.112
       mannitol_g: 0
-      total_g: 0.804
+      total_g: 0.753
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -188,6 +188,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

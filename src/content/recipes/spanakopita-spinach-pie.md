@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 30.4
     milliliters: 33.2703
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 32 g spring onion greens, finely chopped
@@ -94,13 +94,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 200
-    energyKj: 836
-    protein_g: 11.6
+    energyKj: 838
+    protein_g: 11.4
     fat_g: 11.6
-    satFat_g: 3.4
+    satFat_g: 3.5
     carbs_g: 13.7
     fiber_g: 2.2
-    sugar_g: 1.7
+    sugar_g: 1.6
     sodium_mg: 442
     availableCarb_g: 11.5
   glycemic:
@@ -124,21 +124,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.9
-    nr: 85.1
-    lim: 18.3
+    nrf: 66.6
+    nr: 85
+    lim: 18.4
     penalties:
-      satFat: 8.6
+      satFat: 8.8
       freeSugar: 0.1
       sodium: 9.6
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "sheets filo dough"
         pct: 24
       - name: "olive oil"
-        pct: 22
+        pct: 23
       - name: "eggs"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,9 +148,9 @@ nutrition:
     folate: 31
     riboflavin: 29
     selenium: 24
+    vitE: 18
     copper: 18
     vitC: 17
-    vitE: 17
     niacin: 17
     iron: 17
     magnesium: 17
@@ -163,8 +163,8 @@ nutrition:
     potassium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 50.5
-    ultraProcessedPct: 37.1
+    minimallyProcessedPct: 51.2
+    ultraProcessedPct: 36.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -194,11 +194,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

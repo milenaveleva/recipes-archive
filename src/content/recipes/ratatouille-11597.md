@@ -98,23 +98,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 405
-    energyKj: 1693
-    protein_g: 4.6
+    energyKcal: 403
+    energyKj: 1685
+    protein_g: 4.3
     fat_g: 34.3
     satFat_g: 4.9
-    carbs_g: 23.5
-    fiber_g: 7.6
-    sugar_g: 14.4
+    carbs_g: 23
+    fiber_g: 7.5
+    sugar_g: 14.1
     sodium_mg: 18
-    availableCarb_g: 15.7
+    availableCarb_g: 15.4
   glycemic:
     gi: 31
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 21
   nutriScore:
     grade: A
     points: -2
@@ -122,16 +122,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 7
     band: moderate
-    nrf: 70.7
-    nr: 77
-    lim: 6.2
+    nrf: 67.7
+    nr: 74
+    lim: 6.3
     penalties:
       satFat: 6.1
       freeSugar: 0
@@ -139,16 +139,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 74
+        pct: 75
+      - name: "bell peppers"
+        pct: 6
       - name: "aubergine"
-        pct: 7
-      - name: "tomatoes"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 148
-    vitE: 68
+    vitE: 55
     vitB6: 35
     manganese: 34
     vitK: 32
@@ -172,21 +172,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.708
+    load: 6.704
     estimatedShare: 0
     ratios:
-      oligos: 6.708
+      oligos: 6.704
       fructose: 4.229
-      polyols: 0.759
+      polyols: 0.14
       lactose: 0
     perServing:
-      fructan_g: 1.283
+      fructan_g: 1.282
       gos_g: 0.059
       excessFructose_g: 0.634
       lactose_g: 0
-      sorbitol_g: 0.152
+      sorbitol_g: 0.028
       mannitol_g: 0
-      total_g: 2.128
+      total_g: 2.003
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

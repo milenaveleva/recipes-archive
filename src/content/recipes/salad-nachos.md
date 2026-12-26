@@ -84,7 +84,7 @@ ingredients:
     item: cherry tomatoes
     note: quartered
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 48 g spring onion greens, chopped
@@ -167,19 +167,19 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 575
-    energyKj: 2406
-    protein_g: 18.6
+    energyKcal: 588
+    energyKj: 2458
+    protein_g: 18
     fat_g: 38.7
     satFat_g: 13.3
-    carbs_g: 44.4
-    fiber_g: 6.5
-    sugar_g: 2.3
-    sodium_mg: 461
-    availableCarb_g: 37.9
+    carbs_g: 45.3
+    fiber_g: 6.8
+    sugar_g: 2.6
+    sodium_mg: 460
+    availableCarb_g: 38.4
   glycemic:
     gi: 41
-    gl: 15
+    gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -197,19 +197,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.7
-    nr: 38.8
-    lim: 15.1
+    nrf: 23.8
+    nr: 38.5
+    lim: 14.8
     penalties:
-      satFat: 11.6
+      satFat: 11.4
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "corn tortilla chips"
-        pct: 47
+        pct: 48
       - name: "sharp cheddar"
-        pct: 20
+        pct: 19
       - name: "Havarti"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -217,12 +217,12 @@ nutrition:
   micronutrients:
     vitK: 39
     calcium: 37
-    vitA: 34
-    vitE: 25
-    vitC: 24
-    niacin: 24
+    vitA: 36
+    vitE: 26
+    vitC: 25
+    niacin: 23
     folate: 19
-    magnesium: 18
+    magnesium: 17
     iron: 16
     riboflavin: 15
     selenium: 15
@@ -231,8 +231,8 @@ nutrition:
     copper: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 9.5
-    ultraProcessedPct: 20.9
+    minimallyProcessedPct: 9.9
+    ultraProcessedPct: 20.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -246,7 +246,7 @@ nutrition:
     load: 1.341
     estimatedShare: 0.013
     ratios:
-      oligos: 0.381
+      oligos: 0.383
       fructose: 1.328
       polyols: 0.013
       lactose: 0.061
@@ -264,13 +264,11 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -166,16 +166,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 861
-    energyKj: 3603
-    protein_g: 20.2
+    energyKcal: 855
+    energyKj: 3576
+    protein_g: 20
     fat_g: 13
     satFat_g: 2.4
-    carbs_g: 176.6
-    fiber_g: 24.3
-    sugar_g: 36.7
+    carbs_g: 177.2
+    fiber_g: 25.6
+    sugar_g: 36.6
     sodium_mg: 250
-    availableCarb_g: 152.3
+    availableCarb_g: 151.6
   glycemic:
     gi: 79
     gl: 117
@@ -190,16 +190,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 8
     band: high
-    nrf: 84.3
-    nr: 87
-    lim: 2.7
+    nrf: 85.4
+    nr: 88.2
+    lim: 2.8
     penalties:
       satFat: 1.4
       freeSugar: 0.1
@@ -211,7 +211,7 @@ nutrition:
       - name: "avocado, peeled and diced"
         pct: 14
       - name: "black beans"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

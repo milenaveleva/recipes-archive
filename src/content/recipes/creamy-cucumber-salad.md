@@ -114,18 +114,18 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 806
+    energyKcal: 192
+    energyKj: 804
     protein_g: 11.5
     fat_g: 5.4
     satFat_g: 2
-    carbs_g: 26.3
+    carbs_g: 26.1
     fiber_g: 3.4
-    sugar_g: 13.9
+    sugar_g: 13.8
     sodium_mg: 150
-    availableCarb_g: 22.8
+    availableCarb_g: 22.7
   glycemic:
-    gi: 42
+    gi: 43
     gl: 9
     giBand: low
     glBand: low
@@ -146,7 +146,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 31.9
-    nr: 46.9
+    nr: 47
     lim: 15
     penalties:
       satFat: 5.2
@@ -157,9 +157,9 @@ nutrition:
       - name: "Greek-style yogurt"
         pct: 38
       - name: "chickpeas"
-        pct: 28
+        pct: 27
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -167,8 +167,8 @@ nutrition:
     vitB12: 23
     riboflavin: 21
     copper: 18
-    niacin: 16
     vitK: 15
+    niacin: 15
     pantothenicAcid: 15
     phosphorus: 15
     selenium: 15
@@ -180,7 +180,7 @@ nutrition:
     potassium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 96.1
+    minimallyProcessedPct: 96
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -194,16 +194,16 @@ nutrition:
     ratios:
       oligos: 9.646
       fructose: 3.46
-      polyols: 0.502
-      lactose: 1.956
+      polyols: 0.036
+      lactose: 3
     perServing:
       fructan_g: 1.797
       gos_g: 0.248
       excessFructose_g: 0.519
-      lactose_g: 1.956
+      lactose_g: 3
       sorbitol_g: 0
-      mannitol_g: 0.1
-      total_g: 4.62
+      mannitol_g: 0.007
+      total_g: 5.571
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -211,7 +211,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

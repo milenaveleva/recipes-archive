@@ -27,11 +27,11 @@ ingredients:
     liquid: drained
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 27
-    milliliters: 29.5736
-    fdcId: 171413
+    grams: 36.5
+    milliliters: 40
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 70 g tomato paste
@@ -114,19 +114,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2449
+    energyKcal: 627
+    energyKj: 2623
     protein_g: 20.1
-    fat_g: 28.8
-    satFat_g: 5.9
-    carbs_g: 68.4
+    fat_g: 33.6
+    satFat_g: 6.9
+    carbs_g: 65.8
     fiber_g: 9.4
-    sugar_g: 8
-    sodium_mg: 374
-    availableCarb_g: 59
+    sugar_g: 7.9
+    sodium_mg: 373
+    availableCarb_g: 56.5
   glycemic:
     gi: 47
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -138,28 +138,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.9
-    nr: 39.1
-    lim: 8.2
+    nrf: 28.4
+    nr: 36.8
+    lim: 8.4
     penalties:
-      satFat: 5.1
+      satFat: 5.5
       freeSugar: 0.4
-      sodium: 2.8
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 48
+        pct: 44
       - name: "garlic-infused olive oil"
-        pct: 20
+        pct: 26
       - name: "plant-based cooking cream"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -167,24 +167,24 @@ nutrition:
     manganese: 116
     copper: 63
     niacin: 57
-    vitE: 46
-    vitK: 41
+    vitE: 48
+    vitK: 43
     phosphorus: 33
     zinc: 30
     magnesium: 29
     thiamin: 22
-    iron: 22
+    iron: 21
     riboflavin: 20
     vitB6: 20
     calcium: 19
     pantothenicAcid: 17
-    vitA: 15
+    vitA: 16
     folate: 14
     vitC: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 78.1
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 79.5
+    ultraProcessedPct: 10.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,23 +201,25 @@ nutrition:
       oligos: 1.619
       fructose: 1.102
       polyols: 0.018
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 0.195
       gos_g: 0.264
       excessFructose_g: 0.165
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.651
+      total_g: 0.764
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

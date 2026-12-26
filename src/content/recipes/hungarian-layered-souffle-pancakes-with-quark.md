@@ -48,7 +48,7 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45
+    grams: 47.3
     milliliters: 51.7538
     fdcId: 92008112
     matchConfidence: high
@@ -96,7 +96,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 20 g honey, to drizzle
@@ -112,12 +112,12 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 517
-    energyKj: 2164
+    energyKj: 2163
     protein_g: 21.5
-    fat_g: 24.5
-    satFat_g: 7.6
+    fat_g: 25
+    satFat_g: 7.7
     carbs_g: 52.4
-    fiber_g: 4.2
+    fiber_g: 4.3
     sugar_g: 21.8
     sodium_mg: 132
     availableCarb_g: 48.1
@@ -141,19 +141,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.8
-    nr: 27.6
-    lim: 14.8
+    nrf: 12.2
+    nr: 27
+    lim: 14.9
     penalties:
-      satFat: 7.3
+      satFat: 7.4
       freeSugar: 6.4
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 27
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "quark"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,20 +164,20 @@ nutrition:
     niacin: 35
     copper: 29
     choline: 25
-    vitE: 24
     riboflavin: 21
     phosphorus: 21
+    vitE: 20
     zinc: 19
     pantothenicAcid: 17
     magnesium: 17
-    thiamin: 16
     vitB12: 16
+    thiamin: 15
     iron: 15
     vitB6: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 91.3
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 91.4
+    ultraProcessedPct: 2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -187,11 +187,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.92
+    load: 6.923
     estimatedShare: 0
     ratios:
-      oligos: 2.156
-      fructose: 6.92
+      oligos: 2.157
+      fructose: 6.923
       polyols: 0
       lactose: 1.92
     perServing:
@@ -208,7 +208,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1363
+    energyKcal: 339
+    energyKj: 1418
     protein_g: 8.4
     fat_g: 15.6
     satFat_g: 3.2
@@ -100,13 +100,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.8
-    nr: 32.8
-    lim: 8
+    nrf: 23.8
+    nr: 31.5
+    lim: 7.7
     penalties:
-      satFat: 4.9
-      freeSugar: 2.5
-      sodium: 0.7
+      satFat: 4.7
+      freeSugar: 2.4
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -114,7 +114,7 @@ nutrition:
       - name: "banana"
         pct: 27
       - name: "oat milk"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -133,7 +133,7 @@ nutrition:
     zinc: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 83.3
+    minimallyProcessedPct: 83.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -147,16 +147,16 @@ nutrition:
     ratios:
       oligos: 2.663
       fructose: 0
-      polyols: 0
+      polyols: 0.071
       lactose: 0
     perServing:
       fructan_g: 0.55
       gos_g: 0.081
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.014
       mannitol_g: 0
-      total_g: 0.631
+      total_g: 0.645
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

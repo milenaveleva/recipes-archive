@@ -124,15 +124,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1796
+    energyKcal: 421
+    energyKj: 1761
     protein_g: 11.8
     fat_g: 1.4
     satFat_g: 0.3
     carbs_g: 100
     fiber_g: 19.1
     sugar_g: 23.6
-    sodium_mg: 695
+    sodium_mg: 732
     availableCarb_g: 80.1
   glycemic:
     gi: 42
@@ -155,45 +155,45 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 123.2
-    nr: 130.7
-    lim: 7.4
+    nrf: 132.5
+    nr: 140.5
+    lim: 8
     penalties:
       satFat: 0.4
       freeSugar: 0
-      sodium: 7
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 52
+        pct: 53
       - name: "onions"
         pct: 21
-      - name: "kelp powder"
-        pct: 6
+      - name: "garlic"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 794
-    vitC: 135
-    vitA: 128
-    manganese: 105
-    copper: 86
+    vitK: 879
+    vitC: 143
+    vitA: 141
+    manganese: 117
+    copper: 90
     vitB6: 66
-    iron: 61
-    potassium: 54
-    magnesium: 47
+    iron: 65
+    potassium: 60
+    pantothenicAcid: 53
+    magnesium: 46
+    folate: 42
     vitB12: 41
-    pantothenicAcid: 40
-    folate: 36
-    thiamin: 32
-    niacin: 32
+    thiamin: 34
+    niacin: 33
+    calcium: 32
     riboflavin: 30
-    calcium: 30
-    phosphorus: 22
-    zinc: 22
+    phosphorus: 24
+    zinc: 24
     vitE: 12
     choline: 12
-    selenium: 11
+    selenium: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -208,17 +208,17 @@ nutrition:
     estimatedShare: 0.001
     ratios:
       oligos: 54.972
-      fructose: 0.375
+      fructose: 0.241
       polyols: 12.135
       lactose: 0
     perServing:
       fructan_g: 10.488
       gos_g: 0.506
-      excessFructose_g: 0.056
+      excessFructose_g: 0.036
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 2.427
-      total_g: 13.477
+      total_g: 13.457
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -231,6 +231,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

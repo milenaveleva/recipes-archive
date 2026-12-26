@@ -63,8 +63,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 455
-    energyKj: 1903
+    energyKcal: 453
+    energyKj: 1897
     protein_g: 7.2
     fat_g: 33.1
     satFat_g: 7.7
@@ -94,7 +94,7 @@ nutrition:
     score: 3
     band: low
     nrf: 3.8
-    nr: 15.4
+    nr: 15.5
     lim: 11.7
     penalties:
       satFat: 8.5
@@ -122,7 +122,7 @@ nutrition:
     copper: 15
     iron: 12
   processing:
-    minimallyProcessedPct: 3.9
+    minimallyProcessedPct: 3.8
     ultraProcessedPct: 83.3
     band: highly-processed
     containsUltraProcessed: true
@@ -152,7 +152,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

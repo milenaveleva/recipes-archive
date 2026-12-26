@@ -154,13 +154,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 239
-    energyKj: 1001
+    energyKj: 1000
     protein_g: 12.8
     fat_g: 13.3
     satFat_g: 2.5
     carbs_g: 19.3
     fiber_g: 4.7
-    sugar_g: 8.1
+    sugar_g: 8
     sodium_mg: 97
     availableCarb_g: 14.6
   glycemic:
@@ -183,7 +183,7 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70.7
+    nrf: 70.8
     nr: 78.3
     lim: 7.6
     penalties:
@@ -193,36 +193,36 @@ nutrition:
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 30
+        pct: 29
       - name: "sunflower oil"
-        pct: 25
+        pct: 26
       - name: "shredded summer squash"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 47
+    vitC: 50
     riboflavin: 45
-    manganese: 39
+    manganese: 41
     vitB6: 38
     selenium: 33
-    copper: 28
-    vitE: 27
+    copper: 29
+    folate: 25
     choline: 25
     niacin: 24
-    folate: 22
-    pantothenicAcid: 20
-    phosphorus: 20
-    potassium: 18
+    vitE: 22
+    pantothenicAcid: 22
+    phosphorus: 21
+    potassium: 19
     magnesium: 17
     zinc: 17
     vitB12: 16
     vitA: 15
+    thiamin: 15
     iron: 15
-    thiamin: 14
   processing:
-    minimallyProcessedPct: 90.7
-    ultraProcessedPct: 9.3
+    minimallyProcessedPct: 91.2
+    ultraProcessedPct: 8.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -232,28 +232,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.148
+    load: 7.137
     estimatedShare: 0
     ratios:
-      oligos: 7.148
+      oligos: 7.137
       fructose: 3.808
       polyols: 0.011
       lactose: 0.09
     perServing:
-      fructan_g: 1.31
+      fructan_g: 1.308
       gos_g: 0.195
       excessFructose_g: 0.571
       lactose_g: 0.09
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.169
+      total_g: 2.167
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

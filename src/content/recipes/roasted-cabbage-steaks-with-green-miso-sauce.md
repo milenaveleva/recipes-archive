@@ -102,7 +102,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper to taste
@@ -212,8 +212,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1447
+    energyKcal: 344
+    energyKj: 1441
     protein_g: 9.2
     fat_g: 22.9
     satFat_g: 2.3
@@ -243,11 +243,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.2
-    nr: 58.4
-    lim: 9.2
+    nrf: 49.4
+    nr: 58.7
+    lim: 9.3
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 1.9
       sodium: 4
     coverage: 1
@@ -255,7 +255,7 @@ nutrition:
       - name: "walnuts"
         pct: 51
       - name: "head cabbage"
-        pct: 13
+        pct: 12
       - name: "olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -279,7 +279,7 @@ nutrition:
     calcium: 13
     vitE: 10
   processing:
-    minimallyProcessedPct: 93.1
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

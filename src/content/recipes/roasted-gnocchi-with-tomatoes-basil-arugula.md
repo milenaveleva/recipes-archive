@@ -31,7 +31,7 @@ ingredients:
     note: divided
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 680 g cherry tomatoes
@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 680
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 32 g spring onion greens, chopped
@@ -98,18 +98,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1635
-    protein_g: 9.7
-    fat_g: 17
-    satFat_g: 3.3
-    carbs_g: 52.7
-    fiber_g: 5.8
-    sugar_g: 10.3
-    sodium_mg: 387
-    availableCarb_g: 46.9
+    energyKcal: 400
+    energyKj: 1674
+    protein_g: 10
+    fat_g: 17.1
+    satFat_g: 3.6
+    carbs_g: 54.1
+    fiber_g: 5.3
+    sugar_g: 11.9
+    sodium_mg: 383
+    availableCarb_g: 48.8
   glycemic:
-    gi: 63
+    gi: 60
     gl: 29
     giBand: medium
     glBand: high
@@ -122,44 +122,44 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
     score: 6
     band: moderate
-    nrf: 34
-    nr: 42.6
-    lim: 8.6
+    nrf: 39.9
+    nr: 48.6
+    lim: 8.7
     penalties:
-      satFat: 4.2
+      satFat: 4.5
       freeSugar: 0
-      sodium: 4.3
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 51
+        pct: 48
       - name: "garlic-infused olive oil"
-        pct: 31
+        pct: 30
       - name: "cherry tomatoes"
-        pct: 10
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 54
-    vitK: 40
-    vitE: 16
+    vitC: 65
+    vitK: 39
+    vitE: 26
+    vitA: 20
     niacin: 15
-    potassium: 14
+    potassium: 15
     manganese: 14
-    magnesium: 13
     copper: 13
+    magnesium: 12
     folate: 11
-    calcium: 11
-    iron: 10
+    calcium: 10
   processing:
-    minimallyProcessedPct: 42.1
+    minimallyProcessedPct: 45.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -168,21 +168,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.684
-    estimatedShare: 0
+    load: 3.693
+    estimatedShare: 0.957
     ratios:
-      oligos: 3.683
+      oligos: 3.693
       fructose: 3.684
       polyols: 0
-      lactose: 0.009
+      lactose: 0.056
     perServing:
-      fructan_g: 0.721
+      fructan_g: 0.723
       gos_g: 0.015
       excessFructose_g: 0.553
-      lactose_g: 0.009
+      lactose_g: 0.056
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.299
+      total_g: 1.348
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -190,9 +190,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

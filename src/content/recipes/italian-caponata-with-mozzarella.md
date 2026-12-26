@@ -73,7 +73,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 200 g canned chopped tomatoes
@@ -165,23 +165,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2760
-    protein_g: 33.9
-    fat_g: 39.5
+    energyKcal: 657
+    energyKj: 2748
+    protein_g: 34
+    fat_g: 39.6
     satFat_g: 19.3
-    carbs_g: 46.2
-    fiber_g: 11.3
-    sugar_g: 17.6
+    carbs_g: 47.1
+    fiber_g: 11.2
+    sugar_g: 17.9
     sodium_mg: 1033
-    availableCarb_g: 34.3
+    availableCarb_g: 35.1
   glycemic:
     gi: 55
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 75
   nutriScore:
     grade: B
     points: 2
@@ -196,11 +196,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 65
-    lim: 22.6
+    nrf: 43.4
+    nr: 66.1
+    lim: 22.7
     penalties:
-      satFat: 14.6
+      satFat: 14.7
       freeSugar: 1.2
       sodium: 6.8
     coverage: 1
@@ -208,35 +208,35 @@ nutrition:
       - name: "balls mozzarella"
         pct: 49
       - name: "slices whole-wheat bread"
-        pct: 18
+        pct: 17
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 99
+    vitC: 101
     vitB12: 89
     manganese: 79
-    niacin: 65
+    niacin: 66
     riboflavin: 62
-    vitA: 51
+    vitA: 53
     copper: 50
     calcium: 48
     vitK: 47
     zinc: 46
+    vitE: 45
     vitB6: 45
     phosphorus: 44
-    vitE: 43
     selenium: 39
     thiamin: 34
     folate: 31
     pantothenicAcid: 30
     magnesium: 28
-    iron: 27
-    potassium: 24
+    iron: 26
+    potassium: 25
   processing:
-    minimallyProcessedPct: 25.9
-    ultraProcessedPct: 17.8
+    minimallyProcessedPct: 26.2
+    ultraProcessedPct: 17.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -258,9 +258,9 @@ nutrition:
       gos_g: 0.171
       excessFructose_g: 1.237
       lactose_g: 0.447
-      sorbitol_g: 0.128
+      sorbitol_g: 0.018
       mannitol_g: 0.267
-      total_g: 4.153
+      total_g: 4.043
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -268,7 +268,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

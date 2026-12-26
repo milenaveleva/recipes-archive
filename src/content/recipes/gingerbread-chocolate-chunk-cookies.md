@@ -131,8 +131,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1145
+    energyKcal: 276
+    energyKj: 1154
     protein_g: 3.3
     fat_g: 14.7
     satFat_g: 5.5
@@ -155,7 +155,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.001
@@ -163,11 +163,11 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.1
-    nr: 24
-    lim: 23.9
+    nr: 23.8
+    lim: 23.7
     penalties:
-      satFat: 10
-      freeSugar: 12.9
+      satFat: 9.9
+      freeSugar: 12.8
       sodium: 1
     coverage: 1
     energySources:
@@ -176,7 +176,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
       - name: "brown rice flour"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -185,8 +185,8 @@ nutrition:
     magnesium: 14
     vitE: 13
   processing:
-    minimallyProcessedPct: 69.3
-    ultraProcessedPct: 30.7
+    minimallyProcessedPct: 69.2
+    ultraProcessedPct: 30.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,7 +215,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

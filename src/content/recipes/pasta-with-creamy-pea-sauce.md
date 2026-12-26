@@ -33,7 +33,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 3 large shallots, thinly sliced
@@ -124,19 +124,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2187
-    protein_g: 21.6
+    energyKcal: 508
+    energyKj: 2127
+    protein_g: 21.3
     fat_g: 14.8
-    satFat_g: 1.9
-    carbs_g: 82.8
+    satFat_g: 2
+    carbs_g: 80.3
     fiber_g: 15.3
-    sugar_g: 11.1
+    sugar_g: 11
     sodium_mg: 69
-    availableCarb_g: 67.5
+    availableCarb_g: 64.9
   glycemic:
     gi: 48
-    gl: 30
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -148,35 +148,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 6
     band: moderate
-    nrf: 47.6
-    nr: 50.2
-    lim: 2.6
+    nrf: 48.3
+    nr: 51.1
+    lim: 2.7
     penalties:
-      satFat: 1.8
+      satFat: 2
       freeSugar: 0.2
       sodium: 0.6
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "whole-wheat pasta"
         pct: 54
       - name: "frozen green peas"
-        pct: 16
+        pct: 14
       - name: "olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 165
     selenium: 118
-    copper: 85
-    niacin: 71
+    copper: 86
+    niacin: 70
     thiamin: 60
     vitC: 49
     magnesium: 48
@@ -189,7 +189,7 @@ nutrition:
     riboflavin: 25
     pantothenicAcid: 19
     potassium: 14
-    vitE: 12
+    vitE: 10
   processing:
     minimallyProcessedPct: 99.1
     ultraProcessedPct: 0
@@ -205,7 +205,7 @@ nutrition:
     ratios:
       oligos: 23.881
       fructose: 2.91
-      polyols: 0.007
+      polyols: 0.005
       lactose: 0.007
     perServing:
       fructan_g: 4.635
@@ -214,12 +214,11 @@ nutrition:
       lactose_g: 0.007
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 5.332
+      total_g: 5.331
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

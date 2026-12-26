@@ -20,9 +20,9 @@ ingredients:
     unit: tbsp
     item: dried lemon peel
     note: ground
-    grams: 39.8
+    grams: 18
     milliliters: 44.3604
-    fdcId: 167746
+    fdcId: 9000186
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp black pepper, freshly ground
@@ -65,51 +65,51 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1
-    energyKj: 4
+    energyKcal: 2
+    energyKj: 7
     protein_g: 0
     fat_g: 0
     satFat_g: 0
-    carbs_g: 0.3
-    fiber_g: 0.1
+    carbs_g: 0.5
+    fiber_g: 0.2
     sugar_g: 0.1
     sodium_mg: 0
     availableCarb_g: 0.2
   glycemic:
-    gi: 34
+    gi: 21
     gl: 0
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 32
   nutriScore:
     grade: A
-    points: -5
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 8
     band: high
-    nrf: 95
-    nr: 111.2
-    lim: 16.2
+    nrf: 82.5
+    nr: 93.1
+    lim: 10.6
     penalties:
-      satFat: 1.6
-      freeSugar: 14.4
-      sodium: 0.2
-    coverage: 1
+      satFat: 1.1
+      freeSugar: 9.1
+      sodium: 0.3
+    coverage: 0.56
     energySources:
-      - name: "black pepper"
-        pct: 54
-      - name: "sugar"
-        pct: 28
       - name: "dried lemon peel"
+        pct: 44
+      - name: "black pepper"
+        pct: 38
+      - name: "sugar"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -123,26 +123,25 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.002
+    load: 0.009
     estimatedShare: 0
     ratios:
-      oligos: 0.002
-      fructose: 0
+      oligos: 0.006
+      fructose: 0.009
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0
+      fructan_g: 0.001
       gos_g: 0
-      excessFructose_g: 0
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0
+      total_g: 0.003
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

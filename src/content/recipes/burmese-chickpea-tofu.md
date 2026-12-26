@@ -74,8 +74,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 520
+    energyKcal: 115
+    energyKj: 482
     protein_g: 7
     fat_g: 2.1
     satFat_g: 0.2
@@ -86,11 +86,11 @@ nutrition:
     availableCarb_g: 15.5
   glycemic:
     gi: 58
-    gl: 8
+    gl: 9
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: -1
@@ -105,13 +105,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 45.7
-    lim: 4.2
+    nrf: 44.8
+    nr: 49.3
+    lim: 4.5
     penalties:
       satFat: 0.9
-      freeSugar: 1.1
-      sodium: 2.2
+      freeSugar: 1.2
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "chickpea flour"
@@ -126,37 +126,36 @@ nutrition:
     magnesium: 13
     niacin: 11
   processing:
-    minimallyProcessedPct: 97.4
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "low-sodium vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.217
-    estimatedShare: 0.168
+    load: 3.011
+    estimatedShare: 0.251
     ratios:
-      oligos: 4.217
+      oligos: 3.011
       fructose: 0.017
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.727
+      fructan_g: 0.365
       gos_g: 0.357
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.087
+      total_g: 0.725
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

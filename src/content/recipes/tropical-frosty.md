@@ -71,8 +71,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 400
+    energyKcal: 98
+    energyKj: 410
     protein_g: 0.9
     fat_g: 4.7
     satFat_g: 4
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.2
-    nr: 53.6
-    lim: 35.4
+    nrf: 17.8
+    nr: 52.3
+    lim: 34.6
     penalties:
-      satFat: 21.1
-      freeSugar: 13.7
+      satFat: 20.6
+      freeSugar: 13.4
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 33
+        pct: 35
       - name: "simple syrup"
         pct: 22
       - name: "fresh pineapple"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -123,8 +123,8 @@ nutrition:
     manganese: 24
     copper: 12
   processing:
-    minimallyProcessedPct: 66.5
-    ultraProcessedPct: 33.5
+    minimallyProcessedPct: 65
+    ultraProcessedPct: 35
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

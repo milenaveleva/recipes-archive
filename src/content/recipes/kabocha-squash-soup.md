@@ -103,8 +103,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1173
+    energyKcal: 303
+    energyKj: 1268
     protein_g: 7.6
     fat_g: 1.4
     satFat_g: 0.3
@@ -134,37 +134,38 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 118.1
-    nr: 134.5
-    lim: 16.4
+    nrf: 114.2
+    nr: 129.3
+    lim: 15.2
     penalties:
-      satFat: 0.5
+      satFat: 0.4
       freeSugar: 0.6
-      sodium: 15.3
+      sodium: 14.2
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 78
+        pct: 79
       - name: "diced onion"
-        pct: 11
+        pct: 10
       - name: "vegetable broth"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 116
+    vitC: 123
     vitE: 75
-    vitA: 64
-    potassium: 28
+    vitA: 67
+    potassium: 31
     magnesium: 20
-    manganese: 13
+    manganese: 14
     vitB6: 12
     niacin: 11
     copper: 11
     thiamin: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 94.1
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 94.2
+    ultraProcessedPct: 5.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

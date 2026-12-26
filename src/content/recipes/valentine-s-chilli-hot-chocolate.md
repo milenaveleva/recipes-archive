@@ -115,8 +115,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2012
+    energyKcal: 469
+    energyKj: 1962
     protein_g: 7
     fat_g: 29.4
     satFat_g: 14.2
@@ -145,17 +145,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9
-    nr: 31.2
-    lim: 22.3
+    nrf: 9.1
+    nr: 32
+    lim: 22.9
     penalties:
-      satFat: 14.8
-      freeSugar: 6.7
+      satFat: 15.2
+      freeSugar: 6.9
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "dark chocolate (min. 70%)"
-        pct: 62
+        pct: 61
       - name: "oat milk"
         pct: 19
       - name: "plant-based whipping cream"
@@ -174,7 +174,7 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 4.8
-    ultraProcessedPct: 76.3
+    ultraProcessedPct: 75.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -186,21 +186,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.592
+    load: 1.578
     estimatedShare: 0.001
     ratios:
       oligos: 0.938
-      fructose: 1.591
+      fructose: 1.577
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.082
       gos_g: 0.2
-      excessFructose_g: 0.239
+      excessFructose_g: 0.237
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.52
+      total_g: 0.518
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -215,6 +215,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

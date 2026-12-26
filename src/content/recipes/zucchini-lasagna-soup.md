@@ -228,16 +228,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1948
-    protein_g: 22.1
-    fat_g: 3.3
+    energyKcal: 469
+    energyKj: 1964
+    protein_g: 21.6
+    fat_g: 3.2
     satFat_g: 0.7
-    carbs_g: 100.7
-    fiber_g: 19.9
-    sugar_g: 36.9
-    sodium_mg: 2520
-    availableCarb_g: 80.8
+    carbs_g: 99.1
+    fiber_g: 19.7
+    sugar_g: 39
+    sodium_mg: 2521
+    availableCarb_g: 77.3
   glycemic:
     gi: 37
     gl: 26
@@ -259,47 +259,47 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.1
-    nr: 108.5
-    lim: 25.4
+    nrf: 82.8
+    nr: 107.9
+    lim: 25.2
     penalties:
       satFat: 0.8
-      freeSugar: 1.1
-      sodium: 23.5
+      freeSugar: 1
+      sodium: 23.3
     coverage: 1
     energySources:
       - name: "crushed tomatoes"
-        pct: 25
+        pct: 27
       - name: "potatoes"
-        pct: 25
-      - name: "onion"
-        pct: 7
+        pct: 23
+      - name: "dry-packed sun-dried tomatoes"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 206
-    niacin: 112
-    vitC: 107
+    niacin: 111
+    vitC: 108
     vitB6: 105
-    manganese: 90
+    manganese: 93
     riboflavin: 88
-    pantothenicAcid: 85
+    pantothenicAcid: 88
     potassium: 78
-    vitK: 72
+    vitK: 73
     thiamin: 70
-    iron: 63
+    iron: 64
     magnesium: 52
     vitE: 45
-    phosphorus: 42
-    selenium: 40
+    phosphorus: 43
+    selenium: 41
+    folate: 37
     zinc: 36
-    folate: 35
     choline: 25
     calcium: 24
     vitA: 21
   processing:
-    minimallyProcessedPct: 68.6
-    ultraProcessedPct: 6.4
+    minimallyProcessedPct: 66.6
+    ultraProcessedPct: 6.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -309,21 +309,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.851
+    load: 47.847
     estimatedShare: 0.099
     ratios:
-      oligos: 47.851
+      oligos: 47.847
       fructose: 17.463
-      polyols: 10.928
+      polyols: 9.233
       lactose: 0
     perServing:
-      fructan_g: 9.175
+      fructan_g: 9.174
       gos_g: 0.395
       excessFructose_g: 2.62
       lactose_g: 0
-      sorbitol_g: 0.124
-      mannitol_g: 2.186
-      total_g: 14.499
+      sorbitol_g: 0.122
+      mannitol_g: 1.847
+      total_g: 14.157
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

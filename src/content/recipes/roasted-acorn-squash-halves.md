@@ -41,14 +41,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 108
-    energyKj: 453
+    energyKcal: 114
+    energyKj: 476
     protein_g: 1.6
     fat_g: 3.5
     satFat_g: 0.5
     carbs_g: 20.4
     fiber_g: 3
-    sugar_g: 1.9
+    sugar_g: 5.1
     sodium_mg: 6
     availableCarb_g: 17.4
   glycemic:
@@ -65,26 +65,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 8
-    band: high
-    nrf: 77
-    nr: 79.6
-    lim: 2.6
+    score: 7
+    band: moderate
+    nrf: 73
+    nr: 75.5
+    lim: 2.5
     penalties:
-      satFat: 2.4
+      satFat: 2.2
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "acorn squash (about 450 g each)"
-        pct: 72
+        pct: 73
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -111,24 +111,22 @@ nutrition:
     estimatedShare: 1
     ratios:
       oligos: 1.856
-      fructose: 3.9
+      fructose: 3.906
       polyols: 11.288
       lactose: 0
     perServing:
       fructan_g: 0.332
       gos_g: 0.04
-      excessFructose_g: 0.585
+      excessFructose_g: 0.586
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 2.258
-      total_g: 3.214
+      total_g: 3.215
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

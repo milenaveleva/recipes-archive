@@ -105,14 +105,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 440
-    energyKj: 1840
+    energyKcal: 436
+    energyKj: 1824
     protein_g: 22
     fat_g: 36.1
     satFat_g: 8.6
     carbs_g: 5.9
     fiber_g: 0.4
-    sugar_g: 4.7
+    sugar_g: 4.5
     sodium_mg: 181
     availableCarb_g: 5.5
   glycemic:
@@ -136,11 +136,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.1
-    nr: 34.6
-    lim: 11.5
+    nrf: 22
+    nr: 33.7
+    lim: 11.6
     penalties:
-      satFat: 9.7
+      satFat: 9.8
       freeSugar: 0
       sodium: 1.8
     coverage: 1
@@ -148,7 +148,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 44
       - name: "eggs"
-        pct: 33
+        pct: 32
       - name: "Greek yogurt"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,7 +158,7 @@ nutrition:
     vitB12: 63
     riboflavin: 57
     choline: 46
-    vitE: 41
+    vitE: 36
     pantothenicAcid: 32
     phosphorus: 27
     niacin: 26
@@ -178,24 +178,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.608
-    estimatedShare: 0
+    load: 4
+    estimatedShare: 1
     ratios:
       oligos: 1.792
       fructose: 0.185
       polyols: 0.012
-      lactose: 2.608
+      lactose: 4
     perServing:
       fructan_g: 0.351
       gos_g: 0.007
       excessFructose_g: 0.028
-      lactose_g: 2.608
+      lactose_g: 4
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.996
+      total_g: 4.388
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

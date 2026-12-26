@@ -129,9 +129,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 993
-    protein_g: 5.8
+    energyKcal: 244
+    energyKj: 1022
+    protein_g: 5.6
     fat_g: 18.1
     satFat_g: 2.4
     carbs_g: 15.6
@@ -153,28 +153,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 5
     band: moderate
-    nrf: 24
-    nr: 40.5
-    lim: 16.5
+    nrf: 21.4
+    nr: 37.4
+    lim: 16
     penalties:
-      satFat: 5.1
+      satFat: 5
       freeSugar: 0.4
-      sodium: 10.9
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 43
       - name: "plant-based cooking cream"
         pct: 24
       - name: "cremini mushrooms"
-        pct: 12
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -183,18 +183,18 @@ nutrition:
     riboflavin: 49
     pantothenicAcid: 39
     niacin: 35
-    vitE: 33
+    vitE: 28
     vitK: 20
     manganese: 20
-    thiamin: 16
     phosphorus: 16
     zinc: 16
+    thiamin: 15
     potassium: 15
     vitB6: 14
     iron: 11
   processing:
-    minimallyProcessedPct: 62.5
-    ultraProcessedPct: 28
+    minimallyProcessedPct: 63.1
+    ultraProcessedPct: 27.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,12 +206,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.778
-    estimatedShare: 0.133
+    load: 11.207
+    estimatedShare: 0.049
     ratios:
       oligos: 10.778
       fructose: 0.348
-      polyols: 10.496
+      polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 1.971
@@ -219,8 +219,8 @@ nutrition:
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.115
-      mannitol_g: 2.099
-      total_g: 4.504
+      mannitol_g: 2.242
+      total_g: 4.647
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

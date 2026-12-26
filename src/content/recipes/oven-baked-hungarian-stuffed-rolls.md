@@ -59,7 +59,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 19
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -94,11 +94,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2707
-    protein_g: 36.5
-    fat_g: 39.6
-    satFat_g: 16
+    energyKcal: 637
+    energyKj: 2663
+    protein_g: 35.9
+    fat_g: 40.3
+    satFat_g: 16.1
     carbs_g: 35.5
     fiber_g: 5.7
     sugar_g: 4.5
@@ -125,19 +125,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.5
-    nr: 42.7
-    lim: 19.2
+    nrf: 23.8
+    nr: 43.4
+    lim: 19.6
     penalties:
-      satFat: 12.4
+      satFat: 12.7
       freeSugar: 0.8
-      sodium: 5.9
+      sodium: 6
     coverage: 1
     energySources:
       - name: "trappista cheese"
-        pct: 30
+        pct: 31
       - name: "whole-wheat rolls"
-        pct: 28
+        pct: 27
       - name: "eggs"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -145,15 +145,15 @@ nutrition:
   micronutrients:
     selenium: 104
     manganese: 79
-    niacin: 60
+    niacin: 59
     riboflavin: 58
     phosphorus: 53
     choline: 48
     vitB12: 47
     calcium: 44
     zinc: 44
-    vitK: 40
-    vitE: 38
+    vitK: 41
+    vitE: 39
     pantothenicAcid: 38
     copper: 38
     vitA: 31
@@ -166,8 +166,8 @@ nutrition:
     potassium: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 36.4
-    ultraProcessedPct: 63.6
+    minimallyProcessedPct: 37.3
+    ultraProcessedPct: 62.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

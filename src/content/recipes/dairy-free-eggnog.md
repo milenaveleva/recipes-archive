@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1145
+    energyKcal: 287
+    energyKj: 1201
     protein_g: 5.9
     fat_g: 12.4
     satFat_g: 2
@@ -128,19 +128,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.3
-    nr: 34.3
-    lim: 10.9
+    nrf: 22.2
+    nr: 32.6
+    lim: 10.4
     penalties:
-      satFat: 3.7
-      freeSugar: 4.4
-      sodium: 2.8
+      satFat: 3.6
+      freeSugar: 4.2
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 45
+        pct: 46
       - name: "Medjool dates"
-        pct: 36
+        pct: 37
       - name: "almond milk"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,7 +159,7 @@ nutrition:
     pantothenicAcid: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 87.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

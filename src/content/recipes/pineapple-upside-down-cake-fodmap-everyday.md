@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 160 g light brown sugar
@@ -94,11 +94,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1242
+    energyKcal: 300
+    energyKj: 1256
     protein_g: 2.6
     fat_g: 8.4
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 54
     fiber_g: 1
     sugar_g: 42.1
@@ -124,25 +124,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -15.3
-    nr: 13.9
-    lim: 29.2
+    nrf: -15
+    nr: 14
+    lim: 29
     penalties:
-      satFat: 2.4
-      freeSugar: 26.1
+      satFat: 2.6
+      freeSugar: 25.8
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "light brown sugar"
         pct: 26
       - name: "sugar"
-        pct: 24
+        pct: 25
       - name: "olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 30
+    vitE: 10
   processing:
     minimallyProcessedPct: 98.9
     ultraProcessedPct: 0

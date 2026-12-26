@@ -200,19 +200,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 498
-    energyKj: 2083
-    protein_g: 16.9
-    fat_g: 27.5
+    energyKcal: 489
+    energyKj: 2044
+    protein_g: 16.6
+    fat_g: 27.4
     satFat_g: 3.9
-    carbs_g: 50.7
-    fiber_g: 11
-    sugar_g: 11.6
+    carbs_g: 49.5
+    fiber_g: 11.5
+    sugar_g: 11.4
     sodium_mg: 357
-    availableCarb_g: 39.6
+    availableCarb_g: 38
   glycemic:
     gi: 43
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -231,21 +231,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 48.3
-    lim: 7.8
+    nrf: 41.5
+    nr: 49.4
+    lim: 7.9
     penalties:
-      satFat: 3.9
+      satFat: 4
       freeSugar: 0.7
-      sodium: 3.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 33
+        pct: 31
       - name: "extra-virgin olive oil"
-        pct: 24
-      - name: "quinoa"
-        pct: 11
+        pct: 25
+      - name: "pumpkin seeds"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -267,7 +267,7 @@ nutrition:
     potassium: 16
     choline: 13
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

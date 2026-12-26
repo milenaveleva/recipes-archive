@@ -73,9 +73,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1474
-    protein_g: 24.6
+    energyKcal: 350
+    energyKj: 1466
+    protein_g: 24.1
     fat_g: 7.7
     satFat_g: 2.1
     carbs_g: 48.8
@@ -103,9 +103,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.9
-    nr: 42.6
-    lim: 9.6
+    nrf: 32.8
+    nr: 42.5
+    lim: 9.7
     penalties:
       satFat: 3
       freeSugar: 4.7
@@ -116,7 +116,7 @@ nutrition:
         pct: 33
       - name: "egg"
         pct: 20
-      - name: "plain skyr"
+      - name: "blueberries"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -169,7 +169,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

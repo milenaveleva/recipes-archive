@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 400
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 2 apples
@@ -48,7 +48,7 @@ ingredients:
     item: rolled oats
     note: chopped
     grams: 85
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 85 g almonds (35 g ground for the crumble, 50 g whole for the top)
@@ -94,26 +94,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2016
-    protein_g: 8.4
-    fat_g: 25
+    energyKcal: 481
+    energyKj: 2015
+    protein_g: 8.2
+    fat_g: 24.8
     satFat_g: 3
-    carbs_g: 60.4
+    carbs_g: 60.6
     fiber_g: 8.1
-    sugar_g: 29.6
+    sugar_g: 29.9
     sodium_mg: 4
-    availableCarb_g: 52.7
+    availableCarb_g: 52
   glycemic:
     gi: 56
-    gl: 30
+    gl: 29
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -124,11 +124,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.7
-    nr: 37.8
+    nrf: 28.5
+    nr: 39.6
     lim: 11.1
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 8
       sodium: 0
     coverage: 1
@@ -143,14 +143,15 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 49
-    vitC: 37
-    manganese: 24
-    magnesium: 23
-    copper: 22
-    niacin: 13
+    vitC: 48
+    manganese: 40
+    copper: 27
+    magnesium: 22
+    niacin: 14
     iron: 13
     riboflavin: 11
     vitK: 10
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -161,21 +162,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.854
+    load: 23.705
     estimatedShare: 0
     ratios:
-      oligos: 1.707
-      fructose: 23.954
-      polyols: 0.9
+      oligos: 1.728
+      fructose: 22.398
+      polyols: 1.307
       lactose: 0
     perServing:
-      fructan_g: 0.355
-      gos_g: 0.157
-      excessFructose_g: 3.593
+      fructan_g: 0.362
+      gos_g: 0.156
+      excessFructose_g: 3.36
       lactose_g: 0
-      sorbitol_g: 0.18
+      sorbitol_g: 0.261
       mannitol_g: 0
-      total_g: 4.285
+      total_g: 4.14
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -183,11 +184,15 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

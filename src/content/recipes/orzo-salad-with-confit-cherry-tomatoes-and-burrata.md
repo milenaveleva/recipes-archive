@@ -33,7 +33,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 200 g burrata
@@ -114,19 +114,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 911
-    energyKj: 3811
-    protein_g: 31.2
-    fat_g: 57
-    satFat_g: 19.4
-    carbs_g: 75.9
-    fiber_g: 11.2
-    sugar_g: 10.2
-    sodium_mg: 271
-    availableCarb_g: 64.6
+    energyKcal: 924
+    energyKj: 3865
+    protein_g: 31.5
+    fat_g: 57.1
+    satFat_g: 19.5
+    carbs_g: 76.3
+    fiber_g: 10.8
+    sugar_g: 11.7
+    sodium_mg: 268
+    availableCarb_g: 65.5
   glycemic:
-    gi: 47
-    gl: 30
+    gi: 46
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -145,11 +145,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.6
-    nr: 37.6
-    lim: 12
+    nrf: 28
+    nr: 39.7
+    lim: 11.8
     penalties:
-      satFat: 10.7
+      satFat: 10.5
       freeSugar: 0
       sodium: 1.3
     coverage: 1
@@ -157,33 +157,33 @@ nutrition:
       - name: "burrata"
         pct: 32
       - name: "whole-wheat orzo"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 180
     selenium: 114
     copper: 78
-    niacin: 69
+    niacin: 70
     vitK: 66
-    vitC: 50
-    vitE: 46
-    magnesium: 41
+    vitC: 59
+    vitE: 53
+    magnesium: 43
+    vitA: 42
     zinc: 35
-    vitA: 33
     phosphorus: 30
     thiamin: 29
     vitB6: 29
-    iron: 29
+    iron: 27
     calcium: 25
     folate: 24
     pantothenicAcid: 22
     riboflavin: 17
-    potassium: 15
+    potassium: 16
   processing:
-    minimallyProcessedPct: 67.8
+    minimallyProcessedPct: 68.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -192,21 +192,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.134
+    load: 5.143
     estimatedShare: 0.207
     ratios:
-      oligos: 5.134
+      oligos: 5.143
       fructose: 3.899
       polyols: 0.001
       lactose: 1.48
     perServing:
-      fructan_g: 1.034
+      fructan_g: 1.036
       gos_g: 0.085
       excessFructose_g: 0.585
       lactose_g: 1.48
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.185
+      total_g: 3.186
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -219,6 +219,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

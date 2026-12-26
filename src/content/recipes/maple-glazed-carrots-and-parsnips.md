@@ -38,7 +38,7 @@ ingredients:
     item: olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp maple syrup
@@ -70,16 +70,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 62
-    energyKj: 258
-    protein_g: 1
+    energyKcal: 57
+    energyKj: 240
+    protein_g: 0.9
     fat_g: 1.9
-    satFat_g: 0.2
-    carbs_g: 11.2
-    fiber_g: 2.6
-    sugar_g: 5.9
+    satFat_g: 0.3
+    carbs_g: 10.4
+    fiber_g: 2.4
+    sugar_g: 5.5
     sodium_mg: 31
-    availableCarb_g: 8.3
+    availableCarb_g: 8
   glycemic:
     gi: 47
     gl: 4
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 91.9
-    nr: 102.6
-    lim: 10.7
+    nrf: 97.4
+    nr: 109.2
+    lim: 11.8
     penalties:
-      satFat: 2
-      freeSugar: 6.5
-      sodium: 2.2
+      satFat: 2.4
+      freeSugar: 7
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "parsnips"
-        pct: 37
-      - name: "carrots"
-        pct: 25
+        pct: 35
       - name: "olive oil"
-        pct: 24
+        pct: 26
+      - name: "carrots"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -128,33 +128,31 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.962
-    estimatedShare: 0.505
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 1.944
+    estimatedShare: 1
     ratios:
-      oligos: 0.962
+      oligos: 0.966
       fructose: 0
-      polyols: 0.375
+      polyols: 1.944
       lactose: 0
     perServing:
       fructan_g: 0.185
       gos_g: 0.008
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.075
-      total_g: 0.267
+      sorbitol_g: 0.04
+      mannitol_g: 0.389
+      total_g: 0.622
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

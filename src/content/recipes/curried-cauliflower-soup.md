@@ -153,7 +153,7 @@ ingredients:
     grams: 20
     fdcId: 170556
     matchConfidence: high
-    cooking: raw
+    cooking: baked
   - raw: 4 tsp reduced-fat coconut milk
     group: To serve
     quantity: 4
@@ -166,15 +166,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1230
+    energyKcal: 300
+    energyKj: 1257
     protein_g: 10.4
     fat_g: 20.7
     satFat_g: 8.2
     carbs_g: 23.7
     fiber_g: 8.6
     sugar_g: 8.5
-    sodium_mg: 32
+    sodium_mg: 33
     availableCarb_g: 11.9
   glycemic:
     gi: 16
@@ -197,11 +197,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.4
-    nr: 78.9
-    lim: 14.5
+    nrf: 65.7
+    nr: 79.9
+    lim: 14.2
     penalties:
-      satFat: 14
+      satFat: 13.7
       freeSugar: 0
       sodium: 0.5
     coverage: 1
@@ -209,31 +209,31 @@ nutrition:
       - name: "sesame oil"
         pct: 31
       - name: "reduced-fat coconut milk"
-        pct: 22
+        pct: 23
       - name: "cauliflower"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 101
-    manganese: 72
-    thiamin: 60
+    vitC: 107
+    manganese: 73
+    thiamin: 61
     vitB6: 39
-    copper: 36
-    folate: 34
-    vitK: 30
-    pantothenicAcid: 30
+    folate: 39
+    copper: 37
+    pantothenicAcid: 36
+    vitK: 33
     niacin: 28
-    magnesium: 23
+    magnesium: 24
     phosphorus: 22
-    potassium: 21
+    potassium: 22
+    iron: 21
     choline: 20
-    iron: 20
-    zinc: 17
+    zinc: 18
     riboflavin: 16
   processing:
-    minimallyProcessedPct: 78.3
-    ultraProcessedPct: 21.7
+    minimallyProcessedPct: 77.2
+    ultraProcessedPct: 22.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -246,16 +246,16 @@ nutrition:
     load: 31.691
     estimatedShare: 0
     ratios:
-      oligos: 16.093
+      oligos: 16.108
       fructose: 1.981
       polyols: 31.691
       lactose: 0
     perServing:
-      fructan_g: 3.08
+      fructan_g: 3.083
       gos_g: 0.189
       excessFructose_g: 0.297
       lactose_g: 0
-      sorbitol_g: 0.003
+      sorbitol_g: 0
       mannitol_g: 6.338
       total_g: 9.907
     method: FODMAP v2 (Varney 2017 cut-offs)

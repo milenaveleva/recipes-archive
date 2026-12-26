@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: small white button mushrooms
     grams: 500
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: fried
   - raw: 1 small onion
@@ -88,7 +88,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: a few drops balsamic vinegar
@@ -107,22 +107,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 328
-    energyKj: 1374
-    protein_g: 14.8
-    fat_g: 15.2
-    satFat_g: 5.6
-    carbs_g: 36
-    fiber_g: 5.7
-    sugar_g: 1.2
-    sodium_mg: 398
-    availableCarb_g: 30.2
+    energyKj: 1373
+    protein_g: 13.8
+    fat_g: 15.1
+    satFat_g: 5.7
+    carbs_g: 37.1
+    fiber_g: 4.4
+    sugar_g: 3.5
+    sodium_mg: 396
+    availableCarb_g: 30.9
   glycemic:
-    gi: 69
+    gi: 66
     gl: 21
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 2
@@ -137,43 +137,42 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.6
-    nr: 37.4
-    lim: 13.8
+    nrf: 21.6
+    nr: 35.4
+    lim: 13.9
     penalties:
-      satFat: 8.5
+      satFat: 8.6
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
-        pct: 44
+        pct: 42
       - name: "cheddar cheese"
-        pct: 31
+        pct: 30
       - name: "olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    selenium: 93
-    copper: 70
-    riboflavin: 61
-    niacin: 58
+    selenium: 69
+    copper: 61
+    riboflavin: 58
+    niacin: 55
     pantothenicAcid: 36
-    thiamin: 34
+    thiamin: 35
     folate: 27
-    phosphorus: 27
+    phosphorus: 26
     zinc: 21
     vitK: 17
+    vitB6: 17
     calcium: 17
-    vitB6: 15
     magnesium: 13
     potassium: 13
     vitA: 10
-    vitE: 10
   processing:
-    minimallyProcessedPct: 25.7
-    ultraProcessedPct: 30.7
+    minimallyProcessedPct: 27.3
+    ultraProcessedPct: 30.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -183,21 +182,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.125
-    estimatedShare: 0.052
+    load: 8.244
+    estimatedShare: 0
     ratios:
       oligos: 6.606
       fructose: 0.134
-      polyols: 8.125
+      polyols: 8.244
       lactose: 0.03
     perServing:
       fructan_g: 1.221
       gos_g: 0.166
       excessFructose_g: 0.02
       lactose_g: 0.03
-      sorbitol_g: 0.089
-      mannitol_g: 1.625
-      total_g: 3.152
+      sorbitol_g: 0.105
+      mannitol_g: 1.649
+      total_g: 3.191
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -209,6 +208,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

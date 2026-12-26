@@ -114,26 +114,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2318
-    protein_g: 17.1
-    fat_g: 27.2
-    satFat_g: 5.7
-    carbs_g: 68.4
-    fiber_g: 10.1
-    sugar_g: 11
+    energyKcal: 551
+    energyKj: 2307
+    protein_g: 16.6
+    fat_g: 27
+    satFat_g: 5.6
+    carbs_g: 65.5
+    fiber_g: 9.8
+    sugar_g: 10.7
     sodium_mg: 528
-    availableCarb_g: 58.3
+    availableCarb_g: 55.7
   glycemic:
     gi: 59
-    gl: 33
+    gl: 32
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.5
-    nr: 41.9
+    nrf: 32.3
+    nr: 41.7
     lim: 9.4
     penalties:
       satFat: 5.1
       freeSugar: 0.1
-      sodium: 4.1
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 50
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 19
       - name: "aged pecorino"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,7 +182,7 @@ nutrition:
     riboflavin: 15
     folate: 12
   processing:
-    minimallyProcessedPct: 79.4
+    minimallyProcessedPct: 79.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -191,21 +191,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.31
-    estimatedShare: 0.661
+    load: 24.228
+    estimatedShare: 0.659
     ratios:
-      oligos: 24.31
+      oligos: 24.228
       fructose: 2.326
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 4.036
+      fructan_g: 4.02
       gos_g: 1.206
       excessFructose_g: 0.349
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.592
+      total_g: 5.575
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -213,7 +213,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

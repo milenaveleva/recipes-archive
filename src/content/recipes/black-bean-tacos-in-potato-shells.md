@@ -219,26 +219,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 992
+    energyKcal: 232
+    energyKj: 969
     protein_g: 9
     fat_g: 1.1
     satFat_g: 0.2
-    carbs_g: 51.4
-    fiber_g: 26.5
-    sugar_g: 10.8
+    carbs_g: 50.9
+    fiber_g: 8.3
+    sugar_g: 10.7
     sodium_mg: 20
-    availableCarb_g: 24.4
+    availableCarb_g: 42.2
   glycemic:
-    gi: 27
-    gl: 6
-    giBand: low
-    glBand: low
+    gi: 60
+    gl: 23
+    giBand: medium
+    glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 90
   nutriScore:
     grade: A
-    points: -8
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -250,9 +250,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 138.9
-    nr: 142.5
-    lim: 3.6
+    nrf: 114.1
+    nr: 117.8
+    lim: 3.7
     penalties:
       satFat: 0.5
       freeSugar: 2.8
@@ -262,7 +262,7 @@ nutrition:
       - name: "yellow potatoes"
         pct: 45
       - name: "black beans"
-        pct: 25
+        pct: 23
       - name: "tomato"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

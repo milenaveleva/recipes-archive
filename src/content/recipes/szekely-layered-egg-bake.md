@@ -132,9 +132,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 661
-    energyKj: 2767
-    protein_g: 28.7
+    energyKcal: 652
+    energyKj: 2729
+    protein_g: 28.3
     fat_g: 39.8
     satFat_g: 12.9
     carbs_g: 48.2
@@ -162,13 +162,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.3
-    nr: 41.7
-    lim: 15.4
+    nrf: 25.3
+    nr: 40.9
+    lim: 15.6
     penalties:
-      satFat: 9.8
+      satFat: 9.9
       freeSugar: 1.1
-      sodium: 4.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "whole-wheat bread rolls"
@@ -180,9 +180,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 64
     vitK: 58
     selenium: 57
+    vitE: 56
     riboflavin: 38
     vitB12: 37
     phosphorus: 36
@@ -202,8 +202,8 @@ nutrition:
     vitD: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 43.2
-    ultraProcessedPct: 55.1
+    minimallyProcessedPct: 43.3
+    ultraProcessedPct: 54.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -234,7 +234,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

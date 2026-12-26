@@ -105,9 +105,9 @@ nutrition:
     energySources:
       - name: "extra virgin olive oil"
         pct: 84
-      - name: "curly endive leaves"
-        pct: 6
       - name: "butter lettuce leaves"
+        pct: 5
+      - name: "curly endive leaves"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -126,7 +126,7 @@ nutrition:
     band: low
     lowFodmap: true
     load: 0.325
-    estimatedShare: 0.385
+    estimatedShare: 0
     ratios:
       oligos: 0.261
       fructose: 0.325
@@ -144,8 +144,8 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

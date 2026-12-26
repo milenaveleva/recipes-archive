@@ -79,16 +79,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1094
-    protein_g: 3.8
-    fat_g: 14
-    satFat_g: 3.6
-    carbs_g: 31.9
-    fiber_g: 3.9
+    energyKcal: 258
+    energyKj: 1081
+    protein_g: 3.7
+    fat_g: 13.8
+    satFat_g: 3.5
+    carbs_g: 31.2
+    fiber_g: 3.8
     sugar_g: 16.1
     sodium_mg: 4
-    availableCarb_g: 28
+    availableCarb_g: 27.5
   glycemic:
     gi: 58
     gl: 16
@@ -103,27 +103,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 3.8
+    nrf: 3.7
     nr: 22.5
-    lim: 18.7
+    lim: 18.9
     penalties:
       satFat: 6.8
-      freeSugar: 11.8
+      freeSugar: 12
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 31
       - name: "gluten-free rolled oats"
-        pct: 29
+        pct: 26
       - name: "raw honey"
-        pct: 22
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

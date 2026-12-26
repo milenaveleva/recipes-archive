@@ -43,8 +43,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 309
+    energyKcal: 76
+    energyKj: 318
     protein_g: 0.9
     fat_g: 1.6
     satFat_g: 0.9
@@ -73,19 +73,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.2
-    nr: 41.6
-    lim: 8.4
+    nrf: 32.3
+    nr: 40.4
+    lim: 8.2
     penalties:
-      satFat: 6
+      satFat: 5.8
       freeSugar: 2.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 72
+        pct: 74
       - name: "dark chocolate"
-        pct: 27
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -93,8 +93,8 @@ nutrition:
     copper: 12
     manganese: 10
   processing:
-    minimallyProcessedPct: 73
-    ultraProcessedPct: 27
+    minimallyProcessedPct: 74.7
+    ultraProcessedPct: 25.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -109,21 +109,22 @@ nutrition:
     ratios:
       oligos: 1.021
       fructose: 0.019
-      polyols: 0
+      polyols: 0.043
       lactose: 0
     perServing:
       fructan_g: 0.204
       gos_g: 0
       excessFructose_g: 0.003
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 0.207
+      total_g: 0.216
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

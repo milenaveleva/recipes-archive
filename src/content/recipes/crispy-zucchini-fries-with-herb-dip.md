@@ -105,7 +105,7 @@ ingredients:
     quantity: 1
     item: grated zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp salt (most for the zucchini, a pinch for the dip)
@@ -121,9 +121,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 509
-    energyKj: 2132
-    protein_g: 20.8
+    energyKcal: 496
+    energyKj: 2075
+    protein_g: 20.7
     fat_g: 22.4
     satFat_g: 3.2
     carbs_g: 57.5
@@ -151,19 +151,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 52.4
-    lim: 12.8
+    nrf: 39.5
+    nr: 52.6
+    lim: 13.1
     penalties:
-      satFat: 3.2
-      freeSugar: 1.1
-      sodium: 8.5
+      satFat: 3.3
+      freeSugar: 1.2
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "whole-wheat breadcrumbs"
-        pct: 38
+        pct: 37
       - name: "sunflower oil, for deep-frying"
-        pct: 26
+        pct: 27
       - name: "whole-wheat flour"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,8 +171,8 @@ nutrition:
   micronutrients:
     manganese: 130
     selenium: 62
-    vitE: 60
     niacin: 55
+    vitE: 54
     vitK: 53
     copper: 50
     thiamin: 39
@@ -189,8 +189,8 @@ nutrition:
     potassium: 17
     calcium: 14
   processing:
-    minimallyProcessedPct: 56.6
-    ultraProcessedPct: 43.4
+    minimallyProcessedPct: 57.7
+    ultraProcessedPct: 42.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,15 +201,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.562
+    load: 4.557
     estimatedShare: 0.12
     ratios:
-      oligos: 4.562
-      fructose: 3.124
+      oligos: 4.557
+      fructose: 3.127
       polyols: 0
       lactose: 0.112
     perServing:
-      fructan_g: 0.819
+      fructan_g: 0.818
       gos_g: 0.377
       excessFructose_g: 0.469
       lactose_g: 0.112
@@ -223,7 +223,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

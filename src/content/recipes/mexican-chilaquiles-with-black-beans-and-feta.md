@@ -138,23 +138,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 360
-    energyKj: 1505
-    protein_g: 13.6
+    energyKcal: 352
+    energyKj: 1472
+    protein_g: 13.5
     fat_g: 14.6
     satFat_g: 4.9
-    carbs_g: 46.4
-    fiber_g: 8.2
-    sugar_g: 6.5
+    carbs_g: 45.7
+    fiber_g: 8.1
+    sugar_g: 6.2
     sodium_mg: 487
-    availableCarb_g: 38.2
+    availableCarb_g: 37.6
   glycemic:
     gi: 41
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -169,17 +169,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.3
-    nr: 51.1
-    lim: 12.9
+    nrf: 38.2
+    nr: 51.4
+    lim: 13.2
     penalties:
-      satFat: 6.8
+      satFat: 7
       freeSugar: 0.2
-      sodium: 5.9
+      sodium: 6
     coverage: 1
     energySources:
       - name: "corn tortillas"
-        pct: 32
+        pct: 33
       - name: "feta"
         pct: 19
       - name: "extra virgin olive oil"
@@ -201,14 +201,14 @@ nutrition:
     calcium: 19
     vitB12: 18
     zinc: 18
-    vitE: 17
     iron: 17
+    vitE: 15
     potassium: 15
     pantothenicAcid: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 46
-    ultraProcessedPct: 35.2
+    minimallyProcessedPct: 45.1
+    ultraProcessedPct: 35.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

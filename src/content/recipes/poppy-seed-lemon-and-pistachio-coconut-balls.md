@@ -89,7 +89,7 @@ ingredients:
     unit: g
     item: lemon zest
     grams: 10
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 5 g vanilla extract
@@ -111,18 +111,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 664
+    energyKcal: 162
+    energyKj: 680
     protein_g: 1.7
     fat_g: 13.3
     satFat_g: 6.4
     carbs_g: 9.8
-    fiber_g: 1.9
-    sugar_g: 7.5
+    fiber_g: 2
+    sugar_g: 7.6
     sodium_mg: 4
     availableCarb_g: 7.8
   glycemic:
-    gi: 55
+    gi: 54
     gl: 4
     giBand: low
     glBand: low
@@ -130,7 +130,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.7
-    nr: 20.6
-    lim: 28.3
+    nrf: -6.9
+    nr: 20.7
+    lim: 27.6
     penalties:
-      satFat: 20.1
-      freeSugar: 8.1
+      satFat: 19.6
+      freeSugar: 7.9
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "desiccated coconut"
         pct: 30
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 27
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,11 +171,11 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.005
+    load: 3.011
     estimatedShare: 0.002
     ratios:
-      oligos: 0.815
-      fructose: 2.997
+      oligos: 0.817
+      fructose: 3.003
       polyols: 0.008
       lactose: 0
     perServing:
@@ -185,7 +185,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.695
+      total_g: 0.696
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 10.1
     milliliters: 11.0901
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp brown rice flour
@@ -107,12 +107,12 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 745
+    energyKcal: 175
+    energyKj: 734
     protein_g: 8.6
     fat_g: 10
     satFat_g: 4.6
-    carbs_g: 13.5
+    carbs_g: 13.4
     fiber_g: 1.6
     sugar_g: 1.7
     sodium_mg: 306
@@ -136,21 +136,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
-    nrf: 16.6
-    nr: 38.2
-    lim: 21.6
+    score: 5
+    band: moderate
+    nrf: 16.8
+    nr: 38.8
+    lim: 22
     penalties:
-      satFat: 12.9
+      satFat: 13.2
       freeSugar: 1.2
-      sodium: 7.5
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "cheddar cheese"
-        pct: 48
+        pct: 49
       - name: "slices whole-wheat sourdough bread"
-        pct: 35
+        pct: 34
       - name: "olive oil"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -165,8 +165,8 @@ nutrition:
     zinc: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 13.7
-    ultraProcessedPct: 48.9
+    minimallyProcessedPct: 13.9
+    ultraProcessedPct: 49.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

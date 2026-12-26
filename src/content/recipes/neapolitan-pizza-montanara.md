@@ -127,9 +127,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 740
-    energyKj: 3098
-    protein_g: 30.6
+    energyKcal: 715
+    energyKj: 2994
+    protein_g: 29.9
     fat_g: 33.3
     satFat_g: 11.2
     carbs_g: 80.2
@@ -151,38 +151,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.3
-    nr: 41
-    lim: 10.8
+    nrf: 29.8
+    nr: 40.9
+    lim: 11.1
     penalties:
-      satFat: 7.6
+      satFat: 7.8
       freeSugar: 0.5
-      sodium: 2.7
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
+        pct: 49
       - name: "mozzarella"
-        pct: 17
+        pct: 18
       - name: "sunflower oil, for frying"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 162
     niacin: 71
     copper: 63
-    vitE: 54
     selenium: 54
     thiamin: 51
     phosphorus: 49
     zinc: 47
+    vitE: 44
     magnesium: 41
     riboflavin: 35
     calcium: 30
@@ -195,7 +195,7 @@ nutrition:
     potassium: 20
     pantothenicAcid: 18
   processing:
-    minimallyProcessedPct: 72
+    minimallyProcessedPct: 71.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -209,23 +209,22 @@ nutrition:
     ratios:
       oligos: 4.774
       fructose: 0.605
-      polyols: 0.005
+      polyols: 0
       lactose: 0.191
     perServing:
       fructan_g: 1.076
       gos_g: 0.352
       excessFructose_g: 0.091
       lactose_g: 0.191
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.711
+      total_g: 1.71
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

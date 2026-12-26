@@ -119,8 +119,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 506
+    energyKcal: 122
+    energyKj: 509
     protein_g: 3.5
     fat_g: 5.1
     satFat_g: 0.8
@@ -128,7 +128,7 @@ nutrition:
     fiber_g: 4.2
     sugar_g: 10.4
     sodium_mg: 28
-    availableCarb_g: 13
+    availableCarb_g: 13.1
   glycemic:
     gi: 34
     gl: 4
@@ -150,9 +150,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 138.5
-    nr: 142.9
-    lim: 4.3
+    nrf: 137.7
+    nr: 142
+    lim: 4.4
     penalties:
       satFat: 3.1
       freeSugar: 0.2
@@ -160,11 +160,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "ripe tomatoes"
-        pct: 36
+        pct: 37
       - name: "extra virgin olive oil, to drizzle"
         pct: 33
       - name: "cucumber"
-        pct: 12
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -196,7 +196,7 @@ nutrition:
     ratios:
       oligos: 5.279
       fructose: 3.009
-      polyols: 1.167
+      polyols: 0.702
       lactose: 0.005
     perServing:
       fructan_g: 1.009
@@ -204,21 +204,19 @@ nutrition:
       excessFructose_g: 0.451
       lactose_g: 0.005
       sorbitol_g: 0.007
-      mannitol_g: 0.233
-      total_g: 1.753
+      mannitol_g: 0.14
+      total_g: 1.66
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

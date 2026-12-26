@@ -155,19 +155,19 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 787
-    energyKj: 3293
-    protein_g: 41.5
-    fat_g: 31.6
+    energyKcal: 785
+    energyKj: 3285
+    protein_g: 40.7
+    fat_g: 31.3
     satFat_g: 4.7
-    carbs_g: 95.1
-    fiber_g: 12
-    sugar_g: 19.1
+    carbs_g: 91.3
+    fiber_g: 11.6
+    sugar_g: 18.9
     sodium_mg: 1744
-    availableCarb_g: 82.6
+    availableCarb_g: 79.2
   glycemic:
     gi: 65
-    gl: 53
+    gl: 50
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -179,26 +179,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 6
     band: moderate
-    nrf: 48.1
-    nr: 64.1
+    nrf: 47.8
+    nr: 63.9
     lim: 16
     penalties:
       satFat: 3
       freeSugar: 3.4
-      sodium: 9.6
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 37
+        pct: 34
       - name: "plain firm tofu"
-        pct: 27
+        pct: 29
       - name: "sesame oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -222,10 +222,10 @@ nutrition:
     pantothenicAcid: 32
     potassium: 29
     vitA: 21
-    vitE: 19
+    vitE: 18
     choline: 12
   processing:
-    minimallyProcessedPct: 69.5
+    minimallyProcessedPct: 67.3
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -240,17 +240,17 @@ nutrition:
     estimatedShare: 0.219
     ratios:
       oligos: 10.223
-      fructose: 7.418
-      polyols: 2.5
+      fructose: 7.368
+      polyols: 2.306
       lactose: 0.263
     perServing:
       fructan_g: 1.645
       gos_g: 0.577
-      excessFructose_g: 1.113
+      excessFructose_g: 1.105
       lactose_g: 0.263
-      sorbitol_g: 0.5
+      sorbitol_g: 0.461
       mannitol_g: 0
-      total_g: 4.098
+      total_g: 4.051
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

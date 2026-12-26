@@ -115,8 +115,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1249
+    energyKcal: 302
+    energyKj: 1265
     protein_g: 9.9
     fat_g: 14.2
     satFat_g: 6.9
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.4
-    nr: 29.6
-    lim: 20.3
+    nrf: 9.3
+    nr: 29.3
+    lim: 20
     penalties:
-      satFat: 11.5
-      freeSugar: 6.1
+      satFat: 11.4
+      freeSugar: 6
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 35
+        pct: 34
       - name: "whole-grain spelt flour"
         pct: 21
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -173,8 +173,8 @@ nutrition:
     magnesium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 63.2
-    ultraProcessedPct: 34.9
+    minimallyProcessedPct: 63.6
+    ultraProcessedPct: 34.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,21 +184,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.806
+    load: 3.832
     estimatedShare: 0
     ratios:
       oligos: 1.454
       fructose: 3.806
-      polyols: 0
+      polyols: 0.026
       lactose: 2.276
     perServing:
       fructan_g: 0.297
       gos_g: 0.078
       excessFructose_g: 0.571
       lactose_g: 2.276
-      sorbitol_g: 0
+      sorbitol_g: 0.005
       mannitol_g: 0
-      total_g: 3.222
+      total_g: 3.227
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

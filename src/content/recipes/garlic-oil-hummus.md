@@ -49,7 +49,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 65 ml water
@@ -72,23 +72,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1233
-    protein_g: 6.7
+    energyKcal: 298
+    energyKj: 1247
+    protein_g: 6.6
     fat_g: 24.4
-    satFat_g: 3.4
-    carbs_g: 15.2
+    satFat_g: 3.6
+    carbs_g: 14.9
     fiber_g: 3.7
-    sugar_g: 1.9
+    sugar_g: 1.8
     sodium_mg: 19
-    availableCarb_g: 11.5
+    availableCarb_g: 11.1
   glycemic:
-    gi: 34
+    gi: 33
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 66
   nutriScore:
     grade: B
     points: 2
@@ -104,30 +104,30 @@ nutrition:
     score: 5
     band: moderate
     nrf: 17.5
-    nr: 23.7
-    lim: 6.1
+    nr: 23.9
+    lim: 6.5
     penalties:
-      satFat: 5.7
+      satFat: 6
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 40
+        pct: 41
       - name: "garlic-infused olive oil"
-        pct: 40
+        pct: 41
       - name: "chickpeas"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 45
     manganese: 40
     thiamin: 26
+    vitE: 16
     niacin: 16
     folate: 15
     phosphorus: 15
-    vitE: 14
     zinc: 12
     riboflavin: 10
   processing:
@@ -162,6 +162,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

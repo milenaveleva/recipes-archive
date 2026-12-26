@@ -21,7 +21,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 900 g kabocha squash, cut into 2 cm chunks
@@ -164,16 +164,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 515
-    energyKj: 2155
-    protein_g: 14.8
+    energyKcal: 534
+    energyKj: 2233
+    protein_g: 14.6
     fat_g: 20.7
-    satFat_g: 10.5
-    carbs_g: 80.7
+    satFat_g: 10.7
+    carbs_g: 79.8
     fiber_g: 15.1
-    sugar_g: 26.4
+    sugar_g: 26.2
     sodium_mg: 207
-    availableCarb_g: 65.6
+    availableCarb_g: 64.6
   glycemic:
     gi: 49
     gl: 31
@@ -182,8 +182,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -195,31 +195,31 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.8
-    nr: 81.8
-    lim: 12
+    nrf: 69.1
+    nr: 80.8
+    lim: 11.7
     penalties:
-      satFat: 10.2
+      satFat: 10
       freeSugar: 0
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 34
+        pct: 36
       - name: "chickpeas"
-        pct: 26
+        pct: 24
       - name: "reduced-fat coconut milk"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitC: 106
     manganese: 102
-    vitC: 101
-    vitE: 77
+    vitE: 76
+    vitA: 54
     copper: 53
-    vitA: 51
     iron: 35
-    potassium: 33
+    potassium: 35
     magnesium: 31
     niacin: 28
     folate: 28
@@ -232,8 +232,8 @@ nutrition:
     choline: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 75.2
-    ultraProcessedPct: 18.6
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 19.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -247,17 +247,17 @@ nutrition:
     estimatedShare: 1
     ratios:
       oligos: 4.66
-      fructose: 2.446
+      fructose: 2.43
       polyols: 20.25
       lactose: 0
     perServing:
       fructan_g: 0.813
       gos_g: 0.343
-      excessFructose_g: 0.367
+      excessFructose_g: 0.364
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 4.05
-      total_g: 5.574
+      total_g: 5.572
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -273,6 +273,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

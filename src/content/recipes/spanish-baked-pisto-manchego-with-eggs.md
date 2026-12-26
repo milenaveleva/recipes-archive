@@ -133,9 +133,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1287
-    protein_g: 12
+    energyKcal: 307
+    energyKj: 1283
+    protein_g: 11.8
     fat_g: 17.2
     satFat_g: 3.4
     carbs_g: 30.7
@@ -157,28 +157,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 9
+    score: 8
     band: high
-    nrf: 112.4
-    nr: 121.8
+    nrf: 111.3
+    nr: 120.7
     lim: 9.4
     penalties:
       satFat: 5.6
       freeSugar: 0
-      sodium: 3.8
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 33
       - name: "eggs"
         pct: 23
-      - name: "onions"
-        pct: 10
+      - name: "canned chopped tomatoes"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -186,9 +186,9 @@ nutrition:
     vitK: 74
     vitB6: 49
     copper: 49
-    vitE: 42
     riboflavin: 39
     manganese: 39
+    vitE: 37
     niacin: 32
     pantothenicAcid: 32
     selenium: 31
@@ -203,7 +203,7 @@ nutrition:
     zinc: 16
     vitB12: 15
   processing:
-    minimallyProcessedPct: 89.6
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -212,26 +212,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.88
+    load: 15.878
     estimatedShare: 0.001
     ratios:
-      oligos: 15.88
+      oligos: 15.878
       fructose: 4.581
-      polyols: 0.638
+      polyols: 0.225
       lactose: 0
     perServing:
-      fructan_g: 3.018
+      fructan_g: 3.017
       gos_g: 0.159
       excessFructose_g: 0.687
       lactose_g: 0
-      sorbitol_g: 0.128
+      sorbitol_g: 0.045
       mannitol_g: 0
-      total_g: 3.991
+      total_g: 3.908
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

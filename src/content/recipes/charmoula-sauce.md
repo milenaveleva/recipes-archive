@@ -92,7 +92,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 162
     milliliters: 177.4416
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -104,15 +104,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 122
-    energyKj: 511
+    energyKcal: 124
+    energyKj: 518
     protein_g: 0.1
-    fat_g: 13.6
-    satFat_g: 1.9
+    fat_g: 13.5
+    satFat_g: 2.1
     carbs_g: 0.4
     fiber_g: 0.2
     sugar_g: 0.1
-    sodium_mg: 3
+    sodium_mg: 2
     availableCarb_g: 0.3
   glycemic:
     gi: 20
@@ -123,7 +123,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -135,11 +135,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11
-    nr: 18.8
-    lim: 7.8
+    nrf: 11.2
+    nr: 19.8
+    lim: 8.6
     penalties:
-      satFat: 7.7
+      satFat: 8.5
       freeSugar: 0.1
       sodium: 0.1
     coverage: 1
@@ -149,8 +149,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 36
-    vitE: 13
+    vitK: 35
+    vitE: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -180,12 +180,10 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

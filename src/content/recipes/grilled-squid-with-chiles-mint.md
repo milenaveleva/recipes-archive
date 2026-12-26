@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 67.5
     milliliters: 73.934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp olive oil
@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: grilled
   - raw: 1 tbsp olive oil, for drizzling
@@ -41,7 +41,7 @@ ingredients:
     note: for drizzling
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 90 ml lemon juice
@@ -59,7 +59,7 @@ ingredients:
     item: lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -117,26 +117,26 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 500
-    energyKj: 2091
-    protein_g: 20.9
+    energyKcal: 495
+    energyKj: 2071
+    protein_g: 20.4
     fat_g: 21.7
-    satFat_g: 3.3
-    carbs_g: 61.1
+    satFat_g: 3.6
+    carbs_g: 58.5
     fiber_g: 7.8
-    sugar_g: 3.5
-    sodium_mg: 145
-    availableCarb_g: 53.3
+    sugar_g: 3.3
+    sodium_mg: 144
+    availableCarb_g: 50.6
   glycemic:
     gi: 49
-    gl: 26
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -148,11 +148,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.4
-    nr: 34.1
-    lim: 4.7
+    nrf: 29.5
+    nr: 34.6
+    lim: 5.1
     penalties:
-      satFat: 3.3
+      satFat: 3.6
       freeSugar: 0.2
       sodium: 1.3
     coverage: 1
@@ -160,7 +160,7 @@ nutrition:
       - name: "whole-wheat linguine"
         pct: 56
       - name: "olive oil"
-        pct: 32
+        pct: 33
       - name: "squid"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,19 +168,19 @@ nutrition:
   micronutrients:
     selenium: 113
     manganese: 106
-    niacin: 51
+    niacin: 50
     copper: 42
-    vitE: 26
+    vitE: 29
     magnesium: 26
     zinc: 22
     phosphorus: 19
     thiamin: 18
-    vitK: 17
+    vitK: 16
     iron: 15
     pantothenicAcid: 13
     vitB6: 12
-    folate: 12
     riboflavin: 11
+    folate: 11
     calcium: 11
     vitC: 10
   processing:
@@ -193,31 +193,31 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.684
-    estimatedShare: 0.805
+    load: 0.682
+    estimatedShare: 0.806
     ratios:
-      oligos: 0.684
-      fructose: 0.642
+      oligos: 0.682
+      fructose: 0.635
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.162
+      fructan_g: 0.161
       gos_g: 0.031
-      excessFructose_g: 0.096
+      excessFructose_g: 0.095
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.29
+      total_g: 0.288
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

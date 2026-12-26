@@ -68,8 +68,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 256
-    energyKj: 1070
+    energyKcal: 257
+    energyKj: 1076
     protein_g: 1.8
     fat_g: 18.4
     satFat_g: 2.6
@@ -98,21 +98,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.8
-    nr: 40.9
-    lim: 22.1
+    nrf: 18.7
+    nr: 40.6
+    lim: 22
     penalties:
-      satFat: 5.1
-      freeSugar: 13.5
+      satFat: 5
+      freeSugar: 13.4
       sodium: 3.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 65
+        pct: 64
       - name: "mixed tomatoes"
         pct: 18
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -122,7 +122,7 @@ nutrition:
     potassium: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 82.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -152,9 +152,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

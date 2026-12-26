@@ -137,19 +137,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 668
-    protein_g: 5.3
-    fat_g: 0.9
-    satFat_g: 0.2
-    carbs_g: 35.6
-    fiber_g: 6.3
-    sugar_g: 9
+    energyKcal: 145
+    energyKj: 607
+    protein_g: 5
+    fat_g: 0.8
+    satFat_g: 0.1
+    carbs_g: 32.5
+    fiber_g: 5.9
+    sugar_g: 8.2
     sodium_mg: 25
-    availableCarb_g: 29
+    availableCarb_g: 26.2
   glycemic:
     gi: 59
-    gl: 16
+    gl: 15
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -161,16 +161,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: high
-    nrf: 134.6
-    nr: 136.1
-    lim: 1.5
+    nrf: 146.8
+    nr: 148.4
+    lim: 1.6
     penalties:
       satFat: 0.5
       freeSugar: 0.3
@@ -178,9 +178,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "baby potatoes"
-        pct: 58
+        pct: 56
       - name: "tomatoes"
-        pct: 15
+        pct: 16
       - name: "onion"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -231,7 +231,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

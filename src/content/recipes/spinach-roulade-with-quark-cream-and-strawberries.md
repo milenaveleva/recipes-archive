@@ -136,21 +136,21 @@ ingredients:
     item: fresh strawberries
     note: to serve
     grams: 250
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 890
-    energyKj: 3723
+    energyKcal: 888
+    energyKj: 3714
     protein_g: 23.6
-    fat_g: 55.9
-    satFat_g: 16.8
+    fat_g: 55.8
+    satFat_g: 16.7
     carbs_g: 75.9
-    fiber_g: 7
-    sugar_g: 37.5
-    sodium_mg: 220
-    availableCarb_g: 68.9
+    fiber_g: 7.1
+    sugar_g: 37.9
+    sodium_mg: 219
+    availableCarb_g: 68.8
   glycemic:
     gi: 63
     gl: 43
@@ -171,8 +171,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.6
-    nr: 34.7
+    nrf: 19
+    nr: 36.1
     lim: 17.1
     penalties:
       satFat: 9.4
@@ -183,7 +183,7 @@ nutrition:
       - name: "full-fat quark"
         pct: 26
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 19
       - name: "rapeseed oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -191,9 +191,9 @@ nutrition:
   micronutrients:
     vitK: 139
     manganese: 99
+    vitC: 62
     riboflavin: 56
     vitE: 54
-    vitC: 50
     selenium: 50
     vitA: 46
     niacin: 45
@@ -207,7 +207,7 @@ nutrition:
     zinc: 26
     thiamin: 23
     iron: 23
-    calcium: 21
+    calcium: 22
     vitB6: 20
     potassium: 15
   processing:
@@ -220,21 +220,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.266
+    load: 12.808
     estimatedShare: 0
     ratios:
       oligos: 2.413
-      fructose: 14.266
+      fructose: 12.808
       polyols: 0
       lactose: 4
     perServing:
       fructan_g: 0.539
       gos_g: 0.173
-      excessFructose_g: 2.14
+      excessFructose_g: 1.921
       lactose_g: 4
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.852
+      total_g: 6.633
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

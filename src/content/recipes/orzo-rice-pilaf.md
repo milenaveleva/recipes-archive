@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 85 g whole-wheat orzo, dry
@@ -56,16 +56,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 783
+    energyKcal: 183
+    energyKj: 768
     protein_g: 4.5
     fat_g: 3.7
     satFat_g: 0.6
-    carbs_g: 34.7
+    carbs_g: 34.2
     fiber_g: 2.4
-    sugar_g: 1.1
+    sugar_g: 1
     sodium_mg: 251
-    availableCarb_g: 32.3
+    availableCarb_g: 31.8
   glycemic:
     gi: 63
     gl: 20
@@ -87,12 +87,12 @@ nutrition:
     score: 4
     band: low
     nrf: 15.4
-    nr: 22.9
-    lim: 7.6
+    nr: 23.2
+    lim: 7.8
     penalties:
-      satFat: 1.5
+      satFat: 1.7
       freeSugar: 0.2
-      sodium: 5.8
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -114,8 +114,8 @@ nutrition:
     phosphorus: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 97.8
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -145,7 +145,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

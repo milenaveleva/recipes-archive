@@ -122,23 +122,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 636
-    energyKj: 2659
-    protein_g: 25.4
-    fat_g: 30
+    energyKcal: 640
+    energyKj: 2677
+    protein_g: 25.2
+    fat_g: 29.9
     satFat_g: 9.3
-    carbs_g: 73.1
-    fiber_g: 10.2
-    sugar_g: 7.5
-    sodium_mg: 645
-    availableCarb_g: 62.6
+    carbs_g: 72.6
+    fiber_g: 10
+    sugar_g: 7.4
+    sodium_mg: 648
+    availableCarb_g: 62.3
   glycemic:
     gi: 47
     gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 2
@@ -153,9 +153,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.8
-    nr: 47.7
-    lim: 11.9
+    nrf: 37.3
+    nr: 49.1
+    lim: 11.8
     penalties:
       satFat: 7.3
       freeSugar: 0.1
@@ -163,7 +163,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 44
+        pct: 45
       - name: "cheddar cheese"
         pct: 24
       - name: "plant-based cooking cream"
@@ -173,26 +173,26 @@ nutrition:
   micronutrients:
     selenium: 136
     manganese: 125
+    niacin: 70
     vitK: 66
+    copper: 65
     vitC: 63
-    copper: 60
-    niacin: 59
-    phosphorus: 42
+    phosphorus: 45
     zinc: 41
-    vitE: 40
-    magnesium: 32
-    riboflavin: 31
-    thiamin: 27
+    vitE: 39
+    magnesium: 36
+    riboflavin: 33
+    thiamin: 31
     calcium: 27
     pantothenicAcid: 26
-    vitB6: 25
+    vitB6: 26
     folate: 24
     vitA: 23
-    iron: 19
-    potassium: 12
+    iron: 23
+    potassium: 17
   processing:
-    minimallyProcessedPct: 55.6
-    ultraProcessedPct: 42.6
+    minimallyProcessedPct: 55.5
+    ultraProcessedPct: 42.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -209,16 +209,16 @@ nutrition:
     ratios:
       oligos: 12.389
       fructose: 1.338
-      polyols: 1.5
+      polyols: 1.384
       lactose: 0.203
     perServing:
       fructan_g: 2.078
       gos_g: 0.659
       excessFructose_g: 0.201
       lactose_g: 0.203
-      sorbitol_g: 0.3
+      sorbitol_g: 0.277
       mannitol_g: 0
-      total_g: 3.44
+      total_g: 3.417
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

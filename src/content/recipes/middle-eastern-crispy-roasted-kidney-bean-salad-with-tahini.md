@@ -43,7 +43,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -149,23 +149,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1045
-    energyKj: 4372
-    protein_g: 34.8
-    fat_g: 73.1
+    energyKcal: 1052
+    energyKj: 4402
+    protein_g: 34.9
+    fat_g: 73.2
     satFat_g: 18
-    carbs_g: 70.7
-    fiber_g: 17.9
-    sugar_g: 21.8
-    sodium_mg: 1429
-    availableCarb_g: 52.7
+    carbs_g: 72.1
+    fiber_g: 17.6
+    sugar_g: 23.1
+    sodium_mg: 1427
+    availableCarb_g: 54.6
   glycemic:
-    gi: 40
+    gi: 39
     gl: 19
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 73
   nutriScore:
     grade: B
     points: 1
@@ -178,11 +178,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 28.3
-    nr: 43
-    lim: 14.7
+    nrf: 30
+    nr: 44.6
+    lim: 14.6
     penalties:
       satFat: 8.6
       freeSugar: 0.1
@@ -201,26 +201,26 @@ nutrition:
     vitK: 253
     copper: 143
     manganese: 97
-    vitC: 87
+    vitC: 96
     riboflavin: 77
     thiamin: 71
     niacin: 62
     folate: 62
     phosphorus: 62
+    vitE: 56
     zinc: 56
     vitB6: 54
     vitB12: 53
-    vitE: 50
     pantothenicAcid: 46
-    calcium: 42
-    magnesium: 42
-    iron: 40
-    potassium: 34
-    selenium: 28
-    vitA: 21
+    calcium: 41
+    magnesium: 41
+    iron: 38
+    selenium: 37
+    potassium: 35
+    vitA: 30
     choline: 13
   processing:
-    minimallyProcessedPct: 80.6
+    minimallyProcessedPct: 80.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -229,21 +229,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.39
+    load: 15.398
     estimatedShare: 0.087
     ratios:
-      oligos: 15.39
+      oligos: 15.398
       fructose: 8.305
-      polyols: 0.75
+      polyols: 0.053
       lactose: 0.023
     perServing:
-      fructan_g: 2.786
+      fructan_g: 2.788
       gos_g: 0.69
       excessFructose_g: 1.246
       lactose_g: 0.023
       sorbitol_g: 0
-      mannitol_g: 0.15
-      total_g: 4.895
+      mannitol_g: 0.011
+      total_g: 4.757
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

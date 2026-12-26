@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: fine rolled oats
     grams: 20
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 80 g runny honey
@@ -86,16 +86,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 131
-    energyKj: 547
+    energyKcal: 130
+    energyKj: 543
     protein_g: 3.2
     fat_g: 7.2
     satFat_g: 1.8
-    carbs_g: 14.3
+    carbs_g: 14.1
     fiber_g: 2.1
-    sugar_g: 7.7
+    sugar_g: 7.6
     sodium_mg: 3
-    availableCarb_g: 12.2
+    availableCarb_g: 12
   glycemic:
     gi: 48
     gl: 6
@@ -117,29 +117,29 @@ nutrition:
     score: 4
     band: low
     nrf: 16.7
-    nr: 33.8
-    lim: 17
+    nr: 33.9
+    lim: 17.2
     penalties:
-      satFat: 6.7
-      freeSugar: 10.2
+      satFat: 6.8
+      freeSugar: 10.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 23
+        pct: 24
       - name: "dark chocolate"
-        pct: 23
+        pct: 22
       - name: "chickpeas"
-        pct: 21
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 21
-    copper: 19
+    manganese: 23
+    copper: 20
     vitE: 12
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 22.9
+    minimallyProcessedPct: 77.8
+    ultraProcessedPct: 22.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -152,18 +152,18 @@ nutrition:
     load: 2.307
     estimatedShare: 0
     ratios:
-      oligos: 0.537
+      oligos: 0.539
       fructose: 2.307
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.097
+      fructan_g: 0.098
       gos_g: 0.064
       excessFructose_g: 0.346
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.507
+      total_g: 0.508
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -171,9 +171,15 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

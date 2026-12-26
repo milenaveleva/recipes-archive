@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: small button mushrooms
     grams: 70
-    fdcId: 81008031
+    fdcId: 169251
     matchConfidence: high
     cooking: baked
   - raw: 2 red bell peppers, cut into large chunks
@@ -185,23 +185,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1190
-    protein_g: 10.4
+    energyKcal: 296
+    energyKj: 1240
+    protein_g: 10.3
     fat_g: 17
     satFat_g: 3.4
-    carbs_g: 29
-    fiber_g: 6.6
-    sugar_g: 17.2
-    sodium_mg: 131
-    availableCarb_g: 21.6
+    carbs_g: 29.1
+    fiber_g: 6.4
+    sugar_g: 17.5
+    sodium_mg: 130
+    availableCarb_g: 21.8
   glycemic:
     gi: 34
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 45
   nutriScore:
     grade: A
     points: 0
@@ -216,28 +216,28 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.3
-    nr: 81.4
-    lim: 12.1
+    nrf: 66.3
+    nr: 77.9
+    lim: 11.6
     penalties:
-      satFat: 6
-      freeSugar: 4.1
-      sodium: 2
+      satFat: 5.8
+      freeSugar: 3.9
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 67
+        pct: 68
+      - name: "red bell peppers"
+        pct: 6
       - name: "eggplant"
-        pct: 7
-      - name: "red onions"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 95
     niacin: 49
     manganese: 42
-    copper: 39
+    copper: 38
     vitE: 29
     vitB6: 28
     pantothenicAcid: 22
@@ -249,9 +249,8 @@ nutrition:
     thiamin: 13
     zinc: 13
     vitA: 11
-    selenium: 10
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -260,21 +259,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.895
+    load: 12.894
     estimatedShare: 0.09
     ratios:
-      oligos: 12.895
-      fructose: 3.391
-      polyols: 1.137
+      oligos: 12.894
+      fructose: 3.383
+      polyols: 1.154
       lactose: 0
     perServing:
       fructan_g: 2.493
       gos_g: 0.165
-      excessFructose_g: 0.509
+      excessFructose_g: 0.507
       lactose_g: 0
-      sorbitol_g: 0.117
-      mannitol_g: 0.227
-      total_g: 3.511
+      sorbitol_g: 0.037
+      mannitol_g: 0.231
+      total_g: 3.433
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

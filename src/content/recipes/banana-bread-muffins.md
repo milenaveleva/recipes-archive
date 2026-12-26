@@ -122,8 +122,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 328
-    energyKj: 1373
+    energyKcal: 333
+    energyKj: 1394
     protein_g: 4.5
     fat_g: 17.7
     satFat_g: 1.8
@@ -152,12 +152,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.2
-    nr: 20.9
-    lim: 14.7
+    nrf: 6.1
+    nr: 20.6
+    lim: 14.5
     penalties:
       satFat: 2.7
-      freeSugar: 10.4
+      freeSugar: 10.2
       sodium: 1.6
     coverage: 1
     energySources:
@@ -166,7 +166,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 20
       - name: "toasted pecans"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -195,16 +195,16 @@ nutrition:
     ratios:
       oligos: 0.879
       fructose: 0.003
-      polyols: 0
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 0.172
       gos_g: 0.044
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.216
+      total_g: 0.22
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -214,6 +214,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -91,7 +91,7 @@ ingredients:
     item: strawberries
     note: hulled and sliced
     grams: 260
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 72 g pure maple syrup
@@ -104,15 +104,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1295
+    energyKcal: 305
+    energyKj: 1276
     protein_g: 10.6
     fat_g: 11.3
     satFat_g: 1.9
     carbs_g: 41.8
-    fiber_g: 3.6
-    sugar_g: 20.4
-    sodium_mg: 260
+    fiber_g: 3.7
+    sugar_g: 20.6
+    sodium_mg: 259
     availableCarb_g: 38.1
   glycemic:
     gi: 64
@@ -128,37 +128,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 25
-    nr: 40.7
-    lim: 15.6
+    nrf: 27.1
+    nr: 43
+    lim: 15.8
     penalties:
-      satFat: 3.1
-      freeSugar: 8.8
-      sodium: 3.6
+      satFat: 3.2
+      freeSugar: 9
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat bread"
-        pct: 34
+        pct: 33
       - name: "plant-based cooking cream"
-        pct: 22
+        pct: 23
       - name: "eggs"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 67
     selenium: 34
-    vitE: 28
+    vitE: 27
     riboflavin: 24
     niacin: 24
+    vitC: 23
     copper: 23
-    vitC: 18
     thiamin: 18
     pantothenicAcid: 15
     phosphorus: 15
@@ -169,8 +169,8 @@ nutrition:
     iron: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 34.9
-    ultraProcessedPct: 55.9
+    minimallyProcessedPct: 35.4
+    ultraProcessedPct: 55.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -181,21 +181,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.232
+    load: 3.473
     estimatedShare: 0
     ratios:
       oligos: 1.613
-      fructose: 4.232
+      fructose: 3.473
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.145
       gos_g: 0.339
-      excessFructose_g: 0.635
+      excessFructose_g: 0.521
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.123
+      total_g: 1.009
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

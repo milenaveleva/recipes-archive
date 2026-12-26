@@ -30,7 +30,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 26 g mint leaves, fresh
@@ -79,11 +79,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 41
-    energyKj: 172
+    energyKcal: 42
+    energyKj: 177
     protein_g: 0.3
     fat_g: 3.5
-    satFat_g: 0.5
+    satFat_g: 0.6
     carbs_g: 2.7
     fiber_g: 0.5
     sugar_g: 1.7
@@ -97,8 +97,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 64
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -109,21 +109,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 52.6
-    lim: 12.8
+    nrf: 38.7
+    nr: 51.8
+    lim: 13.1
     penalties:
-      satFat: 6
-      freeSugar: 6.5
+      satFat: 6.5
+      freeSugar: 6.3
       sodium: 0.3
-    coverage: 1
+    coverage: 0.97
     energySources:
       - name: "garlic-infused olive oil"
         pct: 72
       - name: "sugar"
         pct: 11
-      - name: "spring onion greens"
-        pct: 5
+      - name: "fresh lemon juice"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -158,7 +158,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

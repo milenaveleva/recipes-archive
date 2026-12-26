@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: white mushrooms
     grams: 600
-    fdcId: 88680485
+    fdcId: 169251
     matchConfidence: medium
     cooking: fried
   - raw: 400 g whole-wheat breadcrumbs (about a third sticks to the mushrooms)
@@ -64,23 +64,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1665
-    protein_g: 15.4
-    fat_g: 19.7
+    energyKcal: 379
+    energyKj: 1586
+    protein_g: 15.6
+    fat_g: 20
     satFat_g: 2.8
-    carbs_g: 43.4
-    fiber_g: 8.4
-    sugar_g: 2.8
-    sodium_mg: 282
-    availableCarb_g: 35
+    carbs_g: 38.3
+    fiber_g: 6.2
+    sugar_g: 5.2
+    sodium_mg: 287
+    availableCarb_g: 29.9
   glycemic:
-    gi: 68
-    gl: 24
+    gi: 67
+    gl: 21
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -1
@@ -94,72 +94,78 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.4
-    nr: 44.9
-    lim: 7.5
+    nrf: 34.5
+    nr: 42.5
+    lim: 8
     penalties:
-      satFat: 3.5
-      freeSugar: 1
-      sodium: 3.1
+      satFat: 3.7
+      freeSugar: 1.1
+      sodium: 3.3
     coverage: 1
     energySources:
+      - name: "sunflower oil, for frying"
+        pct: 36
       - name: "whole-wheat breadcrumbs"
         pct: 34
-      - name: "sunflower oil, for frying"
-        pct: 33
       - name: "whole-wheat flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 74
-    vitE: 53
-    selenium: 45
-    niacin: 36
-    thiamin: 23
-    copper: 23
-    magnesium: 18
-    riboflavin: 17
-    iron: 17
-    phosphorus: 17
+    manganese: 77
+    copper: 76
+    selenium: 71
+    niacin: 66
+    riboflavin: 61
+    pantothenicAcid: 55
+    vitE: 43
+    thiamin: 31
+    phosphorus: 28
+    zinc: 23
+    vitB6: 19
+    choline: 19
+    magnesium: 19
+    iron: 16
     potassium: 16
-    zinc: 16
-    pantothenicAcid: 15
-    choline: 15
-    vitB6: 11
+    folate: 13
+    vitB12: 10
   processing:
-    minimallyProcessedPct: 66
-    ultraProcessedPct: 34
+    minimallyProcessedPct: 66.1
+    ultraProcessedPct: 33.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
+    rating: 10
+    band: high
     lowFodmap: false
-    load: 1.77
-    estimatedShare: 0.132
+    load: 9.892
+    estimatedShare: 0
     ratios:
       oligos: 1.51
       fructose: 0
-      polyols: 1.77
+      polyols: 9.892
       lactose: 0
     perServing:
       fructan_g: 0.299
       gos_g: 0.154
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.054
-      mannitol_g: 0.354
-      total_g: 0.861
+      sorbitol_g: 0.126
+      mannitol_g: 1.979
+      total_g: 2.558
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Taiwan FDA Food Nutrition Database
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

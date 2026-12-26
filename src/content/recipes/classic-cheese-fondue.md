@@ -128,19 +128,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2441
-    protein_g: 37.5
+    energyKcal: 572
+    energyKj: 2394
+    protein_g: 37.4
     fat_g: 33.1
     satFat_g: 19.3
-    carbs_g: 34.4
+    carbs_g: 33.5
     fiber_g: 4.8
-    sugar_g: 3.7
+    sugar_g: 3.6
     sodium_mg: 939
-    availableCarb_g: 29.5
+    availableCarb_g: 28.6
   glycemic:
     gi: 72
-    gl: 21
+    gl: 20
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -158,21 +158,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28
-    nr: 52.3
-    lim: 24.3
+    nrf: 28.5
+    nr: 53.2
+    lim: 24.8
     penalties:
-      satFat: 16.5
+      satFat: 16.9
       freeSugar: 0.7
-      sodium: 7
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "Gruyère"
-        pct: 35
+        pct: 36
       - name: "Emmental"
         pct: 33
       - name: "fresh whole-wheat bread"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -197,8 +197,8 @@ nutrition:
     iron: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 9.7
-    ultraProcessedPct: 22
+    minimallyProcessedPct: 9.1
+    ultraProcessedPct: 21.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,36 +206,34 @@ nutrition:
       - "fresh whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.674
-    estimatedShare: 0
+    load: 4.635
+    estimatedShare: 0.128
     ratios:
       oligos: 1.353
       fructose: 4.173
-      polyols: 0.5
+      polyols: 0.461
       lactose: 0.057
     perServing:
       fructan_g: 0.21
       gos_g: 0.135
       excessFructose_g: 0.626
       lactose_g: 0.057
-      sorbitol_g: 0.1
+      sorbitol_g: 0.092
       mannitol_g: 0
-      total_g: 1.129
+      total_g: 1.121
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

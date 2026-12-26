@@ -115,56 +115,56 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 69
-    energyKj: 290
+    energyKcal: 63
+    energyKj: 263
     protein_g: 0.7
     fat_g: 3.7
     satFat_g: 0.5
-    carbs_g: 8.6
-    fiber_g: 1
-    sugar_g: 7.1
+    carbs_g: 7.1
+    fiber_g: 0.9
+    sugar_g: 5.7
     sodium_mg: 30
-    availableCarb_g: 7.5
+    availableCarb_g: 6.2
   glycemic:
     gi: 48
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 100
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: moderate
-    nrf: 50.4
-    nr: 56.6
-    lim: 6.2
+    nrf: 52.7
+    nr: 59.4
+    lim: 6.7
     penalties:
-      satFat: 3.9
+      satFat: 4.3
       freeSugar: 0.4
-      sodium: 1.9
-    coverage: 1
+      sodium: 2.1
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 48
       - name: "ripe mango"
-        pct: 43
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 17
   processing:
-    minimallyProcessedPct: 97.3
+    minimallyProcessedPct: 96.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -173,7 +173,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.98
+    load: 8.981
     estimatedShare: 0
     ratios:
       oligos: 1.373

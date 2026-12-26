@@ -110,8 +110,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 447
-    energyKj: 1872
+    energyKcal: 430
+    energyKj: 1799
     protein_g: 14.3
     fat_g: 14.2
     satFat_g: 2.1
@@ -134,26 +134,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
     score: 7
     band: moderate
-    nrf: 64
-    nr: 66.4
-    lim: 2.4
+    nrf: 66.6
+    nr: 69.1
+    lim: 2.5
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 62
+        pct: 61
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
       - name: "red kapia peppers"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,16 +192,16 @@ nutrition:
     ratios:
       oligos: 15.741
       fructose: 1.121
-      polyols: 0.55
+      polyols: 0.133
       lactose: 0
     perServing:
       fructan_g: 3.115
       gos_g: 0.389
       excessFructose_g: 0.168
       lactose_g: 0
-      sorbitol_g: 0.11
+      sorbitol_g: 0.027
       mannitol_g: 0
-      total_g: 3.782
+      total_g: 3.698
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

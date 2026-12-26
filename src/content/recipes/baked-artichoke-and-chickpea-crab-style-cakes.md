@@ -91,19 +91,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1415
-    protein_g: 16.4
+    energyKcal: 332
+    energyKj: 1388
+    protein_g: 16.1
     fat_g: 13.4
     satFat_g: 2.1
-    carbs_g: 41.4
+    carbs_g: 40.9
     fiber_g: 8.6
-    sugar_g: 7.3
+    sugar_g: 7.2
     sodium_mg: 865
-    availableCarb_g: 32.9
+    availableCarb_g: 32.4
   glycemic:
-    gi: 52
-    gl: 14
+    gi: 53
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -121,21 +121,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.4
-    nr: 49.5
-    lim: 15.1
+    nrf: 34.9
+    nr: 50.3
+    lim: 15.4
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.8
-      sodium: 11.1
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "marinated artichoke hearts"
-        pct: 35
+        pct: 37
       - name: "whole-wheat breadcrumbs"
-        pct: 26
+        pct: 25
       - name: "chickpeas"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -158,8 +158,8 @@ nutrition:
     calcium: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 38.4
-    ultraProcessedPct: 25.8
+    minimallyProcessedPct: 37.4
+    ultraProcessedPct: 25
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -170,21 +170,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 92.389
-    estimatedShare: 0.761
+    load: 92.011
+    estimatedShare: 0.76
     ratios:
-      oligos: 92.389
+      oligos: 92.011
       fructose: 0.545
       polyols: 0.001
-      lactose: 1.174
+      lactose: 1.8
     perServing:
-      fructan_g: 14.499
+      fructan_g: 14.424
       gos_g: 4.144
       excessFructose_g: 0.082
-      lactose_g: 1.174
+      lactose_g: 1.8
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 19.899
+      total_g: 20.449
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -193,6 +193,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

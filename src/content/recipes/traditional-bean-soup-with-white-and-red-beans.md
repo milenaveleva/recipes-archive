@@ -137,15 +137,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1462
+    energyKcal: 341
+    energyKj: 1429
     protein_g: 19.8
     fat_g: 5.3
     satFat_g: 0.9
     carbs_g: 61.1
     fiber_g: 14.9
-    sugar_g: 5.3
-    sodium_mg: 840
+    sugar_g: 4.9
+    sodium_mg: 841
     availableCarb_g: 46.2
   glycemic:
     gi: 39
@@ -168,45 +168,45 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.5
-    nr: 64.5
-    lim: 12
+    nrf: 54.6
+    nr: 66.9
+    lim: 12.3
     penalties:
       satFat: 1.2
       freeSugar: 0.4
-      sodium: 10.5
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "red kidney beans"
-        pct: 36
+        pct: 35
       - name: "white beans"
         pct: 33
       - name: "whole-wheat flour"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 70
-    copper: 60
+    copper: 64
+    folate: 40
     vitK: 38
-    folate: 36
     niacin: 34
-    iron: 31
-    thiamin: 30
-    magnesium: 27
-    zinc: 25
-    phosphorus: 24
+    iron: 33
+    thiamin: 32
+    magnesium: 29
+    zinc: 26
+    phosphorus: 25
     vitB6: 23
-    potassium: 22
+    potassium: 23
     vitA: 19
     riboflavin: 19
-    vitE: 17
+    vitE: 16
+    pantothenicAcid: 16
     selenium: 16
-    pantothenicAcid: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 96
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 95.6
+    ultraProcessedPct: 4.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -235,7 +235,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

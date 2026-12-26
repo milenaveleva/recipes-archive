@@ -74,8 +74,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 842
+    energyKcal: 202
+    energyKj: 844
     protein_g: 3.7
     fat_g: 15.5
     satFat_g: 2.2
@@ -105,7 +105,7 @@ nutrition:
     score: 3
     band: low
     nrf: 7.1
-    nr: 19.6
+    nr: 19.5
     lim: 12.5
     penalties:
       satFat: 5.3
@@ -114,11 +114,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 38
       - name: "ground walnuts and hazelnuts"
         pct: 29
       - name: "honey"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

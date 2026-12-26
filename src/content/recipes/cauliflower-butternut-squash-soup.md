@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 medium leek, halved lengthwise, rinsed and thinly sliced
@@ -137,7 +137,7 @@ ingredients:
     item: lemon zest
     grams: 9
     milliliters: 22.1802
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: black pepper to taste
@@ -154,16 +154,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1407
+    energyKcal: 344
+    energyKj: 1441
     protein_g: 10.3
     fat_g: 9.8
-    satFat_g: 1.5
-    carbs_g: 60
+    satFat_g: 1.6
+    carbs_g: 59.7
     fiber_g: 9.9
-    sugar_g: 17.2
-    sodium_mg: 986
-    availableCarb_g: 47.8
+    sugar_g: 16.9
+    sodium_mg: 988
+    availableCarb_g: 47.6
   glycemic:
     gi: 55
     gl: 26
@@ -185,17 +185,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 103.4
-    nr: 118.7
-    lim: 15.2
+    nrf: 105.3
+    nr: 120.4
+    lim: 15.1
     penalties:
-      satFat: 2.2
+      satFat: 2.3
       freeSugar: 0.3
-      sodium: 12.8
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "butternut squash"
-        pct: 25
+        pct: 26
       - name: "olive oil"
         pct: 18
       - name: "oat milk"
@@ -203,28 +203,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 116
-    vitA: 105
-    manganese: 53
-    vitK: 42
+    vitC: 122
+    vitA: 110
+    manganese: 56
+    vitK: 44
+    pantothenicAcid: 42
     vitB6: 39
-    copper: 38
-    niacin: 37
-    thiamin: 34
-    pantothenicAcid: 34
-    folate: 33
-    vitE: 31
-    magnesium: 29
-    potassium: 28
-    iron: 21
+    copper: 39
+    niacin: 38
+    folate: 38
+    thiamin: 35
+    magnesium: 31
+    vitE: 30
+    potassium: 30
+    iron: 22
+    phosphorus: 20
     riboflavin: 18
-    phosphorus: 18
     choline: 16
-    calcium: 13
-    zinc: 12
+    calcium: 14
+    zinc: 13
   processing:
-    minimallyProcessedPct: 75.1
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 75.5
+    ultraProcessedPct: 2.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -237,18 +237,18 @@ nutrition:
     load: 34.553
     estimatedShare: 0.363
     ratios:
-      oligos: 12.344
-      fructose: 1.793
+      oligos: 12.35
+      fructose: 1.772
       polyols: 34.553
       lactose: 0
     perServing:
-      fructan_g: 2.342
+      fructan_g: 2.343
       gos_g: 0.183
-      excessFructose_g: 0.269
+      excessFructose_g: 0.266
       lactose_g: 0
       sorbitol_g: 0.161
       mannitol_g: 6.911
-      total_g: 9.866
+      total_g: 9.864
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -78,7 +78,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 125
-    energyKj: 524
+    energyKj: 523
     protein_g: 2.4
     fat_g: 7.1
     satFat_g: 1
@@ -107,21 +107,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 127.1
-    nr: 132.2
-    lim: 5.1
+    nrf: 127.3
+    nr: 132.5
+    lim: 5.2
     penalties:
       satFat: 4
       freeSugar: 0
       sodium: 1.2
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
         pct: 48
       - name: "orange"
         pct: 24
       - name: "lettuce"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,10 +166,9 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

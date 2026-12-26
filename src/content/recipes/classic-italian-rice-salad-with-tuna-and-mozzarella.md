@@ -51,7 +51,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 60 g olives
@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 538
-    energyKj: 2250
-    protein_g: 19.2
-    fat_g: 20.8
+    energyKcal: 515
+    energyKj: 2153
+    protein_g: 18.9
+    fat_g: 20.6
     satFat_g: 6.5
-    carbs_g: 68.7
-    fiber_g: 5.4
-    sugar_g: 3.6
-    sodium_mg: 311
-    availableCarb_g: 63.3
+    carbs_g: 66
+    fiber_g: 5
+    sugar_g: 3.8
+    sodium_mg: 310
+    availableCarb_g: 61
   glycemic:
-    gi: 68
-    gl: 42
+    gi: 67
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.9
-    nr: 34.6
-    lim: 8.7
+    nrf: 28
+    nr: 37
+    lim: 9
     penalties:
-      satFat: 6
+      satFat: 6.3
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 55
+        pct: 52
       - name: "extra virgin olive oil"
         pct: 17
       - name: "mozzarella"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,17 +171,18 @@ nutrition:
     phosphorus: 32
     magnesium: 29
     zinc: 29
-    vitC: 26
+    vitC: 28
+    vitE: 24
     vitK: 24
-    vitE: 22
     riboflavin: 20
     pantothenicAcid: 18
-    iron: 17
-    vitA: 13
+    vitA: 16
+    iron: 16
     calcium: 12
     folate: 11
+    potassium: 10
   processing:
-    minimallyProcessedPct: 77.5
+    minimallyProcessedPct: 76.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -193,12 +194,12 @@ nutrition:
     load: 1.283
     estimatedShare: 0
     ratios:
-      oligos: 1.169
+      oligos: 1.171
       fructose: 1.282
       polyols: 0
       lactose: 0.111
     perServing:
-      fructan_g: 0.186
+      fructan_g: 0.187
       gos_g: 0.065
       excessFructose_g: 0.192
       lactose_g: 0.111
@@ -213,8 +214,10 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

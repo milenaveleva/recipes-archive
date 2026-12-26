@@ -108,19 +108,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1331
+    energyKcal: 319
+    energyKj: 1334
     protein_g: 4.1
     fat_g: 26.2
     satFat_g: 7
-    carbs_g: 19.8
+    carbs_g: 19.9
     fiber_g: 5.2
     sugar_g: 10.3
     sodium_mg: 262
-    availableCarb_g: 13.7
+    availableCarb_g: 13.3
   glycemic:
-    gi: 50
-    gl: 7
+    gi: 51
+    gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -139,7 +139,7 @@ nutrition:
     score: 4
     band: low
     nrf: 12.7
-    nr: 27.3
+    nr: 27.2
     lim: 14.6
     penalties:
       satFat: 10.9
@@ -147,11 +147,11 @@ nutrition:
       sodium: 3.6
     coverage: 1
     energySources:
+      - name: "pecans"
+        pct: 23
       - name: "walnuts"
         pct: 22
-      - name: "pecans"
-        pct: 22
-      - name: "extra virgin olive oil"
+      - name: "feta"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -166,8 +166,8 @@ nutrition:
     thiamin: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 81.2
-    ultraProcessedPct: 18.2
+    minimallyProcessedPct: 80.7
+    ultraProcessedPct: 18.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -177,21 +177,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.568
+    load: 17.429
     estimatedShare: 0
     ratios:
       oligos: 3.342
       fructose: 12.45
-      polyols: 5.118
+      polyols: 4.979
       lactose: 0
     perServing:
       fructan_g: 0.462
       gos_g: 0.247
       excessFructose_g: 1.868
       lactose_g: 0
-      sorbitol_g: 1.024
+      sorbitol_g: 0.996
       mannitol_g: 0
-      total_g: 3.601
+      total_g: 3.573
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-06-28"
   dataSources:
@@ -199,14 +199,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -35,49 +35,49 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 214
-    protein_g: 0.4
+    energyKcal: 52
+    energyKj: 216
+    protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 12.8
-    fiber_g: 0.2
-    sugar_g: 12.6
+    carbs_g: 12.4
+    fiber_g: 0.1
+    sugar_g: 12.3
     sodium_mg: 1
-    availableCarb_g: 12.6
+    availableCarb_g: 12.3
   glycemic:
-    gi: 58
+    gi: 59
     gl: 7
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 89
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -26
-    nr: 23.5
-    lim: 49.5
+    nrf: -27.1
+    nr: 20.6
+    lim: 47.7
     penalties:
       satFat: 0.1
-      freeSugar: 49.3
+      freeSugar: 47.6
       sodium: 0.1
-    coverage: 1
+    coverage: 0.85
     energySources:
       - name: "honey"
-        pct: 79
+        pct: 85
       - name: "redcurrants"
-        pct: 21
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -110,7 +110,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

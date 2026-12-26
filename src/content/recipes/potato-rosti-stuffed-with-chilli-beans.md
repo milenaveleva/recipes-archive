@@ -107,20 +107,20 @@ ingredients:
     milliliters: 100
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.5
+    eatenFraction: 0.844
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 607
-    energyKj: 2540
-    protein_g: 24.2
-    fat_g: 24.1
-    satFat_g: 7.7
-    carbs_g: 75
+    energyKcal: 660
+    energyKj: 2760
+    protein_g: 24.1
+    fat_g: 32
+    satFat_g: 8.5
+    carbs_g: 74.5
     fiber_g: 11.7
     sugar_g: 5.4
     sodium_mg: 342
-    availableCarb_g: 63.3
+    availableCarb_g: 62.8
   glycemic:
     gi: 60
     gl: 37
@@ -130,41 +130,41 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
-    nr: 50.5
-    lim: 8.9
+    nrf: 38.9
+    nr: 47.7
+    lim: 8.8
     penalties:
-      satFat: 6.3
+      satFat: 6.4
       freeSugar: 0.1
-      sodium: 2.4
+      sodium: 2.3
     coverage: 1
     energySources:
-      - name: "potatoes"
-        pct: 25
       - name: "sunflower oil"
-        pct: 17
+        pct: 27
+      - name: "potatoes"
+        pct: 23
       - name: "trappista cheese"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 71
     copper: 64
+    vitE: 52
     niacin: 52
     vitB6: 51
     vitC: 46
-    vitE: 43
     phosphorus: 41
     potassium: 36
     selenium: 35
@@ -180,8 +180,8 @@ nutrition:
     calcium: 21
     vitA: 10
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 18.9
+    minimallyProcessedPct: 79.3
+    ultraProcessedPct: 17.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -211,11 +211,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

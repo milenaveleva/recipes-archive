@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: grilled
   - raw: 910 g fresh mussels in their shells, scrubbed
@@ -52,7 +52,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 28 g spring onion greens, roughly chopped
@@ -127,16 +127,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1615
-    protein_g: 18
+    energyKcal: 372
+    energyKj: 1555
+    protein_g: 15.3
     fat_g: 16.6
-    satFat_g: 2.3
-    carbs_g: 42.9
+    satFat_g: 2.6
+    carbs_g: 42.8
     fiber_g: 4.9
     sugar_g: 5.1
     sodium_mg: 773
-    availableCarb_g: 38
+    availableCarb_g: 37.9
   glycemic:
     gi: 70
     gl: 26
@@ -158,35 +158,35 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.1
-    nr: 47.9
-    lim: 11.8
+    nrf: 35.7
+    nr: 48.3
+    lim: 12.6
     penalties:
-      satFat: 3
+      satFat: 3.4
       freeSugar: 0.1
-      sodium: 8.7
+      sodium: 9
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
         pct: 39
       - name: "garlic-infused olive oil"
-        pct: 31
+        pct: 33
       - name: "fresh mussels in their shells"
-        pct: 20
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 410
     manganese: 131
     selenium: 104
-    niacin: 51
-    vitK: 49
+    vitK: 48
+    niacin: 48
     thiamin: 46
     copper: 43
     folate: 32
     riboflavin: 31
     iron: 30
-    vitE: 26
+    vitE: 27
     vitC: 23
     zinc: 23
     phosphorus: 22
@@ -196,7 +196,7 @@ nutrition:
     potassium: 15
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 52.3
+    minimallyProcessedPct: 51.2
     ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -232,7 +232,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

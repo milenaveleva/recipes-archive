@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 548
-    energyKj: 2294
+    energyKcal: 552
+    energyKj: 2309
     protein_g: 9.4
     fat_g: 1.9
     satFat_g: 0.3
@@ -127,8 +127,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.2
-    nr: 78.5
+    nrf: 66.9
+    nr: 78
     lim: 11.2
     penalties:
       satFat: 0.3
@@ -137,11 +137,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "frozen bananas"
-        pct: 38
+        pct: 40
       - name: "dried mulberries"
-        pct: 20
+        pct: 21
       - name: "Medjool dates"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,21 +171,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 52.852
-    estimatedShare: 0.028
+    load: 42.781
+    estimatedShare: 0.841
     ratios:
       oligos: 4.308
-      fructose: 9.448
-      polyols: 43.403
+      fructose: 9.45
+      polyols: 33.331
       lactose: 0
     perServing:
       fructan_g: 0.846
       gos_g: 0.015
-      excessFructose_g: 1.417
+      excessFructose_g: 1.418
       lactose_g: 0
-      sorbitol_g: 8.681
+      sorbitol_g: 6.666
       mannitol_g: 0
-      total_g: 10.959
+      total_g: 8.945
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -193,6 +193,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

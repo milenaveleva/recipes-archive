@@ -55,7 +55,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 126
-    energyKj: 527
+    energyKj: 526
     protein_g: 1.4
     fat_g: 10.6
     satFat_g: 8
@@ -86,27 +86,27 @@ nutrition:
     band: poor
     nrf: -11.2
     nr: 26
-    lim: 37.1
+    lim: 37.2
     penalties:
-      satFat: 31.9
+      satFat: 32
       freeSugar: 5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 47
+        pct: 46
       - name: "desiccated coconut"
-        pct: 42
+        pct: 43
       - name: "reduced-fat coconut milk"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 28
     manganese: 20
   processing:
-    minimallyProcessedPct: 44.2
-    ultraProcessedPct: 55.8
+    minimallyProcessedPct: 45.1
+    ultraProcessedPct: 54.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

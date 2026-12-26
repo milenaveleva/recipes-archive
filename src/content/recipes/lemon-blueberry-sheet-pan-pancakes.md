@@ -73,7 +73,7 @@ ingredients:
     item: lemon zest
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -96,16 +96,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1837
-    protein_g: 13
+    energyKcal: 443
+    energyKj: 1853
+    protein_g: 12.8
     fat_g: 6
     satFat_g: 2.1
-    carbs_g: 85.8
+    carbs_g: 85.7
     fiber_g: 3.9
     sugar_g: 22.6
     sodium_mg: 720
-    availableCarb_g: 81.9
+    availableCarb_g: 81.8
   glycemic:
     gi: 72
     gl: 59
@@ -126,20 +126,20 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.1
-    nr: 30.3
-    lim: 15.2
+    nrf: 14.9
+    nr: 29.9
+    lim: 15.1
     penalties:
       satFat: 2.4
-      freeSugar: 5.7
+      freeSugar: 5.6
       sodium: 7.1
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 64
-      - name: "sugar"
-        pct: 11
       - name: "buttermilk"
+        pct: 12
+      - name: "sugar"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -159,10 +159,9 @@ nutrition:
     vitB12: 17
     choline: 15
     iron: 12
-    potassium: 10
   processing:
-    minimallyProcessedPct: 88.7
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 88.4
+    ultraProcessedPct: 11.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -175,12 +174,12 @@ nutrition:
     load: 6.661
     estimatedShare: 1
     ratios:
-      oligos: 0.165
-      fructose: 0.194
+      oligos: 0.164
+      fructose: 0.191
       polyols: 0
       lactose: 6.661
     perServing:
-      fructan_g: 0.001
+      fructan_g: 0
       gos_g: 0.049
       excessFructose_g: 0.029
       lactose_g: 6.661
@@ -191,10 +190,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

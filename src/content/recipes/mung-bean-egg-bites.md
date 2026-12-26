@@ -151,23 +151,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1145
-    protein_g: 19.3
+    energyKcal: 253
+    energyKj: 1058
+    protein_g: 18.8
     fat_g: 2.7
     satFat_g: 0.5
-    carbs_g: 45.6
+    carbs_g: 44.2
     fiber_g: 11.5
-    sugar_g: 7
+    sugar_g: 6.8
     sodium_mg: 454
-    availableCarb_g: 34
+    availableCarb_g: 32.5
   glycemic:
     gi: 40
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -3
@@ -180,21 +180,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 7
-    band: moderate
-    nrf: 73.9
-    nr: 82
-    lim: 8.2
+    score: 8
+    band: high
+    nrf: 79.6
+    nr: 88.4
+    lim: 8.9
     penalties:
       satFat: 1
       freeSugar: 0
-      sodium: 7.2
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "split yellow mung beans"
-        pct: 79
+        pct: 77
       - name: "soy milk"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -203,7 +203,7 @@ nutrition:
     manganese: 45
     vitK: 42
     vitC: 40
-    thiamin: 36
+    thiamin: 35
     phosphorus: 33
     niacin: 31
     magnesium: 31
@@ -217,7 +217,7 @@ nutrition:
     selenium: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 87.6
+    minimallyProcessedPct: 86.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -230,17 +230,17 @@ nutrition:
     estimatedShare: 0.047
     ratios:
       oligos: 14.977
-      fructose: 2.801
-      polyols: 0.048
+      fructose: 2.384
+      polyols: 0.046
       lactose: 0
     perServing:
       fructan_g: 2.669
       gos_g: 1.629
-      excessFructose_g: 0.42
+      excessFructose_g: 0.358
       lactose_g: 0
-      sorbitol_g: 0.01
+      sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 4.728
+      total_g: 4.665
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

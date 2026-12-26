@@ -49,7 +49,7 @@ ingredients:
     group: Main ingredients
     item: zest of 1 unwaxed lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: juice of 1 lemon
@@ -101,19 +101,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2040
-    protein_g: 18
+    energyKcal: 482
+    energyKj: 2016
+    protein_g: 17.9
     fat_g: 20
     satFat_g: 4.9
-    carbs_g: 64.8
-    fiber_g: 9.4
-    sugar_g: 4.4
+    carbs_g: 62.3
+    fiber_g: 9.5
+    sugar_g: 4.3
     sodium_mg: 277
-    availableCarb_g: 55.4
+    availableCarb_g: 52.8
   glycemic:
     gi: 49
-    gl: 27
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -125,24 +125,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 5
     band: moderate
-    nrf: 28.7
-    nr: 36.3
-    lim: 7.6
+    nrf: 28.1
+    nr: 35.8
+    lim: 7.7
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 0.1
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 58
+        pct: 57
       - name: "extra virgin olive oil"
         pct: 25
       - name: "Parmesan"
@@ -157,8 +157,8 @@ nutrition:
     copper: 48
     phosphorus: 31
     zinc: 28
-    vitE: 25
     magnesium: 25
+    vitE: 20
     thiamin: 19
     calcium: 19
     pantothenicAcid: 18
@@ -166,7 +166,7 @@ nutrition:
     vitB6: 15
     iron: 15
     folate: 14
-    vitC: 11
+    vitC: 12
   processing:
     minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
@@ -177,21 +177,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.11
+    load: 2.111
     estimatedShare: 0.371
     ratios:
-      oligos: 2.11
-      fructose: 0.432
+      oligos: 2.111
+      fructose: 0.435
       polyols: 0.19
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 0.408
       gos_g: 0.07
       excessFructose_g: 0.065
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0
       mannitol_g: 0.038
-      total_g: 0.603
+      total_g: 0.716
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

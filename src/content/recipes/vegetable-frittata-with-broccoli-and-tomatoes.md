@@ -24,7 +24,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 200 g cherry tomatoes
@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: baked
   - raw: 200 g broccoli florets
@@ -88,23 +88,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1316
-    protein_g: 21.8
-    fat_g: 20.4
-    satFat_g: 8
-    carbs_g: 10.8
-    fiber_g: 2.2
-    sugar_g: 4.9
-    sodium_mg: 404
-    availableCarb_g: 8.3
+    energyKcal: 313
+    energyKj: 1309
+    protein_g: 21.5
+    fat_g: 20.5
+    satFat_g: 8.1
+    carbs_g: 11.8
+    fiber_g: 2.1
+    sugar_g: 5.4
+    sodium_mg: 403
+    availableCarb_g: 9.5
   glycemic:
-    gi: 47
+    gi: 45
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 72
   nutriScore:
     grade: B
     points: 2
@@ -112,46 +112,46 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.3
-    nr: 65.7
-    lim: 18.4
+    nrf: 49.9
+    nr: 68.4
+    lim: 18.6
     penalties:
-      satFat: 12.8
+      satFat: 13
       freeSugar: 0
       sodium: 5.6
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 45
+        pct: 44
       - name: "Edam cheese"
-        pct: 29
+        pct: 28
       - name: "olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 65
-    vitC: 57
-    vitK: 50
+    vitC: 60
+    vitK: 49
     riboflavin: 47
     choline: 45
     vitB12: 38
     pantothenicAcid: 33
     phosphorus: 32
-    vitA: 27
-    niacin: 27
+    vitA: 30
+    niacin: 26
     zinc: 24
-    calcium: 23
+    calcium: 22
     folate: 19
+    vitE: 18
     vitB6: 18
     copper: 17
-    vitE: 15
     iron: 14
     manganese: 12
     vitD: 10
@@ -159,8 +159,8 @@ nutrition:
     magnesium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 64.2
-    ultraProcessedPct: 28.6
+    minimallyProcessedPct: 64.9
+    ultraProcessedPct: 27.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -170,21 +170,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.657
-    estimatedShare: 0
+    load: 2.58
+    estimatedShare: 0.426
     ratios:
-      oligos: 1.248
+      oligos: 1.251
       fructose: 1.657
-      polyols: 1
+      polyols: 0.923
       lactose: 0.105
     perServing:
-      fructan_g: 0.17
+      fructan_g: 0.171
       gos_g: 0.091
       excessFructose_g: 0.249
       lactose_g: 0.105
-      sorbitol_g: 0.2
+      sorbitol_g: 0.185
       mannitol_g: 0
-      total_g: 0.815
+      total_g: 0.8
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -199,6 +199,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

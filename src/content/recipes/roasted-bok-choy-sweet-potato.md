@@ -124,8 +124,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2429
+    energyKcal: 608
+    energyKj: 2545
     protein_g: 7.8
     fat_g: 20
     satFat_g: 2.7
@@ -148,40 +148,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
-    nrf: 76.8
-    nr: 81.5
-    lim: 4.8
+    score: 7
+    band: moderate
+    nrf: 73.3
+    nr: 77.8
+    lim: 4.5
     penalties:
-      satFat: 2.3
-      freeSugar: 1.6
+      satFat: 2.2
+      freeSugar: 1.5
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "Japanese sweet potato"
         pct: 55
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
       - name: "baby bok choy"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 164
+    vitB6: 91
     vitK: 88
     vitA: 83
     manganese: 75
     folate: 71
     copper: 68
+    thiamin: 50
     vitE: 47
     potassium: 40
-    vitB6: 38
-    thiamin: 30
+    riboflavin: 36
     pantothenicAcid: 29
     magnesium: 29
     niacin: 25
@@ -189,7 +190,6 @@ nutrition:
     iron: 22
     phosphorus: 22
     zinc: 16
-    riboflavin: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

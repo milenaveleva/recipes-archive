@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1½ tbsp low-sodium soy sauce
@@ -73,11 +73,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 185
-    energyKj: 775
+    energyKcal: 196
+    energyKj: 820
     protein_g: 18.4
     fat_g: 12.2
-    satFat_g: 1.7
+    satFat_g: 1.8
     carbs_g: 4.5
     fiber_g: 2.8
     sugar_g: 1.5
@@ -97,26 +97,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 7
     band: moderate
-    nrf: 67.4
-    nr: 76.8
-    lim: 9.4
+    nrf: 63.7
+    nr: 72.7
+    lim: 9
     penalties:
-      satFat: 4.7
+      satFat: 4.6
       freeSugar: 0
-      sodium: 4.7
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 78
+        pct: 79
       - name: "olive oil"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -133,7 +133,7 @@ nutrition:
     riboflavin: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 20.7
+    minimallyProcessedPct: 19.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -147,21 +147,22 @@ nutrition:
     ratios:
       oligos: 2.655
       fructose: 0.013
-      polyols: 0.003
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.429
       gos_g: 0.178
       excessFructose_g: 0.002
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.61
+      total_g: 0.609
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

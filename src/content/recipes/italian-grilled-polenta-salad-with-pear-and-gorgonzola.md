@@ -115,8 +115,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 629
-    energyKj: 2631
+    energyKcal: 616
+    energyKj: 2578
     protein_g: 13.8
     fat_g: 33
     satFat_g: 7.9
@@ -124,10 +124,10 @@ nutrition:
     fiber_g: 6.5
     sugar_g: 14.2
     sodium_mg: 745
-    availableCarb_g: 62.1
+    availableCarb_g: 61.2
   glycemic:
-    gi: 59
-    gl: 37
+    gi: 60
+    gl: 36
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -145,17 +145,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.3
-    nr: 23.3
-    lim: 12.1
+    nrf: 10.7
+    nr: 23
+    lim: 12.3
     penalties:
-      satFat: 6.3
+      satFat: 6.4
       freeSugar: 0.6
-      sodium: 5.2
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "cornmeal or polenta"
-        pct: 37
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 19
       - name: "walnuts"
@@ -168,7 +168,7 @@ nutrition:
     manganese: 34
     niacin: 27
     vitB6: 24
-    vitE: 23
+    vitE: 18
     phosphorus: 18
     riboflavin: 17
     vitA: 16
@@ -181,8 +181,8 @@ nutrition:
     selenium: 14
     iron: 10
   processing:
-    minimallyProcessedPct: 83.4
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 82.9
+    ultraProcessedPct: 1.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,21 +192,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.548
+    load: 32.283
     estimatedShare: 0
     ratios:
       oligos: 1.756
       fructose: 22.773
-      polyols: 9.775
+      polyols: 9.51
       lactose: 0
     perServing:
       fructan_g: 0.319
       gos_g: 0.058
       excessFructose_g: 3.416
       lactose_g: 0
-      sorbitol_g: 1.955
+      sorbitol_g: 1.902
       mannitol_g: 0
-      total_g: 5.748
+      total_g: 5.695
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -214,14 +214,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

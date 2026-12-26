@@ -71,13 +71,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 567
+    energyKcal: 139
+    energyKj: 581
     protein_g: 2
     fat_g: 11.5
     satFat_g: 2.2
-    carbs_g: 8.3
-    fiber_g: 4.2
+    carbs_g: 9.6
+    fiber_g: 5.5
     sugar_g: 2.2
     sodium_mg: 5
     availableCarb_g: 4.1
@@ -87,32 +87,32 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 26
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 52.3
-    lim: 8.3
+    nrf: 46.4
+    nr: 54.5
+    lim: 8.1
     penalties:
-      satFat: 8
+      satFat: 7.8
       freeSugar: 0.1
-      sodium: 0.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 89
+        pct: 88
       - name: "shallot"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)

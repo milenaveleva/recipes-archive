@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 30 g pine nuts
@@ -102,19 +102,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 770
-    energyKj: 3220
-    protein_g: 33.4
-    fat_g: 37.5
+    energyKcal: 782
+    energyKj: 3274
+    protein_g: 33.3
+    fat_g: 37.6
     satFat_g: 8.2
-    carbs_g: 85.7
-    fiber_g: 14.1
-    sugar_g: 17.8
-    sodium_mg: 489
-    availableCarb_g: 71.7
+    carbs_g: 84.7
+    fiber_g: 13.8
+    sugar_g: 18.5
+    sodium_mg: 488
+    availableCarb_g: 70.8
   glycemic:
     gi: 44
-    gl: 31
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -133,21 +133,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 48.8
-    nr: 57
-    lim: 8.2
+    nrf: 48.6
+    nr: 56.7
+    lim: 8.1
     penalties:
-      satFat: 5.3
+      satFat: 5.2
       freeSugar: 0.1
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat orzo pasta"
-        pct: 37
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 16
       - name: "pine nuts"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -155,25 +155,25 @@ nutrition:
     manganese: 210
     selenium: 154
     copper: 126
-    niacin: 88
-    magnesium: 60
-    vitC: 58
+    niacin: 87
+    vitC: 62
+    magnesium: 59
     phosphorus: 56
     riboflavin: 54
     zinc: 51
     folate: 48
-    iron: 48
-    vitE: 44
-    vitA: 43
-    thiamin: 43
+    vitA: 47
+    iron: 47
     pantothenicAcid: 43
-    potassium: 38
+    vitE: 42
+    thiamin: 42
+    potassium: 39
     vitB6: 32
     choline: 31
-    calcium: 31
+    calcium: 30
     vitB12: 27
   processing:
-    minimallyProcessedPct: 89.2
+    minimallyProcessedPct: 89.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -185,28 +185,29 @@ nutrition:
     load: 17.118
     estimatedShare: 0
     ratios:
-      oligos: 1.318
+      oligos: 1.322
       fructose: 17.118
       polyols: 0
-      lactose: 0.03
+      lactose: 0.18
     perServing:
-      fructan_g: 0.31
+      fructan_g: 0.311
       gos_g: 0.047
       excessFructose_g: 2.568
-      lactose_g: 0.03
+      lactose_g: 0.18
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.954
+      total_g: 3.105
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

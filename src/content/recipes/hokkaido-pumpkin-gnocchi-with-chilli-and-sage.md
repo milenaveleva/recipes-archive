@@ -57,7 +57,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
@@ -109,11 +109,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 980
-    energyKj: 4098
-    protein_g: 41.3
-    fat_g: 21.6
-    satFat_g: 6.2
+    energyKcal: 943
+    energyKj: 3946
+    protein_g: 41.2
+    fat_g: 22.2
+    satFat_g: 6.3
     carbs_g: 158.9
     fiber_g: 28.8
     sugar_g: 9.5
@@ -140,21 +140,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 47.7
-    lim: 4.5
+    nrf: 44.5
+    nr: 49.2
+    lim: 4.7
     penalties:
-      satFat: 3.2
+      satFat: 3.4
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 71
+        pct: 69
+      - name: "extra virgin olive oil"
+        pct: 10
       - name: "Parmesan"
         pct: 10
-      - name: "Hokkaido pumpkin"
-        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -169,18 +169,18 @@ nutrition:
     vitB6: 52
     iron: 50
     riboflavin: 37
-    vitE: 35
     pantothenicAcid: 34
     calcium: 34
     potassium: 34
     vitA: 32
+    vitE: 32
     vitC: 27
     folate: 27
     choline: 16
     vitK: 13
     vitB12: 13
   processing:
-    minimallyProcessedPct: 90
+    minimallyProcessedPct: 89.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -217,7 +217,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

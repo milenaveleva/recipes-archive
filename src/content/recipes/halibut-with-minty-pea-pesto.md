@@ -117,7 +117,7 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 10.5
+    grams: 10.1
     milliliters: 11.0901
     fdcId: 92008112
     matchConfidence: high
@@ -146,7 +146,7 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 10.5
+    grams: 10.1
     milliliters: 11.0901
     fdcId: 92008112
     matchConfidence: high
@@ -172,10 +172,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 440
-    energyKj: 1841
-    protein_g: 37.2
-    fat_g: 26
+    energyKcal: 418
+    energyKj: 1750
+    protein_g: 35.7
+    fat_g: 25.8
     satFat_g: 5.5
     carbs_g: 13.1
     fiber_g: 4.7
@@ -196,39 +196,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 55.2
-    lim: 9.5
+    nrf: 46.5
+    nr: 56.5
+    lim: 10
     penalties:
-      satFat: 6.3
+      satFat: 6.6
       freeSugar: 0.1
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 43
       - name: "halibut fillets"
-        pct: 31
+        pct: 30
       - name: "frozen peas"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 133
-    niacin: 110
+    niacin: 109
     vitB12: 69
     vitB6: 55
     vitK: 50
     phosphorus: 43
     vitC: 40
-    vitE: 39
+    vitE: 35
     vitD: 32
     thiamin: 23
     copper: 23
@@ -244,7 +244,7 @@ nutrition:
     vitA: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 88.2
+    minimallyProcessedPct: 87.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -259,15 +259,15 @@ nutrition:
       oligos: 6.252
       fructose: 1.457
       polyols: 0
-      lactose: 0.019
+      lactose: 0.113
     perServing:
       fructan_g: 1.195
       gos_g: 0.056
       excessFructose_g: 0.219
-      lactose_g: 0.019
+      lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.488
+      total_g: 1.581
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

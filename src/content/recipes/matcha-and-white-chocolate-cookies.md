@@ -105,8 +105,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 215
-    energyKj: 899
+    energyKcal: 214
+    energyKj: 897
     protein_g: 3.7
     fat_g: 10.8
     satFat_g: 2.8
@@ -137,17 +137,17 @@ nutrition:
     band: poor
     nrf: 0.6
     nr: 21.4
-    lim: 20.8
+    lim: 20.9
     penalties:
       satFat: 6.5
-      freeSugar: 12
+      freeSugar: 12.1
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 31
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 29
       - name: "white chocolate"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -160,8 +160,8 @@ nutrition:
     selenium: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 79.9
-    ultraProcessedPct: 20.1
+    minimallyProcessedPct: 79.5
+    ultraProcessedPct: 20.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,7 +192,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

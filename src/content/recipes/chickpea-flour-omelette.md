@@ -75,7 +75,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 38 g onion, thinly sliced
@@ -116,11 +116,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1081
-    protein_g: 13.3
-    fat_g: 8
-    satFat_g: 1
+    energyKcal: 247
+    energyKj: 1032
+    protein_g: 13.2
+    fat_g: 7.9
+    satFat_g: 1.1
     carbs_g: 34.2
     fiber_g: 7.4
     sugar_g: 6.9
@@ -147,19 +147,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.4
-    nr: 57.4
-    lim: 2.9
+    nrf: 56.6
+    nr: 59.8
+    lim: 3.2
     penalties:
-      satFat: 2
+      satFat: 2.2
       freeSugar: 0
-      sodium: 0.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 69
+        pct: 67
       - name: "olive oil"
-        pct: 15
+        pct: 16
       - name: "onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,9 +178,9 @@ nutrition:
     zinc: 17
     potassium: 14
     vitA: 11
-    vitE: 11
     riboflavin: 11
     pantothenicAcid: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -191,21 +191,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.232
-    estimatedShare: 0.005
+    load: 10.824
+    estimatedShare: 0.007
     ratios:
-      oligos: 13.232
+      oligos: 10.824
       fructose: 0.092
-      polyols: 0.013
+      polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 2.384
+      fructan_g: 1.661
       gos_g: 0.744
       excessFructose_g: 0.014
       lactose_g: 0
-      sorbitol_g: 0.003
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.144
+      total_g: 2.42
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

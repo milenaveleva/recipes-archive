@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 907
+    energyKcal: 219
+    energyKj: 916
     protein_g: 28.6
     fat_g: 6.3
     satFat_g: 1.5
@@ -101,17 +101,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.6
-    nr: 55.9
-    lim: 10.3
+    nrf: 45.1
+    nr: 55.4
+    lim: 10.2
     penalties:
       satFat: 3.4
       freeSugar: 0.3
-      sodium: 6.6
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "canned tuna in water"
-        pct: 48
+        pct: 47
       - name: "corn taco shell"
         pct: 28
       - name: "Greek yogurt"
@@ -131,32 +131,32 @@ nutrition:
     zinc: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 21.5
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 22.2
+    ultraProcessedPct: 2.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.07
-    estimatedShare: 0
+    load: 1.627
+    estimatedShare: 0.983
     ratios:
       oligos: 0.215
       fructose: 0.133
       polyols: 0
-      lactose: 1.07
+      lactose: 1.627
     perServing:
       fructan_g: 0.01
       gos_g: 0.045
       excessFructose_g: 0.02
-      lactose_g: 1.07
+      lactose_g: 1.627
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.146
+      total_g: 1.702
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

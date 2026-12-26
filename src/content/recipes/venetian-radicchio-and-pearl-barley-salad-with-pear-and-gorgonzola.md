@@ -103,47 +103,47 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 671
-    energyKj: 2807
-    protein_g: 18.6
-    fat_g: 31.8
+    energyKcal: 654
+    energyKj: 2737
+    protein_g: 18.2
+    fat_g: 31.7
     satFat_g: 8.8
-    carbs_g: 83.2
-    fiber_g: 10.5
-    sugar_g: 16.3
+    carbs_g: 82.3
+    fiber_g: 14.3
+    sugar_g: 16.2
     sodium_mg: 285
-    availableCarb_g: 70.9
+    availableCarb_g: 65.2
   glycemic:
     gi: 33
-    gl: 22
+    gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 19
-    nr: 28.7
-    lim: 9.7
+    nrf: 20.9
+    nr: 30.8
+    lim: 9.9
     penalties:
-      satFat: 6.6
+      satFat: 6.7
       freeSugar: 1.3
-      sodium: 1.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 40
+        pct: 38
       - name: "gorgonzola or another blue cheese"
         pct: 18
       - name: "walnuts"
@@ -155,10 +155,10 @@ nutrition:
     copper: 93
     manganese: 67
     niacin: 62
-    vitE: 28
     vitB6: 28
     phosphorus: 27
     selenium: 27
+    vitE: 25
     zinc: 25
     magnesium: 23
     thiamin: 17
@@ -171,7 +171,7 @@ nutrition:
     vitA: 13
     vitB12: 11
   processing:
-    minimallyProcessedPct: 82.2
+    minimallyProcessedPct: 81.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -180,21 +180,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.174
+    load: 35.892
     estimatedShare: 0
     ratios:
       oligos: 7.19
       fructose: 25.823
-      polyols: 10.35
+      polyols: 10.069
       lactose: 0
     perServing:
       fructan_g: 1.964
       gos_g: 0.131
       excessFructose_g: 3.873
       lactose_g: 0
-      sorbitol_g: 2.07
+      sorbitol_g: 2.014
       mannitol_g: 0
-      total_g: 8.038
+      total_g: 7.982
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -202,14 +202,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

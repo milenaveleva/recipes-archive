@@ -43,7 +43,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 58
-    energyKj: 242
+    energyKj: 244
     protein_g: 0.1
     fat_g: 0.2
     satFat_g: 0
@@ -72,12 +72,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -19.7
-    nr: 23.5
-    lim: 43.2
+    nrf: -19.5
+    nr: 23.3
+    lim: 42.8
     penalties:
       satFat: 0.2
-      freeSugar: 41.8
+      freeSugar: 41.5
       sodium: 1.1
     coverage: 1
     energySources:
@@ -97,21 +97,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.639
-    estimatedShare: 0.078
+    load: 27.848
+    estimatedShare: 0
     ratios:
       oligos: 0.029
       fructose: 25.999
-      polyols: 1.64
+      polyols: 1.849
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0.001
       excessFructose_g: 3.9
       lactose_g: 0
-      sorbitol_g: 0.328
+      sorbitol_g: 0.37
       mannitol_g: 0
-      total_g: 4.234
+      total_g: 4.275
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

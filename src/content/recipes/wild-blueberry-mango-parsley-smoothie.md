@@ -82,8 +82,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 316
-    energyKj: 1323
+    energyKcal: 308
+    energyKj: 1290
     protein_g: 4.2
     fat_g: 2.4
     satFat_g: 0.4
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 109.5
-    nr: 119.2
-    lim: 9.7
+    nrf: 112.2
+    nr: 122.2
+    lim: 10
     penalties:
       satFat: 0.6
-      freeSugar: 8.4
+      freeSugar: 8.6
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "mango"
-        pct: 31
+        pct: 34
       - name: "red apple"
-        pct: 30
+        pct: 31
       - name: "wild blueberries"
-        pct: 28
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -158,29 +158,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 78.235
+    load: 79.414
     estimatedShare: 0
     ratios:
       oligos: 0.064
       fructose: 75.399
-      polyols: 2.835
+      polyols: 4.015
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.013
       excessFructose_g: 11.31
       lactose_g: 0
-      sorbitol_g: 0.567
-      mannitol_g: 0.015
-      total_g: 11.905
+      sorbitol_g: 0.803
+      mannitol_g: 0
+      total_g: 12.126
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

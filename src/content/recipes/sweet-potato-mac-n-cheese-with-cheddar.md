@@ -85,19 +85,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 546
-    energyKj: 2283
-    protein_g: 19.1
+    energyKcal: 530
+    energyKj: 2219
+    protein_g: 19
     fat_g: 16.5
     satFat_g: 5
-    carbs_g: 86.4
-    fiber_g: 9.8
-    sugar_g: 8.8
+    carbs_g: 81.3
+    fiber_g: 9.6
+    sugar_g: 8.1
     sodium_mg: 187
-    availableCarb_g: 76.6
+    availableCarb_g: 71.7
   glycemic:
     gi: 48
-    gl: 37
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -115,11 +115,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.5
-    nr: 44.5
-    lim: 6
+    nrf: 39.5
+    nr: 45.7
+    lim: 6.2
     penalties:
-      satFat: 4.5
+      satFat: 4.7
       freeSugar: 0
       sodium: 1.5
     coverage: 1
@@ -127,7 +127,7 @@ nutrition:
       - name: "whole-wheat elbow macaroni"
         pct: 52
       - name: "sweet potato"
-        pct: 20
+        pct: 18
       - name: "cheddar"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,8 +152,8 @@ nutrition:
     calcium: 15
     potassium: 12
   processing:
-    minimallyProcessedPct: 71.3
-    ultraProcessedPct: 28.7
+    minimallyProcessedPct: 70.3
+    ultraProcessedPct: 29.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,6 +190,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

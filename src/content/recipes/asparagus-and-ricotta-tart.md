@@ -26,7 +26,7 @@ ingredients:
     unit: g
     item: green asparagus
     grams: 500
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: high
     cooking: baked
   - raw: 250 g ricotta
@@ -91,16 +91,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1345
-    protein_g: 9.5
+    energyKcal: 319
+    energyKj: 1336
+    protein_g: 9.2
     fat_g: 21.1
     satFat_g: 6.5
-    carbs_g: 24.2
+    carbs_g: 24.4
     fiber_g: 2.5
-    sugar_g: 2.5
+    sugar_g: 2.8
     sodium_mg: 159
-    availableCarb_g: 21.7
+    availableCarb_g: 21.9
   glycemic:
     gi: 47
     gl: 10
@@ -122,17 +122,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.5
-    nr: 27.7
-    lim: 12.2
+    nrf: 15.6
+    nr: 27.9
+    lim: 12.3
     penalties:
-      satFat: 10
+      satFat: 10.2
       freeSugar: 0
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
-        pct: 64
+        pct: 65
       - name: "ricotta"
         pct: 15
       - name: "eggs"
@@ -140,22 +140,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    selenium: 31
+    selenium: 33
     vitK: 28
-    riboflavin: 27
+    riboflavin: 28
     niacin: 24
+    copper: 22
     thiamin: 21
     folate: 21
-    manganese: 16
-    copper: 14
+    iron: 16
+    manganese: 15
     vitB12: 12
-    iron: 12
     phosphorus: 12
-    vitC: 11
+    pantothenicAcid: 11
     choline: 11
+    vitA: 10
+    vitE: 10
   processing:
-    minimallyProcessedPct: 20.3
-    ultraProcessedPct: 78.8
+    minimallyProcessedPct: 19.9
+    ultraProcessedPct: 79.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,21 +168,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.656
-    estimatedShare: 0.474
+    load: 12.254
+    estimatedShare: 0.458
     ratios:
-      oligos: 12.656
-      fructose: 1.25
-      polyols: 0.308
+      oligos: 12.254
+      fructose: 1.458
+      polyols: 0.29
       lactose: 1.341
     perServing:
-      fructan_g: 2.445
+      fructan_g: 2.364
       gos_g: 0.172
-      excessFructose_g: 0.188
+      excessFructose_g: 0.219
       lactose_g: 1.341
       sorbitol_g: 0
-      mannitol_g: 0.062
-      total_g: 4.206
+      mannitol_g: 0.058
+      total_g: 4.154
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

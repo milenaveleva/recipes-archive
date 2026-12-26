@@ -38,20 +38,20 @@ ingredients:
   - raw: 1 tbsp garlic-infused olive oil
     group: Pesto
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 13.5
-    milliliters: 14.7868
-    fdcId: 171413
+    grams: 18.3
+    milliliters: 20
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
     group: Pesto
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 13.5
-    milliliters: 14.7868
+    grams: 18.3
+    milliliters: 20
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
@@ -71,7 +71,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 90
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 50 g green beans, trimmed
@@ -111,26 +111,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2317
-    protein_g: 15.5
-    fat_g: 24.4
-    satFat_g: 5.2
-    carbs_g: 72.6
-    fiber_g: 6.6
-    sugar_g: 9
-    sodium_mg: 642
-    availableCarb_g: 66.1
+    energyKcal: 593
+    energyKj: 2482
+    protein_g: 15.6
+    fat_g: 29.2
+    satFat_g: 6
+    carbs_g: 70.3
+    fiber_g: 6.4
+    sugar_g: 9.2
+    sodium_mg: 641
+    availableCarb_g: 63.9
   glycemic:
-    gi: 66
-    gl: 43
+    gi: 65
+    gl: 41
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -141,40 +141,40 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.8
-    nr: 34.7
+    nrf: 24.9
+    nr: 34.8
     lim: 9.9
     penalties:
-      satFat: 4.7
+      satFat: 5.1
       freeSugar: 0.1
-      sodium: 5
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 56
+        pct: 50
       - name: "garlic-infused olive oil"
-        pct: 11
+        pct: 14
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 90
+    vitK: 92
+    vitC: 37
     manganese: 35
-    vitC: 34
+    vitE: 31
     magnesium: 29
     copper: 28
     niacin: 23
-    vitE: 22
     folate: 15
     calcium: 15
-    iron: 15
+    vitA: 14
+    iron: 14
     phosphorus: 13
     potassium: 13
-    vitA: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 37.3
+    minimallyProcessedPct: 43.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -183,15 +183,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.989
-    estimatedShare: 0.898
+    load: 5.991
+    estimatedShare: 0.897
     ratios:
-      oligos: 5.989
+      oligos: 5.991
       fructose: 1.027
       polyols: 0.191
       lactose: 0
     perServing:
-      fructan_g: 1.138
+      fructan_g: 1.139
       gos_g: 0.115
       excessFructose_g: 0.154
       lactose_g: 0
@@ -206,8 +206,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

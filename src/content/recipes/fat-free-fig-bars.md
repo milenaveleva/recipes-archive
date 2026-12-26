@@ -143,26 +143,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 610
-    energyKj: 2554
-    protein_g: 9.1
+    energyKcal: 585
+    energyKj: 2446
+    protein_g: 9
     fat_g: 4.7
     satFat_g: 0.8
-    carbs_g: 140.7
-    fiber_g: 11
-    sugar_g: 84.3
+    carbs_g: 130.8
+    fiber_g: 9.5
+    sugar_g: 76.8
     sodium_mg: 101
-    availableCarb_g: 129.7
+    availableCarb_g: 121.3
   glycemic:
     gi: 61
-    gl: 78
+    gl: 73
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 10
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -173,19 +173,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.3
-    nr: 23.2
-    lim: 18.9
+    nrf: 4.2
+    nr: 23.3
+    lim: 19.1
     penalties:
-      satFat: 0.6
-      freeSugar: 17.6
-      sodium: 0.7
+      satFat: 0.7
+      freeSugar: 17.7
+      sodium: 0.8
     coverage: 1
     energySources:
-      - name: "dried figs"
-        pct: 33
       - name: "raw honey"
-        pct: 26
+        pct: 30
+      - name: "dried figs"
+        pct: 28
       - name: "gluten-free oat flour"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -196,8 +196,8 @@ nutrition:
     magnesium: 30
     thiamin: 27
     phosphorus: 25
-    niacin: 23
     selenium: 23
+    niacin: 22
     zinc: 19
     iron: 17
     vitB6: 16
@@ -219,7 +219,7 @@ nutrition:
     load: 25.811
     estimatedShare: 0
     ratios:
-      oligos: 1.434
+      oligos: 1.435
       fructose: 25.627
       polyols: 0.184
       lactose: 0
@@ -230,7 +230,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.037
       mannitol_g: 0
-      total_g: 4.247
+      total_g: 4.248
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

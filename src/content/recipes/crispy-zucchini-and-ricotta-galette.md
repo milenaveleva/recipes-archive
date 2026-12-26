@@ -134,9 +134,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2399
-    protein_g: 18.1
+    energyKcal: 562
+    energyKj: 2353
+    protein_g: 17.8
     fat_g: 36.3
     satFat_g: 9.5
     carbs_g: 44.3
@@ -158,28 +158,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 5
     band: moderate
-    nrf: 22.3
-    nr: 36.6
-    lim: 14.3
+    nrf: 22.6
+    nr: 37.2
+    lim: 14.6
     penalties:
-      satFat: 8.3
+      satFat: 8.5
       freeSugar: 0
-      sodium: 6
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 40
       - name: "whole-wheat flour"
-        pct: 32
+        pct: 31
       - name: "ricotta"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -205,8 +205,8 @@ nutrition:
     choline: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 78.2
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 78
+    ultraProcessedPct: 16.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -216,28 +216,27 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.382
+    load: 4.378
     estimatedShare: 0
     ratios:
-      oligos: 4.382
+      oligos: 4.378
       fructose: 2.087
       polyols: 0
-      lactose: 2.693
+      lactose: 2.749
     perServing:
-      fructan_g: 0.932
+      fructan_g: 0.931
       gos_g: 0.181
       excessFructose_g: 0.313
-      lactose_g: 2.693
+      lactose_g: 2.749
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.119
+      total_g: 4.174
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

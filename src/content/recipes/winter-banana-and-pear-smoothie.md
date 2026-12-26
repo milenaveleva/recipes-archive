@@ -95,8 +95,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2184
+    energyKcal: 526
+    energyKj: 2201
     protein_g: 5.9
     fat_g: 36.1
     satFat_g: 8.8
@@ -104,14 +104,14 @@ nutrition:
     fiber_g: 12.4
     sugar_g: 26.8
     sodium_mg: 101
-    availableCarb_g: 37
+    availableCarb_g: 35.4
   glycemic:
     gi: 36
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: E
     points: 12
@@ -125,21 +125,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.9
-    nr: 38.5
-    lim: 11.6
+    nrf: 26.7
+    nr: 38.2
+    lim: 11.5
     penalties:
-      satFat: 8.5
+      satFat: 8.4
       freeSugar: 2.3
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 34
       - name: "almond butter"
         pct: 18
       - name: "pear"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -159,9 +159,9 @@ nutrition:
     folate: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 86.7
-    ultraProcessedPct: 9.7
-    band: minimally-processed
+    minimallyProcessedPct: 86.1
+    ultraProcessedPct: 10.3
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
@@ -170,21 +170,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 54.745
+    load: 54.341
     estimatedShare: 0
     ratios:
       oligos: 2.076
       fructose: 37.723
-      polyols: 17.022
+      polyols: 16.617
       lactose: 0
     perServing:
       fructan_g: 0.439
       gos_g: 0.047
       excessFructose_g: 5.659
       lactose_g: 0
-      sorbitol_g: 3.404
+      sorbitol_g: 3.323
       mannitol_g: 0
-      total_g: 9.548
+      total_g: 9.467
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -194,6 +194,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

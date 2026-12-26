@@ -131,23 +131,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1056
-    energyKj: 4418
-    protein_g: 38.4
+    energyKcal: 1045
+    energyKj: 4372
+    protein_g: 38.1
     fat_g: 57.3
     satFat_g: 16.4
-    carbs_g: 110.9
+    carbs_g: 109.1
     fiber_g: 25
-    sugar_g: 42.9
+    sugar_g: 42
     sodium_mg: 371
-    availableCarb_g: 82.2
+    availableCarb_g: 78.5
   glycemic:
     gi: 36
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -4
@@ -162,11 +162,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.8
-    nr: 43.8
-    lim: 10.9
+    nrf: 33.1
+    nr: 44.2
+    lim: 11.1
     penalties:
-      satFat: 7.8
+      satFat: 7.9
       freeSugar: 1.6
       sodium: 1.5
     coverage: 1
@@ -174,7 +174,7 @@ nutrition:
       - name: "white beans"
         pct: 23
       - name: "soft goat cheese"
-        pct: 20
+        pct: 21
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,7 +186,7 @@ nutrition:
     folate: 78
     magnesium: 52
     vitA: 50
-    niacin: 50
+    niacin: 49
     vitE: 46
     iron: 45
     phosphorus: 43
@@ -201,7 +201,7 @@ nutrition:
     pantothenicAcid: 21
     choline: 18
   processing:
-    minimallyProcessedPct: 79.5
+    minimallyProcessedPct: 79.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -210,21 +210,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 74.747
+    load: 74.185
     estimatedShare: 0
     ratios:
       oligos: 15.189
       fructose: 54.047
-      polyols: 20.7
+      polyols: 20.138
       lactose: 1.155
     perServing:
       fructan_g: 2.743
       gos_g: 0.757
       excessFructose_g: 8.107
       lactose_g: 1.155
-      sorbitol_g: 4.14
+      sorbitol_g: 4.028
       mannitol_g: 0
-      total_g: 16.902
+      total_g: 16.789
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -88,8 +88,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1498
+    energyKcal: 353
+    energyKj: 1476
     protein_g: 6.9
     fat_g: 20.4
     satFat_g: 2.8
@@ -119,19 +119,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 16.9
-    nr: 23.7
-    lim: 6.8
+    nrf: 17.2
+    nr: 24.1
+    lim: 6.9
     penalties:
-      satFat: 3.9
+      satFat: 4
       freeSugar: 0
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 49
+        pct: 50
       - name: "whole-wheat baguette"
-        pct: 42
+        pct: 41
       - name: "garlic"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -149,7 +149,7 @@ nutrition:
     riboflavin: 14
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 58.3
+    minimallyProcessedPct: 59.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -177,13 +177,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

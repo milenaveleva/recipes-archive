@@ -85,8 +85,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 489
+    energyKcal: 116
+    energyKj: 487
     protein_g: 5.2
     fat_g: 6.6
     satFat_g: 2
@@ -115,20 +115,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24
-    nr: 37.9
-    lim: 13.9
+    nrf: 22.7
+    nr: 36.7
+    lim: 14
     penalties:
-      satFat: 8.5
+      satFat: 8.6
       freeSugar: 1.8
       sodium: 3.6
     coverage: 1
     energySources:
       - name: "egg"
-        pct: 31
+        pct: 30
       - name: "sunflower oil"
-        pct: 17
-      - name: "cheese"
+        pct: 18
+      - name: "apple sauce"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -138,8 +138,8 @@ nutrition:
     choline: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 82.4
-    ultraProcessedPct: 17.6
+    minimallyProcessedPct: 82.2
+    ultraProcessedPct: 17.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -170,7 +170,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

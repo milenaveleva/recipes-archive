@@ -134,26 +134,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1346
+    energyKcal: 314
+    energyKj: 1314
     protein_g: 15
     fat_g: 8.4
     satFat_g: 1.3
     carbs_g: 49.8
     fiber_g: 8.8
     sugar_g: 8.2
-    sodium_mg: 819
+    sodium_mg: 823
     availableCarb_g: 39.2
   glycemic:
     gi: 20
-    gl: 8
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 73
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.2
-    nr: 71.6
-    lim: 13.4
+    nrf: 61
+    nr: 74.8
+    lim: 13.8
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.3
-      sodium: 11.1
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 56
+        pct: 55
       - name: "extra virgin olive oil"
         pct: 19
       - name: "celeriac"
@@ -183,26 +183,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 65
-    copper: 64
-    manganese: 51
+    vitC: 68
+    copper: 68
+    manganese: 52
     vitK: 37
     niacin: 29
-    vitB6: 28
+    vitB6: 29
     vitA: 27
-    thiamin: 25
-    iron: 22
-    vitE: 19
-    folate: 19
-    phosphorus: 19
-    zinc: 19
+    thiamin: 26
+    iron: 24
+    folate: 21
+    phosphorus: 20
+    zinc: 20
+    potassium: 18
+    vitE: 17
     riboflavin: 16
-    potassium: 16
+    pantothenicAcid: 14
     magnesium: 13
-    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 96.1
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 95.8
+    ultraProcessedPct: 4.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -212,21 +212,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.313
+    load: 11.315
     estimatedShare: 0.51
     ratios:
-      oligos: 11.313
-      fructose: 1.482
-      polyols: 7.05
+      oligos: 11.315
+      fructose: 1.879
+      polyols: 7.782
       lactose: 0
     perServing:
-      fructan_g: 1.892
+      fructan_g: 1.893
       gos_g: 0.675
-      excessFructose_g: 0.222
+      excessFructose_g: 0.282
       lactose_g: 0
-      sorbitol_g: 0.151
-      mannitol_g: 1.41
-      total_g: 4.35
+      sorbitol_g: 0.108
+      mannitol_g: 1.556
+      total_g: 4.514
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -234,7 +234,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

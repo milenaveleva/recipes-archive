@@ -67,7 +67,7 @@ ingredients:
     item: grated lemon zest
     grams: 12
     milliliters: 29.5736
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
   - raw: 70 ml lemon juice (from the same lemons)
@@ -121,23 +121,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 992
+    energyKcal: 246
+    energyKj: 1030
     protein_g: 6
     fat_g: 10.6
     satFat_g: 2.5
-    carbs_g: 32.6
+    carbs_g: 32.3
     fiber_g: 1.3
-    sugar_g: 28.8
+    sugar_g: 28.6
     sodium_mg: 45
-    availableCarb_g: 31.4
+    availableCarb_g: 31
   glycemic:
     gi: 57
     gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 8
@@ -151,21 +151,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 3.4
-    nr: 33.2
-    lim: 29.7
+    nrf: 3.9
+    nr: 32.5
+    lim: 28.5
     penalties:
-      satFat: 5.3
-      freeSugar: 23.6
+      satFat: 5.1
+      freeSugar: 22.6
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 43
+        pct: 45
       - name: "plant-based whipping cream"
-        pct: 26
+        pct: 25
       - name: "eggs"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -173,15 +173,15 @@ nutrition:
     selenium: 20
     vitE: 17
     choline: 17
+    vitC: 13
     manganese: 13
-    vitC: 12
     riboflavin: 12
     pantothenicAcid: 11
     vitB12: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 25.6
+    minimallyProcessedPct: 75.1
+    ultraProcessedPct: 24.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -191,28 +191,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.691
+    load: 11.699
     estimatedShare: 0
     ratios:
-      oligos: 0.806
-      fructose: 11.691
+      oligos: 0.808
+      fructose: 11.699
       polyols: 0
       lactose: 0.005
     perServing:
       fructan_g: 0.023
       gos_g: 0.214
-      excessFructose_g: 1.754
+      excessFructose_g: 1.755
       lactose_g: 0.005
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.995
+      total_g: 1.997
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

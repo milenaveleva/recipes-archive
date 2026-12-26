@@ -97,28 +97,28 @@ ingredients:
     item: olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 382
-    energyKj: 1598
+    energyKcal: 374
+    energyKj: 1567
     protein_g: 20
     fat_g: 25.4
-    satFat_g: 6.4
-    carbs_g: 17.8
+    satFat_g: 6.6
+    carbs_g: 17.7
     fiber_g: 2.5
-    sugar_g: 2.6
+    sugar_g: 2.5
     sodium_mg: 323
-    availableCarb_g: 15.3
+    availableCarb_g: 15.2
   glycemic:
     gi: 72
     gl: 10
     giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 3
@@ -133,21 +133,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.2
-    nr: 41.3
-    lim: 13.1
+    nrf: 28.9
+    nr: 42.4
+    lim: 13.5
     penalties:
-      satFat: 8.4
+      satFat: 8.8
       freeSugar: 1
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 37
-      - name: "slices whole-wheat bread"
-        pct: 23
       - name: "olive oil"
-        pct: 23
+        pct: 24
+      - name: "slices whole-wheat bread"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -159,8 +159,8 @@ nutrition:
     pantothenicAcid: 38
     niacin: 31
     vitA: 28
+    vitE: 28
     phosphorus: 28
-    vitE: 26
     zinc: 22
     copper: 20
     folate: 19
@@ -171,8 +171,8 @@ nutrition:
     calcium: 12
     magnesium: 12
   processing:
-    minimallyProcessedPct: 76.9
-    ultraProcessedPct: 23.1
+    minimallyProcessedPct: 77.6
+    ultraProcessedPct: 22.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

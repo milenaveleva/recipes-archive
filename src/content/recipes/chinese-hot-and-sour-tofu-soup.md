@@ -139,15 +139,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 783
+    energyKcal: 190
+    energyKj: 796
     protein_g: 13.4
     fat_g: 10.1
     satFat_g: 2
     carbs_g: 12.9
     fiber_g: 3
     sugar_g: 4.2
-    sodium_mg: 1175
+    sodium_mg: 1176
     availableCarb_g: 9.9
   glycemic:
     gi: 58
@@ -170,19 +170,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.3
-    nr: 63.6
-    lim: 33.3
+    nrf: 30.1
+    nr: 62.9
+    lim: 32.8
     penalties:
-      satFat: 5.5
+      satFat: 5.4
       freeSugar: 0.5
-      sodium: 27.3
+      sodium: 26.9
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 33
+        pct: 35
       - name: "eggs"
-        pct: 19
+        pct: 18
       - name: "sesame oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,9 +190,9 @@ nutrition:
   micronutrients:
     selenium: 36
     manganese: 35
-    pantothenicAcid: 31
+    pantothenicAcid: 34
     copper: 31
-    niacin: 27
+    niacin: 28
     riboflavin: 24
     vitA: 20
     calcium: 19
@@ -205,8 +205,8 @@ nutrition:
     magnesium: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 56.8
-    ultraProcessedPct: 6.2
+    minimallyProcessedPct: 54.3
+    ultraProcessedPct: 6.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -216,33 +216,30 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.648
+    load: 3.65
     estimatedShare: 0.574
     ratios:
-      oligos: 3.648
-      fructose: 0.084
-      polyols: 0.451
+      oligos: 3.65
+      fructose: 0.059
+      polyols: 1.013
       lactose: 0
     perServing:
-      fructan_g: 0.664
+      fructan_g: 0.665
       gos_g: 0.109
-      excessFructose_g: 0.013
+      excessFructose_g: 0.009
       lactose_g: 0
-      sorbitol_g: 0.009
-      mannitol_g: 0.09
-      total_g: 0.885
+      sorbitol_g: 0.025
+      mannitol_g: 0.203
+      total_g: 1.01
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

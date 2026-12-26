@@ -138,8 +138,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1245
+    energyKcal: 293
+    energyKj: 1228
     protein_g: 5.8
     fat_g: 18.4
     satFat_g: 3.2
@@ -168,19 +168,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.2
-    nr: 25
-    lim: 10.8
+    nrf: 14.4
+    nr: 25.4
+    lim: 11
     penalties:
-      satFat: 5.4
-      freeSugar: 4.9
+      satFat: 5.5
+      freeSugar: 5
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 38
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 29
       - name: "walnuts"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -197,8 +197,8 @@ nutrition:
     phosphorus: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 90.1
-    ultraProcessedPct: 7.2
+    minimallyProcessedPct: 90.3
+    ultraProcessedPct: 7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -208,12 +208,12 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.732
-    estimatedShare: 0.001
+    load: 2.731
+    estimatedShare: 0
     ratios:
       oligos: 1.265
       fructose: 2.731
-      polyols: 0.001
+      polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.282
@@ -222,7 +222,7 @@ nutrition:
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.794
+      total_g: 0.793
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

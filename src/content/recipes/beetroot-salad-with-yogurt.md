@@ -115,19 +115,19 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 195
-    energyKj: 817
-    protein_g: 11.5
+    energyKcal: 190
+    energyKj: 796
+    protein_g: 11.4
     fat_g: 5.4
     satFat_g: 2
-    carbs_g: 26.6
-    fiber_g: 4.1
-    sugar_g: 15
+    carbs_g: 26.1
+    fiber_g: 4
+    sugar_g: 14.6
     sodium_mg: 179
-    availableCarb_g: 22.5
+    availableCarb_g: 22.1
   glycemic:
     gi: 46
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -146,21 +146,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.5
-    nr: 45.9
-    lim: 15.3
+    nrf: 31.1
+    nr: 46.8
+    lim: 15.8
     penalties:
-      satFat: 5
-      freeSugar: 6.3
-      sodium: 4
+      satFat: 5.2
+      freeSugar: 6.5
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 37
+        pct: 38
       - name: "chickpeas"
-        pct: 28
+        pct: 27
       - name: "honey"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -176,7 +176,7 @@ nutrition:
     pantothenicAcid: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 96.1
+    minimallyProcessedPct: 95.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -190,16 +190,16 @@ nutrition:
     ratios:
       oligos: 10.836
       fructose: 3.275
-      polyols: 0
-      lactose: 1.956
+      polyols: 0.001
+      lactose: 3
     perServing:
       fructan_g: 2.005
       gos_g: 0.277
       excessFructose_g: 0.491
-      lactose_g: 1.956
+      lactose_g: 3
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.73
+      total_g: 5.774
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -207,7 +207,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

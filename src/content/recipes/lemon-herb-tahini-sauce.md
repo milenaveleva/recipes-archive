@@ -30,7 +30,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 30 g parsley, fresh
@@ -62,7 +62,7 @@ ingredients:
   - raw: zest of ½ lemon
     item: zest of ½ lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: honey to taste
@@ -73,15 +73,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 597
+    energyKcal: 147
+    energyKj: 614
     protein_g: 2
-    fat_g: 13.9
-    satFat_g: 1.9
+    fat_g: 13.8
+    satFat_g: 2.1
     carbs_g: 4.1
-    fiber_g: 1.1
+    fiber_g: 1.2
     sugar_g: 0.9
-    sodium_mg: 11
+    sodium_mg: 10
     availableCarb_g: 3
   glycemic:
     gi: 34
@@ -97,24 +97,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
-    nr: 28.8
-    lim: 8.2
+    nrf: 20.4
+    nr: 28.9
+    lim: 8.5
     penalties:
-      satFat: 6.7
+      satFat: 7.1
       freeSugar: 1.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 56
+        pct: 55
       - name: "tahini"
         pct: 40
     version: NRF9.3 (vitamin E, free sugars)
@@ -124,6 +124,7 @@ nutrition:
     copper: 19
     thiamin: 11
     vitC: 10
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -138,7 +139,7 @@ nutrition:
     estimatedShare: 0.286
     ratios:
       oligos: 1.047
-      fructose: 0.333
+      fructose: 0.334
       polyols: 0
       lactose: 0
     perServing:
@@ -160,6 +161,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

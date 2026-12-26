@@ -52,7 +52,7 @@ ingredients:
     group: Sponge
     item: zest of 1 organic lemon
     grams: 3
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 20 g Dutch-process cocoa powder
@@ -101,8 +101,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1148
+    energyKcal: 277
+    energyKj: 1158
     protein_g: 11.4
     fat_g: 16.3
     satFat_g: 9.2
@@ -131,13 +131,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.4
-    nr: 28.3
-    lim: 23.8
+    nrf: 4.6
+    nr: 28.2
+    lim: 23.6
     penalties:
-      satFat: 16.8
-      freeSugar: 4.8
-      sodium: 2.3
+      satFat: 16.6
+      freeSugar: 4.7
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "cream cheese"
@@ -159,8 +159,8 @@ nutrition:
     vitB6: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 62
-    ultraProcessedPct: 38
+    minimallyProcessedPct: 62.3
+    ultraProcessedPct: 37.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -170,21 +170,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.768
+    load: 2.795
     estimatedShare: 0
     ratios:
       oligos: 0.828
-      fructose: 2.768
-      polyols: 0
+      fructose: 2.77
+      polyols: 0.025
       lactose: 1.99
     perServing:
       fructan_g: 0.168
       gos_g: 0.021
       excessFructose_g: 0.415
       lactose_g: 1.99
-      sorbitol_g: 0
+      sorbitol_g: 0.005
       mannitol_g: 0
-      total_g: 2.594
+      total_g: 2.599
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

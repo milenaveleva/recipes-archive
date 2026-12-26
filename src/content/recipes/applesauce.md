@@ -72,39 +72,39 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 555
-    protein_g: 0.7
+    energyKcal: 107
+    energyKj: 447
+    protein_g: 0.6
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 34.9
-    fiber_g: 6.2
-    sugar_g: 26.1
+    carbs_g: 28
+    fiber_g: 5
+    sugar_g: 20.9
     sodium_mg: 3
-    availableCarb_g: 26.9
+    availableCarb_g: 21.5
   glycemic:
     gi: 42
-    gl: 11
+    gl: 9
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 35.8
-    nr: 36.2
-    lim: 0.4
+    nrf: 40.4
+    nr: 40.9
+    lim: 0.5
     penalties:
       satFat: 0.3
       freeSugar: 0
@@ -112,7 +112,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "apples"
-        pct: 98
+        pct: 97
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -125,29 +125,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 61.594
+    load: 63.291
     estimatedShare: 0
     ratios:
       oligos: 0.002
       fructose: 57.844
-      polyols: 3.75
+      polyols: 5.446
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 8.677
       lactose_g: 0
-      sorbitol_g: 0.75
+      sorbitol_g: 1.089
       mannitol_g: 0
-      total_g: 9.427
+      total_g: 9.766
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

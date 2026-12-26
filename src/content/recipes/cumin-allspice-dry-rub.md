@@ -109,7 +109,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 16
-    energyKj: 66
+    energyKj: 68
     protein_g: 0.6
     fat_g: 0.7
     satFat_g: 0.1
@@ -130,7 +130,7 @@ nutrition:
     points: -4
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.95
   inflammation:
     score: -1.1
     band: anti-inflammatory
@@ -139,21 +139,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 159.1
-    nr: 162.5
-    lim: 3.4
+    nrf: 155.5
+    nr: 158.8
+    lim: 3.3
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 1.3
-    coverage: 1
+      sodium: 1.2
+    coverage: 0.95
     energySources:
       - name: "ground cumin"
-        pct: 57
+        pct: 56
       - name: "ground coriander"
-        pct: 20
-      - name: "ground allspice"
-        pct: 5
+        pct: 19
+      - name: "paprika"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

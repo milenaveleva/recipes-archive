@@ -122,9 +122,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 435
-    energyKj: 1821
-    protein_g: 18.6
+    energyKcal: 429
+    energyKj: 1795
+    protein_g: 18.2
     fat_g: 20.8
     satFat_g: 7.4
     carbs_g: 45.7
@@ -153,17 +153,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 52.8
-    lim: 11.3
+    nrf: 40.8
+    nr: 52.3
+    lim: 11.4
     penalties:
-      satFat: 8.5
+      satFat: 8.7
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 32
+        pct: 31
       - name: "trappista cheese"
         pct: 23
       - name: "sunflower oil"
@@ -180,12 +180,12 @@ nutrition:
     phosphorus: 33
     riboflavin: 30
     vitB6: 30
-    vitE: 29
     magnesium: 27
     thiamin: 26
     zinc: 26
+    vitE: 24
+    pantothenicAcid: 24
     folate: 23
-    pantothenicAcid: 22
     calcium: 22
     iron: 20
     vitA: 19
@@ -193,8 +193,8 @@ nutrition:
     vitB12: 16
     potassium: 14
   processing:
-    minimallyProcessedPct: 68.4
-    ultraProcessedPct: 31.6
+    minimallyProcessedPct: 68.8
+    ultraProcessedPct: 31.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -224,13 +224,13 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

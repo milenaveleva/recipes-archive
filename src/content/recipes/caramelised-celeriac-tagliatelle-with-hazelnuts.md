@@ -95,23 +95,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 847
-    energyKj: 3545
-    protein_g: 27.1
+    energyKcal: 838
+    energyKj: 3504
+    protein_g: 27
     fat_g: 48.7
     satFat_g: 9.5
-    carbs_g: 84.1
+    carbs_g: 81.5
     fiber_g: 14
-    sugar_g: 6.6
+    sugar_g: 6.5
     sodium_mg: 628
-    availableCarb_g: 65.7
+    availableCarb_g: 63.1
   glycemic:
     gi: 44
-    gl: 30
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: B
     points: 2
@@ -124,23 +124,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.033
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.7
-    nr: 39.5
-    lim: 8.8
+    nrf: 29.8
+    nr: 38.7
+    lim: 8.9
     penalties:
-      satFat: 5.6
+      satFat: 5.7
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 33
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "hazelnuts"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,8 +148,8 @@ nutrition:
     selenium: 128
     copper: 101
     vitK: 87
-    vitE: 69
     niacin: 68
+    vitE: 59
     phosphorus: 56
     magnesium: 43
     vitB6: 41
@@ -164,7 +164,7 @@ nutrition:
     folate: 18
     vitB12: 15
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 87.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -174,20 +174,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 22
-    estimatedShare: 0
+    estimatedShare: 0.052
     ratios:
       oligos: 4.009
-      fructose: 1.694
+      fructose: 3.027
       polyols: 22
-      lactose: 0.038
+      lactose: 0.225
     perServing:
       fructan_g: 0.813
       gos_g: 0.101
-      excessFructose_g: 0.254
-      lactose_g: 0.038
-      sorbitol_g: 0.44
+      excessFructose_g: 0.454
+      lactose_g: 0.225
+      sorbitol_g: 0.242
       mannitol_g: 4.4
-      total_g: 6.046
+      total_g: 6.236
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -200,6 +200,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -108,8 +108,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 577
+    energyKcal: 144
+    energyKj: 603
     protein_g: 4.1
     fat_g: 7.9
     satFat_g: 1.4
@@ -139,17 +139,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 109.9
-    nr: 122.7
-    lim: 12.9
+    nrf: 105.1
+    nr: 117.4
+    lim: 12.3
     penalties:
-      satFat: 5.1
-      freeSugar: 6.6
-      sodium: 1.2
+      satFat: 4.9
+      freeSugar: 6.3
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 70
+        pct: 71
       - name: "honey"
         pct: 12
       - name: "roasted red peppers from a jar"
@@ -167,7 +167,7 @@ nutrition:
     iron: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 90.9
+    minimallyProcessedPct: 91.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

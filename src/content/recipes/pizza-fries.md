@@ -194,23 +194,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1834
-    protein_g: 13.6
+    energyKcal: 426
+    energyKj: 1783
+    protein_g: 13.5
     fat_g: 1.9
     satFat_g: 0.3
-    carbs_g: 97.3
+    carbs_g: 96.9
     fiber_g: 15.5
-    sugar_g: 10.2
+    sugar_g: 10.4
     sodium_mg: 218
-    availableCarb_g: 81
+    availableCarb_g: 80.5
   glycemic:
     gi: 77
     gl: 60
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: 0
@@ -225,9 +225,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.7
-    nr: 83.3
-    lim: 2.6
+    nrf: 82.9
+    nr: 85.5
+    lim: 2.7
     penalties:
       satFat: 0.4
       freeSugar: 0.1
@@ -269,12 +269,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.612
+    load: 13.616
     estimatedShare: 0
     ratios:
-      oligos: 13.612
+      oligos: 13.616
       fructose: 1.058
-      polyols: 8.447
+      polyols: 8.23
       lactose: 0
     perServing:
       fructan_g: 2.599
@@ -282,8 +282,8 @@ nutrition:
       excessFructose_g: 0.159
       lactose_g: 0
       sorbitol_g: 0.02
-      mannitol_g: 1.689
-      total_g: 4.591
+      mannitol_g: 1.646
+      total_g: 4.547
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -291,7 +291,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

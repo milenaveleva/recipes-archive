@@ -88,14 +88,14 @@ ingredients:
   - raw: puffed brown rice, to taste (optional)
     item: puffed brown rice, to taste
     note: optional
-    fdcId: 169706
+    fdcId: 9000164
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 190
-    energyKj: 796
+    energyKcal: 199
+    energyKj: 831
     protein_g: 3.9
     fat_g: 12.9
     satFat_g: 5.3
@@ -124,19 +124,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.6
-    nr: 30.8
-    lim: 26.2
+    nrf: 4.4
+    nr: 29.5
+    lim: 25.1
     penalties:
-      satFat: 13.9
-      freeSugar: 12.2
+      satFat: 13.3
+      freeSugar: 11.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "almonds"
-        pct: 27
-      - name: "coconut flakes"
         pct: 26
+      - name: "coconut flakes"
+        pct: 25
       - name: "cashews"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,9 +176,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

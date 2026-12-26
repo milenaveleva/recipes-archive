@@ -152,15 +152,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 1000
+    energyKcal: 229
+    energyKj: 959
     protein_g: 11.1
     fat_g: 3.7
     satFat_g: 1.2
     carbs_g: 42.9
     fiber_g: 9.4
     sugar_g: 16.1
-    sodium_mg: 357
+    sodium_mg: 363
     availableCarb_g: 32
   glycemic:
     gi: 46
@@ -176,20 +176,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 8
+    score: 9
     band: high
-    nrf: 109
-    nr: 118.4
-    lim: 9.4
+    nrf: 116.5
+    nr: 126.4
+    lim: 9.9
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0.4
-      sodium: 6.5
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "carrots"
@@ -197,33 +197,33 @@ nutrition:
       - name: "potatoes"
         pct: 16
       - name: "plain Greek yogurt"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 87
-    vitK: 77
-    vitC: 58
-    copper: 29
+    vitK: 78
+    vitC: 61
+    copper: 31
     niacin: 28
     vitB6: 26
-    potassium: 24
-    manganese: 24
-    thiamin: 21
+    potassium: 26
+    manganese: 26
+    thiamin: 22
     riboflavin: 20
-    magnesium: 19
-    phosphorus: 18
-    folate: 14
-    iron: 14
+    magnesium: 20
+    phosphorus: 19
+    folate: 16
+    pantothenicAcid: 15
+    iron: 15
     vitE: 13
-    pantothenicAcid: 12
+    zinc: 13
     vitB12: 12
     calcium: 12
-    zinc: 12
     selenium: 12
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 8.7
+    minimallyProcessedPct: 90.4
+    ultraProcessedPct: 8.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -234,21 +234,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.166
-    estimatedShare: 0.022
+    load: 12.039
+    estimatedShare: 0.081
     ratios:
-      oligos: 2.991
-      fructose: 10.19
-      polyols: 7.187
-      lactose: 1.046
+      oligos: 3.003
+      fructose: 10.458
+      polyols: 9.322
+      lactose: 1.568
     perServing:
-      fructan_g: 0.502
+      fructan_g: 0.505
       gos_g: 0.127
-      excessFructose_g: 1.529
-      lactose_g: 1.046
-      sorbitol_g: 0.195
-      mannitol_g: 1.437
-      total_g: 4.835
+      excessFructose_g: 1.569
+      lactose_g: 1.568
+      sorbitol_g: 0.316
+      mannitol_g: 1.864
+      total_g: 5.948
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -256,12 +256,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

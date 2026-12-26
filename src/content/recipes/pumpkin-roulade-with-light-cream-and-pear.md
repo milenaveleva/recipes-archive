@@ -149,19 +149,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1236
+    energyKcal: 294
+    energyKj: 1231
     protein_g: 7.1
     fat_g: 15.3
     satFat_g: 4.8
-    carbs_g: 34.4
-    fiber_g: 2.8
-    sugar_g: 22.5
+    carbs_g: 33.4
+    fiber_g: 2.6
+    sugar_g: 21.9
     sodium_mg: 196
-    availableCarb_g: 30.9
+    availableCarb_g: 30
   glycemic:
-    gi: 58
-    gl: 18
+    gi: 59
+    gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -179,9 +179,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.8
-    nr: 31.8
-    lim: 22.9
+    nrf: 8.6
+    nr: 31.7
+    lim: 23
     penalties:
       satFat: 8.2
       freeSugar: 11.9
@@ -189,7 +189,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 22
+        pct: 24
       - name: "cream cheese"
         pct: 21
       - name: "ground hazelnuts"
@@ -205,8 +205,8 @@ nutrition:
     riboflavin: 12
     niacin: 12
   processing:
-    minimallyProcessedPct: 69.3
-    ultraProcessedPct: 30.7
+    minimallyProcessedPct: 69
+    ultraProcessedPct: 31
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -217,21 +217,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.136
+    load: 19.279
     estimatedShare: 0
     ratios:
       oligos: 1.23
-      fructose: 15.477
-      polyols: 3.659
+      fructose: 15.72
+      polyols: 3.56
       lactose: 0.648
     perServing:
       fructan_g: 0.206
       gos_g: 0.15
-      excessFructose_g: 2.322
+      excessFructose_g: 2.358
       lactose_g: 0.648
-      sorbitol_g: 0.732
+      sorbitol_g: 0.712
       mannitol_g: 0.145
-      total_g: 4.203
+      total_g: 4.219
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -242,6 +242,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

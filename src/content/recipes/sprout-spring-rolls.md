@@ -112,23 +112,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1603
+    energyKcal: 403
+    energyKj: 1687
     protein_g: 7.3
     fat_g: 12.6
     satFat_g: 2.3
-    carbs_g: 68.6
-    fiber_g: 8
+    carbs_g: 69.9
+    fiber_g: 9.3
     sugar_g: 34.6
     sodium_mg: 219
-    availableCarb_g: 60.6
+    availableCarb_g: 60.7
   glycemic:
     gi: 56
     gl: 33
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: -2
@@ -144,20 +144,20 @@ nutrition:
     score: 5
     band: moderate
     nrf: 23.7
-    nr: 45.3
-    lim: 21.5
+    nr: 44.2
+    lim: 20.5
     penalties:
-      satFat: 3
-      freeSugar: 16.1
-      sodium: 2.5
+      satFat: 2.8
+      freeSugar: 15.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 31
+        pct: 30
       - name: "raw honey"
-        pct: 29
+        pct: 30
       - name: "brown rice papers"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -178,7 +178,7 @@ nutrition:
     iron: 16
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 76.1
+    minimallyProcessedPct: 77.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -187,21 +187,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.139
+    load: 14.132
     estimatedShare: 0.001
     ratios:
       oligos: 4.836
-      fructose: 14.13
+      fructose: 14.123
       polyols: 0.009
       lactose: 0
     perServing:
       fructan_g: 0.91
       gos_g: 0.058
-      excessFructose_g: 2.119
+      excessFructose_g: 2.118
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 3.088
+      total_g: 3.087
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -213,8 +213,10 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

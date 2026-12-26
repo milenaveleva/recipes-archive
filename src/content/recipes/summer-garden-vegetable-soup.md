@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 garlic cloves, peeled and left whole
@@ -159,23 +159,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 710
+    energyKcal: 172
+    energyKj: 719
     protein_g: 5.3
     fat_g: 8.5
-    satFat_g: 1.6
-    carbs_g: 20.2
+    satFat_g: 1.7
+    carbs_g: 20.7
     fiber_g: 4.3
     sugar_g: 6.4
-    sodium_mg: 762
-    availableCarb_g: 15.8
+    sodium_mg: 763
+    availableCarb_g: 16.4
   glycemic:
     gi: 51
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 74
   nutriScore:
     grade: B
     points: 2
@@ -183,46 +183,47 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 47.4
-    nr: 72.3
-    lim: 24.8
+    nrf: 48
+    nr: 72.9
+    lim: 24.9
     penalties:
-      satFat: 4.7
+      satFat: 5
       freeSugar: 0.6
-      sodium: 19.5
+      sodium: 19.3
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 35
       - name: "red potatoes"
         pct: 23
-      - name: "low-FODMAP vegetable stock"
-        pct: 7
+      - name: "fresh sweetcorn kernels"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 53
-    vitC: 25
+    vitK: 54
+    vitC: 27
     vitA: 22
-    copper: 19
+    copper: 20
     niacin: 16
+    manganese: 16
     vitB6: 15
-    manganese: 15
-    potassium: 14
+    potassium: 15
     thiamin: 12
     riboflavin: 12
-    vitE: 11
-    magnesium: 10
+    magnesium: 11
+    vitE: 10
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 85.8
-    ultraProcessedPct: 6.9
+    minimallyProcessedPct: 85.7
+    ultraProcessedPct: 7.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -232,21 +233,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.733
-    estimatedShare: 0.193
+    load: 1.826
+    estimatedShare: 0.538
     ratios:
       oligos: 1.466
       fructose: 1.081
-      polyols: 0.652
+      polyols: 0.947
       lactose: 0.004
     perServing:
       fructan_g: 0.266
       gos_g: 0.027
       excessFructose_g: 0.162
       lactose_g: 0.004
-      sorbitol_g: 0.13
-      mannitol_g: 0.062
-      total_g: 0.651
+      sorbitol_g: 0.149
+      mannitol_g: 0.189
+      total_g: 0.797
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -254,7 +255,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

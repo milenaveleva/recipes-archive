@@ -109,8 +109,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 994
+    energyKcal: 243
+    energyKj: 1017
     protein_g: 3.6
     fat_g: 13.7
     satFat_g: 6.3
@@ -139,21 +139,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -2.7
-    nr: 25.5
-    lim: 28.2
+    nrf: -2.6
+    nr: 25
+    lim: 27.6
     penalties:
-      satFat: 13.2
-      freeSugar: 14.3
+      satFat: 12.9
+      freeSugar: 14
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "bittersweet chocolate"
-        pct: 23
-      - name: "milk chocolate"
-        pct: 21
+        pct: 22
       - name: "semisweet chocolate"
-        pct: 18
+        pct: 20
+      - name: "milk chocolate"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -163,8 +163,8 @@ nutrition:
     iron: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 14.2
-    ultraProcessedPct: 74.3
+    minimallyProcessedPct: 14.3
+    ultraProcessedPct: 74.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: ½ red onion, finely diced
@@ -49,7 +49,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 600
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 163 g white beans, dry
@@ -80,7 +80,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 15 ml lemon juice
@@ -185,26 +185,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1455
+    energyKcal: 360
+    energyKj: 1506
     protein_g: 13.9
     fat_g: 20.9
-    satFat_g: 2.1
-    carbs_g: 32.6
-    fiber_g: 10.1
-    sugar_g: 8.4
-    sodium_mg: 33
-    availableCarb_g: 22.5
+    satFat_g: 2.2
+    carbs_g: 33.9
+    fiber_g: 9.7
+    sugar_g: 9.2
+    sodium_mg: 31
+    availableCarb_g: 24.1
   glycemic:
     gi: 33
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -216,11 +216,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.4
-    nr: 69
+    nrf: 66.2
+    nr: 70.8
     lim: 4.6
     penalties:
-      satFat: 3
+      satFat: 3.1
       freeSugar: 1.1
       sodium: 0.4
     coverage: 1
@@ -228,7 +228,7 @@ nutrition:
       - name: "blanched almonds"
         pct: 40
       - name: "white beans"
-        pct: 24
+        pct: 22
       - name: "olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -237,18 +237,19 @@ nutrition:
     vitK: 88
     manganese: 66
     copper: 64
-    vitE: 52
-    magnesium: 36
-    vitC: 32
+    vitE: 57
+    vitC: 38
+    magnesium: 35
     riboflavin: 27
     niacin: 26
     thiamin: 25
     phosphorus: 24
     folate: 21
     zinc: 21
-    iron: 20
     potassium: 19
+    iron: 18
     vitB6: 14
+    vitA: 13
     pantothenicAcid: 10
     calcium: 10
   processing:
@@ -261,21 +262,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.691
+    load: 8.697
     estimatedShare: 0.106
     ratios:
-      oligos: 8.691
+      oligos: 8.697
       fructose: 2.987
-      polyols: 0.011
+      polyols: 0.009
       lactose: 0.002
     perServing:
-      fructan_g: 1.643
+      fructan_g: 1.644
       gos_g: 0.312
       excessFructose_g: 0.448
       lactose_g: 0.002
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.407
+      total_g: 2.408
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

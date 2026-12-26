@@ -145,12 +145,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 540
-    energyKj: 2260
+    energyKcal: 545
+    energyKj: 2279
     protein_g: 12
     fat_g: 38.8
     satFat_g: 14.5
-    carbs_g: 37.7
+    carbs_g: 38.1
     fiber_g: 4
     sugar_g: 17.8
     sodium_mg: 312
@@ -175,17 +175,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.9
-    nr: 30
-    lim: 20
+    nrf: 9.8
+    nr: 29.7
+    lim: 19.9
     penalties:
-      satFat: 13.4
+      satFat: 13.3
       freeSugar: 4.1
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 39
+        pct: 38
       - name: "whole-grain spelt flour"
         pct: 13
       - name: "extra virgin olive oil"
@@ -210,8 +210,8 @@ nutrition:
     vitC: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 60.9
-    ultraProcessedPct: 38.6
+    minimallyProcessedPct: 61.2
+    ultraProcessedPct: 38.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,21 +221,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.675
+    load: 4.692
     estimatedShare: 0
     ratios:
       oligos: 1.518
       fructose: 4.675
-      polyols: 0
+      polyols: 0.017
       lactose: 2.138
     perServing:
       fructan_g: 0.321
       gos_g: 0.094
       excessFructose_g: 0.701
       lactose_g: 2.138
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 3.254
+      total_g: 3.258
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

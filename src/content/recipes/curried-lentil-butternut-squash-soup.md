@@ -190,14 +190,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 430
-    energyKj: 1798
-    protein_g: 23.6
+    energyKj: 1801
+    protein_g: 23.5
     fat_g: 9.2
     satFat_g: 1
     carbs_g: 70.8
     fiber_g: 14.6
     sugar_g: 11.4
-    sodium_mg: 641
+    sodium_mg: 642
     availableCarb_g: 56.1
   glycemic:
     gi: 28
@@ -220,8 +220,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.6
-    nr: 89.5
+    nrf: 83.9
+    nr: 91.8
     lim: 7.9
     penalties:
       satFat: 1.2
@@ -230,35 +230,35 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 53
+        pct: 51
       - name: "hemp seeds"
-        pct: 17
+        pct: 18
       - name: "butternut squash"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 121
-    copper: 110
-    vitA: 80
-    vitC: 53
-    niacin: 47
-    magnesium: 46
-    thiamin: 44
-    iron: 42
-    phosphorus: 38
-    zinc: 36
-    vitB6: 30
-    potassium: 29
-    folate: 26
+    manganese: 122
+    copper: 115
+    vitA: 84
+    vitC: 55
+    niacin: 48
+    magnesium: 47
+    thiamin: 46
+    iron: 43
+    phosphorus: 40
+    zinc: 37
+    vitB6: 31
+    potassium: 30
+    folate: 29
     vitE: 22
-    pantothenicAcid: 13
-    calcium: 13
+    pantothenicAcid: 16
+    calcium: 14
     riboflavin: 12
     vitK: 11
   processing:
-    minimallyProcessedPct: 92.5
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 1.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

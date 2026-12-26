@@ -18,28 +18,28 @@ lists:
 ingredients:
   - raw: 4 tbsp brown rice flour
     quantity: 4
-    unit: tbsp
+    unit: AU tbsp
     item: brown rice flour
-    grams: 39.5
-    milliliters: 59.1472
+    grams: 53.4
+    milliliters: 80
     fdcId: 81001157
     matchConfidence: medium
     cooking: microwaved
   - raw: 1 tbsp sugar
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: sugar
-    grams: 13.8
-    milliliters: 14.7868
+    grams: 16.9
+    milliliters: 20
     fdcId: 169655
     matchConfidence: high
     cooking: microwaved
   - raw: 2 tbsp cocoa powder
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: cocoa powder
-    grams: 10.8
-    milliliters: 29.5736
+    grams: 14.6
+    milliliters: 40
     fdcId: 169593
     matchConfidence: medium
     cooking: microwaved
@@ -54,20 +54,20 @@ ingredients:
     cooking: microwaved
   - raw: 3 tbsp oat milk, unsweetened
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: oat milk
     note: unsweetened
-    grams: 45.7
-    milliliters: 44.3604
+    grams: 61.8
+    milliliters: 60
     fdcId: 9000103
     matchConfidence: high
     cooking: microwaved
   - raw: 1 tbsp sunflower oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: sunflower oil
-    grams: 13.6
-    milliliters: 14.7868
+    grams: 18.4
+    milliliters: 20
     fdcId: 171017
     matchConfidence: high
     cooking: microwaved
@@ -91,26 +91,26 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 467
-    energyKj: 1952
-    protein_g: 6.3
-    fat_g: 22.7
-    satFat_g: 6
-    carbs_g: 60.2
-    fiber_g: 5.5
-    sugar_g: 18.9
-    sodium_mg: 206
-    availableCarb_g: 54.7
+    energyKcal: 590
+    energyKj: 2468
+    protein_g: 8.1
+    fat_g: 28.9
+    satFat_g: 7.1
+    carbs_g: 75.3
+    fiber_g: 7
+    sugar_g: 22.5
+    sodium_mg: 214
+    availableCarb_g: 68.3
   glycemic:
     gi: 68
-    gl: 37
+    gl: 47
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -119,41 +119,42 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 16.2
-    nr: 31.7
-    lim: 15.5
+    score: 5
+    band: moderate
+    nrf: 17.3
+    nr: 31.6
+    lim: 14.3
     penalties:
-      satFat: 6.5
-      freeSugar: 7.1
-      sodium: 1.9
+      satFat: 6
+      freeSugar: 6.7
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 31
+        pct: 32
       - name: "sunflower oil"
-        pct: 26
+        pct: 28
       - name: "dark chocolate"
-        pct: 15
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 100
-    copper: 81
-    vitE: 42
-    phosphorus: 39
-    magnesium: 31
-    niacin: 23
-    iron: 20
-    zinc: 20
-    vitB6: 17
-    calcium: 15
-    thiamin: 14
-    pantothenicAcid: 13
+    manganese: 132
+    copper: 101
+    vitE: 57
+    phosphorus: 45
+    magnesium: 39
+    niacin: 31
+    zinc: 25
+    iron: 24
+    vitB6: 23
+    thiamin: 19
+    pantothenicAcid: 18
+    calcium: 16
+    potassium: 10
   processing:
-    minimallyProcessedPct: 80.3
-    ultraProcessedPct: 15.4
+    minimallyProcessedPct: 83.6
+    ultraProcessedPct: 11.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -163,21 +164,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.187
+    load: 0.252
     estimatedShare: 0
     ratios:
-      oligos: 0.187
+      oligos: 0.252
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.016
-      gos_g: 0.04
+      fructan_g: 0.022
+      gos_g: 0.053
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.056
+      total_g: 0.076
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -100,7 +100,7 @@ ingredients:
     milliliters: 100
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.2
+    eatenFraction: 0.128
     cooking: fried
   - raw: 160 g brown jasmine rice, dry
     group: Side
@@ -152,19 +152,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 846
-    energyKj: 3542
-    protein_g: 60.6
-    fat_g: 23.8
-    satFat_g: 3.5
-    carbs_g: 100.9
-    fiber_g: 7
+    energyKcal: 791
+    energyKj: 3311
+    protein_g: 58
+    fat_g: 20.3
+    satFat_g: 3.1
+    carbs_g: 97.6
+    fiber_g: 6.9
     sugar_g: 23.8
     sodium_mg: 1762
-    availableCarb_g: 93.8
+    availableCarb_g: 90.8
   glycemic:
     gi: 66
-    gl: 61
+    gl: 59
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -176,38 +176,38 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 28.4
-    nr: 43.7
-    lim: 15.3
+    nrf: 28.3
+    nr: 44.4
+    lim: 16.1
     penalties:
-      satFat: 2
-      freeSugar: 4.2
-      sodium: 9.1
+      satFat: 1.9
+      freeSugar: 4.5
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 35
+        pct: 34
       - name: "cod fillet"
-        pct: 22
-      - name: "sunflower oil"
-        pct: 10
+        pct: 23
+      - name: "unsalted peanuts"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 125
-    niacin: 112
+    niacin: 109
     vitK: 65
     copper: 61
     magnesium: 60
-    vitE: 53
     thiamin: 45
     selenium: 44
+    vitE: 39
     vitB6: 38
     pantothenicAcid: 36
     potassium: 36
@@ -222,8 +222,8 @@ nutrition:
     vitB12: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 89.3
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 88.7
+    ultraProcessedPct: 8.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -233,12 +233,12 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.312
+    load: 4.311
     estimatedShare: 0.926
     ratios:
-      oligos: 4.312
+      oligos: 4.311
       fructose: 2.338
-      polyols: 1.005
+      polyols: 0.382
       lactose: 0
     perServing:
       fructan_g: 0.822
@@ -246,17 +246,15 @@ nutrition:
       excessFructose_g: 0.351
       lactose_g: 0
       sorbitol_g: 0.076
-      mannitol_g: 0.201
-      total_g: 1.541
+      mannitol_g: 0.062
+      total_g: 1.402
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

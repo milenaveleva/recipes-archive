@@ -74,8 +74,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 341
-    energyKj: 1426
+    energyKcal: 350
+    energyKj: 1463
     protein_g: 7.5
     fat_g: 23.3
     satFat_g: 7.5
@@ -104,19 +104,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.8
-    nr: 26.9
-    lim: 21.1
+    nrf: 5.6
+    nr: 26.2
+    lim: 20.6
     penalties:
-      satFat: 11.1
-      freeSugar: 10
+      satFat: 10.8
+      freeSugar: 9.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 44
+        pct: 45
       - name: "dark chocolate chips"
-        pct: 29
+        pct: 28
       - name: "brown rice cakes"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -130,8 +130,8 @@ nutrition:
     iron: 15
     copper: 12
   processing:
-    minimallyProcessedPct: 70.9
-    ultraProcessedPct: 29.1
+    minimallyProcessedPct: 71.6
+    ultraProcessedPct: 28.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

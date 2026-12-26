@@ -129,8 +129,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1482
+    energyKcal: 362
+    energyKj: 1514
     protein_g: 6.4
     fat_g: 3.6
     satFat_g: 0.8
@@ -159,20 +159,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.2
-    nr: 52.2
-    lim: 20.1
+    nrf: 31.5
+    nr: 51.1
+    lim: 19.7
     penalties:
       satFat: 1.1
-      freeSugar: 18.8
+      freeSugar: 18.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 40
+        pct: 37
       - name: "raw honey"
-        pct: 34
-      - name: "pumpkin purée"
+        pct: 37
+      - name: "tapioca flour"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

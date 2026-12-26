@@ -95,8 +95,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 712
+    energyKcal: 177
+    energyKj: 738
     protein_g: 3.2
     fat_g: 8.1
     satFat_g: 2
@@ -125,29 +125,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.8
-    nr: 19.2
-    lim: 24
+    nrf: -4.6
+    nr: 18.5
+    lim: 23.2
     penalties:
-      satFat: 5.9
-      freeSugar: 16.9
+      satFat: 5.7
+      freeSugar: 16.3
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
-        pct: 31
+        pct: 32
       - name: "light brown sugar"
         pct: 24
-      - name: "brown rice flour"
-        pct: 16
+      - name: "semisweet chocolate"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 19
     niacin: 13
   processing:
-    minimallyProcessedPct: 84.2
-    ultraProcessedPct: 15.8
+    minimallyProcessedPct: 83
+    ultraProcessedPct: 17
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

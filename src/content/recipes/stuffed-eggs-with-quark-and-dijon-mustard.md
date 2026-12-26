@@ -74,23 +74,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1983
+    energyKcal: 461
+    energyKj: 1929
     protein_g: 34.9
     fat_g: 23.5
     satFat_g: 9.3
-    carbs_g: 29.2
+    carbs_g: 29.5
     fiber_g: 4.1
     sugar_g: 5.2
     sodium_mg: 685
-    availableCarb_g: 25.1
+    availableCarb_g: 25.4
   glycemic:
-    gi: 69
+    gi: 68
     gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 3
@@ -103,23 +103,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.4
-    nr: 46.5
-    lim: 17.1
+    nrf: 30.2
+    nr: 47.8
+    lim: 17.6
     penalties:
-      satFat: 9.9
-      freeSugar: 0.9
-      sodium: 6.3
+      satFat: 10.1
+      freeSugar: 1
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 45
       - name: "slices whole-wheat bread"
-        pct: 32
+        pct: 31
       - name: "semi-fat quark"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -145,8 +145,8 @@ nutrition:
     vitD: 14
     potassium: 11
   processing:
-    minimallyProcessedPct: 65.7
-    ultraProcessedPct: 31.9
+    minimallyProcessedPct: 66.2
+    ultraProcessedPct: 31.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -175,10 +175,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

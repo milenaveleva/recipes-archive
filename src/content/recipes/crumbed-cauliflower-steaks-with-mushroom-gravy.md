@@ -179,23 +179,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1926
-    protein_g: 18.3
+    energyKcal: 449
+    energyKj: 1878
+    protein_g: 17.8
     fat_g: 4.5
     satFat_g: 0.6
-    carbs_g: 93.5
+    carbs_g: 93.3
     fiber_g: 14.9
-    sugar_g: 13.5
+    sugar_g: 13.9
     sodium_mg: 575
-    availableCarb_g: 75.6
+    availableCarb_g: 74.7
   glycemic:
-    gi: 50
-    gl: 37
+    gi: 51
+    gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -2
@@ -210,19 +210,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.2
-    nr: 66.9
-    lim: 6.7
+    nrf: 61.6
+    nr: 68.4
+    lim: 6.9
     penalties:
       satFat: 0.6
       freeSugar: 0.7
-      sodium: 5.4
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 41
+        pct: 39
       - name: "cassava flour"
-        pct: 30
+        pct: 33
       - name: "head cauliflower"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -241,14 +241,14 @@ nutrition:
     thiamin: 29
     choline: 29
     magnesium: 28
-    iron: 25
+    iron: 26
     phosphorus: 24
     zinc: 24
     calcium: 13
     selenium: 12
   processing:
-    minimallyProcessedPct: 95.2
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 1.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -258,21 +258,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.969
-    estimatedShare: 0.007
+    load: 33.288
+    estimatedShare: 0
     ratios:
-      oligos: 17.881
+      oligos: 17.896
       fructose: 1.34
-      polyols: 33.969
+      polyols: 33.288
       lactose: 0
     perServing:
-      fructan_g: 3.239
+      fructan_g: 3.242
       gos_g: 0.889
       excessFructose_g: 0.201
       lactose_g: 0
-      sorbitol_g: 0.049
-      mannitol_g: 6.794
-      total_g: 11.172
+      sorbitol_g: 0.048
+      mannitol_g: 6.658
+      total_g: 11.037
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -287,6 +287,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

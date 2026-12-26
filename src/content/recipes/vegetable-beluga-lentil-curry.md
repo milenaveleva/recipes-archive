@@ -177,16 +177,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 730
-    energyKj: 3054
-    protein_g: 27.2
+    energyKcal: 723
+    energyKj: 3024
+    protein_g: 26.9
     fat_g: 19.3
     satFat_g: 9.3
-    carbs_g: 119.6
+    carbs_g: 117.9
     fiber_g: 14.8
     sugar_g: 11.8
-    sodium_mg: 239
-    availableCarb_g: 104.4
+    sodium_mg: 241
+    availableCarb_g: 102.7
   glycemic:
     gi: 51
     gl: 51
@@ -196,7 +196,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -208,9 +208,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.9
-    nr: 54.7
-    lim: 7.8
+    nrf: 47.6
+    nr: 55.6
+    lim: 7.9
     penalties:
       satFat: 6.4
       freeSugar: 0
@@ -220,34 +220,35 @@ nutrition:
       - name: "brown basmati rice"
         pct: 39
       - name: "beluga lentils"
-        pct: 30
+        pct: 28
       - name: "reduced-fat coconut milk"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 142
+    manganese: 143
     vitK: 127
     copper: 111
     niacin: 85
-    vitC: 72
-    thiamin: 61
-    folate: 56
+    vitC: 76
+    thiamin: 62
+    folate: 58
     iron: 55
+    magnesium: 47
     vitA: 46
-    magnesium: 46
+    pantothenicAcid: 44
     vitB6: 43
     phosphorus: 41
-    pantothenicAcid: 40
     zinc: 39
-    vitE: 36
+    vitE: 34
     selenium: 29
-    potassium: 27
+    potassium: 28
     riboflavin: 21
     choline: 17
+    calcium: 10
   processing:
-    minimallyProcessedPct: 84.7
-    ultraProcessedPct: 11
+    minimallyProcessedPct: 83.4
+    ultraProcessedPct: 11.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -257,21 +258,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.496
+    load: 10.499
     estimatedShare: 0.388
     ratios:
-      oligos: 10.496
-      fructose: 3.876
-      polyols: 0.3
+      oligos: 10.499
+      fructose: 3.842
+      polyols: 1.555
       lactose: 0
     perServing:
-      fructan_g: 1.754
+      fructan_g: 1.755
       gos_g: 0.674
-      excessFructose_g: 0.581
+      excessFructose_g: 0.576
       lactose_g: 0
-      sorbitol_g: 0.013
-      mannitol_g: 0.06
-      total_g: 3.083
+      sorbitol_g: 0.046
+      mannitol_g: 0.311
+      total_g: 3.362
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -279,7 +280,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

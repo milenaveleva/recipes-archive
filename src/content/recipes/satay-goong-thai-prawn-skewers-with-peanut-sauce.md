@@ -162,16 +162,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1024
-    energyKj: 4286
-    protein_g: 47
+    energyKcal: 1044
+    energyKj: 4368
+    protein_g: 45.6
     fat_g: 49.3
     satFat_g: 12.6
     carbs_g: 107.8
     fiber_g: 6.9
     sugar_g: 32.8
     sodium_mg: 801
-    availableCarb_g: 100.9
+    availableCarb_g: 101
   glycemic:
     gi: 62
     gl: 61
@@ -180,47 +180,47 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
-    band: mildly-anti-inflammatory
+    score: 0
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 5
     band: moderate
-    nrf: 24
-    nr: 38.2
-    lim: 14.2
+    nrf: 23.1
+    nr: 37
+    lim: 13.9
     penalties:
-      satFat: 6.2
-      freeSugar: 4.6
-      sodium: 3.4
+      satFat: 6.1
+      freeSugar: 4.5
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 29
+        pct: 30
       - name: "brown jasmine rice"
-        pct: 29
+        pct: 27
       - name: "prawns"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 156
-    niacin: 123
-    vitE: 92
+    niacin: 122
+    vitE: 90
     magnesium: 71
     copper: 67
     vitB6: 43
     iron: 41
     thiamin: 40
     phosphorus: 39
-    pantothenicAcid: 34
+    pantothenicAcid: 38
     zinc: 32
     selenium: 31
     potassium: 29
@@ -231,8 +231,8 @@ nutrition:
     vitC: 15
     choline: 12
   processing:
-    minimallyProcessedPct: 93.4
-    ultraProcessedPct: 5
+    minimallyProcessedPct: 93.2
+    ultraProcessedPct: 5.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -242,21 +242,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.556
+    load: 8.506
     estimatedShare: 0
     ratios:
       oligos: 7.046
-      fructose: 8.556
-      polyols: 0.75
+      fructose: 8.506
+      polyols: 0.053
       lactose: 0
     perServing:
       fructan_g: 1.436
       gos_g: 0.131
-      excessFructose_g: 1.283
+      excessFructose_g: 1.276
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.15
-      total_g: 3
+      mannitol_g: 0.011
+      total_g: 2.853
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -264,11 +264,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

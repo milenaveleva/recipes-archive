@@ -37,7 +37,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 2
-    energyKj: 10
+    energyKj: 8
     protein_g: 0
     fat_g: 0
     satFat_g: 0
@@ -57,15 +57,15 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 8
+    score: 9
     band: high
-    nrf: 109.6
-    nr: 113.9
-    lim: 4.3
+    nrf: 136.9
+    nr: 142.4
+    lim: 5.4
     penalties:
       satFat: 0
       freeSugar: 0
-      sodium: 4.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "chamomile tea"

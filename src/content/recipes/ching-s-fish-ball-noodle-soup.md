@@ -211,15 +211,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 431
-    energyKj: 1805
+    energyKcal: 422
+    energyKj: 1765
     protein_g: 42.7
     fat_g: 10.5
     satFat_g: 2
     carbs_g: 40
     fiber_g: 1.8
     sugar_g: 3
-    sodium_mg: 1931
+    sodium_mg: 1921
     availableCarb_g: 38.2
   glycemic:
     gi: 60
@@ -241,32 +241,32 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.3
-    nr: 48.2
-    lim: 21.9
+    nrf: 27.9
+    nr: 50.2
+    lim: 22.3
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 19.5
+      sodium: 19.8
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
-        pct: 29
+        pct: 30
       - name: "low-FODMAP fish stock"
-        pct: 27
+        pct: 26
       - name: "skinless haddock fillet"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 110
-    copper: 89
-    vitB12: 40
-    selenium: 36
-    riboflavin: 31
-    vitC: 24
-    phosphorus: 24
-    potassium: 24
+    niacin: 111
+    copper: 98
+    vitB12: 45
+    selenium: 38
+    riboflavin: 32
+    vitC: 27
+    phosphorus: 25
+    potassium: 25
     calcium: 21
     choline: 16
     iron: 16
@@ -276,7 +276,7 @@ nutrition:
     vitE: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 67.3
+    minimallyProcessedPct: 68.2
     ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true

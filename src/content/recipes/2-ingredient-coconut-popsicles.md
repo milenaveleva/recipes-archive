@@ -36,8 +36,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 383
+    energyKcal: 95
+    energyKj: 397
     protein_g: 0.5
     fat_g: 5.3
     satFat_g: 4.7
@@ -66,24 +66,24 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -33.1
-    nr: 16.5
-    lim: 49.5
+    nrf: -31.9
+    nr: 15.9
+    lim: 47.7
     penalties:
-      satFat: 25.5
-      freeSugar: 23.4
+      satFat: 24.5
+      freeSugar: 22.5
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 53
+        pct: 55
       - name: "light corn syrup"
-        pct: 47
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 46.9
-    ultraProcessedPct: 53.1
+    minimallyProcessedPct: 45.2
+    ultraProcessedPct: 54.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

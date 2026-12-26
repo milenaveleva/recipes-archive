@@ -102,19 +102,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 507
-    energyKj: 2119
+    energyKcal: 504
+    energyKj: 2109
     protein_g: 25
     fat_g: 13.2
     satFat_g: 5.3
-    carbs_g: 80.2
+    carbs_g: 77.6
     fiber_g: 12.4
-    sugar_g: 13.5
+    sugar_g: 13.4
     sodium_mg: 804
-    availableCarb_g: 67.8
+    availableCarb_g: 65.2
   glycemic:
     gi: 46
-    gl: 30
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -143,11 +143,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 56
+        pct: 55
       - name: "Parmesan cheese"
         pct: 20
       - name: "canned chopped tomatoes"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,13 +166,13 @@ nutrition:
     iron: 32
     pantothenicAcid: 29
     riboflavin: 26
-    vitE: 25
+    vitE: 24
     folate: 20
     potassium: 18
     vitB12: 15
     vitA: 11
   processing:
-    minimallyProcessedPct: 66.9
+    minimallyProcessedPct: 66
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -187,20 +187,19 @@ nutrition:
       oligos: 16.555
       fructose: 5.095
       polyols: 0.01
-      lactose: 0.038
+      lactose: 0.225
     perServing:
       fructan_g: 3.273
       gos_g: 0.093
       excessFructose_g: 0.764
-      lactose_g: 0.038
+      lactose_g: 0.225
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 4.17
+      total_g: 4.358
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -208,6 +207,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -42,26 +42,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 756
+    energyKcal: 188
+    energyKj: 786
     protein_g: 5.5
     fat_g: 8.1
     satFat_g: 1
-    carbs_g: 23.8
+    carbs_g: 24.9
     fiber_g: 3
-    sugar_g: 14.6
+    sugar_g: 17.4
     sodium_mg: 7
-    availableCarb_g: 20.8
+    availableCarb_g: 21.9
   glycemic:
     gi: 46
-    gl: 9
+    gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -72,19 +72,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.1
-    nr: 27.9
-    lim: 5.8
+    nrf: 21.2
+    nr: 26.8
+    lim: 5.6
     penalties:
-      satFat: 2.7
-      freeSugar: 2.9
+      satFat: 2.6
+      freeSugar: 2.8
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "pistachios"
-        pct: 45
+        pct: 43
       - name: "plain unsweetened soy yogurt"
-        pct: 31
+        pct: 32
       - name: "Medjool dates"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -94,8 +94,8 @@ nutrition:
     vitB6: 16
     thiamin: 11
   processing:
-    minimallyProcessedPct: 69.3
-    ultraProcessedPct: 30.7
+    minimallyProcessedPct: 68.2
+    ultraProcessedPct: 31.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

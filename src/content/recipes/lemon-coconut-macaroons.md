@@ -62,7 +62,7 @@ ingredients:
   - raw: zest of 1 large lemon
     item: zest of 1 large lemon
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp alcohol-free vanilla extract
@@ -76,8 +76,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 517
+    energyKcal: 127
+    energyKj: 530
     protein_g: 1.2
     fat_g: 9.9
     satFat_g: 6.1
@@ -85,14 +85,14 @@ nutrition:
     fiber_g: 1.9
     sugar_g: 6.8
     sodium_mg: 4
-    availableCarb_g: 7
+    availableCarb_g: 6.9
   glycemic:
     gi: 55
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: E
     points: 20
@@ -106,19 +106,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -12.2
-    nr: 22.2
-    lim: 34.4
+    nrf: -12
+    nr: 21.6
+    lim: 33.6
     penalties:
-      satFat: 24.8
-      freeSugar: 9.5
+      satFat: 24.2
+      freeSugar: 9.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "shredded coconut"
         pct: 53
       - name: "raw honey"
-        pct: 17
+        pct: 18
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -136,11 +136,11 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.802
+    load: 2.799
     estimatedShare: 0
     ratios:
-      oligos: 0.308
-      fructose: 2.802
+      oligos: 0.307
+      fructose: 2.799
       polyols: 0
       lactose: 0
     perServing:
@@ -150,7 +150,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.512
+      total_g: 0.511
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -108,19 +108,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 540
-    energyKj: 2260
+    energyKcal: 533
+    energyKj: 2232
     protein_g: 17.2
     fat_g: 23.5
     satFat_g: 4
-    carbs_g: 70.5
+    carbs_g: 67.9
     fiber_g: 9.1
-    sugar_g: 4.9
+    sugar_g: 4.8
     sodium_mg: 112
-    availableCarb_g: 61.4
+    availableCarb_g: 58.8
   glycemic:
     gi: 49
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -139,11 +139,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.4
-    nr: 33
-    lim: 4.6
+    nrf: 28.8
+    nr: 33.4
+    lim: 4.7
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 0
       sodium: 0.9
     coverage: 1
@@ -151,7 +151,7 @@ nutrition:
       - name: "whole-wheat tagliatelle"
         pct: 52
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "plant-based cooking cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,8 +174,8 @@ nutrition:
     folate: 14
     calcium: 10
   processing:
-    minimallyProcessedPct: 82.3
-    ultraProcessedPct: 10.6
+    minimallyProcessedPct: 82.2
+    ultraProcessedPct: 10.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -204,7 +204,6 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

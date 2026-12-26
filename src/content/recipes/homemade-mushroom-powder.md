@@ -44,16 +44,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 49
-    energyKj: 204
-    protein_g: 5.3
+    energyKcal: 47
+    energyKj: 196
+    protein_g: 5.2
     fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 7.8
+    carbs_g: 7.7
     fiber_g: 4.4
-    sugar_g: 2.9
-    sodium_mg: 19
-    availableCarb_g: 3
+    sugar_g: 3.9
+    sodium_mg: 18
+    availableCarb_g: 1.9
   glycemic:
     gi: 0
     gl: 0
@@ -68,15 +68,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 9
     band: high
-    nrf: 116.2
-    nr: 119.1
-    lim: 2.8
+    nrf: 121.8
+    nr: 124.7
+    lim: 2.9
     penalties:
       satFat: 1.2
       freeSugar: 0
@@ -84,11 +84,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "porcini mushrooms"
-        pct: 41
+        pct: 43
       - name: "button mushrooms"
-        pct: 33
+        pct: 29
       - name: "shiitake mushrooms"
-        pct: 26
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -112,34 +112,36 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.879
-    estimatedShare: 0.069
+    load: 5.721
+    estimatedShare: 0.034
     ratios:
       oligos: 0
       fructose: 0
-      polyols: 6.879
+      polyols: 5.721
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.103
-      mannitol_g: 1.376
-      total_g: 1.478
+      sorbitol_g: 0.102
+      mannitol_g: 1.144
+      total_g: 1.246
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

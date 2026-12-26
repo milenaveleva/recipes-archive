@@ -112,19 +112,19 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1587
-    protein_g: 10.1
-    fat_g: 7.8
+    energyKcal: 358
+    energyKj: 1499
+    protein_g: 9.7
+    fat_g: 7.5
     satFat_g: 1.2
-    carbs_g: 68.8
-    fiber_g: 6
-    sugar_g: 3.4
+    carbs_g: 65.8
+    fiber_g: 5.8
+    sugar_g: 3.3
     sodium_mg: 776
-    availableCarb_g: 62.9
+    availableCarb_g: 60
   glycemic:
     gi: 67
-    gl: 42
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -136,49 +136,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 6
     band: moderate
-    nrf: 38.1
-    nr: 48.6
-    lim: 10.5
+    nrf: 40.1
+    nr: 51.1
+    lim: 11
     penalties:
       satFat: 1.6
       freeSugar: 0
-      sodium: 8.9
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 77
+        pct: 75
       - name: "sesame oil"
-        pct: 8
+        pct: 9
       - name: "pak choi"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 123
+    vitB6: 59
     niacin: 52
+    thiamin: 42
     vitC: 40
     copper: 40
     vitA: 33
     magnesium: 33
-    thiamin: 31
-    vitB6: 31
     selenium: 30
     phosphorus: 28
+    riboflavin: 25
     folate: 25
     zinc: 24
     pantothenicAcid: 23
-    riboflavin: 14
     potassium: 14
     iron: 11
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 97.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -191,22 +191,21 @@ nutrition:
     estimatedShare: 0.044
     ratios:
       oligos: 1.849
-      fructose: 0.091
+      fructose: 0.074
       polyols: 0.282
       lactose: 0
     perServing:
       fructan_g: 0.328
       gos_g: 0.087
-      excessFructose_g: 0.014
+      excessFructose_g: 0.011
       lactose_g: 0
       sorbitol_g: 0.056
-      mannitol_g: 0.048
-      total_g: 0.534
+      mannitol_g: 0.038
+      total_g: 0.521
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

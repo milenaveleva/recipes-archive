@@ -47,8 +47,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 118
-    energyKj: 494
+    energyKcal: 120
+    energyKj: 502
     protein_g: 2.2
     fat_g: 0.5
     satFat_g: 0.1
@@ -78,14 +78,14 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 184.5
-    nr: 217.9
-    lim: 33.4
+    nrf: 181.2
+    nr: 214.1
+    lim: 32.8
     penalties:
       satFat: 0.3
-      freeSugar: 30.6
+      freeSugar: 30.1
       sodium: 2.5
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "orange juice"
         pct: 64
@@ -113,28 +113,29 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.004
+    load: 4.982
     estimatedShare: 0.132
     ratios:
-      oligos: 1.598
-      fructose: 4.494
+      oligos: 1.609
+      fructose: 4.472
       polyols: 4.929
       lactose: 0
     perServing:
-      fructan_g: 0.311
+      fructan_g: 0.314
       gos_g: 0.008
-      excessFructose_g: 0.674
+      excessFructose_g: 0.671
       lactose_g: 0
       sorbitol_g: 0.102
       mannitol_g: 0.986
-      total_g: 2.082
+      total_g: 2.08
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

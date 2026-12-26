@@ -113,9 +113,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 363
-    energyKj: 1518
-    protein_g: 17.9
+    energyKcal: 360
+    energyKj: 1507
+    protein_g: 17.7
     fat_g: 6.5
     satFat_g: 3.1
     carbs_g: 64.6
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.3
-    nr: 92.8
-    lim: 30.5
+    nrf: 62.6
+    nr: 93.3
+    lim: 30.7
     penalties:
-      satFat: 4.3
-      freeSugar: 10.7
-      sodium: 15.5
+      satFat: 4.4
+      freeSugar: 10.8
+      sodium: 15.6
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 25
       - name: "plain yogurt"
         pct: 24
+      - name: "whole-wheat flour"
+        pct: 24
       - name: "cauliflower"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -183,7 +183,7 @@ nutrition:
     vitB12: 15
     vitA: 12
   processing:
-    minimallyProcessedPct: 82
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 13.7
     band: moderately-processed
     containsUltraProcessed: true
@@ -197,18 +197,18 @@ nutrition:
     load: 42.255
     estimatedShare: 0.001
     ratios:
-      oligos: 7.617
-      fructose: 6.095
+      oligos: 7.637
+      fructose: 6.079
       polyols: 42.255
       lactose: 3.694
     perServing:
-      fructan_g: 1.518
+      fructan_g: 1.522
       gos_g: 0.15
-      excessFructose_g: 0.914
+      excessFructose_g: 0.912
       lactose_g: 3.694
       sorbitol_g: 0.009
       mannitol_g: 8.451
-      total_g: 14.736
+      total_g: 14.738
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

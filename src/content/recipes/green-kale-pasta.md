@@ -88,23 +88,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 371
-    energyKj: 1551
-    protein_g: 17.7
+    energyKcal: 366
+    energyKj: 1531
+    protein_g: 17.5
     fat_g: 7.8
     satFat_g: 0.9
-    carbs_g: 65.2
-    fiber_g: 11.4
-    sugar_g: 3.3
+    carbs_g: 62.1
+    fiber_g: 11.3
+    sugar_g: 3.1
     sodium_mg: 31
-    availableCarb_g: 53.8
+    availableCarb_g: 50.8
   glycemic:
     gi: 49
-    gl: 26
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: A
     points: -2
@@ -118,8 +118,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.4
-    nr: 58.1
+    nrf: 56.9
+    nr: 58.6
     lim: 1.7
     penalties:
       satFat: 1.2
@@ -128,11 +128,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 76
+        pct: 75
       - name: "hemp hearts"
-        pct: 15
-      - name: "curly kale"
-        pct: 5
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -169,16 +167,16 @@ nutrition:
     ratios:
       oligos: 1.165
       fructose: 0.45
-      polyols: 0.244
+      polyols: 0.234
       lactose: 0.007
     perServing:
       fructan_g: 0.218
       gos_g: 0.126
       excessFructose_g: 0.067
       lactose_g: 0.007
-      sorbitol_g: 0.049
+      sorbitol_g: 0.047
       mannitol_g: 0
-      total_g: 0.467
+      total_g: 0.465
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -187,7 +185,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

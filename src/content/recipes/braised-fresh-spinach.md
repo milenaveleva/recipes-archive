@@ -82,15 +82,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 667
+    energyKcal: 162
+    energyKj: 679
     protein_g: 11.8
     fat_g: 7
     satFat_g: 1.5
     carbs_g: 16.4
     fiber_g: 6.7
     sugar_g: 2.9
-    sodium_mg: 260
+    sodium_mg: 269
     availableCarb_g: 9.7
   glycemic:
     gi: 34
@@ -113,47 +113,47 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 241.4
-    nr: 253.5
+    nrf: 245.8
+    nr: 258
     lim: 12.1
     penalties:
       satFat: 4.6
       freeSugar: 0.4
-      sodium: 7.1
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "fresh spinach"
-        pct: 36
+        pct: 39
       - name: "eggs"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 1009
     vitA: 128
-    manganese: 100
-    folate: 83
-    vitC: 49
-    magnesium: 48
+    manganese: 110
+    folate: 95
+    vitC: 57
+    magnesium: 50
     riboflavin: 45
-    vitE: 42
-    copper: 41
-    iron: 40
-    vitB6: 34
-    potassium: 29
-    niacin: 25
+    iron: 42
+    copper: 42
+    vitE: 41
+    vitB6: 36
+    potassium: 32
+    niacin: 26
     selenium: 23
-    calcium: 21
+    calcium: 22
+    thiamin: 20
     choline: 20
-    thiamin: 19
-    zinc: 16
-    phosphorus: 15
+    zinc: 17
+    phosphorus: 16
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 87.9
-    ultraProcessedPct: 12.1
+    minimallyProcessedPct: 88.7
+    ultraProcessedPct: 11.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

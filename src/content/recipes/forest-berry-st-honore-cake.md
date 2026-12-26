@@ -150,7 +150,7 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 11
+    grams: 10.1
     milliliters: 11.0901
     fdcId: 92008112
     matchConfidence: high
@@ -176,26 +176,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 349
-    energyKj: 1462
-    protein_g: 6.8
+    energyKcal: 343
+    energyKj: 1434
+    protein_g: 6.7
     fat_g: 20.3
     satFat_g: 4.2
-    carbs_g: 35.5
-    fiber_g: 3.1
-    sugar_g: 10.6
+    carbs_g: 34.6
+    fiber_g: 2.8
+    sugar_g: 10
     sodium_mg: 90
-    availableCarb_g: 32.4
+    availableCarb_g: 31.8
   glycemic:
     gi: 62
     gl: 20
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 80
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -207,20 +207,20 @@ nutrition:
     score: 4
     band: low
     nrf: 11.2
-    nr: 22.6
-    lim: 11.4
+    nr: 22.7
+    lim: 11.5
     penalties:
-      satFat: 6
+      satFat: 6.1
       freeSugar: 4.3
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
-        pct: 39
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 13
       - name: "whole-wheat flour"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -235,8 +235,8 @@ nutrition:
     choline: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 49.9
-    ultraProcessedPct: 49.2
+    minimallyProcessedPct: 49
+    ultraProcessedPct: 50.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

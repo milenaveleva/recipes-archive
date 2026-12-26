@@ -42,8 +42,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 102
-    energyKj: 426
+    energyKcal: 103
+    energyKj: 431
     protein_g: 3.5
     fat_g: 0.4
     satFat_g: 0.1
@@ -73,8 +73,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.6
-    nr: 74.7
+    nrf: 72.7
+    nr: 73.9
     lim: 1.1
     penalties:
       satFat: 0.6
@@ -83,9 +83,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 83
+        pct: 82
       - name: "zucchini"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -110,18 +110,18 @@ nutrition:
     load: 2.067
     estimatedShare: 0
     ratios:
-      oligos: 0.671
+      oligos: 0.667
       fructose: 2.067
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.134
+      fructan_g: 0.133
       gos_g: 0
       excessFructose_g: 0.31
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.444
+      total_g: 0.443
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

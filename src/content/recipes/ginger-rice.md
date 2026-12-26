@@ -79,19 +79,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1295
-    protein_g: 7.7
-    fat_g: 4.6
+    energyKcal: 291
+    energyKj: 1217
+    protein_g: 7.4
+    fat_g: 4.4
     satFat_g: 0.7
-    carbs_g: 58
-    fiber_g: 2.7
-    sugar_g: 2.1
+    carbs_g: 55.2
+    fiber_g: 2.6
+    sugar_g: 1.9
     sodium_mg: 168
-    availableCarb_g: 55.4
+    availableCarb_g: 52.7
   glycemic:
     gi: 71
-    gl: 39
+    gl: 37
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -103,26 +103,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 5
     band: moderate
-    nrf: 21
-    nr: 25.3
-    lim: 4.3
+    nrf: 22
+    nr: 26.6
+    lim: 4.5
     penalties:
       satFat: 1.1
-      freeSugar: 0.8
-      sodium: 2.4
+      freeSugar: 0.9
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "Japanese short-grain brown rice"
-        pct: 83
+        pct: 82
       - name: "aburaage"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -136,7 +136,7 @@ nutrition:
     phosphorus: 17
     zinc: 15
   processing:
-    minimallyProcessedPct: 85.3
+    minimallyProcessedPct: 83.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -149,25 +149,26 @@ nutrition:
     estimatedShare: 0.277
     ratios:
       oligos: 0.312
-      fructose: 0.05
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.023
       gos_g: 0.069
-      excessFructose_g: 0.007
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.099
+      total_g: 0.092
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-06-28"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

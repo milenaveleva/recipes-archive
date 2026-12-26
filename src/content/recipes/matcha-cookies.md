@@ -116,7 +116,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 216
-    energyKj: 905
+    energyKj: 903
     protein_g: 3.7
     fat_g: 11
     satFat_g: 2.8
@@ -155,9 +155,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 29
       - name: "white chocolate"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -170,9 +170,9 @@ nutrition:
     selenium: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 80.1
-    ultraProcessedPct: 19.9
-    band: moderately-processed
+    minimallyProcessedPct: 79.7
+    ultraProcessedPct: 20.3
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "white chocolate"
@@ -202,7 +202,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

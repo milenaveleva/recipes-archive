@@ -77,7 +77,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp honey
@@ -92,13 +92,13 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 761
-    energyKj: 3186
-    protein_g: 17.6
+    energyKcal: 760
+    energyKj: 3181
+    protein_g: 17.5
     fat_g: 49.1
     satFat_g: 5.4
-    carbs_g: 63.4
-    fiber_g: 5.7
+    carbs_g: 63.5
+    fiber_g: 5.8
     sugar_g: 30.2
     sodium_mg: 353
     availableCarb_g: 57.7
@@ -122,8 +122,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.8
-    nr: 22.6
+    nrf: 10.9
+    nr: 22.7
     lim: 11.7
     penalties:
       satFat: 3.5
@@ -134,7 +134,7 @@ nutrition:
       - name: "ground walnuts"
         pct: 47
       - name: "stale whole-wheat crescent rolls"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,8 +157,8 @@ nutrition:
     vitB6: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 70.2
-    ultraProcessedPct: 22.3
+    minimallyProcessedPct: 71.2
+    ultraProcessedPct: 21.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -168,28 +168,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.988
+    load: 13.991
     estimatedShare: 0
     ratios:
       oligos: 2.122
-      fructose: 13.988
+      fructose: 13.991
       polyols: 0
       lactose: 0.007
     perServing:
       fructan_g: 0.403
       gos_g: 0.234
-      excessFructose_g: 2.098
+      excessFructose_g: 2.099
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.741
+      total_g: 2.742
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

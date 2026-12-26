@@ -145,15 +145,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 424
-    energyKj: 1774
+    energyKcal: 418
+    energyKj: 1750
     protein_g: 22.1
     fat_g: 9.7
     satFat_g: 1.2
     carbs_g: 66.4
     fiber_g: 11.6
     sugar_g: 8.9
-    sodium_mg: 461
+    sodium_mg: 463
     availableCarb_g: 54.8
   glycemic:
     gi: 22
@@ -176,44 +176,44 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.1
-    nr: 70.4
-    lim: 6.3
+    nrf: 65.6
+    nr: 72
+    lim: 6.4
     penalties:
-      satFat: 1.4
+      satFat: 1.5
       freeSugar: 0.1
-      sodium: 4.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 63
+        pct: 62
       - name: "sunflower oil"
-        pct: 14
+        pct: 15
       - name: "pumpkin"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 97
-    vitA: 79
+    copper: 103
+    vitA: 81
     manganese: 74
     vitK: 65
     niacin: 36
-    iron: 35
-    vitE: 32
-    thiamin: 30
-    zinc: 28
-    folate: 26
-    vitB6: 25
+    iron: 36
+    thiamin: 32
+    folate: 29
+    zinc: 29
+    vitE: 27
+    vitB6: 26
     vitC: 24
-    phosphorus: 23
-    potassium: 21
+    phosphorus: 24
+    potassium: 22
     riboflavin: 19
-    magnesium: 16
-    pantothenicAcid: 13
+    magnesium: 17
+    pantothenicAcid: 15
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 94.5
+    ultraProcessedPct: 5.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -224,32 +224,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.406
+    load: 18.41
     estimatedShare: 0.41
     ratios:
-      oligos: 18.406
-      fructose: 0.336
-      polyols: 4.329
+      oligos: 18.41
+      fructose: 1.669
+      polyols: 5.794
       lactose: 0.068
     perServing:
       fructan_g: 3.062
       gos_g: 1.107
-      excessFructose_g: 0.05
+      excessFructose_g: 0.25
       lactose_g: 0.068
-      sorbitol_g: 0.004
-      mannitol_g: 0.866
-      total_g: 5.157
+      sorbitol_g: 0.042
+      mannitol_g: 1.159
+      total_g: 5.688
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

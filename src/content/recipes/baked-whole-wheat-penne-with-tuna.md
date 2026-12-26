@@ -109,19 +109,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1862
-    protein_g: 25.8
+    energyKcal: 435
+    energyKj: 1821
+    protein_g: 25.6
     fat_g: 8.2
     satFat_g: 0.9
-    carbs_g: 72.7
+    carbs_g: 70.2
     fiber_g: 10.7
-    sugar_g: 8.4
+    sugar_g: 8.3
     sodium_mg: 167
-    availableCarb_g: 61.7
+    availableCarb_g: 59.2
   glycemic:
     gi: 49
-    gl: 29
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -133,20 +133,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: moderate
-    nrf: 51.3
-    nr: 53.9
+    nrf: 52
+    nr: 54.8
     lim: 2.7
     penalties:
-      satFat: 1
+      satFat: 1.1
       freeSugar: 0
-      sodium: 1.6
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -154,7 +154,7 @@ nutrition:
       - name: "canned tuna in water"
         pct: 12
       - name: "rapeseed oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -174,10 +174,10 @@ nutrition:
     riboflavin: 22
     folate: 19
     pantothenicAcid: 18
-    vitE: 15
+    vitE: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 85
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

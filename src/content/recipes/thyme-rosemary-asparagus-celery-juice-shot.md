@@ -71,11 +71,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 23
-    energyKj: 98
+    energyKj: 95
     protein_g: 2
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 3.6
+    carbs_g: 3.5
     fiber_g: 1
     sugar_g: 1.7
     sodium_mg: 24
@@ -94,32 +94,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.02
   balance:
     score: 10
     band: excellent
-    nrf: 229.6
-    nr: 249.8
-    lim: 20.2
+    nrf: 218
+    nr: 238.8
+    lim: 20.8
     penalties:
       satFat: 2.2
-      freeSugar: 13.6
-      sodium: 4.5
-    coverage: 1
+      freeSugar: 14
+      sodium: 4.6
+    coverage: 0.25
     energySources:
       - name: "Brussels sprouts"
-        pct: 42
+        pct: 43
       - name: "thyme"
-        pct: 14
+        pct: 15
       - name: "asparagus spears"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 50
     vitC: 42
     folate: 10
     copper: 10
@@ -134,21 +133,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.289
-    estimatedShare: 0.638
+    load: 3.276
+    estimatedShare: 0.636
     ratios:
-      oligos: 3.289
+      oligos: 3.276
       fructose: 0.48
-      polyols: 1.409
+      polyols: 1.412
       lactose: 0
     perServing:
-      fructan_g: 0.651
+      fructan_g: 0.649
       gos_g: 0.007
       excessFructose_g: 0.072
       lactose_g: 0
       sorbitol_g: 0.04
       mannitol_g: 0.282
-      total_g: 1.052
+      total_g: 1.05
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

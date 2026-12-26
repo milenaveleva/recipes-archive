@@ -143,16 +143,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 423
-    energyKj: 1768
+    energyKcal: 433
+    energyKj: 1812
     protein_g: 15.2
     fat_g: 16.8
     satFat_g: 3.1
-    carbs_g: 63.8
-    fiber_g: 18.7
+    carbs_g: 65.7
+    fiber_g: 20.5
     sugar_g: 34.9
     sodium_mg: 503
-    availableCarb_g: 45.1
+    availableCarb_g: 45.2
   glycemic:
     gi: 44
     gl: 19
@@ -174,13 +174,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 145.2
-    nr: 165.8
-    lim: 20.6
+    nrf: 143.2
+    nr: 163.3
+    lim: 20.1
     penalties:
-      satFat: 3.7
-      freeSugar: 11.7
-      sodium: 5.2
+      satFat: 3.6
+      freeSugar: 11.5
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "avocado"
@@ -223,21 +223,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.517
-    estimatedShare: 0.002
+    load: 10.813
+    estimatedShare: 0.038
     ratios:
-      oligos: 8.984
+      oligos: 8.99
       fructose: 10.499
-      polyols: 0.55
+      polyols: 2.852
       lactose: 0.007
     perServing:
-      fructan_g: 1.718
+      fructan_g: 1.72
       gos_g: 0.078
       excessFructose_g: 1.575
       lactose_g: 0.007
-      sorbitol_g: 0.004
-      mannitol_g: 0.11
-      total_g: 3.492
+      sorbitol_g: 0.063
+      mannitol_g: 0.57
+      total_g: 4.013
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -252,7 +252,6 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

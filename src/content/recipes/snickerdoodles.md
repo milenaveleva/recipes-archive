@@ -53,7 +53,7 @@ ingredients:
     item: olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 107 g light brown sugar
@@ -115,11 +115,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1197
+    energyKcal: 290
+    energyKj: 1213
     protein_g: 2.5
     fat_g: 12.5
-    satFat_g: 1.9
+    satFat_g: 2.1
     carbs_g: 42.2
     fiber_g: 1.3
     sugar_g: 23.1
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.5
-    nr: 13.4
+    nrf: -7.2
+    nr: 13.7
     lim: 20.9
     penalties:
-      satFat: 3.3
-      freeSugar: 16.1
-      sodium: 1.5
+      satFat: 3.6
+      freeSugar: 15.9
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -164,7 +164,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 46
-    vitE: 13
+    vitE: 15
     niacin: 11
     vitB6: 10
   processing:
@@ -196,9 +196,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

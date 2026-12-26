@@ -54,7 +54,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 25
+    grams: 27
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
@@ -122,11 +122,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2604
+    energyKcal: 635
+    energyKj: 2657
     protein_g: 20.1
-    fat_g: 48.7
-    satFat_g: 11.7
+    fat_g: 50.6
+    satFat_g: 12
     carbs_g: 29.7
     fiber_g: 9.7
     sugar_g: 20.2
@@ -153,17 +153,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.7
-    nr: 34.6
+    nrf: 21.5
+    nr: 34.4
     lim: 12.9
     penalties:
       satFat: 9.4
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 38
       - name: "fresh goat cheese"
         pct: 14
       - name: "vegetable oil"
@@ -172,7 +172,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 76
-    vitE: 59
+    vitE: 62
     niacin: 48
     copper: 47
     vitD: 43
@@ -192,7 +192,7 @@ nutrition:
     calcium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 73.1
+    minimallyProcessedPct: 74
     ultraProcessedPct: 3.6
     band: minimally-processed
     containsUltraProcessed: true
@@ -200,24 +200,24 @@ nutrition:
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.507
+    load: 2.857
     estimatedShare: 0
     ratios:
       oligos: 0.376
       fructose: 2.857
-      polyols: 1.65
+      polyols: 0
       lactose: 1.94
     perServing:
       fructan_g: 0.018
       gos_g: 0.085
       excessFructose_g: 0.428
       lactose_g: 1.94
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.801
+      total_g: 2.471
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

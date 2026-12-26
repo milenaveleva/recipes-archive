@@ -193,23 +193,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 748
+    energyKcal: 187
+    energyKj: 784
     protein_g: 4.9
     fat_g: 0.7
     satFat_g: 0.2
     carbs_g: 43.6
-    fiber_g: 5.5
-    sugar_g: 30.4
+    fiber_g: 5.6
+    sugar_g: 31
     sodium_mg: 73
-    availableCarb_g: 37.4
+    availableCarb_g: 36.8
   glycemic:
-    gi: 49
+    gi: 50
     gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -3
@@ -224,17 +224,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 151.4
-    nr: 177
-    lim: 25.6
+    nrf: 144.7
+    nr: 169.2
+    lim: 24.5
     penalties:
-      satFat: 0.5
-      freeSugar: 23.4
-      sodium: 1.8
+      satFat: 0.4
+      freeSugar: 22.3
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 36
+        pct: 37
       - name: "pineapple juice"
         pct: 9
       - name: "broccoli"
@@ -254,8 +254,8 @@ nutrition:
     niacin: 24
     potassium: 18
     thiamin: 17
+    iron: 13
     vitE: 12
-    iron: 12
     magnesium: 11
     phosphorus: 10
     selenium: 10
@@ -269,21 +269,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.612
-    estimatedShare: 0.022
+    load: 13.694
+    estimatedShare: 0.103
     ratios:
-      oligos: 4.334
-      fructose: 12.349
-      polyols: 3.052
+      oligos: 4.337
+      fructose: 12.332
+      polyols: 3.967
       lactose: 0.096
     perServing:
       fructan_g: 0.759
       gos_g: 0.108
-      excessFructose_g: 1.852
+      excessFructose_g: 1.85
       lactose_g: 0.096
-      sorbitol_g: 0.253
-      mannitol_g: 0.61
-      total_g: 3.678
+      sorbitol_g: 0.272
+      mannitol_g: 0.793
+      total_g: 3.879
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

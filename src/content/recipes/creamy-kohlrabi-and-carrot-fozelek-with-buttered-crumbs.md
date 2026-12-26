@@ -127,23 +127,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1229
-    protein_g: 9.4
-    fat_g: 15.6
+    energyKcal: 282
+    energyKj: 1180
+    protein_g: 9.1
+    fat_g: 15.5
     satFat_g: 2.1
-    carbs_g: 31.5
-    fiber_g: 7.3
-    sugar_g: 9.5
+    carbs_g: 30.1
+    fiber_g: 7
+    sugar_g: 8.9
     sodium_mg: 562
-    availableCarb_g: 24
+    availableCarb_g: 22.9
   glycemic:
-    gi: 49
+    gi: 50
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: 0
@@ -158,19 +158,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.8
-    nr: 88.3
-    lim: 12.5
+    nrf: 76.1
+    nr: 89.1
+    lim: 13
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 0.6
-      sodium: 8.3
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 32
       - name: "kohlrabi"
-        pct: 15
+        pct: 14
       - name: "whole-wheat breadcrumbs"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,7 +181,7 @@ nutrition:
     manganese: 48
     copper: 41
     vitA: 39
-    vitE: 31
+    vitE: 25
     niacin: 24
     vitB6: 23
     thiamin: 19
@@ -194,8 +194,8 @@ nutrition:
     pantothenicAcid: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 76.8
-    ultraProcessedPct: 23.2
+    minimallyProcessedPct: 76.9
+    ultraProcessedPct: 23.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -207,29 +207,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.672
+    load: 8.677
     estimatedShare: 0.121
     ratios:
-      oligos: 8.672
+      oligos: 8.677
       fructose: 0.02
-      polyols: 1.125
+      polyols: 2.074
       lactose: 0.09
     perServing:
-      fructan_g: 1.573
+      fructan_g: 1.574
       gos_g: 0.261
       excessFructose_g: 0.003
       lactose_g: 0.09
-      sorbitol_g: 0.225
-      mannitol_g: 0.08
-      total_g: 2.232
+      sorbitol_g: 0.268
+      mannitol_g: 0.415
+      total_g: 2.61
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

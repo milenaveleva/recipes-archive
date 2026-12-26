@@ -107,19 +107,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 881
-    protein_g: 8.2
-    fat_g: 9.1
+    energyKcal: 205
+    energyKj: 856
+    protein_g: 8.1
+    fat_g: 9
     satFat_g: 1.4
-    carbs_g: 27.3
-    fiber_g: 6.9
-    sugar_g: 5
+    carbs_g: 26.6
+    fiber_g: 6.8
+    sugar_g: 4.9
     sodium_mg: 7
-    availableCarb_g: 19.4
+    availableCarb_g: 18.7
   glycemic:
     gi: 51
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -137,19 +137,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.4
-    nr: 49.9
+    nrf: 47.6
+    nr: 51.1
     lim: 3.5
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "steel cut oats"
-        pct: 36
+        pct: 33
       - name: "pumpkin seeds"
-        pct: 29
+        pct: 31
       - name: "whole flax seeds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,13 +177,13 @@ nutrition:
     estimatedShare: 0.492
     ratios:
       oligos: 2.067
-      fructose: 0.044
+      fructose: 0.042
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.323
       gos_g: 0.243
-      excessFructose_g: 0.007
+      excessFructose_g: 0.006
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -194,7 +194,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

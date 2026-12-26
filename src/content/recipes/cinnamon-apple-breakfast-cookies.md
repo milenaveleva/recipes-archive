@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
     starchForm: biscuit
@@ -133,16 +133,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1200
-    protein_g: 5.5
-    fat_g: 14.7
+    energyKcal: 286
+    energyKj: 1198
+    protein_g: 5.4
+    fat_g: 14.6
     satFat_g: 1.3
-    carbs_g: 35.8
-    fiber_g: 4.2
+    carbs_g: 35.2
+    fiber_g: 4.1
     sugar_g: 14.9
     sodium_mg: 29
-    availableCarb_g: 31.5
+    availableCarb_g: 31
   glycemic:
     gi: 51
     gl: 16
@@ -152,7 +152,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -163,8 +163,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24
-    nr: 31.1
+    nrf: 23.5
+    nr: 30.5
     lim: 7
     penalties:
       satFat: 2.3
@@ -175,21 +175,22 @@ nutrition:
       - name: "canola oil"
         pct: 22
       - name: "rolled oats"
-        pct: 16
+        pct: 15
       - name: "brown rice flour"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 54
-    copper: 29
+    manganese: 68
+    copper: 33
     vitE: 22
-    magnesium: 20
+    magnesium: 19
+    thiamin: 15
+    phosphorus: 15
     riboflavin: 13
-    thiamin: 12
-    niacin: 12
-    phosphorus: 12
-    zinc: 10
+    niacin: 13
+    zinc: 13
+    vitB6: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -203,18 +204,18 @@ nutrition:
     load: 7.127
     estimatedShare: 0
     ratios:
-      oligos: 0.807
+      oligos: 0.825
       fructose: 6.815
       polyols: 0.313
       lactose: 0.002
     perServing:
-      fructan_g: 0.139
-      gos_g: 0.093
+      fructan_g: 0.145
+      gos_g: 0.092
       excessFructose_g: 1.022
       lactose_g: 0.002
       sorbitol_g: 0.063
       mannitol_g: 0
-      total_g: 1.319
+      total_g: 1.324
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -230,8 +231,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

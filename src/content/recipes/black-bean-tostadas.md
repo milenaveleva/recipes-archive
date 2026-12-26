@@ -139,21 +139,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 180
-    energyKj: 752
-    protein_g: 7
+    energyKcal: 168
+    energyKj: 702
+    protein_g: 6.9
     fat_g: 2
     satFat_g: 0.6
-    carbs_g: 34.7
+    carbs_g: 34
     fiber_g: 6.6
     sugar_g: 2.8
     sodium_mg: 194
-    availableCarb_g: 28.1
+    availableCarb_g: 27.4
   glycemic:
-    gi: 42
-    gl: 11
+    gi: 43
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
@@ -170,19 +170,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.8
-    nr: 61.3
-    lim: 6.5
+    nrf: 58.4
+    nr: 65.4
+    lim: 7
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.1
-      sodium: 4.7
+      sodium: 5
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 50
+        pct: 48
       - name: "grain-free tortillas"
-        pct: 35
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -198,7 +198,7 @@ nutrition:
     potassium: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 60.8
+    minimallyProcessedPct: 60.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -229,8 +229,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

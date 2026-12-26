@@ -55,8 +55,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 321
+    energyKcal: 82
+    energyKj: 345
     protein_g: 1.4
     fat_g: 0
     satFat_g: 0
@@ -79,25 +79,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1.1
-    band: pro-inflammatory
+    score: 1
+    band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -44.2
-    nr: 6.5
-    lim: 50.7
+    nrf: -41.2
+    nr: 6.1
+    lim: 47.3
     penalties:
       satFat: 0
-      freeSugar: 49.5
-      sodium: 1.2
+      freeSugar: 46.1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 92
+        pct: 93
       - name: "egg whites"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

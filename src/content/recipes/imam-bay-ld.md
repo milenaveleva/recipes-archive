@@ -122,9 +122,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1245
-    protein_g: 5.8
+    energyKcal: 295
+    energyKj: 1234
+    protein_g: 5.7
     fat_g: 18.5
     satFat_g: 2.4
     carbs_g: 32.5
@@ -153,8 +153,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.9
-    nr: 62.3
+    nrf: 57.3
+    nr: 62.7
     lim: 5.4
     penalties:
       satFat: 4
@@ -163,11 +163,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 41
       - name: "aubergines"
-        pct: 25
+        pct: 23
       - name: "pine nuts"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -177,7 +177,7 @@ nutrition:
     vitC: 34
     vitE: 34
     vitB6: 25
-    niacin: 24
+    niacin: 23
     potassium: 23
     folate: 21
     pantothenicAcid: 20
@@ -202,16 +202,16 @@ nutrition:
     ratios:
       oligos: 15.594
       fructose: 1.45
-      polyols: 1.65
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.97
       gos_g: 0.164
       excessFructose_g: 0.218
       lactose_g: 0
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.682
+      total_g: 3.352
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -223,6 +223,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

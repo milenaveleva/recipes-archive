@@ -164,19 +164,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 628
-    energyKj: 2627
-    protein_g: 11.9
+    energyKcal: 607
+    energyKj: 2538
+    protein_g: 11.1
     fat_g: 42.2
     satFat_g: 5.9
-    carbs_g: 53.4
-    fiber_g: 11.4
-    sugar_g: 33
+    carbs_g: 51.9
+    fiber_g: 10.9
+    sugar_g: 32.1
     sodium_mg: 200
-    availableCarb_g: 39.9
+    availableCarb_g: 38.9
   glycemic:
     gi: 46
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -188,40 +188,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 53.1
-    lim: 11.7
+    nrf: 40
+    nr: 52.1
+    lim: 12.1
     penalties:
-      satFat: 4.7
-      freeSugar: 5.6
+      satFat: 4.9
+      freeSugar: 5.8
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 53
-      - name: "frozen green peas"
-        pct: 13
+        pct: 55
       - name: "honey"
-        pct: 10
+        pct: 12
+      - name: "frozen green peas"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 119
     vitK: 74
-    vitE: 70
+    vitE: 56
     manganese: 45
     copper: 40
     vitB6: 35
     folate: 34
     thiamin: 32
-    niacin: 32
+    niacin: 31
     pantothenicAcid: 25
     riboflavin: 23
     potassium: 21
@@ -232,8 +232,8 @@ nutrition:
     choline: 18
     vitA: 10
   processing:
-    minimallyProcessedPct: 89.9
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 6.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -247,18 +247,18 @@ nutrition:
     load: 21.382
     estimatedShare: 0.029
     ratios:
-      oligos: 19.765
+      oligos: 19.775
       fructose: 10.644
       polyols: 21.382
       lactose: 0
     perServing:
-      fructan_g: 3.721
+      fructan_g: 3.723
       gos_g: 0.291
       excessFructose_g: 1.597
       lactose_g: 0
       sorbitol_g: 0.077
       mannitol_g: 4.276
-      total_g: 9.962
+      total_g: 9.964
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -266,7 +266,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

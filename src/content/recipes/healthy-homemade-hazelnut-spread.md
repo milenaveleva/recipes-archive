@@ -64,8 +64,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 116
-    energyKj: 486
+    energyKcal: 120
+    energyKj: 502
     protein_g: 2.1
     fat_g: 10.7
     satFat_g: 1.1
@@ -94,19 +94,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.3
-    nr: 34.6
-    lim: 8.2
+    nrf: 25.5
+    nr: 33.4
+    lim: 8
     penalties:
-      satFat: 4.7
-      freeSugar: 3.5
+      satFat: 4.5
+      freeSugar: 3.4
       sodium: 0
     coverage: 1
     energySources:
       - name: "hazelnuts"
         pct: 68
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "honey"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

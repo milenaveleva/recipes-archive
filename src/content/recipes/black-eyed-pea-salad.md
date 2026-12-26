@@ -170,26 +170,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1201
-    protein_g: 14.3
+    energyKcal: 288
+    energyKj: 1204
+    protein_g: 14.2
     fat_g: 8.9
     satFat_g: 1.6
-    carbs_g: 43.2
+    carbs_g: 42.5
     fiber_g: 8.8
-    sugar_g: 13.5
+    sugar_g: 13.4
     sodium_mg: 48
-    availableCarb_g: 33.7
+    availableCarb_g: 33
   glycemic:
     gi: 40
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 71
   nutriScore:
     grade: A
-    points: -5
+    points: -6
     category: general
     version: "2023"
     coverage: 1
@@ -201,8 +201,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 142.5
-    nr: 149.2
+    nrf: 142
+    nr: 148.7
     lim: 6.7
     penalties:
       satFat: 2.8
@@ -210,10 +210,10 @@ nutrition:
       sodium: 0.7
     coverage: 1
     energySources:
-      - name: "black-eyed peas"
-        pct: 35
       - name: "cashews"
-        pct: 34
+        pct: 35
+      - name: "black-eyed peas"
+        pct: 33
       - name: "collard greens"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -228,7 +228,7 @@ nutrition:
     vitB6: 38
     magnesium: 33
     thiamin: 29
-    niacin: 29
+    niacin: 28
     vitE: 25
     iron: 25
     riboflavin: 23
@@ -262,8 +262,8 @@ nutrition:
       excessFructose_g: 0.67
       lactose_g: 0
       sorbitol_g: 0.093
-      mannitol_g: 0.079
-      total_g: 2.201
+      mannitol_g: 0.006
+      total_g: 2.128
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

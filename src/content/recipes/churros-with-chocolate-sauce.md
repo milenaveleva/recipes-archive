@@ -107,8 +107,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 643
-    energyKj: 2691
+    energyKcal: 633
+    energyKj: 2649
     protein_g: 11.9
     fat_g: 46.2
     satFat_g: 11
@@ -135,13 +135,13 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 18.4
-    nr: 31.1
-    lim: 12.6
+    score: 4
+    band: low
+    nrf: 16.5
+    nr: 29.3
+    lim: 12.8
     penalties:
-      satFat: 8.5
+      satFat: 8.7
       freeSugar: 3.8
       sodium: 0.3
     coverage: 1
@@ -149,7 +149,7 @@ nutrition:
       - name: "dark chocolate"
         pct: 23
       - name: "whole-wheat flour"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,7 +157,7 @@ nutrition:
   micronutrients:
     manganese: 92
     copper: 75
-    vitE: 73
+    vitE: 58
     selenium: 33
     iron: 29
     magnesium: 28
@@ -171,8 +171,8 @@ nutrition:
     vitK: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 69.1
-    ultraProcessedPct: 30.9
+    minimallyProcessedPct: 69.4
+    ultraProcessedPct: 30.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

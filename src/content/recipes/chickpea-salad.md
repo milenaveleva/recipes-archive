@@ -109,23 +109,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 371
-    protein_g: 4.9
+    energyKcal: 84
+    energyKj: 350
+    protein_g: 4.8
     fat_g: 1.7
     satFat_g: 0.3
-    carbs_g: 14.2
+    carbs_g: 13.7
     fiber_g: 2.8
-    sugar_g: 3.1
+    sugar_g: 3
     sodium_mg: 27
-    availableCarb_g: 11.4
+    availableCarb_g: 10.9
   glycemic:
     gi: 37
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: -6
@@ -140,17 +140,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.8
-    nr: 52.9
-    lim: 3.1
+    nrf: 52.5
+    nr: 55.8
+    lim: 3.3
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 84
+        pct: 83
       - name: "Greek yogurt"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,7 +161,7 @@ nutrition:
     folate: 14
     copper: 11
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -170,29 +170,27 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.177
+    load: 1.178
     estimatedShare: 0.018
     ratios:
-      oligos: 1.177
+      oligos: 1.178
       fructose: 0.16
-      polyols: 0.137
-      lactose: 0.183
+      polyols: 0.393
+      lactose: 0.28
     perServing:
       fructan_g: 0.192
       gos_g: 0.149
       excessFructose_g: 0.024
-      lactose_g: 0.183
-      sorbitol_g: 0
-      mannitol_g: 0.028
-      total_g: 0.574
+      lactose_g: 0.28
+      sorbitol_g: 0.008
+      mannitol_g: 0.079
+      total_g: 0.731
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

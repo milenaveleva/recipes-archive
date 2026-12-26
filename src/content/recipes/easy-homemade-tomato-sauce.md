@@ -117,23 +117,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 374
-    protein_g: 4.4
+    energyKcal: 88
+    energyKj: 368
+    protein_g: 4.3
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 18.7
-    fiber_g: 4.7
-    sugar_g: 11.5
+    carbs_g: 18.1
+    fiber_g: 4.5
+    sugar_g: 11.1
     sodium_mg: 208
-    availableCarb_g: 14
+    availableCarb_g: 13.6
   glycemic:
     gi: 37
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -4
@@ -148,13 +148,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 129.1
-    nr: 146.9
-    lim: 17.8
+    nrf: 130.2
+    nr: 148.3
+    lim: 18.1
     penalties:
       satFat: 0.7
-      freeSugar: 7
-      sodium: 10.1
+      freeSugar: 7.1
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "plum tomatoes"
@@ -162,7 +162,7 @@ nutrition:
       - name: "nutritional yeast"
         pct: 14
       - name: "coconut aminos"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -179,7 +179,7 @@ nutrition:
     vitE: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 89.4
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true
@@ -190,21 +190,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.113
-    estimatedShare: 0.006
+    load: 3.103
+    estimatedShare: 0.002
     ratios:
       oligos: 2.969
       fructose: 3.098
-      polyols: 0.015
+      polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 0.577
       gos_g: 0.02
       excessFructose_g: 0.465
       lactose_g: 0
-      sorbitol_g: 0.003
+      sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.065
+      total_g: 1.063
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

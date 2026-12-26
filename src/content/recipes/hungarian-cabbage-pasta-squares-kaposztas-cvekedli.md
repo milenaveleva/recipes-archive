@@ -77,26 +77,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1817
+    energyKcal: 428
+    energyKj: 1791
     protein_g: 14.4
     fat_g: 11.8
     satFat_g: 1.4
-    carbs_g: 75.5
+    carbs_g: 72.9
     fiber_g: 13.8
-    sugar_g: 12.1
+    sugar_g: 12
     sodium_mg: 1192
-    availableCarb_g: 61.7
+    availableCarb_g: 59.2
   glycemic:
     gi: 49
-    gl: 30
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 86
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -108,17 +108,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.5
-    nr: 60.9
-    lim: 14.4
+    nrf: 45.6
+    nr: 60.2
+    lim: 14.6
     penalties:
       satFat: 1.6
       freeSugar: 0.9
-      sodium: 11.9
+      sodium: 12.1
     coverage: 1
     energySources:
       - name: "whole-wheat pasta squares"
-        pct: 65
+        pct: 64
       - name: "sunflower oil"
         pct: 19
       - name: "white cabbage"
@@ -133,11 +133,11 @@ nutrition:
     niacin: 47
     copper: 47
     folate: 33
-    vitE: 30
     thiamin: 29
     magnesium: 28
     vitB6: 27
     zinc: 26
+    vitE: 24
     phosphorus: 24
     pantothenicAcid: 22
     iron: 19
@@ -177,6 +177,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

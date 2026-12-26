@@ -77,7 +77,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 100
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
     starchForm: biscuit
@@ -171,25 +171,25 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 229
-    energyKj: 958
-    protein_g: 5.2
-    fat_g: 14.3
+    energyKj: 960
+    protein_g: 5.1
+    fat_g: 14.2
     satFat_g: 3.8
-    carbs_g: 22
-    fiber_g: 2.9
-    sugar_g: 11.7
+    carbs_g: 21.5
+    fiber_g: 2.8
+    sugar_g: 11.6
     sodium_mg: 44
-    availableCarb_g: 19
+    availableCarb_g: 18.7
   glycemic:
     gi: 45
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -200,9 +200,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.2
-    nr: 29.1
-    lim: 17.9
+    nrf: 10.7
+    nr: 28.6
+    lim: 17.8
     penalties:
       satFat: 8.3
       freeSugar: 8.7
@@ -210,22 +210,22 @@ nutrition:
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 27
+        pct: 29
       - name: "dark chocolate"
-        pct: 20
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 25
-    copper: 24
+    manganese: 31
+    copper: 26
     vitE: 16
     niacin: 16
     magnesium: 12
   processing:
-    minimallyProcessedPct: 77.4
-    ultraProcessedPct: 22.6
+    minimallyProcessedPct: 78.1
+    ultraProcessedPct: 21.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -239,18 +239,18 @@ nutrition:
     load: 3.738
     estimatedShare: 0
     ratios:
-      oligos: 0.658
+      oligos: 0.665
       fructose: 3.738
       polyols: 0.042
       lactose: 0
     perServing:
-      fructan_g: 0.132
+      fructan_g: 0.135
       gos_g: 0.065
       excessFructose_g: 0.561
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.008
-      total_g: 0.767
+      total_g: 0.769
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -258,11 +258,14 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

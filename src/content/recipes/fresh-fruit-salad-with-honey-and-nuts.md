@@ -81,8 +81,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1006
+    energyKcal: 246
+    energyKj: 1029
     protein_g: 3.2
     fat_g: 8.4
     satFat_g: 0.8
@@ -90,10 +90,10 @@ nutrition:
     fiber_g: 6.3
     sugar_g: 30.3
     sodium_mg: 2
-    availableCarb_g: 35.5
+    availableCarb_g: 35
   glycemic:
     gi: 48
-    gl: 17
+    gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -111,12 +111,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.6
-    nr: 46.7
-    lim: 9.1
+    nrf: 36.8
+    nr: 45.7
+    lim: 8.9
     penalties:
-      satFat: 1.6
-      freeSugar: 7.5
+      satFat: 1.5
+      freeSugar: 7.3
       sodium: 0
     coverage: 1
     energySources:
@@ -125,7 +125,7 @@ nutrition:
       - name: "walnuts"
         pct: 18
       - name: "hazelnuts"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -147,21 +147,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.219
+    load: 35.438
     estimatedShare: 0
     ratios:
       oligos: 1.302
       fructose: 28.719
-      polyols: 6.5
+      polyols: 6.719
       lactose: 0
     perServing:
       fructan_g: 0.273
       gos_g: 0.016
       excessFructose_g: 4.308
       lactose_g: 0
-      sorbitol_g: 1.3
+      sorbitol_g: 1.344
       mannitol_g: 0
-      total_g: 5.897
+      total_g: 5.94
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2473
-    protein_g: 47.4
+    energyKcal: 594
+    energyKj: 2487
+    protein_g: 46
     fat_g: 22.2
     satFat_g: 5.9
     carbs_g: 55.3
     fiber_g: 5.4
-    sugar_g: 16.8
+    sugar_g: 16.5
     sodium_mg: 568
-    availableCarb_g: 49.8
+    availableCarb_g: 49.9
   glycemic:
     gi: 56
     gl: 27
@@ -132,18 +132,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 55.1
-    lim: 12
+    nrf: 43.6
+    nr: 55.5
+    lim: 11.9
     penalties:
-      satFat: 5
+      satFat: 4.9
       freeSugar: 2.8
       sodium: 4.2
     coverage: 1
@@ -151,16 +151,16 @@ nutrition:
       - name: "whole-wheat pitas"
         pct: 29
       - name: "shrimp"
-        pct: 24
-      - name: "Greek yogurt"
-        pct: 21
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 76
-    niacin: 64
+    niacin: 63
     manganese: 63
-    vitE: 44
+    vitE: 52
     vitB12: 39
     iron: 38
     magnesium: 38
@@ -177,8 +177,8 @@ nutrition:
     zinc: 19
     folate: 14
   processing:
-    minimallyProcessedPct: 71.3
-    ultraProcessedPct: 28.7
+    minimallyProcessedPct: 71
+    ultraProcessedPct: 29
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -193,16 +193,16 @@ nutrition:
     ratios:
       oligos: 5.17
       fructose: 3.192
-      polyols: 0.75
-      lactose: 3.268
+      polyols: 0.053
+      lactose: 5.008
     perServing:
       fructan_g: 0.99
       gos_g: 0.154
       excessFructose_g: 0.479
-      lactose_g: 3.268
+      lactose_g: 5.008
       sorbitol_g: 0
-      mannitol_g: 0.15
-      total_g: 5.041
+      mannitol_g: 0.011
+      total_g: 6.642
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -211,11 +211,11 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

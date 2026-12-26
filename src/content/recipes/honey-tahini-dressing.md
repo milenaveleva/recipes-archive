@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 695
+    energyKcal: 172
+    energyKj: 718
     protein_g: 3.6
     fat_g: 13
     satFat_g: 1.8
@@ -101,19 +101,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.6
-    nr: 25.3
-    lim: 11.7
+    nrf: 13.2
+    nr: 24.5
+    lim: 11.3
     penalties:
-      satFat: 5.5
-      freeSugar: 5.8
+      satFat: 5.3
+      freeSugar: 5.6
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "tahini"
         pct: 69
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
       - name: "maple syrup"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)

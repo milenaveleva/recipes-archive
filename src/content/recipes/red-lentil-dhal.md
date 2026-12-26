@@ -156,15 +156,15 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 1019
-    energyKj: 4264
-    protein_g: 36.5
+    energyKcal: 1031
+    energyKj: 4312
+    protein_g: 36.4
     fat_g: 49.3
     satFat_g: 33.4
     carbs_g: 120.3
     fiber_g: 19.7
-    sugar_g: 12
-    sodium_mg: 418
+    sugar_g: 12.1
+    sodium_mg: 419
     availableCarb_g: 100.6
   glycemic:
     gi: 36
@@ -175,7 +175,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 4
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -187,44 +187,44 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13
-    nr: 31.7
-    lim: 18.7
+    nrf: 12.4
+    nr: 31
+    lim: 18.5
     penalties:
-      satFat: 16.4
+      satFat: 16.2
       freeSugar: 0.5
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "coconut cream"
-        pct: 33
+        pct: 34
       - name: "red lentils"
-        pct: 31
+        pct: 29
       - name: "whole-wheat naan breads"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 217
-    copper: 164
+    copper: 170
     selenium: 75
-    iron: 69
+    iron: 71
     niacin: 67
-    thiamin: 53
-    zinc: 49
-    phosphorus: 44
-    vitB6: 41
-    folate: 35
-    magnesium: 34
-    vitE: 30
-    pantothenicAcid: 27
+    thiamin: 55
+    zinc: 50
+    phosphorus: 45
+    vitB6: 42
+    folate: 38
+    magnesium: 35
+    pantothenicAcid: 28
+    potassium: 25
     vitK: 24
-    potassium: 24
-    riboflavin: 13
+    vitE: 23
+    riboflavin: 14
     calcium: 12
   processing:
-    minimallyProcessedPct: 76.5
-    ultraProcessedPct: 23.5
+    minimallyProcessedPct: 76.4
+    ultraProcessedPct: 23.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

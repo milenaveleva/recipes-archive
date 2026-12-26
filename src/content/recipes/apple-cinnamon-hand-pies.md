@@ -110,19 +110,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 190
-    energyKj: 793
-    protein_g: 1.4
+    energyKcal: 196
+    energyKj: 821
+    protein_g: 1.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 48.6
+    carbs_g: 48.8
     fiber_g: 2.7
-    sugar_g: 25.5
+    sugar_g: 25.4
     sodium_mg: 5
-    availableCarb_g: 45.7
+    availableCarb_g: 45.9
   glycemic:
     gi: 65
-    gl: 29
+    gl: 30
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -140,21 +140,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -2.2
-    nr: 21
-    lim: 23.2
+    nrf: -2.3
+    nr: 20.2
+    lim: 22.4
     penalties:
       satFat: 0.1
-      freeSugar: 23
+      freeSugar: 22.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 42
+        pct: 45
       - name: "cassava flour"
         pct: 26
       - name: "potatoes"
-        pct: 21
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,21 +171,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.873
+    load: 17.085
     estimatedShare: 0
     ratios:
       oligos: 1.032
       fructose: 16.404
-      polyols: 0.469
+      polyols: 0.681
       lactose: 0
     perServing:
       fructan_g: 0.196
       gos_g: 0.011
       excessFructose_g: 2.461
       lactose_g: 0
-      sorbitol_g: 0.094
+      sorbitol_g: 0.136
       mannitol_g: 0
-      total_g: 2.761
+      total_g: 2.803
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -196,6 +196,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

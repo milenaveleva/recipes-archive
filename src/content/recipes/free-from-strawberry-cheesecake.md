@@ -88,7 +88,7 @@ ingredients:
     quantity: 1
     item: finely grated zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -126,18 +126,18 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 361
-    energyKj: 1511
+    energyKcal: 364
+    energyKj: 1523
     protein_g: 5.4
     fat_g: 26.1
-    satFat_g: 12.3
+    satFat_g: 12.2
     carbs_g: 27.7
-    fiber_g: 2.1
+    fiber_g: 2.2
     sugar_g: 14.5
     sodium_mg: 156
     availableCarb_g: 25.5
@@ -161,17 +161,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11
-    nr: 36.5
-    lim: 25.5
+    nrf: 11.6
+    nr: 36.9
+    lim: 25.3
     penalties:
-      satFat: 17
-      freeSugar: 6.7
+      satFat: 16.8
+      freeSugar: 6.6
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "plant-based mascarpone alternative"
-        pct: 43
+        pct: 42
       - name: "whole-wheat crackers"
         pct: 20
       - name: "extra virgin olive oil"
@@ -179,7 +179,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 55
+    vitC: 58
     manganese: 21
     vitE: 19
     vitA: 18
@@ -187,8 +187,8 @@ nutrition:
     niacin: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 24.2
-    ultraProcessedPct: 56.1
+    minimallyProcessedPct: 24.7
+    ultraProcessedPct: 55.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,21 +201,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.287
+    load: 2.996
     estimatedShare: 0
     ratios:
-      oligos: 0.774
-      fructose: 3.287
+      oligos: 0.775
+      fructose: 2.996
       polyols: 0
       lactose: 1.276
     perServing:
       fructan_g: 0.076
       gos_g: 0.155
-      excessFructose_g: 0.493
+      excessFructose_g: 0.449
       lactose_g: 1.276
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2
+      total_g: 1.957
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -223,7 +223,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

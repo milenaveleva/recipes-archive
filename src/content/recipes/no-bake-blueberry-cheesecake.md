@@ -155,8 +155,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1179
+    energyKcal: 290
+    energyKj: 1215
     protein_g: 10.3
     fat_g: 17.2
     satFat_g: 5
@@ -179,23 +179,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 17.1
-    nr: 32.1
-    lim: 15
+    score: 4
+    band: low
+    nrf: 16.5
+    nr: 31.1
+    lim: 14.6
     penalties:
-      satFat: 9
-      freeSugar: 5.7
+      satFat: 8.7
+      freeSugar: 5.5
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "semi-skimmed quark"
-        pct: 27
+        pct: 26
       - name: "cashews"
         pct: 25
       - name: "extra virgin olive oil"

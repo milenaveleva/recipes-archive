@@ -137,23 +137,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 602
-    energyKj: 2518
+    energyKcal: 609
+    energyKj: 2548
     protein_g: 25.5
     fat_g: 22.8
     satFat_g: 3.1
-    carbs_g: 81.9
+    carbs_g: 78.9
     fiber_g: 7.1
     sugar_g: 11
     sodium_mg: 397
-    availableCarb_g: 74.8
+    availableCarb_g: 71.8
   glycemic:
     gi: 50
-    gl: 37
+    gl: 35
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: 0
@@ -168,20 +168,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.9
-    nr: 41.5
-    lim: 7.6
+    nrf: 33.4
+    nr: 40.9
+    lim: 7.5
     penalties:
-      satFat: 2.6
+      satFat: 2.5
       freeSugar: 2.1
-      sodium: 2.9
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
-        pct: 47
-      - name: "toasted sesame oil"
-        pct: 20
+        pct: 45
       - name: "extra-firm tofu"
+        pct: 22
+      - name: "toasted sesame oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -205,7 +205,7 @@ nutrition:
     vitB6: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 78.7
+    minimallyProcessedPct: 77.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -214,29 +214,28 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.903
+    load: 1.87
     estimatedShare: 0
     ratios:
       oligos: 0.993
-      fructose: 1.903
-      polyols: 0.3
+      fructose: 1.87
+      polyols: 0.021
       lactose: 0
     perServing:
       fructan_g: 0.076
       gos_g: 0.21
-      excessFructose_g: 0.285
+      excessFructose_g: 0.28
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.06
-      total_g: 0.631
+      mannitol_g: 0.004
+      total_g: 0.571
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

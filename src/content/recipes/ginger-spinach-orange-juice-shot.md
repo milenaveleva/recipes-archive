@@ -43,8 +43,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 24
-    energyKj: 102
+    energyKcal: 25
+    energyKj: 105
     protein_g: 0.7
     fat_g: 0.2
     satFat_g: 0
@@ -67,32 +67,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 9
     band: high
-    nrf: 160.7
-    nr: 193.8
-    lim: 33
+    nrf: 151.8
+    nr: 183.9
+    lim: 32.2
     penalties:
       satFat: 0.5
-      freeSugar: 30.5
+      freeSugar: 29.7
       sodium: 2
-    coverage: 1
+    coverage: 0.79
     energySources:
       - name: "orange"
         pct: 79
-      - name: "fresh ginger"
-        pct: 10
       - name: "spinach"
+        pct: 11
+      - name: "fresh ginger"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 53
     vitC: 28
     folate: 10
   processing:
@@ -105,27 +104,29 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.204
+    load: 1.182
     estimatedShare: 0
     ratios:
       oligos: 0.167
-      fructose: 1.204
+      fructose: 1.182
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.033
       gos_g: 0
-      excessFructose_g: 0.181
+      excessFructose_g: 0.177
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.214
+      total_g: 0.211
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

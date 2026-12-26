@@ -239,26 +239,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 746
-    energyKj: 3121
-    protein_g: 19.5
+    energyKcal: 731
+    energyKj: 3060
+    protein_g: 19.4
     fat_g: 4.2
     satFat_g: 0.8
-    carbs_g: 163.1
-    fiber_g: 16.8
-    sugar_g: 14.2
+    carbs_g: 162.3
+    fiber_g: 16.6
+    sugar_g: 14.1
     sodium_mg: 120
-    availableCarb_g: 146.3
+    availableCarb_g: 145.7
   glycemic:
     gi: 73
-    gl: 104
+    gl: 103
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -270,8 +270,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.2
-    nr: 54.5
+    nrf: 54.1
+    nr: 55.5
     lim: 1.3
     penalties:
       satFat: 0.5
@@ -284,7 +284,7 @@ nutrition:
       - name: "brown rice"
         pct: 39
       - name: "potato"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -297,7 +297,7 @@ nutrition:
     potassium: 69
     magnesium: 59
     phosphorus: 52
-    pantothenicAcid: 47
+    pantothenicAcid: 50
     vitK: 46
     iron: 39
     zinc: 37
@@ -318,21 +318,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.503
+    load: 14.505
     estimatedShare: 0.002
     ratios:
-      oligos: 14.503
+      oligos: 14.505
       fructose: 2.007
-      polyols: 0.16
+      polyols: 0.83
       lactose: 0
     perServing:
       fructan_g: 2.749
       gos_g: 0.168
       excessFructose_g: 0.301
       lactose_g: 0
-      sorbitol_g: 0.006
-      mannitol_g: 0.032
-      total_g: 3.256
+      sorbitol_g: 0.023
+      mannitol_g: 0.166
+      total_g: 3.408
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

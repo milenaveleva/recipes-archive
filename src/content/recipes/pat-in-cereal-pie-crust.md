@@ -54,15 +54,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 75
-    energyKj: 314
+    energyKj: 313
     protein_g: 0.6
     fat_g: 4.9
     satFat_g: 0.6
-    carbs_g: 7.6
+    carbs_g: 7.4
     fiber_g: 0.5
     sugar_g: 2.6
     sodium_mg: 43
-    availableCarb_g: 7.2
+    availableCarb_g: 6.9
   glycemic:
     gi: 75
     gl: 5
@@ -72,7 +72,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 9
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -83,25 +83,25 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 3.5
-    nr: 16.1
-    lim: 12.6
+    nrf: 3.4
+    nr: 16
+    lim: 12.7
     penalties:
       satFat: 4.1
-      freeSugar: 6
+      freeSugar: 6.1
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 40
       - name: "corn flakes"
-        pct: 29
+        pct: 28
       - name: "toasted pecan halves"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 71.1
+    minimallyProcessedPct: 72.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

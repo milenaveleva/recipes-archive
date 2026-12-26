@@ -139,7 +139,7 @@ ingredients:
     group: Main ingredients
     item: finely grated zest of ½ lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 10 g basil leaves, fresh, cut into strips
@@ -172,16 +172,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1880
-    protein_g: 11.7
+    energyKcal: 438
+    energyKj: 1831
+    protein_g: 11.4
     fat_g: 23.4
     satFat_g: 4.3
-    carbs_g: 54.2
+    carbs_g: 53.8
     fiber_g: 16.7
-    sugar_g: 19.7
+    sugar_g: 19.4
     sodium_mg: 264
-    availableCarb_g: 37.1
+    availableCarb_g: 36.7
   glycemic:
     gi: 43
     gl: 15
@@ -191,7 +191,7 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: A
-    points: -2
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -204,10 +204,10 @@ nutrition:
     score: 6
     band: moderate
     nrf: 46.2
-    nr: 53.7
-    lim: 7.5
+    nr: 53.9
+    lim: 7.7
     penalties:
-      satFat: 4.8
+      satFat: 5
       freeSugar: 0.1
       sodium: 2.6
     coverage: 1
@@ -215,9 +215,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "aubergines"
-        pct: 22
+        pct: 21
       - name: "bulgur"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -225,7 +225,7 @@ nutrition:
     copper: 59
     niacin: 43
     vitK: 40
-    vitE: 38
+    vitE: 33
     potassium: 30
     vitC: 29
     vitB6: 29
@@ -237,11 +237,11 @@ nutrition:
     riboflavin: 18
     zinc: 18
     iron: 15
-    calcium: 12
+    calcium: 13
     selenium: 10
   processing:
-    minimallyProcessedPct: 91
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 91.1
+    ultraProcessedPct: 3.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -252,26 +252,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.061
+    load: 10.06
     estimatedShare: 0.037
     ratios:
-      oligos: 10.061
-      fructose: 1.003
-      polyols: 2.202
+      oligos: 10.06
+      fructose: 1.004
+      polyols: 0.002
       lactose: 0.007
     perServing:
       fructan_g: 1.956
       gos_g: 0.182
-      excessFructose_g: 0.15
+      excessFructose_g: 0.151
       lactose_g: 0.007
-      sorbitol_g: 0.44
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.736
+      total_g: 2.296
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -105,14 +105,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 630
-    energyKj: 2634
-    protein_g: 29.4
+    energyKcal: 606
+    energyKj: 2533
+    protein_g: 28.8
     fat_g: 23
     satFat_g: 10.1
     carbs_g: 76.9
     fiber_g: 12.1
-    sugar_g: 3.4
+    sugar_g: 3.2
     sodium_mg: 269
     availableCarb_g: 64.8
   glycemic:
@@ -133,19 +133,19 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.1
-    nr: 39.4
-    lim: 10.3
+    nrf: 30
+    nr: 40.8
+    lim: 10.7
     penalties:
-      satFat: 8
+      satFat: 8.3
       freeSugar: 0.5
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 59
+        pct: 58
       - name: "gomolya cheese"
         pct: 26
       - name: "extra virgin olive oil"
@@ -172,8 +172,8 @@ nutrition:
     pantothenicAcid: 15
     potassium: 12
   processing:
-    minimallyProcessedPct: 71.8
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 71.3
+    ultraProcessedPct: 2.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -188,14 +188,14 @@ nutrition:
     ratios:
       oligos: 10.637
       fructose: 0.614
-      polyols: 0.005
+      polyols: 0
       lactose: 0.289
     perServing:
       fructan_g: 2.129
       gos_g: 0.503
       excessFructose_g: 0.092
       lactose_g: 0.289
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
       total_g: 3.013
     method: FODMAP v2 (Varney 2017 cut-offs)
@@ -204,7 +204,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

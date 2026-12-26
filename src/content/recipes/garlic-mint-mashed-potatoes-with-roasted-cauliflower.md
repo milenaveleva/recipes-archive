@@ -101,7 +101,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 11
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -137,23 +137,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 222
-    energyKj: 928
-    protein_g: 6.8
-    fat_g: 10
-    satFat_g: 2.1
-    carbs_g: 28.6
-    fiber_g: 5.2
-    sugar_g: 5.1
+    energyKcal: 223
+    energyKj: 934
+    protein_g: 6.7
+    fat_g: 11.3
+    satFat_g: 2.2
+    carbs_g: 26.9
+    fiber_g: 5
+    sugar_g: 5
     sodium_mg: 91
-    availableCarb_g: 22
+    availableCarb_g: 20.4
   glycemic:
-    gi: 63
-    gl: 14
+    gi: 62
+    gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: 0
@@ -161,26 +161,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 7
     band: moderate
-    nrf: 67.3
+    nrf: 67
     nr: 73.7
-    lim: 6.4
+    lim: 6.7
     penalties:
-      satFat: 4.6
+      satFat: 5
       freeSugar: 0
       sodium: 1.8
     coverage: 1
     energySources:
-      - name: "floury potatoes"
-        pct: 35
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 36
+      - name: "floury potatoes"
+        pct: 30
       - name: "cauliflower"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,10 +190,10 @@ nutrition:
     vitB6: 32
     copper: 21
     manganese: 21
-    vitK: 19
+    vitK: 20
+    vitE: 18
     niacin: 18
     pantothenicAcid: 18
-    vitE: 16
     folate: 16
     potassium: 16
     thiamin: 12
@@ -203,7 +203,7 @@ nutrition:
     magnesium: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 80.9
+    minimallyProcessedPct: 81.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -215,18 +215,18 @@ nutrition:
     load: 14.085
     estimatedShare: 0.002
     ratios:
-      oligos: 3.28
+      oligos: 3.287
       fructose: 0.946
       polyols: 14.085
       lactose: 0.006
     perServing:
-      fructan_g: 0.628
+      fructan_g: 0.629
       gos_g: 0.04
       excessFructose_g: 0.142
       lactose_g: 0.006
       sorbitol_g: 0.005
       mannitol_g: 2.817
-      total_g: 3.637
+      total_g: 3.638
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

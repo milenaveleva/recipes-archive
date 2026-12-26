@@ -65,8 +65,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 40
-    energyKj: 168
+    energyKcal: 39
+    energyKj: 163
     protein_g: 3.5
     fat_g: 2.6
     satFat_g: 0.9
@@ -74,7 +74,7 @@ nutrition:
     fiber_g: 0
     sugar_g: 0.3
     sodium_mg: 46
-    availableCarb_g: 0.3
+    availableCarb_g: 0.4
   glycemic:
     gi: 12
     gl: 0
@@ -95,13 +95,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32
-    nr: 47.9
-    lim: 16
+    nrf: 32.8
+    nr: 49.2
+    lim: 16.4
     penalties:
-      satFat: 10.9
+      satFat: 11.2
       freeSugar: 0
-      sodium: 5
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "eggs"
@@ -114,7 +114,7 @@ nutrition:
     selenium: 15
     choline: 11
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -123,21 +123,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.098
-    estimatedShare: 0
+    load: 0.15
+    estimatedShare: 1
     ratios:
       oligos: 0.036
       fructose: 0.001
       polyols: 0
-      lactose: 0.098
+      lactose: 0.15
     perServing:
       fructan_g: 0.007
       gos_g: 0
       excessFructose_g: 0
-      lactose_g: 0.098
+      lactose_g: 0.15
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.105
+      total_g: 0.157
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

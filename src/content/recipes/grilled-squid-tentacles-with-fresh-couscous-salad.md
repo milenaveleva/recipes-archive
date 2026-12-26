@@ -139,7 +139,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 160 g couscous, dry
@@ -218,19 +218,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 670
-    energyKj: 2803
-    protein_g: 42.2
-    fat_g: 18.8
+    energyKcal: 647
+    energyKj: 2706
+    protein_g: 35.2
+    fat_g: 18.9
     satFat_g: 3
-    carbs_g: 85.6
-    fiber_g: 8.7
-    sugar_g: 12.6
-    sodium_mg: 238
-    availableCarb_g: 76.4
+    carbs_g: 88.5
+    fiber_g: 8.8
+    sugar_g: 13.5
+    sodium_mg: 237
+    availableCarb_g: 79.2
   glycemic:
-    gi: 62
-    gl: 47
+    gi: 61
+    gl: 48
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -249,47 +249,47 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.8
-    nr: 71.7
-    lim: 3.9
+    nrf: 69.6
+    nr: 73.7
+    lim: 4
     penalties:
       satFat: 2.3
       freeSugar: 0.1
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "couscous"
-        pct: 42
+        pct: 45
       - name: "squid tentacles"
-        pct: 25
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 348
-    vitC: 187
+    vitC: 193
     selenium: 140
-    niacin: 90
+    niacin: 82
     vitK: 66
     riboflavin: 63
     vitB12: 59
     manganese: 52
-    vitE: 51
+    vitE: 50
+    pantothenicAcid: 44
     phosphorus: 41
-    pantothenicAcid: 40
     zinc: 39
     vitB6: 36
     magnesium: 36
-    iron: 31
-    potassium: 28
+    iron: 30
+    potassium: 29
+    vitA: 25
     folate: 24
     thiamin: 23
     choline: 23
-    vitA: 19
     calcium: 13
   processing:
-    minimallyProcessedPct: 97.1
+    minimallyProcessedPct: 97
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -298,21 +298,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.397
+    load: 15.4
     estimatedShare: 0.002
     ratios:
-      oligos: 15.397
+      oligos: 15.4
       fructose: 4.269
       polyols: 0.176
       lactose: 0
     perServing:
-      fructan_g: 3.047
+      fructan_g: 3.048
       gos_g: 0.411
       excessFructose_g: 0.64
       lactose_g: 0
       sorbitol_g: 0.035
       mannitol_g: 0
-      total_g: 4.133
+      total_g: 4.134
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -325,6 +325,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

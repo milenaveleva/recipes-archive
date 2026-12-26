@@ -170,26 +170,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2124
-    protein_g: 21.9
-    fat_g: 11.8
+    energyKcal: 490
+    energyKj: 2051
+    protein_g: 21.2
+    fat_g: 11.5
     satFat_g: 1.9
-    carbs_g: 88.8
-    fiber_g: 18.2
-    sugar_g: 10.7
+    carbs_g: 85.6
+    fiber_g: 18.4
+    sugar_g: 10.3
     sodium_mg: 157
-    availableCarb_g: 68.5
+    availableCarb_g: 65
   glycemic:
     gi: 51
-    gl: 34
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -201,21 +201,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71.4
-    nr: 74.7
-    lim: 3.3
+    nrf: 73.9
+    nr: 77.2
+    lim: 3.4
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "farro"
         pct: 54
       - name: "black beans"
-        pct: 16
+        pct: 14
       - name: "avocado"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -240,7 +240,7 @@ nutrition:
     calcium: 16
     choline: 14
   processing:
-    minimallyProcessedPct: 99.3
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -252,18 +252,18 @@ nutrition:
     load: 21.128
     estimatedShare: 0.001
     ratios:
-      oligos: 10.845
+      oligos: 10.855
       fructose: 1.209
       polyols: 21.128
       lactose: 0
     perServing:
-      fructan_g: 2.068
+      fructan_g: 2.07
       gos_g: 0.651
       excessFructose_g: 0.181
       lactose_g: 0
       sorbitol_g: 0.053
       mannitol_g: 4.226
-      total_g: 7.178
+      total_g: 7.18
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

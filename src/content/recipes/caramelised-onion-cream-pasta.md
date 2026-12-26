@@ -70,7 +70,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -106,19 +106,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2604
-    protein_g: 22
-    fat_g: 29
+    energyKcal: 609
+    energyKj: 2547
+    protein_g: 21.9
+    fat_g: 28.5
     satFat_g: 6.1
-    carbs_g: 73.6
+    carbs_g: 71.1
     fiber_g: 9.9
-    sugar_g: 8.6
+    sugar_g: 8.5
     sodium_mg: 260
-    availableCarb_g: 63.8
+    availableCarb_g: 61.2
   glycemic:
-    gi: 48
-    gl: 28
+    gi: 47
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -130,28 +130,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
     score: 5
     band: moderate
-    nrf: 29.7
-    nr: 36.5
+    nrf: 29.5
+    nr: 36.4
     lim: 6.8
     penalties:
-      satFat: 4.9
+      satFat: 5
       freeSugar: 0
-      sodium: 1.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 45
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
       - name: "plant-based cooking cream"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -160,7 +160,7 @@ nutrition:
     vitK: 63
     copper: 56
     niacin: 53
-    vitE: 44
+    vitE: 39
     phosphorus: 36
     zinc: 31
     magnesium: 29
@@ -175,8 +175,8 @@ nutrition:
     vitA: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 72.1
-    ultraProcessedPct: 15.3
+    minimallyProcessedPct: 71.7
+    ultraProcessedPct: 15.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -205,7 +205,6 @@ nutrition:
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -213,6 +212,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -89,9 +89,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1358
-    protein_g: 19.5
+    energyKcal: 327
+    energyKj: 1369
+    protein_g: 19.4
     fat_g: 14.2
     satFat_g: 2.6
     carbs_g: 32.2
@@ -119,19 +119,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
-    nr: 53
-    lim: 12.8
+    nrf: 39.3
+    nr: 52
+    lim: 12.7
     penalties:
       satFat: 4
-      freeSugar: 5.9
+      freeSugar: 5.8
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 31
+        pct: 33
       - name: "slice whole-wheat bread"
-        pct: 31
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,19 +141,19 @@ nutrition:
     copper: 51
     calcium: 47
     selenium: 43
-    niacin: 35
+    niacin: 34
     riboflavin: 28
     thiamin: 27
     magnesium: 22
     phosphorus: 21
     zinc: 21
     iron: 19
-    vitE: 15
-    folate: 13
-    vitB6: 12
+    vitE: 13
+    folate: 12
+    vitB6: 11
   processing:
     minimallyProcessedPct: 30.6
-    ultraProcessedPct: 31.1
+    ultraProcessedPct: 29.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,11 +184,13 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

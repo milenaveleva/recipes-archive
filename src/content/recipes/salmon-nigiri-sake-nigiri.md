@@ -60,23 +60,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 71
-    energyKj: 299
+    energyKcal: 69
+    energyKj: 289
     protein_g: 5
     fat_g: 3
     satFat_g: 0.7
-    carbs_g: 6
+    carbs_g: 5.8
     fiber_g: 0.3
     sugar_g: 0.3
     sodium_mg: 266
-    availableCarb_g: 5.7
+    availableCarb_g: 5.5
   glycemic:
     gi: 67
     gl: 3
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 5
@@ -90,17 +90,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.5
-    nr: 38.4
-    lim: 20.9
+    nrf: 18
+    nr: 39.5
+    lim: 21.6
     penalties:
-      satFat: 4.7
+      satFat: 4.8
       freeSugar: 0
-      sodium: 16.2
+      sodium: 16.7
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 58
+        pct: 59
       - name: "short-grain brown rice"
         pct: 30
     version: NRF9.3 (vitamin E, free sugars)
@@ -110,7 +110,7 @@ nutrition:
     niacin: 16
     vitD: 11
   processing:
-    minimallyProcessedPct: 88.7
+    minimallyProcessedPct: 88.3
     ultraProcessedPct: 7.8
     band: minimally-processed
     containsUltraProcessed: true

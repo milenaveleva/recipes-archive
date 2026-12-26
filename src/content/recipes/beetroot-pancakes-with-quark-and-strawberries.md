@@ -107,7 +107,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 150
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp honey
@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1921
+    energyKcal: 460
+    energyKj: 1926
     protein_g: 21.5
     fat_g: 16.1
     satFat_g: 7
     carbs_g: 58.2
-    fiber_g: 4.9
-    sugar_g: 27.1
-    sodium_mg: 193
-    availableCarb_g: 53.3
+    fiber_g: 5
+    sugar_g: 27.4
+    sodium_mg: 192
+    availableCarb_g: 53.2
   glycemic:
     gi: 58
     gl: 31
@@ -152,11 +152,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.7
-    nr: 37.1
+    nrf: 22.7
+    nr: 39
     lim: 16.3
     penalties:
-      satFat: 7.7
+      satFat: 7.6
       freeSugar: 6.8
       sodium: 1.8
     coverage: 1
@@ -164,13 +164,13 @@ nutrition:
       - name: "semi-skimmed quark"
         pct: 28
       - name: "whole-grain spelt flour"
-        pct: 26
+        pct: 25
       - name: "honey"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 37
+    vitC: 47
     niacin: 25
     manganese: 23
     selenium: 20
@@ -183,12 +183,11 @@ nutrition:
     vitB12: 11
     calcium: 11
     potassium: 11
-    vitE: 10
     folate: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 84.6
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 84.9
+    ultraProcessedPct: 3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -198,21 +197,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.263
+    load: 7.096
     estimatedShare: 0
     ratios:
       oligos: 2.718
-      fructose: 8.263
+      fructose: 7.096
       polyols: 0
       lactose: 2.56
     perServing:
       fructan_g: 0.48
       gos_g: 0.265
-      excessFructose_g: 1.239
+      excessFructose_g: 1.064
       lactose_g: 2.56
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.544
+      total_g: 4.369
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

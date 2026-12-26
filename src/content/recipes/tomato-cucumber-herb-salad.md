@@ -147,8 +147,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1817
+    energyKcal: 458
+    energyKj: 1918
     protein_g: 18.6
     fat_g: 3.6
     satFat_g: 0.6
@@ -156,7 +156,7 @@ nutrition:
     fiber_g: 18.5
     sugar_g: 62.9
     sodium_mg: 339
-    availableCarb_g: 77.9
+    availableCarb_g: 78
   glycemic:
     gi: 42
     gl: 31
@@ -171,24 +171,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 10
     band: excellent
-    nrf: 212.7
-    nr: 235.1
-    lim: 22.4
+    nrf: 201.5
+    nr: 222.7
+    lim: 21.2
     penalties:
       satFat: 0.7
-      freeSugar: 18.3
-      sodium: 3.4
+      freeSugar: 17.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "orange juice"
-        pct: 26
+        pct: 25
       - name: "tomatoes"
         pct: 22
       - name: "raw honey"
@@ -230,7 +230,7 @@ nutrition:
     ratios:
       oligos: 12.474
       fructose: 22.012
-      polyols: 6.5
+      polyols: 5.107
       lactose: 0
     perServing:
       fructan_g: 2.384
@@ -238,8 +238,8 @@ nutrition:
       excessFructose_g: 3.302
       lactose_g: 0
       sorbitol_g: 0.001
-      mannitol_g: 1.3
-      total_g: 7.097
+      mannitol_g: 1.021
+      total_g: 6.819
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -251,6 +251,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

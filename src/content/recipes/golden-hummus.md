@@ -117,7 +117,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch garlic powder
@@ -131,23 +131,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1616
-    protein_g: 14.5
+    energyKcal: 384
+    energyKj: 1607
+    protein_g: 14.4
     fat_g: 20.5
     satFat_g: 2.8
-    carbs_g: 40.9
+    carbs_g: 39.8
     fiber_g: 8.5
-    sugar_g: 8.3
-    sodium_mg: 33
-    availableCarb_g: 32.4
+    sugar_g: 8.1
+    sodium_mg: 32
+    availableCarb_g: 31.3
   glycemic:
     gi: 37
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -3
@@ -162,19 +162,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.3
-    nr: 33.1
-    lim: 5.8
+    nrf: 27.4
+    nr: 33.2
+    lim: 5.9
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 1.8
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 44
+        pct: 46
       - name: "chickpeas"
-        pct: 42
+        pct: 39
       - name: "olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -193,6 +193,7 @@ nutrition:
     magnesium: 14
     pantothenicAcid: 13
     calcium: 12
+    selenium: 12
     vitC: 11
   processing:
     minimallyProcessedPct: 100

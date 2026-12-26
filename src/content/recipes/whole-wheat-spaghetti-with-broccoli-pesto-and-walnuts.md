@@ -66,7 +66,7 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45.6
+    grams: 47.3
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
@@ -104,19 +104,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 505
-    energyKj: 2114
-    protein_g: 18.8
-    fat_g: 21
+    energyKcal: 500
+    energyKj: 2091
+    protein_g: 18.6
+    fat_g: 21.3
     satFat_g: 3.8
-    carbs_g: 66.9
-    fiber_g: 10.4
-    sugar_g: 4
+    carbs_g: 63.8
+    fiber_g: 10.3
+    sugar_g: 3.8
     sodium_mg: 150
-    availableCarb_g: 56.1
+    availableCarb_g: 53.3
   glycemic:
     gi: 49
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -135,9 +135,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 49.4
-    lim: 5.1
+    nrf: 44.6
+    nr: 49.8
+    lim: 5.2
     penalties:
       satFat: 3.8
       freeSugar: 0.1
@@ -145,9 +145,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 56
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
       - name: "walnuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -165,13 +165,13 @@ nutrition:
     thiamin: 26
     folate: 25
     vitB6: 24
-    vitE: 22
+    vitE: 23
     riboflavin: 22
     pantothenicAcid: 22
     iron: 19
     calcium: 15
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 92.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -180,21 +180,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.015
-    estimatedShare: 0
+    load: 2.891
+    estimatedShare: 0.582
     ratios:
       oligos: 2.822
       fructose: 1.415
-      polyols: 1.6
+      polyols: 1.476
       lactose: 0.179
     perServing:
       fructan_g: 0.471
       gos_g: 0.166
       excessFructose_g: 0.212
       lactose_g: 0.179
-      sorbitol_g: 0.32
+      sorbitol_g: 0.295
       mannitol_g: 0
-      total_g: 1.348
+      total_g: 1.323
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

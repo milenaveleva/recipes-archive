@@ -107,19 +107,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1019
-    protein_g: 12
+    energyKcal: 230
+    energyKj: 962
+    protein_g: 11.8
     fat_g: 5.1
     satFat_g: 0.5
-    carbs_g: 39.8
+    carbs_g: 38.5
     fiber_g: 8.6
-    sugar_g: 8.1
+    sugar_g: 7.8
     sodium_mg: 38
-    availableCarb_g: 31.2
+    availableCarb_g: 29.9
   glycemic:
     gi: 37
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -131,16 +131,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 45.3
-    lim: 1.7
+    nrf: 46
+    nr: 47.8
+    lim: 1.8
     penalties:
       satFat: 1.1
       freeSugar: 0
@@ -148,7 +148,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 78
+        pct: 77
       - name: "ground golden flaxseed"
         pct: 9
       - name: "onions"
@@ -170,7 +170,7 @@ nutrition:
     pantothenicAcid: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -202,7 +202,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

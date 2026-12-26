@@ -47,7 +47,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 30
-    energyKj: 126
+    energyKj: 127
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
@@ -76,19 +76,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 96.1
-    nr: 131.9
-    lim: 35.8
+    nrf: 96.2
+    nr: 131.7
+    lim: 35.6
     penalties:
       satFat: 0.3
-      freeSugar: 35.1
-      sodium: 0.4
+      freeSugar: 34.9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "orange juice"
-        pct: 94
+        pct: 95
       - name: "rose hip tea"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

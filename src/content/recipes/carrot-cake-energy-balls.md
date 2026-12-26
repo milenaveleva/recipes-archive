@@ -73,7 +73,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 205
-    energyKj: 856
+    energyKj: 860
     protein_g: 5.9
     fat_g: 9
     satFat_g: 3.3
@@ -102,19 +102,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.3
-    nr: 44.5
-    lim: 14.2
+    nrf: 30.2
+    nr: 44.3
+    lim: 14.1
     penalties:
-      satFat: 8.1
-      freeSugar: 5.7
+      satFat: 8
+      freeSugar: 5.6
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "quick-cooking rolled oats"
-        pct: 42
+        pct: 40
       - name: "peanut butter"
-        pct: 31
+        pct: 33
       - name: "honey"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -139,28 +139,27 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.557
-    estimatedShare: 0
+    load: 2.701
+    estimatedShare: 0.07
     ratios:
-      oligos: 1.139
+      oligos: 1.143
       fructose: 2.557
-      polyols: 0.267
+      polyols: 1.383
       lactose: 0
     perServing:
-      fructan_g: 0.225
+      fructan_g: 0.226
       gos_g: 0.085
       excessFructose_g: 0.384
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.053
-      total_g: 0.746
+      sorbitol_g: 0.029
+      mannitol_g: 0.277
+      total_g: 0.999
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

@@ -91,7 +91,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: boiled
   - raw: 10 g Parmesan
@@ -116,23 +116,23 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1164
-    energyKj: 4868
+    energyKcal: 1187
+    energyKj: 4967
     protein_g: 34.7
-    fat_g: 80.4
-    satFat_g: 24.6
-    carbs_g: 82.7
-    fiber_g: 12.7
-    sugar_g: 12.6
-    sodium_mg: 568
-    availableCarb_g: 70
+    fat_g: 83
+    satFat_g: 24.9
+    carbs_g: 81.4
+    fiber_g: 12.3
+    sugar_g: 13.1
+    sodium_mg: 566
+    availableCarb_g: 69.2
   glycemic:
     gi: 46
     gl: 30
@@ -154,45 +154,45 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.2
-    nr: 35.9
-    lim: 12.7
+    nrf: 23.9
+    nr: 36.5
+    lim: 12.6
     penalties:
-      satFat: 10.6
+      satFat: 10.5
       freeSugar: 0
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 40
       - name: "burrata"
         pct: 25
       - name: "whole-wheat penne"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 137
     selenium: 121
-    vitK: 109
-    vitE: 92
+    vitK: 110
+    vitE: 95
     copper: 80
     niacin: 77
-    vitC: 49
-    magnesium: 38
-    vitA: 37
+    vitC: 56
+    vitA: 43
+    magnesium: 39
     calcium: 37
     vitB6: 34
     phosphorus: 33
     thiamin: 32
-    iron: 32
     zinc: 32
+    iron: 31
     pantothenicAcid: 25
     folate: 25
     riboflavin: 22
     potassium: 19
   processing:
-    minimallyProcessedPct: 68.7
+    minimallyProcessedPct: 69.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -201,21 +201,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.334
+    load: 16.34
     estimatedShare: 0.042
     ratios:
-      oligos: 16.334
+      oligos: 16.34
       fructose: 4.494
       polyols: 0
       lactose: 1.491
     perServing:
-      fructan_g: 3.161
+      fructan_g: 3.163
       gos_g: 0.161
       excessFructose_g: 0.674
       lactose_g: 1.491
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.488
+      total_g: 5.489
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
@@ -228,6 +228,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

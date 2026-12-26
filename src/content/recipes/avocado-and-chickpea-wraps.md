@@ -91,16 +91,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 502
-    energyKj: 2099
-    protein_g: 17.7
+    energyKcal: 484
+    energyKj: 2026
+    protein_g: 17.5
     fat_g: 21
     satFat_g: 5.8
-    carbs_g: 64.4
-    fiber_g: 15.3
-    sugar_g: 8.6
+    carbs_g: 64.7
+    fiber_g: 16.6
+    sugar_g: 8.4
     sodium_mg: 444
-    availableCarb_g: 49.1
+    availableCarb_g: 48.1
   glycemic:
     gi: 43
     gl: 20
@@ -110,7 +110,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -122,21 +122,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
-    nr: 43.9
-    lim: 10.2
+    nrf: 35.9
+    nr: 46.4
+    lim: 10.6
     penalties:
-      satFat: 5.8
+      satFat: 6
       freeSugar: 0.5
-      sodium: 3.8
+      sodium: 4
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 37
+        pct: 36
       - name: "chickpeas"
-        pct: 32
+        pct: 31
       - name: "ripe avocado"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -145,7 +145,7 @@ nutrition:
     folate: 73
     thiamin: 58
     copper: 58
-    niacin: 50
+    niacin: 49
     selenium: 42
     vitB6: 34
     riboflavin: 32
@@ -160,8 +160,8 @@ nutrition:
     calcium: 17
     choline: 14
   processing:
-    minimallyProcessedPct: 60.3
-    ultraProcessedPct: 37.1
+    minimallyProcessedPct: 60.9
+    ultraProcessedPct: 36
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

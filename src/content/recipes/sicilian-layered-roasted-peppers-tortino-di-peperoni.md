@@ -104,7 +104,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
@@ -131,16 +131,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1922
-    protein_g: 21.4
-    fat_g: 32.4
-    satFat_g: 12.6
-    carbs_g: 23.8
+    energyKcal: 467
+    energyKj: 1952
+    protein_g: 20.6
+    fat_g: 33.3
+    satFat_g: 12.7
+    carbs_g: 23.7
     fiber_g: 4.2
     sugar_g: 10
     sodium_mg: 721
-    availableCarb_g: 18.4
+    availableCarb_g: 18.3
   glycemic:
     gi: 47
     gl: 9
@@ -162,31 +162,31 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 91.2
-    nr: 111.9
-    lim: 20.7
+    nrf: 89.6
+    nr: 110.2
+    lim: 20.6
     penalties:
-      satFat: 13.7
+      satFat: 13.6
       freeSugar: 0.2
-      sodium: 6.8
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 18
-      - name: "Parmesan"
+        pct: 19
+      - name: "pine nuts"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 284
     manganese: 61
-    vitE: 48
+    vitE: 50
     riboflavin: 46
     vitA: 45
     vitB6: 43
-    niacin: 42
+    niacin: 41
     copper: 35
     vitK: 34
     calcium: 34
@@ -201,8 +201,8 @@ nutrition:
     iron: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 42.2
-    ultraProcessedPct: 8.2
+    minimallyProcessedPct: 44.4
+    ultraProcessedPct: 7.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -234,7 +234,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

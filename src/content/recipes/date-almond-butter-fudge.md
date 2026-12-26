@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 101
-    energyKj: 424
+    energyKcal: 107
+    energyKj: 449
     protein_g: 1.6
     fat_g: 3.4
     satFat_g: 0.3
@@ -96,27 +96,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 22.3
-    nr: 33.4
-    lim: 11.1
+    nrf: 21
+    nr: 31.5
+    lim: 10.5
     penalties:
       satFat: 1.2
-      freeSugar: 9.8
+      freeSugar: 9.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "dates"
         pct: 44
       - name: "smooth almond butter"
-        pct: 37
+        pct: 36
       - name: "raw honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

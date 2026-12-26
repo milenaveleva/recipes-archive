@@ -72,13 +72,13 @@ ingredients:
     item: strawberries
     note: hulled and cut up
     grams: 240
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 104
-    energyKj: 434
+    energyKcal: 102
+    energyKj: 427
     protein_g: 2.7
     fat_g: 4.4
     satFat_g: 2.6
@@ -101,37 +101,37 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 27.7
-    nr: 50.2
-    lim: 22.4
+    nrf: 31.1
+    nr: 53.8
+    lim: 22.7
     penalties:
-      satFat: 12.4
-      freeSugar: 8.6
+      satFat: 12.6
+      freeSugar: 8.7
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-milk ricotta"
-        pct: 39
+        pct: 40
       - name: "orange marmalade"
         pct: 20
       - name: "dark chocolate (about 60 % cacao)"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 17
+    vitC: 19
     copper: 12
     manganese: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 21.1
-    ultraProcessedPct: 78.9
+    minimallyProcessedPct: 20.7
+    ultraProcessedPct: 79.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -147,22 +147,21 @@ nutrition:
     estimatedShare: 1
     ratios:
       oligos: 0
-      fructose: 1.03
+      fructose: 0.68
       polyols: 0.075
       lactose: 1.153
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.154
+      excessFructose_g: 0.102
       lactose_g: 1.153
       sorbitol_g: 0
       mannitol_g: 0.015
-      total_g: 1.322
+      total_g: 1.27
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

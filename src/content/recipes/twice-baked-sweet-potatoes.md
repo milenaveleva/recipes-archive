@@ -90,8 +90,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 320
-    energyKj: 1338
+    energyKcal: 332
+    energyKj: 1390
     protein_g: 7.1
     fat_g: 13.7
     satFat_g: 2.1
@@ -121,21 +121,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.5
-    nr: 51.7
-    lim: 4.2
+    nrf: 45.8
+    nr: 49.8
+    lim: 4
     penalties:
-      satFat: 3.3
+      satFat: 3.2
       freeSugar: 0.1
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 40
+        pct: 41
       - name: "sweet potatoes"
-        pct: 35
+        pct: 34
       - name: "raisins"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

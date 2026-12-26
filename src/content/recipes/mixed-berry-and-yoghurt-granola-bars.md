@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 240
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 23 g shredded coconut
@@ -58,10 +58,10 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp peanut oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: peanut oil
-    grams: 27
-    milliliters: 29.5736
+    grams: 36.5
+    milliliters: 40
     fdcId: 171410
     matchConfidence: high
     cooking: baked
@@ -99,16 +99,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 190
-    energyKj: 796
-    protein_g: 5.4
-    fat_g: 8.6
-    satFat_g: 3.1
-    carbs_g: 24.7
-    fiber_g: 3.6
+    energyKcal: 191
+    energyKj: 800
+    protein_g: 5.2
+    fat_g: 9.2
+    satFat_g: 3.2
+    carbs_g: 23.7
+    fiber_g: 3.5
     sugar_g: 8.8
     sodium_mg: 16
-    availableCarb_g: 21.1
+    availableCarb_g: 20.2
   glycemic:
     gi: 53
     gl: 11
@@ -118,7 +118,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -129,30 +129,30 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.7
-    nr: 29.3
-    lim: 15.6
+    nrf: 12.2
+    nr: 28
+    lim: 15.8
     penalties:
-      satFat: 8.2
+      satFat: 8.4
       freeSugar: 7
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 40
+        pct: 36
+      - name: "peanut oil"
+        pct: 14
       - name: "white chocolate"
         pct: 12
-      - name: "peanut oil"
-        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 21
+    manganese: 44
+    copper: 15
     riboflavin: 13
-    magnesium: 10
   processing:
-    minimallyProcessedPct: 88.2
-    ultraProcessedPct: 11.8
+    minimallyProcessedPct: 88
+    ultraProcessedPct: 12
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -162,21 +162,21 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.633
-    estimatedShare: 0.187
+    load: 0.669
+    estimatedShare: 0.997
     ratios:
-      oligos: 0.633
+      oligos: 0.662
       fructose: 0.313
       polyols: 0
-      lactose: 0.437
+      lactose: 0.669
     perServing:
-      fructan_g: 0.105
-      gos_g: 0.084
+      fructan_g: 0.115
+      gos_g: 0.082
       excessFructose_g: 0.047
-      lactose_g: 0.437
+      lactose_g: 0.669
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.672
+      total_g: 0.913
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -190,8 +190,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

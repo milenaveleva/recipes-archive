@@ -121,15 +121,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1196
+    energyKcal: 289
+    energyKj: 1208
     protein_g: 7.4
     fat_g: 17.9
     satFat_g: 8.2
     carbs_g: 27.3
     fiber_g: 5.5
     sugar_g: 4.1
-    sodium_mg: 316
+    sodium_mg: 319
     availableCarb_g: 21.6
   glycemic:
     gi: 53
@@ -152,17 +152,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 63.9
-    lim: 19.2
+    nrf: 45.3
+    nr: 64.3
+    lim: 19
     penalties:
-      satFat: 14.4
+      satFat: 14.2
       freeSugar: 0
       sodium: 4.8
     coverage: 1
     energySources:
       - name: "vegan cheddar, shredded"
-        pct: 35
+        pct: 34
       - name: "cashews"
         pct: 23
       - name: "extra virgin olive oil"
@@ -170,26 +170,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    thiamin: 64
-    vitC: 57
-    vitK: 56
+    thiamin: 65
+    vitK: 61
+    vitC: 60
     copper: 43
     vitA: 29
     vitB6: 23
+    folate: 22
+    manganese: 22
     niacin: 21
-    folate: 21
-    manganese: 21
-    magnesium: 16
-    phosphorus: 16
-    pantothenicAcid: 15
-    vitE: 14
+    pantothenicAcid: 18
+    magnesium: 17
+    phosphorus: 17
     riboflavin: 14
+    potassium: 14
     zinc: 14
-    potassium: 13
+    vitE: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 65.4
-    ultraProcessedPct: 34.6
+    minimallyProcessedPct: 66
+    ultraProcessedPct: 34
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,21 +199,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.748
+    load: 6.751
     estimatedShare: 0.552
     ratios:
-      oligos: 6.748
+      oligos: 6.751
       fructose: 0.841
-      polyols: 1.221
+      polyols: 1.555
       lactose: 0.128
     perServing:
-      fructan_g: 0.771
+      fructan_g: 0.772
       gos_g: 0.711
       excessFructose_g: 0.126
       lactose_g: 0.128
-      sorbitol_g: 0.244
-      mannitol_g: 0.06
-      total_g: 2.041
+      sorbitol_g: 0.255
+      mannitol_g: 0.311
+      total_g: 2.304
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -225,7 +225,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

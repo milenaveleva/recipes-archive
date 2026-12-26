@@ -103,8 +103,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1861
+    energyKcal: 442
+    energyKj: 1849
     protein_g: 12.1
     fat_g: 23.8
     satFat_g: 7.7
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.1
-    nr: 48.3
-    lim: 17.2
+    nrf: 31.3
+    nr: 48.7
+    lim: 17.4
     penalties:
-      satFat: 8.6
+      satFat: 8.7
       freeSugar: 0.3
       sodium: 8.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 31
       - name: "feta cheese"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,8 +172,8 @@ nutrition:
     folate: 15
     selenium: 13
   processing:
-    minimallyProcessedPct: 76.7
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 76.5
+    ultraProcessedPct: 0.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -202,7 +202,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -210,6 +209,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

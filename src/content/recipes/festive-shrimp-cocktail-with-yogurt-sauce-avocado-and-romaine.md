@@ -117,7 +117,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -129,13 +129,13 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 411
-    energyKj: 1721
-    protein_g: 57.3
-    fat_g: 17.2
+    energyKcal: 403
+    energyKj: 1688
+    protein_g: 54.6
+    fat_g: 17.1
     satFat_g: 3.3
-    carbs_g: 9.2
-    fiber_g: 4.6
+    carbs_g: 10.6
+    fiber_g: 5.9
     sugar_g: 2.6
     sodium_mg: 413
     availableCarb_g: 4.7
@@ -160,43 +160,43 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.1
-    nr: 71.6
-    lim: 8.5
+    nrf: 64.2
+    nr: 73.1
+    lim: 9
     penalties:
-      satFat: 4
-      freeSugar: 0.2
-      sodium: 4.4
+      satFat: 4.1
+      freeSugar: 0.4
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "king prawns (or shrimp)"
-        pct: 55
+        pct: 54
       - name: "ripe avocados"
-        pct: 29
+        pct: 30
       - name: "olive oil"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 137
     vitK: 75
-    niacin: 70
+    niacin: 67
     phosphorus: 52
     zinc: 39
-    vitE: 33
     folate: 33
+    vitE: 31
     magnesium: 30
-    potassium: 27
+    potassium: 29
     vitA: 26
     pantothenicAcid: 24
-    vitC: 18
+    vitC: 19
     calcium: 17
     vitB6: 16
     riboflavin: 14
     manganese: 14
     iron: 13
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -210,18 +210,18 @@ nutrition:
     load: 1.474
     estimatedShare: 0
     ratios:
-      oligos: 0.939
+      oligos: 0.95
       fructose: 1.474
       polyols: 0
-      lactose: 0.391
+      lactose: 0.6
     perServing:
-      fructan_g: 0.153
+      fructan_g: 0.155
       gos_g: 0.035
       excessFructose_g: 0.221
-      lactose_g: 0.391
+      lactose_g: 0.6
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.8
+      total_g: 1.011
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

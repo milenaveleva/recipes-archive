@@ -43,7 +43,7 @@ ingredients:
     item: olive oil
     grams: 81
     milliliters: 88.7208
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: boiled
   - raw: 2 cloves garlic
@@ -106,19 +106,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 529
-    energyKj: 2215
+    energyKcal: 532
+    energyKj: 2225
     protein_g: 24.5
-    fat_g: 22.7
-    satFat_g: 3.2
-    carbs_g: 65.4
+    fat_g: 22.6
+    satFat_g: 3.4
+    carbs_g: 62.7
     fiber_g: 10.1
-    sugar_g: 4.5
+    sugar_g: 4.3
     sodium_mg: 165
-    availableCarb_g: 55.3
+    availableCarb_g: 52.6
   glycemic:
     gi: 51
-    gl: 28
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -138,20 +138,20 @@ nutrition:
     score: 6
     band: moderate
     nrf: 35.6
-    nr: 40
-    lim: 4.4
+    nr: 40.1
+    lim: 4.6
     penalties:
-      satFat: 3
+      satFat: 3.2
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 53
+        pct: 52
       - name: "olive oil"
         pct: 23
       - name: "firm tofu"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -164,14 +164,14 @@ nutrition:
     zinc: 34
     magnesium: 32
     phosphorus: 32
-    iron: 25
+    iron: 24
     riboflavin: 19
     folate: 19
+    vitE: 18
     pantothenicAcid: 17
     vitB6: 17
-    vitE: 16
   processing:
-    minimallyProcessedPct: 77.7
+    minimallyProcessedPct: 76.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -185,16 +185,16 @@ nutrition:
     ratios:
       oligos: 1.945
       fructose: 0.906
-      polyols: 0.007
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.348
       gos_g: 0.144
       excessFructose_g: 0.136
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.63
+      total_g: 0.628
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -205,6 +205,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

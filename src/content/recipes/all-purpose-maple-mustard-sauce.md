@@ -44,23 +44,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 75
-    energyKj: 312
+    energyKcal: 76
+    energyKj: 319
     protein_g: 1.1
     fat_g: 1.6
     satFat_g: 0.1
-    carbs_g: 14.2
+    carbs_g: 14.6
     fiber_g: 0.7
     sugar_g: 12.7
     sodium_mg: 296
-    availableCarb_g: 13.6
+    availableCarb_g: 13.9
   glycemic:
-    gi: 54
+    gi: 53
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 98
   nutriScore:
     grade: E
     points: 22
@@ -74,28 +74,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -26.8
-    nr: 24.2
-    lim: 51
+    nrf: -26.2
+    nr: 23.7
+    lim: 49.9
     penalties:
-      satFat: 0.9
-      freeSugar: 32.9
-      sodium: 17.3
+      satFat: 0.8
+      freeSugar: 32.2
+      sodium: 16.9
     coverage: 1
     energySources:
       - name: "maple syrup"
-        pct: 71
+        pct: 72
       - name: "Dijon mustard"
         pct: 15
       - name: "wholegrain mustard"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 29
     riboflavin: 20
   processing:
-    minimallyProcessedPct: 70.6
+    minimallyProcessedPct: 71.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

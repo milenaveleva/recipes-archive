@@ -168,8 +168,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1478
+    energyKcal: 349
+    energyKj: 1460
     protein_g: 17.2
     fat_g: 6.7
     satFat_g: 0.6
@@ -199,19 +199,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.4
-    nr: 86
-    lim: 9.6
+    nrf: 76.7
+    nr: 86.4
+    lim: 9.7
     penalties:
       satFat: 0.8
-      freeSugar: 7.2
+      freeSugar: 7.3
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "chickpea breadcrumbs"
-        pct: 45
+        pct: 42
       - name: "tomato paste"
-        pct: 20
+        pct: 22
       - name: "ground golden flaxseeds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -221,10 +221,10 @@ nutrition:
     vitC: 49
     niacin: 40
     iron: 39
-    magnesium: 39
+    magnesium: 38
     potassium: 35
-    vitE: 33
     manganese: 33
+    vitE: 32
     selenium: 31
     vitB6: 26
     riboflavin: 20
@@ -237,7 +237,7 @@ nutrition:
     pantothenicAcid: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -246,21 +246,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.765
-    estimatedShare: 0.051
+    load: 14.834
+    estimatedShare: 0.002
     ratios:
-      oligos: 5.051
+      oligos: 5.047
       fructose: 14.194
-      polyols: 0.571
+      polyols: 0.64
       lactose: 0
     perServing:
-      fructan_g: 0.879
+      fructan_g: 0.878
       gos_g: 0.234
       excessFructose_g: 2.129
       lactose_g: 0
-      sorbitol_g: 0.114
+      sorbitol_g: 0.128
       mannitol_g: 0
-      total_g: 3.356
+      total_g: 3.369
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

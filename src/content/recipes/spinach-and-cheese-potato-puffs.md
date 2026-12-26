@@ -47,7 +47,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -121,26 +121,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1145
-    protein_g: 9.8
-    fat_g: 15.3
+    energyKcal: 261
+    energyKj: 1092
+    protein_g: 9.5
+    fat_g: 14.9
     satFat_g: 4.7
-    carbs_g: 25.1
-    fiber_g: 3.4
-    sugar_g: 2.4
+    carbs_g: 23.8
+    fiber_g: 3.3
+    sugar_g: 2.3
     sodium_mg: 167
-    availableCarb_g: 21.6
+    availableCarb_g: 20.5
   glycemic:
     gi: 67
-    gl: 14
+    gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -151,17 +151,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.1
-    nr: 48.4
-    lim: 11.3
+    nrf: 37.6
+    nr: 49.3
+    lim: 11.8
     penalties:
-      satFat: 8.7
+      satFat: 9
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "floury potatoes"
-        pct: 21
+        pct: 20
       - name: "Edam cheese"
         pct: 20
       - name: "egg yolks"
@@ -175,7 +175,6 @@ nutrition:
     vitA: 18
     choline: 18
     selenium: 18
-    vitE: 16
     niacin: 16
     folate: 15
     phosphorus: 15
@@ -184,15 +183,16 @@ nutrition:
     riboflavin: 14
     vitB12: 14
     calcium: 14
+    vitE: 13
     magnesium: 13
     pantothenicAcid: 11
     iron: 11
     potassium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 78.2
-    ultraProcessedPct: 19.7
-    band: moderately-processed
+    minimallyProcessedPct: 77.8
+    ultraProcessedPct: 20.1
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "Edam cheese"
@@ -220,15 +220,16 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

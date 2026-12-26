@@ -97,9 +97,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 332
-    energyKj: 1389
-    protein_g: 18.1
+    energyKcal: 319
+    energyKj: 1336
+    protein_g: 17.6
     fat_g: 9.1
     satFat_g: 4.5
     carbs_g: 45
@@ -121,23 +121,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 53.8
-    lim: 10.4
+    nrf: 44.8
+    nr: 55.7
+    lim: 10.8
     penalties:
-      satFat: 6.8
+      satFat: 7.1
       freeSugar: 0.2
-      sodium: 3.4
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 62
+        pct: 61
       - name: "low-moisture mozzarella"
         pct: 34
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,8 +161,8 @@ nutrition:
     pantothenicAcid: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 63.4
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 62.3
+    ultraProcessedPct: 3.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

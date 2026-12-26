@@ -67,7 +67,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 340 g Brussels sprouts, trimmed
@@ -134,9 +134,9 @@ ingredients:
     quantity: 0.25
     unit: tsp
     item: lemon zest
-    grams: 1.1
+    grams: 0.5
     milliliters: 1.23223
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 clove garlic
@@ -175,26 +175,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 504
-    energyKj: 2108
-    protein_g: 18.2
+    energyKcal: 495
+    energyKj: 2070
+    protein_g: 18.1
     fat_g: 27.1
-    satFat_g: 3.4
-    carbs_g: 54.8
-    fiber_g: 14.5
-    sugar_g: 17.8
+    satFat_g: 3.6
+    carbs_g: 53.8
+    fiber_g: 17.9
+    sugar_g: 13.1
     sodium_mg: 189
-    availableCarb_g: 40.2
+    availableCarb_g: 35.8
   glycemic:
-    gi: 40
-    gl: 15
+    gi: 39
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 40
   nutriScore:
     grade: A
-    points: -5
+    points: -7
     category: general
     version: "2023"
     coverage: 1
@@ -206,19 +206,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.1
-    nr: 73.2
-    lim: 5.1
+    nrf: 71.7
+    nr: 77.1
+    lim: 5.4
     penalties:
-      satFat: 3.4
+      satFat: 3.6
       freeSugar: 0.1
-      sodium: 1.6
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 23
+        pct: 24
       - name: "chickpeas"
-        pct: 22
+        pct: 20
       - name: "olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -228,7 +228,7 @@ nutrition:
     vitC: 135
     manganese: 113
     copper: 96
-    vitE: 59
+    vitE: 60
     thiamin: 56
     folate: 45
     niacin: 37
@@ -238,12 +238,13 @@ nutrition:
     zinc: 26
     pantothenicAcid: 25
     riboflavin: 24
-    iron: 20
+    iron: 19
     potassium: 19
+    selenium: 15
     choline: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 99.1
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -252,21 +253,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.699
-    estimatedShare: 0.231
+    load: 8.697
+    estimatedShare: 0.232
     ratios:
-      oligos: 8.699
-      fructose: 0.346
+      oligos: 8.697
+      fructose: 0.342
       polyols: 0.924
       lactose: 0
     perServing:
       fructan_g: 1.593
       gos_g: 0.449
-      excessFructose_g: 0.052
+      excessFructose_g: 0.051
       lactose_g: 0
       sorbitol_g: 0.185
       mannitol_g: 0
-      total_g: 2.279
+      total_g: 2.278
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

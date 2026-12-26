@@ -41,7 +41,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 216
     milliliters: 236.5888
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 66 g Parmesan, grated
@@ -91,23 +91,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 838
+    energyKcal: 203
+    energyKj: 850
     protein_g: 3.3
     fat_g: 20.1
-    satFat_g: 3.6
-    carbs_g: 2.2
+    satFat_g: 3.9
+    carbs_g: 2.3
     fiber_g: 0.1
     sugar_g: 1
-    sodium_mg: 281
+    sodium_mg: 280
     availableCarb_g: 2.1
   glycemic:
-    gi: 62
+    gi: 59
     gl: 1
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 83
   nutriScore:
     grade: E
     points: 19
@@ -122,26 +122,25 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.3
-    nr: 21.8
-    lim: 15.5
+    nrf: 6.5
+    nr: 22.5
+    lim: 16
     penalties:
-      satFat: 8.9
+      satFat: 9.5
       freeSugar: 0.5
-      sodium: 6.1
+      sodium: 6
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 79
+        pct: 80
       - name: "Parmesan"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 19
-    vitK: 10
+    vitE: 21
   processing:
-    minimallyProcessedPct: 80.5
+    minimallyProcessedPct: 81
     ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
@@ -158,15 +157,15 @@ nutrition:
       oligos: 0.07
       fructose: 0.134
       polyols: 0
-      lactose: 0.008
+      lactose: 0.05
     perServing:
       fructan_g: 0.013
       gos_g: 0.004
       excessFructose_g: 0.02
-      lactose_g: 0.008
+      lactose_g: 0.05
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.045
+      total_g: 0.086
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -174,7 +173,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

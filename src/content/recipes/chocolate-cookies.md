@@ -77,13 +77,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 83
-    energyKj: 349
+    energyKj: 348
     protein_g: 2.1
     fat_g: 3.6
     satFat_g: 0.7
     carbs_g: 11.2
     fiber_g: 1.3
-    sugar_g: 4.7
+    sugar_g: 4.6
     sodium_mg: 45
     availableCarb_g: 9.9
   glycemic:
@@ -106,21 +106,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.1
-    nr: 29.9
-    lim: 17.8
+    nrf: 12.2
+    nr: 30.1
+    lim: 17.9
     penalties:
-      satFat: 4.4
-      freeSugar: 11
+      satFat: 4.5
+      freeSugar: 11.1
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 29
       - name: "honey"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -157,7 +157,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

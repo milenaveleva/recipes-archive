@@ -84,8 +84,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 108
-    energyKj: 452
+    energyKcal: 116
+    energyKj: 486
     protein_g: 0.8
     fat_g: 0.1
     satFat_g: 0
@@ -114,21 +114,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -23
-    nr: 23.4
-    lim: 46.4
+    nrf: -21.4
+    nr: 21.7
+    lim: 43.2
     penalties:
       satFat: 0.1
-      freeSugar: 45.8
+      freeSugar: 42.7
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 70
+        pct: 71
       - name: "canned pears in juice"
-        pct: 18
+        pct: 16
       - name: "cucumber"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -143,28 +143,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.974
+    load: 19.769
     estimatedShare: 0
     ratios:
       oligos: 0
       fructose: 15.958
-      polyols: 4.016
+      polyols: 3.811
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 2.394
       lactose_g: 0
-      sorbitol_g: 0.803
-      mannitol_g: 0.088
-      total_g: 3.284
+      sorbitol_g: 0.762
+      mannitol_g: 0.006
+      total_g: 3.162
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -139,26 +139,26 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2011
-    protein_g: 24.3
-    fat_g: 22.5
+    energyKcal: 464
+    energyKj: 1943
+    protein_g: 23.2
+    fat_g: 22.4
     satFat_g: 8.1
-    carbs_g: 49
-    fiber_g: 8.7
-    sugar_g: 7.4
+    carbs_g: 46.8
+    fiber_g: 8.3
+    sugar_g: 7
     sodium_mg: 435
-    availableCarb_g: 40.1
+    availableCarb_g: 38.3
   glycemic:
-    gi: 59
-    gl: 23
+    gi: 58
+    gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 70
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -170,21 +170,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 57.1
-    lim: 12.4
+    nrf: 44.5
+    nr: 57.3
+    lim: 12.8
     penalties:
-      satFat: 8.5
+      satFat: 8.7
       freeSugar: 0
-      sodium: 3.9
+      sodium: 4.1
     coverage: 1
     energySources:
-      - name: "brown rice"
-        pct: 29
       - name: "Trappist cheese"
         pct: 28
+      - name: "brown rice"
+        pct: 27
       - name: "sunflower oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -192,7 +192,7 @@ nutrition:
     copper: 92
     selenium: 81
     manganese: 77
-    niacin: 66
+    niacin: 65
     riboflavin: 60
     phosphorus: 46
     pantothenicAcid: 44
@@ -200,18 +200,18 @@ nutrition:
     vitB6: 39
     zinc: 39
     folate: 33
-    vitE: 31
     thiamin: 31
     calcium: 31
     magnesium: 31
+    vitE: 26
     vitA: 23
     potassium: 23
     vitB12: 21
     choline: 15
     iron: 15
   processing:
-    minimallyProcessedPct: 63.8
-    ultraProcessedPct: 36.2
+    minimallyProcessedPct: 63.9
+    ultraProcessedPct: 36.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -222,25 +222,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.397
-    estimatedShare: 0.05
+    load: 8.966
+    estimatedShare: 0.115
     ratios:
       oligos: 7.48
       fructose: 0.493
-      polyols: 8.397
+      polyols: 8.966
       lactose: 0.158
     perServing:
       fructan_g: 1.286
       gos_g: 0.29
       excessFructose_g: 0.074
       lactose_g: 0.158
-      sorbitol_g: 0.294
-      mannitol_g: 1.679
-      total_g: 3.78
+      sorbitol_g: 0.232
+      mannitol_g: 1.793
+      total_g: 3.832
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

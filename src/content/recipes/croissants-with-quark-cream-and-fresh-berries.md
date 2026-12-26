@@ -142,8 +142,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 418
-    energyKj: 1748
+    energyKcal: 412
+    energyKj: 1723
     protein_g: 10.3
     fat_g: 24.5
     satFat_g: 5.2
@@ -172,20 +172,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.2
-    nr: 27.3
-    lim: 10.1
+    nrf: 17.4
+    nr: 27.7
+    lim: 10.3
     penalties:
-      satFat: 6.2
+      satFat: 6.3
       freeSugar: 3.5
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "whole-wheat flour"
-        pct: 34
-      - name: "quark"
+        pct: 33
+      - name: "honey"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -203,8 +203,8 @@ nutrition:
     folate: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 87.9
-    ultraProcessedPct: 9.6
+    minimallyProcessedPct: 87.6
+    ultraProcessedPct: 9.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,8 +215,8 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.36
-    estimatedShare: 0.001
+    load: 3.358
+    estimatedShare: 0
     ratios:
       oligos: 2.166
       fructose: 3.358

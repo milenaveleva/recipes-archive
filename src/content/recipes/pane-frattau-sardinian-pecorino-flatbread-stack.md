@@ -103,8 +103,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 739
-    energyKj: 3091
+    energyKcal: 719
+    energyKj: 3008
     protein_g: 30.4
     fat_g: 43.6
     satFat_g: 17.4
@@ -134,21 +134,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.4
-    nr: 46.9
-    lim: 24.5
+    nrf: 22.3
+    nr: 47.5
+    lim: 25.2
     penalties:
-      satFat: 11.8
+      satFat: 12.1
       freeSugar: 0.4
-      sodium: 12.4
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 38
+        pct: 36
       - name: "aged pecorino"
         pct: 27
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -157,9 +157,9 @@ nutrition:
     copper: 76
     niacin: 75
     calcium: 62
-    vitE: 47
     riboflavin: 45
     folate: 43
+    vitE: 42
     vitB6: 42
     phosphorus: 39
     vitK: 38
@@ -174,8 +174,8 @@ nutrition:
     vitA: 18
     vitB12: 16
   processing:
-    minimallyProcessedPct: 27
-    ultraProcessedPct: 37.8
+    minimallyProcessedPct: 27.5
+    ultraProcessedPct: 36.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

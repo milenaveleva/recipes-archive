@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 81
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -95,26 +95,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1164
-    protein_g: 7.4
-    fat_g: 4.3
+    energyKcal: 270
+    energyKj: 1128
+    protein_g: 7.3
+    fat_g: 4.2
     satFat_g: 0.7
-    carbs_g: 55.1
-    fiber_g: 5
-    sugar_g: 23.1
+    carbs_g: 52.2
+    fiber_g: 4.7
+    sugar_g: 22.7
     sodium_mg: 43
-    availableCarb_g: 50.1
+    availableCarb_g: 47.5
   glycemic:
-    gi: 55
-    gl: 27
+    gi: 54
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -125,9 +125,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.7
-    nr: 28.6
-    lim: 1.9
+    nrf: 25.9
+    nr: 27.9
+    lim: 2
     penalties:
       satFat: 1.3
       freeSugar: 0
@@ -136,22 +136,24 @@ nutrition:
     energySources:
       - name: "rolled oats"
         pct: 37
-      - name: "Medjool dates"
-        pct: 24
       - name: "plant-based Greek-style yogurt"
-        pct: 20
+        pct: 22
+      - name: "Medjool dates"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    magnesium: 18
-    niacin: 12
-    copper: 12
-    iron: 10
-    manganese: 10
+    manganese: 41
+    copper: 22
+    magnesium: 17
+    niacin: 14
+    thiamin: 11
+    pantothenicAcid: 10
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 63.7
-    ultraProcessedPct: 19.9
-    band: moderately-processed
+    minimallyProcessedPct: 61
+    ultraProcessedPct: 22.2
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based Greek-style yogurt"
@@ -160,26 +162,27 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.064
-    estimatedShare: 0.061
+    load: 1.104
+    estimatedShare: 0.058
     ratios:
-      oligos: 1.064
+      oligos: 1.104
       fructose: 0
       polyols: 0.451
       lactose: 0
     perServing:
-      fructan_g: 0.165
-      gos_g: 0.13
+      fructan_g: 0.179
+      gos_g: 0.128
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.09
       mannitol_g: 0
-      total_g: 0.386
+      total_g: 0.398
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
@@ -187,7 +190,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

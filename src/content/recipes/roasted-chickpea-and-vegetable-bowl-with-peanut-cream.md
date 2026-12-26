@@ -142,7 +142,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: ¼ tsp black pepper
@@ -198,23 +198,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1996
-    protein_g: 21.8
-    fat_g: 26.5
+    energyKcal: 479
+    energyKj: 2005
+    protein_g: 21.5
+    fat_g: 26.3
     satFat_g: 3.4
-    carbs_g: 46.1
+    carbs_g: 44.5
     fiber_g: 11
-    sugar_g: 9.2
-    sodium_mg: 544
-    availableCarb_g: 34.9
+    sugar_g: 9.1
+    sodium_mg: 543
+    availableCarb_g: 33.4
   glycemic:
     gi: 44
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: 0
@@ -229,26 +229,26 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.1
-    nr: 64.1
+    nrf: 54.8
+    nr: 63.7
     lim: 9
     penalties:
       satFat: 3.6
       freeSugar: 0.5
-      sodium: 5
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "raw peanuts"
-        pct: 46
+        pct: 48
       - name: "quinoa"
-        pct: 23
+        pct: 21
       - name: "chickpeas"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 103
-    copper: 89
+    copper: 90
     niacin: 63
     vitC: 54
     folate: 51
@@ -261,13 +261,13 @@ nutrition:
     vitB6: 30
     zinc: 29
     pantothenicAcid: 27
-    iron: 27
+    iron: 26
     riboflavin: 22
     potassium: 20
     choline: 13
     selenium: 13
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -278,21 +278,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.037
+    load: 3.04
     estimatedShare: 0.429
     ratios:
-      oligos: 3.037
-      fructose: 0.88
-      polyols: 0.795
+      oligos: 3.04
+      fructose: 0.87
+      polyols: 1.941
       lactose: 0
     perServing:
-      fructan_g: 0.544
+      fructan_g: 0.545
       gos_g: 0.306
-      excessFructose_g: 0.132
+      excessFructose_g: 0.13
       lactose_g: 0
-      sorbitol_g: 0.159
-      mannitol_g: 0.127
-      total_g: 1.268
+      sorbitol_g: 0.192
+      mannitol_g: 0.388
+      total_g: 1.562
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -300,13 +300,14 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

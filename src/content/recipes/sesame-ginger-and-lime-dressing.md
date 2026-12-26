@@ -61,8 +61,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 80
-    energyKj: 335
+    energyKcal: 83
+    energyKj: 347
     protein_g: 0.5
     fat_g: 6.8
     satFat_g: 1
@@ -92,23 +92,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -11.5
-    nr: 12.5
-    lim: 24
+    nrf: -11.1
+    nr: 12.1
+    lim: 23.2
     penalties:
-      satFat: 6.1
-      freeSugar: 8
-      sodium: 9.9
+      satFat: 5.9
+      freeSugar: 7.8
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "toasted sesame oil"
-        pct: 75
+        pct: 74
       - name: "maple syrup"
         pct: 16
+      - name: "lime juice"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 96.4
+    minimallyProcessedPct: 96.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -121,23 +123,24 @@ nutrition:
     estimatedShare: 0.006
     ratios:
       oligos: 0.074
-      fructose: 0.018
+      fructose: 0.008
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.02
       gos_g: 0
-      excessFructose_g: 0.003
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.022
+      total_g: 0.021
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

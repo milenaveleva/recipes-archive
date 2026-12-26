@@ -174,23 +174,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 339
-    energyKj: 1419
-    protein_g: 22.1
+    energyKcal: 331
+    energyKj: 1387
+    protein_g: 21.9
     fat_g: 4.4
     satFat_g: 0.8
-    carbs_g: 60.1
+    carbs_g: 58.8
     fiber_g: 14.6
-    sugar_g: 13.8
-    sodium_mg: 217
-    availableCarb_g: 44.7
+    sugar_g: 13.1
+    sodium_mg: 222
+    availableCarb_g: 43.4
   glycemic:
     gi: 31
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: -2
@@ -205,17 +205,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 106.7
-    nr: 111.8
-    lim: 5.1
+    nrf: 111.5
+    nr: 116.8
+    lim: 5.3
     penalties:
       satFat: 1.1
       freeSugar: 1.2
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "cannellini beans"
-        pct: 55
+        pct: 54
       - name: "silken tofu"
         pct: 16
       - name: "red bell peppers"
@@ -223,29 +223,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 126
-    copper: 84
-    manganese: 78
+    vitC: 133
+    copper: 85
+    manganese: 79
     thiamin: 54
-    folate: 48
+    folate: 50
     magnesium: 42
     niacin: 39
     vitB6: 35
     potassium: 32
-    iron: 30
-    zinc: 29
+    iron: 31
+    zinc: 30
     phosphorus: 26
-    vitK: 21
-    vitA: 20
+    vitK: 22
+    vitA: 21
     vitE: 20
     riboflavin: 20
-    pantothenicAcid: 18
+    pantothenicAcid: 20
     selenium: 16
     calcium: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 79.3
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 79.9
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -255,21 +255,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.845
+    load: 17.841
     estimatedShare: 0.099
     ratios:
-      oligos: 17.845
+      oligos: 17.841
       fructose: 2.275
-      polyols: 0.171
+      polyols: 0.163
       lactose: 0
     perServing:
-      fructan_g: 3.066
+      fructan_g: 3.065
       gos_g: 1.067
       excessFructose_g: 0.341
       lactose_g: 0
-      sorbitol_g: 0.034
+      sorbitol_g: 0.033
       mannitol_g: 0
-      total_g: 4.509
+      total_g: 4.506
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

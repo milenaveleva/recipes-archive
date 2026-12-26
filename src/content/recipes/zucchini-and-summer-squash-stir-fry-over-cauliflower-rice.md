@@ -108,23 +108,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 939
-    protein_g: 15
-    fat_g: 2.6
-    satFat_g: 0.7
-    carbs_g: 47.6
-    fiber_g: 15.1
-    sugar_g: 27.1
+    energyKcal: 226
+    energyKj: 947
+    protein_g: 14.3
+    fat_g: 2.5
+    satFat_g: 0.6
+    carbs_g: 46.4
+    fiber_g: 14.5
+    sugar_g: 26.6
     sodium_mg: 56
-    availableCarb_g: 26.1
+    availableCarb_g: 25.8
   glycemic:
-    gi: 19
+    gi: 20
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 20
   nutriScore:
     grade: A
     points: -5
@@ -139,21 +139,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 194.1
-    nr: 202.1
-    lim: 8
+    nrf: 191.8
+    nr: 199.7
+    lim: 7.9
     penalties:
       satFat: 1.4
-      freeSugar: 5.5
+      freeSugar: 5.4
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "cauliflower florets"
-        pct: 48
+        pct: 44
       - name: "yellow summer squash"
         pct: 17
       - name: "zucchini"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -167,7 +167,7 @@ nutrition:
     potassium: 52
     riboflavin: 43
     choline: 43
-    niacin: 42
+    niacin: 41
     magnesium: 36
     thiamin: 34
     phosphorus: 29
@@ -188,18 +188,18 @@ nutrition:
     load: 63.946
     estimatedShare: 0.001
     ratios:
-      oligos: 14.33
+      oligos: 14.344
       fructose: 14.735
       polyols: 63.946
       lactose: 0
     perServing:
-      fructan_g: 2.742
+      fructan_g: 2.745
       gos_g: 0.124
       excessFructose_g: 2.21
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 12.789
-      total_g: 17.873
+      total_g: 17.875
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

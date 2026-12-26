@@ -84,8 +84,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 444
-    energyKj: 1858
+    energyKcal: 456
+    energyKj: 1908
     protein_g: 8
     fat_g: 2.3
     satFat_g: 0.3
@@ -114,9 +114,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 90.1
-    nr: 90.7
-    lim: 0.6
+    nrf: 87.8
+    nr: 88.3
+    lim: 0.5
     penalties:
       satFat: 0.4
       freeSugar: 0
@@ -162,24 +162,24 @@ nutrition:
     estimatedShare: 0.41
     ratios:
       oligos: 6.783
-      fructose: 4.162
-      polyols: 2.25
+      fructose: 4.163
+      polyols: 2.419
       lactose: 0
     perServing:
       fructan_g: 1.357
       gos_g: 0
       excessFructose_g: 0.624
       lactose_g: 0
-      sorbitol_g: 0.45
+      sorbitol_g: 0.484
       mannitol_g: 0.248
-      total_g: 2.678
+      total_g: 2.712
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

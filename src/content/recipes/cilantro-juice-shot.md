@@ -26,8 +26,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 12
-    energyKj: 50
+    energyKcal: 11
+    energyKj: 48
     protein_g: 1.4
     fat_g: 0.3
     satFat_g: 0
@@ -50,32 +50,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 10
     band: excellent
-    nrf: 479.7
-    nr: 500.8
-    lim: 21
+    nrf: 395.2
+    nr: 417.1
+    lim: 21.9
     penalties:
       satFat: 0.4
-      freeSugar: 9.6
-      sodium: 11
-    coverage: 1
+      freeSugar: 10
+      sodium: 11.5
+    coverage: 0
     energySources:
       - name: "cilantro"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 170
     vitA: 25
     vitC: 20
     copper: 17
     manganese: 12
-    vitE: 11
     folate: 10
   processing:
     minimallyProcessedPct: 100

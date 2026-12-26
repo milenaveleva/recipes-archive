@@ -115,9 +115,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1463
-    protein_g: 9.7
+    energyKcal: 351
+    energyKj: 1469
+    protein_g: 9.6
     fat_g: 22.6
     satFat_g: 5.7
     carbs_g: 29.9
@@ -145,9 +145,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.7
-    nr: 32.9
-    lim: 12.2
+    nrf: 20.6
+    nr: 32.7
+    lim: 12.1
     penalties:
       satFat: 8.1
       freeSugar: 3.1
@@ -155,9 +155,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plain hazelnut butter"
-        pct: 37
+        pct: 39
       - name: "whole-wheat flour"
-        pct: 26
+        pct: 25
       - name: "cream cheese"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,8 +178,8 @@ nutrition:
     pantothenicAcid: 12
     vitB6: 12
   processing:
-    minimallyProcessedPct: 77.7
-    ultraProcessedPct: 20.7
+    minimallyProcessedPct: 77.9
+    ultraProcessedPct: 20.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -189,21 +189,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.31
-    estimatedShare: 0.002
+    load: 2.307
+    estimatedShare: 0
     ratios:
       oligos: 1.808
       fructose: 2.307
-      polyols: 0.003
+      polyols: 0
       lactose: 0.743
     perServing:
       fructan_g: 0.424
       gos_g: 0.118
       excessFructose_g: 0.346
       lactose_g: 0.743
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.632
+      total_g: 1.631
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

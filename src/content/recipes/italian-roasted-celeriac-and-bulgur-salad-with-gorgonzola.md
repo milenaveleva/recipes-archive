@@ -114,8 +114,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 739
-    energyKj: 3091
+    energyKcal: 736
+    energyKj: 3079
     protein_g: 22.2
     fat_g: 39
     satFat_g: 9.6
@@ -133,7 +133,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -146,7 +146,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 21.5
-    nr: 31.5
+    nr: 31.6
     lim: 10.1
     penalties:
       satFat: 6.5
@@ -172,8 +172,8 @@ nutrition:
     magnesium: 34
     vitB6: 31
     vitE: 26
+    pantothenicAcid: 24
     thiamin: 23
-    pantothenicAcid: 23
     calcium: 22
     iron: 22
     folate: 20
@@ -184,7 +184,7 @@ nutrition:
     vitB12: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 83.9
+    minimallyProcessedPct: 83.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -194,20 +194,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 13.75
-    estimatedShare: 0
+    estimatedShare: 0.052
     ratios:
       oligos: 4.354
-      fructose: 3.179
+      fructose: 4.012
       polyols: 13.75
       lactose: 0
     perServing:
       fructan_g: 0.927
       gos_g: 0.355
-      excessFructose_g: 0.477
+      excessFructose_g: 0.602
       lactose_g: 0
-      sorbitol_g: 0.275
+      sorbitol_g: 0.151
       mannitol_g: 2.75
-      total_g: 4.784
+      total_g: 4.786
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -223,7 +223,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -68,8 +68,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 723
+    energyKcal: 171
+    energyKj: 714
     protein_g: 2.3
     fat_g: 14.2
     satFat_g: 4.4
@@ -98,17 +98,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.2
-    nr: 30.2
-    lim: 17.9
+    nrf: 12.4
+    nr: 30.6
+    lim: 18.2
     penalties:
-      satFat: 12.7
-      freeSugar: 5.1
+      satFat: 12.8
+      freeSugar: 5.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 23
       - name: "unsalted pistachios"
@@ -122,8 +122,8 @@ nutrition:
     iron: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 42.2
-    ultraProcessedPct: 57.8
+    minimallyProcessedPct: 43
+    ultraProcessedPct: 57
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -155,7 +155,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

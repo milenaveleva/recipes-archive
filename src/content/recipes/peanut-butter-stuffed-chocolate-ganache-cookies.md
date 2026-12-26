@@ -64,7 +64,7 @@ ingredients:
     item: olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 426 g light brown sugar
@@ -146,11 +146,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1355
+    energyKcal: 337
+    energyKj: 1409
     protein_g: 5.9
     fat_g: 18.6
-    satFat_g: 4.3
+    satFat_g: 4.4
     carbs_g: 37.2
     fiber_g: 2.2
     sugar_g: 23.8
@@ -177,31 +177,31 @@ nutrition:
     score: 2
     band: poor
     nrf: -0.4
-    nr: 20.4
-    lim: 20.8
+    nr: 19.8
+    lim: 20.1
     penalties:
-      satFat: 6.6
-      freeSugar: 13.5
+      satFat: 6.5
+      freeSugar: 13
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
         pct: 31
-      - name: "light brown sugar"
-        pct: 16
       - name: "semisweet chocolate"
+        pct: 17
+      - name: "light brown sugar"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
     niacin: 24
+    vitE: 19
     copper: 19
-    vitE: 18
     magnesium: 15
   processing:
-    minimallyProcessedPct: 82.7
-    ultraProcessedPct: 17.3
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 18.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -232,7 +232,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -123,7 +123,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 321
-    energyKj: 1343
+    energyKj: 1344
     protein_g: 9.4
     fat_g: 23
     satFat_g: 3
@@ -165,7 +165,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 47
       - name: "hemp hearts"
-        pct: 17
+        pct: 18
       - name: "corn nuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -188,7 +188,7 @@ nutrition:
     pantothenicAcid: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 97
+    minimallyProcessedPct: 96.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -202,30 +202,27 @@ nutrition:
     ratios:
       oligos: 0.673
       fructose: 0.273
-      polyols: 0.308
+      polyols: 0.295
       lactose: 0.007
     perServing:
       fructan_g: 0.095
       gos_g: 0.102
       excessFructose_g: 0.041
       lactose_g: 0.007
-      sorbitol_g: 0.062
+      sorbitol_g: 0.059
       mannitol_g: 0
-      total_g: 0.306
+      total_g: 0.303
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

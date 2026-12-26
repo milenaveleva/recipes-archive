@@ -70,8 +70,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 954
+    energyKcal: 223
+    energyKj: 935
     protein_g: 4.4
     fat_g: 1.2
     satFat_g: 0.2
@@ -94,28 +94,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 8
     band: high
-    nrf: 89.2
-    nr: 128.4
-    lim: 39.1
+    nrf: 85.3
+    nr: 125.3
+    lim: 40
     penalties:
       satFat: 0.4
-      freeSugar: 34.8
-      sodium: 3.9
-    coverage: 1
+      freeSugar: 35.6
+      sodium: 4
+    coverage: 0.01
     energySources:
       - name: "apple"
-        pct: 35
+        pct: 36
       - name: "carrots"
-        pct: 29
+        pct: 27
       - name: "beetroot"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -123,7 +123,6 @@ nutrition:
     folate: 39
     manganese: 39
     vitC: 38
-    vitK: 34
     copper: 32
     vitB6: 26
     potassium: 25
@@ -132,7 +131,6 @@ nutrition:
     riboflavin: 18
     pantothenicAcid: 17
     magnesium: 15
-    vitE: 13
     phosphorus: 11
     iron: 10
   processing:
@@ -145,29 +143,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 43.129
-    estimatedShare: 0
+    load: 45.177
+    estimatedShare: 0.028
     ratios:
-      oligos: 5.094
-      fructose: 40.617
-      polyols: 2.512
+      oligos: 5.115
+      fructose: 40.551
+      polyols: 9.437
       lactose: 0
     perServing:
-      fructan_g: 0.932
+      fructan_g: 0.936
       gos_g: 0.087
-      excessFructose_g: 6.093
+      excessFructose_g: 6.083
       lactose_g: 0
-      sorbitol_g: 0.502
-      mannitol_g: 0.364
-      total_g: 7.978
+      sorbitol_g: 0.925
+      mannitol_g: 1.887
+      total_g: 9.918
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

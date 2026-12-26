@@ -83,7 +83,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -140,19 +140,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 561
-    energyKj: 2349
-    protein_g: 27.9
-    fat_g: 29.8
-    satFat_g: 11.5
+    energyKcal: 539
+    energyKj: 2256
+    protein_g: 27.3
+    fat_g: 29.4
+    satFat_g: 11.4
     carbs_g: 47.1
     fiber_g: 8
     sugar_g: 6.3
     sodium_mg: 744
     availableCarb_g: 34.6
   glycemic:
-    gi: 55
-    gl: 21
+    gi: 54
+    gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -171,13 +171,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.5
-    nr: 55.5
-    lim: 16
+    nrf: 40.8
+    nr: 57.4
+    lim: 16.6
     penalties:
-      satFat: 10.2
+      satFat: 10.6
       freeSugar: 0
-      sodium: 5.8
+      sodium: 6
     coverage: 1
     energySources:
       - name: "Trappista cheese"
@@ -185,16 +185,16 @@ nutrition:
       - name: "potatoes"
         pct: 17
       - name: "celeriac"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 131
+    vitK: 130
     phosphorus: 56
     vitC: 50
     vitB6: 49
     copper: 49
-    niacin: 47
+    niacin: 46
     calcium: 43
     riboflavin: 41
     selenium: 40
@@ -211,8 +211,8 @@ nutrition:
     thiamin: 19
     folate: 19
   processing:
-    minimallyProcessedPct: 61
-    ultraProcessedPct: 39
+    minimallyProcessedPct: 60.8
+    ultraProcessedPct: 39.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -224,20 +224,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 22
-    estimatedShare: 0.001
+    estimatedShare: 0.053
     ratios:
       oligos: 6.912
-      fructose: 1.557
+      fructose: 2.891
       polyols: 22
       lactose: 0.158
     perServing:
       fructan_g: 1.154
       gos_g: 0.3
-      excessFructose_g: 0.234
+      excessFructose_g: 0.434
       lactose_g: 0.158
-      sorbitol_g: 0.443
+      sorbitol_g: 0.245
       mannitol_g: 4.4
-      total_g: 6.688
+      total_g: 6.69
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -245,10 +245,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

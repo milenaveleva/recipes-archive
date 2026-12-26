@@ -86,8 +86,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 244
-    energyKj: 1022
+    energyKcal: 242
+    energyKj: 1014
     protein_g: 5.9
     fat_g: 11
     satFat_g: 1.4
@@ -116,9 +116,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.9
-    nr: 35.5
-    lim: 6.6
+    nrf: 29.1
+    nr: 35.8
+    lim: 6.7
     penalties:
       satFat: 2.9
       freeSugar: 2.9
@@ -126,11 +126,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
+        pct: 40
       - name: "cold-pressed sunflower oil"
-        pct: 33
+        pct: 34
       - name: "ripe bananas"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -159,25 +159,25 @@ nutrition:
     ratios:
       oligos: 1.926
       fructose: 1.468
-      polyols: 0
+      polyols: 0.025
       lactose: 0
     perServing:
       fructan_g: 0.419
       gos_g: 0.099
       excessFructose_g: 0.22
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.005
       mannitol_g: 0
-      total_g: 0.738
+      total_g: 0.743
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -141,7 +141,7 @@ nutrition:
     carbs_g: 19.8
     fiber_g: 3.3
     sugar_g: 12.5
-    sodium_mg: 633
+    sodium_mg: 636
     availableCarb_g: 16.5
   glycemic:
     gi: 37
@@ -157,25 +157,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 60.7
-    nr: 90.6
-    lim: 29.9
+    nrf: 59.9
+    nr: 89.9
+    lim: 30
     penalties:
       satFat: 8
       freeSugar: 5.8
-      sodium: 16.1
+      sodium: 16.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 35
       - name: "carrots"
-        pct: 24
+        pct: 23
       - name: "fat-free Greek yogurt"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,13 +183,15 @@ nutrition:
   micronutrients:
     vitA: 89
     vitK: 17
-    vitE: 15
+    vitE: 12
     vitC: 11
     vitB6: 11
     niacin: 10
+    potassium: 10
+    copper: 10
   processing:
-    minimallyProcessedPct: 93.5
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 93.3
+    ultraProcessedPct: 6.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -200,21 +202,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.18
+    load: 7.191
     estimatedShare: 0.235
     ratios:
-      oligos: 7.18
+      oligos: 7.191
       fructose: 1.889
-      polyols: 1
+      polyols: 5.185
       lactose: 0.007
     perServing:
-      fructan_g: 1.359
+      fructan_g: 1.362
       gos_g: 0.08
       excessFructose_g: 0.283
       lactose_g: 0.007
-      sorbitol_g: 0
-      mannitol_g: 0.2
-      total_g: 1.929
+      sorbitol_g: 0.108
+      mannitol_g: 1.037
+      total_g: 2.876
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -222,7 +224,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -115,8 +115,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1152
+    energyKcal: 282
+    energyKj: 1179
     protein_g: 22.6
     fat_g: 8.9
     satFat_g: 1.3
@@ -124,7 +124,7 @@ nutrition:
     fiber_g: 10.8
     sugar_g: 14.8
     sodium_mg: 91
-    availableCarb_g: 22.3
+    availableCarb_g: 22.4
   glycemic:
     gi: 43
     gl: 8
@@ -139,27 +139,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 8
     band: high
-    nrf: 81.5
-    nr: 89.9
-    lim: 8.3
+    nrf: 79.7
+    nr: 87.8
+    lim: 8.1
     penalties:
       satFat: 2.3
-      freeSugar: 4.6
+      freeSugar: 4.5
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "frozen shelled edamame"
-        pct: 71
-      - name: "honey"
-        pct: 8
+        pct: 70
       - name: "English cucumber"
+        pct: 9
+      - name: "honey"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -197,7 +197,7 @@ nutrition:
     ratios:
       oligos: 13.109
       fructose: 6.802
-      polyols: 0.753
+      polyols: 0.053
       lactose: 0
     perServing:
       fructan_g: 2.091
@@ -205,8 +205,8 @@ nutrition:
       excessFructose_g: 1.02
       lactose_g: 0
       sorbitol_g: 0.003
-      mannitol_g: 0.151
-      total_g: 4.053
+      mannitol_g: 0.011
+      total_g: 3.914
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -214,7 +214,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 300
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 2 balls burrata (125 g each)
@@ -111,23 +111,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1845
-    protein_g: 14.4
-    fat_g: 33.8
+    energyKcal: 444
+    energyKj: 1856
+    protein_g: 14.5
+    fat_g: 33.9
     satFat_g: 12.2
-    carbs_g: 22.2
-    fiber_g: 7.1
-    sugar_g: 11.9
-    sodium_mg: 164
-    availableCarb_g: 14.9
+    carbs_g: 23.7
+    fiber_g: 6.9
+    sugar_g: 12.7
+    sodium_mg: 163
+    availableCarb_g: 16.6
   glycemic:
-    gi: 41
+    gi: 40
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 67
   nutriScore:
     grade: B
     points: 2
@@ -142,17 +142,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.5
-    nr: 40.4
-    lim: 16.9
+    nrf: 26.2
+    nr: 43.1
+    lim: 16.8
     penalties:
       satFat: 13.8
-      freeSugar: 1.5
+      freeSugar: 1.4
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "balls burrata"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 27
       - name: "roasted pistachios"
@@ -163,21 +163,20 @@ nutrition:
     copper: 36
     vitK: 33
     manganese: 33
-    vitC: 27
-    vitE: 27
+    vitC: 31
+    vitE: 30
     niacin: 24
+    vitA: 23
     vitB6: 22
-    vitA: 19
     thiamin: 15
     calcium: 15
-    potassium: 14
-    magnesium: 13
+    potassium: 15
+    magnesium: 14
     pantothenicAcid: 12
     folate: 12
-    iron: 10
   processing:
-    minimallyProcessedPct: 54.6
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 55.1
+    ultraProcessedPct: 3.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -187,26 +186,25 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.4
+    load: 4.404
     estimatedShare: 0.48
     ratios:
-      oligos: 4.4
+      oligos: 4.404
       fructose: 1.674
-      polyols: 0.836
+      polyols: 0.011
       lactose: 0.925
     perServing:
-      fructan_g: 0.597
+      fructan_g: 0.598
       gos_g: 0.448
       excessFructose_g: 0.251
       lactose_g: 0.925
-      sorbitol_g: 0.167
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.389
+      total_g: 2.225
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

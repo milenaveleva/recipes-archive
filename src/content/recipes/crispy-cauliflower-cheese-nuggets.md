@@ -63,26 +63,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 486
-    energyKj: 2032
-    protein_g: 30.7
-    fat_g: 24.8
+    energyKcal: 472
+    energyKj: 1975
+    protein_g: 29.3
+    fat_g: 24.7
     satFat_g: 14.1
-    carbs_g: 38.2
-    fiber_g: 7.1
-    sugar_g: 4.3
+    carbs_g: 37.5
+    fiber_g: 6.9
+    sugar_g: 4
     sodium_mg: 723
-    availableCarb_g: 28.6
+    availableCarb_g: 28.4
   glycemic:
-    gi: 57
+    gi: 58
     gl: 18
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -94,19 +94,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 61
-    lim: 21
+    nrf: 40.3
+    nr: 61.9
+    lim: 21.6
     penalties:
-      satFat: 14.5
+      satFat: 14.9
       freeSugar: 0
-      sodium: 6.5
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "edam"
-        pct: 56
+        pct: 55
       - name: "whole-grain cornmeal crumbs"
-        pct: 28
+        pct: 29
       - name: "cauliflower"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -116,8 +116,8 @@ nutrition:
     calcium: 52
     phosphorus: 49
     selenium: 47
-    niacin: 46
     riboflavin: 44
+    niacin: 44
     zinc: 39
     vitB12: 34
     pantothenicAcid: 28
@@ -133,8 +133,8 @@ nutrition:
     iron: 15
     potassium: 15
   processing:
-    minimallyProcessedPct: 44.4
-    ultraProcessedPct: 55.6
+    minimallyProcessedPct: 44.6
+    ultraProcessedPct: 55.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -147,18 +147,18 @@ nutrition:
     load: 24.649
     estimatedShare: 0
     ratios:
-      oligos: 0.836
+      oligos: 0.848
       fructose: 1.038
       polyols: 24.649
       lactose: 0
     perServing:
-      fructan_g: 0.144
+      fructan_g: 0.146
       gos_g: 0.024
       excessFructose_g: 0.156
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 4.93
-      total_g: 5.253
+      total_g: 5.256
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

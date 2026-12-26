@@ -105,8 +105,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 993
+    energyKcal: 239
+    energyKj: 999
     protein_g: 6.7
     fat_g: 2.7
     satFat_g: 0.6
@@ -135,21 +135,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.4
-    nr: 31.9
-    lim: 19.5
+    nrf: 12.3
+    nr: 31.7
+    lim: 19.4
     penalties:
       satFat: 1.3
-      freeSugar: 16.2
+      freeSugar: 16.1
       sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 44
+        pct: 41
       - name: "honey"
-        pct: 30
+        pct: 32
       - name: "cherries"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -172,28 +172,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.025
-    estimatedShare: 0
+    load: 11.646
+    estimatedShare: 0.368
     ratios:
       oligos: 2.042
       fructose: 8.108
-      polyols: 2.917
+      polyols: 3.539
       lactose: 0
     perServing:
       fructan_g: 0.441
       gos_g: 0.107
       excessFructose_g: 1.216
       lactose_g: 0
-      sorbitol_g: 0.583
+      sorbitol_g: 0.708
       mannitol_g: 0
-      total_g: 2.347
+      total_g: 2.471
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

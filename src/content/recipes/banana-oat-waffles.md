@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 99
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp light brown sugar, firmly packed
@@ -125,19 +125,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1287
-    protein_g: 8.3
-    fat_g: 10.9
-    satFat_g: 2.3
-    carbs_g: 46.1
-    fiber_g: 3.2
-    sugar_g: 12.9
+    energyKcal: 304
+    energyKj: 1273
+    protein_g: 8.1
+    fat_g: 10.7
+    satFat_g: 2.2
+    carbs_g: 45.2
+    fiber_g: 3.1
+    sugar_g: 12.8
     sodium_mg: 404
-    availableCarb_g: 42.9
+    availableCarb_g: 42.1
   glycemic:
     gi: 65
-    gl: 28
+    gl: 27
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -155,42 +155,41 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.1
-    nr: 32.9
-    lim: 13.8
+    nrf: 18.4
+    nr: 32.4
+    lim: 13.9
     penalties:
       satFat: 3.7
-      freeSugar: 4.4
-      sodium: 5.7
+      freeSugar: 4.5
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 29
-      - name: "rolled oats"
-        pct: 20
       - name: "extra virgin olive oil"
         pct: 20
+      - name: "rolled oats"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 46
-    phosphorus: 32
+    manganese: 65
+    phosphorus: 36
     calcium: 20
-    niacin: 18
-    vitB6: 16
-    magnesium: 16
+    niacin: 19
+    vitB6: 18
+    pantothenicAcid: 17
+    copper: 16
     riboflavin: 15
+    magnesium: 15
     vitE: 14
-    pantothenicAcid: 14
-    selenium: 12
-    thiamin: 10
+    thiamin: 14
+    zinc: 14
+    selenium: 14
     vitB12: 10
-    iron: 10
-    zinc: 10
-    copper: 10
   processing:
-    minimallyProcessedPct: 91.9
-    ultraProcessedPct: 8.1
+    minimallyProcessedPct: 91.6
+    ultraProcessedPct: 8.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -200,21 +199,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.746
+    load: 0.771
     estimatedShare: 0
     ratios:
-      oligos: 0.746
+      oligos: 0.771
       fructose: 0.001
-      polyols: 0
+      polyols: 0.014
       lactose: 0
     perServing:
-      fructan_g: 0.124
-      gos_g: 0.066
+      fructan_g: 0.133
+      gos_g: 0.065
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.191
+      total_g: 0.201
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -225,8 +224,11 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

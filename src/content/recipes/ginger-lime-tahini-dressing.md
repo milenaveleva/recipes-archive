@@ -91,8 +91,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 105
-    energyKj: 439
+    energyKcal: 110
+    energyKj: 462
     protein_g: 3.4
     fat_g: 7.3
     satFat_g: 1
@@ -122,19 +122,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.8
-    nr: 32.1
-    lim: 21.3
+    nrf: 10.3
+    nr: 30.6
+    lim: 20.3
     penalties:
-      satFat: 4.9
-      freeSugar: 5.9
-      sodium: 10.5
+      satFat: 4.6
+      freeSugar: 5.6
+      sodium: 10
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 81
+        pct: 80
       - name: "honey"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -157,13 +157,13 @@ nutrition:
     estimatedShare: 0.271
     ratios:
       oligos: 1.645
-      fructose: 1.278
+      fructose: 1.275
       polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 0.271
       gos_g: 0.153
-      excessFructose_g: 0.192
+      excessFructose_g: 0.191
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0

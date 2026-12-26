@@ -53,23 +53,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 37
-    energyKj: 156
+    energyKcal: 36
+    energyKj: 152
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 9.5
-    fiber_g: 0.9
-    sugar_g: 7.9
+    carbs_g: 9.1
+    fiber_g: 0.8
+    sugar_g: 7.8
     sodium_mg: 36
-    availableCarb_g: 8.7
+    availableCarb_g: 8.4
   glycemic:
     gi: 58
     gl: 5
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 7
@@ -83,26 +83,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8
-    nr: 31.4
-    lim: 39.4
+    nrf: -9.4
+    nr: 30.9
+    lim: 40.3
     penalties:
       satFat: 0.1
-      freeSugar: 35.1
-      sodium: 4.2
+      freeSugar: 35.9
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 68
+        pct: 72
       - name: "fresh cranberries"
-        pct: 21
+        pct: 17
       - name: "prepared horseradish"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 89
-    ultraProcessedPct: 11
+    minimallyProcessedPct: 88.5
+    ultraProcessedPct: 11.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -131,7 +131,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

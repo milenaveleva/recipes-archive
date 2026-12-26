@@ -129,8 +129,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 597
-    energyKj: 2497
+    energyKcal: 581
+    energyKj: 2433
     protein_g: 16.2
     fat_g: 16.8
     satFat_g: 2.6
@@ -159,19 +159,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.4
-    nr: 31.4
-    lim: 7
+    nrf: 25
+    nr: 32.2
+    lim: 7.2
     penalties:
-      satFat: 2.2
-      freeSugar: 4.3
+      satFat: 2.3
+      freeSugar: 4.4
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 52
+        pct: 50
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "apples"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -206,21 +206,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.067
+    load: 38.968
     estimatedShare: 0
     ratios:
       oligos: 4.164
       fructose: 36.063
-      polyols: 2.004
+      polyols: 2.905
       lactose: 0
     perServing:
       fructan_g: 0.927
       gos_g: 0.322
       excessFructose_g: 5.409
       lactose_g: 0
-      sorbitol_g: 0.401
+      sorbitol_g: 0.581
       mannitol_g: 0
-      total_g: 7.059
+      total_g: 7.239
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

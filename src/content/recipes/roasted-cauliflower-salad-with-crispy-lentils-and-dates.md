@@ -289,16 +289,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1173
-    protein_g: 13.9
+    energyKcal: 281
+    energyKj: 1174
+    protein_g: 13.8
     fat_g: 7.1
     satFat_g: 1
-    carbs_g: 47.4
+    carbs_g: 46.7
     fiber_g: 11
     sugar_g: 17.3
     sodium_mg: 177
-    availableCarb_g: 34.8
+    availableCarb_g: 34
   glycemic:
     gi: 31
     gl: 10
@@ -320,8 +320,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 74.8
-    nr: 79.6
+    nrf: 74.6
+    nr: 79.5
     lim: 4.8
     penalties:
       satFat: 1.8
@@ -330,11 +330,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "green lentils"
-        pct: 33
+        pct: 31
       - name: "tahini"
-        pct: 24
+        pct: 25
       - name: "Medjool dates"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -365,21 +365,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.051
-    estimatedShare: 0.417
+    load: 17.032
+    estimatedShare: 0.416
     ratios:
-      oligos: 17.051
+      oligos: 17.032
       fructose: 1.416
       polyols: 16.198
       lactose: 0
     perServing:
-      fructan_g: 2.882
+      fructan_g: 2.878
       gos_g: 0.72
       excessFructose_g: 0.212
       lactose_g: 0
       sorbitol_g: 0.096
       mannitol_g: 3.24
-      total_g: 7.15
+      total_g: 7.145
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -389,7 +389,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

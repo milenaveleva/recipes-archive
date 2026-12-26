@@ -46,7 +46,7 @@ ingredients:
     item: lemon zest
     grams: 4
     milliliters: 9.85784
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 5 egg whites, from about 6 eggs
@@ -84,16 +84,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1246
+    energyKcal: 299
+    energyKj: 1252
     protein_g: 4.8
     fat_g: 19.4
     satFat_g: 2.3
-    carbs_g: 27
-    fiber_g: 2.2
+    carbs_g: 27.4
+    fiber_g: 2.3
     sugar_g: 17.5
     sodium_mg: 28
-    availableCarb_g: 24.7
+    availableCarb_g: 25.1
   glycemic:
     gi: 65
     gl: 16
@@ -114,12 +114,12 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.3
+    nrf: 12.4
     nr: 27.7
     lim: 15.3
     penalties:
       satFat: 3.8
-      freeSugar: 11.1
+      freeSugar: 11
       sodium: 0.4
     coverage: 1
     energySources:
@@ -151,17 +151,17 @@ nutrition:
     estimatedShare: 0.484
     ratios:
       oligos: 0.894
-      fructose: 0.261
+      fructose: 0.263
       polyols: 0.04
       lactose: 0.011
     perServing:
       fructan_g: 0.189
       gos_g: 0.022
-      excessFructose_g: 0.039
+      excessFructose_g: 0.04
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0.008
-      total_g: 0.268
+      total_g: 0.269
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -155,7 +155,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 15 g coriander, fresh
@@ -180,16 +180,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 545
-    energyKj: 2278
-    protein_g: 11.9
-    fat_g: 17.9
-    satFat_g: 2.4
-    carbs_g: 89
-    fiber_g: 10.3
-    sugar_g: 15.7
+    energyKcal: 508
+    energyKj: 2126
+    protein_g: 11.8
+    fat_g: 14.2
+    satFat_g: 1.8
+    carbs_g: 88.8
+    fiber_g: 10.2
+    sugar_g: 15.6
     sodium_mg: 879
-    availableCarb_g: 78
+    availableCarb_g: 77.9
   glycemic:
     gi: 60
     gl: 46
@@ -211,45 +211,45 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.7
-    nr: 71.2
-    lim: 9.5
+    nrf: 66
+    nr: 75.6
+    lim: 9.6
     penalties:
-      satFat: 2.2
+      satFat: 1.8
       freeSugar: 0.3
-      sodium: 7
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
-        pct: 54
+        pct: 56
       - name: "sunflower oil"
-        pct: 17
+        pct: 18
       - name: "canned chopped peeled tomatoes"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 135
+    vitC: 141
     manganese: 124
     niacin: 66
     copper: 66
-    vitE: 63
-    vitB6: 57
-    thiamin: 48
+    vitB6: 58
+    vitE: 54
+    thiamin: 49
     vitA: 38
     magnesium: 36
-    pantothenicAcid: 29
+    pantothenicAcid: 33
     vitK: 28
     phosphorus: 28
     selenium: 28
     riboflavin: 27
-    potassium: 25
+    potassium: 26
     zinc: 24
     iron: 22
     folate: 18
   processing:
-    minimallyProcessedPct: 85.9
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 90.9
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -263,17 +263,17 @@ nutrition:
     estimatedShare: 0.199
     ratios:
       oligos: 10.784
-      fructose: 4.664
-      polyols: 0.275
+      fructose: 4.745
+      polyols: 0.203
       lactose: 0
     perServing:
       fructan_g: 2.015
       gos_g: 0.158
-      excessFructose_g: 0.7
+      excessFructose_g: 0.712
       lactose_g: 0
-      sorbitol_g: 0.055
+      sorbitol_g: 0.041
       mannitol_g: 0
-      total_g: 2.928
+      total_g: 2.926
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

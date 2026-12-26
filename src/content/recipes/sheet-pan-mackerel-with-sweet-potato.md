@@ -150,16 +150,16 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1728
-    protein_g: 27.7
-    fat_g: 21
-    satFat_g: 4.4
-    carbs_g: 31.2
-    fiber_g: 6.3
-    sugar_g: 10.6
+    energyKcal: 375
+    energyKj: 1567
+    protein_g: 26.5
+    fat_g: 17.7
+    satFat_g: 3.6
+    carbs_g: 31
+    fiber_g: 6.2
+    sugar_g: 10.5
     sodium_mg: 162
-    availableCarb_g: 23.8
+    availableCarb_g: 23.7
   glycemic:
     gi: 58
     gl: 12
@@ -174,26 +174,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 8
+    score: 9
     band: high
-    nrf: 101.9
-    nr: 109
-    lim: 7.1
+    nrf: 112.6
+    nr: 119.4
+    lim: 6.8
     penalties:
-      satFat: 5.3
+      satFat: 4.8
       freeSugar: 0.1
-      sodium: 1.7
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "raw mackerel fillets"
-        pct: 60
+        pct: 55
       - name: "sweet potato"
-        pct: 10
+        pct: 11
       - name: "rapeseed oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -201,8 +201,8 @@ nutrition:
   micronutrients:
     vitB12: 327
     vitC: 202
-    niacin: 110
     vitK: 109
+    niacin: 108
     selenium: 102
     vitD: 77
     vitB6: 65
@@ -234,17 +234,17 @@ nutrition:
     estimatedShare: 0.032
     ratios:
       oligos: 18.902
-      fructose: 3.369
-      polyols: 1.793
+      fructose: 3.344
+      polyols: 1.669
       lactose: 0.168
     perServing:
       fructan_g: 3.568
       gos_g: 0.213
-      excessFructose_g: 0.505
+      excessFructose_g: 0.502
       lactose_g: 0.168
-      sorbitol_g: 0.359
+      sorbitol_g: 0.334
       mannitol_g: 0
-      total_g: 4.812
+      total_g: 4.784
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

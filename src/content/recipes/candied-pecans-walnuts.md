@@ -44,8 +44,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 310
+    energyKcal: 77
+    energyKj: 321
     protein_g: 0.8
     fat_g: 6
     satFat_g: 0.5
@@ -75,12 +75,12 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.2
-    nr: 15.1
-    lim: 14.9
+    nr: 14.6
+    lim: 14.4
     penalties:
-      satFat: 3.5
-      freeSugar: 11.3
-      sodium: 0.2
+      satFat: 3.4
+      freeSugar: 10.9
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "pecan halves"

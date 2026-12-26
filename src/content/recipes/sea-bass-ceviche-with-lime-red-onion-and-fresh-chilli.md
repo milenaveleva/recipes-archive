@@ -54,7 +54,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 20 g coriander, fresh
@@ -102,23 +102,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1666
-    protein_g: 26.7
-    fat_g: 19.1
-    satFat_g: 2.4
-    carbs_g: 32.7
-    fiber_g: 3.4
-    sugar_g: 4.3
+    energyKcal: 371
+    energyKj: 1552
+    protein_g: 26.8
+    fat_g: 15.4
+    satFat_g: 1.8
+    carbs_g: 33.1
+    fiber_g: 3.5
+    sugar_g: 4.5
     sodium_mg: 95
-    availableCarb_g: 29.3
+    availableCarb_g: 29.6
   glycemic:
     gi: 43
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -3
@@ -126,26 +126,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 35.8
-    nr: 40.8
-    lim: 5
+    nrf: 40.5
+    nr: 45.1
+    lim: 4.6
     penalties:
-      satFat: 3
-      freeSugar: 0.9
-      sodium: 1
+      satFat: 2.5
+      freeSugar: 1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "tortilla chips"
-        pct: 45
+        pct: 50
       - name: "fresh sea bass fillet"
-        pct: 30
-      - name: "red chilli"
+        pct: 31
+      - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -153,20 +153,21 @@ nutrition:
     selenium: 84
     niacin: 42
     vitD: 35
-    vitB6: 34
-    vitE: 27
-    vitK: 25
-    pantothenicAcid: 24
+    vitB6: 35
+    vitK: 26
+    pantothenicAcid: 25
+    vitE: 24
     magnesium: 22
     phosphorus: 22
+    vitC: 20
     vitB12: 16
     thiamin: 15
     riboflavin: 15
     choline: 15
-    vitC: 14
-    potassium: 12
+    potassium: 13
+    copper: 10
   processing:
-    minimallyProcessedPct: 46.5
+    minimallyProcessedPct: 49.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -179,17 +180,17 @@ nutrition:
     estimatedShare: 0
     ratios:
       oligos: 4.704
-      fructose: 1.217
-      polyols: 0.375
+      fructose: 1.298
+      polyols: 0.027
       lactose: 0
     perServing:
       fructan_g: 0.887
       gos_g: 0.054
-      excessFructose_g: 0.183
+      excessFructose_g: 0.195
       lactose_g: 0
-      sorbitol_g: 0.016
-      mannitol_g: 0.075
-      total_g: 1.215
+      sorbitol_g: 0.002
+      mannitol_g: 0.005
+      total_g: 1.143
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -199,7 +200,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

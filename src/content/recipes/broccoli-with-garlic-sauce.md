@@ -120,23 +120,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 629
-    protein_g: 5.4
-    fat_g: 4.7
+    energyKcal: 148
+    energyKj: 617
+    protein_g: 5.2
+    fat_g: 4.6
     satFat_g: 0.8
-    carbs_g: 24.5
-    fiber_g: 4.8
-    sugar_g: 10.3
+    carbs_g: 23.8
+    fiber_g: 4.6
+    sugar_g: 10.2
     sodium_mg: 750
-    availableCarb_g: 19.1
+    availableCarb_g: 18.7
   glycemic:
     gi: 50
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 11
   nutriScore:
     grade: B
     points: 2
@@ -151,21 +151,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 106.2
-    nr: 140.7
-    lim: 34.4
+    nrf: 107.5
+    nr: 142.5
+    lim: 35
     penalties:
       satFat: 2.6
-      freeSugar: 10.1
-      sodium: 21.7
+      freeSugar: 10.3
+      sodium: 22.1
     coverage: 1
     energySources:
       - name: "broccoli florets"
         pct: 32
       - name: "coconut aminos"
-        pct: 29
+        pct: 27
       - name: "sesame seeds"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -184,7 +184,7 @@ nutrition:
     phosphorus: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 70.9
+    minimallyProcessedPct: 72.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -197,22 +197,21 @@ nutrition:
     estimatedShare: 0.273
     ratios:
       oligos: 5.251
-      fructose: 1.979
-      polyols: 2.859
+      fructose: 1.972
+      polyols: 2.638
       lactose: 0.299
     perServing:
       fructan_g: 0.806
       gos_g: 0.291
-      excessFructose_g: 0.297
+      excessFructose_g: 0.296
       lactose_g: 0.299
-      sorbitol_g: 0.572
+      sorbitol_g: 0.528
       mannitol_g: 0
-      total_g: 2.265
+      total_g: 2.22
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

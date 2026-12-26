@@ -76,8 +76,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1320
+    energyKcal: 317
+    energyKj: 1328
     protein_g: 5.7
     fat_g: 23.4
     satFat_g: 3.2
@@ -107,20 +107,20 @@ nutrition:
     score: 3
     band: low
     nrf: 5.2
-    nr: 19.8
-    lim: 14.6
+    nr: 19.7
+    lim: 14.5
     penalties:
-      satFat: 5.1
+      satFat: 5
       freeSugar: 9.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 35
       - name: "ground walnuts"
         pct: 28
       - name: "honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

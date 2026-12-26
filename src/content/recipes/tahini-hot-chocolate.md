@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 207
-    energyKj: 864
+    energyKcal: 212
+    energyKj: 885
     protein_g: 4.8
     fat_g: 11
     satFat_g: 1.9
@@ -101,17 +101,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.1
-    nr: 33.8
-    lim: 20.7
+    nrf: 12.8
+    nr: 33
+    lim: 20.2
     penalties:
-      satFat: 4.7
-      freeSugar: 11.7
-      sodium: 4.4
+      satFat: 4.5
+      freeSugar: 11.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 41
+        pct: 42
       - name: "maple syrup"
         pct: 25
       - name: "almond milk"
@@ -129,7 +129,7 @@ nutrition:
     niacin: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 81
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -163,6 +163,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

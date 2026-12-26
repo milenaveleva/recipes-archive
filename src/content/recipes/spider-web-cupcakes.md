@@ -147,8 +147,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 290
-    energyKj: 1212
+    energyKcal: 301
+    energyKj: 1260
     protein_g: 3.7
     fat_g: 17.4
     satFat_g: 6
@@ -177,19 +177,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.1
-    nr: 19.5
-    lim: 27.6
+    nrf: -7.8
+    nr: 18.8
+    lim: 26.6
     penalties:
-      satFat: 10.4
-      freeSugar: 16.3
-      sodium: 0.9
+      satFat: 10
+      freeSugar: 15.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "semisweet chocolate"
-        pct: 31
+        pct: 33
       - name: "white chocolate"
-        pct: 18
+        pct: 17
       - name: "canola oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -200,8 +200,8 @@ nutrition:
     vitE: 13
     magnesium: 11
   processing:
-    minimallyProcessedPct: 36.4
-    ultraProcessedPct: 63.6
+    minimallyProcessedPct: 35.3
+    ultraProcessedPct: 64.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -236,7 +236,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

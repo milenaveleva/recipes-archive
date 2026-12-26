@@ -80,8 +80,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1354
+    energyKcal: 333
+    energyKj: 1392
     protein_g: 3.9
     fat_g: 15.6
     satFat_g: 11.3
@@ -110,19 +110,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.9
-    nr: 54.1
-    lim: 29.2
+    nrf: 24.2
+    nr: 52.7
+    lim: 28.4
     penalties:
-      satFat: 17.5
-      freeSugar: 10
-      sodium: 1.8
+      satFat: 17
+      freeSugar: 9.7
+      sodium: 1.7
     coverage: 1
     energySources:
+      - name: "pineapple"
+        pct: 26
       - name: "coconut yogurt"
         pct: 26
-      - name: "pineapple"
-        pct: 25
       - name: "maple syrup"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,8 +141,8 @@ nutrition:
     iron: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 52.7
-    ultraProcessedPct: 41.2
+    minimallyProcessedPct: 52.9
+    ultraProcessedPct: 41.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

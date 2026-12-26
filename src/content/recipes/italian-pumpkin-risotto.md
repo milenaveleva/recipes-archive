@@ -83,7 +83,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -100,14 +100,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2277
-    protein_g: 17.3
-    fat_g: 21.3
+    energyKcal: 539
+    energyKj: 2255
+    protein_g: 17.2
+    fat_g: 21.1
     satFat_g: 6.3
     carbs_g: 71.8
     fiber_g: 3.5
-    sugar_g: 5.3
+    sugar_g: 5.1
     sodium_mg: 1258
     availableCarb_g: 68.3
   glycemic:
@@ -119,21 +119,21 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 25.3
-    nr: 41.4
-    lim: 16.2
+    nrf: 25.2
+    nr: 41.5
+    lim: 16.3
     penalties:
       satFat: 5.8
       freeSugar: 0.3
@@ -141,7 +141,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 53
+        pct: 52
       - name: "Parmesan cheese"
         pct: 19
       - name: "sunflower oil"
@@ -149,16 +149,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 138
+    manganese: 139
     niacin: 45
-    vitA: 42
+    vitA: 44
     copper: 40
-    vitE: 38
     phosphorus: 35
+    pantothenicAcid: 34
     magnesium: 34
+    vitE: 33
     vitB6: 32
     thiamin: 31
-    pantothenicAcid: 28
     calcium: 28
     zinc: 25
     riboflavin: 20
@@ -168,8 +168,8 @@ nutrition:
     potassium: 12
     selenium: 12
   processing:
-    minimallyProcessedPct: 78.4
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 2.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -183,22 +183,21 @@ nutrition:
     estimatedShare: 0.341
     ratios:
       oligos: 7.689
-      fructose: 0.097
+      fructose: 1.097
       polyols: 2.984
-      lactose: 0.038
+      lactose: 0.225
     perServing:
       fructan_g: 1.438
       gos_g: 0.116
-      excessFructose_g: 0.015
-      lactose_g: 0.038
+      excessFructose_g: 0.165
+      lactose_g: 0.225
       sorbitol_g: 0
       mannitol_g: 0.597
-      total_g: 2.204
+      total_g: 2.541
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

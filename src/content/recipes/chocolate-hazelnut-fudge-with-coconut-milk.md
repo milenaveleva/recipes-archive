@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 204
-    energyKj: 854
+    energyKcal: 202
+    energyKj: 847
     protein_g: 2.9
     fat_g: 16.6
     satFat_g: 7.2
@@ -94,20 +94,20 @@ nutrition:
     score: 4
     band: low
     nrf: 10.1
-    nr: 32.7
-    lim: 22.7
+    nr: 33
+    lim: 22.9
     penalties:
-      satFat: 17.5
-      freeSugar: 5
+      satFat: 17.7
+      freeSugar: 5.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 63
+        pct: 61
       - name: "shelled hazelnuts"
-        pct: 22
-      - name: "extra virgin olive oil"
-        pct: 7
+        pct: 23
+      - name: "reduced-fat coconut milk"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -117,8 +117,8 @@ nutrition:
     magnesium: 15
     vitE: 11
   processing:
-    minimallyProcessedPct: 30.2
-    ultraProcessedPct: 69.8
+    minimallyProcessedPct: 31.4
+    ultraProcessedPct: 68.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -81,8 +81,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1588
+    energyKcal: 380
+    energyKj: 1590
     protein_g: 5.6
     fat_g: 7.4
     satFat_g: 1.1
@@ -112,8 +112,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.2
-    nr: 83.3
+    nrf: 80.1
+    nr: 83.2
     lim: 3
     penalties:
       satFat: 1.4
@@ -122,7 +122,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 82
+        pct: 81
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,7 +178,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -127,18 +127,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 459
-    energyKj: 1921
+    energyKj: 1919
     protein_g: 11.4
     fat_g: 15.5
     satFat_g: 7.4
-    carbs_g: 73.5
+    carbs_g: 70.5
     fiber_g: 4.2
     sugar_g: 6
     sodium_mg: 341
-    availableCarb_g: 69.3
+    availableCarb_g: 66.3
   glycemic:
     gi: 49
-    gl: 33
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -158,7 +158,7 @@ nutrition:
     score: 4
     band: low
     nrf: 10.4
-    nr: 23.2
+    nr: 23.3
     lim: 12.8
     penalties:
       satFat: 8
@@ -167,9 +167,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "pad thai brown rice noodles"
-        pct: 62
+        pct: 60
       - name: "reduced-fat coconut milk"
-        pct: 14
+        pct: 15
       - name: "smooth peanut butter"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,8 +183,8 @@ nutrition:
     iron: 17
     vitE: 11
   processing:
-    minimallyProcessedPct: 83.4
-    ultraProcessedPct: 14.1
+    minimallyProcessedPct: 82.4
+    ultraProcessedPct: 15.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,17 +199,17 @@ nutrition:
     estimatedShare: 0.407
     ratios:
       oligos: 4.666
-      fructose: 1.572
+      fructose: 1.564
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.899
       gos_g: 0.104
-      excessFructose_g: 0.236
+      excessFructose_g: 0.235
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.239
+      total_g: 1.238
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

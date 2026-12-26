@@ -64,7 +64,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     fdcId: 92008112
     matchConfidence: medium
     cooking: fried
@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 629
-    energyKj: 2633
-    protein_g: 34.9
-    fat_g: 24
-    satFat_g: 10.2
+    energyKcal: 627
+    energyKj: 2622
+    protein_g: 34.7
+    fat_g: 23.3
+    satFat_g: 10.1
     carbs_g: 75.7
     fiber_g: 12
     sugar_g: 8.3
-    sodium_mg: 1284
-    availableCarb_g: 63.4
+    sodium_mg: 1286
+    availableCarb_g: 63.6
   glycemic:
     gi: 47
     gl: 28
@@ -123,8 +123,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -136,45 +136,45 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.6
-    nr: 43.7
+    nrf: 28.2
+    nr: 45.3
     lim: 17.1
     penalties:
-      satFat: 8.1
+      satFat: 8
       freeSugar: 0.1
       sodium: 8.9
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 45
+        pct: 46
       - name: "Parmesan cheese"
         pct: 33
       - name: "extra virgin olive oil"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 144
     manganese: 122
-    niacin: 97
-    copper: 76
-    phosphorus: 62
-    riboflavin: 53
+    niacin: 108
+    copper: 81
+    phosphorus: 65
+    riboflavin: 55
     calcium: 52
     pantothenicAcid: 50
     zinc: 48
-    vitB6: 35
-    magnesium: 34
-    thiamin: 31
-    iron: 25
+    magnesium: 38
+    vitB6: 37
+    thiamin: 35
+    iron: 29
+    potassium: 21
     folate: 19
     vitB12: 16
-    potassium: 16
     vitA: 15
-    vitE: 15
+    vitE: 11
   processing:
-    minimallyProcessedPct: 65.9
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 66
+    ultraProcessedPct: 1.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -189,16 +189,16 @@ nutrition:
     ratios:
       oligos: 24.489
       fructose: 1.137
-      polyols: 0.921
-      lactose: 0.075
+      polyols: 1.001
+      lactose: 0.45
     perServing:
       fructan_g: 4.851
       gos_g: 0.158
       excessFructose_g: 0.171
-      lactose_g: 0.075
+      lactose_g: 0.45
       sorbitol_g: 0.041
-      mannitol_g: 0.184
-      total_g: 5.48
+      mannitol_g: 0.2
+      total_g: 5.87
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
@@ -211,6 +211,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

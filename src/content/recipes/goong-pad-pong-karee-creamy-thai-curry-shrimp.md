@@ -148,19 +148,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 715
-    energyKj: 2991
-    protein_g: 37
-    fat_g: 26.9
-    satFat_g: 7.9
-    carbs_g: 84.1
-    fiber_g: 7.3
-    sugar_g: 13.1
+    energyKcal: 690
+    energyKj: 2889
+    protein_g: 35.6
+    fat_g: 26.6
+    satFat_g: 7.8
+    carbs_g: 81.1
+    fiber_g: 7.2
+    sugar_g: 13
     sodium_mg: 1038
-    availableCarb_g: 76
+    availableCarb_g: 73.1
   glycemic:
     gi: 67
-    gl: 49
+    gl: 47
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -172,26 +172,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.6
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 48.3
-    nr: 61.6
-    lim: 13.4
+    nrf: 48.9
+    nr: 62.8
+    lim: 13.8
     penalties:
-      satFat: 5.5
+      satFat: 5.7
       freeSugar: 1.6
-      sodium: 6.3
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 41
+        pct: 39
       - name: "sunflower oil"
-        pct: 17
+        pct: 18
       - name: "peeled shrimp"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -199,8 +199,8 @@ nutrition:
   micronutrients:
     manganese: 137
     vitC: 112
-    niacin: 80
-    vitE: 74
+    niacin: 79
+    vitE: 70
     vitK: 59
     selenium: 58
     copper: 51
@@ -219,8 +219,8 @@ nutrition:
     calcium: 20
     vitB12: 17
   processing:
-    minimallyProcessedPct: 92.7
-    ultraProcessedPct: 6.2
+    minimallyProcessedPct: 92
+    ultraProcessedPct: 6.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -254,9 +254,9 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

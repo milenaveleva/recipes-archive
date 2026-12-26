@@ -69,9 +69,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 731
-    protein_g: 5.5
+    energyKcal: 170
+    energyKj: 711
+    protein_g: 5.4
     fat_g: 10.4
     satFat_g: 2.4
     carbs_g: 14.8
@@ -99,19 +99,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.7
-    nr: 30.8
-    lim: 8.2
+    nrf: 23.2
+    nr: 31.6
+    lim: 8.4
     penalties:
-      satFat: 6.9
+      satFat: 7.1
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 40
       - name: "Gruyère cheese"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -125,7 +125,7 @@ nutrition:
     thiamin: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -139,7 +139,7 @@ nutrition:
     ratios:
       oligos: 0.956
       fructose: 0
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.215
@@ -155,7 +155,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

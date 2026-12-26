@@ -106,7 +106,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 23 g honey
@@ -120,13 +120,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 970
-    energyKj: 4059
-    protein_g: 41.4
+    energyKcal: 945
+    energyKj: 3952
+    protein_g: 40.6
     fat_g: 35.4
     satFat_g: 12.2
     carbs_g: 121.4
-    fiber_g: 14.2
+    fiber_g: 14.3
     sugar_g: 24.1
     sodium_mg: 130
     availableCarb_g: 107.2
@@ -150,17 +150,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.5
-    nr: 29.9
-    lim: 10.4
+    nrf: 20
+    nr: 30.6
+    lim: 10.7
     penalties:
-      satFat: 6.3
-      freeSugar: 3.5
+      satFat: 6.5
+      freeSugar: 3.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 48
+        pct: 46
       - name: "quark"
         pct: 20
       - name: "extra virgin olive oil"
@@ -169,17 +169,17 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 199
-    niacin: 88
+    niacin: 87
     selenium: 76
     copper: 70
-    thiamin: 55
+    thiamin: 54
     magnesium: 49
     zinc: 48
     phosphorus: 44
-    iron: 33
+    iron: 34
     vitE: 32
-    riboflavin: 30
-    pantothenicAcid: 28
+    riboflavin: 31
+    pantothenicAcid: 27
     folate: 25
     vitB6: 24
     choline: 23
@@ -188,7 +188,7 @@ nutrition:
     vitB12: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 97.1
+    minimallyProcessedPct: 97
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -197,21 +197,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.185
-    estimatedShare: 0.001
+    load: 7.183
+    estimatedShare: 0
     ratios:
-      oligos: 6.373
-      fructose: 7.179
-      polyols: 0.005
+      oligos: 6.374
+      fructose: 7.183
+      polyols: 0
       lactose: 3.75
     perServing:
       fructan_g: 1.428
       gos_g: 0.484
       excessFructose_g: 1.077
       lactose_g: 3.75
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.74
+      total_g: 6.739
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

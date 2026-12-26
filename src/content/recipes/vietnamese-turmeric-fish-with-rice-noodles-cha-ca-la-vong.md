@@ -128,7 +128,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 40 g unsalted peanuts
@@ -162,23 +162,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 809
-    energyKj: 3385
-    protein_g: 50.8
-    fat_g: 33.8
-    satFat_g: 4.1
-    carbs_g: 82
-    fiber_g: 7
-    sugar_g: 9.8
+    energyKcal: 738
+    energyKj: 3088
+    protein_g: 49.1
+    fat_g: 26.4
+    satFat_g: 2.9
+    carbs_g: 79.6
+    fiber_g: 7.1
+    sugar_g: 9.6
     sodium_mg: 1572
-    availableCarb_g: 75
+    availableCarb_g: 72.5
   glycemic:
     gi: 49
-    gl: 36
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 1
@@ -186,43 +186,43 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 6
     band: moderate
-    nrf: 32.1
-    nr: 44.6
-    lim: 12.6
+    nrf: 35.5
+    nr: 48.5
+    lim: 13
     penalties:
-      satFat: 2.6
-      freeSugar: 1.6
-      sodium: 8.4
+      satFat: 2
+      freeSugar: 1.7
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 35
+        pct: 37
       - name: "cod fillet"
-        pct: 19
+        pct: 20
       - name: "sunflower oil"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 79
-    niacin: 75
-    vitE: 68
-    manganese: 60
-    magnesium: 53
-    copper: 42
+    vitK: 80
+    niacin: 73
+    manganese: 61
+    vitE: 55
+    magnesium: 54
+    copper: 43
+    vitC: 40
     iron: 34
-    vitC: 28
     potassium: 28
     folate: 26
+    vitB6: 18
     thiamin: 15
-    vitB6: 15
     vitA: 13
     pantothenicAcid: 12
     riboflavin: 11
@@ -230,7 +230,7 @@ nutrition:
     calcium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 90.9
+    minimallyProcessedPct: 99.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -243,17 +243,17 @@ nutrition:
     estimatedShare: 0.085
     ratios:
       oligos: 8.126
-      fructose: 2.946
-      polyols: 0.166
+      fructose: 3.058
+      polyols: 0.021
       lactose: 0
     perServing:
       fructan_g: 1.551
       gos_g: 0.136
-      excessFructose_g: 0.442
+      excessFructose_g: 0.459
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 2.162
+      total_g: 2.15
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -261,7 +261,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

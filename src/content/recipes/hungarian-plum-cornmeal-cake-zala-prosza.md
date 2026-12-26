@@ -121,8 +121,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 443
-    energyKj: 1854
-    protein_g: 12.2
+    energyKj: 1853
+    protein_g: 12.1
     fat_g: 13
     satFat_g: 3.2
     carbs_g: 72.8
@@ -151,8 +151,8 @@ nutrition:
     score: 5
     band: moderate
     nrf: 18.6
-    nr: 30.4
-    lim: 11.7
+    nr: 30.3
+    lim: 11.8
     penalties:
       satFat: 3.6
       freeSugar: 7.5
@@ -161,10 +161,10 @@ nutrition:
     energySources:
       - name: "whole-grain cornmeal"
         pct: 32
-      - name: "whole-wheat flour"
-        pct: 14
       - name: "honey"
-        pct: 14
+        pct: 15
+      - name: "whole-wheat flour"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -186,8 +186,8 @@ nutrition:
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 96.8
+    ultraProcessedPct: 3.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

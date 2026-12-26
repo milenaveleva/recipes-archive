@@ -138,16 +138,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1557
+    energyKcal: 368
+    energyKj: 1539
     protein_g: 6.6
     fat_g: 19.4
     satFat_g: 2.8
     carbs_g: 45.5
     fiber_g: 7.2
     sugar_g: 6.4
-    sodium_mg: 56
-    availableCarb_g: 37.1
+    sodium_mg: 59
+    availableCarb_g: 37.5
   glycemic:
     gi: 60
     gl: 21
@@ -171,9 +171,9 @@ nutrition:
     band: moderate
     nrf: 46.5
     nr: 50.9
-    lim: 4.4
+    lim: 4.5
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 0
       sodium: 0.7
     coverage: 1
@@ -181,30 +181,30 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 45
       - name: "waxy potatoes"
-        pct: 21
+        pct: 20
       - name: "whole-wheat flour"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 75
-    copper: 66
-    vitC: 38
-    manganese: 34
-    vitE: 33
+    copper: 69
+    pantothenicAcid: 41
+    vitC: 40
+    manganese: 36
     vitB6: 33
-    pantothenicAcid: 32
+    vitE: 26
     niacin: 26
     vitA: 23
-    potassium: 20
-    magnesium: 17
-    thiamin: 15
+    potassium: 22
+    magnesium: 18
+    thiamin: 16
     riboflavin: 14
+    iron: 14
     phosphorus: 14
     zinc: 14
-    iron: 13
-    selenium: 12
-    folate: 11
+    selenium: 13
+    folate: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -215,26 +215,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.522
+    load: 14.525
     estimatedShare: 0.001
     ratios:
-      oligos: 14.522
-      fructose: 0.374
-      polyols: 4.877
+      oligos: 14.525
+      fructose: 0.549
+      polyols: 4.712
       lactose: 0
     perServing:
       fructan_g: 2.769
       gos_g: 0.183
-      excessFructose_g: 0.056
+      excessFructose_g: 0.082
       lactose_g: 0
-      sorbitol_g: 0.081
-      mannitol_g: 0.975
-      total_g: 4.064
+      sorbitol_g: 0.083
+      mannitol_g: 0.942
+      total_g: 4.06
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -242,6 +241,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -150,18 +150,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1062
+    energyKcal: 256
+    energyKj: 1071
     protein_g: 6.7
     fat_g: 16.2
     satFat_g: 2.3
     carbs_g: 24.4
     fiber_g: 6.8
     sugar_g: 5.2
-    sodium_mg: 24
-    availableCarb_g: 17.2
+    sodium_mg: 25
+    availableCarb_g: 17.4
   glycemic:
-    gi: 47
+    gi: 48
     gl: 6
     giBand: low
     glBand: low
@@ -174,16 +174,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.03
   balance:
     score: 6
     band: moderate
-    nrf: 46.6
-    nr: 51.5
-    lim: 5
+    nrf: 44.6
+    nr: 49.5
+    lim: 4.9
     penalties:
       satFat: 4.5
       freeSugar: 0
@@ -191,29 +191,29 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 53
-      - name: "onions"
-        pct: 14
+        pct: 52
       - name: "oyster mushrooms"
+        pct: 14
+      - name: "onions"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 41
-    niacin: 40
-    manganese: 33
+    niacin: 42
+    copper: 42
+    manganese: 34
     riboflavin: 32
-    vitE: 28
-    vitK: 26
-    pantothenicAcid: 23
+    vitK: 28
+    pantothenicAcid: 28
+    vitE: 23
     vitB6: 22
-    thiamin: 17
-    iron: 17
-    phosphorus: 15
-    potassium: 14
+    thiamin: 18
+    iron: 18
+    phosphorus: 16
+    potassium: 15
+    folate: 13
     zinc: 13
     magnesium: 12
-    folate: 11
     choline: 11
     selenium: 11
   processing:
@@ -231,7 +231,7 @@ nutrition:
     ratios:
       oligos: 21.488
       fructose: 0.792
-      polyols: 0.8
+      polyols: 1
       lactose: 0
     perServing:
       fructan_g: 4.105
@@ -239,8 +239,8 @@ nutrition:
       excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0.051
-      mannitol_g: 0.16
-      total_g: 4.663
+      mannitol_g: 0.2
+      total_g: 4.703
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -253,6 +253,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

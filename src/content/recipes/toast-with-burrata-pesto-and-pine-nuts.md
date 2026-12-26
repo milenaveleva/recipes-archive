@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 30
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 20 g basil, fresh
@@ -141,18 +141,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 992
-    energyKj: 4149
+    energyKcal: 991
+    energyKj: 4148
     protein_g: 46.1
     fat_g: 74.5
     satFat_g: 35.1
-    carbs_g: 36.5
-    fiber_g: 6.4
-    sugar_g: 6.5
-    sodium_mg: 1367
-    availableCarb_g: 30.2
+    carbs_g: 37.1
+    fiber_g: 6.3
+    sugar_g: 6.8
+    sodium_mg: 1366
+    availableCarb_g: 30.8
   glycemic:
-    gi: 59
+    gi: 58
     gl: 17
     giBand: medium
     glBand: medium
@@ -160,7 +160,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -172,8 +172,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.4
-    nr: 46.5
+    nrf: 23.1
+    nr: 47.1
     lim: 24.1
     penalties:
       satFat: 17.7
@@ -184,7 +184,7 @@ nutrition:
       - name: "burrata"
         pct: 37
       - name: "slice whole-grain sourdough bread"
-        pct: 13
+        pct: 12
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,18 +192,18 @@ nutrition:
   micronutrients:
     vitK: 335
     manganese: 128
-    vitA: 86
+    vitA: 88
     calcium: 77
     niacin: 70
     copper: 53
-    vitE: 49
+    vitE: 51
     folate: 49
-    magnesium: 42
-    vitC: 40
+    magnesium: 44
+    vitC: 42
     selenium: 40
     riboflavin: 34
     phosphorus: 33
-    iron: 32
+    iron: 31
     thiamin: 28
     zinc: 28
     vitB6: 23
@@ -212,7 +212,7 @@ nutrition:
     vitB12: 16
     choline: 10
   processing:
-    minimallyProcessedPct: 24
+    minimallyProcessedPct: 25
     ultraProcessedPct: 10.5
     band: moderately-processed
     containsUltraProcessed: true
@@ -223,21 +223,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.402
+    load: 5.404
     estimatedShare: 0.248
     ratios:
-      oligos: 5.402
+      oligos: 5.404
       fructose: 0.806
       polyols: 0
-      lactose: 3.207
+      lactose: 3.346
     perServing:
       fructan_g: 0.994
       gos_g: 0.167
       excessFructose_g: 0.121
-      lactose_g: 3.207
+      lactose_g: 3.346
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.489
+      total_g: 4.629
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

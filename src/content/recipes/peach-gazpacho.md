@@ -113,8 +113,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 100
-    energyKj: 418
+    energyKcal: 106
+    energyKj: 442
     protein_g: 3
     fat_g: 0.7
     satFat_g: 0.1
@@ -137,28 +137,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 9
     band: high
-    nrf: 133.1
-    nr: 137
-    lim: 3.9
+    nrf: 126
+    nr: 129.6
+    lim: 3.7
     penalties:
       satFat: 0.4
-      freeSugar: 3.2
+      freeSugar: 3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "ripe peaches"
         pct: 58
       - name: "tomatoes"
-        pct: 17
+        pct: 16
       - name: "English cucumber"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -194,8 +194,8 @@ nutrition:
       excessFructose_g: 0.31
       lactose_g: 0
       sorbitol_g: 0.458
-      mannitol_g: 0.236
-      total_g: 2.016
+      mannitol_g: 0.189
+      total_g: 1.969
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -203,7 +203,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -106,15 +106,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 314
-    energyKj: 1315
+    energyKcal: 315
+    energyKj: 1319
     protein_g: 15.6
     fat_g: 12.3
     satFat_g: 3
     carbs_g: 38.8
     fiber_g: 9.8
-    sugar_g: 25.3
-    sodium_mg: 43
+    sugar_g: 25.2
+    sodium_mg: 50
     availableCarb_g: 29
   glycemic:
     gi: 45
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 52.7
-    lim: 8.7
+    nrf: 43.8
+    nr: 52.6
+    lim: 8.8
     penalties:
-      satFat: 4.8
+      satFat: 4.7
       freeSugar: 3.4
-      sodium: 0.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 28
+        pct: 30
       - name: "silken tofu"
-        pct: 23
+        pct: 22
       - name: "flaxseed meal"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,7 +172,7 @@ nutrition:
     calcium: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 69.4
+    minimallyProcessedPct: 70.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -187,15 +187,15 @@ nutrition:
       oligos: 3.27
       fructose: 0
       polyols: 0.601
-      lactose: 1.043
+      lactose: 1.6
     perServing:
       fructan_g: 0.214
       gos_g: 0.739
       excessFructose_g: 0
-      lactose_g: 1.043
+      lactose_g: 1.6
       sorbitol_g: 0.12
       mannitol_g: 0
-      total_g: 2.116
+      total_g: 2.673
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

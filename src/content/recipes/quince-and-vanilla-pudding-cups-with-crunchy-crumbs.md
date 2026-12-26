@@ -89,39 +89,39 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 951
+    energyKcal: 223
+    energyKj: 934
     protein_g: 2.7
     fat_g: 8.8
     satFat_g: 1.6
-    carbs_g: 36.6
-    fiber_g: 4.2
-    sugar_g: 14.9
+    carbs_g: 35.1
+    fiber_g: 3.7
+    sugar_g: 14
     sodium_mg: 57
-    availableCarb_g: 32.4
+    availableCarb_g: 31.4
   glycemic:
-    gi: 70
-    gl: 23
+    gi: 71
+    gl: 22
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 58
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 15.2
-    nr: 24.7
-    lim: 9.5
+    nrf: 14.1
+    nr: 23.8
+    lim: 9.7
     penalties:
       satFat: 3.5
       freeSugar: 5
@@ -129,19 +129,19 @@ nutrition:
     coverage: 1
     energySources:
       - name: "oat biscuits"
-        pct: 27
+        pct: 28
       - name: "oat milk"
         pct: 25
       - name: "packet (40 g) vanilla pudding powder"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 13
-    vitE: 12
     copper: 12
+    vitE: 11
   processing:
-    minimallyProcessedPct: 47.5
+    minimallyProcessedPct: 47
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

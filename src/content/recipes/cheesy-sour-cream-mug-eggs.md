@@ -86,8 +86,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1344
+    energyKcal: 317
+    energyKj: 1326
     protein_g: 20.4
     fat_g: 25.2
     satFat_g: 10.5
@@ -117,17 +117,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
-    nr: 42
-    lim: 21.4
+    nrf: 20.8
+    nr: 42.5
+    lim: 21.7
     penalties:
-      satFat: 16.3
+      satFat: 16.5
       freeSugar: 0
       sodium: 5.2
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 45
+        pct: 44
       - name: "trappista cheese"
         pct: 37
       - name: "extra virgin olive oil"
@@ -153,8 +153,8 @@ nutrition:
     vitD: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 61.2
-    ultraProcessedPct: 38.8
+    minimallyProcessedPct: 60.8
+    ultraProcessedPct: 39.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -91,8 +91,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1562
+    energyKcal: 372
+    energyKj: 1557
     protein_g: 8.6
     fat_g: 21.2
     satFat_g: 2.7
@@ -121,21 +121,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.9
-    nr: 33.3
+    nrf: 27
+    nr: 33.4
     lim: 6.4
     penalties:
       satFat: 3.6
-      freeSugar: 2.7
+      freeSugar: 2.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 28
       - name: "almond flour"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

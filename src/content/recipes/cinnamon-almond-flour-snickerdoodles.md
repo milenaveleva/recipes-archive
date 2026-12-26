@@ -88,8 +88,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1048
+    energyKcal: 253
+    energyKj: 1060
     protein_g: 5.3
     fat_g: 19.1
     satFat_g: 1.9
@@ -118,12 +118,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.3
-    nr: 40.4
-    lim: 11.1
+    nrf: 29
+    nr: 40
+    lim: 11
     penalties:
       satFat: 3.8
-      freeSugar: 7.1
+      freeSugar: 7
       sodium: 0.2
     coverage: 1
     energySources:
@@ -132,7 +132,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "maple syrup"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

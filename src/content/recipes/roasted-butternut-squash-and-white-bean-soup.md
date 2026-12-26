@@ -65,7 +65,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 81 g butter beans, dry
@@ -74,7 +74,7 @@ ingredients:
     item: butter beans
     note: dry
     grams: 81
-    fdcId: 175202
+    fdcId: 174252
     matchConfidence: medium
     cooking: boiled
     canned: true
@@ -105,19 +105,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 968
+    energyKcal: 239
+    energyKj: 998
     protein_g: 7.7
-    fat_g: 3.4
-    satFat_g: 0.5
-    carbs_g: 49.2
-    fiber_g: 9.1
-    sugar_g: 9
-    sodium_mg: 544
-    availableCarb_g: 40.1
+    fat_g: 3.3
+    satFat_g: 0.6
+    carbs_g: 49.3
+    fiber_g: 9.7
+    sugar_g: 9.8
+    sodium_mg: 546
+    availableCarb_g: 39.6
   glycemic:
-    gi: 50
-    gl: 19
+    gi: 51
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 150.7
-    nr: 162.4
-    lim: 11.7
+    nrf: 148.4
+    nr: 159.9
+    lim: 11.5
     penalties:
       satFat: 1.2
       freeSugar: 0.3
-      sodium: 10.2
+      sodium: 10
     coverage: 1
     energySources:
       - name: "butternut squash"
-        pct: 53
+        pct: 54
       - name: "butter beans"
-        pct: 21
+        pct: 20
       - name: "olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,23 +156,22 @@ nutrition:
   micronutrients:
     vitA: 155
     vitC: 58
-    manganese: 48
-    copper: 40
-    vitB6: 33
+    manganese: 47
+    copper: 38
+    vitB6: 34
+    magnesium: 31
+    vitE: 30
     niacin: 30
-    vitE: 29
     thiamin: 29
-    magnesium: 29
-    potassium: 27
-    pantothenicAcid: 24
+    potassium: 28
+    pantothenicAcid: 26
     folate: 23
-    iron: 17
-    calcium: 13
-    phosphorus: 13
-    zinc: 11
+    iron: 18
+    phosphorus: 14
+    calcium: 12
   processing:
-    minimallyProcessedPct: 96.1
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 96
+    ultraProcessedPct: 4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -182,21 +181,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.52
-    estimatedShare: 0.148
+    load: 18.785
+    estimatedShare: 0.292
     ratios:
-      oligos: 17.52
-      fructose: 0.154
+      oligos: 18.785
+      fructose: 0.134
       polyols: 17.51
       lactose: 0
     perServing:
-      fructan_g: 3.319
-      gos_g: 0.268
-      excessFructose_g: 0.023
+      fructan_g: 3.3
+      gos_g: 0.667
+      excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 3.502
-      total_g: 7.113
+      total_g: 7.489
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -209,7 +208,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

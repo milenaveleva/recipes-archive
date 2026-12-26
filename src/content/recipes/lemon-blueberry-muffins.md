@@ -52,7 +52,7 @@ ingredients:
     group: Blended Ingredients
     item: zest of 1 medium lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
     prep: blended
@@ -153,9 +153,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 871
-    protein_g: 8.7
+    energyKcal: 213
+    energyKj: 890
+    protein_g: 8.5
     fat_g: 11.2
     satFat_g: 1.9
     carbs_g: 21.4
@@ -183,19 +183,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.2
-    nr: 48
-    lim: 8.7
+    nrf: 38.4
+    nr: 46.9
+    lim: 8.5
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 1.4
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 21
+        pct: 20
       - name: "oat flour"
-        pct: 19
+        pct: 18
       - name: "pumpkin seeds"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -206,14 +206,14 @@ nutrition:
     phosphorus: 23
     magnesium: 22
     niacin: 17
+    selenium: 15
     vitE: 14
     riboflavin: 14
-    selenium: 14
     zinc: 13
     calcium: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -222,26 +222,25 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.133
-    estimatedShare: 0.426
+    load: 1.2
+    estimatedShare: 1
     ratios:
       oligos: 1.133
-      fructose: 0.115
+      fructose: 0.116
       polyols: 0.15
-      lactose: 0.782
+      lactose: 1.2
     perServing:
       fructan_g: 0.179
       gos_g: 0.153
       excessFructose_g: 0.017
-      lactose_g: 0.782
+      lactose_g: 1.2
       sorbitol_g: 0.03
       mannitol_g: 0
-      total_g: 1.162
+      total_g: 1.579
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

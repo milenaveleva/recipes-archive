@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 250
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 8 tbsp extra virgin olive oil
@@ -64,16 +64,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 156
-    energyKj: 651
+    energyKcal: 154
+    energyKj: 644
     protein_g: 2.6
-    fat_g: 8.1
+    fat_g: 8
     satFat_g: 1.3
-    carbs_g: 19.6
-    fiber_g: 3
+    carbs_g: 19.4
+    fiber_g: 2.9
     sugar_g: 6.8
     sodium_mg: 1
-    availableCarb_g: 16.7
+    availableCarb_g: 16.4
   glycemic:
     gi: 56
     gl: 9
@@ -94,9 +94,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.4
-    nr: 31.4
-    lim: 6
+    nrf: 24.3
+    nr: 30.3
+    lim: 6.1
     penalties:
       satFat: 4.1
       freeSugar: 1.9
@@ -106,12 +106,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 39
       - name: "rolled oats"
-        pct: 38
+        pct: 37
       - name: "dates"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    manganese: 21
+    copper: 14
     vitE: 12
   processing:
     minimallyProcessedPct: 100
@@ -123,31 +125,36 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.432
-    estimatedShare: 0.461
+    load: 0.445
+    estimatedShare: 0.036
     ratios:
-      oligos: 0.422
-      fructose: 0.263
+      oligos: 0.445
+      fructose: 0.253
       polyols: 0.169
       lactose: 0
     perServing:
-      fructan_g: 0.066
-      gos_g: 0.053
-      excessFructose_g: 0.04
+      fructan_g: 0.074
+      gos_g: 0.052
+      excessFructose_g: 0.038
       lactose_g: 0
       sorbitol_g: 0.034
       mannitol_g: 0
-      total_g: 0.192
+      total_g: 0.197
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

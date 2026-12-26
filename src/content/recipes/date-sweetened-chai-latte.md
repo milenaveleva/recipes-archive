@@ -93,26 +93,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 874
+    energyKcal: 202
+    energyKj: 844
     protein_g: 13.7
     fat_g: 3
     satFat_g: 0.3
-    carbs_g: 34.5
-    fiber_g: 2.2
-    sugar_g: 22.6
+    carbs_g: 30.9
+    fiber_g: 1.9
+    sugar_g: 19.4
     sodium_mg: 213
-    availableCarb_g: 32.3
+    availableCarb_g: 29
   glycemic:
     gi: 61
-    gl: 19
+    gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 0
     category: beverage
     version: "2023"
     coverage: 1
@@ -122,23 +122,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.008
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.9
-    nr: 38.9
-    lim: 9
+    nrf: 31.2
+    nr: 39.7
+    lim: 8.5
     penalties:
-      satFat: 0.7
-      freeSugar: 3.8
-      sodium: 4.4
+      satFat: 0.8
+      freeSugar: 3.2
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 39
-      - name: "Medjool date"
-        pct: 32
+        pct: 41
       - name: "scoop unsweetened pea protein powder"
-        pct: 27
+        pct: 29
+      - name: "Medjool date"
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -147,8 +147,8 @@ nutrition:
     niacin: 18
     copper: 17
   processing:
-    minimallyProcessedPct: 34.3
-    ultraProcessedPct: 26.6
+    minimallyProcessedPct: 30.9
+    ultraProcessedPct: 28.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

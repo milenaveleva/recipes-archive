@@ -30,7 +30,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 8 eggs, lightly beaten
@@ -84,26 +84,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1360
-    protein_g: 22.2
-    fat_g: 17.5
-    satFat_g: 6.6
-    carbs_g: 19.1
-    fiber_g: 2.3
+    energyKcal: 301
+    energyKj: 1260
+    protein_g: 21.6
+    fat_g: 16.4
+    satFat_g: 6.4
+    carbs_g: 17.9
+    fiber_g: 2.2
     sugar_g: 1.7
     sodium_mg: 178
-    availableCarb_g: 16.8
+    availableCarb_g: 15.7
   glycemic:
-    gi: 61
-    gl: 10
+    gi: 60
+    gl: 9
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -115,27 +115,27 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.6
-    nr: 48.2
-    lim: 12.5
+    nrf: 38.3
+    nr: 51.5
+    lim: 13.1
     penalties:
-      satFat: 10.1
+      satFat: 10.6
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 29
-      - name: "salmon fillets"
-        pct: 25
+        pct: 31
       - name: "ricotta"
-        pct: 23
+        pct: 25
+      - name: "salmon fillets"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 73
     selenium: 60
-    niacin: 51
+    niacin: 50
     riboflavin: 42
     choline: 37
     vitB6: 35
@@ -155,8 +155,8 @@ nutrition:
     iron: 12
     magnesium: 12
   processing:
-    minimallyProcessedPct: 76.9
-    ultraProcessedPct: 23.1
+    minimallyProcessedPct: 75.2
+    ultraProcessedPct: 24.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -185,13 +185,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

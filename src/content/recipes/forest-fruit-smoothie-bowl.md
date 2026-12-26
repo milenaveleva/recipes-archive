@@ -48,7 +48,7 @@ ingredients:
     item: strawberries
     note: about 80 g
     grams: 80
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp rolled oats
@@ -57,7 +57,7 @@ ingredients:
     item: rolled oats
     grams: 16
     milliliters: 29.5736
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 30 g fresh blueberries
@@ -79,16 +79,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 223
-    energyKj: 935
+    energyKcal: 222
+    energyKj: 928
     protein_g: 4.3
-    fat_g: 3.2
+    fat_g: 3.1
     satFat_g: 0.4
-    carbs_g: 49.6
+    carbs_g: 49.5
     fiber_g: 10.8
-    sugar_g: 25.5
+    sugar_g: 25.7
     sodium_mg: 10
-    availableCarb_g: 38.9
+    availableCarb_g: 38.7
   glycemic:
     gi: 51
     gl: 20
@@ -103,14 +103,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 75.5
-    nr: 76.5
+    nrf: 79.3
+    nr: 80.3
     lim: 1
     penalties:
       satFat: 0.8
@@ -118,51 +118,53 @@ nutrition:
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "frozen mixed berries"
-        pct: 34
       - name: "banana"
-        pct: 30
+        pct: 32
+      - name: "frozen mixed berries"
+        pct: 32
       - name: "rolled oats"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 79
-    vitC: 64
-    copper: 27
+    manganese: 88
+    vitC: 71
+    copper: 30
     vitB6: 21
-    folate: 17
+    folate: 18
     magnesium: 17
+    pantothenicAcid: 16
+    niacin: 15
     vitE: 14
-    niacin: 14
-    pantothenicAcid: 14
     potassium: 13
     iron: 11
+    thiamin: 10
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.29
+    load: 3.41
     estimatedShare: 0
     ratios:
-      oligos: 1.878
-      fructose: 4.29
-      polyols: 0
+      oligos: 1.889
+      fructose: 3.357
+      polyols: 0.054
       lactose: 0
     perServing:
-      fructan_g: 0.352
-      gos_g: 0.069
-      excessFructose_g: 0.644
+      fructan_g: 0.356
+      gos_g: 0.068
+      excessFructose_g: 0.504
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.011
       mannitol_g: 0
-      total_g: 1.064
+      total_g: 0.939
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -176,8 +178,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

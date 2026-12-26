@@ -99,8 +99,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1110
+    energyKcal: 275
+    energyKj: 1150
     protein_g: 7
     fat_g: 16.2
     satFat_g: 5.2
@@ -129,19 +129,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.4
-    nr: 72.8
-    lim: 17.5
+    nrf: 53.5
+    nr: 70.3
+    lim: 16.9
     penalties:
-      satFat: 9.7
+      satFat: 9.4
       freeSugar: 0.1
-      sodium: 7.6
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 33
       - name: "watermelon flesh"
-        pct: 28
+        pct: 30
       - name: "feta cheese"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -151,7 +151,7 @@ nutrition:
     riboflavin: 26
     pantothenicAcid: 23
     vitB6: 23
-    vitE: 21
+    vitE: 20
     copper: 20
     vitA: 19
     vitB12: 18
@@ -166,7 +166,7 @@ nutrition:
     calcium: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 74.6
+    minimallyProcessedPct: 75.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -180,7 +180,7 @@ nutrition:
     ratios:
       oligos: 8.903
       fructose: 30.767
-      polyols: 3.375
+      polyols: 0.067
       lactose: 0.008
     perServing:
       fructan_g: 1.722
@@ -188,8 +188,8 @@ nutrition:
       excessFructose_g: 4.615
       lactose_g: 0.008
       sorbitol_g: 0.013
-      mannitol_g: 0.675
-      total_g: 7.091
+      mannitol_g: 0.005
+      total_g: 6.422
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -199,6 +199,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

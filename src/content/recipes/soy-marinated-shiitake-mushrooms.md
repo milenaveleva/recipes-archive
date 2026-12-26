@@ -71,17 +71,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 26
-    energyKj: 111
+    energyKj: 110
     protein_g: 1.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 5.6
+    carbs_g: 5.5
     fiber_g: 1
-    sugar_g: 4.1
+    sugar_g: 4
     sodium_mg: 317
     availableCarb_g: 4.5
   glycemic:
-    gi: 65
+    gi: 66
     gl: 3
     giBand: medium
     glBand: low
@@ -89,7 +89,7 @@ nutrition:
     measuredGiPct: 72
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -101,25 +101,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -25.7
-    nr: 51
-    lim: 76.7
+    nrf: -26.3
+    nr: 50.8
+    lim: 77.1
     penalties:
       satFat: 0.1
-      freeSugar: 24.5
-      sodium: 52.1
+      freeSugar: 24.6
+      sodium: 52.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 45
-      - name: "shiitake mushrooms, sliced"
-        pct: 19
+        pct: 50
       - name: "low-sodium soy sauce"
+        pct: 20
+      - name: "shiitake mushrooms, sliced"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 81.1
+    minimallyProcessedPct: 80
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -128,21 +128,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.404
-    estimatedShare: 0.032
+    load: 1.397
+    estimatedShare: 0.033
     ratios:
       oligos: 0.088
-      fructose: 1.37
-      polyols: 0.228
+      fructose: 1.362
+      polyols: 0.178
       lactose: 0
     perServing:
       fructan_g: 0.026
       gos_g: 0.001
-      excessFructose_g: 0.205
+      excessFructose_g: 0.204
       lactose_g: 0
       sorbitol_g: 0.007
-      mannitol_g: 0.046
-      total_g: 0.284
+      mannitol_g: 0.036
+      total_g: 0.273
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-07-03"
   dataSources:
@@ -150,6 +150,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

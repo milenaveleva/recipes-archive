@@ -113,14 +113,14 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 741
-    energyKj: 3098
+    energyKcal: 755
+    energyKj: 3158
     protein_g: 10.8
     fat_g: 58.1
     satFat_g: 9.7
     carbs_g: 48.8
     fiber_g: 7
-    sugar_g: 33.4
+    sugar_g: 33.3
     sodium_mg: 31
     availableCarb_g: 41.8
   glycemic:
@@ -141,21 +141,21 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 16.9
-    nr: 28.7
-    lim: 11.8
+    score: 4
+    band: low
+    nrf: 16.6
+    nr: 28.2
+    lim: 11.6
     penalties:
-      satFat: 6.5
-      freeSugar: 5.1
+      satFat: 6.4
+      freeSugar: 5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "walnuts"
-        pct: 24
+        pct: 23
       - name: "raw cashews"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,8 +179,8 @@ nutrition:
     riboflavin: 12
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 94.3
+    ultraProcessedPct: 5.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -78,8 +78,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 564
+    energyKcal: 138
+    energyKj: 576
     protein_g: 2.4
     fat_g: 12.1
     satFat_g: 1.2
@@ -108,19 +108,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.7
-    nr: 32.4
-    lim: 7.7
+    nrf: 24.2
+    nr: 31.7
+    lim: 7.5
     penalties:
-      satFat: 4.4
-      freeSugar: 3
+      satFat: 4.3
+      freeSugar: 2.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "almond flour"
         pct: 36
       - name: "pecan pieces"
-        pct: 32
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)

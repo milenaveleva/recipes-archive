@@ -77,7 +77,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 37.3
+    grams: 40.5
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -111,23 +111,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2362
-    protein_g: 23
-    fat_g: 23.3
-    satFat_g: 5.1
-    carbs_g: 72.1
+    energyKcal: 565
+    energyKj: 2363
+    protein_g: 22.8
+    fat_g: 24.1
+    satFat_g: 5.2
+    carbs_g: 69.6
     fiber_g: 10.8
-    sugar_g: 7.6
+    sugar_g: 7.5
     sodium_mg: 282
-    availableCarb_g: 61.4
+    availableCarb_g: 58.8
   glycemic:
     gi: 47
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: 0
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 43.6
-    lim: 6.7
+    nrf: 36.2
+    nr: 43
+    lim: 6.8
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 50
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
       - name: "plant-based cooking cream"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -169,7 +169,7 @@ nutrition:
     phosphorus: 42
     zinc: 41
     pantothenicAcid: 38
-    vitE: 35
+    vitE: 33
     thiamin: 33
     magnesium: 31
     vitC: 26
@@ -182,7 +182,7 @@ nutrition:
     vitB12: 12
   processing:
     minimallyProcessedPct: 75.5
-    ultraProcessedPct: 13.5
+    ultraProcessedPct: 13.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -197,21 +197,20 @@ nutrition:
     ratios:
       oligos: 10.64
       fructose: 1.272
-      polyols: 6.297
-      lactose: 0.023
+      polyols: 6.725
+      lactose: 0.135
     perServing:
       fructan_g: 1.93
       gos_g: 0.348
       excessFructose_g: 0.191
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0.069
-      mannitol_g: 1.259
-      total_g: 3.82
+      mannitol_g: 1.345
+      total_g: 4.018
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -219,6 +218,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

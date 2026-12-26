@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 400
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 6 cloves garlic, unpeeled
@@ -80,7 +80,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 2
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice
@@ -134,23 +134,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 320
-    energyKj: 1341
-    protein_g: 13.1
-    fat_g: 20.7
-    satFat_g: 3
-    carbs_g: 23.1
-    fiber_g: 5.2
-    sugar_g: 13.9
-    sodium_mg: 50
-    availableCarb_g: 17.8
+    energyKcal: 341
+    energyKj: 1427
+    protein_g: 13.5
+    fat_g: 20.9
+    satFat_g: 3.1
+    carbs_g: 27.1
+    fiber_g: 4.7
+    sugar_g: 16.1
+    sodium_mg: 46
+    availableCarb_g: 22.4
   glycemic:
     gi: 34
-    gl: 5
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -1
@@ -158,45 +158,46 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
     score: 7
     band: moderate
-    nrf: 61.3
-    nr: 68.8
-    lim: 7.5
+    nrf: 67
+    nr: 74.1
+    lim: 7.1
     penalties:
-      satFat: 4.7
-      freeSugar: 2.1
-      sodium: 0.7
+      satFat: 4.5
+      freeSugar: 2
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 56
-      - name: "nonfat Greek yogurt"
-        pct: 18
+        pct: 53
       - name: "cherry tomatoes"
-        pct: 14
+        pct: 18
+      - name: "nonfat Greek yogurt"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 67
+    vitC: 81
     vitK: 48
-    vitE: 36
+    vitE: 45
     vitB12: 31
     manganese: 28
     riboflavin: 27
-    iron: 22
-    niacin: 21
+    niacin: 22
     copper: 21
+    iron: 20
     selenium: 20
     vitB6: 19
+    vitA: 18
     phosphorus: 18
+    potassium: 18
     pantothenicAcid: 16
-    potassium: 16
     calcium: 15
     folate: 13
     thiamin: 12
@@ -212,21 +213,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.183
+    load: 8.196
     estimatedShare: 0
     ratios:
-      oligos: 8.183
-      fructose: 5.497
+      oligos: 8.196
+      fructose: 5.503
       polyols: 0.001
       lactose: 2.54
     perServing:
-      fructan_g: 1.605
+      fructan_g: 1.608
       gos_g: 0.031
-      excessFructose_g: 0.824
+      excessFructose_g: 0.825
       lactose_g: 2.54
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.001
+      total_g: 5.005
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -234,7 +235,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

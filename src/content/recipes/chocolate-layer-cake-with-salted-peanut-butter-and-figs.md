@@ -200,14 +200,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 489
-    energyKj: 2044
+    energyKcal: 491
+    energyKj: 2056
     protein_g: 12.7
     fat_g: 31.9
     satFat_g: 11
     carbs_g: 40.9
     fiber_g: 5.2
-    sugar_g: 26.2
+    sugar_g: 26.1
     sodium_mg: 75
     availableCarb_g: 35.7
   glycemic:
@@ -231,19 +231,19 @@ nutrition:
     score: 4
     band: low
     nrf: 11.1
-    nr: 32.5
-    lim: 21.4
+    nr: 32.3
+    lim: 21.2
     penalties:
       satFat: 11.2
-      freeSugar: 9.5
+      freeSugar: 9.4
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "dark chocolate"
         pct: 20
       - name: "crunchy peanut butter"
-        pct: 15
-      - name: "extra virgin olive oil"
+        pct: 16
+      - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -265,8 +265,8 @@ nutrition:
     vitA: 13
     vitB6: 10
   processing:
-    minimallyProcessedPct: 66.2
-    ultraProcessedPct: 25.9
+    minimallyProcessedPct: 67
+    ultraProcessedPct: 25.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -305,6 +305,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

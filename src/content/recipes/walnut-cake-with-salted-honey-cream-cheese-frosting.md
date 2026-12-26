@@ -161,9 +161,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2238
-    protein_g: 7.2
+    energyKcal: 538
+    energyKj: 2252
+    protein_g: 7.1
     fat_g: 44.6
     satFat_g: 10.8
     carbs_g: 28.3
@@ -192,16 +192,16 @@ nutrition:
     score: 3
     band: low
     nrf: 6.3
-    nr: 23.6
-    lim: 17.2
+    nr: 23.4
+    lim: 17.1
     penalties:
-      satFat: 10.1
+      satFat: 10
       freeSugar: 5.3
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 23
+        pct: 24
       - name: "plain cream cheese"
         pct: 22
       - name: "extra virgin olive oil"
@@ -217,8 +217,8 @@ nutrition:
     riboflavin: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 71.3
-    ultraProcessedPct: 24.8
+    minimallyProcessedPct: 71.5
+    ultraProcessedPct: 24.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

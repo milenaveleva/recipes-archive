@@ -120,40 +120,40 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2044
-    protein_g: 17.5
+    energyKcal: 482
+    energyKj: 2018
+    protein_g: 17.4
     fat_g: 17.7
     satFat_g: 4
-    carbs_g: 71.2
+    carbs_g: 68.6
     fiber_g: 9.7
-    sugar_g: 8.6
+    sugar_g: 8.5
     sodium_mg: 446
-    availableCarb_g: 60.8
+    availableCarb_g: 58.1
   glycemic:
     gi: 48
-    gl: 29
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 7
     band: moderate
-    nrf: 73.7
-    nr: 81.8
-    lim: 8.1
+    nrf: 73.8
+    nr: 82
+    lim: 8.2
     penalties:
       satFat: 4.1
       freeSugar: 0
@@ -161,9 +161,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 58
+        pct: 57
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
       - name: "parmesan"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,8 +174,8 @@ nutrition:
     manganese: 117
     copper: 58
     niacin: 55
-    vitE: 37
     vitB6: 37
+    vitE: 33
     phosphorus: 29
     riboflavin: 28
     zinc: 28
@@ -189,7 +189,7 @@ nutrition:
     calcium: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 85.1
+    minimallyProcessedPct: 85.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -224,6 +224,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

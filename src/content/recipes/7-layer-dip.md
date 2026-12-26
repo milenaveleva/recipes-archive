@@ -79,7 +79,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 45
-    energyKj: 188
+    energyKj: 186
     protein_g: 2.1
     fat_g: 2.9
     satFat_g: 0.9
@@ -108,26 +108,26 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.4
-    nr: 60.2
-    lim: 31.8
+    nrf: 28.5
+    nr: 60.5
+    lim: 32.1
     penalties:
-      satFat: 10
+      satFat: 10.1
       freeSugar: 2
-      sodium: 19.7
+      sodium: 19.9
     coverage: 1
     energySources:
       - name: "guacamole"
-        pct: 34
+        pct: 33
       - name: "cheddar"
         pct: 32
       - name: "plant-based sour cream"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 2.6
-    ultraProcessedPct: 58.8
+    minimallyProcessedPct: 2.7
+    ultraProcessedPct: 59.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

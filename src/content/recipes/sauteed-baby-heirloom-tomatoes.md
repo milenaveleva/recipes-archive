@@ -23,7 +23,7 @@ ingredients:
     note: divided
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 600 g baby heirloom or cherry tomatoes
@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: baby heirloom or cherry tomatoes
     grams: 600
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 1/2 tsp black pepper, freshly ground
@@ -55,16 +55,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 175
-    protein_g: 0.6
-    fat_g: 3
-    satFat_g: 0.4
-    carbs_g: 3.6
-    fiber_g: 1.2
-    sugar_g: 2.3
-    sodium_mg: 4
-    availableCarb_g: 2.4
+    energyKcal: 48
+    energyKj: 201
+    protein_g: 0.7
+    fat_g: 3.1
+    satFat_g: 0.5
+    carbs_g: 4.9
+    fiber_g: 1
+    sugar_g: 3.1
+    sodium_mg: 3
+    availableCarb_g: 3.9
   glycemic:
     gi: 31
     gl: 1
@@ -74,35 +74,35 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 8
     band: high
-    nrf: 86.5
-    nr: 91.8
-    lim: 5.4
+    nrf: 94.7
+    nr: 99.9
+    lim: 5.2
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 63
+        pct: 56
       - name: "baby heirloom or cherry tomatoes"
-        pct: 36
+        pct: 43
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 18
+    vitC: 23
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -116,26 +116,27 @@ nutrition:
     load: 1.333
     estimatedShare: 0
     ratios:
-      oligos: 0.026
+      oligos: 0.03
       fructose: 1.333
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.005
+      fructan_g: 0.006
       gos_g: 0
       excessFructose_g: 0.2
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.205
+      total_g: 0.206
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

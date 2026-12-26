@@ -72,9 +72,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1178
-    energyKj: 4930
-    protein_g: 35.1
+    energyKcal: 1174
+    energyKj: 4912
+    protein_g: 34.4
     fat_g: 81.9
     satFat_g: 28.1
     carbs_g: 78.7
@@ -102,11 +102,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.1
-    nr: 26.7
+    nrf: 11
+    nr: 26.6
     lim: 15.6
     penalties:
-      satFat: 11.9
+      satFat: 12
       freeSugar: 0
       sodium: 3.7
     coverage: 1
@@ -120,7 +120,7 @@ nutrition:
   micronutrients:
     vitK: 115
     selenium: 108
-    niacin: 91
+    niacin: 90
     riboflavin: 82
     folate: 79
     copper: 79
@@ -140,7 +140,7 @@ nutrition:
     vitC: 17
     potassium: 15
   processing:
-    minimallyProcessedPct: 7.3
+    minimallyProcessedPct: 7.4
     ultraProcessedPct: 86.8
     band: highly-processed
     containsUltraProcessed: true
@@ -152,26 +152,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.903
-    estimatedShare: 0.824
+    load: 26.743
+    estimatedShare: 0.823
     ratios:
-      oligos: 26.903
+      oligos: 26.743
       fructose: 5.883
-      polyols: 1.125
+      polyols: 1.161
       lactose: 0.101
     perServing:
-      fructan_g: 5.291
+      fructan_g: 5.259
       gos_g: 0.426
       excessFructose_g: 0.883
       lactose_g: 0.101
       sorbitol_g: 0
-      mannitol_g: 0.225
-      total_g: 6.925
+      mannitol_g: 0.232
+      total_g: 6.9
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -62,23 +62,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 174
-    protein_g: 1.9
+    energyKcal: 37
+    energyKj: 154
+    protein_g: 1.8
     fat_g: 2.1
     satFat_g: 0.2
-    carbs_g: 3.2
+    carbs_g: 3
     fiber_g: 0.7
-    sugar_g: 1.7
+    sugar_g: 1.6
     sodium_mg: 5
-    availableCarb_g: 2.6
+    availableCarb_g: 2.4
   glycemic:
-    gi: 37
+    gi: 36
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 20
+    measuredGiPct: 22
   nutriScore:
     grade: A
     points: -2
@@ -93,21 +93,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 134.6
-    nr: 137.9
-    lim: 3.4
+    nrf: 151.8
+    nr: 155.5
+    lim: 3.8
     penalties:
-      satFat: 2.4
+      satFat: 2.7
       freeSugar: 0.5
-      sodium: 0.5
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "hemp hearts"
-        pct: 53
+        pct: 64
       - name: "red chili peppers"
-        pct: 23
-      - name: "distilled white vinegar"
-        pct: 16
+        pct: 26
+      - name: "tomato paste"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -129,7 +129,7 @@ nutrition:
     ratios:
       oligos: 0.76
       fructose: 0.577
-      polyols: 0.063
+      polyols: 0.064
       lactose: 0.003
     perServing:
       fructan_g: 0.136
@@ -145,7 +145,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -25,8 +25,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 56
-    energyKj: 234
+    energyKcal: 64
+    energyKj: 269
     protein_g: 2.6
     fat_g: 0.4
     satFat_g: 0.1
@@ -34,7 +34,7 @@ nutrition:
     fiber_g: 0.2
     sugar_g: 6.6
     sodium_mg: 8
-    availableCarb_g: 12.2
+    availableCarb_g: 12.4
   glycemic:
     gi: 39
     gl: 5
@@ -53,23 +53,22 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
-    nrf: 76.4
-    nr: 101.9
-    lim: 25.6
+    score: 7
+    band: moderate
+    nrf: 65.3
+    nr: 87.5
+    lim: 22.3
     penalties:
-      satFat: 1.3
-      freeSugar: 23.6
-      sodium: 0.6
-    coverage: 1
+      satFat: 1.1
+      freeSugar: 20.6
+      sodium: 0.5
+    coverage: 0
     energySources:
       - name: "cucumbers"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 54
     pantothenicAcid: 21
     copper: 18
     manganese: 14
@@ -92,7 +91,7 @@ nutrition:
     ratios:
       oligos: 0
       fructose: 2.904
-      polyols: 1.98
+      polyols: 0.141
       lactose: 0
     perServing:
       fructan_g: 0
@@ -100,14 +99,12 @@ nutrition:
       excessFructose_g: 0.436
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.396
-      total_g: 0.832
+      mannitol_g: 0.028
+      total_g: 0.464
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

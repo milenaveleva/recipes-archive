@@ -88,14 +88,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 177
-    energyKj: 742
-    protein_g: 7.7
+    energyKj: 741
+    protein_g: 7.6
     fat_g: 9
     satFat_g: 1.6
     carbs_g: 19
     fiber_g: 4.7
     sugar_g: 4.9
-    sodium_mg: 606
+    sodium_mg: 608
     availableCarb_g: 13.8
   glycemic:
     gi: 49
@@ -118,43 +118,43 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 91.5
-    nr: 112
-    lim: 20.4
+    nrf: 94.8
+    nr: 115.3
+    lim: 20.5
     penalties:
       satFat: 4.6
       freeSugar: 1
-      sodium: 14.8
+      sodium: 14.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 34
       - name: "broccoli florets"
-        pct: 24
+        pct: 25
       - name: "slices whole-wheat bread"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 102
-    vitK: 101
-    manganese: 27
-    vitE: 20
+    vitK: 112
+    vitC: 108
+    manganese: 29
     riboflavin: 20
+    pantothenicAcid: 20
+    folate: 20
+    selenium: 20
     vitB6: 19
-    selenium: 19
     niacin: 18
-    pantothenicAcid: 18
-    folate: 17
+    vitE: 17
     thiamin: 15
     copper: 15
     phosphorus: 12
     choline: 11
+    potassium: 11
     magnesium: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 75.5
-    ultraProcessedPct: 24.5
+    minimallyProcessedPct: 76.1
+    ultraProcessedPct: 23.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -170,16 +170,16 @@ nutrition:
     ratios:
       oligos: 8.936
       fructose: 2.674
-      polyols: 2.5
+      polyols: 2.306
       lactose: 0.264
     perServing:
       fructan_g: 1.522
       gos_g: 0.286
       excessFructose_g: 0.401
       lactose_g: 0.264
-      sorbitol_g: 0.5
+      sorbitol_g: 0.461
       mannitol_g: 0
-      total_g: 2.973
+      total_g: 2.934
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

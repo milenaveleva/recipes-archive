@@ -57,8 +57,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 367
-    energyKj: 1535
+    energyKcal: 365
+    energyKj: 1526
     protein_g: 11.5
     fat_g: 21.3
     satFat_g: 10.5
@@ -89,10 +89,10 @@ nutrition:
     score: 4
     band: low
     nrf: 8.2
-    nr: 32
-    lim: 23.8
+    nr: 32.2
+    lim: 24
     penalties:
-      satFat: 14.4
+      satFat: 14.5
       freeSugar: 2.2
       sodium: 7.3
     coverage: 1
@@ -121,8 +121,8 @@ nutrition:
     manganese: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 47.5
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 47.6
+    ultraProcessedPct: 5.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -156,6 +156,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

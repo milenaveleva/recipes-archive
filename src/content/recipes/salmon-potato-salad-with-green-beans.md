@@ -106,19 +106,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1723
-    protein_g: 24.1
-    fat_g: 24.1
-    satFat_g: 4.7
-    carbs_g: 24
-    fiber_g: 3.3
-    sugar_g: 3.8
+    energyKcal: 366
+    energyKj: 1531
+    protein_g: 22.9
+    fat_g: 21.4
+    satFat_g: 4.1
+    carbs_g: 21.9
+    fiber_g: 3
+    sugar_g: 3.6
     sodium_mg: 100
-    availableCarb_g: 20.7
+    availableCarb_g: 18.9
   glycemic:
     gi: 69
-    gl: 14
+    gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -137,26 +137,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.1
-    nr: 41.9
+    nrf: 39.5
+    nr: 46.3
     lim: 6.8
     penalties:
-      satFat: 5.7
+      satFat: 5.6
       freeSugar: 0
-      sodium: 1.1
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 51
+        pct: 48
       - name: "extra-virgin olive oil"
-        pct: 22
+        pct: 25
       - name: "yellow potatoes"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 117
-    niacin: 88
+    niacin: 87
     vitB6: 63
     selenium: 46
     vitD: 44
@@ -207,7 +207,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

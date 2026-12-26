@@ -139,16 +139,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 958
-    energyKj: 4008
-    protein_g: 60.8
+    energyKcal: 936
+    energyKj: 3916
+    protein_g: 58.8
     fat_g: 26.1
     satFat_g: 3.9
-    carbs_g: 121
+    carbs_g: 120.8
     fiber_g: 8.6
     sugar_g: 20.4
     sodium_mg: 1235
-    availableCarb_g: 112.4
+    availableCarb_g: 112.3
   glycemic:
     gi: 71
     gl: 77
@@ -157,8 +157,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -170,36 +170,36 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.5
-    nr: 40.8
-    lim: 11.3
+    nrf: 28.6
+    nr: 40.2
+    lim: 11.6
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 3.7
-      sodium: 5.6
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 31
+        pct: 30
       - name: "whole-wheat panko breadcrumbs"
         pct: 20
       - name: "shrimp"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 186
     copper: 143
-    niacin: 119
+    niacin: 117
     selenium: 77
-    vitE: 75
     phosphorus: 74
+    vitE: 65
     magnesium: 61
     thiamin: 59
     zinc: 58
     vitB6: 41
     vitK: 40
-    pantothenicAcid: 36
+    pantothenicAcid: 40
     riboflavin: 29
     iron: 28
     potassium: 26
@@ -209,8 +209,8 @@ nutrition:
     vitC: 16
     vitA: 10
   processing:
-    minimallyProcessedPct: 72.4
-    ultraProcessedPct: 27.1
+    minimallyProcessedPct: 72.8
+    ultraProcessedPct: 26.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,12 +221,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.003
+    load: 7.002
     estimatedShare: 0.201
     ratios:
-      oligos: 7.003
+      oligos: 7.002
       fructose: 0.805
-      polyols: 0.5
+      polyols: 0.036
       lactose: 0
     perServing:
       fructan_g: 1.316
@@ -234,8 +234,8 @@ nutrition:
       excessFructose_g: 0.121
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.1
-      total_g: 1.76
+      mannitol_g: 0.007
+      total_g: 1.667
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -28,20 +28,20 @@ ingredients:
   - raw: 5.5 tbsp extra virgin olive oil
     group: Pastry
     quantity: 5.5
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 74.3
-    milliliters: 81.3274
+    grams: 100.4
+    milliliters: 110
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 4 tbsp ice-cold water
     group: Pastry
     quantity: 4
-    unit: tbsp
+    unit: AU tbsp
     item: ice-cold water
-    grams: 59.3
-    milliliters: 59.1472
+    grams: 80.1
+    milliliters: 80
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -142,11 +142,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1318
+    energyKcal: 341
+    energyKj: 1425
     protein_g: 4
-    fat_g: 14.1
-    satFat_g: 2.2
+    fat_g: 16.7
+    satFat_g: 2.5
     carbs_g: 44.2
     fiber_g: 1.4
     sugar_g: 28.3
@@ -160,46 +160,46 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 4
     band: low
-    nrf: 14.1
-    nr: 29.5
-    lim: 15.4
+    nrf: 13.6
+    nr: 28.4
+    lim: 14.8
     penalties:
-      satFat: 3.5
-      freeSugar: 11.5
+      satFat: 3.7
+      freeSugar: 10.7
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 26
       - name: "brown rice flour"
-        pct: 20
+        pct: 18
       - name: "plant-based cooking cream"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 41
     vitA: 32
-    vitE: 25
+    vitE: 29
     pantothenicAcid: 12
     copper: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 70.2
-    ultraProcessedPct: 15.9
+    minimallyProcessedPct: 72.3
+    ultraProcessedPct: 14.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

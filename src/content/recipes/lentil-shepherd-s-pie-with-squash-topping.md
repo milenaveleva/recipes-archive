@@ -198,21 +198,21 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1919
-    protein_g: 26.4
+    energyKcal: 434
+    energyKj: 1816
+    protein_g: 25.9
     fat_g: 4
     satFat_g: 0.6
-    carbs_g: 85.4
-    fiber_g: 17.6
-    sugar_g: 14.8
+    carbs_g: 82.3
+    fiber_g: 17.4
+    sugar_g: 14.5
     sodium_mg: 455
-    availableCarb_g: 67.8
+    availableCarb_g: 64.9
   glycemic:
-    gi: 31
-    gl: 20
+    gi: 30
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 93
   nutriScore:
@@ -229,21 +229,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.1
-    nr: 85.3
-    lim: 5.2
+    nrf: 84.2
+    nr: 89.7
+    lim: 5.4
     penalties:
       satFat: 0.7
-      freeSugar: 0.1
-      sodium: 4.3
+      freeSugar: 0.2
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 37
+        pct: 36
       - name: "red lentils"
-        pct: 19
-      - name: "frozen peas"
-        pct: 12
+        pct: 18
+      - name: "butternut squash"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -264,10 +264,10 @@ nutrition:
     pantothenicAcid: 27
     riboflavin: 24
     vitE: 19
-    choline: 14
+    choline: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 95.1
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
@@ -278,21 +278,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.096
+    load: 14.099
     estimatedShare: 0.384
     ratios:
-      oligos: 14.096
+      oligos: 14.099
       fructose: 4.917
-      polyols: 7.547
+      polyols: 8.824
       lactose: 0
     perServing:
-      fructan_g: 2.382
+      fructan_g: 2.383
       gos_g: 0.793
       excessFructose_g: 0.738
       lactose_g: 0
-      sorbitol_g: 0.003
-      mannitol_g: 1.509
-      total_g: 5.425
+      sorbitol_g: 0.035
+      mannitol_g: 1.765
+      total_g: 5.713
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

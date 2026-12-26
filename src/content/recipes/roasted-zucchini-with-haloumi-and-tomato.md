@@ -31,7 +31,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: black pepper, to taste
@@ -56,7 +56,7 @@ ingredients:
     item: cherry tomatoes
     note: quartered
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch paprika
@@ -88,23 +88,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 149
-    energyKj: 625
-    protein_g: 9.2
+    energyKcal: 152
+    energyKj: 635
+    protein_g: 8.9
     fat_g: 10.7
     satFat_g: 6.7
-    carbs_g: 5.2
-    fiber_g: 1.5
-    sugar_g: 3.9
+    carbs_g: 5.7
+    fiber_g: 1.4
+    sugar_g: 4.1
     sodium_mg: 422
-    availableCarb_g: 3.7
+    availableCarb_g: 4.3
   glycemic:
-    gi: 8
+    gi: 11
     gl: 0
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 37
   nutriScore:
     grade: C
     points: 4
@@ -119,36 +119,36 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34
-    nr: 68.7
-    lim: 34.7
+    nrf: 35.5
+    nr: 69.8
+    lim: 34.3
     penalties:
-      satFat: 22.3
+      satFat: 22.1
       freeSugar: 0.1
-      sodium: 12.3
+      sodium: 12.1
     coverage: 1
     energySources:
       - name: "haloumi"
-        pct: 77
+        pct: 75
       - name: "zucchini"
-        pct: 11
+        pct: 12
       - name: "olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 26
+    vitC: 27
     calcium: 22
     phosphorus: 20
     selenium: 15
     riboflavin: 13
     niacin: 13
+    vitA: 12
     zinc: 12
     manganese: 11
-    vitA: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 22.8
+    minimallyProcessedPct: 25.1
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -160,7 +160,7 @@ nutrition:
     load: 2.602
     estimatedShare: 0
     ratios:
-      oligos: 0.687
+      oligos: 0.685
       fructose: 2.602
       polyols: 0.001
       lactose: 0.375
@@ -171,15 +171,16 @@ nutrition:
       lactose_g: 0.375
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.903
+      total_g: 0.902
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

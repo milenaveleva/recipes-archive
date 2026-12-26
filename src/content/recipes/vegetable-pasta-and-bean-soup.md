@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 48 g spring onion greens, finely chopped
@@ -193,17 +193,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 187
-    energyKj: 783
-    protein_g: 8.1
+    energyKj: 784
+    protein_g: 8
     fat_g: 3.8
     satFat_g: 0.6
-    carbs_g: 35
+    carbs_g: 34.3
     fiber_g: 7.9
-    sugar_g: 7.9
-    sodium_mg: 177
-    availableCarb_g: 27.1
+    sugar_g: 7.7
+    sodium_mg: 178
+    availableCarb_g: 26.4
   glycemic:
-    gi: 43
+    gi: 44
     gl: 11
     giBand: low
     glBand: medium
@@ -223,45 +223,45 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 103.5
-    nr: 109.1
-    lim: 5.7
+    nrf: 105.9
+    nr: 111.7
+    lim: 5.8
     penalties:
-      satFat: 1.5
+      satFat: 1.7
       freeSugar: 0
       sodium: 4.1
     coverage: 1
     energySources:
       - name: "cannellini beans"
-        pct: 24
+        pct: 23
       - name: "whole-wheat elbow pasta"
-        pct: 19
+        pct: 18
       - name: "canned crushed tomatoes"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 74
-    manganese: 48
-    vitA: 45
-    copper: 43
-    vitC: 35
+    manganese: 49
+    vitA: 46
+    copper: 44
+    vitC: 38
     niacin: 26
-    vitB6: 21
-    folate: 19
+    vitB6: 25
+    thiamin: 20
+    folate: 20
+    selenium: 20
     magnesium: 19
-    selenium: 19
-    thiamin: 18
-    potassium: 18
-    iron: 17
+    potassium: 19
+    iron: 18
     vitE: 16
-    riboflavin: 14
-    pantothenicAcid: 13
+    riboflavin: 15
+    pantothenicAcid: 14
     zinc: 13
     phosphorus: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 86.4
+    minimallyProcessedPct: 85.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -270,21 +270,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.916
-    estimatedShare: 0.002
+    load: 3.122
+    estimatedShare: 0.97
     ratios:
       oligos: 2.567
       fructose: 2.813
-      polyols: 2.369
+      polyols: 3.122
       lactose: 0
     perServing:
       fructan_g: 0.451
       gos_g: 0.185
       excessFructose_g: 0.422
       lactose_g: 0
-      sorbitol_g: 0.021
-      mannitol_g: 0.474
-      total_g: 1.552
+      sorbitol_g: 0.04
+      mannitol_g: 0.624
+      total_g: 1.722
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -294,7 +294,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

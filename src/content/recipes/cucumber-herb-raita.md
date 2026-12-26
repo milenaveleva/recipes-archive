@@ -105,7 +105,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 75
-    energyKj: 312
+    energyKj: 313
     protein_g: 6
     fat_g: 3.2
     satFat_g: 1.5
@@ -128,15 +128,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 33.4
-    nr: 47.3
+    nrf: 33.3
+    nr: 47.1
     lim: 13.8
     penalties:
       satFat: 10
@@ -145,9 +145,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 80
+        pct: 79
       - name: "cucumber"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -161,24 +161,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.597
-    estimatedShare: 0
+    load: 2.45
+    estimatedShare: 1
     ratios:
       oligos: 1.037
       fructose: 0.734
-      polyols: 0.188
-      lactose: 1.597
+      polyols: 0.013
+      lactose: 2.45
     perServing:
       fructan_g: 0.195
       gos_g: 0.013
       excessFructose_g: 0.11
-      lactose_g: 1.597
+      lactose_g: 2.45
       sorbitol_g: 0
-      mannitol_g: 0.038
-      total_g: 1.953
+      mannitol_g: 0.003
+      total_g: 2.77
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -187,7 +187,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

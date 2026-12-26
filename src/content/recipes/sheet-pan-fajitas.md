@@ -169,15 +169,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 373
-    energyKj: 1560
-    protein_g: 10.7
+    energyKj: 1561
+    protein_g: 10.6
     fat_g: 8.5
     satFat_g: 1.4
-    carbs_g: 68.5
-    fiber_g: 11.3
-    sugar_g: 9.4
+    carbs_g: 69.8
+    fiber_g: 11.9
+    sugar_g: 9.3
     sodium_mg: 73
-    availableCarb_g: 56.6
+    availableCarb_g: 57.3
   glycemic:
     gi: 59
     gl: 33
@@ -199,8 +199,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.6
-    nr: 75.4
+    nrf: 73.1
+    nr: 75.9
     lim: 2.8
     penalties:
       satFat: 1.9
@@ -209,9 +209,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 26
+        pct: 28
       - name: "chickpeas"
-        pct: 25
+        pct: 24
       - name: "avocado, thinly sliced"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -246,12 +246,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.358
+    load: 13.357
     estimatedShare: 0.027
     ratios:
-      oligos: 13.358
+      oligos: 13.357
       fructose: 1.847
-      polyols: 3.252
+      polyols: 3.472
       lactose: 0
     perServing:
       fructan_g: 2.494
@@ -259,8 +259,8 @@ nutrition:
       excessFructose_g: 0.277
       lactose_g: 0
       sorbitol_g: 0.067
-      mannitol_g: 0.65
-      total_g: 3.799
+      mannitol_g: 0.694
+      total_g: 3.843
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

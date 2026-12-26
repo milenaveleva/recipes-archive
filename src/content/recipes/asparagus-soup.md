@@ -31,7 +31,7 @@ ingredients:
     quantity: 34
     item: green asparagus spears
     grams: 340
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -49,23 +49,23 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: extra virgin olive oil
-    grams: 52
+    grams: 54
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 825
-    protein_g: 5.7
-    fat_g: 16.8
-    satFat_g: 2.3
-    carbs_g: 8.4
-    fiber_g: 4.5
-    sugar_g: 3.9
+    energyKcal: 203
+    energyKj: 848
+    protein_g: 5.4
+    fat_g: 17.3
+    satFat_g: 2.4
+    carbs_g: 8.7
+    fiber_g: 4.4
+    sugar_g: 4.3
     sodium_mg: 10
-    availableCarb_g: 3.8
+    availableCarb_g: 4.1
   glycemic:
     gi: 0
     gl: 0
@@ -75,22 +75,22 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 62
-    nr: 68
-    lim: 6
+    nrf: 63.1
+    nr: 69.1
+    lim: 6.1
     penalties:
-      satFat: 5.8
+      satFat: 5.9
       freeSugar: 0
       sodium: 0.2
     coverage: 1
@@ -104,21 +104,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 73
-    vitE: 40
-    copper: 34
+    vitK: 81
+    copper: 47
+    vitE: 45
+    iron: 26
+    folate: 24
     thiamin: 22
-    riboflavin: 20
-    folate: 20
-    iron: 19
-    vitC: 18
+    riboflavin: 21
     niacin: 18
-    manganese: 16
+    manganese: 17
+    vitC: 11
+    pantothenicAcid: 11
     vitB6: 11
-    potassium: 11
+    zinc: 11
+    vitA: 10
+    phosphorus: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 80.7
-    ultraProcessedPct: 19.3
+    minimallyProcessedPct: 81.1
+    ultraProcessedPct: 18.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -128,27 +132,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.602
-    estimatedShare: 0.966
+    load: 19.975
+    estimatedShare: 0.965
     ratios:
-      oligos: 20.602
-      fructose: 4.617
-      polyols: 0.982
+      oligos: 19.975
+      fructose: 4.9
+      polyols: 0.975
       lactose: 0
     perServing:
-      fructan_g: 4.034
+      fructan_g: 3.909
       gos_g: 0.134
-      excessFructose_g: 0.693
+      excessFructose_g: 0.735
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.196
-      total_g: 5.056
+      mannitol_g: 0.195
+      total_g: 4.972
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

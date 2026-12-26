@@ -81,8 +81,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 270
-    energyKj: 1131
+    energyKcal: 272
+    energyKj: 1139
     protein_g: 6
     fat_g: 17.1
     satFat_g: 1.5
@@ -111,8 +111,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.4
-    nr: 42.1
+    nrf: 37.1
+    nr: 41.8
     lim: 4.7
     penalties:
       satFat: 2.8
@@ -121,9 +121,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 51
+        pct: 50
       - name: "mixed berries"
-        pct: 20
+        pct: 19
       - name: "hemp hearts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)

@@ -98,8 +98,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 548
-    energyKj: 2291
+    energyKcal: 553
+    energyKj: 2315
     protein_g: 11.6
     fat_g: 7.8
     satFat_g: 1.3
@@ -128,19 +128,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.2
-    nr: 31
-    lim: 22.9
+    nrf: 8.1
+    nr: 30.7
+    lim: 22.6
     penalties:
       satFat: 1.2
-      freeSugar: 16.7
-      sodium: 5
+      freeSugar: 16.5
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "oat flour"
-        pct: 55
+        pct: 53
       - name: "raw honey"
-        pct: 29
+        pct: 32
       - name: "applesauce"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

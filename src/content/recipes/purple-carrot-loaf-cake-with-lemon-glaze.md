@@ -59,9 +59,9 @@ ingredients:
     unit: tbsp
     item: grated lemon zest
     note: from 1 lemon
-    grams: 13.3
+    grams: 6
     milliliters: 14.7868
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 25 g Dutch-process cocoa powder (20 g for the batter, a little for dusting the tin)
@@ -213,16 +213,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2040
-    protein_g: 9.4
+    energyKcal: 494
+    energyKj: 2069
+    protein_g: 9.3
     fat_g: 27.8
     satFat_g: 6.2
     carbs_g: 54.4
     fiber_g: 5.2
     sugar_g: 31.2
     sodium_mg: 84
-    availableCarb_g: 49.2
+    availableCarb_g: 49.1
   glycemic:
     gi: 58
     gl: 28
@@ -243,21 +243,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.2
-    nr: 30.3
-    lim: 19.1
+    nrf: 11
+    nr: 29.9
+    lim: 18.8
     penalties:
-      satFat: 6.3
-      freeSugar: 12
+      satFat: 6.2
+      freeSugar: 11.9
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 26
       - name: "mixed nuts"
         pct: 16
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -276,9 +276,9 @@ nutrition:
     thiamin: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 89.8
-    ultraProcessedPct: 10.2
-    band: moderately-processed
+    minimallyProcessedPct: 90.3
+    ultraProcessedPct: 9.7
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "dark chocolate"
@@ -287,21 +287,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.44
-    estimatedShare: 0
+    load: 11.532
+    estimatedShare: 0.01
     ratios:
-      oligos: 1.837
-      fructose: 11.44
-      polyols: 0.167
+      oligos: 1.838
+      fructose: 11.443
+      polyols: 0.864
       lactose: 0.282
     perServing:
-      fructan_g: 0.374
+      fructan_g: 0.375
       gos_g: 0.154
       excessFructose_g: 1.716
       lactose_g: 0.282
-      sorbitol_g: 0
-      mannitol_g: 0.033
-      total_g: 2.56
+      sorbitol_g: 0.018
+      mannitol_g: 0.173
+      total_g: 2.718
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -309,7 +309,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

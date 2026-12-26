@@ -98,8 +98,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 418
-    energyKj: 1751
+    energyKcal: 428
+    energyKj: 1791
     protein_g: 20.3
     fat_g: 20.1
     satFat_g: 4.3
@@ -128,21 +128,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 53
-    lim: 10.2
+    nrf: 41.9
+    nr: 51.9
+    lim: 10
     penalties:
-      satFat: 5.1
-      freeSugar: 4.2
+      satFat: 5
+      freeSugar: 4.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 28
+        pct: 27
       - name: "chia seeds"
         pct: 24
-      - name: "oat milk"
-        pct: 13
+      - name: "hemp seeds"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,7 +166,7 @@ nutrition:
     potassium: 14
     vitE: 10
   processing:
-    minimallyProcessedPct: 87
+    minimallyProcessedPct: 87.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -181,15 +181,15 @@ nutrition:
       oligos: 2.052
       fructose: 18.426
       polyols: 0
-      lactose: 3.137
+      lactose: 4.807
     perServing:
       fructan_g: 0.286
       gos_g: 0.328
       excessFructose_g: 2.764
-      lactose_g: 3.137
+      lactose_g: 4.807
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.514
+      total_g: 8.184
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -29,7 +29,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 60
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp xanthan gum
@@ -111,19 +111,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 724
+    energyKcal: 171
+    energyKj: 714
     protein_g: 3.4
     fat_g: 8.1
     satFat_g: 2.4
-    carbs_g: 22.7
+    carbs_g: 22.5
     fiber_g: 1.9
     sugar_g: 13.5
     sodium_mg: 24
-    availableCarb_g: 19.5
+    availableCarb_g: 19.3
   glycemic:
     gi: 65
-    gl: 13
+    gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -141,12 +141,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2.2
-    nr: 24.8
-    lim: 22.5
+    nrf: 1.8
+    nr: 24.7
+    lim: 22.8
     penalties:
-      satFat: 6.8
-      freeSugar: 15.1
+      satFat: 6.9
+      freeSugar: 15.4
       sodium: 0.6
     coverage: 1
     energySources:
@@ -159,8 +159,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 14
-    manganese: 14
+    manganese: 20
+    copper: 16
   processing:
     minimallyProcessedPct: 88.7
     ultraProcessedPct: 11.3
@@ -174,21 +174,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.121
+    load: 0.128
     estimatedShare: 0
     ratios:
-      oligos: 0.121
+      oligos: 0.128
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.017
+      fructan_g: 0.02
       gos_g: 0.019
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.036
+      total_g: 0.039
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -204,6 +204,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -20,7 +20,7 @@ ingredients:
     item: strawberries
     note: hulled
     grams: 450
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 50 g cane sugar
@@ -45,16 +45,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 56
-    energyKj: 235
+    energyKcal: 57
+    energyKj: 237
     protein_g: 0.5
     fat_g: 0.2
     satFat_g: 0
     carbs_g: 14.1
-    fiber_g: 1.5
-    sugar_g: 12
-    sodium_mg: 1
-    availableCarb_g: 12.6
+    fiber_g: 1.6
+    sugar_g: 12.4
+    sodium_mg: 0
+    availableCarb_g: 12.5
   glycemic:
     gi: 57
     gl: 7
@@ -75,23 +75,23 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.6
-    nr: 114.4
-    lim: 29.7
+    nrf: 98.6
+    nr: 128
+    lim: 29.3
     penalties:
-      satFat: 0.1
-      freeSugar: 29.6
-      sodium: 0.1
+      satFat: 0
+      freeSugar: 29.3
+      sodium: 0
     coverage: 1
     energySources:
       - name: "cane sugar"
-        pct: 57
+        pct: 59
       - name: "strawberries"
-        pct: 43
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 49
+    vitC: 63
     manganese: 13
   processing:
     minimallyProcessedPct: 100
@@ -100,24 +100,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.844
+    load: 0.187
     estimatedShare: 0
     ratios:
       oligos: 0
-      fructose: 0.844
+      fructose: 0.187
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.337
+      excessFructose_g: 0.075
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.337
+      total_g: 0.075
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

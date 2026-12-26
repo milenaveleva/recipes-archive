@@ -61,7 +61,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 353
-    energyKj: 1476
+    energyKj: 1477
     protein_g: 9.4
     fat_g: 9.9
     satFat_g: 2.4
@@ -121,7 +121,7 @@ nutrition:
     vitB6: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 67
+    minimallyProcessedPct: 67.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -136,21 +136,20 @@ nutrition:
       oligos: 0.443
       fructose: 0
       polyols: 0
-      lactose: 0.011
+      lactose: 0.068
     perServing:
       fructan_g: 0.069
       gos_g: 0.064
       excessFructose_g: 0
-      lactose_g: 0.011
+      lactose_g: 0.068
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.144
+      total_g: 0.201
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

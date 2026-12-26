@@ -107,8 +107,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 858
-    energyKj: 3590
+    energyKcal: 835
+    energyKj: 3492
     protein_g: 28.7
     fat_g: 38.6
     satFat_g: 10
@@ -137,17 +137,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 45.4
-    lim: 8.5
+    nrf: 38
+    nr: 46.7
+    lim: 8.7
     penalties:
-      satFat: 5.8
+      satFat: 6
       freeSugar: 0
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat bread flour"
-        pct: 54
+        pct: 52
       - name: "extra virgin olive oil"
         pct: 16
       - name: "gorgonzola"
@@ -176,7 +176,7 @@ nutrition:
     potassium: 19
     vitB12: 11
   processing:
-    minimallyProcessedPct: 74.3
+    minimallyProcessedPct: 73.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -197,9 +197,9 @@ nutrition:
       gos_g: 0.46
       excessFructose_g: 0.025
       lactose_g: 0.3
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0.966
-      total_g: 3.26
+      total_g: 3.259
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

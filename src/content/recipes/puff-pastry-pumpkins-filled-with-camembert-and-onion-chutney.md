@@ -51,7 +51,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -125,10 +125,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1458
-    energyKj: 6101
-    protein_g: 33.3
-    fat_g: 106.9
+    energyKcal: 1446
+    energyKj: 6048
+    protein_g: 32.3
+    fat_g: 106.7
     satFat_g: 47.5
     carbs_g: 96.9
     fiber_g: 15.6
@@ -144,7 +144,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -156,11 +156,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.3
-    nr: 25.1
-    lim: 20.8
+    nrf: 4.1
+    nr: 25
+    lim: 21
     penalties:
-      satFat: 16.3
+      satFat: 16.4
       freeSugar: 1.8
       sodium: 2.7
     coverage: 1
@@ -169,15 +169,13 @@ nutrition:
         pct: 67
       - name: "camembert cheeses"
         pct: 20
-      - name: "red onions"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 61
+    vitE: 59
     vitA: 54
     calcium: 43
-    niacin: 41
+    niacin: 40
     riboflavin: 39
     phosphorus: 34
     selenium: 33
@@ -192,8 +190,8 @@ nutrition:
     vitB6: 16
     folate: 16
   processing:
-    minimallyProcessedPct: 12.9
-    ultraProcessedPct: 66.7
+    minimallyProcessedPct: 12.7
+    ultraProcessedPct: 67.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

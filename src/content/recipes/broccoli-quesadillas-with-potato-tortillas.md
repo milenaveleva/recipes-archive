@@ -147,16 +147,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1367
-    protein_g: 4.2
+    energyKcal: 314
+    energyKj: 1313
+    protein_g: 4.1
     fat_g: 7
     satFat_g: 2.1
-    carbs_g: 63.1
-    fiber_g: 7.8
-    sugar_g: 6.7
+    carbs_g: 62.4
+    fiber_g: 7.7
+    sugar_g: 6.6
     sodium_mg: 635
-    availableCarb_g: 55.1
+    availableCarb_g: 54.5
   glycemic:
     gi: 66
     gl: 34
@@ -171,20 +171,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
     score: 6
     band: moderate
-    nrf: 34.6
-    nr: 47.9
-    lim: 13.3
+    nrf: 35.9
+    nr: 49.8
+    lim: 13.8
     penalties:
-      satFat: 3.2
-      freeSugar: 1.7
-      sodium: 8.4
+      satFat: 3.3
+      freeSugar: 1.8
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "potato tortillas"
@@ -204,7 +204,7 @@ nutrition:
     magnesium: 13
     potassium: 11
   processing:
-    minimallyProcessedPct: 19.3
+    minimallyProcessedPct: 19.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -218,16 +218,16 @@ nutrition:
     ratios:
       oligos: 7.123
       fructose: 0.938
-      polyols: 0.915
+      polyols: 0.845
       lactose: 0.095
     perServing:
       fructan_g: 1.276
       gos_g: 0.377
       excessFructose_g: 0.141
       lactose_g: 0.095
-      sorbitol_g: 0.183
+      sorbitol_g: 0.169
       mannitol_g: 0
-      total_g: 2.071
+      total_g: 2.057
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

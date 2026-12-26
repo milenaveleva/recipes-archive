@@ -77,23 +77,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 154
-    energyKj: 644
+    energyKcal: 153
+    energyKj: 642
     protein_g: 3
     fat_g: 11.3
     satFat_g: 1.6
-    carbs_g: 12.8
-    fiber_g: 4.9
-    sugar_g: 5.4
+    carbs_g: 12.5
+    fiber_g: 5
+    sugar_g: 5.3
     sodium_mg: 70
-    availableCarb_g: 7.9
+    availableCarb_g: 7.6
   glycemic:
-    gi: 36
+    gi: 37
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 48
   nutriScore:
     grade: A
     points: -4
@@ -108,8 +108,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 138.9
-    nr: 146.4
+    nrf: 139.4
+    nr: 147
     lim: 7.6
     penalties:
       satFat: 5.2
@@ -118,11 +118,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 62
-      - name: "carrots"
-        pct: 13
+        pct: 63
       - name: "red cabbage"
-        pct: 11
+        pct: 12
+      - name: "carrots"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -145,33 +145,31 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.758
-    estimatedShare: 0
+    load: 2.53
+    estimatedShare: 0.876
     ratios:
-      oligos: 1.758
+      oligos: 1.764
       fructose: 0.107
-      polyols: 0.488
+      polyols: 2.53
       lactose: 0
     perServing:
-      fructan_g: 0.329
+      fructan_g: 0.33
       gos_g: 0.023
       excessFructose_g: 0.016
       lactose_g: 0
-      sorbitol_g: 0.079
-      mannitol_g: 0.098
-      total_g: 0.544
+      sorbitol_g: 0.131
+      mannitol_g: 0.506
+      total_g: 1.006
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

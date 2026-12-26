@@ -182,23 +182,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1289
+    energyKcal: 306
+    energyKj: 1282
     protein_g: 5.1
     fat_g: 12.1
     satFat_g: 5.9
-    carbs_g: 45.7
-    fiber_g: 1.9
-    sugar_g: 38.1
+    carbs_g: 44.8
+    fiber_g: 1.5
+    sugar_g: 37.8
     sodium_mg: 118
-    availableCarb_g: 43.8
+    availableCarb_g: 43.3
   glycemic:
     gi: 64
     gl: 28
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: D
     points: 11
@@ -212,19 +212,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -15.8
-    nr: 18.3
-    lim: 34
+    nrf: -16.2
+    nr: 18
+    lim: 34.2
     penalties:
-      satFat: 9.6
-      freeSugar: 22.7
+      satFat: 9.7
+      freeSugar: 22.8
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "lactose-free cream cheese"
         pct: 32
       - name: "sugar"
-        pct: 28
+        pct: 30
       - name: "superfine sugar"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -236,8 +236,8 @@ nutrition:
     vitA: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 59.4
-    ultraProcessedPct: 40.6
+    minimallyProcessedPct: 59.1
+    ultraProcessedPct: 40.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -262,7 +262,7 @@ nutrition:
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0.009
-      total_g: 0.169
+      total_g: 0.168
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -271,7 +271,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

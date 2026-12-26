@@ -124,8 +124,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 481
-    energyKj: 2013
+    energyKcal: 500
+    energyKj: 2091
     protein_g: 34.9
     fat_g: 28.9
     satFat_g: 3.8
@@ -143,33 +143,33 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.02
   balance:
     score: 8
     band: high
-    nrf: 81.2
-    nr: 90.3
-    lim: 9.1
+    nrf: 76.1
+    nr: 84.8
+    lim: 8.8
     penalties:
-      satFat: 4
+      satFat: 3.8
       freeSugar: 0
-      sodium: 5.1
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 51
+        pct: 52
       - name: "avocado oil"
-        pct: 25
+        pct: 24
       - name: "Yukon Gold potato"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -179,10 +179,10 @@ nutrition:
     calcium: 96
     selenium: 56
     niacin: 52
-    vitE: 51
     magnesium: 45
     iron: 44
     folate: 43
+    vitE: 41
     vitC: 38
     vitB6: 37
     phosphorus: 36
@@ -193,7 +193,7 @@ nutrition:
     riboflavin: 27
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 47.5
+    minimallyProcessedPct: 46
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -222,14 +222,11 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

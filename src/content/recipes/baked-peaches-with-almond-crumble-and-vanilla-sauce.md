@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: quick-cooking rolled oats
     grams: 25
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: baked
   - raw: 40 g honey
@@ -126,18 +126,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 919
-    protein_g: 3.5
-    fat_g: 9.2
+    energyKcal: 221
+    energyKj: 925
+    protein_g: 3.4
+    fat_g: 9.1
     satFat_g: 1.1
-    carbs_g: 32.7
+    carbs_g: 32.4
     fiber_g: 2.6
-    sugar_g: 18.7
+    sugar_g: 18.6
     sodium_mg: 50
-    availableCarb_g: 29.8
+    availableCarb_g: 29.6
   glycemic:
-    gi: 70
+    gi: 71
     gl: 21
     giBand: high
     glBand: high
@@ -156,29 +156,30 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.9
-    nr: 31
-    lim: 11.1
+    nrf: 19.4
+    nr: 30.4
+    lim: 11
     penalties:
       satFat: 2.6
-      freeSugar: 7.5
+      freeSugar: 7.4
       sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
       - name: "peaches"
         pct: 16
-      - name: "oat milk"
-        pct: 16
+      - name: "honey"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 23
-    copper: 15
-    manganese: 13
+    vitE: 22
+    manganese: 20
+    copper: 17
+    niacin: 10
   processing:
-    minimallyProcessedPct: 84.5
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -190,18 +191,18 @@ nutrition:
     load: 4.773
     estimatedShare: 0
     ratios:
-      oligos: 2.042
+      oligos: 2.051
       fructose: 3.461
       polyols: 1.313
       lactose: 0
     perServing:
-      fructan_g: 0.401
+      fructan_g: 0.405
       gos_g: 0.05
       excessFructose_g: 0.519
       lactose_g: 0
       sorbitol_g: 0.263
       mannitol_g: 0.108
-      total_g: 1.341
+      total_g: 1.344
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -217,8 +218,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

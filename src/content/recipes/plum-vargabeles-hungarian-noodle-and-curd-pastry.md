@@ -106,7 +106,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 6
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cinnamon
@@ -132,18 +132,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 606
-    energyKj: 2535
-    protein_g: 24.3
+    energyKj: 2537
+    protein_g: 23.8
     fat_g: 24.4
     satFat_g: 8.3
-    carbs_g: 76.1
-    fiber_g: 5.3
+    carbs_g: 75.1
+    fiber_g: 5.4
     sugar_g: 31.5
     sodium_mg: 283
-    availableCarb_g: 69.9
+    availableCarb_g: 68.8
   glycemic:
     gi: 51
-    gl: 36
+    gl: 35
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -197,8 +197,8 @@ nutrition:
     vitB6: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 81.5
-    ultraProcessedPct: 18.5
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 18.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -209,21 +209,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.119
+    load: 13.125
     estimatedShare: 0
     ratios:
-      oligos: 1.072
-      fructose: 8.785
+      oligos: 1.073
+      fructose: 8.792
       polyols: 4.333
       lactose: 2.545
     perServing:
-      fructan_g: 0.172
+      fructan_g: 0.173
       gos_g: 0.149
-      excessFructose_g: 1.318
+      excessFructose_g: 1.319
       lactose_g: 2.545
       sorbitol_g: 0.867
       mannitol_g: 0
-      total_g: 5.051
+      total_g: 5.052
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -234,6 +234,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

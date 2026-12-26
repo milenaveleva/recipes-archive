@@ -70,8 +70,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 130
-    energyKj: 542
+    energyKcal: 131
+    energyKj: 547
     protein_g: 2.5
     fat_g: 9.9
     satFat_g: 1.1
@@ -100,9 +100,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.6
-    nr: 36.1
-    lim: 10.6
+    nrf: 25.3
+    nr: 35.8
+    lim: 10.5
     penalties:
       satFat: 4.1
       freeSugar: 6.4
@@ -114,7 +114,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 31
       - name: "cane sugar"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

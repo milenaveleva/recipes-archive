@@ -86,19 +86,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 152
-    energyKj: 635
-    protein_g: 10.6
-    fat_g: 1.7
+    energyKcal: 155
+    energyKj: 649
+    protein_g: 10.2
+    fat_g: 1.6
     satFat_g: 0.5
-    carbs_g: 30.7
-    fiber_g: 9.6
-    sugar_g: 10
+    carbs_g: 29.8
+    fiber_g: 9.2
+    sugar_g: 9.7
     sodium_mg: 106
-    availableCarb_g: 20.1
+    availableCarb_g: 19.6
   glycemic:
     gi: 28
-    gl: 5
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -117,21 +117,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 205.3
-    nr: 210.7
-    lim: 5.4
+    nrf: 201.8
+    nr: 207
+    lim: 5.2
     penalties:
-      satFat: 1.6
+      satFat: 1.5
       freeSugar: 0.8
       sodium: 3
     coverage: 1
     energySources:
       - name: "broccoli"
-        pct: 56
+        pct: 54
       - name: "zucchini"
-        pct: 21
+        pct: 22
       - name: "onion powder"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -144,7 +144,7 @@ nutrition:
     pantothenicAcid: 34
     copper: 31
     potassium: 30
-    niacin: 27
+    niacin: 26
     thiamin: 25
     magnesium: 23
     phosphorus: 22
@@ -165,28 +165,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.591
-    estimatedShare: 0.1
+    load: 18.583
+    estimatedShare: 0.101
     ratios:
-      oligos: 18.591
+      oligos: 18.583
       fructose: 7.538
-      polyols: 5
+      polyols: 4.613
       lactose: 0.525
     perServing:
-      fructan_g: 3.226
+      fructan_g: 3.225
       gos_g: 0.492
       excessFructose_g: 1.131
       lactose_g: 0.525
-      sorbitol_g: 1
+      sorbitol_g: 0.923
       mannitol_g: 0
-      total_g: 6.374
+      total_g: 6.295
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

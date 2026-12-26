@@ -63,8 +63,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1356
+    energyKcal: 311
+    energyKj: 1301
     protein_g: 9.7
     fat_g: 11.8
     satFat_g: 1.7
@@ -87,25 +87,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.3
-    nr: 32
-    lim: 2.6
+    nrf: 30.6
+    nr: 33.4
+    lim: 2.8
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 0
       sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 71
+        pct: 70
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -136,7 +136,7 @@ nutrition:
     ratios:
       oligos: 2.96
       fructose: 0
-      polyols: 0.002
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.668

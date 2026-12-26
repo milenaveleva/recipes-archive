@@ -34,7 +34,7 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 large lemon, zested and juiced
@@ -93,7 +93,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 80 g red onion, finely chopped
@@ -155,16 +155,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 370
-    energyKj: 1548
+    energyKcal: 382
+    energyKj: 1599
     protein_g: 20.1
     fat_g: 29.1
-    satFat_g: 3.9
-    carbs_g: 12.9
+    satFat_g: 4.2
+    carbs_g: 13
     fiber_g: 5.7
     sugar_g: 5.2
     sodium_mg: 159
-    availableCarb_g: 6.9
+    availableCarb_g: 7
   glycemic:
     gi: 25
     gl: 1
@@ -179,26 +179,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 7
     band: moderate
-    nrf: 63.8
-    nr: 71.2
-    lim: 7.4
+    nrf: 61.7
+    nr: 69.2
+    lim: 7.5
     penalties:
-      satFat: 5.3
-      freeSugar: 0.3
-      sodium: 1.9
-    coverage: 1
+      satFat: 5.5
+      freeSugar: 0.2
+      sodium: 1.8
+    coverage: 0.99
     energySources:
       - name: "extra-firm tofu"
-        pct: 39
+        pct: 40
       - name: "olive oil"
-        pct: 38
+        pct: 37
       - name: "marinated artichoke hearts"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -207,13 +207,13 @@ nutrition:
     vitK: 221
     manganese: 59
     calcium: 58
-    copper: 54
+    copper: 55
     vitC: 47
     selenium: 33
     niacin: 28
-    iron: 26
+    vitE: 25
+    iron: 25
     magnesium: 24
-    vitE: 23
     phosphorus: 19
     thiamin: 18
     zinc: 18
@@ -223,7 +223,7 @@ nutrition:
     vitB6: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 44.7
+    minimallyProcessedPct: 43.1
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -232,26 +232,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.505
-    estimatedShare: 0.661
+    load: 34.387
+    estimatedShare: 0.66
     ratios:
-      oligos: 34.505
+      oligos: 34.387
       fructose: 1.115
       polyols: 1.6
       lactose: 0
     perServing:
-      fructan_g: 5.522
+      fructan_g: 5.498
       gos_g: 1.45
       excessFructose_g: 0.167
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0.32
-      total_g: 7.461
+      total_g: 7.437
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

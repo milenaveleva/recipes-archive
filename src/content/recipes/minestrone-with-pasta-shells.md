@@ -92,7 +92,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 l vegetable stock
@@ -148,14 +148,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 146
-    energyKj: 610
+    energyKj: 611
     protein_g: 4.6
     fat_g: 3.6
     satFat_g: 0.6
     carbs_g: 26.4
     fiber_g: 5
     sugar_g: 7.2
-    sodium_mg: 646
+    sodium_mg: 648
     availableCarb_g: 21.2
   glycemic:
     gi: 46
@@ -178,42 +178,42 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.8
-    nr: 97.9
-    lim: 22.1
+    nrf: 78
+    nr: 100.3
+    lim: 22.3
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.8
-      sodium: 19.2
+      sodium: 19.3
     coverage: 1
     energySources:
       - name: "whole-wheat pasta shells"
         pct: 24
       - name: "waxy potatoes"
-        pct: 21
+        pct: 20
       - name: "olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 40
-    manganese: 29
-    vitK: 26
-    vitC: 25
-    copper: 25
+    manganese: 30
+    vitK: 27
+    vitC: 26
+    copper: 26
+    niacin: 21
     vitB6: 21
-    niacin: 19
+    potassium: 16
     selenium: 16
     thiamin: 14
-    potassium: 14
     riboflavin: 13
+    pantothenicAcid: 12
     magnesium: 12
     iron: 11
-    vitE: 10
-    pantothenicAcid: 10
+    folate: 10
   processing:
-    minimallyProcessedPct: 93.1
-    ultraProcessedPct: 6.9
+    minimallyProcessedPct: 92.7
+    ultraProcessedPct: 7.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -223,21 +223,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.566
+    load: 4.569
     estimatedShare: 0.378
     ratios:
-      oligos: 4.566
+      oligos: 4.569
       fructose: 1.285
-      polyols: 1.4
+      polyols: 3.074
       lactose: 0
     perServing:
-      fructan_g: 0.882
+      fructan_g: 0.883
       gos_g: 0.045
       excessFructose_g: 0.193
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.28
-      total_g: 1.4
+      sorbitol_g: 0.043
+      mannitol_g: 0.615
+      total_g: 1.778
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -248,6 +248,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

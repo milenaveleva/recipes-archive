@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 250 g halloumi
@@ -121,23 +121,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1809
-    protein_g: 16.1
-    fat_g: 35.2
+    energyKcal: 434
+    energyKj: 1817
+    protein_g: 15.6
+    fat_g: 35.3
     satFat_g: 13.3
-    carbs_g: 15.5
-    fiber_g: 6.3
-    sugar_g: 8.4
-    sodium_mg: 1416
-    availableCarb_g: 9
+    carbs_g: 16.7
+    fiber_g: 6.1
+    sugar_g: 9.1
+    sodium_mg: 1415
+    availableCarb_g: 10.4
   glycemic:
-    gi: 34
+    gi: 33
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 37
   nutriScore:
     grade: C
     points: 6
@@ -152,9 +152,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.3
-    nr: 46.8
-    lim: 29.6
+    nrf: 19.1
+    nr: 48.6
+    lim: 29.5
     penalties:
       satFat: 15.3
       freeSugar: 0
@@ -174,23 +174,23 @@ nutrition:
     calcium: 38
     copper: 36
     phosphorus: 34
-    vitE: 30
+    vitE: 33
     niacin: 26
     selenium: 26
+    vitC: 25
     vitK: 24
     zinc: 23
-    vitC: 21
+    vitA: 20
     riboflavin: 17
-    vitA: 16
     magnesium: 16
-    iron: 14
+    iron: 13
     potassium: 13
     pantothenicAcid: 12
     vitB6: 12
     folate: 11
     vitB12: 11
   processing:
-    minimallyProcessedPct: 50.4
+    minimallyProcessedPct: 51.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -199,21 +199,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.223
+    load: 2.226
     estimatedShare: 0.095
     ratios:
-      oligos: 2.223
+      oligos: 2.226
       fructose: 1.28
-      polyols: 0.825
+      polyols: 0
       lactose: 0.625
     perServing:
-      fructan_g: 0.444
+      fructan_g: 0.445
       gos_g: 0.016
       excessFructose_g: 0.192
       lactose_g: 0.625
-      sorbitol_g: 0.165
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.442
+      total_g: 1.278
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -77,8 +77,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 191
-    energyKj: 799
+    energyKcal: 204
+    energyKj: 855
     protein_g: 3
     fat_g: 0.8
     satFat_g: 0.1
@@ -107,17 +107,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.9
-    nr: 91.3
-    lim: 10.4
+    nrf: 75.7
+    nr: 85.4
+    lim: 9.7
     penalties:
-      satFat: 0.4
-      freeSugar: 9.1
-      sodium: 0.9
+      satFat: 0.3
+      freeSugar: 8.5
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "watermelon"
-        pct: 31
+        pct: 32
       - name: "honeydew melon"
         pct: 21
       - name: "cantaloupe"
@@ -147,29 +147,29 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.966
+    load: 31.955
     estimatedShare: 0
     ratios:
       oligos: 5.116
-      fructose: 31.966
-      polyols: 2.4
+      fructose: 31.955
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.023
       gos_g: 0
-      excessFructose_g: 4.795
+      excessFructose_g: 4.793
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.48
-      total_g: 6.298
+      mannitol_g: 0
+      total_g: 5.816
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

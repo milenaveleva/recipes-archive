@@ -125,16 +125,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1030
-    energyKj: 4308
+    energyKcal: 1043
+    energyKj: 4366
     protein_g: 25.8
     fat_g: 54.1
     satFat_g: 8.2
-    carbs_g: 125.2
-    fiber_g: 25.1
+    carbs_g: 127.3
+    fiber_g: 27.8
     sugar_g: 45.6
     sodium_mg: 249
-    availableCarb_g: 100.1
+    availableCarb_g: 99.5
   glycemic:
     gi: 50
     gl: 47
@@ -144,7 +144,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -155,19 +155,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.9
-    nr: 50.7
-    lim: 6.8
+    nrf: 44.2
+    nr: 50.9
+    lim: 6.7
     penalties:
-      satFat: 4
+      satFat: 3.9
       freeSugar: 1.7
-      sodium: 1.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 28
+        pct: 27
       - name: "avocado"
-        pct: 23
+        pct: 24
       - name: "roasted pistachios"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,7 +179,7 @@ nutrition:
     vitC: 125
     vitB6: 101
     folate: 87
-    pantothenicAcid: 76
+    pantothenicAcid: 78
     magnesium: 70
     thiamin: 67
     niacin: 67
@@ -194,7 +194,7 @@ nutrition:
     selenium: 22
     vitA: 10
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

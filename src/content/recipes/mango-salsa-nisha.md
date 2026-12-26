@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 57
-    energyKj: 238
+    energyKcal: 60
+    energyKj: 253
     protein_g: 0.9
     fat_g: 0.4
     satFat_g: 0.1
@@ -102,19 +102,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 122.9
-    nr: 124.2
+    nrf: 115.8
+    nr: 117.1
     lim: 1.3
     penalties:
       satFat: 0.7
-      freeSugar: 0.5
+      freeSugar: 0.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "ripe mango"
         pct: 88
       - name: "red onion"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

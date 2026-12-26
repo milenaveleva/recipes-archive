@@ -97,9 +97,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1240
-    protein_g: 9.9
+    energyKcal: 294
+    energyKj: 1228
+    protein_g: 9.7
     fat_g: 8.7
     satFat_g: 1.2
     carbs_g: 47.3
@@ -128,17 +128,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.6
-    nr: 37.5
-    lim: 2.9
+    nrf: 33.9
+    nr: 36.9
+    lim: 3
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 66
+        pct: 65
       - name: "extra virgin olive oil"
         pct: 20
       - name: "onions"
@@ -149,7 +149,7 @@ nutrition:
     iron: 18
     magnesium: 17
     vitK: 14
-    vitE: 13
+    vitE: 11
     niacin: 11
   processing:
     minimallyProcessedPct: 100
@@ -184,7 +184,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

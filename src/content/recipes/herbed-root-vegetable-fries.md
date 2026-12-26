@@ -108,19 +108,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 411
-    energyKj: 1721
+    energyKcal: 405
+    energyKj: 1696
     protein_g: 7.7
     fat_g: 9.8
     satFat_g: 1.4
-    carbs_g: 77.7
+    carbs_g: 77.6
     fiber_g: 11.9
     sugar_g: 16.1
     sodium_mg: 128
-    availableCarb_g: 65.1
+    availableCarb_g: 65.8
   glycemic:
-    gi: 78
-    gl: 49
+    gi: 77
+    gl: 50
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -139,21 +139,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.7
-    nr: 84.7
-    lim: 3
+    nrf: 82.9
+    nr: 86
+    lim: 3.1
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 31
+        pct: 32
       - name: "potatoes"
         pct: 28
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -184,21 +184,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.9
-    estimatedShare: 0.126
+    load: 7.909
+    estimatedShare: 0.125
     ratios:
-      oligos: 7.9
+      oligos: 7.909
       fructose: 0.076
-      polyols: 0.767
+      polyols: 3.975
       lactose: 0
     perServing:
-      fructan_g: 1.544
+      fructan_g: 1.546
       gos_g: 0.035
       excessFructose_g: 0.011
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.153
-      total_g: 1.745
+      sorbitol_g: 0.082
+      mannitol_g: 0.795
+      total_g: 2.471
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

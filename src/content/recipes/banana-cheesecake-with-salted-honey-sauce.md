@@ -141,9 +141,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2276
-    protein_g: 15.3
+    energyKcal: 554
+    energyKj: 2318
+    protein_g: 14.8
     fat_g: 27.1
     satFat_g: 8.3
     carbs_g: 64.6
@@ -171,21 +171,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -0.9
-    nr: 21.1
-    lim: 22
+    nrf: -1.1
+    nr: 20.5
+    lim: 21.6
     penalties:
-      satFat: 7.6
-      freeSugar: 13.8
+      satFat: 7.5
+      freeSugar: 13.5
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 24
+        pct: 26
       - name: "quark"
-        pct: 21
+        pct: 20
       - name: "oat biscuits"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -199,8 +199,8 @@ nutrition:
     riboflavin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 81
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 3.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -210,21 +210,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.809
+    load: 14.852
     estimatedShare: 0
     ratios:
       oligos: 1.532
       fructose: 14.809
-      polyols: 0
+      polyols: 0.043
       lactose: 2.25
     perServing:
       fructan_g: 0.262
       gos_g: 0.095
       excessFructose_g: 2.221
       lactose_g: 2.25
-      sorbitol_g: 0
+      sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 4.829
+      total_g: 4.838
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

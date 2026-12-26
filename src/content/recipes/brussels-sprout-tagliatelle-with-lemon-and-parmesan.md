@@ -70,7 +70,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -106,26 +106,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2195
-    protein_g: 20
-    fat_g: 21.5
-    satFat_g: 4.5
-    carbs_g: 70
+    energyKcal: 512
+    energyKj: 2143
+    protein_g: 19.8
+    fat_g: 20.9
+    satFat_g: 4.4
+    carbs_g: 67.4
     fiber_g: 12.3
-    sugar_g: 5.9
+    sugar_g: 5.8
     sodium_mg: 155
-    availableCarb_g: 57.6
+    availableCarb_g: 55
   glycemic:
     gi: 49
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -138,10 +138,10 @@ nutrition:
     score: 7
     band: moderate
     nrf: 54.5
-    nr: 60.2
+    nr: 60.3
     lim: 5.7
     penalties:
-      satFat: 4.2
+      satFat: 4.3
       freeSugar: 0.1
       sodium: 1.3
     coverage: 1
@@ -149,7 +149,7 @@ nutrition:
       - name: "whole-wheat tagliatelle"
         pct: 54
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 26
       - name: "Brussels sprouts"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,13 +159,13 @@ nutrition:
     selenium: 122
     manganese: 121
     vitC: 120
-    niacin: 54
+    niacin: 53
     copper: 50
-    vitE: 32
     phosphorus: 32
     thiamin: 29
     zinc: 29
     magnesium: 28
+    vitE: 26
     vitB6: 25
     folate: 21
     riboflavin: 20

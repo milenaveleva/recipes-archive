@@ -93,19 +93,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 709
-    energyKj: 2966
+    energyKcal: 678
+    energyKj: 2838
     protein_g: 20.3
     fat_g: 15.3
     satFat_g: 2.5
-    carbs_g: 123.3
+    carbs_g: 121
     fiber_g: 12.3
     sugar_g: 37.4
     sodium_mg: 298
-    availableCarb_g: 111
+    availableCarb_g: 108.7
   glycemic:
     gi: 69
-    gl: 76
+    gl: 74
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -123,17 +123,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.1
-    nr: 29.1
-    lim: 14
+    nrf: 15.3
+    nr: 29.9
+    lim: 14.6
     penalties:
-      satFat: 1.8
-      freeSugar: 10.3
-      sodium: 1.8
+      satFat: 1.9
+      freeSugar: 10.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 39
+        pct: 37
       - name: "thick plum jam"
         pct: 20
       - name: "whole-wheat breadcrumbs"
@@ -149,8 +149,8 @@ nutrition:
     magnesium: 36
     phosphorus: 34
     zinc: 33
-    vitE: 30
     iron: 27
+    vitE: 26
     riboflavin: 22
     vitB6: 20
     pantothenicAcid: 19
@@ -160,8 +160,8 @@ nutrition:
     vitK: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 60
-    ultraProcessedPct: 40
+    minimallyProcessedPct: 59.4
+    ultraProcessedPct: 40.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

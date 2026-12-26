@@ -168,19 +168,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1487
-    protein_g: 20.3
+    energyKcal: 335
+    energyKj: 1402
+    protein_g: 20
     fat_g: 2.1
     satFat_g: 0.3
-    carbs_g: 69.2
+    carbs_g: 67.6
     fiber_g: 16.7
-    sugar_g: 15
-    sodium_mg: 443
-    availableCarb_g: 52.2
+    sugar_g: 14.9
+    sodium_mg: 444
+    availableCarb_g: 50.6
   glycemic:
     gi: 38
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -199,46 +199,46 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.3
-    nr: 91.9
-    lim: 7.5
+    nrf: 90.2
+    nr: 98.2
+    lim: 8
     penalties:
       satFat: 0.5
-      freeSugar: 1.7
-      sodium: 5.4
+      freeSugar: 1.8
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "kidney beans"
-        pct: 66
+        pct: 63
       - name: "crushed tomatoes"
-        pct: 7
+        pct: 8
       - name: "tomato paste"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 74
-    manganese: 57
-    vitC: 55
-    niacin: 45
-    iron: 42
+    copper: 75
+    vitC: 58
+    manganese: 58
+    niacin: 44
+    iron: 43
     folate: 40
     vitB6: 38
     thiamin: 34
     potassium: 32
     magnesium: 30
     vitE: 28
+    phosphorus: 28
     vitA: 27
-    phosphorus: 27
     riboflavin: 23
     zinc: 23
     vitK: 21
-    pantothenicAcid: 15
+    pantothenicAcid: 16
     choline: 14
     calcium: 11
-    selenium: 10
+    selenium: 11
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -247,26 +247,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.873
+    load: 16.874
     estimatedShare: 0.021
     ratios:
-      oligos: 16.873
+      oligos: 16.874
       fructose: 2.782
-      polyols: 0.15
+      polyols: 0.778
       lactose: 0
     perServing:
       fructan_g: 3.098
       gos_g: 0.642
       excessFructose_g: 0.417
       lactose_g: 0
-      sorbitol_g: 0.022
-      mannitol_g: 0.03
-      total_g: 4.21
+      sorbitol_g: 0.039
+      mannitol_g: 0.156
+      total_g: 4.352
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -153,16 +153,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 491
-    energyKj: 2054
-    protein_g: 18.5
+    energyKcal: 490
+    energyKj: 2049
+    protein_g: 18.3
     fat_g: 33.1
     satFat_g: 8.4
-    carbs_g: 35.1
+    carbs_g: 34.4
     fiber_g: 9.3
-    sugar_g: 7.8
+    sugar_g: 7.5
     sodium_mg: 703
-    availableCarb_g: 25.8
+    availableCarb_g: 25
   glycemic:
     gi: 36
     gl: 8
@@ -195,10 +195,10 @@ nutrition:
     energySources:
       - name: "walnuts"
         pct: 22
-      - name: "giant white beans"
-        pct: 21
       - name: "feta cheese"
         pct: 21
+      - name: "giant white beans"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -213,16 +213,16 @@ nutrition:
     phosphorus: 28
     vitB12: 26
     vitB6: 23
+    selenium: 23
     calcium: 21
     magnesium: 21
-    selenium: 21
     iron: 20
     vitE: 19
     pantothenicAcid: 17
     vitC: 15
     potassium: 14
   processing:
-    minimallyProcessedPct: 79.4
+    minimallyProcessedPct: 79.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

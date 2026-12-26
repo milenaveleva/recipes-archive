@@ -92,9 +92,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1640
-    protein_g: 29
+    energyKcal: 387
+    energyKj: 1618
+    protein_g: 28
     fat_g: 27.4
     satFat_g: 15.5
     carbs_g: 7.9
@@ -122,13 +122,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.8
-    nr: 57.3
-    lim: 23.5
+    nrf: 33.7
+    nr: 57.5
+    lim: 23.8
     penalties:
-      satFat: 19.8
+      satFat: 20.1
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "quark"
@@ -143,7 +143,7 @@ nutrition:
     vitK: 96
     vitC: 56
     selenium: 35
-    niacin: 34
+    niacin: 33
     vitA: 32
     riboflavin: 30
     calcium: 29

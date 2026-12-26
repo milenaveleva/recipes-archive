@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 400
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 750 g semi-skimmed quark (curd cheese)
@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1691
+    energyKcal: 410
+    energyKj: 1714
     protein_g: 17.8
-    fat_g: 24.2
+    fat_g: 24.1
     satFat_g: 9.2
     carbs_g: 32
     fiber_g: 3.1
-    sugar_g: 17.1
-    sodium_mg: 58
-    availableCarb_g: 28.9
+    sugar_g: 17.4
+    sodium_mg: 57
+    availableCarb_g: 28.8
   glycemic:
     gi: 48
     gl: 14
@@ -138,35 +138,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 18.9
-    nr: 35.5
-    lim: 16.6
+    nrf: 21
+    nr: 37.4
+    lim: 16.3
     penalties:
-      satFat: 11.4
-      freeSugar: 4.6
+      satFat: 11.2
+      freeSugar: 4.5
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "semi-skimmed quark"
         pct: 35
       - name: "fine rolled oats"
-        pct: 18
-      - name: "extra virgin olive oil"
         pct: 17
+      - name: "extra virgin olive oil"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 55
-    vitC: 33
+    vitC: 43
     niacin: 28
     copper: 21
-    vitE: 18
+    vitE: 17
     magnesium: 14
     calcium: 13
     pantothenicAcid: 11
@@ -178,24 +178,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.393
+    load: 4.226
     estimatedShare: 0
     ratios:
       oligos: 0.685
-      fructose: 5.392
+      fructose: 4.226
       polyols: 0
       lactose: 3.921
     perServing:
       fructan_g: 0.14
       gos_g: 0.065
-      excessFructose_g: 0.809
+      excessFructose_g: 0.634
       lactose_g: 3.921
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.935
+      total_g: 4.76
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -203,8 +203,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

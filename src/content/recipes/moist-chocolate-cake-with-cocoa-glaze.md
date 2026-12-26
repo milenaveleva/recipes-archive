@@ -98,8 +98,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1195
+    energyKcal: 289
+    energyKj: 1207
     protein_g: 5.3
     fat_g: 11.5
     satFat_g: 2
@@ -128,19 +128,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.4
-    nr: 30.6
-    lim: 24.2
+    nrf: 6.3
+    nr: 30.3
+    lim: 24
     penalties:
       satFat: 3.5
-      freeSugar: 15.5
-      sodium: 5.3
+      freeSugar: 15.3
+      sodium: 5.2
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 32
       - name: "honey"
-        pct: 29
+        pct: 31
+      - name: "whole-wheat flour"
+        pct: 30
       - name: "sunflower oil"
         pct: 29
     version: NRF9.3 (vitamin E, free sugars)
@@ -186,7 +186,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

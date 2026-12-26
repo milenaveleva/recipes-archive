@@ -82,8 +82,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 69
-    energyKj: 289
+    energyKcal: 74
+    energyKj: 308
     protein_g: 1.7
     fat_g: 0.5
     satFat_g: 0
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.2
-    nr: 106.6
-    lim: 17.4
+    nrf: 83.2
+    nr: 99.5
+    lim: 16.3
     penalties:
       satFat: 0.3
-      freeSugar: 16.6
-      sodium: 0.6
-    coverage: 1
+      freeSugar: 15.5
+      sodium: 0.5
+    coverage: 0.97
     energySources:
       - name: "apricots"
-        pct: 73
+        pct: 71
       - name: "honey"
         pct: 16
       - name: "lime plus 20 ml lime juice"
-        pct: 8
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -164,7 +164,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

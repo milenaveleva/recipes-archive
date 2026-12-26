@@ -104,8 +104,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 735
-    energyKj: 3074
+    energyKcal: 741
+    energyKj: 3099
     protein_g: 20.6
     fat_g: 38.6
     satFat_g: 9.5
@@ -122,8 +122,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -134,11 +134,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16.3
-    nr: 25.6
+    nrf: 16.2
+    nr: 25.4
     lim: 9.3
     penalties:
-      satFat: 6.5
+      satFat: 6.4
       freeSugar: 1.2
       sodium: 1.7
     coverage: 1
@@ -165,9 +165,9 @@ nutrition:
     calcium: 17
     iron: 17
     riboflavin: 16
+    pantothenicAcid: 16
     folate: 16
     vitA: 15
-    pantothenicAcid: 15
     potassium: 13
     vitB12: 11
   processing:
@@ -210,7 +210,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

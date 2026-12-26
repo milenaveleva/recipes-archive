@@ -175,23 +175,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 486
-    energyKj: 2032
-    protein_g: 18.8
+    energyKcal: 499
+    energyKj: 2088
+    protein_g: 18.7
     fat_g: 29.6
     satFat_g: 4.7
-    carbs_g: 43.3
-    fiber_g: 6.3
-    sugar_g: 21.3
+    carbs_g: 42.6
+    fiber_g: 6.1
+    sugar_g: 21.2
     sodium_mg: 792
-    availableCarb_g: 36.9
+    availableCarb_g: 36.3
   glycemic:
     gi: 64
     gl: 23
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 55
   nutriScore:
     grade: C
     points: 3
@@ -206,19 +206,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
-    nr: 52.3
-    lim: 18.6
+    nrf: 32.3
+    nr: 50.4
+    lim: 18.1
     penalties:
-      satFat: 4.8
-      freeSugar: 6.7
-      sodium: 7.1
+      satFat: 4.7
+      freeSugar: 6.5
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "vegetable oil"
         pct: 25
       - name: "block extra-firm tofu"
-        pct: 19
+        pct: 20
       - name: "sesame seeds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -228,25 +228,25 @@ nutrition:
     manganese: 65
     vitC: 60
     vitK: 53
-    selenium: 36
+    selenium: 39
+    vitB6: 34
     calcium: 34
     niacin: 32
     magnesium: 28
+    thiamin: 27
     pantothenicAcid: 27
     folate: 26
     phosphorus: 26
     zinc: 26
+    riboflavin: 24
     iron: 24
     vitA: 22
-    thiamin: 20
-    vitB6: 18
-    riboflavin: 17
     potassium: 14
-    vitE: 12
+    vitE: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 71.9
-    ultraProcessedPct: 7.2
+    minimallyProcessedPct: 71.2
+    ultraProcessedPct: 6.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -260,17 +260,17 @@ nutrition:
     estimatedShare: 0.162
     ratios:
       oligos: 10.536
-      fructose: 6.123
-      polyols: 0.903
+      fructose: 6.098
+      polyols: 0.845
       lactose: 0.079
     perServing:
       fructan_g: 1.847
       gos_g: 0.417
-      excessFructose_g: 0.918
+      excessFructose_g: 0.915
       lactose_g: 0.079
-      sorbitol_g: 0.181
+      sorbitol_g: 0.169
       mannitol_g: 0
-      total_g: 3.442
+      total_g: 3.427
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

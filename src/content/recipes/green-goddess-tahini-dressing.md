@@ -75,14 +75,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 112
-    energyKj: 469
+    energyKcal: 116
+    energyKj: 485
     protein_g: 4.6
     fat_g: 8.2
     satFat_g: 1.5
     carbs_g: 6.7
     fiber_g: 1.6
-    sugar_g: 2.2
+    sugar_g: 2.1
     sodium_mg: 20
     availableCarb_g: 5.1
   glycemic:
@@ -106,13 +106,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.1
-    nr: 37.6
-    lim: 9.5
+    nrf: 27.1
+    nr: 36.3
+    lim: 9.2
     penalties:
-      satFat: 6.5
-      freeSugar: 2.2
-      sodium: 0.8
+      satFat: 6.3
+      freeSugar: 2.1
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "tahini"
@@ -144,15 +144,15 @@ nutrition:
       oligos: 1.757
       fructose: 0.086
       polyols: 0
-      lactose: 0.489
+      lactose: 0.75
     perServing:
       fructan_g: 0.29
       gos_g: 0.15
       excessFructose_g: 0.013
-      lactose_g: 0.489
+      lactose_g: 0.75
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.942
+      total_g: 1.203
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

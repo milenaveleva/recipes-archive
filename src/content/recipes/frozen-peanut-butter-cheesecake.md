@@ -146,9 +146,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 416
-    energyKj: 1740
-    protein_g: 9.2
+    energyKcal: 428
+    energyKj: 1790
+    protein_g: 9
     fat_g: 29.9
     satFat_g: 11.4
     carbs_g: 31.3
@@ -170,27 +170,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
     nrf: -4.3
-    nr: 21
-    lim: 25.3
+    nr: 20.3
+    lim: 24.6
     penalties:
-      satFat: 13.8
-      freeSugar: 9.9
+      satFat: 13.4
+      freeSugar: 9.6
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "lactose-free cream cheese"
-        pct: 32
+        pct: 31
       - name: "smooth peanut butter"
         pct: 26
       - name: "semisweet chocolate"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -202,8 +202,8 @@ nutrition:
     magnesium: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 50.4
-    ultraProcessedPct: 49.6
+    minimallyProcessedPct: 51
+    ultraProcessedPct: 49
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -240,7 +240,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

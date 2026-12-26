@@ -78,16 +78,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 147
-    energyKj: 614
+    energyKcal: 146
+    energyKj: 609
     protein_g: 4
     fat_g: 4.5
     satFat_g: 0.5
-    carbs_g: 23.8
-    fiber_g: 2.8
+    carbs_g: 23.7
+    fiber_g: 2.9
     sugar_g: 9
     sodium_mg: 38
-    availableCarb_g: 21
+    availableCarb_g: 20.9
   glycemic:
     gi: 58
     gl: 12
@@ -108,8 +108,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.3
-    nr: 39.6
+    nrf: 31.6
+    nr: 39.9
     lim: 8.3
     penalties:
       satFat: 1.6
@@ -120,7 +120,7 @@ nutrition:
       - name: "quinoa flakes"
         pct: 30
       - name: "oat milk"
-        pct: 29
+        pct: 30
       - name: "maple syrup"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -135,7 +135,7 @@ nutrition:
     phosphorus: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 70.6
+    minimallyProcessedPct: 70.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

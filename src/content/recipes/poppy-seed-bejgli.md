@@ -118,8 +118,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 195
-    energyKj: 814
+    energyKcal: 192
+    energyKj: 804
     protein_g: 5.8
     fat_g: 8.9
     satFat_g: 1.1
@@ -148,21 +148,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.4
-    nr: 47.3
-    lim: 9.9
+    nrf: 37.9
+    nr: 47.9
+    lim: 10
     penalties:
       satFat: 2.9
-      freeSugar: 6.8
+      freeSugar: 6.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "ground poppy seeds"
-        pct: 40
+        pct: 41
       - name: "whole-wheat flour"
-        pct: 33
+        pct: 32
       - name: "honey"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -177,7 +177,7 @@ nutrition:
     iron: 13
     selenium: 13
   processing:
-    minimallyProcessedPct: 97.7
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

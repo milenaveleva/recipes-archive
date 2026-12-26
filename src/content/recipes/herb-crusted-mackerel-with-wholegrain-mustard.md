@@ -112,23 +112,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 526
-    energyKj: 2199
-    protein_g: 25.1
+    energyKcal: 501
+    energyKj: 2097
+    protein_g: 23.9
     fat_g: 29.6
     satFat_g: 5.3
-    carbs_g: 40.8
-    fiber_g: 5.9
-    sugar_g: 3.9
+    carbs_g: 37.6
+    fiber_g: 5.6
+    sugar_g: 3.7
     sodium_mg: 432
-    availableCarb_g: 35
+    availableCarb_g: 31.9
   glycemic:
     gi: 71
-    gl: 23
+    gl: 21
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 1
@@ -143,36 +143,36 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.3
-    nr: 53.2
-    lim: 8.9
+    nrf: 44.8
+    nr: 54.1
+    lim: 9.3
     penalties:
-      satFat: 5.1
+      satFat: 5.3
       freeSugar: 0.2
-      sodium: 3.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "mackerel fillets"
         pct: 39
       - name: "potatoes"
-        pct: 29
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 272
     vitK: 118
-    niacin: 97
+    niacin: 96
     selenium: 82
     vitC: 74
     vitD: 64
     vitB6: 60
     copper: 41
     magnesium: 36
-    vitE: 32
     phosphorus: 31
     riboflavin: 30
+    vitE: 27
     potassium: 27
     thiamin: 26
     iron: 25
@@ -215,7 +215,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -47,8 +47,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 199
-    energyKj: 834
+    energyKcal: 203
+    energyKj: 847
     protein_g: 1.7
     fat_g: 0.6
     satFat_g: 0.1
@@ -77,12 +77,12 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.4
-    nr: 62.6
-    lim: 9.2
+    nrf: 52.6
+    nr: 61.6
+    lim: 9
     penalties:
       satFat: 0.3
-      freeSugar: 8.8
+      freeSugar: 8.7
       sodium: 0.1
     coverage: 1
     energySources:
@@ -128,6 +128,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

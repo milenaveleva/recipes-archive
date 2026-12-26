@@ -46,8 +46,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 27
-    energyKj: 115
+    energyKcal: 30
+    energyKj: 126
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
@@ -70,27 +70,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -7
-    nr: 39.1
-    lim: 46.1
+    nrf: -6.4
+    nr: 35.5
+    lim: 41.9
     penalties:
       satFat: 0.2
-      freeSugar: 45.4
-      sodium: 0.5
+      freeSugar: 41.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 79
+        pct: 78
       - name: "lemon juice"
-        pct: 12
+        pct: 16
       - name: "mint tea"
-        pct: 9
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

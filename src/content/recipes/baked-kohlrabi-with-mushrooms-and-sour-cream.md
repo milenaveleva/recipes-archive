@@ -140,14 +140,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 710
-    energyKj: 2970
-    protein_g: 27.2
+    energyKcal: 704
+    energyKj: 2944
+    protein_g: 26.6
     fat_g: 30.1
     satFat_g: 10.7
     carbs_g: 86.6
     fiber_g: 10.1
-    sugar_g: 11.6
+    sugar_g: 11.5
     sodium_mg: 392
     availableCarb_g: 76.2
   glycemic:
@@ -164,24 +164,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 48
-    nr: 58
-    lim: 9.9
+    nrf: 47.6
+    nr: 57.6
+    lim: 10
     penalties:
-      satFat: 7.5
+      satFat: 7.6
       freeSugar: 0
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 41
+        pct: 40
       - name: "trappista cheese"
         pct: 21
       - name: "kohlrabi"
@@ -192,18 +192,18 @@ nutrition:
     manganese: 162
     vitC: 126
     copper: 126
-    niacin: 79
+    niacin: 78
     selenium: 69
+    pantothenicAcid: 64
     vitK: 61
-    pantothenicAcid: 60
     riboflavin: 58
     phosphorus: 57
     vitB6: 56
     magnesium: 47
     zinc: 44
     thiamin: 41
-    vitE: 40
     potassium: 36
+    vitE: 35
     calcium: 32
     iron: 24
     folate: 23
@@ -211,8 +211,8 @@ nutrition:
     vitA: 16
     choline: 16
   processing:
-    minimallyProcessedPct: 74.5
-    ultraProcessedPct: 25.5
+    minimallyProcessedPct: 74.8
+    ultraProcessedPct: 25.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -223,12 +223,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.606
-    estimatedShare: 0
+    load: 8.966
+    estimatedShare: 0.044
     ratios:
       oligos: 8.606
       fructose: 0.496
-      polyols: 8.397
+      polyols: 8.966
       lactose: 0.135
     perServing:
       fructan_g: 1.472
@@ -236,13 +236,12 @@ nutrition:
       excessFructose_g: 0.074
       lactose_g: 0.135
       sorbitol_g: 0.436
-      mannitol_g: 1.679
-      total_g: 4.124
+      mannitol_g: 1.793
+      total_g: 4.238
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -276,21 +276,21 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1310
-    protein_g: 14.3
-    fat_g: 2.6
+    energyKcal: 318
+    energyKj: 1331
+    protein_g: 13.7
+    fat_g: 2.5
     satFat_g: 0.5
-    carbs_g: 73
-    fiber_g: 17.8
-    sugar_g: 29.3
+    carbs_g: 70.4
+    fiber_g: 17.1
+    sugar_g: 28.2
     sodium_mg: 48
-    availableCarb_g: 51
+    availableCarb_g: 49.1
   glycemic:
     gi: 41
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 65
   nutriScore:
@@ -307,20 +307,20 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 182.6
-    nr: 185.3
+    nrf: 178.6
+    nr: 181.1
     lim: 2.6
     penalties:
       satFat: 0.8
-      freeSugar: 1.2
+      freeSugar: 1.1
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 44
-      - name: "cauliflower florets"
-        pct: 12
+        pct: 45
       - name: "cauliflower"
+        pct: 11
+      - name: "cauliflower florets"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -357,18 +357,18 @@ nutrition:
     load: 58.709
     estimatedShare: 0.269
     ratios:
-      oligos: 27.951
+      oligos: 27.965
       fructose: 6.726
       polyols: 58.709
       lactose: 0
     perServing:
-      fructan_g: 5.306
+      fructan_g: 5.309
       gos_g: 0.284
       excessFructose_g: 1.009
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 11.742
-      total_g: 18.345
+      total_g: 18.348
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

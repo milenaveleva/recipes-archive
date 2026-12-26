@@ -92,7 +92,7 @@ ingredients:
     note: from the organic lemon
     grams: 6
     milliliters: 14.7868
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp honey, to finish
@@ -112,18 +112,18 @@ ingredients:
     item: organic lemon
     note: for the zest
     grams: 92
-    fdcId: 86000021
+    fdcId: 167749
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 328
-    energyKj: 1373
+    energyKcal: 334
+    energyKj: 1397
     protein_g: 7.3
     fat_g: 11.5
     satFat_g: 2.1
-    carbs_g: 51.7
+    carbs_g: 51.8
     fiber_g: 3
     sugar_g: 31.8
     sodium_mg: 38
@@ -148,21 +148,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 1.9
-    nr: 24.8
-    lim: 22.9
+    nrf: 2.1
+    nr: 24.6
+    lim: 22.5
     penalties:
-      satFat: 3.2
-      freeSugar: 19.2
+      satFat: 3.1
+      freeSugar: 18.9
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 35
+        pct: 37
       - name: "whole-wheat flour"
-        pct: 30
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -172,10 +172,10 @@ nutrition:
     vitE: 16
     niacin: 16
     choline: 13
+    vitC: 12
     riboflavin: 12
     phosphorus: 12
     zinc: 12
-    vitC: 11
     thiamin: 10
     pantothenicAcid: 10
     magnesium: 10
@@ -189,28 +189,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.216
+    load: 13.221
     estimatedShare: 0
     ratios:
-      oligos: 1.29
-      fructose: 13.216
+      oligos: 1.292
+      fructose: 13.221
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.29
       gos_g: 0.092
-      excessFructose_g: 1.982
+      excessFructose_g: 1.983
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.365
+      total_g: 2.366
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

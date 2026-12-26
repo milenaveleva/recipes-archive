@@ -86,59 +86,59 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 489
+    energyKcal: 114
+    energyKj: 479
     protein_g: 1.3
     fat_g: 8.2
     satFat_g: 2
-    carbs_g: 10.1
-    fiber_g: 1.7
-    sugar_g: 5.8
+    carbs_g: 10
+    fiber_g: 2.4
+    sugar_g: 4.8
     sodium_mg: 2
-    availableCarb_g: 8.4
+    availableCarb_g: 7.6
   glycemic:
     gi: 47
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 64
   nutriScore:
     grade: D
-    points: 14
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 5.6
-    nr: 19.8
-    lim: 14.2
+    nrf: 8
+    nr: 22.4
+    lim: 14.4
     penalties:
-      satFat: 8.8
-      freeSugar: 5.3
+      satFat: 8.9
+      freeSugar: 5.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "dry-roasted macadamia nuts"
-        pct: 55
-      - name: "dried cranberries"
-        pct: 12
+        pct: 56
       - name: "dark chocolate"
         pct: 11
+      - name: "dried cranberries"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
     copper: 17
   processing:
-    minimallyProcessedPct: 88.6
-    ultraProcessedPct: 11.4
+    minimallyProcessedPct: 88.8
+    ultraProcessedPct: 11.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

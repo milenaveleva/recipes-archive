@@ -88,13 +88,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1143
+    energyKcal: 286
+    energyKj: 1195
     protein_g: 25.7
     fat_g: 12.5
     satFat_g: 2.4
-    carbs_g: 19.8
-    fiber_g: 5.8
+    carbs_g: 21.2
+    fiber_g: 7.1
     sugar_g: 6.6
     sodium_mg: 94
     availableCarb_g: 14
@@ -112,27 +112,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
-    nrf: 76.3
-    nr: 83.2
-    lim: 7
+    score: 7
+    band: moderate
+    nrf: 74.6
+    nr: 81.3
+    lim: 6.7
     penalties:
-      satFat: 4.3
-      freeSugar: 1.2
-      sodium: 1.5
+      satFat: 4.1
+      freeSugar: 1.1
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 44
+        pct: 43
       - name: "white sea fish fillet"
-        pct: 35
+        pct: 33
       - name: "limes"
-        pct: 5
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -164,7 +164,7 @@ nutrition:
     ratios:
       oligos: 5.27
       fructose: 1.993
-      polyols: 0.5
+      polyols: 0.036
       lactose: 0
     perServing:
       fructan_g: 0.995
@@ -172,14 +172,13 @@ nutrition:
       excessFructose_g: 0.299
       lactose_g: 0
       sorbitol_g: 0.003
-      mannitol_g: 0.1
-      total_g: 1.456
+      mannitol_g: 0.007
+      total_g: 1.363
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

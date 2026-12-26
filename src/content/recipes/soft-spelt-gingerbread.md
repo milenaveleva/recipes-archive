@@ -106,8 +106,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 955
-    energyKj: 3998
+    energyKcal: 966
+    energyKj: 4042
     protein_g: 19.4
     fat_g: 46.8
     satFat_g: 6.1
@@ -137,17 +137,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.2
-    nr: 22.8
-    lim: 14.6
+    nrf: 8.1
+    nr: 22.6
+    lim: 14.5
     penalties:
       satFat: 3.2
-      freeSugar: 9.7
+      freeSugar: 9.6
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 37
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 22
       - name: "ground walnuts"
@@ -197,7 +197,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

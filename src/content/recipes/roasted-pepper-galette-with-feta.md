@@ -124,9 +124,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 587
-    energyKj: 2458
-    protein_g: 17.5
+    energyKcal: 576
+    energyKj: 2408
+    protein_g: 17.1
     fat_g: 38.1
     satFat_g: 11.1
     carbs_g: 44.8
@@ -155,19 +155,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 56.9
-    lim: 14.8
+    nrf: 42.4
+    nr: 57.5
+    lim: 15.1
     penalties:
-      satFat: 9.4
+      satFat: 9.6
       freeSugar: 0
-      sodium: 5.4
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 39
       - name: "whole-wheat flour"
-        pct: 31
+        pct: 30
       - name: "feta"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,7 +175,7 @@ nutrition:
   micronutrients:
     vitC: 134
     manganese: 85
-    vitE: 52
+    vitE: 49
     riboflavin: 47
     niacin: 42
     selenium: 38
@@ -194,8 +194,8 @@ nutrition:
     iron: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 76.4
-    ultraProcessedPct: 6.4
+    minimallyProcessedPct: 76.1
+    ultraProcessedPct: 6.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

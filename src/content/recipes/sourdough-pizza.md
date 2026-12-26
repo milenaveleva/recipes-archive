@@ -131,9 +131,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 344
-    energyKj: 1440
-    protein_g: 17.3
+    energyKcal: 338
+    energyKj: 1415
+    protein_g: 16.7
     fat_g: 14.8
     satFat_g: 6.1
     carbs_g: 36.3
@@ -161,13 +161,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25
-    nr: 39.3
-    lim: 14.3
+    nrf: 25.1
+    nr: 39.6
+    lim: 14.6
     penalties:
-      satFat: 8.9
-      freeSugar: 1
-      sodium: 4.4
+      satFat: 9
+      freeSugar: 1.1
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "low-moisture mozzarella"
@@ -193,7 +193,7 @@ nutrition:
     iron: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 55.9
+    minimallyProcessedPct: 56.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

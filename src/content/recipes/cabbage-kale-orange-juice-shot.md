@@ -84,11 +84,11 @@ nutrition:
     protein_g: 2.5
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 7.3
+    carbs_g: 7.1
     fiber_g: 0.6
     sugar_g: 5.2
     sodium_mg: 42
-    availableCarb_g: 6.6
+    availableCarb_g: 6.4
   glycemic:
     gi: 46
     gl: 3
@@ -103,33 +103,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 10
     band: excellent
-    nrf: 231.1
-    nr: 261.5
-    lim: 30.4
+    nrf: 220.3
+    nr: 250.7
+    lim: 30.5
     penalties:
       satFat: 0.9
       freeSugar: 25
       sodium: 4.5
-    coverage: 1
+    coverage: 0.54
     energySources:
       - name: "orange"
-        pct: 47
+        pct: 48
       - name: "cabbage"
-        pct: 15
-      - name: "kale"
         pct: 14
+      - name: "kale"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 211
     vitC: 63
+    vitK: 35
     manganese: 25
     folate: 23
     vitA: 21
@@ -145,21 +145,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.398
+    load: 1.376
     estimatedShare: 0
     ratios:
       oligos: 0.229
-      fructose: 1.221
+      fructose: 1.199
       polyols: 0.66
       lactose: 0
     perServing:
       fructan_g: 0.038
       gos_g: 0.008
-      excessFructose_g: 0.183
+      excessFructose_g: 0.18
       lactose_g: 0
       sorbitol_g: 0.035
       mannitol_g: 0.132
-      total_g: 0.396
+      total_g: 0.393
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -168,7 +168,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

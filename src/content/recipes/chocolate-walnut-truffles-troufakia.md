@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 552
+    energyKcal: 131
+    energyKj: 548
     protein_g: 2
     fat_g: 8.5
     satFat_g: 3.5
@@ -127,17 +127,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.2
-    nr: 26.4
-    lim: 20.2
+    nrf: 6.3
+    nr: 26.6
+    lim: 20.3
     penalties:
-      satFat: 13.2
+      satFat: 13.3
       freeSugar: 5.3
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "dark chocolate (60–66 % cocoa)"
-        pct: 32
+        pct: 31
       - name: "shortbread biscuits"
         pct: 30
       - name: "walnuts"
@@ -148,8 +148,8 @@ nutrition:
     copper: 25
     manganese: 13
   processing:
-    minimallyProcessedPct: 26.8
-    ultraProcessedPct: 73.2
+    minimallyProcessedPct: 27.5
+    ultraProcessedPct: 72.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

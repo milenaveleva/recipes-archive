@@ -73,7 +73,7 @@ ingredients:
     grams: 30
     fdcId: 170556
     matchConfidence: high
-    cooking: raw
+    cooking: baked
   - raw: 115 g soft goat cheese, crumbled
     group: Salad
     quantity: 115
@@ -134,8 +134,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 116
-    energyKj: 484
+    energyKcal: 118
+    energyKj: 493
     protein_g: 3.4
     fat_g: 8.3
     satFat_g: 2.4
@@ -143,7 +143,7 @@ nutrition:
     fiber_g: 1.6
     sugar_g: 4.3
     sodium_mg: 54
-    availableCarb_g: 6.6
+    availableCarb_g: 6.7
   glycemic:
     gi: 52
     gl: 3
@@ -165,21 +165,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.4
-    nr: 48.9
-    lim: 13.5
+    nrf: 34.7
+    nr: 48
+    lim: 13.2
     penalties:
-      satFat: 10.3
-      freeSugar: 1.2
+      satFat: 10.1
+      freeSugar: 1.1
       sodium: 2
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 35
+        pct: 34
       - name: "soft goat cheese"
-        pct: 24
+        pct: 23
       - name: "delicata squash"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -187,7 +187,7 @@ nutrition:
     manganese: 12
     copper: 11
   processing:
-    minimallyProcessedPct: 75.7
+    minimallyProcessedPct: 76.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -221,8 +221,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

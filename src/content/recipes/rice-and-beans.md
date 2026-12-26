@@ -69,19 +69,19 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1242
-    protein_g: 12.3
-    fat_g: 2.3
+    energyKcal: 274
+    energyKj: 1145
+    protein_g: 12
+    fat_g: 2.2
     satFat_g: 0.4
-    carbs_g: 57.7
-    fiber_g: 7.3
-    sugar_g: 2.7
+    carbs_g: 55.1
+    fiber_g: 7.2
+    sugar_g: 2.4
     sodium_mg: 7
-    availableCarb_g: 50.4
+    availableCarb_g: 47.9
   glycemic:
     gi: 56
-    gl: 27
+    gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -99,8 +99,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.2
-    nr: 34.9
+    nrf: 36.7
+    nr: 37.5
     lim: 0.8
     penalties:
       satFat: 0.7
@@ -113,13 +113,13 @@ nutrition:
       - name: "chickpeas"
         pct: 14
       - name: "pinto beans"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 92
     copper: 39
-    niacin: 32
+    niacin: 31
     thiamin: 28
     folate: 27
     magnesium: 23

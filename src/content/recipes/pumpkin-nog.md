@@ -93,8 +93,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1004
-    energyKj: 4201
+    energyKcal: 1013
+    energyKj: 4238
     protein_g: 44.1
     fat_g: 37.6
     satFat_g: 10.7
@@ -123,21 +123,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.6
-    nr: 34.2
-    lim: 21.6
+    nrf: 12.5
+    nr: 33.9
+    lim: 21.4
     penalties:
       satFat: 5.3
-      freeSugar: 13.5
+      freeSugar: 13.4
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 43
+        pct: 41
+      - name: "honey"
+        pct: 27
       - name: "oat milk"
         pct: 27
-      - name: "honey"
-        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -163,7 +163,7 @@ nutrition:
     potassium: 17
     vitK: 12
   processing:
-    minimallyProcessedPct: 70.6
+    minimallyProcessedPct: 70.8
     ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true

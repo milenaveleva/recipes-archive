@@ -138,8 +138,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 195
-    energyKj: 815
+    energyKcal: 201
+    energyKj: 840
     protein_g: 12.9
     fat_g: 11.5
     satFat_g: 2.3
@@ -169,31 +169,31 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
-    nr: 65.9
-    lim: 24
+    nrf: 40.9
+    nr: 64.2
+    lim: 23.3
     penalties:
-      satFat: 5.9
+      satFat: 5.7
       freeSugar: 0.4
-      sodium: 17.7
+      sodium: 17.2
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 32
+        pct: 34
       - name: "eggs"
-        pct: 18
+        pct: 17
       - name: "vegetable oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
-    vitK: 33
-    selenium: 32
+    vitK: 34
+    selenium: 33
     copper: 31
-    pantothenicAcid: 23
+    pantothenicAcid: 24
     niacin: 20
-    calcium: 19
+    calcium: 20
     riboflavin: 18
     vitC: 17
     choline: 17
@@ -206,8 +206,8 @@ nutrition:
     thiamin: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 61.7
-    ultraProcessedPct: 4.8
+    minimallyProcessedPct: 59.8
+    ultraProcessedPct: 4.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,22 +221,21 @@ nutrition:
     estimatedShare: 0.358
     ratios:
       oligos: 4.995
-      fructose: 0.934
+      fructose: 0.909
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.921
       gos_g: 0.115
-      excessFructose_g: 0.14
+      excessFructose_g: 0.136
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.176
+      total_g: 1.172
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

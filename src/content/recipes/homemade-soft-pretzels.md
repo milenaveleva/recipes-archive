@@ -45,7 +45,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: extra virgin olive oil
-    grams: 38
+    grams: 40.5
     milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
@@ -82,10 +82,10 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 771
+    energyKcal: 178
+    energyKj: 744
     protein_g: 6.3
-    fat_g: 5.2
+    fat_g: 5.4
     satFat_g: 0.9
     carbs_g: 27.9
     fiber_g: 4.1
@@ -112,19 +112,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
-    nr: 33.8
-    lim: 2.6
+    nrf: 32.4
+    nr: 35.2
+    lim: 2.8
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 75
+        pct: 73
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 17
       - name: "egg yolks"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -139,7 +139,7 @@ nutrition:
     magnesium: 12
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 97.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -153,7 +153,7 @@ nutrition:
     ratios:
       oligos: 1.8
       fructose: 0
-      polyols: 0.001
+      polyols: 0
       lactose: 0.002
     perServing:
       fructan_g: 0.405

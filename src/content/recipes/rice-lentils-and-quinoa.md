@@ -126,19 +126,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1110
-    protein_g: 10
-    fat_g: 2.7
+    energyKcal: 247
+    energyKj: 1035
+    protein_g: 9.6
+    fat_g: 2.5
     satFat_g: 0.4
-    carbs_g: 52.8
-    fiber_g: 7.5
-    sugar_g: 2.3
+    carbs_g: 50.3
+    fiber_g: 7.4
+    sugar_g: 2.2
     sodium_mg: 83
-    availableCarb_g: 45.3
+    availableCarb_g: 42.9
   glycemic:
     gi: 56
-    gl: 25
+    gl: 24
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -157,21 +157,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37
-    nr: 40
-    lim: 3
+    nrf: 39.2
+    nr: 42.4
+    lim: 3.2
     penalties:
       satFat: 0.7
-      freeSugar: 0.9
-      sodium: 1.4
+      freeSugar: 1
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 51
+        pct: 50
+      - name: "French green lentils"
+        pct: 23
       - name: "quinoa"
         pct: 23
-      - name: "French green lentils"
-        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -189,8 +189,8 @@ nutrition:
     pantothenicAcid: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 97.8
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 1.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -200,21 +200,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.864
+    load: 3.861
     estimatedShare: 0.677
     ratios:
-      oligos: 3.864
+      oligos: 3.861
       fructose: 0.089
       polyols: 0.08
       lactose: 0
     perServing:
-      fructan_g: 0.615
-      gos_g: 0.273
+      fructan_g: 0.614
+      gos_g: 0.272
       excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0.016
-      total_g: 0.928
+      total_g: 0.927
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -224,7 +224,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

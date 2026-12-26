@@ -87,22 +87,22 @@ ingredients:
     unit: g
     item: strawberries
     grams: 350
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 784
-    energyKj: 3282
+    energyKcal: 789
+    energyKj: 3303
     protein_g: 14.7
-    fat_g: 60.7
+    fat_g: 60.6
     satFat_g: 35.1
     carbs_g: 46.7
-    fiber_g: 2.1
-    sugar_g: 33.2
-    sodium_mg: 106
-    availableCarb_g: 44.6
+    fiber_g: 2.2
+    sugar_g: 33.8
+    sodium_mg: 105
+    availableCarb_g: 44.5
   glycemic:
     gi: 50
     gl: 22
@@ -112,7 +112,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -123,17 +123,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 1.3
-    nr: 30.7
-    lim: 29.4
+    nrf: 3.5
+    nr: 32.7
+    lim: 29.2
     penalties:
-      satFat: 22.4
+      satFat: 22.2
       freeSugar: 6.4
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "mascarpone"
-        pct: 59
+        pct: 58
       - name: "ladyfingers"
         pct: 14
       - name: "plant-based whipping cream"
@@ -141,18 +141,18 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitC: 74
     vitA: 64
-    vitC: 57
     vitB12: 41
-    vitE: 35
+    vitE: 34
     riboflavin: 30
     pantothenicAcid: 24
     manganese: 24
     niacin: 23
     phosphorus: 23
     folate: 19
+    calcium: 17
     copper: 17
-    calcium: 16
     zinc: 15
     thiamin: 14
     choline: 14
@@ -161,8 +161,8 @@ nutrition:
     magnesium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 15.2
-    ultraProcessedPct: 26
+    minimallyProcessedPct: 15.6
+    ultraProcessedPct: 25.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -173,21 +173,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.545
+    load: 7.503
     estimatedShare: 0
     ratios:
       oligos: 1.769
-      fructose: 9.545
+      fructose: 7.503
       polyols: 0
       lactose: 3.743
     perServing:
       fructan_g: 0.122
       gos_g: 0.409
-      excessFructose_g: 1.432
+      excessFructose_g: 1.125
       lactose_g: 3.743
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.706
+      total_g: 5.4
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

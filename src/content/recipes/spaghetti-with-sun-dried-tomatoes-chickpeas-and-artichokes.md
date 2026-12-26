@@ -32,7 +32,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 113 g canned artichoke hearts, drained and quartered
@@ -109,19 +109,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 653
-    energyKj: 2731
-    protein_g: 26.8
+    energyKcal: 648
+    energyKj: 2713
+    protein_g: 26.6
     fat_g: 29.4
-    satFat_g: 7.1
-    carbs_g: 79.1
+    satFat_g: 7.3
+    carbs_g: 76.3
     fiber_g: 13.8
-    sugar_g: 10
+    sugar_g: 9.9
     sodium_mg: 617
-    availableCarb_g: 65.3
+    availableCarb_g: 62.5
   glycemic:
     gi: 46
-    gl: 30
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -140,19 +140,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.7
-    nr: 42.2
-    lim: 9.5
+    nrf: 32.3
+    nr: 42.1
+    lim: 9.8
     penalties:
-      satFat: 5.4
+      satFat: 5.6
       freeSugar: 0
       sodium: 4.1
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 43
+        pct: 42
       - name: "garlic-infused olive oil"
-        pct: 18
+        pct: 19
       - name: "Parmesan"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,10 +168,10 @@ nutrition:
     vitK: 36
     calcium: 29
     thiamin: 27
-    vitE: 26
     folate: 26
-    iron: 26
+    iron: 25
     vitC: 24
+    vitE: 24
     riboflavin: 24
     pantothenicAcid: 22
     vitB6: 17
@@ -179,7 +179,7 @@ nutrition:
     vitB12: 15
     vitA: 13
   processing:
-    minimallyProcessedPct: 82
+    minimallyProcessedPct: 82.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -188,21 +188,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.506
-    estimatedShare: 0.757
+    load: 22.418
+    estimatedShare: 0.756
     ratios:
-      oligos: 22.506
+      oligos: 22.418
       fructose: 5.439
       polyols: 0
-      lactose: 0.038
+      lactose: 0.225
     perServing:
-      fructan_g: 3.603
+      fructan_g: 3.586
       gos_g: 1.028
       excessFructose_g: 0.816
-      lactose_g: 0.038
+      lactose_g: 0.225
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.484
+      total_g: 5.654
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -212,6 +212,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -32,22 +32,22 @@ ingredients:
     item: fruit
     note: banana, strawberries, blueberries
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: medium
     cooking: raw
     proxyOk: true
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 743
+    energyKcal: 177
+    energyKj: 739
     protein_g: 14.2
-    fat_g: 7.8
+    fat_g: 7.7
     satFat_g: 3.6
     carbs_g: 13.7
-    fiber_g: 2
-    sugar_g: 10.9
-    sodium_mg: 54
+    fiber_g: 2.1
+    sugar_g: 11.5
+    sodium_mg: 53
     availableCarb_g: 11.6
   glycemic:
     gi: 33
@@ -69,12 +69,12 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.1
-    nr: 75
-    lim: 12.8
+    nrf: 73.6
+    nr: 86.6
+    lim: 13
     penalties:
       satFat: 10.2
-      freeSugar: 1.4
+      freeSugar: 1.6
       sodium: 1.3
     coverage: 1
     energySources:
@@ -85,7 +85,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 65
+    vitC: 84
     vitB12: 47
     riboflavin: 34
     selenium: 27
@@ -101,24 +101,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 3.912
-    estimatedShare: 0
+    load: 6
+    estimatedShare: 1
     ratios:
       oligos: 0
-      fructose: 3
+      fructose: 0.667
       polyols: 0
-      lactose: 3.912
+      lactose: 6
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.45
-      lactose_g: 3.912
+      excessFructose_g: 0.1
+      lactose_g: 6
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.362
+      total_g: 6.1
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

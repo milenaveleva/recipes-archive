@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 64 g spring onion greens, chopped
@@ -112,52 +112,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1023
-    protein_g: 14
+    energyKcal: 242
+    energyKj: 1012
+    protein_g: 13.8
     fat_g: 17.5
-    satFat_g: 6.4
+    satFat_g: 6.5
     carbs_g: 8
-    fiber_g: 4.7
+    fiber_g: 1.3
     sugar_g: 1.9
     sodium_mg: 231
-    availableCarb_g: 3.2
+    availableCarb_g: 6.7
   glycemic:
-    gi: 18
-    gl: 1
+    gi: 49
+    gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 20
+    measuredGiPct: 70
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 45
-    nr: 62.2
-    lim: 17.2
+    nrf: 39.8
+    nr: 57.3
+    lim: 17.5
     penalties:
-      satFat: 13.1
+      satFat: 13.4
       freeSugar: 0
       sodium: 4.1
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 39
+        pct: 38
       - name: "cheddar"
         pct: 32
       - name: "garlic-infused olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -176,12 +176,12 @@ nutrition:
     vitB6: 14
     copper: 14
     folate: 13
-    vitE: 12
+    vitE: 11
     iron: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 68.4
-    ultraProcessedPct: 31.6
+    minimallyProcessedPct: 68.3
+    ultraProcessedPct: 31.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -194,7 +194,7 @@ nutrition:
     load: 1.052
     estimatedShare: 0.022
     ratios:
-      oligos: 0.365
+      oligos: 0.364
       fructose: 1.034
       polyols: 0.018
       lactose: 0.023
@@ -215,7 +215,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

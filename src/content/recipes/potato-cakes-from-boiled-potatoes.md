@@ -75,52 +75,52 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1062
-    protein_g: 10.2
+    energyKcal: 234
+    energyKj: 978
+    protein_g: 10.1
     fat_g: 3.8
     satFat_g: 1
-    carbs_g: 45.3
-    fiber_g: 6.1
-    sugar_g: 1.5
+    carbs_g: 42.7
+    fiber_g: 5.8
+    sugar_g: 1.3
     sodium_mg: 45
-    availableCarb_g: 39.2
+    availableCarb_g: 36.9
   glycemic:
     gi: 73
-    gl: 28
+    gl: 26
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47
-    nr: 49.7
-    lim: 2.7
+    nrf: 50.6
+    nr: 53.5
+    lim: 2.9
     penalties:
-      satFat: 1.9
+      satFat: 2.1
       freeSugar: 0
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 46
+        pct: 44
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 37
       - name: "eggs"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -168,7 +168,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

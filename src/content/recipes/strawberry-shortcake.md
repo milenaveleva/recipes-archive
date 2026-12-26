@@ -113,20 +113,20 @@ ingredients:
     item: strawberries
     note: halved
     grams: 450
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 724
-    energyKj: 3029
+    energyKcal: 746
+    energyKj: 3122
     protein_g: 13.5
     fat_g: 57.2
     satFat_g: 23.7
-    carbs_g: 47.8
-    fiber_g: 7.6
-    sugar_g: 20.5
-    sodium_mg: 145
+    carbs_g: 47.9
+    fiber_g: 7.7
+    sugar_g: 20.9
+    sodium_mg: 144
     availableCarb_g: 40.2
   glycemic:
     gi: 58
@@ -148,28 +148,28 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
-    nr: 41
-    lim: 20.4
+    nrf: 21.7
+    nr: 41.5
+    lim: 19.8
     penalties:
-      satFat: 16.4
-      freeSugar: 3.2
-      sodium: 0.9
+      satFat: 15.9
+      freeSugar: 3.1
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "almond flour"
         pct: 39
       - name: "coconut cream"
-        pct: 30
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 98
+    vitE: 95
     manganese: 88
     copper: 84
-    vitC: 51
+    vitC: 65
     magnesium: 38
     phosphorus: 36
     niacin: 31
@@ -180,32 +180,32 @@ nutrition:
     potassium: 14
     folate: 12
   processing:
-    minimallyProcessedPct: 69.1
-    ultraProcessedPct: 30.4
+    minimallyProcessedPct: 68.4
+    ultraProcessedPct: 31.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "coconut cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.094
+    load: 5.344
     estimatedShare: 0
     ratios:
       oligos: 1.925
-      fructose: 7.094
+      fructose: 5.344
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.478
       gos_g: 0.1
-      excessFructose_g: 1.064
+      excessFructose_g: 0.802
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.642
+      total_g: 1.379
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

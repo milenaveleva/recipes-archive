@@ -187,7 +187,7 @@ ingredients:
     quantity: 4
     item: cherry tomatoes
     grams: 68
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp raw honey
@@ -212,19 +212,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 662
-    energyKj: 2772
+    energyKcal: 669
+    energyKj: 2801
     protein_g: 16.8
-    fat_g: 1.5
+    fat_g: 1.6
     satFat_g: 0.3
-    carbs_g: 154.4
-    fiber_g: 16.5
-    sugar_g: 46.2
-    sodium_mg: 91
-    availableCarb_g: 137.9
+    carbs_g: 155.1
+    fiber_g: 16.4
+    sugar_g: 46.5
+    sodium_mg: 90
+    availableCarb_g: 138.7
   glycemic:
-    gi: 74
-    gl: 99
+    gi: 73
+    gl: 100
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -243,30 +243,30 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.6
-    nr: 71.2
-    lim: 11.6
+    nrf: 59.8
+    nr: 71.3
+    lim: 11.5
     penalties:
       satFat: 0.2
-      freeSugar: 10.8
+      freeSugar: 10.7
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 70
+        pct: 67
       - name: "raw honey"
-        pct: 18
+        pct: 19
       - name: "tomato paste"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 205
-    vitC: 153
+    vitC: 155
     vitB6: 117
     copper: 110
     manganese: 75
-    potassium: 72
+    potassium: 73
     niacin: 68
     magnesium: 49
     iron: 46
@@ -274,10 +274,10 @@ nutrition:
     folate: 43
     pantothenicAcid: 38
     phosphorus: 35
+    vitA: 29
     riboflavin: 27
-    vitA: 26
     zinc: 24
-    vitE: 19
+    vitE: 21
     choline: 18
     selenium: 14
     calcium: 13
@@ -291,21 +291,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.629
-    estimatedShare: 0.02
+    load: 19.666
+    estimatedShare: 0
     ratios:
-      oligos: 3.613
+      oligos: 3.615
       fructose: 19.331
-      polyols: 0.298
+      polyols: 0.336
       lactose: 0
     perServing:
       fructan_g: 0.706
       gos_g: 0.017
       excessFructose_g: 2.9
       lactose_g: 0
-      sorbitol_g: 0.06
+      sorbitol_g: 0.067
       mannitol_g: 0
-      total_g: 3.682
+      total_g: 3.69
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

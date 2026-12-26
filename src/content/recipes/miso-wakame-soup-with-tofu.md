@@ -95,15 +95,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 190
-    energyKj: 796
+    energyKcal: 198
+    energyKj: 830
     protein_g: 17.1
     fat_g: 10
     satFat_g: 1.7
     carbs_g: 12.4
     fiber_g: 4.6
     sugar_g: 3.1
-    sodium_mg: 1899
+    sodium_mg: 1909
     availableCarb_g: 7.8
   glycemic:
     gi: 93
@@ -125,31 +125,31 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.6
-    nr: 71.3
-    lim: 47.7
+    nrf: 22.8
+    nr: 68.8
+    lim: 46
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 0
-      sodium: 43.4
+      sodium: 41.8
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 44
+        pct: 45
       - name: "miso paste"
-        pct: 31
+        pct: 30
       - name: "sesame seeds"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 51
+    manganese: 52
     copper: 46
     vitK: 39
     selenium: 31
     calcium: 26
     niacin: 24
-    iron: 23
+    iron: 24
     magnesium: 22
     pantothenicAcid: 21
     zinc: 21
@@ -159,7 +159,7 @@ nutrition:
     vitB6: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 20.4
+    minimallyProcessedPct: 20.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

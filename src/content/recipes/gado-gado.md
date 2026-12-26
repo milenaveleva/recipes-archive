@@ -51,7 +51,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: black pepper, to taste
@@ -202,23 +202,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2432
-    protein_g: 27.7
+    energyKcal: 600
+    energyKj: 2512
+    protein_g: 27.6
     fat_g: 37.4
-    satFat_g: 7.3
-    carbs_g: 42.9
-    fiber_g: 11.9
-    sugar_g: 9.6
+    satFat_g: 7.4
+    carbs_g: 44.2
+    fiber_g: 11.7
+    sugar_g: 9.2
     sodium_mg: 248
-    availableCarb_g: 31
+    availableCarb_g: 32.5
   glycemic:
-    gi: 44
+    gi: 42
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -1
@@ -226,28 +226,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 50.9
-    lim: 8.5
+    nrf: 40.7
+    nr: 49
+    lim: 8.3
     penalties:
-      satFat: 6.3
+      satFat: 6.2
       freeSugar: 0.3
-      sodium: 1.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "unsalted roasted peanuts"
         pct: 46
       - name: "tempeh"
-        pct: 11
+        pct: 13
       - name: "small waxy potatoes"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -256,8 +256,8 @@ nutrition:
     niacin: 81
     vitC: 42
     magnesium: 41
-    vitE: 40
     folate: 40
+    vitE: 39
     vitK: 39
     pantothenicAcid: 37
     vitB6: 37
@@ -271,8 +271,8 @@ nutrition:
     choline: 20
     calcium: 11
   processing:
-    minimallyProcessedPct: 86.7
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 87
+    ultraProcessedPct: 5.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -297,15 +297,15 @@ nutrition:
       excessFructose_g: 0.186
       lactose_g: 0
       sorbitol_g: 0.068
-      mannitol_g: 0.063
-      total_g: 0.784
+      mannitol_g: 0.04
+      total_g: 0.76
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

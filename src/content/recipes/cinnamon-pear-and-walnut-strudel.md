@@ -103,8 +103,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1730
+    energyKcal: 409
+    energyKj: 1712
     protein_g: 6.3
     fat_g: 24.7
     satFat_g: 2.8
@@ -112,10 +112,10 @@ nutrition:
     fiber_g: 6.6
     sugar_g: 20.5
     sodium_mg: 149
-    availableCarb_g: 35.3
+    availableCarb_g: 33.8
   glycemic:
     gi: 45
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -133,9 +133,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14
-    nr: 22.1
-    lim: 8.2
+    nrf: 14.1
+    nr: 22.4
+    lim: 8.3
     penalties:
       satFat: 3.4
       freeSugar: 3.2
@@ -147,7 +147,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 22
       - name: "pears"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -172,21 +172,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 52.43
+    load: 52.014
     estimatedShare: 0
     ratios:
       oligos: 0.823
       fructose: 37.097
-      polyols: 15.333
+      polyols: 14.917
       lactose: 0.001
     perServing:
       fructan_g: 0.159
       gos_g: 0.087
       excessFructose_g: 5.565
       lactose_g: 0.001
-      sorbitol_g: 3.067
+      sorbitol_g: 2.983
       mannitol_g: 0
-      total_g: 8.878
+      total_g: 8.795
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -194,7 +194,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

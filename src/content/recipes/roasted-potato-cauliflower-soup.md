@@ -107,17 +107,17 @@ nutrition:
     fat_g: 2
     satFat_g: 0.4
     carbs_g: 64.3
-    fiber_g: 13.5
+    fiber_g: 11.4
     sugar_g: 12.8
     sodium_mg: 635
-    availableCarb_g: 48.4
+    availableCarb_g: 50.5
   glycemic:
-    gi: 65
+    gi: 64
     gl: 32
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 65
   nutriScore:
     grade: B
     points: 1
@@ -132,8 +132,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.9
-    nr: 91.5
+    nrf: 78.3
+    nr: 88.9
     lim: 10.6
     penalties:
       satFat: 0.7
@@ -142,11 +142,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 57
+        pct: 55
       - name: "cauliflower"
-        pct: 29
+        pct: 30
       - name: "onion"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -167,8 +167,8 @@ nutrition:
     vitE: 17
     zinc: 14
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 93.5
+    ultraProcessedPct: 3.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -178,21 +178,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.298
+    load: 14.324
     estimatedShare: 0.104
     ratios:
-      oligos: 14.298
+      oligos: 14.324
       fructose: 1.056
       polyols: 11.407
       lactose: 0
     perServing:
-      fructan_g: 2.735
+      fructan_g: 2.741
       gos_g: 0.132
       excessFructose_g: 0.158
       lactose_g: 0
       sorbitol_g: 0.246
       mannitol_g: 2.281
-      total_g: 5.553
+      total_g: 5.558
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

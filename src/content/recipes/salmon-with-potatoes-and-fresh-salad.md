@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 bunch spring onions (about 100 g)
@@ -77,7 +77,7 @@ ingredients:
     quantity: 0.75
     unit: tbsp
     item: extra virgin olive oil
-    grams: 9
+    grams: 10.1
     milliliters: 11.0901
     fdcId: 92008112
     matchConfidence: high
@@ -95,19 +95,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 514
-    energyKj: 2150
-    protein_g: 35.3
-    fat_g: 28.3
-    satFat_g: 5.7
-    carbs_g: 29.8
-    fiber_g: 5.4
-    sugar_g: 4.3
-    sodium_mg: 134
-    availableCarb_g: 24.4
+    energyKcal: 499
+    energyKj: 2089
+    protein_g: 33.7
+    fat_g: 28.9
+    satFat_g: 5.8
+    carbs_g: 28.7
+    fiber_g: 5.1
+    sugar_g: 4.8
+    sodium_mg: 133
+    availableCarb_g: 23.6
   glycemic:
-    gi: 66
-    gl: 15
+    gi: 63
+    gl: 14
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -119,50 +119,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 49.5
-    nr: 56.4
-    lim: 6.9
+    nrf: 51.6
+    nr: 58.8
+    lim: 7.1
     penalties:
-      satFat: 5.6
+      satFat: 5.8
       freeSugar: 0.2
-      sodium: 1.1
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 61
+        pct: 60
       - name: "potatoes"
-        pct: 19
+        pct: 17
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 151
-    niacin: 129
+    niacin: 127
     vitK: 93
     vitB6: 77
     selenium: 67
     vitD: 66
-    vitC: 58
+    vitC: 61
+    vitE: 46
     pantothenicAcid: 46
-    vitE: 44
     phosphorus: 38
     thiamin: 34
     copper: 33
-    potassium: 30
+    potassium: 31
     riboflavin: 27
     folate: 27
     magnesium: 26
     choline: 25
+    vitA: 21
     manganese: 20
-    vitA: 18
-    iron: 17
+    iron: 16
     zinc: 12
   processing:
     minimallyProcessedPct: 100
@@ -174,15 +174,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.962
+    load: 7.965
     estimatedShare: 0
     ratios:
-      oligos: 7.962
+      oligos: 7.965
       fructose: 1.507
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.501
+      fructan_g: 1.502
       gos_g: 0.091
       excessFructose_g: 0.226
       lactose_g: 0
@@ -193,11 +193,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

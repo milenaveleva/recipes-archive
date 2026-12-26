@@ -131,26 +131,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 759
-    energyKj: 3175
+    energyKcal: 756
+    energyKj: 3164
     protein_g: 15.3
     fat_g: 9.3
     satFat_g: 1.5
-    carbs_g: 159.7
-    fiber_g: 12.8
-    sugar_g: 87.7
+    carbs_g: 156.3
+    fiber_g: 11.8
+    sugar_g: 85.5
     sodium_mg: 339
-    availableCarb_g: 146.9
+    availableCarb_g: 144.5
   glycemic:
     gi: 55
-    gl: 81
+    gl: 80
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -161,21 +161,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8
-    nr: 29.7
-    lim: 21.7
+    nrf: 7.6
+    nr: 29.3
+    lim: 21.8
     penalties:
       satFat: 1
-      freeSugar: 18.7
+      freeSugar: 18.8
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 51
+        pct: 49
       - name: "raw honey"
-        pct: 34
+        pct: 37
       - name: "mixed frozen berries"
-        pct: 9
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -209,7 +209,7 @@ nutrition:
     load: 46.706
     estimatedShare: 0
     ratios:
-      oligos: 2.286
+      oligos: 2.287
       fructose: 46.706
       polyols: 0
       lactose: 0

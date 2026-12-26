@@ -62,7 +62,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 3 tbsp low-sodium soy sauce
@@ -103,26 +103,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 840
-    energyKj: 3515
-    protein_g: 44.4
-    fat_g: 43.2
-    satFat_g: 5.9
-    carbs_g: 77.6
+    energyKcal: 777
+    energyKj: 3253
+    protein_g: 44.1
+    fat_g: 35.6
+    satFat_g: 4.7
+    carbs_g: 75.2
     fiber_g: 9.9
-    sugar_g: 8.7
-    sodium_mg: 765
-    availableCarb_g: 67.7
+    sugar_g: 8.9
+    sodium_mg: 766
+    availableCarb_g: 65.3
   glycemic:
     gi: 67
-    gl: 45
+    gl: 43
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -134,44 +134,44 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 51.4
-    lim: 8.2
+    nrf: 47.1
+    nr: 55.2
+    lim: 8
     penalties:
-      satFat: 3.5
+      satFat: 3
       freeSugar: 0.7
-      sodium: 4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 34
+        pct: 40
       - name: "brown jasmine rice"
         pct: 34
       - name: "sunflower oil"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 257
-    copper: 120
+    manganese: 258
+    copper: 122
     calcium: 111
     niacin: 78
     selenium: 66
-    magnesium: 64
-    vitK: 55
-    thiamin: 54
+    magnesium: 65
+    vitK: 56
+    thiamin: 55
     phosphorus: 53
-    vitE: 51
+    vitB6: 48
     zinc: 48
-    vitB6: 46
     iron: 45
+    vitE: 38
     pantothenicAcid: 29
     riboflavin: 28
     folate: 25
-    potassium: 20
-    vitC: 11
+    vitC: 21
+    potassium: 21
   processing:
-    minimallyProcessedPct: 56.3
+    minimallyProcessedPct: 58.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -184,17 +184,17 @@ nutrition:
     estimatedShare: 0.209
     ratios:
       oligos: 7.251
-      fructose: 1.309
-      polyols: 0.738
+      fructose: 1.471
+      polyols: 0.593
       lactose: 0
     perServing:
       fructan_g: 1.215
       gos_g: 0.415
-      excessFructose_g: 0.196
+      excessFructose_g: 0.221
       lactose_g: 0
-      sorbitol_g: 0.148
+      sorbitol_g: 0.119
       mannitol_g: 0.076
-      total_g: 2.05
+      total_g: 2.045
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -126,8 +126,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 812
+    energyKcal: 198
+    energyKj: 830
     protein_g: 7.2
     fat_g: 1.2
     satFat_g: 0.2
@@ -156,19 +156,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.2
-    nr: 88.4
-    lim: 3.2
+    nrf: 83.4
+    nr: 86.5
+    lim: 3.1
     penalties:
-      satFat: 0.5
+      satFat: 0.4
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "russet potato"
-        pct: 61
+        pct: 60
       - name: "sun-dried tomato spread"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -198,21 +198,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.429
-    estimatedShare: 0.001
+    load: 8.504
+    estimatedShare: 0.013
     ratios:
-      oligos: 3.22
+      oligos: 3.222
       fructose: 8.419
-      polyols: 0.205
+      polyols: 0.731
       lactose: 0
     perServing:
       fructan_g: 0.607
       gos_g: 0.037
       excessFructose_g: 1.263
       lactose_g: 0
-      sorbitol_g: 0.002
-      mannitol_g: 0.041
-      total_g: 1.95
+      sorbitol_g: 0.017
+      mannitol_g: 0.146
+      total_g: 2.07
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

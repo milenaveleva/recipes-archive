@@ -128,30 +128,30 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: extra virgin olive oil
-    grams: 2.2
+    grams: 2.3
     milliliters: 2.46446
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 781
-    energyKj: 3268
-    protein_g: 24.3
-    fat_g: 19
+    energyKcal: 793
+    energyKj: 3320
+    protein_g: 23.7
+    fat_g: 19.1
     satFat_g: 2.1
-    carbs_g: 148.4
-    fiber_g: 28.6
-    sugar_g: 30.4
+    carbs_g: 146.4
+    fiber_g: 28.3
+    sugar_g: 29.2
     sodium_mg: 196
-    availableCarb_g: 118.5
+    availableCarb_g: 116.7
   glycemic:
-    gi: 68
+    gi: 69
     gl: 78
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -2
@@ -165,8 +165,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 117.9
-    nr: 120.6
+    nrf: 115.8
+    nr: 118.5
     lim: 2.7
     penalties:
       satFat: 1.3
@@ -175,11 +175,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "Japanese sweet potato"
-        pct: 41
+        pct: 43
       - name: "walnuts"
         pct: 18
       - name: "white beans"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -192,7 +192,7 @@ nutrition:
     vitB6: 90
     thiamin: 75
     riboflavin: 75
-    niacin: 71
+    niacin: 70
     potassium: 65
     vitE: 64
     iron: 64
@@ -213,21 +213,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.72
-    estimatedShare: 0.593
+    load: 30.605
+    estimatedShare: 0.591
     ratios:
-      oligos: 30.72
+      oligos: 30.605
       fructose: 7.188
-      polyols: 2.1
+      polyols: 7.151
       lactose: 0
     perServing:
-      fructan_g: 5.938
+      fructan_g: 5.915
       gos_g: 0.548
       excessFructose_g: 1.078
       lactose_g: 0
-      sorbitol_g: 0.109
-      mannitol_g: 0.42
-      total_g: 8.093
+      sorbitol_g: 0.238
+      mannitol_g: 1.43
+      total_g: 9.21
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

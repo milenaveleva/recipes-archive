@@ -89,16 +89,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1160
+    energyKcal: 293
+    energyKj: 1224
     protein_g: 12.1
     fat_g: 2.3
     satFat_g: 0.5
     carbs_g: 63.4
     fiber_g: 15.2
-    sugar_g: 41.2
+    sugar_g: 41.3
     sodium_mg: 235
-    availableCarb_g: 48.1
+    availableCarb_g: 48.2
   glycemic:
     gi: 42
     gl: 19
@@ -113,27 +113,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 10
-    band: excellent
-    nrf: 167.1
-    nr: 172.3
-    lim: 5.2
+    score: 9
+    band: high
+    nrf: 158.1
+    nr: 163
+    lim: 4.9
     penalties:
-      satFat: 0.9
+      satFat: 0.8
       freeSugar: 0.6
-      sodium: 3.7
-    coverage: 1
+      sodium: 3.5
+    coverage: 0.97
     energySources:
       - name: "mango"
         pct: 43
       - name: "cucumber"
-        pct: 16
+        pct: 18
       - name: "tomatoes"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -152,7 +152,7 @@ nutrition:
     potassium: 41
     pantothenicAcid: 36
     thiamin: 33
-    vitE: 29
+    vitE: 28
     phosphorus: 22
     zinc: 22
     calcium: 19
@@ -173,7 +173,7 @@ nutrition:
     ratios:
       oligos: 9.612
       fructose: 40.553
-      polyols: 1.5
+      polyols: 0.107
       lactose: 0
     perServing:
       fructan_g: 1.809
@@ -181,15 +181,14 @@ nutrition:
       excessFructose_g: 6.083
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.3
-      total_g: 8.306
+      mannitol_g: 0.021
+      total_g: 8.027
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

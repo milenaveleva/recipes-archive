@@ -116,16 +116,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 58
-    energyKj: 244
+    energyKcal: 57
+    energyKj: 239
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
     carbs_g: 14
     fiber_g: 0.1
-    sugar_g: 12.8
+    sugar_g: 12.7
     sodium_mg: 110
-    availableCarb_g: 13.9
+    availableCarb_g: 13.8
   glycemic:
     gi: 66
     gl: 9
@@ -140,32 +140,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 1
     band: poor
-    nrf: -22.6
-    nr: 25.7
-    lim: 48.3
+    nrf: -20.7
+    nr: 30.7
+    lim: 51.4
     penalties:
       satFat: 0.1
-      freeSugar: 40
-      sodium: 8.2
+      freeSugar: 43
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 59
+        pct: 61
       - name: "molasses"
-        pct: 18
+        pct: 19
       - name: "ketchup"
-        pct: 16
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 85.5
     ultraProcessedPct: 1.3
     band: minimally-processed
     containsUltraProcessed: true
@@ -179,18 +179,18 @@ nutrition:
     load: 0.33
     estimatedShare: 0.016
     ratios:
-      oligos: 0.159
+      oligos: 0.177
       fructose: 0.326
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.029
-      gos_g: 0.003
+      fructan_g: 0.032
+      gos_g: 0.004
       excessFructose_g: 0.049
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.082
+      total_g: 0.085
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -202,7 +202,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

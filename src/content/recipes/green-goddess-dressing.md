@@ -94,7 +94,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -106,11 +106,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 60
-    energyKj: 252
+    energyKcal: 61
+    energyKj: 255
     protein_g: 3.7
     fat_g: 3.2
-    satFat_g: 0.9
+    satFat_g: 1
     carbs_g: 4.6
     fiber_g: 0.3
     sugar_g: 2.6
@@ -137,21 +137,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.7
-    nr: 62
+    nrf: 43.9
+    nr: 59.2
     lim: 15.3
     penalties:
-      satFat: 7.8
+      satFat: 7.9
       freeSugar: 0.5
-      sodium: 7
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "Greek yogurt"
         pct: 45
       - name: "oat milk"
-        pct: 23
+        pct: 22
       - name: "garlic-infused olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -159,30 +159,30 @@ nutrition:
     vitC: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 70.4
+    minimallyProcessedPct: 71
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.927
-    estimatedShare: 0.869
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.13
+    estimatedShare: 1
     ratios:
       oligos: 0.927
       fructose: 0.164
       polyols: 0
-      lactose: 0.737
+      lactose: 1.13
     perServing:
       fructan_g: 0.18
       gos_g: 0.012
       excessFructose_g: 0.025
-      lactose_g: 0.737
+      lactose_g: 1.13
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.954
+      total_g: 1.347
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

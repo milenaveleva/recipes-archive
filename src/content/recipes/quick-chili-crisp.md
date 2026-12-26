@@ -89,8 +89,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 482
+    energyKcal: 119
+    energyKj: 499
     protein_g: 0.6
     fat_g: 11.7
     satFat_g: 1.2
@@ -120,23 +120,23 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.2
-    nr: 43.3
-    lim: 7.1
+    nrf: 30.6
+    nr: 37.4
+    lim: 6.9
     penalties:
-      satFat: 5.1
+      satFat: 4.9
       freeSugar: 1.2
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "grapeseed oil"
-        pct: 85
+        pct: 83
       - name: "crushed red pepper flakes"
-        pct: 9
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 28
+    vitE: 23
   processing:
     minimallyProcessedPct: 99.7
     ultraProcessedPct: 0
@@ -151,7 +151,7 @@ nutrition:
     estimatedShare: 0
     ratios:
       oligos: 2.383
-      fructose: 0.936
+      fructose: 0.934
       polyols: 0.069
       lactose: 0
     perServing:

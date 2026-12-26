@@ -58,7 +58,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -112,23 +112,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2245
-    protein_g: 19.4
-    fat_g: 27
-    satFat_g: 10.5
-    carbs_g: 56.9
+    energyKcal: 525
+    energyKj: 2195
+    protein_g: 19.3
+    fat_g: 26.5
+    satFat_g: 10.4
+    carbs_g: 54.7
     fiber_g: 4.9
-    sugar_g: 9
+    sugar_g: 8.8
     sodium_mg: 755
-    availableCarb_g: 52
+    availableCarb_g: 49.8
   glycemic:
     gi: 64
-    gl: 32
+    gl: 30
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 3
@@ -143,26 +143,26 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16.2
-    nr: 32.1
-    lim: 15.9
+    nrf: 15.2
+    nr: 31.4
+    lim: 16.2
     penalties:
-      satFat: 9.8
+      satFat: 9.9
       freeSugar: 0
-      sodium: 6.1
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 41
+        pct: 40
       - name: "fresh mozzarella"
-        pct: 30
+        pct: 31
       - name: "sunflower oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 44
-    vitE: 33
+    vitE: 26
     niacin: 26
     riboflavin: 24
     vitA: 21
@@ -176,8 +176,8 @@ nutrition:
     manganese: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 25.4
-    ultraProcessedPct: 0.3
+    minimallyProcessedPct: 25.2
+    ultraProcessedPct: 0.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

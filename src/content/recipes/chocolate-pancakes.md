@@ -97,7 +97,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 106
-    energyKj: 442
+    energyKj: 444
     protein_g: 2.1
     fat_g: 4
     satFat_g: 0.9
@@ -126,8 +126,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.7
-    nr: 25.7
+    nrf: 10.7
+    nr: 24.7
     lim: 14
     penalties:
       satFat: 4.1
@@ -140,14 +140,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 21
       - name: "sugar"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 24
     copper: 11
   processing:
-    minimallyProcessedPct: 91.5
+    minimallyProcessedPct: 91.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

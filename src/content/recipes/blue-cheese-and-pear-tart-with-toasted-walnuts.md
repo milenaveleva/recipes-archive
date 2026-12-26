@@ -115,23 +115,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1590
-    energyKj: 6651
-    protein_g: 54.2
+    energyKcal: 1560
+    energyKj: 6527
+    protein_g: 53.4
     fat_g: 107.6
     satFat_g: 24.8
     carbs_g: 107.9
     fiber_g: 22.6
     sugar_g: 26.8
     sodium_mg: 794
-    availableCarb_g: 81.7
+    availableCarb_g: 79.8
   glycemic:
-    gi: 55
-    gl: 42
-    giBand: low
+    gi: 56
+    gl: 41
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: B
     points: 2
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.1
-    nr: 40
-    lim: 10
+    nrf: 30.5
+    nr: 40.7
+    lim: 10.2
     penalties:
-      satFat: 7.8
+      satFat: 7.9
       freeSugar: 0
       sodium: 2.2
     coverage: 1
     energySources:
+      - name: "walnuts"
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 23
-      - name: "walnuts"
-        pct: 22
       - name: "whole-wheat flour"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,7 +166,7 @@ nutrition:
     vitK: 437
     manganese: 256
     copper: 180
-    niacin: 104
+    niacin: 103
     selenium: 98
     vitE: 91
     vitA: 90
@@ -186,8 +186,8 @@ nutrition:
     potassium: 39
     vitD: 13
   processing:
-    minimallyProcessedPct: 82.9
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 82.8
+    ultraProcessedPct: 2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -197,21 +197,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 68.407
+    load: 67.844
     estimatedShare: 0
     ratios:
       oligos: 43.337
       fructose: 47.707
-      polyols: 20.7
+      polyols: 20.138
       lactose: 0.135
     perServing:
       fructan_g: 8.502
       gos_g: 0.665
       excessFructose_g: 7.156
       lactose_g: 0.135
-      sorbitol_g: 4.14
+      sorbitol_g: 4.028
       mannitol_g: 0
-      total_g: 20.598
+      total_g: 20.486
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -219,7 +219,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

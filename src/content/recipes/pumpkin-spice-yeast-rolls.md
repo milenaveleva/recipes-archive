@@ -129,8 +129,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 224
-    energyKj: 938
+    energyKcal: 223
+    energyKj: 934
     protein_g: 5.2
     fat_g: 7.6
     satFat_g: 1.1
@@ -159,21 +159,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.1
-    nr: 30.8
-    lim: 13.7
+    nrf: 17.2
+    nr: 31
+    lim: 13.8
     penalties:
       satFat: 2.5
-      freeSugar: 11
+      freeSugar: 11.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 46
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 23
       - name: "honey"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -196,32 +196,32 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.204
+    load: 5.388
     estimatedShare: 0
     ratios:
       oligos: 1.472
-      fructose: 5.202
+      fructose: 5.388
       polyols: 0.553
       lactose: 0
     perServing:
       fructan_g: 0.326
       gos_g: 0.106
-      excessFructose_g: 0.78
+      excessFructose_g: 0.808
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.111
-      total_g: 1.323
+      total_g: 1.351
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

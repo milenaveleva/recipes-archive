@@ -55,8 +55,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 56
-    energyKj: 236
+    energyKcal: 59
+    energyKj: 247
     protein_g: 0.6
     fat_g: 0.1
     satFat_g: 0
@@ -85,17 +85,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.8
-    nr: 82.5
-    lim: 29.7
+    nrf: 50.3
+    nr: 78.7
+    lim: 28.4
     penalties:
       satFat: 0.3
-      freeSugar: 29
-      sodium: 0.5
+      freeSugar: 27.6
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 56
+        pct: 55
       - name: "ripe cantaloupe"
         pct: 43
     version: NRF9.3 (vitamin E, free sugars)

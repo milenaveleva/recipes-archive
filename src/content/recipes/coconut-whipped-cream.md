@@ -45,8 +45,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 27
-    energyKj: 115
+    energyKcal: 29
+    energyKj: 122
     protein_g: 0.2
     fat_g: 2.6
     satFat_g: 2.3
@@ -69,30 +69,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -28.6
-    nr: 18.6
-    lim: 47.2
+    nrf: -26.8
+    nr: 17.5
+    lim: 44.3
     penalties:
-      satFat: 41.3
-      freeSugar: 5.6
-      sodium: 0.3
+      satFat: 38.8
+      freeSugar: 5.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 86
+        pct: 87
       - name: "powdered sugar"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 13.9
-    ultraProcessedPct: 86.1
+    minimallyProcessedPct: 13.4
+    ultraProcessedPct: 86.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

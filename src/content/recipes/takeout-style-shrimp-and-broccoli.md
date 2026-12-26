@@ -84,7 +84,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp low-FODMAP vegetable stock
@@ -126,23 +126,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 733
-    protein_g: 16
+    energyKcal: 166
+    energyKj: 693
+    protein_g: 12.8
     fat_g: 8.8
-    satFat_g: 1.4
-    carbs_g: 11
-    fiber_g: 3.7
-    sugar_g: 4
+    satFat_g: 1.5
+    carbs_g: 10.5
+    fiber_g: 3.4
+    sugar_g: 3.9
     sodium_mg: 503
-    availableCarb_g: 7.4
+    availableCarb_g: 7.1
   glycemic:
     gi: 79
     gl: 6
     giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 42
   nutriScore:
     grade: A
     points: 0
@@ -150,39 +150,39 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 102.6
-    nr: 122.2
-    lim: 19.6
+    nrf: 104.9
+    nr: 126
+    lim: 21.1
     penalties:
-      satFat: 4
-      freeSugar: 3.1
-      sodium: 12.5
+      satFat: 4.6
+      freeSugar: 3.3
+      sodium: 13.2
     coverage: 1
     energySources:
-      - name: "prawns"
-        pct: 34
       - name: "garlic-infused olive oil"
-        pct: 34
+        pct: 37
+      - name: "prawns"
+        pct: 30
       - name: "broccoli florets"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 89
-    vitE: 29
-    niacin: 18
+    vitE: 31
+    niacin: 14
     iron: 13
     magnesium: 13
     calcium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 95.7
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 2.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -198,12 +198,12 @@ nutrition:
     load: 3.999
     estimatedShare: 0.488
     ratios:
-      oligos: 0.889
+      oligos: 0.888
       fructose: 2.333
       polyols: 1.666
       lactose: 0
     perServing:
-      fructan_g: 0.044
+      fructan_g: 0.043
       gos_g: 0.141
       excessFructose_g: 0.35
       lactose_g: 0
@@ -214,11 +214,12 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

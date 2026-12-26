@@ -21,7 +21,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: grilled
   - raw: 250 g red bell pepper
@@ -104,23 +104,23 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 671
-    protein_g: 2.1
-    fat_g: 12.5
+    energyKcal: 165
+    energyKj: 690
+    protein_g: 2.2
+    fat_g: 12.6
     satFat_g: 1.8
-    carbs_g: 11.3
-    fiber_g: 2.6
-    sugar_g: 6.3
+    carbs_g: 12.2
+    fiber_g: 2.4
+    sugar_g: 6.8
     sodium_mg: 8
-    availableCarb_g: 8.3
+    availableCarb_g: 9.3
   glycemic:
     gi: 29
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 32
   nutriScore:
     grade: A
     points: -2
@@ -135,29 +135,30 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 86.3
-    nr: 92.3
-    lim: 6
+    nrf: 87.8
+    nr: 93.6
+    lim: 5.8
     penalties:
-      satFat: 5.6
+      satFat: 5.5
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 69
+        pct: 67
       - name: "red onion"
         pct: 10
-      - name: "red bell pepper"
-        pct: 7
+      - name: "cherry tomatoes"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 80
-    vitE: 24
+    vitC: 83
+    vitE: 26
     vitK: 18
     vitB6: 18
     manganese: 14
+    vitA: 12
     copper: 11
     folate: 10
   processing:
@@ -170,10 +171,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.805
+    load: 9.806
     estimatedShare: 0
     ratios:
-      oligos: 9.805
+      oligos: 9.806
       fructose: 2.527
       polyols: 0.074
       lactose: 0
@@ -189,7 +190,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

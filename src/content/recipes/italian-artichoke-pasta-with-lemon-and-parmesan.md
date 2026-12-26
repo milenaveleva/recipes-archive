@@ -105,19 +105,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 486
-    energyKj: 2033
+    energyKcal: 478
+    energyKj: 2002
     protein_g: 18.1
     fat_g: 19.6
     satFat_g: 4.5
-    carbs_g: 65.1
+    carbs_g: 62.5
     fiber_g: 10
-    sugar_g: 3.5
+    sugar_g: 3.3
     sodium_mg: 413
-    availableCarb_g: 55
+    availableCarb_g: 52.5
   glycemic:
     gi: 48
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -134,15 +134,15 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.5
-    nr: 38.9
-    lim: 8.4
+    nrf: 29.9
+    nr: 38.5
+    lim: 8.5
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0.1
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -160,9 +160,9 @@ nutrition:
     copper: 48
     vitK: 46
     phosphorus: 30
-    vitE: 29
     zinc: 28
     magnesium: 26
+    vitE: 24
     folate: 22
     thiamin: 20
     vitC: 19
@@ -172,7 +172,7 @@ nutrition:
     iron: 16
     vitB6: 15
   processing:
-    minimallyProcessedPct: 84.2
+    minimallyProcessedPct: 84.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -181,26 +181,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.338
-    estimatedShare: 0.718
+    load: 31.221
+    estimatedShare: 0.717
     ratios:
-      oligos: 31.338
+      oligos: 31.221
       fructose: 0.447
       polyols: 0.001
       lactose: 0.017
     perServing:
-      fructan_g: 5.071
+      fructan_g: 5.047
       gos_g: 1.253
       excessFructose_g: 0.067
       lactose_g: 0.017
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.407
+      total_g: 6.384
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -208,6 +207,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

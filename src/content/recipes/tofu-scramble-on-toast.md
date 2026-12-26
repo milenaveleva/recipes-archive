@@ -74,8 +74,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1981
+    energyKcal: 480
+    energyKj: 2008
     protein_g: 30.2
     fat_g: 26.5
     satFat_g: 4.3
@@ -105,19 +105,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.8
-    nr: 52.2
-    lim: 8.4
+    nrf: 42.2
+    nr: 50.4
+    lim: 8.3
     penalties:
-      satFat: 4.5
+      satFat: 4.4
       freeSugar: 1
-      sodium: 2.9
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 35
+        pct: 38
       - name: "slices whole-wheat bread"
-        pct: 34
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -133,8 +133,8 @@ nutrition:
     iron: 35
     phosphorus: 34
     zinc: 34
-    vitE: 32
     magnesium: 31
+    vitE: 27
     riboflavin: 20
     vitB6: 20
     folate: 20
@@ -142,8 +142,8 @@ nutrition:
     choline: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 29.5
-    ultraProcessedPct: 34.1
+    minimallyProcessedPct: 29.1
+    ultraProcessedPct: 32
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -153,21 +153,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.881
-    estimatedShare: 0.004
+    load: 4.867
+    estimatedShare: 0
     ratios:
       oligos: 1.826
       fructose: 4.867
-      polyols: 0.014
+      polyols: 0
       lactose: 0.006
     perServing:
       fructan_g: 0.222
       gos_g: 0.325
       excessFructose_g: 0.73
       lactose_g: 0.006
-      sorbitol_g: 0.003
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.287
+      total_g: 1.284
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -179,6 +179,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

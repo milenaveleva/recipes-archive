@@ -70,30 +70,30 @@ ingredients:
   - raw: 3 tbsp garlic-infused olive oil
     group: Filling
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: garlic-infused olive oil
-    grams: 40.5
-    milliliters: 44.3604
-    fdcId: 171413
+    grams: 54.8
+    milliliters: 60
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 2½ tbsp lemon juice
     group: Filling
     quantity: 2.5
-    unit: tbsp
+    unit: AU tbsp
     item: lemon juice
-    grams: 38.1
-    milliliters: 36.967
+    grams: 51.6
+    milliliters: 50
     fdcId: 167747
     matchConfidence: high
     cooking: baked
   - raw: 1½ tbsp apple cider vinegar
     group: Filling
     quantity: 1.5
-    unit: tbsp
+    unit: AU tbsp
     item: apple cider vinegar
-    grams: 22
-    milliliters: 22.1802
+    grams: 30.4
+    milliliters: 30
     fdcId: 173469
     matchConfidence: high
     cooking: baked
@@ -110,10 +110,10 @@ ingredients:
   - raw: 3 tbsp nutritional yeast
     group: Filling
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: nutritional yeast
-    grams: 15
-    milliliters: 44.3604
+    grams: 20.3
+    milliliters: 60
     fdcId: 82011009
     matchConfidence: high
     cooking: baked
@@ -147,16 +147,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2173
-    protein_g: 16.8
-    fat_g: 35.2
-    satFat_g: 5.1
-    carbs_g: 38
-    fiber_g: 4.7
+    energyKcal: 552
+    energyKj: 2310
+    protein_g: 17.1
+    fat_g: 37.7
+    satFat_g: 5.5
+    carbs_g: 38.6
+    fiber_g: 4.9
     sugar_g: 1.6
-    sodium_mg: 112
-    availableCarb_g: 33.3
+    sodium_mg: 113
+    availableCarb_g: 33.7
   glycemic:
     gi: 76
     gl: 25
@@ -171,52 +171,52 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 45.7
-    lim: 5.9
+    nrf: 38.3
+    nr: 44.3
+    lim: 6
     penalties:
-      satFat: 4.9
+      satFat: 5
       freeSugar: 0.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 34
       - name: "brown rice flour"
-        pct: 29
+        pct: 27
       - name: "extra-firm tofu"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 115
-    vitE: 50
-    thiamin: 46
-    copper: 45
+    vitE: 54
+    thiamin: 54
+    copper: 46
     calcium: 41
-    niacin: 37
-    vitK: 32
+    niacin: 39
+    vitK: 33
+    phosphorus: 26
     magnesium: 25
-    phosphorus: 25
-    zinc: 24
+    zinc: 25
+    vitC: 23
     vitB6: 23
-    vitC: 22
     selenium: 21
     iron: 20
     vitA: 18
-    pantothenicAcid: 15
-    folate: 14
+    pantothenicAcid: 16
+    folate: 16
     riboflavin: 13
-    potassium: 10
+    potassium: 11
   processing:
-    minimallyProcessedPct: 80.8
+    minimallyProcessedPct: 80.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -225,29 +225,31 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.138
-    estimatedShare: 0.008
+    load: 1.166
+    estimatedShare: 0
     ratios:
-      oligos: 0.732
-      fructose: 1.131
-      polyols: 0.007
+      oligos: 0.736
+      fructose: 1.166
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.063
+      fructan_g: 0.064
       gos_g: 0.14
-      excessFructose_g: 0.17
+      excessFructose_g: 0.175
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.374
+      total_g: 0.378
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

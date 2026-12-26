@@ -71,19 +71,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 998
-    protein_g: 4.6
-    fat_g: 7.9
+    energyKcal: 232
+    energyKj: 969
+    protein_g: 4.5
+    fat_g: 7.8
     satFat_g: 1.5
-    carbs_g: 39.1
-    fiber_g: 3.7
+    carbs_g: 38.1
+    fiber_g: 4.4
     sugar_g: 0.7
     sodium_mg: 253
-    availableCarb_g: 35.4
+    availableCarb_g: 33.7
   glycemic:
     gi: 67
-    gl: 24
+    gl: 23
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -95,25 +95,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 24.6
-    nr: 32.3
-    lim: 7.7
+    nrf: 26.3
+    nr: 34.2
+    lim: 7.9
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 66
+        pct: 65
       - name: "avocado"
-        pct: 28
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -124,7 +124,7 @@ nutrition:
     copper: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 96.5
     ultraProcessedPct: 2.6
     band: minimally-processed
     containsUltraProcessed: true

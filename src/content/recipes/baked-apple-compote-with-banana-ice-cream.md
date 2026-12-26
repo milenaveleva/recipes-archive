@@ -89,8 +89,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 447
-    energyKj: 1871
+    energyKcal: 464
+    energyKj: 1940
     protein_g: 7.2
     fat_g: 1
     satFat_g: 0.2
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.4
-    nr: 73.3
-    lim: 13.9
+    nrf: 57.4
+    nr: 70.8
+    lim: 13.4
     penalties:
       satFat: 0.2
-      freeSugar: 13.3
+      freeSugar: 12.9
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "dried mulberries"
-        pct: 36
+        pct: 35
       - name: "bananas"
-        pct: 23
+        pct: 24
       - name: "raw honey"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -141,7 +141,7 @@ nutrition:
     iron: 39
     vitB6: 30
     magnesium: 26
-    vitE: 24
+    vitE: 25
     potassium: 19
     manganese: 18
     copper: 17
@@ -159,28 +159,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 51.087
+    load: 52.234
     estimatedShare: 0.03
     ratios:
       oligos: 2.071
-      fructose: 48.743
-      polyols: 2.344
+      fructose: 48.746
+      polyols: 3.488
       lactose: 0
     perServing:
       fructan_g: 0.414
       gos_g: 0
-      excessFructose_g: 7.311
+      excessFructose_g: 7.312
       lactose_g: 0
-      sorbitol_g: 0.469
+      sorbitol_g: 0.698
       mannitol_g: 0
-      total_g: 8.194
+      total_g: 8.424
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

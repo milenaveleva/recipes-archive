@@ -100,7 +100,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 88
-    energyKj: 368
+    energyKj: 369
     protein_g: 2.9
     fat_g: 3.4
     satFat_g: 0.4
@@ -118,19 +118,19 @@ nutrition:
     measuredGiPct: 29
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 36.4
-    nr: 45.8
+    nrf: 34.9
+    nr: 44.3
     lim: 9.4
     penalties:
       satFat: 2.5
@@ -139,7 +139,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa flour"
-        pct: 54
+        pct: 53
       - name: "sunflower oil"
         pct: 19
       - name: "eggs"
@@ -150,7 +150,7 @@ nutrition:
     manganese: 14
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.6
+    minimallyProcessedPct: 91.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

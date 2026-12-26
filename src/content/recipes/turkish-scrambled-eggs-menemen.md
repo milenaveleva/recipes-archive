@@ -96,9 +96,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1248
-    protein_g: 14
+    energyKcal: 294
+    energyKj: 1230
+    protein_g: 13.9
     fat_g: 23.2
     satFat_g: 5.1
     carbs_g: 8.4
@@ -127,19 +127,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.2
-    nr: 62.9
-    lim: 10.7
+    nrf: 51.3
+    nr: 62.1
+    lim: 10.8
     penalties:
-      satFat: 8.5
+      satFat: 8.6
       freeSugar: 0
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -149,8 +149,8 @@ nutrition:
     choline: 47
     riboflavin: 37
     vitB12: 32
-    vitE: 30
     pantothenicAcid: 27
+    vitE: 25
     vitA: 22
     vitB6: 21
     niacin: 19
@@ -189,11 +189,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

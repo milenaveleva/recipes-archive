@@ -87,8 +87,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 338
+    energyKcal: 83
+    energyKj: 347
     protein_g: 0.9
     fat_g: 7
     satFat_g: 1
@@ -118,17 +118,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58
-    nr: 70.3
-    lim: 12.3
+    nrf: 56.4
+    nr: 68.3
+    lim: 11.9
     penalties:
-      satFat: 6.2
+      satFat: 6
       freeSugar: 0.5
-      sodium: 5.6
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 74
+        pct: 72
       - name: "Roma tomatoes"
         pct: 11
       - name: "English cucumber"
@@ -140,7 +140,7 @@ nutrition:
     vitC: 21
     vitE: 14
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -154,7 +154,7 @@ nutrition:
     ratios:
       oligos: 1.371
       fructose: 0.916
-      polyols: 0.175
+      polyols: 0.012
       lactose: 0
     perServing:
       fructan_g: 0.269
@@ -162,20 +162,19 @@ nutrition:
       excessFructose_g: 0.137
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.035
-      total_g: 0.447
+      mannitol_g: 0.002
+      total_g: 0.414
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

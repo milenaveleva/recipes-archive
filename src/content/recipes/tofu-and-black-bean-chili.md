@@ -52,7 +52,7 @@ ingredients:
     item: olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp vegetable broth
@@ -210,9 +210,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1653
-    protein_g: 34.1
+    energyKcal: 402
+    energyKj: 1682
+    protein_g: 34
     fat_g: 16
     satFat_g: 2.3
     carbs_g: 37.7
@@ -241,46 +241,46 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 97.3
-    nr: 108.2
-    lim: 10.8
+    nrf: 96
+    nr: 106.7
+    lim: 10.7
     penalties:
       satFat: 2.9
       freeSugar: 0.3
-      sodium: 7.6
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 49
+        pct: 51
       - name: "black beans"
-        pct: 19
-      - name: "red onion"
+        pct: 17
+      - name: "canned diced tomatoes"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    copper: 101
     manganese: 100
-    copper: 99
     calcium: 81
     vitC: 73
-    thiamin: 71
+    thiamin: 72
     niacin: 53
     selenium: 47
     iron: 46
-    phosphorus: 38
-    magnesium: 37
-    folate: 32
+    phosphorus: 39
+    magnesium: 38
+    folate: 33
     zinc: 32
-    potassium: 29
+    potassium: 30
     vitE: 27
     vitB6: 25
     riboflavin: 24
-    pantothenicAcid: 17
+    pantothenicAcid: 18
     vitA: 14
     vitK: 13
   processing:
-    minimallyProcessedPct: 41.2
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 38.9
+    ultraProcessedPct: 3.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -296,16 +296,16 @@ nutrition:
     ratios:
       oligos: 18.565
       fructose: 1.023
-      polyols: 0.159
+      polyols: 0.148
       lactose: 0
     perServing:
       fructan_g: 3.368
       gos_g: 0.561
       excessFructose_g: 0.154
       lactose_g: 0
-      sorbitol_g: 0.032
+      sorbitol_g: 0.03
       mannitol_g: 0
-      total_g: 4.115
+      total_g: 4.113
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

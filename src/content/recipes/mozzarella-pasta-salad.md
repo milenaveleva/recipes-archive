@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 8 g basil, fresh
@@ -89,16 +89,16 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 364
-    energyKj: 1521
+    energyKcal: 361
+    energyKj: 1510
     protein_g: 20.7
     fat_g: 15.1
     satFat_g: 9.1
-    carbs_g: 39.2
-    fiber_g: 5.3
-    sugar_g: 2.8
-    sodium_mg: 263
-    availableCarb_g: 33.9
+    carbs_g: 38.1
+    fiber_g: 5.2
+    sugar_g: 3
+    sodium_mg: 262
+    availableCarb_g: 32.9
   glycemic:
     gi: 48
     gl: 16
@@ -113,25 +113,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 24.5
-    nr: 40.1
-    lim: 15.6
+    nrf: 25.8
+    nr: 41.5
+    lim: 15.7
     penalties:
       satFat: 12.5
       freeSugar: 0
-      sodium: 3.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 48
       - name: "mozzarella"
-        pct: 44
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -143,17 +143,17 @@ nutrition:
     copper: 30
     riboflavin: 28
     phosphorus: 28
-    vitA: 20
+    vitA: 22
     calcium: 20
     magnesium: 18
     thiamin: 14
     pantothenicAcid: 13
+    vitC: 12
     vitB6: 12
     folate: 12
-    vitC: 10
   processing:
-    minimallyProcessedPct: 52.1
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 52
+    ultraProcessedPct: 3.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,27 +166,29 @@ nutrition:
     load: 0.7
     estimatedShare: 0
     ratios:
-      oligos: 0.602
+      oligos: 0.604
       fructose: 0.7
       polyols: 0
-      lactose: 0.471
+      lactose: 0.575
     perServing:
-      fructan_g: 0.093
+      fructan_g: 0.094
       gos_g: 0.086
       excessFructose_g: 0.105
-      lactose_g: 0.471
+      lactose_g: 0.575
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.756
+      total_g: 0.86
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

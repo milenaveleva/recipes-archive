@@ -187,8 +187,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 593
-    energyKj: 2480
+    energyKcal: 597
+    energyKj: 2499
     protein_g: 6.3
     fat_g: 42.4
     satFat_g: 7.8
@@ -218,18 +218,18 @@ nutrition:
     score: 4
     band: low
     nrf: 8.2
-    nr: 24.8
-    lim: 16.5
+    nr: 24.6
+    lim: 16.4
     penalties:
       satFat: 6.5
-      freeSugar: 9.1
+      freeSugar: 9
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 39
       - name: "honey"
-        pct: 15
+        pct: 16
       - name: "sunflower oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -247,8 +247,8 @@ nutrition:
     zinc: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 85.9
-    ultraProcessedPct: 14.1
+    minimallyProcessedPct: 86.2
+    ultraProcessedPct: 13.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -260,28 +260,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.083
+    load: 10.104
     estimatedShare: 0
     ratios:
       oligos: 1.707
       fructose: 10.083
-      polyols: 0
+      polyols: 0.02
       lactose: 0.268
     perServing:
       fructan_g: 0.294
       gos_g: 0.17
       excessFructose_g: 1.513
       lactose_g: 0.268
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 2.244
+      total_g: 2.248
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

@@ -59,8 +59,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 813
+    energyKcal: 207
+    energyKj: 865
     protein_g: 3.9
     fat_g: 1
     satFat_g: 0.2
@@ -87,21 +87,21 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 9
+    score: 8
     band: high
-    nrf: 117.6
-    nr: 128.5
-    lim: 11
+    nrf: 110.4
+    nr: 120.7
+    lim: 10.3
     penalties:
       satFat: 0.5
-      freeSugar: 9.1
-      sodium: 1.3
+      freeSugar: 8.6
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "ripe cantaloupe"
         pct: 48
       - name: "blueberries"
-        pct: 32
+        pct: 31
       - name: "raw honey"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -150,7 +150,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

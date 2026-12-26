@@ -139,26 +139,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1795
-    protein_g: 15.4
+    energyKcal: 421
+    energyKj: 1763
+    protein_g: 15.3
     fat_g: 20.3
     satFat_g: 5.7
-    carbs_g: 49.6
-    fiber_g: 9.9
+    carbs_g: 49.7
+    fiber_g: 10.6
     sugar_g: 3.8
     sodium_mg: 482
-    availableCarb_g: 39.7
+    availableCarb_g: 39
   glycemic:
     gi: 38
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -171,18 +171,18 @@ nutrition:
     score: 6
     band: moderate
     nrf: 31.9
-    nr: 43.6
-    lim: 11.7
+    nr: 43.8
+    lim: 11.9
     penalties:
-      satFat: 6.7
+      satFat: 6.8
       freeSugar: 0.1
-      sodium: 4.9
+      sodium: 5
     coverage: 1
     energySources:
       - name: "corn tortillas"
         pct: 26
       - name: "black beans"
-        pct: 22
+        pct: 20
       - name: "feta cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,13 +192,13 @@ nutrition:
     copper: 44
     phosphorus: 32
     manganese: 31
-    niacin: 30
+    niacin: 29
     riboflavin: 27
-    vitE: 26
     vitB6: 26
     thiamin: 25
     pantothenicAcid: 22
     magnesium: 22
+    vitE: 21
     calcium: 20
     iron: 20
     zinc: 20
@@ -208,8 +208,8 @@ nutrition:
     vitC: 13
     selenium: 10
   processing:
-    minimallyProcessedPct: 55.8
-    ultraProcessedPct: 28.5
+    minimallyProcessedPct: 55.2
+    ultraProcessedPct: 28.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

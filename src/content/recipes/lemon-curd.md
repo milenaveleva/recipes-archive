@@ -65,22 +65,22 @@ ingredients:
     note: optional
     grams: 2
     milliliters: 4.92892
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 224
-    energyKj: 936
+    energyKcal: 227
+    energyKj: 948
     protein_g: 2
     fat_g: 12.9
     satFat_g: 2.3
-    carbs_g: 25.8
+    carbs_g: 25.7
     fiber_g: 0
     sugar_g: 25.1
     sodium_mg: 15
-    availableCarb_g: 25.8
+    availableCarb_g: 25.6
   glycemic:
     gi: 66
     gl: 17
@@ -101,17 +101,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -12.6
-    nr: 15.2
-    lim: 27.8
+    nrf: -12.5
+    nr: 15
+    lim: 27.4
     penalties:
       satFat: 5.1
-      freeSugar: 22.4
+      freeSugar: 22.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 43
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 42
       - name: "egg yolks"
@@ -132,11 +132,11 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.078
+    load: 0.077
     estimatedShare: 0
     ratios:
       oligos: 0.019
-      fructose: 0.078
+      fructose: 0.077
       polyols: 0
       lactose: 0.004
     perServing:

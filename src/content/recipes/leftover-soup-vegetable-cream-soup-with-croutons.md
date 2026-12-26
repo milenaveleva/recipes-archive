@@ -81,7 +81,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -109,15 +109,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1142
+    energyKcal: 262
+    energyKj: 1098
     protein_g: 7.9
-    fat_g: 12.7
-    satFat_g: 1.8
+    fat_g: 12.3
+    satFat_g: 1.7
     carbs_g: 33.3
     fiber_g: 6.4
     sugar_g: 10.1
-    sodium_mg: 680
+    sodium_mg: 684
     availableCarb_g: 26.9
   glycemic:
     gi: 54
@@ -138,47 +138,48 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 7
-    band: moderate
-    nrf: 73.5
-    nr: 88.8
-    lim: 15.3
+    score: 8
+    band: high
+    nrf: 76.2
+    nr: 92
+    lim: 15.9
     penalties:
       satFat: 3.2
-      freeSugar: 1.2
-      sodium: 10.8
+      freeSugar: 1.3
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "whole-wheat bread"
-        pct: 35
+        pct: 34
       - name: "plant-based cooking cream"
-        pct: 21
+        pct: 22
       - name: "mixed cooked soup vegetables"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 110
     vitK: 73
-    manganese: 49
-    vitE: 34
+    manganese: 50
+    vitE: 31
     niacin: 27
     copper: 25
     thiamin: 23
     vitB6: 20
     selenium: 18
+    pantothenicAcid: 15
     vitC: 14
     riboflavin: 14
-    pantothenicAcid: 13
+    potassium: 14
+    folate: 13
     magnesium: 13
     phosphorus: 13
-    potassium: 13
-    folate: 12
     zinc: 11
+    calcium: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 41.9
-    ultraProcessedPct: 58.1
+    minimallyProcessedPct: 40.9
+    ultraProcessedPct: 59.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,33 +191,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.889
+    load: 9.903
     estimatedShare: 0.105
     ratios:
-      oligos: 9.889
+      oligos: 9.903
       fructose: 2.87
-      polyols: 1.25
+      polyols: 6.481
       lactose: 0.004
     perServing:
-      fructan_g: 1.753
+      fructan_g: 1.756
       gos_g: 0.351
       excessFructose_g: 0.431
       lactose_g: 0.004
-      sorbitol_g: 0
-      mannitol_g: 0.25
-      total_g: 2.789
+      sorbitol_g: 0.134
+      mannitol_g: 1.296
+      total_g: 3.972
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

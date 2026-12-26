@@ -232,7 +232,7 @@ describe('house rules: each mistake the owner caught is flagged and auto-fixed',
   });
 
   it('olive oil in grams → tablespoons (13.5 g/tbsp, ½ steps; tsp under ½ tbsp)', () => {
-    const fixed = flagsAndFixes(main([{ raw: '30 g extra virgin olive oil', fdcId: 171413 }]), 'OLIVE_OIL_UNIT');
+    const fixed = flagsAndFixes(main([{ raw: '30 g extra virgin olive oil', fdcId: 84006177 }]), 'OLIVE_OIL_UNIT');
     expect(fixed.value.ingredients[0]).toMatchObject({ raw: '2 tbsp extra virgin olive oil', grams: 27 });
     expect(oliveOilAmount(5).amount).toBe('1 tsp');
     expect(oliveOilAmount(20).amount).toBe('1½ tbsp');
@@ -812,7 +812,7 @@ describe('a namesake or wrong form → the record the line means', () => {
     ['2 spring onions, white and green parts, sliced', 170005, 170005],
     ['16 g spring onion greens, finely chopped', 82020267, 170006],
     ['54 g leek greens, finely chopped', 88608222, 81006308],
-    ['2 green cardamom pods', 93000559, 95723239],
+    ['2 green cardamom pods', 93000559, 170919],
     ['150 g fresh pineapple, very finely chopped, with its juice', 89000438, 169124],
     ['60 ml reserved juice from the canned pineapple', 89000438, 89000438],
     ['30 g vanilla protein powder', 81001071, 84007493],

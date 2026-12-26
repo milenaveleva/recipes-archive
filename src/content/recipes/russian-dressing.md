@@ -81,8 +81,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 28
-    energyKj: 118
+    energyKcal: 27
+    energyKj: 114
     protein_g: 2.1
     fat_g: 1.2
     satFat_g: 0.5
@@ -111,24 +111,24 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23
-    nr: 44.6
-    lim: 21.6
+    nrf: 25.8
+    nr: 49.9
+    lim: 24.1
     penalties:
-      satFat: 9.7
-      freeSugar: 1.1
-      sodium: 10.8
+      satFat: 10
+      freeSugar: 3
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 78
+        pct: 80
       - name: "ketchup"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 79.2
-    ultraProcessedPct: 6.6
+    minimallyProcessedPct: 81.5
+    ultraProcessedPct: 6.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -137,24 +137,24 @@ nutrition:
       - "low-FODMAP hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.589
-    estimatedShare: 0
+    load: 0.904
+    estimatedShare: 1
     ratios:
-      oligos: 0.083
+      oligos: 0.091
       fructose: 0.073
       polyols: 0.001
-      lactose: 0.589
+      lactose: 0.904
     perServing:
-      fructan_g: 0.015
+      fructan_g: 0.016
       gos_g: 0.002
       excessFructose_g: 0.011
-      lactose_g: 0.589
+      lactose_g: 0.904
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.617
+      total_g: 0.933
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

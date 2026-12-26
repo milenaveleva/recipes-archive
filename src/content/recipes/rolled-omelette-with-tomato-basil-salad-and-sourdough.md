@@ -68,8 +68,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1688
+    energyKcal: 392
+    energyKj: 1638
     protein_g: 22.4
     fat_g: 19.2
     satFat_g: 4.2
@@ -99,17 +99,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 51.1
-    lim: 11.5
+    nrf: 40.3
+    nr: 52.1
+    lim: 11.8
     penalties:
-      satFat: 5.2
+      satFat: 5.3
       freeSugar: 1.3
-      sodium: 5
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "whole-wheat sourdough bread"
-        pct: 44
+        pct: 43
       - name: "eggs"
         pct: 35
       - name: "rapeseed oil"
@@ -126,8 +126,8 @@ nutrition:
     copper: 35
     vitK: 34
     vitB12: 32
-    vitE: 31
     phosphorus: 30
+    vitE: 29
     thiamin: 29
     zinc: 25
     vitA: 24
@@ -139,7 +139,7 @@ nutrition:
     calcium: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 56.3
+    minimallyProcessedPct: 57.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

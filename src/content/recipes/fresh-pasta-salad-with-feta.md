@@ -50,7 +50,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 10 g parsley, fresh, finely chopped
@@ -125,39 +125,39 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1357
-    protein_g: 11.2
+    energyKcal: 326
+    energyKj: 1364
+    protein_g: 11.3
     fat_g: 13.8
     satFat_g: 4.2
-    carbs_g: 42.6
-    fiber_g: 5.7
-    sugar_g: 5.3
-    sodium_mg: 413
-    availableCarb_g: 36.8
+    carbs_g: 41.9
+    fiber_g: 5.6
+    sugar_g: 5.6
+    sodium_mg: 412
+    availableCarb_g: 36.3
   glycemic:
     gi: 49
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 24.8
-    nr: 37.8
-    lim: 13
+    nrf: 26.7
+    nr: 39.7
+    lim: 12.9
     penalties:
       satFat: 6.5
       freeSugar: 0.9
@@ -165,7 +165,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
-        pct: 54
+        pct: 53
       - name: "extra virgin olive oil"
         pct: 21
       - name: "feta cheese"
@@ -180,13 +180,13 @@ nutrition:
     copper: 31
     riboflavin: 21
     zinc: 21
+    vitC: 20
     phosphorus: 19
-    vitC: 17
     thiamin: 17
     magnesium: 17
+    vitE: 16
     pantothenicAcid: 16
     vitB6: 15
-    vitE: 14
     vitB12: 14
     folate: 12
     iron: 11
@@ -203,9 +203,9 @@ nutrition:
     load: 2.03
     estimatedShare: 0
     ratios:
-      oligos: 0.369
+      oligos: 0.372
       fructose: 2.03
-      polyols: 0.25
+      polyols: 0.018
       lactose: 0.006
     perServing:
       fructan_g: 0.092
@@ -213,18 +213,20 @@ nutrition:
       excessFructose_g: 0.304
       lactose_g: 0.006
       sorbitol_g: 0
-      mannitol_g: 0.05
-      total_g: 0.469
+      mannitol_g: 0.004
+      total_g: 0.423
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

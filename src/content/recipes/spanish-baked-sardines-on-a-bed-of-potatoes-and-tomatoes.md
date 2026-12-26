@@ -66,7 +66,7 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45.6
+    grams: 47.3
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -109,11 +109,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1303
-    protein_g: 15.6
-    fat_g: 17.3
-    satFat_g: 3.3
+    energyKcal: 302
+    energyKj: 1263
+    protein_g: 15
+    fat_g: 16.6
+    satFat_g: 3
     carbs_g: 25
     fiber_g: 3.8
     sugar_g: 4.4
@@ -133,26 +133,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 6
     band: moderate
-    nrf: 46.3
-    nr: 53.7
-    lim: 7.4
+    nrf: 48
+    nr: 55.2
+    lim: 7.2
     penalties:
-      satFat: 5.3
+      satFat: 5.1
       freeSugar: 0.2
-      sodium: 1.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 35
       - name: "sardines"
-        pct: 32
+        pct: 29
       - name: "potatoes"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -167,9 +167,9 @@ nutrition:
     vitB6: 40
     vitD: 35
     manganese: 24
+    vitE: 22
     phosphorus: 22
     potassium: 22
-    vitE: 21
     riboflavin: 16
     pantothenicAcid: 16
     magnesium: 14
@@ -207,13 +207,13 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

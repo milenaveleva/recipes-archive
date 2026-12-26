@@ -94,8 +94,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 256
-    energyKj: 1072
+    energyKcal: 248
+    energyKj: 1036
     protein_g: 8.4
     fat_g: 8.5
     satFat_g: 1.4
@@ -118,23 +118,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 26.9
-    nr: 32.1
-    lim: 5.2
+    nrf: 27.8
+    nr: 33.2
+    lim: 5.4
     penalties:
-      satFat: 2.8
-      freeSugar: 2
+      satFat: 2.9
+      freeSugar: 2.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 63
+        pct: 62
       - name: "extra virgin olive oil"
         pct: 18
       - name: "oat milk"
@@ -152,11 +152,11 @@ nutrition:
     magnesium: 15
     vitE: 13
     folate: 12
-    pantothenicAcid: 11
     iron: 11
     riboflavin: 10
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 95
+    minimallyProcessedPct: 94.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -170,14 +170,14 @@ nutrition:
     ratios:
       oligos: 2.16
       fructose: 1.081
-      polyols: 0.003
+      polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.481
       gos_g: 0.167
       excessFructose_g: 0.162
       lactose_g: 0.001
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
       total_g: 0.812
     method: FODMAP v2 (Varney 2017 cut-offs)

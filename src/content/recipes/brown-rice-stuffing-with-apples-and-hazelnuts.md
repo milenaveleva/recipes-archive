@@ -117,8 +117,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 821
+    energyKcal: 195
+    energyKj: 816
     protein_g: 3.5
     fat_g: 8.1
     satFat_g: 0.7
@@ -148,8 +148,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.4
-    nr: 35
+    nrf: 27
+    nr: 34.6
     lim: 7.6
     penalties:
       satFat: 1.9
@@ -158,9 +158,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
-        pct: 54
+        pct: 53
       - name: "hazelnuts"
-        pct: 19
+        pct: 20
       - name: "hazelnut oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -172,12 +172,12 @@ nutrition:
     niacin: 17
     thiamin: 16
     vitC: 13
-    vitE: 12
     magnesium: 12
+    vitE: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 98.2
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 1.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -187,21 +187,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.401
+    load: 5.531
     estimatedShare: 0
     ratios:
       oligos: 0.387
-      fructose: 5.101
-      polyols: 0.3
+      fructose: 5.095
+      polyols: 0.436
       lactose: 0
     perServing:
       fructan_g: 0.069
       gos_g: 0.031
-      excessFructose_g: 0.765
+      excessFructose_g: 0.764
       lactose_g: 0
-      sorbitol_g: 0.06
+      sorbitol_g: 0.087
       mannitol_g: 0
-      total_g: 0.925
+      total_g: 0.952
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -211,6 +211,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

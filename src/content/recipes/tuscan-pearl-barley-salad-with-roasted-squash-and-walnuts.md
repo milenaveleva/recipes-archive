@@ -94,26 +94,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 442
-    energyKj: 1848
-    protein_g: 12.8
-    fat_g: 20.9
+    energyKcal: 435
+    energyKj: 1819
+    protein_g: 12.5
+    fat_g: 20.8
     satFat_g: 4.1
-    carbs_g: 54.8
-    fiber_g: 7.4
+    carbs_g: 54.2
+    fiber_g: 9.8
     sugar_g: 4.8
     sodium_mg: 161
-    availableCarb_g: 47.4
+    availableCarb_g: 44.4
   glycemic:
     gi: 38
-    gl: 17
+    gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -124,19 +124,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.6
-    nr: 59.8
-    lim: 6.2
+    nrf: 56.3
+    nr: 62.6
+    lim: 6.3
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 38
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,7 +161,7 @@ nutrition:
     iron: 15
     zinc: 14
   processing:
-    minimallyProcessedPct: 88.9
+    minimallyProcessedPct: 89.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -192,14 +192,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

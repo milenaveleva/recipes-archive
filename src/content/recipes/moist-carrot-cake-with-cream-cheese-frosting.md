@@ -161,8 +161,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 947
-    energyKj: 3960
+    energyKcal: 954
+    energyKj: 3990
     protein_g: 14
     fat_g: 66.7
     satFat_g: 14.8
@@ -191,9 +191,9 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.1
-    nr: 22.6
-    lim: 17.6
+    nrf: 5
+    nr: 22.5
+    lim: 17.4
     penalties:
       satFat: 7.8
       freeSugar: 8.3
@@ -201,11 +201,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 29
+        pct: 28
       - name: "cream cheese"
         pct: 18
       - name: "honey"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -230,8 +230,8 @@ nutrition:
     folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 81.6
-    ultraProcessedPct: 18.4
+    minimallyProcessedPct: 81.8
+    ultraProcessedPct: 18.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -241,21 +241,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.559
-    estimatedShare: 0
+    load: 18.72
+    estimatedShare: 0.011
     ratios:
-      oligos: 2.1
+      oligos: 2.104
       fructose: 18.558
-      polyols: 0.3
+      polyols: 1.555
       lactose: 1.782
     perServing:
-      fructan_g: 0.455
+      fructan_g: 0.456
       gos_g: 0.132
       excessFructose_g: 2.784
       lactose_g: 1.782
-      sorbitol_g: 0
-      mannitol_g: 0.06
-      total_g: 5.213
+      sorbitol_g: 0.032
+      mannitol_g: 0.311
+      total_g: 5.497
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

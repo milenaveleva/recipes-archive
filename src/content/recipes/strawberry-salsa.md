@@ -20,7 +20,7 @@ ingredients:
     item: strawberries
     note: finely chopped
     grams: 330
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 40 g red onion, finely chopped
@@ -87,16 +87,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 847
-    protein_g: 3.6
-    fat_g: 1.1
-    satFat_g: 0.1
-    carbs_g: 50.8
-    fiber_g: 8.4
-    sugar_g: 35.9
-    sodium_mg: 28
-    availableCarb_g: 42.4
+    energyKcal: 208
+    energyKj: 871
+    protein_g: 3.7
+    fat_g: 0.8
+    satFat_g: 0
+    carbs_g: 50.9
+    fiber_g: 8.8
+    sugar_g: 37.9
+    sodium_mg: 25
+    availableCarb_g: 42.1
   glycemic:
     gi: 49
     gl: 19
@@ -118,36 +118,35 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 131.2
-    nr: 149.6
-    lim: 18.3
+    nrf: 131.7
+    nr: 149.4
+    lim: 17.7
     penalties:
-      satFat: 0.2
-      freeSugar: 17.5
-      sodium: 0.6
+      satFat: 0.1
+      freeSugar: 17.1
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "strawberries"
-        pct: 52
+        pct: 49
       - name: "raw honey"
-        pct: 32
+        pct: 33
       - name: "red onion"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 246
+    vitC: 309
     manganese: 66
     copper: 27
     folate: 24
     vitK: 22
+    potassium: 19
     vitB6: 17
-    potassium: 17
     niacin: 14
     magnesium: 14
+    iron: 13
     pantothenicAcid: 12
-    iron: 12
-    vitE: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -158,21 +157,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.154
-    estimatedShare: 0.002
+    load: 11.989
+    estimatedShare: 0
     ratios:
       oligos: 11.989
-      fructose: 18.132
+      fructose: 10.432
       polyols: 0.022
       lactose: 0
     perServing:
       fructan_g: 2.289
       gos_g: 0.109
-      excessFructose_g: 2.72
+      excessFructose_g: 1.565
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 5.122
+      total_g: 3.967
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

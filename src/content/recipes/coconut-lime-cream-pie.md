@@ -156,23 +156,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1665
-    protein_g: 4.7
-    fat_g: 24.8
-    satFat_g: 10.1
-    carbs_g: 41.5
-    fiber_g: 2.3
-    sugar_g: 34.1
+    energyKcal: 399
+    energyKj: 1671
+    protein_g: 4.6
+    fat_g: 24.6
+    satFat_g: 10
+    carbs_g: 40.8
+    fiber_g: 2.2
+    sugar_g: 33.8
     sodium_mg: 66
-    availableCarb_g: 39.3
+    availableCarb_g: 38.6
   glycemic:
     gi: 64
-    gl: 25
+    gl: 24
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: D
     points: 17
@@ -186,12 +186,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.2
-    nr: 17.9
-    lim: 28.2
+    nrf: -10.1
+    nr: 17.8
+    lim: 27.9
     penalties:
-      satFat: 12.7
-      freeSugar: 14.8
+      satFat: 12.5
+      freeSugar: 14.7
       sodium: 0.7
     coverage: 1
     energySources:
@@ -210,8 +210,8 @@ nutrition:
     copper: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 84
+    ultraProcessedPct: 16
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -226,13 +226,13 @@ nutrition:
     estimatedShare: 0.554
     ratios:
       oligos: 0.69
-      fructose: 0.384
+      fructose: 0.382
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.117
       gos_g: 0.086
-      excessFructose_g: 0.058
+      excessFructose_g: 0.057
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0

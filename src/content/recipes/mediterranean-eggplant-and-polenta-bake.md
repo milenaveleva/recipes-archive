@@ -156,9 +156,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 645
-    energyKj: 2700
-    protein_g: 22.9
+    energyKcal: 641
+    energyKj: 2683
+    protein_g: 22.2
     fat_g: 34.3
     satFat_g: 12.1
     carbs_g: 66.6
@@ -188,12 +188,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 27.4
-    nr: 41.1
-    lim: 13.7
+    nr: 41.2
+    lim: 13.8
     penalties:
       satFat: 9.4
       freeSugar: 0
-      sodium: 4.3
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "polenta"
@@ -226,7 +226,7 @@ nutrition:
     vitC: 16
     folate: 16
   processing:
-    minimallyProcessedPct: 58.3
+    minimallyProcessedPct: 58.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -240,16 +240,16 @@ nutrition:
     ratios:
       oligos: 7.025
       fructose: 2.097
-      polyols: 0.825
-      lactose: 0.196
+      polyols: 0
+      lactose: 0.29
     perServing:
       fructan_g: 1.331
       gos_g: 0.104
       excessFructose_g: 0.315
-      lactose_g: 0.196
-      sorbitol_g: 0.165
+      lactose_g: 0.29
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.11
+      total_g: 2.039
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -257,7 +257,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 3 sprigs rosemary, fresh
@@ -107,18 +107,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1122
-    protein_g: 11.8
+    energyKcal: 260
+    energyKj: 1088
+    protein_g: 11.6
     fat_g: 4.5
-    satFat_g: 0.7
-    carbs_g: 49.9
+    satFat_g: 0.8
+    carbs_g: 49
     fiber_g: 11.6
-    sugar_g: 10.5
+    sugar_g: 10.1
     sodium_mg: 61
-    availableCarb_g: 38.3
+    availableCarb_g: 37.4
   glycemic:
-    gi: 45
+    gi: 46
     gl: 16
     giBand: low
     glBand: medium
@@ -126,7 +126,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -5
+    points: -6
     category: general
     version: "2023"
     coverage: 1
@@ -138,21 +138,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 93.8
-    nr: 96.1
-    lim: 2.3
+    nrf: 96.7
+    nr: 99.1
+    lim: 2.5
     penalties:
-      satFat: 1.3
+      satFat: 1.5
       freeSugar: 0
       sodium: 1
     coverage: 1
     energySources:
       - name: "navy beans"
-        pct: 46
+        pct: 45
       - name: "baby potatoes"
         pct: 16
       - name: "olive oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -165,14 +165,14 @@ nutrition:
     folate: 24
     potassium: 24
     thiamin: 22
-    vitK: 21
+    vitK: 20
     magnesium: 20
     iron: 19
     zinc: 17
     phosphorus: 16
+    vitE: 13
     riboflavin: 13
     selenium: 13
-    vitE: 12
     pantothenicAcid: 12
   processing:
     minimallyProcessedPct: 100
@@ -184,21 +184,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.931
+    load: 11.939
     estimatedShare: 0
     ratios:
-      oligos: 11.931
+      oligos: 11.939
       fructose: 1.99
-      polyols: 0.72
+      polyols: 3.733
       lactose: 0
     perServing:
-      fructan_g: 2.258
+      fructan_g: 2.26
       gos_g: 0.336
       excessFructose_g: 0.298
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.144
-      total_g: 3.036
+      sorbitol_g: 0.077
+      mannitol_g: 0.747
+      total_g: 3.718
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

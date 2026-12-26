@@ -47,19 +47,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 742
-    protein_g: 4.8
-    fat_g: 5
+    energyKcal: 163
+    energyKj: 684
+    protein_g: 4.4
+    fat_g: 4.9
     satFat_g: 3.9
-    carbs_g: 30.4
-    fiber_g: 3.7
-    sugar_g: 5
+    carbs_g: 27.5
+    fiber_g: 3.4
+    sugar_g: 4.5
     sodium_mg: 24
-    availableCarb_g: 25.8
+    availableCarb_g: 23.3
   glycemic:
     gi: 63
-    gl: 16
+    gl: 15
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -77,21 +77,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.8
-    nr: 80.4
-    lim: 11.6
+    nrf: 73.8
+    nr: 86.3
+    lim: 12.6
     penalties:
-      satFat: 11
+      satFat: 11.9
       freeSugar: 0
-      sodium: 0.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 43
+        pct: 42
       - name: "parsley root"
-        pct: 34
+        pct: 33
       - name: "reduced-fat coconut milk"
-        pct: 22
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -105,32 +105,32 @@ nutrition:
     vitE: 12
     niacin: 12
   processing:
-    minimallyProcessedPct: 77.8
-    ultraProcessedPct: 22.2
+    minimallyProcessedPct: 74.2
+    ultraProcessedPct: 25.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.1
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.701
     estimatedShare: 0
     ratios:
       oligos: 0.169
-      fructose: 0.667
-      polyols: 4.1
+      fructose: 0.701
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.034
       gos_g: 0.014
-      excessFructose_g: 0.1
+      excessFructose_g: 0.105
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.82
-      total_g: 0.968
+      mannitol_g: 0
+      total_g: 0.153
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -138,8 +138,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

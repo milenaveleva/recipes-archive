@@ -62,8 +62,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 75
-    energyKj: 314
+    energyKcal: 77
+    energyKj: 324
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -92,19 +92,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -13.6
-    nr: 34.9
-    lim: 48.5
+    nrf: -13.2
+    nr: 33.8
+    lim: 47
     penalties:
       satFat: 0.1
-      freeSugar: 47.2
+      freeSugar: 45.7
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "simple syrup"
-        pct: 85
+        pct: 82
       - name: "lemon juice"
-        pct: 9
+        pct: 12
       - name: "beet juice"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -121,21 +121,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.346
+    load: 0.352
     estimatedShare: 0
     ratios:
-      oligos: 0.346
+      oligos: 0.352
       fructose: 0.227
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.062
+      fructan_g: 0.063
       gos_g: 0.007
       excessFructose_g: 0.034
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.103
+      total_g: 0.104
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

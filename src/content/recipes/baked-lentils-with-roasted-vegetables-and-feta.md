@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 100
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 400 g passata
@@ -134,23 +134,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 397
-    energyKj: 1660
-    protein_g: 23.2
+    energyKcal: 378
+    energyKj: 1582
+    protein_g: 22.7
     fat_g: 6.9
     satFat_g: 3.9
-    carbs_g: 63.4
+    carbs_g: 62.2
     fiber_g: 11.4
-    sugar_g: 9.8
-    sodium_mg: 828
-    availableCarb_g: 51.2
+    sugar_g: 10
+    sodium_mg: 827
+    availableCarb_g: 50.2
   glycemic:
     gi: 22
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: -4
@@ -165,19 +165,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.5
-    nr: 71.9
-    lim: 14.4
+    nrf: 61.1
+    nr: 76.2
+    lim: 15.2
     penalties:
-      satFat: 4.9
+      satFat: 5.2
       freeSugar: 0.5
-      sodium: 9.1
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 55
+        pct: 54
       - name: "feta"
-        pct: 17
+        pct: 18
       - name: "passata"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,23 +189,23 @@ nutrition:
     niacin: 45
     thiamin: 44
     folate: 43
-    vitA: 40
+    vitA: 41
     vitB6: 38
-    vitC: 36
+    vitC: 37
     potassium: 34
     riboflavin: 32
     iron: 31
     pantothenicAcid: 29
     phosphorus: 28
     zinc: 28
-    vitE: 23
+    vitE: 24
     magnesium: 20
     choline: 16
     calcium: 15
     vitB12: 10
   processing:
-    minimallyProcessedPct: 70.4
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 69.9
+    ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,33 +215,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.687
-    estimatedShare: 0.482
+    load: 10.692
+    estimatedShare: 0.481
     ratios:
-      oligos: 10.687
-      fructose: 1.945
-      polyols: 3.92
+      oligos: 10.692
+      fructose: 2.119
+      polyols: 4.565
       lactose: 0.008
     perServing:
-      fructan_g: 1.719
+      fructan_g: 1.72
       gos_g: 0.797
-      excessFructose_g: 0.292
+      excessFructose_g: 0.318
       lactose_g: 0.008
-      sorbitol_g: 0.055
-      mannitol_g: 0.784
-      total_g: 3.655
+      sorbitol_g: 0.068
+      mannitol_g: 0.913
+      total_g: 3.823
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

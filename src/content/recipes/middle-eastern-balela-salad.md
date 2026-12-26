@@ -52,7 +52,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 red onion
@@ -133,18 +133,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 320
-    energyKj: 1338
-    protein_g: 11.1
+    energyKcal: 315
+    energyKj: 1316
+    protein_g: 11
     fat_g: 15.2
     satFat_g: 2.1
-    carbs_g: 37.2
-    fiber_g: 8.3
-    sugar_g: 7.7
-    sodium_mg: 17
-    availableCarb_g: 28.9
+    carbs_g: 37.4
+    fiber_g: 8.1
+    sugar_g: 8.2
+    sodium_mg: 16
+    availableCarb_g: 29.3
   glycemic:
-    gi: 38
+    gi: 37
     gl: 10
     giBand: low
     glBand: low
@@ -164,11 +164,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 48.7
-    nr: 52.4
+    nrf: 52.6
+    nr: 56.3
     lim: 3.7
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 0.2
       sodium: 0.2
     coverage: 1
@@ -176,21 +176,21 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 38
       - name: "chickpeas"
-        pct: 25
+        pct: 24
       - name: "red kidney beans"
-        pct: 23
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 71
     manganese: 60
-    vitC: 34
+    vitC: 39
     folate: 32
     copper: 32
-    vitE: 23
+    vitE: 26
     thiamin: 19
-    iron: 19
     niacin: 18
+    iron: 18
     vitB6: 16
     magnesium: 15
     potassium: 15
@@ -207,26 +207,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.32
+    load: 8.324
     estimatedShare: 0.001
     ratios:
-      oligos: 8.32
+      oligos: 8.324
       fructose: 1.893
-      polyols: 0.375
+      polyols: 0.027
       lactose: 0
     perServing:
-      fructan_g: 1.51
+      fructan_g: 1.511
       gos_g: 0.38
       excessFructose_g: 0.284
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.075
-      total_g: 2.249
+      mannitol_g: 0.005
+      total_g: 2.18
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

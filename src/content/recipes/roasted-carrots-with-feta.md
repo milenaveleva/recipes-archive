@@ -117,8 +117,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1620
+    energyKcal: 384
+    energyKj: 1605
     protein_g: 13
     fat_g: 25.4
     satFat_g: 9.3
@@ -148,13 +148,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.1
-    nr: 106.2
-    lim: 34
+    nrf: 72.8
+    nr: 107.2
+    lim: 34.4
     penalties:
-      satFat: 12
+      satFat: 12.1
       freeSugar: 1.5
-      sodium: 20.6
+      sodium: 20.7
     coverage: 1
     energySources:
       - name: "feta"
@@ -162,7 +162,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 31
       - name: "carrots"
-        pct: 26
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -187,30 +187,30 @@ nutrition:
     magnesium: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 62.2
+    minimallyProcessedPct: 61.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.126
-    estimatedShare: 0.003
+    load: 12.962
+    estimatedShare: 1
     ratios:
-      oligos: 5.126
+      oligos: 5.154
       fructose: 1.405
-      polyols: 2.5
+      polyols: 12.962
       lactose: 0.015
     perServing:
-      fructan_g: 1.016
+      fructan_g: 1.022
       gos_g: 0.029
       excessFructose_g: 0.211
       lactose_g: 0.015
-      sorbitol_g: 0.003
-      mannitol_g: 0.5
-      total_g: 1.773
+      sorbitol_g: 0.271
+      mannitol_g: 2.593
+      total_g: 4.14
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -220,6 +220,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

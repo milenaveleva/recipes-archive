@@ -123,26 +123,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 652
-    energyKj: 2729
+    energyKcal: 651
+    energyKj: 2724
     protein_g: 21.2
     fat_g: 32.4
     satFat_g: 7.9
-    carbs_g: 76.2
+    carbs_g: 73.6
     fiber_g: 10.1
-    sugar_g: 12.1
+    sugar_g: 12
     sodium_mg: 239
-    availableCarb_g: 66.1
+    availableCarb_g: 63.5
   glycemic:
     gi: 51
-    gl: 33
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -164,7 +164,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 43
+        pct: 42
       - name: "walnuts"
         pct: 16
       - name: "extra virgin olive oil"
@@ -192,7 +192,7 @@ nutrition:
     calcium: 16
     potassium: 16
   processing:
-    minimallyProcessedPct: 85.4
+    minimallyProcessedPct: 85.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -205,17 +205,17 @@ nutrition:
     estimatedShare: 0.291
     ratios:
       oligos: 5.628
-      fructose: 2.732
+      fructose: 4.066
       polyols: 3.979
       lactose: 0
     perServing:
       fructan_g: 1.098
       gos_g: 0.108
-      excessFructose_g: 0.41
+      excessFructose_g: 0.61
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.796
-      total_g: 2.412
+      total_g: 2.612
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

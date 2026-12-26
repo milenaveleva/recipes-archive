@@ -163,16 +163,16 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1031
-    protein_g: 10.7
+    energyKcal: 245
+    energyKj: 1023
+    protein_g: 10.6
     fat_g: 9.3
     satFat_g: 6.1
-    carbs_g: 35.2
-    fiber_g: 9.5
-    sugar_g: 11.6
+    carbs_g: 34.9
+    fiber_g: 9.3
+    sugar_g: 11.5
     sodium_mg: 316
-    availableCarb_g: 24.2
+    availableCarb_g: 24.1
   glycemic:
     gi: 26
     gl: 6
@@ -182,7 +182,7 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -194,19 +194,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.5
-    nr: 84.7
-    lim: 18.1
+    nrf: 67.2
+    nr: 85.4
+    lim: 18.3
     penalties:
-      satFat: 12.4
+      satFat: 12.5
       freeSugar: 0.2
       sodium: 5.6
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 42
+        pct: 41
       - name: "reduced-fat coconut milk"
-        pct: 24
+        pct: 26
       - name: "cauliflower rice"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -214,23 +214,23 @@ nutrition:
   micronutrients:
     manganese: 92
     vitC: 71
-    copper: 41
-    folate: 33
+    copper: 42
+    folate: 35
     iron: 25
     vitB6: 24
+    pantothenicAcid: 23
     vitK: 22
-    pantothenicAcid: 21
     niacin: 20
     potassium: 20
-    magnesium: 17
+    magnesium: 18
     thiamin: 15
     choline: 15
     phosphorus: 15
     zinc: 14
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 67.2
-    ultraProcessedPct: 25.5
+    minimallyProcessedPct: 65.5
+    ultraProcessedPct: 27.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -244,18 +244,18 @@ nutrition:
     load: 15.141
     estimatedShare: 0
     ratios:
-      oligos: 12.805
-      fructose: 0.751
+      oligos: 12.813
+      fructose: 0.734
       polyols: 15.141
       lactose: 0
     perServing:
-      fructan_g: 2.401
+      fructan_g: 2.402
       gos_g: 0.327
-      excessFructose_g: 0.113
+      excessFructose_g: 0.11
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 3.028
-      total_g: 5.869
+      total_g: 5.868
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

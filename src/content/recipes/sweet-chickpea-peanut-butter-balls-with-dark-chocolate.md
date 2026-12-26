@@ -72,13 +72,13 @@ nutrition:
     protein_g: 5.8
     fat_g: 9.2
     satFat_g: 2.8
-    carbs_g: 20.4
+    carbs_g: 20
     fiber_g: 3
     sugar_g: 10.1
     sodium_mg: 7
-    availableCarb_g: 17.4
+    availableCarb_g: 17
   glycemic:
-    gi: 40
+    gi: 41
     gl: 7
     giBand: low
     glBand: low
@@ -97,8 +97,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.7
-    nr: 29.8
+    nrf: 13.6
+    nr: 29.7
     lim: 16.1
     penalties:
       satFat: 7.8
@@ -107,11 +107,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 35
+        pct: 37
       - name: "chickpeas"
-        pct: 30
+        pct: 28
       - name: "dark chocolate"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -121,8 +121,8 @@ nutrition:
     folate: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 78
-    ultraProcessedPct: 22
+    minimallyProcessedPct: 78.8
+    ultraProcessedPct: 21.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -153,6 +153,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

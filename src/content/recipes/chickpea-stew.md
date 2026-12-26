@@ -123,23 +123,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 607
-    energyKj: 2541
-    protein_g: 27.9
+    energyKcal: 586
+    energyKj: 2452
+    protein_g: 27.2
     fat_g: 22.1
     satFat_g: 3
-    carbs_g: 84.5
+    carbs_g: 82.2
     fiber_g: 21.1
-    sugar_g: 20.8
+    sugar_g: 20.3
     sodium_mg: 116
-    availableCarb_g: 58.5
+    availableCarb_g: 56.2
   glycemic:
     gi: 30
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -3
@@ -154,17 +154,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.7
-    nr: 93.1
-    lim: 3.4
+    nrf: 91.8
+    nr: 95.4
+    lim: 3.6
     penalties:
       satFat: 2.5
       freeSugar: 0.2
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 56
+        pct: 54
       - name: "extra virgin olive oil"
         pct: 20
       - name: "cauliflower rice"
@@ -179,9 +179,9 @@ nutrition:
     vitB6: 71
     vitK: 58
     pantothenicAcid: 58
-    niacin: 54
+    niacin: 53
     iron: 49
-    vitE: 48
+    vitE: 43
     thiamin: 40
     choline: 40
     potassium: 39
@@ -192,7 +192,7 @@ nutrition:
     vitA: 24
     calcium: 14
   processing:
-    minimallyProcessedPct: 97.7
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -204,18 +204,18 @@ nutrition:
     load: 42.255
     estimatedShare: 0.005
     ratios:
-      oligos: 15.452
+      oligos: 15.473
       fructose: 3.934
       polyols: 42.255
       lactose: 0
     perServing:
-      fructan_g: 2.721
+      fructan_g: 2.726
       gos_g: 1.092
       excessFructose_g: 0.59
       lactose_g: 0
       sorbitol_g: 0.038
       mannitol_g: 8.451
-      total_g: 12.892
+      total_g: 12.897
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

@@ -61,16 +61,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 731
-    protein_g: 11.3
-    fat_g: 0.9
-    satFat_g: 0.2
-    carbs_g: 31.9
-    fiber_g: 11.9
-    sugar_g: 11.8
+    energyKcal: 149
+    energyKj: 625
+    protein_g: 10.7
+    fat_g: 0.8
+    satFat_g: 0.1
+    carbs_g: 30.3
+    fiber_g: 11.2
+    sugar_g: 11.2
     sodium_mg: 13
-    availableCarb_g: 20
+    availableCarb_g: 19.2
   glycemic:
     gi: 36
     gl: 6
@@ -80,7 +80,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: -9
+    points: -8
     category: general
     version: "2023"
     coverage: 1
@@ -92,17 +92,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 117.1
-    nr: 118.1
-    lim: 1
+    nrf: 134.6
+    nr: 135.7
+    lim: 1.1
     penalties:
-      satFat: 0.4
-      freeSugar: 0.2
-      sodium: 0.3
+      satFat: 0.5
+      freeSugar: 0.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "peas"
-        pct: 93
+        pct: 91
+      - name: "onion powder"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -110,7 +112,7 @@ nutrition:
     thiamin: 42
     copper: 42
     vitK: 37
-    niacin: 37
+    niacin: 36
     manganese: 36
     folate: 29
     zinc: 24
@@ -151,7 +153,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

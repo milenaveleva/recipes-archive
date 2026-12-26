@@ -52,7 +52,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp garlic powder
@@ -121,7 +121,7 @@ ingredients:
     group: For the Lemon Tahini Dressing
     item: zest of 1 medium lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 180 ml ice-cold water
@@ -157,23 +157,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2287
-    protein_g: 19.6
+    energyKcal: 548
+    energyKj: 2292
+    protein_g: 19.5
     fat_g: 28.7
     satFat_g: 4.4
-    carbs_g: 61.2
-    fiber_g: 14.9
-    sugar_g: 12.6
+    carbs_g: 61.1
+    fiber_g: 15.9
+    sugar_g: 12.4
     sodium_mg: 91
-    availableCarb_g: 45.7
+    availableCarb_g: 44.7
   glycemic:
     gi: 47
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: -2
@@ -188,9 +188,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.8
-    nr: 64.7
-    lim: 5.9
+    nrf: 59.3
+    nr: 65.3
+    lim: 6
     penalties:
       satFat: 4
       freeSugar: 1.2
@@ -198,9 +198,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 31
+        pct: 32
       - name: "chickpeas"
-        pct: 30
+        pct: 28
       - name: "avocado"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -212,7 +212,7 @@ nutrition:
     copper: 102
     folate: 63
     thiamin: 55
-    niacin: 47
+    niacin: 46
     pantothenicAcid: 46
     vitB6: 40
     phosphorus: 37
@@ -221,8 +221,9 @@ nutrition:
     magnesium: 25
     potassium: 25
     vitA: 23
+    vitE: 22
     iron: 22
-    vitE: 21
+    selenium: 19
     calcium: 18
     choline: 15
   processing:
@@ -235,21 +236,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.553
+    load: 8.552
     estimatedShare: 0.197
     ratios:
-      oligos: 8.553
-      fructose: 3.106
-      polyols: 2.511
+      oligos: 8.552
+      fructose: 3.109
+      polyols: 2.318
       lactose: 0.263
     perServing:
       fructan_g: 1.297
       gos_g: 0.818
       excessFructose_g: 0.466
       lactose_g: 0.263
-      sorbitol_g: 0.502
+      sorbitol_g: 0.464
       mannitol_g: 0
-      total_g: 3.346
+      total_g: 3.307
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

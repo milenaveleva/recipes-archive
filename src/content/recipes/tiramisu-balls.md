@@ -71,8 +71,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 508
+    energyKcal: 122
+    energyKj: 510
     protein_g: 2.5
     fat_g: 8.5
     satFat_g: 5.6
@@ -104,9 +104,9 @@ nutrition:
     band: poor
     nrf: -8.5
     nr: 22.1
-    lim: 30.7
+    lim: 30.6
     penalties:
-      satFat: 23
+      satFat: 22.9
       freeSugar: 6.9
       sodium: 0.8
     coverage: 1
@@ -122,8 +122,8 @@ nutrition:
   micronutrients:
     vitA: 10
   processing:
-    minimallyProcessedPct: 9.4
-    ultraProcessedPct: 29.9
+    minimallyProcessedPct: 9.8
+    ultraProcessedPct: 29.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

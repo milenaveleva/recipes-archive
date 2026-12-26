@@ -202,16 +202,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 912
+    energyKcal: 226
+    energyKj: 945
     protein_g: 4.7
     fat_g: 10.7
     satFat_g: 1.4
-    carbs_g: 30.2
+    carbs_g: 30.1
     fiber_g: 5
     sugar_g: 10.6
     sodium_mg: 5
-    availableCarb_g: 25.1
+    availableCarb_g: 25
   glycemic:
     gi: 56
     gl: 14
@@ -220,8 +220,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -233,26 +233,26 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.5
-    nr: 72.8
-    lim: 5.3
+    nrf: 65.1
+    nr: 70.3
+    lim: 5.2
     penalties:
-      satFat: 3.3
-      freeSugar: 2
+      satFat: 3.2
+      freeSugar: 1.9
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 28
       - name: "kabocha squash"
+        pct: 29
+      - name: "extra virgin olive oil"
         pct: 27
       - name: "quinoa"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 36
-    vitE: 36
+    vitE: 35
     manganese: 31
     copper: 21
     vitA: 19

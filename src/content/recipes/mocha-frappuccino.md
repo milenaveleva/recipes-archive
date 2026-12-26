@@ -73,8 +73,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 85
-    energyKj: 354
+    energyKcal: 89
+    energyKj: 371
     protein_g: 1.5
     fat_g: 6.5
     satFat_g: 1.9
@@ -103,29 +103,29 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.7
-    nr: 34.8
-    lim: 23.1
+    nrf: 11.2
+    nr: 33.3
+    lim: 22.1
     penalties:
-      satFat: 11.1
-      freeSugar: 11.4
+      satFat: 10.6
+      freeSugar: 10.9
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "semisweet chocolate"
-        pct: 45
+        pct: 48
       - name: "plant-based cream"
-        pct: 40
+        pct: 39
       - name: "dark chocolate shavings"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     riboflavin: 15
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 2.8
-    ultraProcessedPct: 97.2
+    minimallyProcessedPct: 1.9
+    ultraProcessedPct: 98.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

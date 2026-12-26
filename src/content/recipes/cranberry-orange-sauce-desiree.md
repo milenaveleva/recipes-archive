@@ -57,23 +57,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 33
-    energyKj: 137
+    energyKcal: 29
+    energyKj: 121
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 8
-    fiber_g: 0.9
-    sugar_g: 5.5
+    carbs_g: 7
+    fiber_g: 0.7
+    sugar_g: 4.9
     sodium_mg: 1
-    availableCarb_g: 7.2
+    availableCarb_g: 6.3
   glycemic:
     gi: 50
-    gl: 4
+    gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -2
@@ -87,21 +87,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.9
-    nr: 78.9
-    lim: 27.9
+    nrf: 58.6
+    nr: 87.4
+    lim: 28.8
     penalties:
       satFat: 0.1
-      freeSugar: 27.7
+      freeSugar: 28.5
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "orange juice"
-        pct: 35
-      - name: "cranberries"
-        pct: 32
       - name: "maple syrup"
-        pct: 32
+        pct: 37
+      - name: "orange juice"
+        pct: 33
+      - name: "cranberries"
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -136,7 +136,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

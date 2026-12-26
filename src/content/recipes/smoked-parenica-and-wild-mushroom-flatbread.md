@@ -143,9 +143,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2716
-    protein_g: 30.4
+    energyKcal: 623
+    energyKj: 2608
+    protein_g: 29.8
     fat_g: 22.7
     satFat_g: 8.7
     carbs_g: 82.2
@@ -174,17 +174,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
-    nr: 42.6
-    lim: 8.9
+    nrf: 34.8
+    nr: 44.1
+    lim: 9.3
     penalties:
-      satFat: 6.7
+      satFat: 7
       freeSugar: 0.2
-      sodium: 2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 57
+        pct: 56
       - name: "smoked parenica cheese"
         pct: 23
       - name: "extra virgin olive oil"
@@ -212,7 +212,7 @@ nutrition:
     potassium: 18
     vitB12: 15
   processing:
-    minimallyProcessedPct: 73.7
+    minimallyProcessedPct: 73.3
     ultraProcessedPct: 3.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -228,16 +228,16 @@ nutrition:
     ratios:
       oligos: 10.724
       fructose: 0.288
-      polyols: 0.702
+      polyols: 0.548
       lactose: 0.09
     perServing:
       fructan_g: 2.138
       gos_g: 0.522
       excessFructose_g: 0.043
       lactose_g: 0.09
-      sorbitol_g: 0.022
-      mannitol_g: 0.14
-      total_g: 2.955
+      sorbitol_g: 0.021
+      mannitol_g: 0.11
+      total_g: 2.923
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -64,8 +64,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 776
+    energyKcal: 196
+    energyKj: 820
     protein_g: 2.3
     fat_g: 0.9
     satFat_g: 0.2
@@ -95,19 +95,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 111.3
-    nr: 122.5
-    lim: 11.1
+    nrf: 105.4
+    nr: 115.9
+    lim: 10.5
     penalties:
       satFat: 0.5
-      freeSugar: 10.5
+      freeSugar: 9.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "chopped mango"
         pct: 53
       - name: "chopped pineapple"
-        pct: 44
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -133,27 +133,28 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.693
+    load: 33.66
     estimatedShare: 0
     ratios:
       oligos: 0.002
-      fructose: 33.693
+      fructose: 33.66
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 5.054
+      excessFructose_g: 5.049
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.054
+      total_g: 5.049
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

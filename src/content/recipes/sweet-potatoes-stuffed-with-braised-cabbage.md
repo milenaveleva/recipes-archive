@@ -124,15 +124,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2188
+    energyKcal: 532
+    energyKj: 2226
     protein_g: 10.1
     fat_g: 14.4
     satFat_g: 2.1
     carbs_g: 97.6
     fiber_g: 13.9
     sugar_g: 36.9
-    sodium_mg: 187
+    sodium_mg: 192
     availableCarb_g: 83.6
   glycemic:
     gi: 72
@@ -148,24 +148,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.035
   balance:
     score: 8
     band: high
-    nrf: 93.6
-    nr: 100.6
-    lim: 7
+    nrf: 96.4
+    nr: 103.3
+    lim: 6.9
     penalties:
-      satFat: 2
-      freeSugar: 3.5
+      satFat: 1.9
+      freeSugar: 3.4
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 23
       - name: "red cabbage"
@@ -174,24 +174,24 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 225
-    vitC: 201
+    vitC: 223
     vitA: 121
-    vitB6: 79
-    manganese: 71
+    vitB6: 81
+    manganese: 75
     copper: 58
-    pantothenicAcid: 48
-    potassium: 38
-    thiamin: 33
+    pantothenicAcid: 50
+    potassium: 40
+    thiamin: 34
     riboflavin: 32
     niacin: 29
-    vitE: 28
     magnesium: 26
+    vitE: 25
     iron: 25
-    folate: 22
-    phosphorus: 20
+    folate: 24
+    phosphorus: 21
+    calcium: 19
     choline: 18
-    calcium: 18
-    zinc: 16
+    zinc: 17
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -206,17 +206,17 @@ nutrition:
     estimatedShare: 0
     ratios:
       oligos: 16.43
-      fructose: 3.878
+      fructose: 3.858
       polyols: 1.176
       lactose: 0
     perServing:
       fructan_g: 3.115
       gos_g: 0.171
-      excessFructose_g: 0.582
+      excessFructose_g: 0.579
       lactose_g: 0
       sorbitol_g: 0.235
       mannitol_g: 0
-      total_g: 4.103
+      total_g: 4.1
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -229,6 +229,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

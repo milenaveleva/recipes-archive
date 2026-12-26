@@ -147,8 +147,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1923
+    energyKcal: 474
+    energyKj: 1982
     protein_g: 7.4
     fat_g: 4.1
     satFat_g: 0.8
@@ -178,21 +178,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.5
-    nr: 18.1
-    lim: 25.7
+    nrf: -7.3
+    nr: 17.6
+    lim: 24.9
     penalties:
       satFat: 0.8
-      freeSugar: 24.1
+      freeSugar: 23.4
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 44
+        pct: 47
       - name: "gluten-free oat flour"
-        pct: 30
+        pct: 29
       - name: "brown rice flour"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -219,7 +219,7 @@ nutrition:
     load: 28.504
     estimatedShare: 0
     ratios:
-      oligos: 0.842
+      oligos: 0.843
       fructose: 28.504
       polyols: 0
       lactose: 0

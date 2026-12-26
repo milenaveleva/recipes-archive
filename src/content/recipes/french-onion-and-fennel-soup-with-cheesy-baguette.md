@@ -99,7 +99,7 @@ ingredients:
     quantity: 4.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 64
+    grams: 60.8
     milliliters: 66.5406
     fdcId: 92008112
     matchConfidence: high
@@ -136,11 +136,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2276
-    protein_g: 20.2
-    fat_g: 28.2
-    satFat_g: 9.4
+    energyKcal: 529
+    energyKj: 2212
+    protein_g: 19.5
+    fat_g: 27.4
+    satFat_g: 9.3
     carbs_g: 55.2
     fiber_g: 8.4
     sugar_g: 10.9
@@ -167,34 +167,34 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.4
-    nr: 41.1
-    lim: 18.6
+    nrf: 21.6
+    nr: 40.7
+    lim: 19.1
     penalties:
-      satFat: 8.7
+      satFat: 8.8
       freeSugar: 0.3
-      sodium: 9.7
+      sodium: 10
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
         pct: 27
-      - name: "extra virgin olive oil"
-        pct: 26
       - name: "Emmental"
+        pct: 27
+      - name: "extra virgin olive oil"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 76
-    niacin: 44
+    niacin: 43
     calcium: 40
     selenium: 39
     thiamin: 38
     copper: 34
     folate: 32
-    vitE: 30
     manganese: 24
     vitC: 23
+    vitE: 23
     riboflavin: 23
     vitB6: 23
     magnesium: 19
@@ -204,8 +204,8 @@ nutrition:
     pantothenicAcid: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 43.6
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 43.3
+    ultraProcessedPct: 2.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

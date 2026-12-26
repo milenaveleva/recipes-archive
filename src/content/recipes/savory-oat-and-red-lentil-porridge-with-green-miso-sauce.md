@@ -150,16 +150,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1576
+    energyKcal: 368
+    energyKj: 1540
     protein_g: 14.9
     fat_g: 14.1
     satFat_g: 1.5
-    carbs_g: 50
+    carbs_g: 49.9
     fiber_g: 9.1
     sugar_g: 4.8
     sodium_mg: 113
-    availableCarb_g: 40.9
+    availableCarb_g: 40.8
   glycemic:
     gi: 39
     gl: 15
@@ -181,9 +181,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.9
-    nr: 37.4
-    lim: 3.4
+    nrf: 35.1
+    nr: 38.6
+    lim: 3.5
     penalties:
       satFat: 2
       freeSugar: 0.1
@@ -191,29 +191,30 @@ nutrition:
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 31
-      - name: "steel-cut oats"
-        pct: 30
+        pct: 32
       - name: "split red lentils"
         pct: 30
+      - name: "steel-cut oats"
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 101
-    copper: 80
-    vitK: 52
+    copper: 82
+    vitK: 53
+    iron: 23
+    phosphorus: 23
     zinc: 23
+    thiamin: 22
     niacin: 22
-    iron: 22
-    phosphorus: 22
-    thiamin: 21
     magnesium: 21
     selenium: 18
-    folate: 16
-    vitB6: 15
+    folate: 17
+    vitB6: 16
     vitC: 12
+    potassium: 10
   processing:
-    minimallyProcessedPct: 96.4
+    minimallyProcessedPct: 96.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -236,7 +237,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.021
       mannitol_g: 0
-      total_g: 1.088
+      total_g: 1.089
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

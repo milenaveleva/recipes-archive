@@ -154,7 +154,7 @@ ingredients:
     milliliters: 500
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.1
+    eatenFraction: 0.221
     cooking: fried
   - raw: 2 cloves garlic
     group: For frying and serving
@@ -167,11 +167,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1056
-    energyKj: 4419
-    protein_g: 43.1
-    fat_g: 53.7
-    satFat_g: 21.2
+    energyKcal: 1153
+    energyKj: 4826
+    protein_g: 42
+    fat_g: 67.7
+    satFat_g: 22.6
     carbs_g: 101.6
     fiber_g: 15
     sugar_g: 6.7
@@ -198,46 +198,46 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.8
-    nr: 34.3
-    lim: 15.5
+    nrf: 18.5
+    nr: 33.3
+    lim: 14.8
     penalties:
-      satFat: 10
+      satFat: 9.8
       freeSugar: 0.3
-      sodium: 5.2
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 44
+        pct: 38
+      - name: "sunflower oil"
+        pct: 20
       - name: "Trappista cheese"
-        pct: 14
-      - name: "sheep's curd cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 203
-    niacin: 94
+    niacin: 92
+    vitE: 82
     selenium: 79
     copper: 74
     zinc: 71
     phosphorus: 70
     riboflavin: 60
-    vitE: 58
-    thiamin: 58
+    thiamin: 57
     magnesium: 49
     calcium: 45
     iron: 35
     vitB6: 34
     vitB12: 33
-    pantothenicAcid: 30
+    pantothenicAcid: 29
     folate: 27
     vitA: 17
     potassium: 16
-    vitK: 10
+    vitK: 11
   processing:
-    minimallyProcessedPct: 69.9
-    ultraProcessedPct: 14.6
+    minimallyProcessedPct: 72.8
+    ultraProcessedPct: 13.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -253,16 +253,16 @@ nutrition:
     ratios:
       oligos: 12.63
       fructose: 0.975
-      polyols: 0.028
+      polyols: 0.022
       lactose: 1.167
     perServing:
       fructan_g: 2.583
       gos_g: 0.561
       excessFructose_g: 0.146
       lactose_g: 1.167
-      sorbitol_g: 0.006
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 4.464
+      total_g: 4.462
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

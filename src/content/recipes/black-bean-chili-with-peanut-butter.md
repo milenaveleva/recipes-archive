@@ -154,8 +154,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1124
+    energyKcal: 268
+    energyKj: 1120
     protein_g: 13.1
     fat_g: 12
     satFat_g: 2.4
@@ -185,9 +185,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.6
-    nr: 60.5
-    lim: 6.9
+    nrf: 54.6
+    nr: 61.5
+    lim: 7
     penalties:
       satFat: 4.4
       freeSugar: 0
@@ -195,29 +195,30 @@ nutrition:
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 48
+        pct: 51
       - name: "black beans"
-        pct: 41
+        pct: 39
       - name: "canned diced tomatoes"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 42
+    copper: 44
     manganese: 37
     niacin: 34
-    folate: 21
-    magnesium: 21
+    folate: 23
+    magnesium: 22
+    iron: 21
     vitE: 20
-    iron: 20
-    thiamin: 18
-    phosphorus: 18
+    thiamin: 19
+    phosphorus: 19
     vitC: 16
-    potassium: 15
+    potassium: 16
     vitB6: 13
     zinc: 13
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 93.1
+    minimallyProcessedPct: 93.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

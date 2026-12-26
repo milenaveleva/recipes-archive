@@ -113,8 +113,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1243
+    energyKcal: 294
+    energyKj: 1230
     protein_g: 5.2
     fat_g: 15.9
     satFat_g: 6.2
@@ -144,20 +144,20 @@ nutrition:
     score: 3
     band: low
     nrf: 5.6
-    nr: 28.9
-    lim: 23.3
+    nr: 29.2
+    lim: 23.5
     penalties:
-      satFat: 10.4
-      freeSugar: 11.6
+      satFat: 10.5
+      freeSugar: 11.8
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 42
+        pct: 41
       - name: "whole-wheat flour"
         pct: 17
       - name: "honey"
-        pct: 15
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,8 +171,8 @@ nutrition:
     selenium: 12
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 50.9
-    ultraProcessedPct: 49.1
+    minimallyProcessedPct: 51.7
+    ultraProcessedPct: 48.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,28 +184,27 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.94
-    estimatedShare: 0
+    load: 6.1
+    estimatedShare: 0.189
     ratios:
       oligos: 1.057
       fructose: 5.19
-      polyols: 0.75
+      polyols: 0.91
       lactose: 0.496
     perServing:
       fructan_g: 0.187
       gos_g: 0.113
       excessFructose_g: 0.778
       lactose_g: 0.496
-      sorbitol_g: 0.15
+      sorbitol_g: 0.182
       mannitol_g: 0
-      total_g: 1.725
+      total_g: 1.757
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

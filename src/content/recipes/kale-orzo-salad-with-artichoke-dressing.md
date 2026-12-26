@@ -65,7 +65,7 @@ ingredients:
     item: olive oil
     grams: 6.7
     milliliters: 7.3934
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 1 pinch garlic powder
@@ -180,19 +180,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 654
-    energyKj: 2736
-    protein_g: 34.8
+    energyKcal: 643
+    energyKj: 2690
+    protein_g: 34.7
     fat_g: 16.6
-    satFat_g: 2
-    carbs_g: 103.3
+    satFat_g: 2.1
+    carbs_g: 99.8
     fiber_g: 22.4
-    sugar_g: 16.5
+    sugar_g: 16.3
     sodium_mg: 420
-    availableCarb_g: 80.9
+    availableCarb_g: 77.4
   glycemic:
     gi: 45
-    gl: 35
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -211,9 +211,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.4
-    nr: 66.6
-    lim: 6.1
+    nrf: 61.5
+    nr: 67.7
+    lim: 6.3
     penalties:
       satFat: 1.6
       freeSugar: 1.8
@@ -223,7 +223,7 @@ nutrition:
       - name: "whole-wheat orzo"
         pct: 43
       - name: "chickpeas"
-        pct: 17
+        pct: 16
       - name: "frozen shelled edamame"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -246,11 +246,11 @@ nutrition:
     pantothenicAcid: 34
     potassium: 28
     vitA: 25
-    vitE: 23
+    vitE: 24
     calcium: 20
     choline: 14
   processing:
-    minimallyProcessedPct: 95.8
+    minimallyProcessedPct: 95.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -259,21 +259,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 44.34
-    estimatedShare: 0.551
+    load: 44.21
+    estimatedShare: 0.55
     ratios:
-      oligos: 44.34
+      oligos: 44.21
       fructose: 4.808
       polyols: 0.256
       lactose: 0.007
     perServing:
-      fructan_g: 7.183
+      fructan_g: 7.157
       gos_g: 2.078
       excessFructose_g: 0.721
       lactose_g: 0.007
       sorbitol_g: 0.051
       mannitol_g: 0
-      total_g: 10.041
+      total_g: 10.015
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -283,7 +283,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -142,8 +142,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 703
+    energyKcal: 170
+    energyKj: 712
     protein_g: 2.6
     fat_g: 4.6
     satFat_g: 0.9
@@ -172,17 +172,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.3
-    nr: 18.9
-    lim: 28.3
+    nrf: -9.2
+    nr: 18.7
+    lim: 27.9
     penalties:
-      satFat: 2.7
-      freeSugar: 21.8
-      sodium: 3.8
+      satFat: 2.6
+      freeSugar: 21.5
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 38
+        pct: 39
       - name: "brown rice flour"
         pct: 26
       - name: "canola oil"
@@ -226,7 +226,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

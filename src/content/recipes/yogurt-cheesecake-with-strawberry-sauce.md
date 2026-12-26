@@ -119,21 +119,21 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 250
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1137
+    energyKcal: 276
+    energyKj: 1156
     protein_g: 6.6
     fat_g: 20.4
     satFat_g: 4.4
     carbs_g: 17.7
     fiber_g: 2.6
-    sugar_g: 14
+    sugar_g: 14.2
     sodium_mg: 24
-    availableCarb_g: 15.2
+    availableCarb_g: 15.1
   glycemic:
     gi: 50
     gl: 7
@@ -154,19 +154,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.7
-    nr: 44.6
-    lim: 15.9
+    nrf: 29.7
+    nr: 45.4
+    lim: 15.7
     penalties:
-      satFat: 8.1
-      freeSugar: 7.5
+      satFat: 7.9
+      freeSugar: 7.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "almond flour"
         pct: 47
       - name: "fat-free Greek yogurt"
-        pct: 19
+        pct: 18
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,37 +175,37 @@ nutrition:
     vitE: 44
     copper: 25
     manganese: 21
+    vitC: 19
     magnesium: 16
-    vitC: 15
     riboflavin: 13
     niacin: 13
   processing:
-    minimallyProcessedPct: 98.6
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 98.7
+    ultraProcessedPct: 1.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.904
+    load: 4.418
     estimatedShare: 0
     ratios:
       oligos: 0.568
-      fructose: 4.904
+      fructose: 4.418
       polyols: 0
       lactose: 0.015
     perServing:
       fructan_g: 0.126
       gos_g: 0.044
-      excessFructose_g: 0.736
+      excessFructose_g: 0.663
       lactose_g: 0.015
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.921
+      total_g: 0.848
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

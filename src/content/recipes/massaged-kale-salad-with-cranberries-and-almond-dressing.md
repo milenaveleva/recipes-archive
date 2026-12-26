@@ -122,26 +122,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1167
+    energyKcal: 281
+    energyKj: 1176
     protein_g: 12
     fat_g: 14.5
     satFat_g: 1.3
-    carbs_g: 33.7
-    fiber_g: 14.1
+    carbs_g: 32.8
+    fiber_g: 14.3
     sugar_g: 14.9
     sodium_mg: 77
-    availableCarb_g: 19.5
+    availableCarb_g: 18.5
   glycemic:
-    gi: 43
+    gi: 45
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 50
   nutriScore:
     grade: A
-    points: -5
+    points: -6
     category: general
     version: "2023"
     coverage: 1
@@ -153,8 +153,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 154.4
-    nr: 158.1
+    nrf: 153.3
+    nr: 157
     lim: 3.7
     penalties:
       satFat: 2.3
@@ -163,11 +163,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "almond butter"
-        pct: 35
+        pct: 36
       - name: "sunflower seeds"
         pct: 18
       - name: "kale"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -203,27 +203,25 @@ nutrition:
     estimatedShare: 0.137
     ratios:
       oligos: 6.995
-      fructose: 0.357
+      fructose: 0.347
       polyols: 0.94
       lactose: 0
     perServing:
       fructan_g: 1.344
       gos_g: 0.12
-      excessFructose_g: 0.054
+      excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.188
       mannitol_g: 0
-      total_g: 1.705
+      total_g: 1.704
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

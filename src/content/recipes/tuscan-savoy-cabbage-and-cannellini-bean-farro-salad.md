@@ -106,19 +106,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2467
-    protein_g: 23.7
-    fat_g: 19.5
-    satFat_g: 4.2
-    carbs_g: 90.7
-    fiber_g: 15.5
-    sugar_g: 16.9
+    energyKcal: 584
+    energyKj: 2446
+    protein_g: 23.1
+    fat_g: 19.3
+    satFat_g: 4.1
+    carbs_g: 87.3
+    fiber_g: 15.2
+    sugar_g: 16.4
     sodium_mg: 227
-    availableCarb_g: 75
+    availableCarb_g: 71.9
   glycemic:
     gi: 54
-    gl: 39
+    gl: 37
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -137,8 +137,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.3
-    nr: 54.6
+    nrf: 49.4
+    nr: 54.7
     lim: 5.3
     penalties:
       satFat: 3.5
@@ -147,9 +147,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
       - name: "cannellini beans"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,7 +158,7 @@ nutrition:
     manganese: 137
     copper: 96
     vitK: 90
-    niacin: 68
+    niacin: 67
     vitC: 51
     magnesium: 48
     zinc: 44
@@ -185,28 +185,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.925
-    estimatedShare: 0
+    load: 10.669
+    estimatedShare: 0.068
     ratios:
       oligos: 6.115
       fructose: 10.113
-      polyols: 0.813
-      lactose: 0.015
+      polyols: 0.556
+      lactose: 0.09
     perServing:
       fructan_g: 1.206
       gos_g: 0.483
       excessFructose_g: 1.517
-      lactose_g: 0.015
-      sorbitol_g: 0.163
+      lactose_g: 0.09
+      sorbitol_g: 0.111
       mannitol_g: 0
-      total_g: 3.384
+      total_g: 3.408
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

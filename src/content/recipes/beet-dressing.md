@@ -80,22 +80,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 136
-    energyKj: 567
+    energyKj: 569
     protein_g: 3.1
     fat_g: 11.4
     satFat_g: 1.1
-    carbs_g: 6.3
+    carbs_g: 6.2
     fiber_g: 1.8
-    sugar_g: 1.9
+    sugar_g: 1.8
     sodium_mg: 102
-    availableCarb_g: 4.5
+    availableCarb_g: 4.4
   glycemic:
     gi: 62
     gl: 2
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 24
+    measuredGiPct: 22
   nutriScore:
     grade: C
     points: 3
@@ -110,17 +110,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.6
-    nr: 27.4
+    nrf: 19.5
+    nr: 27.1
     lim: 7.7
     penalties:
       satFat: 3.9
       freeSugar: 0.6
-      sodium: 3.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 87
+        pct: 86
       - name: "white miso"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)

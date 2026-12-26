@@ -101,49 +101,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 252
-    energyKj: 1054
-    protein_g: 9.2
+    energyKcal: 237
+    energyKj: 990
+    protein_g: 9
     fat_g: 9.3
     satFat_g: 1.7
-    carbs_g: 33.8
-    fiber_g: 4.1
-    sugar_g: 4.4
+    carbs_g: 31.2
+    fiber_g: 3.9
+    sugar_g: 4.1
     sodium_mg: 994
-    availableCarb_g: 29.7
+    availableCarb_g: 27.3
   glycemic:
-    gi: 66
-    gl: 19
+    gi: 65
+    gl: 18
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 32.8
-    nr: 53.3
-    lim: 20.5
+    nrf: 34.5
+    nr: 56.4
+    lim: 21.8
     penalties:
-      satFat: 3.4
+      satFat: 3.6
       freeSugar: 0
-      sodium: 17.2
+      sodium: 18.3
     coverage: 1
     energySources:
       - name: "new potatoes"
-        pct: 51
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "Greek yogurt"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,7 +164,7 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 88.6
-    ultraProcessedPct: 6.7
+    ultraProcessedPct: 6.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -180,24 +180,22 @@ nutrition:
       oligos: 5.393
       fructose: 0.157
       polyols: 0.033
-      lactose: 0.72
+      lactose: 1.068
     perServing:
       fructan_g: 0.964
       gos_g: 0.145
       excessFructose_g: 0.024
-      lactose_g: 0.72
+      lactose_g: 1.068
       sorbitol_g: 0
       mannitol_g: 0.007
-      total_g: 1.859
+      total_g: 2.207
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

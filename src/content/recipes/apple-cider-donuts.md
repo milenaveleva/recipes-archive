@@ -156,8 +156,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1579
+    energyKcal: 387
+    energyKj: 1620
     protein_g: 5.1
     fat_g: 10.7
     satFat_g: 2.2
@@ -186,19 +186,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.9
-    nr: 18.5
-    lim: 24.4
+    nrf: -5.8
+    nr: 18
+    lim: 23.8
     penalties:
-      satFat: 3
-      freeSugar: 20.7
+      satFat: 2.9
+      freeSugar: 20.2
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 36
+        pct: 38
       - name: "gluten-free oat flour"
-        pct: 27
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -215,8 +215,8 @@ nutrition:
     zinc: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 97.9
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 2.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -226,21 +226,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.364
-    estimatedShare: 0.016
+    load: 23.399
+    estimatedShare: 0
     ratios:
       oligos: 0.659
       fructose: 23.09
-      polyols: 0.274
+      polyols: 0.308
       lactose: 0
     perServing:
       fructan_g: 0.104
       gos_g: 0.092
       excessFructose_g: 3.464
       lactose_g: 0
-      sorbitol_g: 0.055
+      sorbitol_g: 0.062
       mannitol_g: 0
-      total_g: 3.715
+      total_g: 3.722
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

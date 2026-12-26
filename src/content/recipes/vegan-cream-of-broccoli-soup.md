@@ -114,15 +114,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 65
-    energyKj: 274
+    energyKcal: 66
+    energyKj: 275
     protein_g: 3.9
     fat_g: 1.7
     satFat_g: 0.3
     carbs_g: 10.9
     fiber_g: 3.7
     sugar_g: 3.5
-    sodium_mg: 292
+    sodium_mg: 295
     availableCarb_g: 6.6
   glycemic:
     gi: 27
@@ -145,17 +145,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 185.1
-    nr: 207.4
+    nrf: 189.5
+    nr: 211.8
     lim: 22.3
     penalties:
       satFat: 2.3
       freeSugar: 0.5
-      sodium: 19.4
+      sodium: 19.5
     coverage: 1
     energySources:
       - name: "frozen broccoli"
-        pct: 39
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 15
       - name: "nutritional yeast"
@@ -163,19 +163,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 81
-    vitC: 63
+    vitK: 89
+    vitC: 67
     thiamin: 31
     vitA: 20
-    folate: 15
+    folate: 17
+    pantothenicAcid: 13
+    manganese: 13
     riboflavin: 12
     niacin: 12
     vitB6: 12
-    manganese: 12
-    pantothenicAcid: 11
+    copper: 10
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 93.5
+    ultraProcessedPct: 6.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -185,33 +186,32 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.475
+    load: 4.477
     estimatedShare: 0.267
     ratios:
-      oligos: 4.475
+      oligos: 4.477
       fructose: 0.963
-      polyols: 1.507
+      polyols: 1.91
       lactose: 0.158
     perServing:
-      fructan_g: 0.746
+      fructan_g: 0.747
       gos_g: 0.149
       excessFructose_g: 0.145
       lactose_g: 0.158
-      sorbitol_g: 0.301
-      mannitol_g: 0.225
-      total_g: 1.723
+      sorbitol_g: 0.297
+      mannitol_g: 0.382
+      total_g: 1.876
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

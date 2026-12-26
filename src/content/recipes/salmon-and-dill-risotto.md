@@ -101,14 +101,14 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 778
-    energyKj: 3257
-    protein_g: 44
+    energyKcal: 760
+    energyKj: 3181
+    protein_g: 42.4
     fat_g: 33.9
     satFat_g: 8.4
     carbs_g: 73.3
     fiber_g: 3.9
-    sugar_g: 6.9
+    sugar_g: 6.4
     sodium_mg: 1682
     availableCarb_g: 69.4
   glycemic:
@@ -132,17 +132,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.7
-    nr: 40
-    lim: 15.2
+    nrf: 24.3
+    nr: 39.9
+    lim: 15.6
     penalties:
-      satFat: 5.4
+      satFat: 5.5
       freeSugar: 0.4
-      sodium: 9.4
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 40
+        pct: 39
       - name: "brown arborio rice"
         pct: 37
       - name: "Grana Padano"
@@ -150,15 +150,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 154
+    niacin: 152
     vitB12: 151
     manganese: 142
     vitB6: 82
+    pantothenicAcid: 69
     vitD: 66
     selenium: 66
-    pantothenicAcid: 64
-    vitE: 55
     thiamin: 55
+    vitE: 50
     phosphorus: 48
     magnesium: 43
     copper: 42
@@ -172,8 +172,8 @@ nutrition:
     folate: 18
     iron: 17
   processing:
-    minimallyProcessedPct: 89.1
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 88.6
+    ultraProcessedPct: 3.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

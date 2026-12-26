@@ -215,8 +215,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 636
-    energyKj: 2661
+    energyKcal: 658
+    energyKj: 2754
     protein_g: 10.6
     fat_g: 27.9
     satFat_g: 4.7
@@ -246,21 +246,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.6
-    nr: 28.9
-    lim: 18.3
+    nrf: 10.2
+    nr: 27.9
+    lim: 17.7
     penalties:
-      satFat: 3.7
-      freeSugar: 13.7
-      sodium: 0.9
+      satFat: 3.6
+      freeSugar: 13.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 25
+        pct: 27
       - name: "cashews"
-        pct: 20
+        pct: 21
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -283,7 +283,7 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 97.7
-    ultraProcessedPct: 1.2
+    ultraProcessedPct: 1.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -293,21 +293,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.672
-    estimatedShare: 0
+    load: 20.869
+    estimatedShare: 0.013
     ratios:
-      oligos: 3.925
+      oligos: 3.93
       fructose: 20.672
-      polyols: 0.367
+      polyols: 1.901
       lactose: 0
     perServing:
-      fructan_g: 0.36
+      fructan_g: 0.361
       gos_g: 0.764
       excessFructose_g: 3.101
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.073
-      total_g: 4.299
+      sorbitol_g: 0.039
+      mannitol_g: 0.38
+      total_g: 4.646
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

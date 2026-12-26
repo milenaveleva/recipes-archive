@@ -71,7 +71,7 @@ ingredients:
     quantity: 10
     item: cherry tomatoes
     grams: 170
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: 140 g butternut squash, diced
@@ -185,72 +185,72 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 769
-    energyKj: 3216
-    protein_g: 31.4
+    energyKcal: 778
+    energyKj: 3254
+    protein_g: 31.5
     fat_g: 29.1
-    satFat_g: 3.2
-    carbs_g: 107.8
-    fiber_g: 24.1
-    sugar_g: 15.4
-    sodium_mg: 27
-    availableCarb_g: 83.7
+    satFat_g: 3.3
+    carbs_g: 109.4
+    fiber_g: 23.8
+    sugar_g: 16.8
+    sodium_mg: 25
+    availableCarb_g: 85
   glycemic:
     gi: 40
-    gl: 33
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -1
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.008
   balance:
     score: 7
     band: moderate
-    nrf: 73.5
-    nr: 75.7
-    lim: 2.3
+    nrf: 74.5
+    nr: 76.7
+    lim: 2.2
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 0.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "red quinoa"
         pct: 37
       - name: "French green lentils"
-        pct: 18
+        pct: 17
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 195
-    vitC: 150
-    copper: 108
-    folate: 93
-    vitK: 89
-    vitE: 76
+    vitC: 155
+    copper: 110
+    folate: 95
+    vitK: 90
+    vitE: 80
     niacin: 66
+    pantothenicAcid: 63
     magnesium: 61
-    pantothenicAcid: 55
-    riboflavin: 53
+    riboflavin: 54
+    vitA: 51
+    thiamin: 51
     phosphorus: 51
-    thiamin: 49
-    vitB6: 48
-    vitA: 45
+    vitB6: 49
     potassium: 44
+    zinc: 43
     iron: 42
-    zinc: 42
     calcium: 15
     choline: 14
     selenium: 10
@@ -264,21 +264,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.6
+    load: 8.601
     estimatedShare: 0.482
     ratios:
-      oligos: 8.6
-      fructose: 4.925
-      polyols: 7.751
+      oligos: 8.601
+      fructose: 4.918
+      polyols: 7.327
       lactose: 0
     perServing:
-      fructan_g: 1.489
+      fructan_g: 1.49
       gos_g: 0.58
-      excessFructose_g: 0.739
+      excessFructose_g: 0.738
       lactose_g: 0
-      sorbitol_g: 0.18
-      mannitol_g: 1.55
-      total_g: 4.538
+      sorbitol_g: 0.179
+      mannitol_g: 1.465
+      total_g: 4.452
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -286,15 +286,16 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

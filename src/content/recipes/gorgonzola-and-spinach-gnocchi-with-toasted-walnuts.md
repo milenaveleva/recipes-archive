@@ -64,7 +64,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -97,19 +97,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1097
-    energyKj: 4590
+    energyKcal: 1074
+    energyKj: 4493
     protein_g: 35.4
-    fat_g: 63.1
-    satFat_g: 17.5
-    carbs_g: 102.7
+    fat_g: 62
+    satFat_g: 17.3
+    carbs_g: 98.3
     fiber_g: 9.6
-    sugar_g: 10.3
+    sugar_g: 9.9
     sodium_mg: 1216
-    availableCarb_g: 93.1
+    availableCarb_g: 88.7
   glycemic:
     gi: 65
-    gl: 60
+    gl: 57
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -128,17 +128,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.7
-    nr: 36.5
-    lim: 12.8
+    nrf: 23.8
+    nr: 36.7
+    lim: 13
     penalties:
-      satFat: 8
+      satFat: 8.1
       freeSugar: 0
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 40
+        pct: 39
       - name: "gorgonzola"
         pct: 22
       - name: "shelled walnuts"
@@ -150,8 +150,8 @@ nutrition:
     manganese: 86
     vitA: 77
     copper: 71
-    vitE: 60
     niacin: 57
+    vitE: 55
     folate: 55
     magnesium: 43
     riboflavin: 35
@@ -166,8 +166,8 @@ nutrition:
     thiamin: 17
     vitB12: 13
   processing:
-    minimallyProcessedPct: 27.8
-    ultraProcessedPct: 10.4
+    minimallyProcessedPct: 27.6
+    ultraProcessedPct: 10.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,6 +199,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

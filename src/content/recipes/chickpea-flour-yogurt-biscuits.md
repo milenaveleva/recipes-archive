@@ -91,8 +91,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 106
-    energyKj: 444
+    energyKcal: 103
+    energyKj: 429
     protein_g: 3.8
     fat_g: 3.1
     satFat_g: 2.3
@@ -122,20 +122,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.5
-    nr: 45.6
-    lim: 15.2
+    nrf: 31.5
+    nr: 47.1
+    lim: 15.7
     penalties:
-      satFat: 10.7
+      satFat: 11.1
       freeSugar: 0
-      sodium: 4.4
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 35
-      - name: "chickpea flour"
-        pct: 28
+        pct: 34
       - name: "plant-based Greek-style yogurt"
+        pct: 28
+      - name: "chickpea flour"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -145,38 +145,37 @@ nutrition:
     copper: 14
     calcium: 11
   processing:
-    minimallyProcessedPct: 70.5
-    ultraProcessedPct: 27.3
+    minimallyProcessedPct: 69.6
+    ultraProcessedPct: 28.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based Greek-style yogurt"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.978
+    load: 4.576
     estimatedShare: 0
     ratios:
-      oligos: 4.978
+      oligos: 4.576
       fructose: 0.143
       polyols: 0.009
       lactose: 0.241
     perServing:
-      fructan_g: 0.954
+      fructan_g: 0.834
       gos_g: 0.17
       excessFructose_g: 0.021
       lactose_g: 0.241
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 1.389
+      total_g: 1.268
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -32,7 +32,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 125 g arugula
@@ -70,25 +70,25 @@ ingredients:
     quantity: 2.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
+    grams: 33.8
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1878
-    protein_g: 16.2
-    fat_g: 16.4
-    satFat_g: 4.5
-    carbs_g: 64.2
-    fiber_g: 9.1
-    sugar_g: 5.3
-    sodium_mg: 345
-    availableCarb_g: 55.1
+    energyKcal: 441
+    energyKj: 1846
+    protein_g: 16.3
+    fat_g: 15.8
+    satFat_g: 4.4
+    carbs_g: 62.9
+    fiber_g: 8.9
+    sugar_g: 5.8
+    sodium_mg: 344
+    availableCarb_g: 54
   glycemic:
-    gi: 49
-    gl: 26
+    gi: 48
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -107,19 +107,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.9
-    nr: 42.2
-    lim: 8.3
+    nrf: 35.8
+    nr: 44.2
+    lim: 8.4
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette pasta"
-        pct: 63
+        pct: 62
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
       - name: "aged pecorino"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -130,20 +130,21 @@ nutrition:
     niacin: 48
     copper: 48
     vitK: 34
-    vitC: 28
+    vitC: 32
     magnesium: 28
     zinc: 24
     thiamin: 22
     phosphorus: 22
     folate: 20
-    vitE: 18
     pantothenicAcid: 18
+    vitE: 17
     vitB6: 17
     calcium: 17
-    iron: 17
+    iron: 16
     riboflavin: 14
+    vitA: 11
   processing:
-    minimallyProcessedPct: 86.9
+    minimallyProcessedPct: 87
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -152,21 +153,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.414
+    load: 3.418
     estimatedShare: 0.189
     ratios:
-      oligos: 3.414
+      oligos: 3.418
       fructose: 1.691
       polyols: 0.01
       lactose: 0
     perServing:
-      fructan_g: 0.672
+      fructan_g: 0.673
       gos_g: 0.067
       excessFructose_g: 0.254
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.994
+      total_g: 0.995
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -179,6 +180,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

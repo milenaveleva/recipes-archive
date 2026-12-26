@@ -65,7 +65,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -98,19 +98,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 562
-    energyKj: 2350
-    protein_g: 24.3
-    fat_g: 19
-    satFat_g: 4.8
-    carbs_g: 80.7
+    energyKcal: 548
+    energyKj: 2293
+    protein_g: 24.2
+    fat_g: 18.6
+    satFat_g: 4.7
+    carbs_g: 77.4
     fiber_g: 12.9
-    sugar_g: 3.5
+    sugar_g: 3
     sodium_mg: 258
-    availableCarb_g: 67.8
+    availableCarb_g: 64.5
   glycemic:
     gi: 46
-    gl: 30
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -122,16 +122,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
+    nrf: 31
     nr: 37.4
-    lim: 6.3
+    lim: 6.4
     penalties:
       satFat: 4.3
       freeSugar: 0
@@ -141,7 +141,7 @@ nutrition:
       - name: "whole-wheat penne"
         pct: 50
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 19
       - name: "white beans"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -150,22 +150,22 @@ nutrition:
     manganese: 136
     selenium: 128
     copper: 68
-    niacin: 55
+    niacin: 54
     zinc: 37
     phosphorus: 35
     magnesium: 34
     thiamin: 27
     folate: 25
     iron: 23
-    vitE: 22
     calcium: 21
     pantothenicAcid: 18
     vitB6: 18
+    vitE: 17
     riboflavin: 17
     potassium: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 88.9
+    minimallyProcessedPct: 88.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -180,15 +180,15 @@ nutrition:
       oligos: 6.724
       fructose: 0.37
       polyols: 0
-      lactose: 0.023
+      lactose: 0.135
     perServing:
       fructan_g: 1.216
       gos_g: 0.532
       excessFructose_g: 0.055
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.826
+      total_g: 1.939
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

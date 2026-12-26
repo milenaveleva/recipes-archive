@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: quick rolled oats
     grams: 250
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 150 g dried cranberries
@@ -58,26 +58,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 257
-    energyKj: 1075
-    protein_g: 5.4
-    fat_g: 8
-    satFat_g: 0.8
-    carbs_g: 44.5
-    fiber_g: 4.5
-    sugar_g: 20.6
+    energyKcal: 248
+    energyKj: 1039
+    protein_g: 5.2
+    fat_g: 7.8
+    satFat_g: 0.7
+    carbs_g: 43
+    fiber_g: 7
+    sugar_g: 17.1
     sodium_mg: 1
-    availableCarb_g: 39.9
+    availableCarb_g: 36
   glycemic:
-    gi: 55
-    gl: 22
-    giBand: low
+    gi: 56
+    gl: 20
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 76
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -88,29 +88,30 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.4
-    nr: 28.5
-    lim: 11.1
+    nrf: 20.3
+    nr: 31.8
+    lim: 11.4
     penalties:
       satFat: 1.5
-      freeSugar: 9.6
+      freeSugar: 9.9
       sodium: 0
     coverage: 1
     energySources:
       - name: "quick rolled oats"
-        pct: 37
+        pct: 35
       - name: "shelled hazelnuts"
-        pct: 24
-      - name: "dried cranberries"
-        pct: 18
+        pct: 26
+      - name: "wildflower honey"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 42
-    copper: 27
-    vitE: 17
-    magnesium: 13
-    iron: 10
+    manganese: 71
+    copper: 36
+    vitE: 16
+    pantothenicAcid: 13
+    thiamin: 12
+    magnesium: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -124,26 +125,35 @@ nutrition:
     load: 5.19
     estimatedShare: 0
     ratios:
-      oligos: 0.91
+      oligos: 0.947
       fructose: 5.19
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.177
-      gos_g: 0.096
+      fructan_g: 0.19
+      gos_g: 0.094
       excessFructose_g: 0.778
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.052
+      total_g: 1.063
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

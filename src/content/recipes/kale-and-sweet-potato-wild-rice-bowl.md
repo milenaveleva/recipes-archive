@@ -33,7 +33,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic, minced
@@ -60,7 +60,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 medium sweet potato, cut into 2 cm pieces
@@ -157,19 +157,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2761
-    protein_g: 15.8
-    fat_g: 30.2
-    satFat_g: 4.3
-    carbs_g: 87.1
-    fiber_g: 6.4
+    energyKcal: 655
+    energyKj: 2740
+    protein_g: 15.4
+    fat_g: 30
+    satFat_g: 4.4
+    carbs_g: 83.9
+    fiber_g: 6.3
     sugar_g: 15
     sodium_mg: 71
-    availableCarb_g: 80.6
+    availableCarb_g: 77.6
   glycemic:
     gi: 63
-    gl: 50
+    gl: 48
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -188,17 +188,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.1
-    nr: 34.7
-    lim: 6.6
+    nrf: 27.8
+    nr: 34.6
+    lim: 6.8
     penalties:
-      satFat: 3.2
-      freeSugar: 2.9
+      satFat: 3.3
+      freeSugar: 3
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "wild rice"
-        pct: 44
+        pct: 42
       - name: "olive oil"
         pct: 12
       - name: "extra virgin olive oil"
@@ -209,14 +209,14 @@ nutrition:
     vitK: 86
     manganese: 73
     magnesium: 59
-    copper: 44
-    vitE: 29
-    niacin: 29
+    copper: 45
+    vitE: 28
+    niacin: 28
     phosphorus: 27
     vitB6: 25
     vitC: 23
-    iron: 21
     vitA: 20
+    iron: 20
     zinc: 19
     thiamin: 18
     potassium: 15

@@ -78,7 +78,7 @@ ingredients:
     item: grated lemon zest
     grams: 6
     milliliters: 14.7868
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 200 g whole-wheat flour
@@ -102,8 +102,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1138
+    energyKcal: 275
+    energyKj: 1150
     protein_g: 6.3
     fat_g: 14.4
     satFat_g: 2.1
@@ -132,21 +132,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.7
-    nr: 32.5
-    lim: 16.8
+    nrf: 15.8
+    nr: 32.4
+    lim: 16.6
     penalties:
-      satFat: 3.9
-      freeSugar: 10.9
+      satFat: 3.8
+      freeSugar: 10.8
       sodium: 2
     coverage: 1
     energySources:
       - name: "sunflower oil"
         pct: 30
       - name: "whole-wheat flour"
-        pct: 27
+        pct: 25
       - name: "honey"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -169,27 +169,26 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.228
+    load: 6.232
     estimatedShare: 0
     ratios:
-      oligos: 1.063
-      fructose: 6.228
+      oligos: 1.064
+      fructose: 6.232
       polyols: 0
       lactose: 0.591
     perServing:
       fructan_g: 0.243
       gos_g: 0.075
-      excessFructose_g: 0.934
+      excessFructose_g: 0.935
       lactose_g: 0.591
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.844
+      total_g: 1.845
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -49,7 +49,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: fried
   - raw: 3 spring onions
@@ -90,7 +90,7 @@ ingredients:
     milliliters: 59.1472
     fdcId: 171017
     matchConfidence: high
-    eatenFraction: 0.35
+    eatenFraction: 0.084
     cooking: fried
   - raw: 160 g brown jasmine rice, dry
     group: To serve
@@ -121,23 +121,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 625
-    energyKj: 2613
-    protein_g: 23
-    fat_g: 20.5
-    satFat_g: 3.1
-    carbs_g: 89.1
+    energyKcal: 473
+    energyKj: 1977
+    protein_g: 22.1
+    fat_g: 5.6
+    satFat_g: 1.1
+    carbs_g: 86.1
     fiber_g: 5.3
-    sugar_g: 10
-    sodium_mg: 173
-    availableCarb_g: 83.7
+    sugar_g: 10.4
+    sodium_mg: 174
+    availableCarb_g: 80.8
   glycemic:
-    gi: 72
-    gl: 58
+    gi: 71
+    gl: 56
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: 0
@@ -145,50 +145,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
     score: 6
     band: moderate
-    nrf: 30
-    nr: 35.6
-    lim: 5.6
+    nrf: 39.1
+    nr: 44.5
+    lim: 5.3
     penalties:
-      satFat: 2.5
-      freeSugar: 2
-      sodium: 1.2
+      satFat: 1.2
+      freeSugar: 2.6
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 47
+        pct: 57
       - name: "raw prawns"
-        pct: 13
-      - name: "sunflower oil"
-        pct: 13
+        pct: 16
+      - name: "cornstarch"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 117
+    manganese: 118
     vitK: 62
-    niacin: 59
-    vitE: 46
-    copper: 40
-    magnesium: 39
+    niacin: 58
+    copper: 41
+    magnesium: 40
     thiamin: 35
-    vitB6: 30
+    vitB6: 33
     selenium: 28
+    vitC: 26
+    vitE: 24
     phosphorus: 24
     pantothenicAcid: 23
     iron: 23
     zinc: 20
     potassium: 18
-    vitC: 15
     calcium: 14
-    riboflavin: 11
+    riboflavin: 12
   processing:
-    minimallyProcessedPct: 89.2
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -201,17 +201,17 @@ nutrition:
     estimatedShare: 0
     ratios:
       oligos: 9.144
-      fructose: 2.586
-      polyols: 0.75
+      fructose: 2.748
+      polyols: 0.053
       lactose: 0
     perServing:
       fructan_g: 1.734
       gos_g: 0.112
-      excessFructose_g: 0.388
+      excessFructose_g: 0.412
       lactose_g: 0
-      sorbitol_g: 0.033
-      mannitol_g: 0.15
-      total_g: 2.417
+      sorbitol_g: 0.004
+      mannitol_g: 0.011
+      total_g: 2.273
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -221,10 +221,10 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

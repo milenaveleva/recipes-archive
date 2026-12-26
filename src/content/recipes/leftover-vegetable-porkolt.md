@@ -110,18 +110,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 863
-    protein_g: 5.5
+    energyKcal: 193
+    energyKj: 809
+    protein_g: 5.2
     fat_g: 11.4
     satFat_g: 1.2
-    carbs_g: 22.9
+    carbs_g: 22.6
     fiber_g: 9.5
-    sugar_g: 8
+    sugar_g: 8.7
     sodium_mg: 345
-    availableCarb_g: 13.4
+    availableCarb_g: 12.3
   glycemic:
-    gi: 31
+    gi: 32
     gl: 3
     giBand: low
     glBand: low
@@ -141,19 +141,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 97.5
-    nr: 107.8
-    lim: 10.3
+    nrf: 100.4
+    nr: 111.4
+    lim: 11
     penalties:
-      satFat: 3
+      satFat: 3.2
       freeSugar: 0
-      sodium: 7.3
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 44
+        pct: 48
       - name: "mixed root vegetables"
-        pct: 26
+        pct: 22
       - name: "onions"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,10 +162,10 @@ nutrition:
     vitA: 53
     copper: 46
     vitC: 41
-    vitE: 40
     manganese: 38
+    vitE: 33
     riboflavin: 28
-    niacin: 27
+    niacin: 26
     vitB6: 21
     pantothenicAcid: 20
     potassium: 15
@@ -177,7 +177,7 @@ nutrition:
     selenium: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 73.8
+    minimallyProcessedPct: 77.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -191,16 +191,16 @@ nutrition:
     ratios:
       oligos: 11.383
       fructose: 1.195
-      polyols: 4.878
+      polyols: 4.122
       lactose: 0
     perServing:
       fructan_g: 2.154
       gos_g: 0.123
       excessFructose_g: 0.179
       lactose_g: 0
-      sorbitol_g: 0.074
-      mannitol_g: 0.976
-      total_g: 3.505
+      sorbitol_g: 0.073
+      mannitol_g: 0.824
+      total_g: 3.353
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -58,8 +58,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 153
-    energyKj: 639
+    energyKcal: 144
+    energyKj: 604
     protein_g: 5.9
     fat_g: 1.4
     satFat_g: 0.2
@@ -88,19 +88,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.6
-    nr: 35.1
-    lim: 3.5
+    nrf: 33.4
+    nr: 37.1
+    lim: 3.7
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 91
+        pct: 90
       - name: "oat milk"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -108,12 +108,12 @@ nutrition:
     copper: 20
     niacin: 18
     selenium: 16
-    thiamin: 14
+    thiamin: 13
     magnesium: 12
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 91
+    minimallyProcessedPct: 90.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -142,7 +142,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

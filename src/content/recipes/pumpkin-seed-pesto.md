@@ -23,7 +23,7 @@ ingredients:
     grams: 129
     fdcId: 170556
     matchConfidence: high
-    cooking: raw
+    cooking: baked
   - raw: 48 g basil leaves
     quantity: 48
     unit: g
@@ -72,16 +72,16 @@ ingredients:
     item: olive oil
     grams: 108
     milliliters: 118.2944
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1470
+    energyKcal: 365
+    energyKj: 1527
     protein_g: 9.1
     fat_g: 34.5
-    satFat_g: 5.3
+    satFat_g: 5.6
     carbs_g: 5.8
     fiber_g: 2.5
     sugar_g: 0.9
@@ -108,34 +108,34 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.1
-    nr: 44.9
-    lim: 7.8
+    nrf: 35.9
+    nr: 43.9
+    lim: 8
     penalties:
-      satFat: 7.5
+      satFat: 7.7
       freeSugar: 0.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 54
+        pct: 53
       - name: "roasted pumpkin seeds"
-        pct: 41
+        pct: 42
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 210
+    vitK: 209
     manganese: 59
     copper: 46
     magnesium: 40
-    phosphorus: 28
+    vitE: 29
     vitC: 26
-    vitE: 26
-    niacin: 21
+    phosphorus: 23
     zinc: 21
-    iron: 20
-    thiamin: 19
-    folate: 13
+    niacin: 20
+    iron: 19
+    thiamin: 18
+    folate: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -151,30 +151,31 @@ nutrition:
     ratios:
       oligos: 3.594
       fructose: 0.157
-      polyols: 0.003
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.619
       gos_g: 0.242
       excessFructose_g: 0.024
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.885
+      total_g: 0.884
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -82,16 +82,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 456
-    energyKj: 1909
-    protein_g: 9.4
-    fat_g: 24.5
-    satFat_g: 5.6
-    carbs_g: 52.9
-    fiber_g: 7.3
-    sugar_g: 17.7
+    energyKcal: 446
+    energyKj: 1867
+    protein_g: 9.1
+    fat_g: 24.3
+    satFat_g: 5.5
+    carbs_g: 51.4
+    fiber_g: 7.1
+    sugar_g: 17.6
     sodium_mg: 6
-    availableCarb_g: 45.6
+    availableCarb_g: 44.3
   glycemic:
     gi: 56
     gl: 25
@@ -100,8 +100,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -113,20 +113,20 @@ nutrition:
     score: 4
     band: low
     nrf: 12.5
-    nr: 22.2
-    lim: 9.8
+    nr: 22.4
+    lim: 9.9
     penalties:
-      satFat: 6.1
-      freeSugar: 3.6
+      satFat: 6.2
+      freeSugar: 3.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 37
+        pct: 34
       - name: "walnuts"
-        pct: 27
+        pct: 28
       - name: "cold-pressed oil"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

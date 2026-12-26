@@ -64,11 +64,11 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp parsley leaves, fresh, roughly chopped
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: parsley leaves
     note: fresh, roughly chopped
-    grams: 7.5
-    milliliters: 29.5736
+    grams: 10.1
+    milliliters: 40
     fdcId: 170416
     matchConfidence: high
     cooking: raw
@@ -87,21 +87,21 @@ ingredients:
     item: olive oil
     grams: 9
     milliliters: 9.85784
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 985
+    energyKcal: 240
+    energyKj: 1002
     protein_g: 7.9
     fat_g: 9.7
-    satFat_g: 3
-    carbs_g: 32.6
+    satFat_g: 3.1
+    carbs_g: 32.5
     fiber_g: 4.8
     sugar_g: 8.3
-    sodium_mg: 298
-    availableCarb_g: 27.9
+    sodium_mg: 299
+    availableCarb_g: 27.7
   glycemic:
     gi: 55
     gl: 15
@@ -111,7 +111,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -122,34 +122,34 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.9
-    nr: 66.9
-    lim: 12
+    nrf: 55.6
+    nr: 67.5
+    lim: 11.9
     penalties:
       satFat: 6.5
       freeSugar: 0
-      sodium: 5.5
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 38
+        pct: 37
       - name: "kabocha squash"
-        pct: 20
+        pct: 21
       - name: "feta"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 55
-    vitC: 35
+    vitK: 72
+    vitC: 37
     manganese: 28
     vitE: 25
     copper: 20
     vitB6: 19
+    vitA: 18
     riboflavin: 18
     magnesium: 18
-    vitA: 17
-    folate: 16
+    folate: 17
     phosphorus: 14
     niacin: 13
     zinc: 13
@@ -158,7 +158,7 @@ nutrition:
     thiamin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 82.8
+    minimallyProcessedPct: 83.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -170,13 +170,13 @@ nutrition:
     load: 5.517
     estimatedShare: 1
     ratios:
-      oligos: 1.667
+      oligos: 1.666
       fructose: 1.128
       polyols: 5.517
       lactose: 0.005
     perServing:
-      fructan_g: 0.272
-      gos_g: 0.096
+      fructan_g: 0.271
+      gos_g: 0.097
       excessFructose_g: 0.169
       lactose_g: 0.005
       sorbitol_g: 0.009
@@ -188,11 +188,13 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

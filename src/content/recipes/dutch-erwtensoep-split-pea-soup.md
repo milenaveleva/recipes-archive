@@ -101,15 +101,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1254
+    energyKcal: 299
+    energyKj: 1251
     protein_g: 17.4
     fat_g: 1.5
     satFat_g: 0.3
     carbs_g: 58.6
     fiber_g: 9.3
     sugar_g: 6
-    sodium_mg: 1016
+    sodium_mg: 1017
     availableCarb_g: 49.2
   glycemic:
     gi: 32
@@ -131,13 +131,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 52.6
+    nrf: 38.4
+    nr: 54.2
     lim: 15.7
     penalties:
       satFat: 0.5
       freeSugar: 0.5
-      sodium: 14.7
+      sodium: 14.8
     coverage: 1
     energySources:
       - name: "green split peas"
@@ -149,26 +149,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 55
-    copper: 49
+    vitK: 57
+    copper: 52
     manganese: 44
-    thiamin: 35
-    niacin: 32
-    zinc: 22
-    pantothenicAcid: 21
-    phosphorus: 20
+    thiamin: 38
+    niacin: 33
+    pantothenicAcid: 27
+    zinc: 23
+    phosphorus: 22
+    folate: 19
     vitB6: 18
+    iron: 18
+    magnesium: 18
+    potassium: 18
     vitA: 17
-    folate: 17
-    iron: 17
-    magnesium: 17
-    potassium: 17
     selenium: 17
-    vitC: 15
-    riboflavin: 15
+    vitC: 16
+    riboflavin: 16
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 5.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -178,21 +178,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.633
+    load: 13.634
     estimatedShare: 0.509
     ratios:
-      oligos: 13.633
+      oligos: 13.634
       fructose: 0.833
-      polyols: 0.787
+      polyols: 1.289
       lactose: 0
     perServing:
       fructan_g: 2.421
       gos_g: 0.651
       excessFructose_g: 0.125
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.157
-      total_g: 3.355
+      sorbitol_g: 0.013
+      mannitol_g: 0.258
+      total_g: 3.468
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -200,10 +200,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

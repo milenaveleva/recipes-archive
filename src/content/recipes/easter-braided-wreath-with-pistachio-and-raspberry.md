@@ -128,8 +128,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 451
-    energyKj: 1887
+    energyKcal: 446
+    energyKj: 1868
     protein_g: 11
     fat_g: 17.6
     satFat_g: 2.6
@@ -158,21 +158,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.9
-    nr: 26.1
-    lim: 13.2
+    nrf: 13
+    nr: 26.3
+    lim: 13.3
     penalties:
       satFat: 2.9
-      freeSugar: 10
+      freeSugar: 10.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 39
       - name: "extra virgin olive oil"
         pct: 22
       - name: "honey"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -200,21 +200,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.86
+    load: 9.849
     estimatedShare: 0
     ratios:
       oligos: 3.685
-      fructose: 9.85
-      polyols: 0.01
+      fructose: 9.841
+      polyols: 0.008
       lactose: 0
     perServing:
       fructan_g: 0.592
       gos_g: 0.513
-      excessFructose_g: 1.477
+      excessFructose_g: 1.476
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.584
+      total_g: 2.583
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

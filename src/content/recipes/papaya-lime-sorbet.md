@@ -54,8 +54,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 98
-    energyKj: 411
+    energyKcal: 102
+    energyKj: 425
     protein_g: 0.6
     fat_g: 0.3
     satFat_g: 0.1
@@ -84,17 +84,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.4
-    nr: 111.2
-    lim: 30.8
+    nrf: 77.7
+    nr: 107.4
+    lim: 29.7
     penalties:
       satFat: 0.5
-      freeSugar: 29.9
+      freeSugar: 28.9
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "ripe papaya flesh"
-        pct: 50
+        pct: 49
       - name: "sugar"
         pct: 49
     version: NRF9.3 (vitamin E, free sugars)

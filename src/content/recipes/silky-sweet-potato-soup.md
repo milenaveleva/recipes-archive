@@ -87,19 +87,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 851
-    protein_g: 3.8
+    energyKcal: 193
+    energyKj: 809
+    protein_g: 3.6
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 48.8
-    fiber_g: 4.9
-    sugar_g: 13
+    carbs_g: 46.3
+    fiber_g: 4.6
+    sugar_g: 12.3
     sodium_mg: 72
-    availableCarb_g: 43.9
+    availableCarb_g: 41.7
   glycemic:
     gi: 45
-    gl: 19
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -118,17 +118,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.7
-    nr: 83.4
-    lim: 1.7
+    nrf: 85.2
+    nr: 87
+    lim: 1.8
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "sweet potatoes"
-        pct: 85
+        pct: 84
       - name: "sweet onion"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,17 +158,17 @@ nutrition:
     estimatedShare: 0
     ratios:
       oligos: 14.053
-      fructose: 0.057
+      fructose: 0.041
       polyols: 0
       lactose: 0.015
     perServing:
       fructan_g: 2.683
       gos_g: 0.128
-      excessFructose_g: 0.009
+      excessFructose_g: 0.006
       lactose_g: 0.015
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.834
+      total_g: 2.832
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -115,8 +115,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 963
-    energyKj: 4030
+    energyKcal: 965
+    energyKj: 4036
     protein_g: 41
     fat_g: 50.1
     satFat_g: 16.6
@@ -146,7 +146,7 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.9
+    nrf: 52
     nr: 68
     lim: 16.1
     penalties:
@@ -156,7 +156,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
-        pct: 26
+        pct: 27
       - name: "burrata"
         pct: 19
       - name: "Greek yogurt"
@@ -179,15 +179,15 @@ nutrition:
     vitB6: 43
     calcium: 43
     pantothenicAcid: 42
-    magnesium: 41
+    magnesium: 42
     iron: 34
     zinc: 34
     potassium: 32
     folate: 29
     choline: 15
   processing:
-    minimallyProcessedPct: 42.8
-    ultraProcessedPct: 26.4
+    minimallyProcessedPct: 42.5
+    ultraProcessedPct: 26.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -197,21 +197,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.381
-    estimatedShare: 0.128
+    load: 12.962
+    estimatedShare: 1
     ratios:
-      oligos: 6.381
+      oligos: 6.41
       fructose: 4.119
-      polyols: 2.5
-      lactose: 5.029
+      polyols: 12.962
+      lactose: 7.117
     perServing:
-      fructan_g: 1.222
+      fructan_g: 1.227
       gos_g: 0.255
       excessFructose_g: 0.618
-      lactose_g: 5.029
-      sorbitol_g: 0
-      mannitol_g: 0.5
-      total_g: 7.624
+      lactose_g: 7.117
+      sorbitol_g: 0.268
+      mannitol_g: 2.593
+      total_g: 12.079
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -221,7 +221,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -113,8 +113,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1831
+    energyKcal: 439
+    energyKj: 1837
     protein_g: 7.9
     fat_g: 35.7
     satFat_g: 14.2
@@ -166,8 +166,8 @@ nutrition:
     manganese: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 25.5
-    ultraProcessedPct: 55.4
+    minimallyProcessedPct: 26
+    ultraProcessedPct: 55.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -111,8 +111,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1084
+    energyKcal: 265
+    energyKj: 1107
     protein_g: 2.8
     fat_g: 12.8
     satFat_g: 3.1
@@ -139,14 +139,14 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -3.8
-    nr: 18.1
-    lim: 21.9
+    nrf: -3.7
+    nr: 17.7
+    lim: 21.4
     penalties:
-      satFat: 6.1
-      freeSugar: 14.1
+      satFat: 5.9
+      freeSugar: 13.8
       sodium: 1.7
     coverage: 1
     energySources:
@@ -154,7 +154,7 @@ nutrition:
         pct: 28
       - name: "brown rice flour"
         pct: 18
-      - name: "light brown sugar"
+      - name: "mini semisweet chocolate chips"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -164,8 +164,8 @@ nutrition:
     vitE: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 88.9
-    ultraProcessedPct: 11.1
+    minimallyProcessedPct: 87.9
+    ultraProcessedPct: 12.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -180,16 +180,16 @@ nutrition:
     ratios:
       oligos: 0.491
       fructose: 0.071
-      polyols: 0
+      polyols: 0.017
       lactose: 0
     perServing:
       fructan_g: 0.095
       gos_g: 0.011
       excessFructose_g: 0.011
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.117
+      total_g: 0.12
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

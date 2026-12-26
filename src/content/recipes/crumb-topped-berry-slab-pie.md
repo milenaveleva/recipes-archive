@@ -33,7 +33,7 @@ ingredients:
     item: strawberries
     note: hulled and quartered
     grams: 455
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 170 g raspberries
@@ -118,7 +118,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 30
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
   - raw: 1/4 tsp ground cinnamon
@@ -134,15 +134,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 175
-    energyKj: 732
+    energyKj: 733
     protein_g: 1.7
     fat_g: 8.3
     satFat_g: 2.8
-    carbs_g: 24.3
+    carbs_g: 24.2
     fiber_g: 1.8
-    sugar_g: 11.7
+    sugar_g: 11.8
     sodium_mg: 50
-    availableCarb_g: 22.5
+    availableCarb_g: 22.4
   glycemic:
     gi: 61
     gl: 14
@@ -163,9 +163,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -2
-    nr: 18
-    lim: 20
+    nrf: -0.7
+    nr: 19.2
+    lim: 19.9
     penalties:
       satFat: 7.9
       freeSugar: 10.8
@@ -177,12 +177,12 @@ nutrition:
       - name: "sugar"
         pct: 14
       - name: "light brown sugar"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 11
-    vitC: 10
+    manganese: 13
+    vitC: 12
   processing:
     minimallyProcessedPct: 43.1
     ultraProcessedPct: 56.9
@@ -192,24 +192,24 @@ nutrition:
       - "shortcrust pastry dough"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.667
+    load: 0.444
     estimatedShare: 0
     ratios:
-      oligos: 0.443
-      fructose: 0.667
+      oligos: 0.444
+      fructose: 0.335
       polyols: 0.027
       lactose: 0
     perServing:
-      fructan_g: 0.076
+      fructan_g: 0.077
       gos_g: 0.057
-      excessFructose_g: 0.1
+      excessFructose_g: 0.05
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.005
-      total_g: 0.238
+      total_g: 0.189
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -223,7 +223,9 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

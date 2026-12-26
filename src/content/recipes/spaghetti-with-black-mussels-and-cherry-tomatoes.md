@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 180
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: medium
     cooking: fried
   - raw: 1 clove garlic
@@ -56,7 +56,7 @@ ingredients:
   - raw: zest of 1 organic lemon
     item: zest of 1 organic lemon
     grams: 6
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -70,19 +70,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1968
-    protein_g: 18
-    fat_g: 16.8
-    satFat_g: 2.4
-    carbs_g: 66.5
-    fiber_g: 9.3
-    sugar_g: 5.8
-    sodium_mg: 151
-    availableCarb_g: 57.2
+    energyKcal: 463
+    energyKj: 1936
+    protein_g: 16.7
+    fat_g: 16.9
+    satFat_g: 2.5
+    carbs_g: 65.5
+    fiber_g: 9
+    sugar_g: 6.4
+    sodium_mg: 149
+    availableCarb_g: 56.4
   glycemic:
-    gi: 51
-    gl: 29
+    gi: 50
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -101,11 +101,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.6
-    nr: 42.6
-    lim: 4
+    nrf: 40.3
+    nr: 44.4
+    lim: 4.1
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 0
       sodium: 1.4
     coverage: 1
@@ -115,27 +115,28 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "black mussels"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 225
     manganese: 176
     selenium: 150
-    niacin: 54
+    niacin: 52
     copper: 50
-    vitC: 33
+    vitC: 38
     zinc: 31
     thiamin: 28
     magnesium: 28
     phosphorus: 27
-    vitE: 26
-    iron: 25
-    riboflavin: 20
+    vitE: 25
+    iron: 24
     pantothenicAcid: 20
-    folate: 18
+    riboflavin: 19
     vitB6: 17
+    folate: 17
     potassium: 11
+    vitA: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -150,22 +151,21 @@ nutrition:
     estimatedShare: 0.261
     ratios:
       oligos: 2.402
-      fructose: 2.187
+      fructose: 2.166
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.502
       gos_g: 0.034
-      excessFructose_g: 0.328
+      excessFructose_g: 0.325
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.864
+      total_g: 0.861
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -173,6 +173,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

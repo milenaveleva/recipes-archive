@@ -128,23 +128,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1546
-    protein_g: 12.7
+    energyKcal: 362
+    energyKj: 1514
+    protein_g: 12.4
     fat_g: 21.4
     satFat_g: 7.4
-    carbs_g: 34.6
-    fiber_g: 4.2
-    sugar_g: 9.1
+    carbs_g: 32
+    fiber_g: 4
+    sugar_g: 8.8
     sodium_mg: 743
-    availableCarb_g: 30.4
+    availableCarb_g: 28
   glycemic:
     gi: 59
-    gl: 17
+    gl: 16
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 3
@@ -159,21 +159,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30
-    nr: 49.5
-    lim: 19.5
+    nrf: 30.1
+    nr: 50
+    lim: 19.9
     penalties:
-      satFat: 10
+      satFat: 10.2
       freeSugar: 0.8
-      sodium: 8.7
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "feta"
-        pct: 27
+        pct: 28
       - name: "new potatoes"
-        pct: 22
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -187,8 +187,8 @@ nutrition:
     phosphorus: 23
     potassium: 23
     folate: 22
-    vitE: 20
     zinc: 20
+    vitE: 19
     pantothenicAcid: 17
     magnesium: 17
     manganese: 16
@@ -198,7 +198,7 @@ nutrition:
     selenium: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 72.1
+    minimallyProcessedPct: 71.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -207,21 +207,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.405
+    load: 5.401
     estimatedShare: 0.014
     ratios:
-      oligos: 5.405
+      oligos: 5.401
       fructose: 2.681
       polyols: 1.152
       lactose: 0.011
     perServing:
-      fructan_g: 1.013
+      fructan_g: 1.012
       gos_g: 0.068
       excessFructose_g: 0.402
       lactose_g: 0.011
       sorbitol_g: 0.23
       mannitol_g: 0
-      total_g: 1.725
+      total_g: 1.724
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -231,8 +231,8 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

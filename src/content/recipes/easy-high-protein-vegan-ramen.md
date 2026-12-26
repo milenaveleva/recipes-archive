@@ -191,23 +191,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1432
+    energyKcal: 335
+    energyKj: 1403
     protein_g: 22.8
     fat_g: 9.1
     satFat_g: 1.3
-    carbs_g: 48.2
+    carbs_g: 47.1
     fiber_g: 13.2
     sugar_g: 10.4
-    sodium_mg: 430
-    availableCarb_g: 35
+    sodium_mg: 438
+    availableCarb_g: 33.9
   glycemic:
     gi: 38
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: 0
@@ -215,20 +215,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.024
   balance:
     score: 7
     band: moderate
-    nrf: 65.9
-    nr: 74.5
-    lim: 8.6
+    nrf: 68.8
+    nr: 77.7
+    lim: 8.9
     penalties:
       satFat: 2
       freeSugar: 1.2
-      sodium: 5.5
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "whole-wheat ramen noodles"
@@ -240,27 +240,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 102
-    copper: 89
-    niacin: 71
-    thiamin: 69
-    selenium: 63
-    folate: 56
-    magnesium: 48
-    vitK: 46
-    pantothenicAcid: 45
-    zinc: 39
-    riboflavin: 37
-    phosphorus: 37
-    vitB6: 36
-    iron: 25
-    vitC: 24
-    potassium: 24
+    manganese: 105
+    copper: 90
+    thiamin: 75
+    niacin: 72
+    selenium: 64
+    folate: 62
+    pantothenicAcid: 52
+    vitB6: 51
+    magnesium: 49
+    vitK: 47
+    riboflavin: 43
+    zinc: 40
+    phosphorus: 39
+    vitC: 26
+    iron: 26
+    potassium: 25
     vitA: 21
     calcium: 11
   processing:
-    minimallyProcessedPct: 72.2
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 73.3
+    ultraProcessedPct: 2.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -270,21 +270,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.988
+    load: 12.983
     estimatedShare: 0.223
     ratios:
-      oligos: 12.988
+      oligos: 12.983
       fructose: 2.154
-      polyols: 0.912
+      polyols: 0.712
       lactose: 0
     perServing:
-      fructan_g: 2.129
-      gos_g: 0.701
+      fructan_g: 2.128
+      gos_g: 0.7
       excessFructose_g: 0.323
       lactose_g: 0
-      sorbitol_g: 0.058
-      mannitol_g: 0.182
-      total_g: 3.393
+      sorbitol_g: 0.056
+      mannitol_g: 0.142
+      total_g: 3.349
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
@@ -295,7 +295,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

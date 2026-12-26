@@ -99,8 +99,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 57
-    energyKj: 238
+    energyKcal: 59
+    energyKj: 245
     protein_g: 3.6
     fat_g: 0.7
     satFat_g: 0.1
@@ -130,20 +130,20 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 194.4
-    nr: 207.7
-    lim: 13.3
+    nrf: 191.7
+    nr: 204.6
+    lim: 12.9
     penalties:
-      satFat: 1.1
-      freeSugar: 10.6
+      satFat: 1
+      freeSugar: 10.3
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "head cauliflower"
-        pct: 60
+        pct: 58
       - name: "raw honey"
-        pct: 19
-      - name: "curry powder"
+        pct: 20
+      - name: "paprika"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -171,18 +171,18 @@ nutrition:
     load: 20.423
     estimatedShare: 0.001
     ratios:
-      oligos: 2.63
+      oligos: 2.64
       fructose: 2.478
       polyols: 20.423
       lactose: 0
     perServing:
-      fructan_g: 0.5
+      fructan_g: 0.502
       gos_g: 0.026
       excessFructose_g: 0.372
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 4.085
-      total_g: 4.988
+      total_g: 4.99
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

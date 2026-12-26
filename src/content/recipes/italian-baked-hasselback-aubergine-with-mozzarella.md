@@ -111,9 +111,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 624
-    energyKj: 2611
-    protein_g: 30.4
+    energyKcal: 611
+    energyKj: 2558
+    protein_g: 29.1
     fat_g: 46.2
     satFat_g: 19.7
     carbs_g: 25.5
@@ -143,12 +143,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 22.7
-    nr: 50.9
-    lim: 28.2
+    nr: 51.5
+    lim: 28.8
     penalties:
-      satFat: 15.8
+      satFat: 16.1
       freeSugar: 0
-      sodium: 12.5
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -156,14 +156,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 29
       - name: "Parmesan"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 51
     manganese: 50
     vitK: 49
-    niacin: 49
+    niacin: 48
     riboflavin: 47
     vitE: 44
     vitB12: 44
@@ -180,7 +180,7 @@ nutrition:
     magnesium: 21
     thiamin: 16
   processing:
-    minimallyProcessedPct: 46.2
+    minimallyProcessedPct: 46.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -194,16 +194,16 @@ nutrition:
     ratios:
       oligos: 4.066
       fructose: 1.06
-      polyols: 1.65
+      polyols: 0
       lactose: 0.376
     perServing:
       fructan_g: 0.798
       gos_g: 0.016
       excessFructose_g: 0.159
       lactose_g: 0.376
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.678
+      total_g: 1.348
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -211,7 +211,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

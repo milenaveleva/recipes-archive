@@ -82,8 +82,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 316
-    energyKj: 1324
+    energyKcal: 323
+    energyKj: 1351
     protein_g: 5.6
     fat_g: 5.7
     satFat_g: 2
@@ -112,19 +112,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.7
-    nr: 32.5
-    lim: 11.9
+    nrf: 20.2
+    nr: 31.9
+    lim: 11.6
     penalties:
-      satFat: 3.1
-      freeSugar: 7.4
+      satFat: 3
+      freeSugar: 7.2
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "oat milk"
         pct: 38
       - name: "ripe banana"
-        pct: 33
+        pct: 34
       - name: "cocoa powder"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -143,7 +143,7 @@ nutrition:
     vitC: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 61.6
+    minimallyProcessedPct: 62.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -157,16 +157,16 @@ nutrition:
     ratios:
       oligos: 2.623
       fructose: 0.001
-      polyols: 0
+      polyols: 0.084
       lactose: 0
     perServing:
       fructan_g: 0.499
       gos_g: 0.088
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.017
       mannitol_g: 0
-      total_g: 0.587
+      total_g: 0.604
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

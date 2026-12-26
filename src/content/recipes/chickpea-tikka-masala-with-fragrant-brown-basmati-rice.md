@@ -133,16 +133,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 681
-    energyKj: 2848
-    protein_g: 25.9
+    energyKcal: 674
+    energyKj: 2820
+    protein_g: 25.7
     fat_g: 15.8
     satFat_g: 2.8
-    carbs_g: 116.4
+    carbs_g: 115.3
     fiber_g: 15.4
-    sugar_g: 21.7
+    sugar_g: 21.5
     sodium_mg: 408
-    availableCarb_g: 100.3
+    availableCarb_g: 99.2
   glycemic:
     gi: 58
     gl: 56
@@ -152,7 +152,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -164,8 +164,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.4
-    nr: 65.1
+    nrf: 60.3
+    nr: 65
     lim: 4.7
     penalties:
       satFat: 2.1
@@ -174,11 +174,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 41
+        pct: 42
       - name: "chickpeas"
-        pct: 24
+        pct: 22
       - name: "canned chopped tomatoes"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -186,13 +186,13 @@ nutrition:
     vitC: 127
     copper: 108
     niacin: 86
-    vitE: 54
     thiamin: 52
     vitB6: 52
+    vitE: 49
     iron: 49
     folate: 47
+    pantothenicAcid: 46
     magnesium: 46
-    pantothenicAcid: 42
     phosphorus: 42
     selenium: 39
     zinc: 35
@@ -204,7 +204,7 @@ nutrition:
     choline: 16
     calcium: 15
   processing:
-    minimallyProcessedPct: 90.6
+    minimallyProcessedPct: 89.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -219,15 +219,15 @@ nutrition:
       oligos: 14.593
       fructose: 5.269
       polyols: 0.134
-      lactose: 1.304
+      lactose: 2
     perServing:
       fructan_g: 2.671
       gos_g: 0.493
       excessFructose_g: 0.79
-      lactose_g: 1.304
+      lactose_g: 2
       sorbitol_g: 0.027
       mannitol_g: 0
-      total_g: 5.285
+      total_g: 5.981
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

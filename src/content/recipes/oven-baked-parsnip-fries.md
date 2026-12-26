@@ -42,8 +42,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 539
+    energyKcal: 127
+    energyKj: 533
     protein_g: 1.8
     fat_g: 7.1
     satFat_g: 0.9
@@ -51,10 +51,10 @@ nutrition:
     fiber_g: 4.7
     sugar_g: 6.4
     sodium_mg: 19
-    availableCarb_g: 10.7
+    availableCarb_g: 11.7
   glycemic:
     gi: 52
-    gl: 5
+    gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -73,11 +73,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.3
-    nr: 49.6
+    nrf: 45.8
+    nr: 50.2
     lim: 4.3
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 0
       sodium: 0.7
     coverage: 1
@@ -127,8 +127,8 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

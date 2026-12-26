@@ -162,16 +162,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1708
-    protein_g: 10.5
+    energyKcal: 406
+    energyKj: 1700
+    protein_g: 10.4
     fat_g: 5
     satFat_g: 0.9
-    carbs_g: 83.5
+    carbs_g: 83.3
     fiber_g: 6.5
-    sugar_g: 8
+    sugar_g: 7.9
     sodium_mg: 562
-    availableCarb_g: 76.7
+    availableCarb_g: 76.4
   glycemic:
     gi: 64
     gl: 47
@@ -193,9 +193,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
+    nrf: 44.6
     nr: 51.9
-    lim: 7.3
+    lim: 7.4
     penalties:
       satFat: 1.1
       freeSugar: 0.3
@@ -218,16 +218,16 @@ nutrition:
     niacin: 21
     vitB6: 21
     iron: 19
-    vitE: 15
     thiamin: 15
+    vitE: 14
     folate: 14
     vitA: 13
     riboflavin: 13
     potassium: 13
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 95.6
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 95.3
+    ultraProcessedPct: 2.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -256,7 +256,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -128,8 +128,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 739
+    energyKcal: 179
+    energyKj: 750
     protein_g: 3.6
     fat_g: 6.9
     satFat_g: 2.1
@@ -152,23 +152,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 12.4
-    nr: 26.6
-    lim: 14.2
+    nrf: 12.2
+    nr: 26.2
+    lim: 14
     penalties:
-      satFat: 6
-      freeSugar: 6.6
+      satFat: 5.9
+      freeSugar: 6.5
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 26
+        pct: 25
       - name: "walnuts"
         pct: 20
       - name: "brown rice flour"
@@ -185,8 +185,8 @@ nutrition:
     niacin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 91.1
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 90.6
+    ultraProcessedPct: 9.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,21 +196,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.457
+    load: 2.471
     estimatedShare: 0
     ratios:
       oligos: 0.778
       fructose: 2.457
-      polyols: 0
+      polyols: 0.013
       lactose: 0
     perServing:
       fructan_g: 0.145
       gos_g: 0.057
       excessFructose_g: 0.369
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.57
+      total_g: 0.573
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

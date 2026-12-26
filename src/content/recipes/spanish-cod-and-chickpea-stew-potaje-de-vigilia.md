@@ -145,23 +145,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1790
-    protein_g: 40.4
-    fat_g: 15.9
+    energyKcal: 392
+    energyKj: 1641
+    protein_g: 33.6
+    fat_g: 15.8
     satFat_g: 2.7
-    carbs_g: 33.4
+    carbs_g: 32.5
     fiber_g: 7.3
-    sugar_g: 8.3
-    sodium_mg: 634
-    availableCarb_g: 26.1
+    sugar_g: 8.1
+    sodium_mg: 636
+    availableCarb_g: 25.2
   glycemic:
     gi: 33
-    gl: 8
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -2
@@ -169,54 +169,54 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
     score: 7
     band: moderate
-    nrf: 56.6
-    nr: 66.3
-    lim: 9.7
+    nrf: 58.1
+    nr: 68.7
+    lim: 10.6
     penalties:
-      satFat: 3.1
+      satFat: 3.4
       freeSugar: 0.1
-      sodium: 6.4
+      sodium: 7
     coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 32
-      - name: "cod fillet"
-        pct: 27
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
+      - name: "cod fillet"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 212
-    manganese: 93
-    niacin: 52
-    folate: 43
+    manganese: 95
+    folate: 46
+    niacin: 45
     copper: 41
-    vitE: 37
     vitA: 34
-    magnesium: 27
+    vitE: 33
+    magnesium: 28
+    iron: 26
+    potassium: 26
     riboflavin: 25
     vitB6: 25
-    iron: 25
-    potassium: 25
     choline: 21
+    vitC: 20
     thiamin: 19
-    vitC: 18
-    pantothenicAcid: 18
+    pantothenicAcid: 19
+    selenium: 17
     zinc: 16
-    selenium: 16
     phosphorus: 15
     calcium: 10
   processing:
-    minimallyProcessedPct: 94.8
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 93.9
+    ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

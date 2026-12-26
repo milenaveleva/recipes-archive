@@ -130,17 +130,17 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1735
+    energyKcal: 417
+    energyKj: 1743
     protein_g: 8.8
-    fat_g: 29.1
+    fat_g: 28.8
     satFat_g: 7.7
     carbs_g: 31.1
     fiber_g: 3.3
@@ -168,12 +168,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.6
-    nr: 33.2
-    lim: 15.5
+    nrf: 17.5
+    nr: 32.9
+    lim: 15.4
     penalties:
       satFat: 9.3
-      freeSugar: 4
+      freeSugar: 3.9
       sodium: 2.2
     coverage: 1
     energySources:
@@ -211,21 +211,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.55
-    estimatedShare: 0
+    load: 5.684
+    estimatedShare: 0.031
     ratios:
-      oligos: 1.198
+      oligos: 1.201
       fructose: 5.55
-      polyols: 0.25
+      polyols: 1.296
       lactose: 0.891
     perServing:
-      fructan_g: 0.242
+      fructan_g: 0.243
       gos_g: 0.08
       excessFructose_g: 0.832
       lactose_g: 0.891
-      sorbitol_g: 0
-      mannitol_g: 0.05
-      total_g: 2.096
+      sorbitol_g: 0.027
+      mannitol_g: 0.259
+      total_g: 2.332
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

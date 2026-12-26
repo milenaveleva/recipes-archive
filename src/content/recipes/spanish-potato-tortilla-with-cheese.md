@@ -72,9 +72,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2103
-    protein_g: 16.8
+    energyKcal: 498
+    energyKj: 2082
+    protein_g: 16.4
     fat_g: 34.8
     satFat_g: 8.3
     carbs_g: 31.7
@@ -96,23 +96,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 33.4
-    nr: 44.3
-    lim: 10.9
+    nrf: 30.5
+    nr: 41.4
+    lim: 11
     penalties:
-      satFat: 8.2
+      satFat: 8.3
       freeSugar: 0
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 41
+        pct: 42
       - name: "potatoes"
         pct: 23
       - name: "sliced Edam cheese"
@@ -120,12 +120,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 67
+    vitE: 51
     selenium: 36
     vitB6: 34
     vitC: 30
     riboflavin: 29
-    niacin: 28
+    niacin: 27
     choline: 27
     phosphorus: 27
     copper: 26
@@ -141,8 +141,8 @@ nutrition:
     thiamin: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 82.1
-    ultraProcessedPct: 17.9
+    minimallyProcessedPct: 82.5
+    ultraProcessedPct: 17.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -171,10 +171,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

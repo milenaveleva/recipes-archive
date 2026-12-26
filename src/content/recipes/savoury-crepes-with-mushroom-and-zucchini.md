@@ -130,9 +130,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 491
-    energyKj: 2053
-    protein_g: 21.1
+    energyKcal: 480
+    energyKj: 2009
+    protein_g: 20.7
     fat_g: 23.4
     satFat_g: 7.9
     carbs_g: 50.2
@@ -161,21 +161,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.1
-    nr: 39.7
-    lim: 10.6
+    nrf: 28.7
+    nr: 39.4
+    lim: 10.8
     penalties:
-      satFat: 8.1
+      satFat: 8.3
       freeSugar: 0
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 38
+        pct: 36
       - name: "trappista cheese"
         pct: 20
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -188,9 +188,9 @@ nutrition:
     zinc: 36
     pantothenicAcid: 33
     thiamin: 27
-    vitE: 25
     magnesium: 25
     vitB6: 22
+    vitE: 21
     vitB12: 19
     calcium: 19
     iron: 19
@@ -200,8 +200,8 @@ nutrition:
     folate: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 69.6
-    ultraProcessedPct: 23.4
+    minimallyProcessedPct: 69.4
+    ultraProcessedPct: 23.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -212,12 +212,12 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.187
+    load: 9.185
     estimatedShare: 0
     ratios:
-      oligos: 9.187
+      oligos: 9.185
       fructose: 1.053
-      polyols: 5.248
+      polyols: 5.604
       lactose: 0.068
     perServing:
       fructan_g: 1.776
@@ -225,8 +225,8 @@ nutrition:
       excessFructose_g: 0.158
       lactose_g: 0.068
       sorbitol_g: 0.057
-      mannitol_g: 1.05
-      total_g: 3.455
+      mannitol_g: 1.121
+      total_g: 3.526
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

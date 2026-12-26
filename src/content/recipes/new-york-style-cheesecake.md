@@ -33,7 +33,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 908 g lactose-free cream cheese, at room temperature
@@ -101,7 +101,7 @@ ingredients:
     item: small strawberries
     note: hulled
     grams: 680
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
   - raw: 225 g strawberries, finely chopped, for the glaze
@@ -111,7 +111,7 @@ ingredients:
     item: strawberries
     note: finely chopped, for the glaze
     grams: 225
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: boiled
   - raw: 50 g sugar
@@ -159,15 +159,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 241
-    energyKj: 1010
-    protein_g: 5.8
+    energyKj: 1007
+    protein_g: 5.6
     fat_g: 16.3
     satFat_g: 8.2
-    carbs_g: 18.7
+    carbs_g: 18.5
     fiber_g: 1.6
-    sugar_g: 11.7
-    sodium_mg: 192
-    availableCarb_g: 17.1
+    sugar_g: 11.8
+    sodium_mg: 191
+    availableCarb_g: 17
   glycemic:
     gi: 51
     gl: 9
@@ -188,32 +188,32 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.6
-    nr: 31.9
-    lim: 27.4
+    nrf: 7.3
+    nr: 34.8
+    lim: 27.5
     penalties:
-      satFat: 17
+      satFat: 17.1
       freeSugar: 6.9
       sodium: 3.5
     coverage: 1
     energySources:
       - name: "lactose-free cream cheese"
         pct: 54
-      - name: "graham crackers"
-        pct: 13
       - name: "sugar"
+        pct: 14
+      - name: "graham crackers"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 24
+    vitC: 31
     vitA: 14
     selenium: 14
     manganese: 14
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 31.3
-    ultraProcessedPct: 56.2
+    minimallyProcessedPct: 31.4
+    ultraProcessedPct: 56
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,24 +221,24 @@ nutrition:
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.138
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.258
     estimatedShare: 0
     ratios:
       oligos: 0.247
-      fructose: 1.138
+      fructose: 0.258
       polyols: 0
       lactose: 0.017
     perServing:
       fructan_g: 0.031
       gos_g: 0.043
-      excessFructose_g: 0.171
+      excessFructose_g: 0.039
       lactose_g: 0.017
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.262
+      total_g: 0.13
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

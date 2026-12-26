@@ -70,19 +70,19 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 171
-    energyKj: 715
+    energyKcal: 179
+    energyKj: 747
     protein_g: 15
     fat_g: 10.8
     satFat_g: 1.5
-    carbs_g: 6.6
+    carbs_g: 6.4
     fiber_g: 2.2
     sugar_g: 1.1
     sodium_mg: 13
-    availableCarb_g: 4.4
+    availableCarb_g: 4.2
   glycemic:
-    gi: 83
-    gl: 4
+    gi: 82
+    gl: 3
     giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.5
-    nr: 72.2
-    lim: 4.6
+    nrf: 64.6
+    nr: 69.1
+    lim: 4.4
     penalties:
-      satFat: 4.3
+      satFat: 4.1
       freeSugar: 0
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 72
+        pct: 73
       - name: "avocado oil"
         pct: 17
       - name: "cornstarch"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -131,7 +131,7 @@ nutrition:
     magnesium: 12
     vitE: 10
   processing:
-    minimallyProcessedPct: 28.4
+    minimallyProcessedPct: 26.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -145,7 +145,7 @@ nutrition:
     ratios:
       oligos: 0.607
       fructose: 0.017
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.037
@@ -160,9 +160,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

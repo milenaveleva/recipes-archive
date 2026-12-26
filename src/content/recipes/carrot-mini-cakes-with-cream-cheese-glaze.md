@@ -99,8 +99,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1081
+    energyKcal: 261
+    energyKj: 1092
     protein_g: 8
     fat_g: 11.3
     satFat_g: 5.8
@@ -130,21 +130,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.1
-    nr: 47
-    lim: 25.9
+    nrf: 20.9
+    nr: 46.5
+    lim: 25.6
     penalties:
-      satFat: 11.3
-      freeSugar: 9.6
-      sodium: 5
+      satFat: 11.2
+      freeSugar: 9.5
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "plain cream cheese"
-        pct: 34
+        pct: 33
       - name: "whole-grain spelt flour"
         pct: 27
       - name: "honey"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -160,8 +160,8 @@ nutrition:
     vitB12: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 66.4
-    ultraProcessedPct: 33.6
+    minimallyProcessedPct: 66.7
+    ultraProcessedPct: 33.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -171,27 +171,26 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.217
-    estimatedShare: 0
+    load: 5.405
+    estimatedShare: 0.046
     ratios:
-      oligos: 1.333
+      oligos: 1.337
       fructose: 5.217
-      polyols: 0.35
+      polyols: 1.815
       lactose: 0.891
     perServing:
-      fructan_g: 0.272
+      fructan_g: 0.273
       gos_g: 0.085
       excessFructose_g: 0.783
       lactose_g: 0.891
-      sorbitol_g: 0
-      mannitol_g: 0.07
-      total_g: 2.101
+      sorbitol_g: 0.038
+      mannitol_g: 0.363
+      total_g: 2.432
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

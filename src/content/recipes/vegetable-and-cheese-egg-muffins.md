@@ -74,9 +74,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 710
-    protein_g: 12.4
+    energyKcal: 167
+    energyKj: 699
+    protein_g: 12.3
     fat_g: 11
     satFat_g: 4.3
     carbs_g: 5
@@ -104,17 +104,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.6
-    nr: 48.6
-    lim: 18.1
+    nrf: 30.9
+    nr: 49.3
+    lim: 18.3
     penalties:
-      satFat: 12.7
+      satFat: 12.9
       freeSugar: 0
       sodium: 5.4
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 63
+        pct: 62
       - name: "grated cheddar"
         pct: 24
       - name: "oat milk"
@@ -134,8 +134,8 @@ nutrition:
     zinc: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 64.2
-    ultraProcessedPct: 23.7
+    minimallyProcessedPct: 63.5
+    ultraProcessedPct: 24
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

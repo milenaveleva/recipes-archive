@@ -154,7 +154,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -175,23 +175,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1204
-    protein_g: 19.6
+    energyKcal: 281
+    energyKj: 1174
+    protein_g: 19.3
     fat_g: 2.1
     satFat_g: 0.4
-    carbs_g: 55.9
-    fiber_g: 15.3
-    sugar_g: 7.3
+    carbs_g: 54.3
+    fiber_g: 15.2
+    sugar_g: 6.4
     sodium_mg: 466
-    availableCarb_g: 39.2
+    availableCarb_g: 37.8
   glycemic:
     gi: 35
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -7
@@ -206,13 +206,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.5
-    nr: 91.4
-    lim: 7.9
+    nrf: 85.2
+    nr: 93.3
+    lim: 8.1
     penalties:
-      satFat: 0.6
+      satFat: 0.7
       freeSugar: 0.2
-      sodium: 7
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "white beans"
@@ -230,7 +230,7 @@ nutrition:
     copper: 61
     thiamin: 60
     folate: 57
-    niacin: 33
+    niacin: 32
     magnesium: 28
     zinc: 27
     iron: 25
@@ -243,7 +243,7 @@ nutrition:
     choline: 16
     calcium: 12
   processing:
-    minimallyProcessedPct: 81.6
+    minimallyProcessedPct: 81.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -252,21 +252,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.085
-    estimatedShare: 0.554
+    load: 29.004
+    estimatedShare: 0.552
     ratios:
-      oligos: 29.085
-      fructose: 0.781
+      oligos: 29.004
+      fructose: 0.779
       polyols: 14.085
       lactose: 0
     perServing:
-      fructan_g: 4.737
+      fructan_g: 4.72
       gos_g: 1.404
       excessFructose_g: 0.117
       lactose_g: 0
-      sorbitol_g: 0.002
+      sorbitol_g: 0
       mannitol_g: 2.817
-      total_g: 9.077
+      total_g: 9.058
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -274,7 +274,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

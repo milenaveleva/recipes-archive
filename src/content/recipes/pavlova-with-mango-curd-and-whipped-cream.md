@@ -124,18 +124,18 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1405
+    energyKcal: 341
+    energyKj: 1428
     protein_g: 4.7
     fat_g: 17
     satFat_g: 2.8
-    carbs_g: 44.1
-    fiber_g: 0.8
-    sugar_g: 38.9
+    carbs_g: 42.7
+    fiber_g: 0.7
+    sugar_g: 37.9
     sodium_mg: 46
-    availableCarb_g: 43.2
+    availableCarb_g: 42
   glycemic:
-    gi: 61
+    gi: 62
     gl: 26
     giBand: medium
     glBand: high
@@ -143,7 +143,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -155,16 +155,16 @@ nutrition:
     score: 2
     band: poor
     nrf: -1
-    nr: 23.8
-    lim: 24.8
+    nr: 23.3
+    lim: 24.2
     penalties:
-      satFat: 4.2
-      freeSugar: 20
+      satFat: 4.1
+      freeSugar: 19.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 36
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 29
       - name: "plant-based whipping cream"
@@ -179,8 +179,8 @@ nutrition:
     choline: 11
     copper: 11
   processing:
-    minimallyProcessedPct: 88.7
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 88.8
+    ultraProcessedPct: 11.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -71,7 +71,7 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45.6
+    grams: 47.3
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
@@ -96,26 +96,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1031
-    energyKj: 4314
+    energyKcal: 1032
+    energyKj: 4319
     protein_g: 39.2
-    fat_g: 68.7
-    satFat_g: 21
-    carbs_g: 70.8
+    fat_g: 69.5
+    satFat_g: 21.1
+    carbs_g: 68.2
     fiber_g: 11.4
-    sugar_g: 5.3
+    sugar_g: 5.2
     sodium_mg: 530
-    availableCarb_g: 59.4
+    availableCarb_g: 56.8
   glycemic:
     gi: 48
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -127,8 +127,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.3
-    nr: 29.7
+    nrf: 17.5
+    nr: 29.9
     lim: 12.4
     penalties:
       satFat: 10.2
@@ -151,11 +151,11 @@ nutrition:
     niacin: 73
     vitK: 57
     vitB6: 52
+    vitE: 44
     thiamin: 44
     phosphorus: 44
-    vitE: 43
     calcium: 39
-    magnesium: 37
+    magnesium: 39
     zinc: 36
     vitA: 27
     iron: 25
@@ -165,7 +165,7 @@ nutrition:
     vitB12: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 70.6
+    minimallyProcessedPct: 70.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -180,15 +180,15 @@ nutrition:
       oligos: 8.971
       fructose: 0.883
       polyols: 0.044
-      lactose: 1.14
+      lactose: 1.29
     perServing:
       fructan_g: 0.732
       gos_g: 1.78
       excessFructose_g: 0.133
-      lactose_g: 1.14
+      lactose_g: 1.29
       sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 3.793
+      total_g: 3.943
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

@@ -41,7 +41,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 250
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: fried
   - raw: 3 cloves garlic
@@ -105,18 +105,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 1998
+    energyKcal: 474
+    energyKj: 1984
     protein_g: 18.2
-    fat_g: 18.2
+    fat_g: 18.3
     satFat_g: 4.6
-    carbs_g: 65.6
-    fiber_g: 9.9
-    sugar_g: 5.6
-    sodium_mg: 324
-    availableCarb_g: 55
+    carbs_g: 64.3
+    fiber_g: 9.7
+    sugar_g: 6.2
+    sodium_mg: 322
+    availableCarb_g: 53.8
   glycemic:
-    gi: 48
+    gi: 47
     gl: 26
     giBand: low
     glBand: high
@@ -136,17 +136,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.3
-    nr: 43.1
+    nrf: 36.6
+    nr: 44.5
     lim: 7.8
     penalties:
-      satFat: 4.8
+      satFat: 4.9
       freeSugar: 0
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 59
+        pct: 58
       - name: "extra virgin olive oil"
         pct: 22
       - name: "Parmesan"
@@ -159,18 +159,19 @@ nutrition:
     vitK: 94
     niacin: 51
     copper: 49
+    vitC: 31
     phosphorus: 31
     zinc: 29
-    vitC: 27
     magnesium: 27
-    vitE: 23
     thiamin: 23
+    vitE: 21
     pantothenicAcid: 20
     calcium: 20
     riboflavin: 19
     folate: 19
     vitB6: 18
-    iron: 18
+    iron: 17
+    vitA: 13
     potassium: 11
   processing:
     minimallyProcessedPct: 87
@@ -185,23 +186,22 @@ nutrition:
     load: 3.75
     estimatedShare: 0
     ratios:
-      oligos: 2.626
+      oligos: 2.629
       fructose: 1.604
       polyols: 3.75
-      lactose: 0.023
+      lactose: 0.135
     perServing:
-      fructan_g: 0.54
+      fructan_g: 0.541
       gos_g: 0.041
       excessFructose_g: 0.241
-      lactose_g: 0.023
+      lactose_g: 0.135
       sorbitol_g: 0
       mannitol_g: 0.75
-      total_g: 1.594
+      total_g: 1.707
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -209,6 +209,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

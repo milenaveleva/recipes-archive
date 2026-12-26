@@ -118,23 +118,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3237
+    energyKcal: 782
+    energyKj: 3274
     protein_g: 46.8
     fat_g: 19.4
     satFat_g: 2.9
-    carbs_g: 114.2
+    carbs_g: 110.2
     fiber_g: 16
-    sugar_g: 16.5
+    sugar_g: 16.4
     sodium_mg: 1969
-    availableCarb_g: 98.2
+    availableCarb_g: 94.2
   glycemic:
     gi: 53
-    gl: 51
+    gl: 49
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 1
@@ -148,19 +148,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
-    nr: 49.1
-    lim: 15.4
+    nrf: 33.3
+    nr: 48.5
+    lim: 15.2
     penalties:
-      satFat: 1.9
-      freeSugar: 2.5
-      sodium: 11.1
+      satFat: 1.8
+      freeSugar: 2.4
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "whole-wheat udon noodles"
-        pct: 57
+        pct: 55
       - name: "firm tofu"
-        pct: 28
+        pct: 30
       - name: "mirin"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,8 +184,8 @@ nutrition:
     vitB12: 24
     potassium: 16
   processing:
-    minimallyProcessedPct: 62.4
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 60.7
+    ultraProcessedPct: 2.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -217,6 +217,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

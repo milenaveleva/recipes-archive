@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 840
+    energyKcal: 214
+    energyKj: 893
     protein_g: 2.6
     fat_g: 14
     satFat_g: 3.8
@@ -128,18 +128,18 @@ nutrition:
     score: 3
     band: low
     nrf: 1.1
-    nr: 22.9
-    lim: 21.8
+    nr: 21.5
+    lim: 20.5
     penalties:
-      satFat: 9.6
-      freeSugar: 10.7
-      sodium: 1.5
+      satFat: 9
+      freeSugar: 10.1
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "semisweet chocolate (50–55 %)"
-        pct: 53
+        pct: 56
       - name: "graham crackers"
-        pct: 17
+        pct: 16
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,8 +148,8 @@ nutrition:
     manganese: 13
     vitE: 11
   processing:
-    minimallyProcessedPct: 18.7
-    ultraProcessedPct: 64.5
+    minimallyProcessedPct: 17.9
+    ultraProcessedPct: 66.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -114,15 +114,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 512
-    energyKj: 2141
+    energyKcal: 513
+    energyKj: 2145
     protein_g: 16.5
     fat_g: 23.3
     satFat_g: 4.8
     carbs_g: 63.6
     fiber_g: 8.6
     sugar_g: 3.2
-    sodium_mg: 511
+    sodium_mg: 514
     availableCarb_g: 55
   glycemic:
     gi: 49
@@ -138,24 +138,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 5
     band: moderate
-    nrf: 22.1
-    nr: 31.2
+    nrf: 23.9
+    nr: 32.9
     lim: 9.1
     penalties:
       satFat: 4.7
       freeSugar: 0.1
-      sodium: 4.3
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 55
+        pct: 56
       - name: "extra virgin olive oil"
         pct: 18
       - name: "walnuts"
@@ -166,22 +166,23 @@ nutrition:
     manganese: 124
     selenium: 115
     vitK: 113
-    copper: 78
-    niacin: 48
+    copper: 83
+    niacin: 58
+    magnesium: 31
     zinc: 28
-    magnesium: 27
-    vitE: 26
-    thiamin: 23
-    phosphorus: 23
+    thiamin: 27
+    phosphorus: 26
+    vitE: 22
+    iron: 20
+    vitB6: 19
     folate: 18
     pantothenicAcid: 17
-    vitB6: 17
-    iron: 16
-    riboflavin: 14
+    riboflavin: 16
     calcium: 13
+    potassium: 12
   processing:
-    minimallyProcessedPct: 89.7
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 89.9
+    ultraProcessedPct: 0.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

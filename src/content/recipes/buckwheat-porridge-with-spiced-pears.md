@@ -132,8 +132,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1860
+    energyKcal: 447
+    energyKj: 1870
     protein_g: 11.9
     fat_g: 10.3
     satFat_g: 1.3
@@ -141,10 +141,10 @@ nutrition:
     fiber_g: 12.5
     sugar_g: 18.9
     sodium_mg: 107
-    availableCarb_g: 69.8
+    availableCarb_g: 68.8
   glycemic:
     gi: 43
-    gl: 30
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -162,8 +162,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.8
-    nr: 39.9
+    nrf: 34.4
+    nr: 39.5
     lim: 5.2
     penalties:
       satFat: 1.4
@@ -172,11 +172,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "buckwheat groats"
-        pct: 62
+        pct: 63
       - name: "almond butter"
         pct: 11
       - name: "firm pears"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -206,21 +206,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.055
+    load: 32.777
     estimatedShare: 0.006
     ratios:
       oligos: 0.843
       fructose: 22.668
-      polyols: 10.387
+      polyols: 10.109
       lactose: 0
     perServing:
       fructan_g: 0.218
       gos_g: 0.035
       excessFructose_g: 3.4
       lactose_g: 0
-      sorbitol_g: 2.077
+      sorbitol_g: 2.022
       mannitol_g: 0.079
-      total_g: 5.81
+      total_g: 5.754
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -230,6 +230,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

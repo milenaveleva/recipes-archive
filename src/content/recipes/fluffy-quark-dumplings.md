@@ -48,7 +48,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 21
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -57,7 +57,7 @@ ingredients:
     group: Main ingredients
     item: zest of ½ lemon
     grams: 2
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp vanilla extract
@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 506
-    energyKj: 2116
+    energyKcal: 502
+    energyKj: 2099
     protein_g: 26.6
-    fat_g: 21.9
+    fat_g: 21.7
     satFat_g: 10
-    carbs_g: 51.8
-    fiber_g: 3.1
+    carbs_g: 50.9
+    fiber_g: 3.2
     sugar_g: 24
     sodium_mg: 171
-    availableCarb_g: 48.7
+    availableCarb_g: 47.7
   glycemic:
     gi: 56
     gl: 27
@@ -128,8 +128,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -140,21 +140,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.7
-    nr: 27.7
-    lim: 19.1
+    nrf: 8.9
+    nr: 28.1
+    lim: 19.2
     penalties:
-      satFat: 9.9
-      freeSugar: 7.7
+      satFat: 10
+      freeSugar: 7.8
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "quark"
         pct: 38
       - name: "whole-wheat semolina"
-        pct: 20
+        pct: 19
       - name: "honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -162,15 +162,15 @@ nutrition:
     selenium: 22
     manganese: 20
     magnesium: 19
-    calcium: 14
+    calcium: 15
     vitE: 13
     choline: 12
     copper: 12
     riboflavin: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 88.1
-    ultraProcessedPct: 11.9
+    minimallyProcessedPct: 88.6
+    ultraProcessedPct: 11.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -181,11 +181,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.098
+    load: 9.101
     estimatedShare: 0
     ratios:
       oligos: 1.958
-      fructose: 9.098
+      fructose: 9.101
       polyols: 0
       lactose: 3.842
     perServing:
@@ -195,7 +195,7 @@ nutrition:
       lactose_g: 3.842
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.793
+      total_g: 5.794
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -78,9 +78,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 372
-    protein_g: 4
+    energyKcal: 88
+    energyKj: 369
+    protein_g: 3.8
     fat_g: 5.3
     satFat_g: 2.4
     carbs_g: 6.5
@@ -109,11 +109,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.4
+    nrf: 24.3
     nr: 42.1
-    lim: 17.6
+    lim: 17.8
     penalties:
-      satFat: 13.5
+      satFat: 13.6
       freeSugar: 0
       sodium: 4.1
     coverage: 1
@@ -127,8 +127,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 39.5
-    ultraProcessedPct: 60.5
+    minimallyProcessedPct: 39.9
+    ultraProcessedPct: 60.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -53,7 +53,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 large cloves garlic, minced
@@ -150,9 +150,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 104
-    energyKj: 434
-    protein_g: 3.9
+    energyKcal: 105
+    energyKj: 438
+    protein_g: 3.8
     fat_g: 3.1
     satFat_g: 0.5
     carbs_g: 18.1
@@ -181,17 +181,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 163.3
-    nr: 180.8
+    nrf: 162.3
+    nr: 179.8
     lim: 17.5
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 3.7
-      sodium: 11.4
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "green cabbage"
-        pct: 28
+        pct: 27
       - name: "red bell pepper"
         pct: 16
       - name: "olive oil"
@@ -213,7 +213,7 @@ nutrition:
     magnesium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 96.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -226,17 +226,17 @@ nutrition:
     estimatedShare: 0.014
     ratios:
       oligos: 7.332
-      fructose: 2.066
+      fructose: 2.06
       polyols: 0.435
       lactose: 0
     perServing:
       fructan_g: 1.386
       gos_g: 0.101
-      excessFructose_g: 0.31
+      excessFructose_g: 0.309
       lactose_g: 0
       sorbitol_g: 0.087
       mannitol_g: 0
-      total_g: 1.884
+      total_g: 1.883
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

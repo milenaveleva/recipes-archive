@@ -60,7 +60,7 @@ ingredients:
     quantity: 3.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 45
+    grams: 47.3
     milliliters: 51.7538
     fdcId: 92008112
     matchConfidence: high
@@ -105,11 +105,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 840
-    energyKj: 3515
-    protein_g: 38.6
-    fat_g: 34.3
-    satFat_g: 15
+    energyKcal: 814
+    energyKj: 3407
+    protein_g: 37.6
+    fat_g: 34.9
+    satFat_g: 15.1
     carbs_g: 94.4
     fiber_g: 13.9
     sugar_g: 2.1
@@ -129,32 +129,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 25.2
-    nr: 36.7
-    lim: 11.5
+    nrf: 25.8
+    nr: 37.8
+    lim: 12
     penalties:
-      satFat: 8.9
-      freeSugar: 0.3
-      sodium: 2.3
+      satFat: 9.2
+      freeSugar: 0.4
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 55
+        pct: 54
       - name: "mozzarella"
         pct: 19
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 197
-    niacin: 83
+    niacin: 82
     selenium: 70
     copper: 66
     phosphorus: 61
@@ -173,8 +173,8 @@ nutrition:
     pantothenicAcid: 19
     potassium: 14
   processing:
-    minimallyProcessedPct: 68.3
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 67.9
+    ultraProcessedPct: 6.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -189,23 +189,22 @@ nutrition:
     ratios:
       oligos: 5.92
       fructose: 0.614
-      polyols: 0.005
+      polyols: 0
       lactose: 1.844
     perServing:
       fructan_g: 1.336
       gos_g: 0.44
       excessFructose_g: 0.092
       lactose_g: 1.844
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.713
+      total_g: 3.712
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

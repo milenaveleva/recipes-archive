@@ -39,7 +39,7 @@ ingredients:
     item: olive oil
     grams: 84.4
     milliliters: 92.41749999999999
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 213 g light brown sugar
@@ -103,11 +103,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 534
+    energyKcal: 131
+    energyKj: 548
     protein_g: 1.2
     fat_g: 5.2
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 20
     fiber_g: 0.7
     sugar_g: 11.4
@@ -133,17 +133,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.8
-    nr: 15.6
-    lim: 22.4
+    nrf: -6.6
+    nr: 15.5
+    lim: 22
     penalties:
-      satFat: 4.7
-      freeSugar: 16.7
+      satFat: 4.8
+      freeSugar: 16.2
       sodium: 1
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 28
+        pct: 27
       - name: "light brown sugar"
         pct: 26
       - name: "olive oil"
@@ -153,8 +153,8 @@ nutrition:
   micronutrients:
     manganese: 18
   processing:
-    minimallyProcessedPct: 80.3
-    ultraProcessedPct: 17.1
+    minimallyProcessedPct: 78.9
+    ultraProcessedPct: 18.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -183,8 +183,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

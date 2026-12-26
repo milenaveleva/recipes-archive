@@ -66,9 +66,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 62.5
-    lim: 22
+    nrf: 40.7
+    nr: 62.8
+    lim: 22.1
     penalties:
       satFat: 2
       freeSugar: 10.6
@@ -76,9 +76,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "grapes"
-        pct: 61
+        pct: 67
       - name: "coconut water"
-        pct: 39
+        pct: 33
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -112,6 +112,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

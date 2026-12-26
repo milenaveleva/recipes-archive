@@ -23,7 +23,7 @@ ingredients:
     quantity2: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 20.3
+    grams: 13.5
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -140,11 +140,11 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1416
+    energyKcal: 318
+    energyKj: 1329
     protein_g: 16
-    fat_g: 7.1
-    satFat_g: 1.4
+    fat_g: 5.4
+    satFat_g: 1.1
     carbs_g: 55.5
     fiber_g: 8.6
     sugar_g: 7
@@ -158,56 +158,56 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 37.7
-    nr: 49.6
-    lim: 11.9
+    nrf: 41.1
+    nr: 53.4
+    lim: 12.3
     penalties:
-      satFat: 2
-      freeSugar: 0.6
-      sodium: 9.2
+      satFat: 1.8
+      freeSugar: 0.7
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "red lentils (rinsed)"
-        pct: 53
+        pct: 54
       - name: "potatoes"
-        pct: 17
+        pct: 18
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 68
-    manganese: 49
+    copper: 73
+    manganese: 50
     niacin: 30
     vitB6: 29
+    iron: 26
+    vitC: 25
     vitK: 25
-    thiamin: 24
-    iron: 24
-    vitC: 23
-    zinc: 19
-    potassium: 18
-    phosphorus: 17
-    folate: 16
-    vitE: 14
+    thiamin: 25
+    zinc: 20
+    potassium: 19
+    folate: 18
+    phosphorus: 18
+    magnesium: 14
     riboflavin: 13
-    magnesium: 13
-    pantothenicAcid: 10
+    vitE: 12
+    pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 96.5
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 3.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

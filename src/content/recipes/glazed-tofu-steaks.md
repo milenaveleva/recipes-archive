@@ -99,8 +99,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1433
+    energyKcal: 362
+    energyKj: 1513
     protein_g: 30.8
     fat_g: 21.6
     satFat_g: 2.9
@@ -123,27 +123,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 55.1
-    nr: 74.4
-    lim: 19.2
+    nrf: 50.8
+    nr: 69
+    lim: 18.2
     penalties:
-      satFat: 4.3
-      freeSugar: 4
-      sodium: 11
+      satFat: 4.1
+      freeSugar: 3.8
+      sodium: 10.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 71
+        pct: 72
       - name: "avocado oil"
         pct: 17
       - name: "brown sugar"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -157,13 +157,13 @@ nutrition:
     magnesium: 26
     zinc: 26
     thiamin: 23
-    vitE: 22
+    vitE: 17
     riboflavin: 16
     folate: 14
     vitB6: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 26.2
+    minimallyProcessedPct: 25.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -193,9 +193,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

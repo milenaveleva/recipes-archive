@@ -185,8 +185,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 455
-    energyKj: 1904
+    energyKcal: 464
+    energyKj: 1940
     protein_g: 8.3
     fat_g: 34
     satFat_g: 8.8
@@ -213,21 +213,21 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 0.9
-    nr: 23.7
-    lim: 22.8
+    score: 2
+    band: poor
+    nrf: 0.8
+    nr: 23.2
+    lim: 22.4
     penalties:
-      satFat: 9.7
-      freeSugar: 11.3
+      satFat: 9.5
+      freeSugar: 11.1
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 23
       - name: "honey"
-        pct: 21
+        pct: 22
       - name: "cream cheese"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -244,8 +244,8 @@ nutrition:
     magnesium: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 78.5
-    ultraProcessedPct: 21.5
+    minimallyProcessedPct: 78.9
+    ultraProcessedPct: 21.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -269,7 +269,7 @@ nutrition:
       lactose_g: 1.002
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.791
+      total_g: 2.79
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

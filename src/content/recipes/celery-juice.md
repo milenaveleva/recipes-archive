@@ -26,8 +26,8 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 37
-    energyKj: 155
+    energyKcal: 28
+    energyKj: 119
     protein_g: 2.3
     fat_g: 0.6
     satFat_g: 0.1
@@ -50,27 +50,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 9
     band: high
-    nrf: 140.7
-    nr: 197.5
-    lim: 56.9
+    nrf: 162.3
+    nr: 236.3
+    lim: 74
     penalties:
-      satFat: 1.9
-      freeSugar: 23.9
-      sodium: 31.1
-    coverage: 1
+      satFat: 2.4
+      freeSugar: 31.2
+      sodium: 40.4
+    coverage: 0
     energySources:
       - name: "celery stalks"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 81
     folate: 30
     potassium: 18
     pantothenicAcid: 16

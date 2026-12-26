@@ -18,10 +18,10 @@ lists:
 ingredients:
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 40.5
-    milliliters: 44.3604
+    grams: 54.8
+    milliliters: 60
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
@@ -71,11 +71,11 @@ ingredients:
     cooking: boiled
   - raw: 1 tbsp Dijon mustard (optional)
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: Dijon mustard
     note: optional
     grams: 20
-    milliliters: 14.7868
+    milliliters: 20
     fdcId: 82011013
     matchConfidence: medium
     cooking: boiled
@@ -90,64 +90,64 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 207
-    energyKj: 865
-    protein_g: 1.1
-    fat_g: 10.7
-    satFat_g: 1.5
-    carbs_g: 27.4
-    fiber_g: 2.3
-    sugar_g: 22.4
+    energyKcal: 234
+    energyKj: 980
+    protein_g: 1
+    fat_g: 14.3
+    satFat_g: 2
+    carbs_g: 26.5
+    fiber_g: 2.1
+    sugar_g: 21.5
     sodium_mg: 166
-    availableCarb_g: 25.2
+    availableCarb_g: 24.4
   glycemic:
     gi: 50
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
     score: 5
     band: moderate
-    nrf: 28.4
-    nr: 54.1
-    lim: 25.7
+    nrf: 27.6
+    nr: 50.8
+    lim: 23.3
     penalties:
-      satFat: 3.6
-      freeSugar: 18.6
-      sodium: 3.5
+      satFat: 4.2
+      freeSugar: 16
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 52
       - name: "pure maple syrup"
-        pct: 34
+        pct: 31
       - name: "baby carrots"
-        pct: 11
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 44
     manganese: 41
     riboflavin: 30
-    vitK: 27
+    vitK: 29
+    vitE: 23
     vitC: 21
-    vitE: 16
     copper: 10
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 96.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -159,27 +159,27 @@ nutrition:
     load: 2.671
     estimatedShare: 1
     ratios:
-      oligos: 0.713
-      fructose: 0.88
+      oligos: 0.719
+      fructose: 0.878
       polyols: 2.671
       lactose: 0
     perServing:
-      fructan_g: 0.138
+      fructan_g: 0.139
       gos_g: 0.004
       excessFructose_g: 0.132
       lactose_g: 0
       sorbitol_g: 0.055
       mannitol_g: 0.534
-      total_g: 0.864
+      total_g: 0.865
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

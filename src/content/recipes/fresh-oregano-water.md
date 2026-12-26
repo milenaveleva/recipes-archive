@@ -46,8 +46,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 10
-    energyKj: 43
+    energyKcal: 14
+    energyKj: 59
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
@@ -76,13 +76,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 217
-    nr: 249.1
-    lim: 32.1
+    nrf: 184.1
+    nr: 207.2
+    lim: 23.1
     penalties:
-      satFat: 0.9
-      freeSugar: 22.9
-      sodium: 8.3
+      satFat: 0.7
+      freeSugar: 16.5
+      sodium: 6
     coverage: 1
     energySources:
       - name: "lemon juice"

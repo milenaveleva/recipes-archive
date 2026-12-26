@@ -120,14 +120,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1559
+    energyKcal: 386
+    energyKj: 1614
     protein_g: 16.8
     fat_g: 18
     satFat_g: 3.8
     carbs_g: 42.8
     fiber_g: 8.8
-    sugar_g: 31.5
+    sugar_g: 31.4
     sodium_mg: 55
     availableCarb_g: 33.9
   glycemic:
@@ -150,12 +150,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.5
-    nr: 48.3
-    lim: 8.8
+    nrf: 38.1
+    nr: 46.6
+    lim: 8.5
     penalties:
-      satFat: 5
-      freeSugar: 3.1
+      satFat: 4.9
+      freeSugar: 3
       sodium: 0.6
     coverage: 1
     energySources:
@@ -164,7 +164,7 @@ nutrition:
       - name: "pumpkin seeds"
         pct: 18
       - name: "plain Greek yogurt"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -184,9 +184,9 @@ nutrition:
     vitB6: 15
     thiamin: 13
     folate: 13
-    vitE: 12
+    vitE: 11
   processing:
-    minimallyProcessedPct: 91.5
+    minimallyProcessedPct: 91.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -198,18 +198,18 @@ nutrition:
     load: 3.754
     estimatedShare: 0.203
     ratios:
-      oligos: 3.691
+      oligos: 3.689
       fructose: 3.153
       polyols: 0.601
-      lactose: 1.565
+      lactose: 2.4
     perServing:
       fructan_g: 0.399
       gos_g: 0.658
       excessFructose_g: 0.473
-      lactose_g: 1.565
+      lactose_g: 2.4
       sorbitol_g: 0.12
       mannitol_g: 0
-      total_g: 3.215
+      total_g: 4.05
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

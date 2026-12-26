@@ -97,7 +97,7 @@ ingredients:
     quantity: 1
     item: zest of lemon
     grams: 6
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: baked
   - raw: 30 g honey, for the poppy seeds
@@ -112,16 +112,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 762
-    energyKj: 3187
+    energyKcal: 764
+    energyKj: 3198
     protein_g: 17
     fat_g: 36.3
     satFat_g: 4.5
-    carbs_g: 100.4
-    fiber_g: 15.8
-    sugar_g: 46.7
+    carbs_g: 100.5
+    fiber_g: 15.9
+    sugar_g: 46.8
     sodium_mg: 347
-    availableCarb_g: 83
+    availableCarb_g: 82.9
   glycemic:
     gi: 61
     gl: 50
@@ -142,8 +142,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.3
-    nr: 43.2
+    nrf: 31.4
+    nr: 43.3
     lim: 11.9
     penalties:
       satFat: 2.9
@@ -155,8 +155,8 @@ nutrition:
         pct: 34
       - name: "whole-wheat bread rolls"
         pct: 26
-      - name: "extra virgin olive oil"
-        pct: 11
+      - name: "honey"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -172,13 +172,13 @@ nutrition:
     niacin: 25
     potassium: 17
     selenium: 13
+    vitC: 12
     vitK: 12
-    vitC: 11
     vitB6: 11
     folate: 11
   processing:
-    minimallyProcessedPct: 64.8
-    ultraProcessedPct: 26.2
+    minimallyProcessedPct: 65.3
+    ultraProcessedPct: 25.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -188,21 +188,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.762
+    load: 17.772
     estimatedShare: 0.008
     ratios:
-      oligos: 3.413
-      fructose: 9.521
+      oligos: 3.415
+      fructose: 9.531
       polyols: 8.241
       lactose: 0
     perServing:
-      fructan_g: 0.613
+      fructan_g: 0.614
       gos_g: 0.41
-      excessFructose_g: 1.428
+      excessFructose_g: 1.43
       lactose_g: 0
       sorbitol_g: 1.648
       mannitol_g: 0
-      total_g: 4.1
+      total_g: 4.102
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -210,7 +210,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

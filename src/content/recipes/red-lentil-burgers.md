@@ -87,21 +87,21 @@ ingredients:
     note: for pan-frying
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1275
-    protein_g: 17.9
+    energyKcal: 288
+    energyKj: 1204
+    protein_g: 17.5
     fat_g: 5
     satFat_g: 0.8
-    carbs_g: 49.4
+    carbs_g: 47.5
     fiber_g: 8.7
-    sugar_g: 2.7
+    sugar_g: 2.6
     sodium_mg: 15
-    availableCarb_g: 40.7
+    availableCarb_g: 38.8
   glycemic:
     gi: 17
     gl: 6
@@ -123,26 +123,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
-    nr: 44.4
-    lim: 1.5
+    nrf: 44.9
+    nr: 46.6
+    lim: 1.7
     penalties:
-      satFat: 1.2
+      satFat: 1.4
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 85
+        pct: 83
       - name: "olive oil"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 77
     manganese: 59
     iron: 27
-    niacin: 25
+    niacin: 24
     zinc: 22
     thiamin: 20
     folate: 18
@@ -161,28 +161,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.588
+    load: 10.589
     estimatedShare: 0.515
     ratios:
-      oligos: 10.588
+      oligos: 10.589
       fructose: 0.247
-      polyols: 0.092
+      polyols: 0.48
       lactose: 0
     perServing:
-      fructan_g: 1.689
+      fructan_g: 1.69
       gos_g: 0.867
       excessFructose_g: 0.037
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.019
-      total_g: 2.612
+      sorbitol_g: 0.01
+      mannitol_g: 0.096
+      total_g: 2.699
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

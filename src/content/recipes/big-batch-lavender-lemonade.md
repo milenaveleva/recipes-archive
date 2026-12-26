@@ -69,8 +69,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 108
-    energyKj: 453
+    energyKcal: 107
+    energyKj: 449
     protein_g: 0.1
     fat_g: 0.3
     satFat_g: 0.1
@@ -99,19 +99,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -23.6
-    nr: 22.6
-    lim: 46.2
+    nrf: -23.8
+    nr: 22.8
+    lim: 46.6
     penalties:
       satFat: 0.3
-      freeSugar: 45.6
+      freeSugar: 46
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 88
+        pct: 92
       - name: "lemons"
-        pct: 12
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -145,8 +145,7 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - FSANZ Australian Food Composition Database Release 3
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

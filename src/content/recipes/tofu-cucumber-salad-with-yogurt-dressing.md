@@ -209,14 +209,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1398
-    protein_g: 28.9
-    fat_g: 14.2
+    energyKcal: 338
+    energyKj: 1416
+    protein_g: 28
+    fat_g: 13.8
     satFat_g: 2
-    carbs_g: 29.8
-    fiber_g: 8.6
-    sugar_g: 8.8
+    carbs_g: 29.6
+    fiber_g: 8.3
+    sugar_g: 10.2
     sodium_mg: 422
     availableCarb_g: 21.3
   glycemic:
@@ -240,21 +240,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70.4
-    nr: 79.7
-    lim: 9.3
+    nrf: 68.8
+    nr: 77.9
+    lim: 9.1
     penalties:
-      satFat: 3.1
+      satFat: 2.9
       freeSugar: 0.8
-      sodium: 5.5
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 39
+        pct: 41
       - name: "frozen shelled edamame"
-        pct: 23
+        pct: 20
       - name: "quinoa"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -263,7 +263,7 @@ nutrition:
     calcium: 55
     folate: 48
     vitK: 41
-    niacin: 40
+    niacin: 39
     magnesium: 37
     selenium: 34
     phosphorus: 30
@@ -277,8 +277,8 @@ nutrition:
     vitA: 14
     pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 49.1
-    ultraProcessedPct: 10.4
+    minimallyProcessedPct: 46.2
+    ultraProcessedPct: 11
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -289,21 +289,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.509
+    load: 7.511
     estimatedShare: 0.115
     ratios:
-      oligos: 7.509
+      oligos: 7.511
       fructose: 2.024
-      polyols: 0.459
+      polyols: 0.71
       lactose: 0
     perServing:
       fructan_g: 1.207
       gos_g: 0.473
       excessFructose_g: 0.304
       lactose_g: 0
-      sorbitol_g: 0.006
-      mannitol_g: 0.092
-      total_g: 2.081
+      sorbitol_g: 0.019
+      mannitol_g: 0.142
+      total_g: 2.144
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

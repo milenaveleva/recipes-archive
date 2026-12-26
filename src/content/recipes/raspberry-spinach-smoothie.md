@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 118
-    energyKj: 494
+    energyKcal: 121
+    energyKj: 506
     protein_g: 3.4
     fat_g: 5.1
     satFat_g: 1
@@ -93,17 +93,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.8
-    nr: 66.3
-    lim: 7.6
+    nrf: 57.4
+    nr: 64.8
+    lim: 7.4
     penalties:
-      satFat: 4.1
+      satFat: 4
       freeSugar: 2
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 41
+        pct: 42
       - name: "oat milk"
         pct: 23
       - name: "slightly underripe banana"
@@ -122,7 +122,7 @@ nutrition:
     vitA: 10
     vitE: 10
   processing:
-    minimallyProcessedPct: 76.9
+    minimallyProcessedPct: 77.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -143,9 +143,9 @@ nutrition:
       gos_g: 0.027
       excessFructose_g: 0.118
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0.023
-      total_g: 0.356
+      total_g: 0.361
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

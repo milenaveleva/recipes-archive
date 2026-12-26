@@ -114,23 +114,23 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 614
-    energyKj: 2568
-    protein_g: 11.3
-    fat_g: 5.1
+    energyKcal: 621
+    energyKj: 2598
+    protein_g: 11.2
+    fat_g: 5
     satFat_g: 1
-    carbs_g: 138.8
-    fiber_g: 10
+    carbs_g: 138.1
+    fiber_g: 9.8
     sugar_g: 63.5
     sodium_mg: 5
-    availableCarb_g: 126.9
+    availableCarb_g: 126.3
   glycemic:
     gi: 63
     gl: 79
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 5
@@ -144,21 +144,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.1
-    nr: 24.5
-    lim: 15.4
+    nrf: 8.9
+    nr: 24.2
+    lim: 15.2
     penalties:
       satFat: 0.8
-      freeSugar: 14.6
+      freeSugar: 14.4
       sodium: 0
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 26
+        pct: 28
       - name: "oat flour"
         pct: 25
       - name: "brown rice flour"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,7 +166,7 @@ nutrition:
     copper: 48
     selenium: 38
     magnesium: 33
-    niacin: 30
+    niacin: 29
     thiamin: 28
     phosphorus: 28
     iron: 24
@@ -186,32 +186,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.511
-    estimatedShare: 0
+    load: 38.329
+    estimatedShare: 0.291
     ratios:
       oligos: 3.073
       fructose: 29.305
-      polyols: 12.206
+      polyols: 9.024
       lactose: 0
     perServing:
       fructan_g: 0.549
       gos_g: 0.201
       excessFructose_g: 4.396
       lactose_g: 0
-      sorbitol_g: 2.441
+      sorbitol_g: 1.805
       mannitol_g: 0
-      total_g: 7.587
+      total_g: 6.951
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

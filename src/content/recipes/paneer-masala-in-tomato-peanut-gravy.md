@@ -123,20 +123,20 @@ ingredients:
     cooking: boiled
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 27
-    milliliters: 29.5736
+    grams: 36.5
+    milliliters: 40
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp plant-based cooking cream (optional)
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: plant-based cooking cream
     note: optional
-    grams: 30
-    milliliters: 29.5736
+    grams: 40.6
+    milliliters: 40
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
@@ -162,23 +162,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1709
+    energyKcal: 460
+    energyKj: 1926
     protein_g: 18
-    fat_g: 33.8
-    satFat_g: 10.6
-    carbs_g: 10.9
-    fiber_g: 3.6
-    sugar_g: 4.5
-    sodium_mg: 34
-    availableCarb_g: 7.3
+    fat_g: 39.3
+    satFat_g: 11.4
+    carbs_g: 10.5
+    fiber_g: 3.5
+    sugar_g: 4.3
+    sodium_mg: 35
+    availableCarb_g: 7
   glycemic:
-    gi: 22
-    gl: 2
+    gi: 21
+    gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 48
   nutriScore:
     grade: B
     points: 2
@@ -186,51 +186,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 6
     band: moderate
-    nrf: 37.9
-    nr: 51.2
-    lim: 13.4
+    nrf: 33.4
+    nr: 46.1
+    lim: 12.7
     penalties:
-      satFat: 13
+      satFat: 12.4
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "paneer"
-        pct: 40
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 35
       - name: "peanuts"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 44
-    vitE: 39
+    vitE: 41
     vitC: 38
     niacin: 32
     copper: 30
+    vitK: 25
     calcium: 24
-    vitK: 23
     phosphorus: 23
     vitA: 22
     zinc: 22
+    iron: 14
     magnesium: 14
-    iron: 13
     riboflavin: 12
     folate: 12
+    potassium: 11
     thiamin: 10
     vitB6: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 54.3
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 57.6
+    ultraProcessedPct: 6.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -240,21 +240,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.145
-    estimatedShare: 0.04
+    load: 1.112
+    estimatedShare: 0.041
     ratios:
-      oligos: 0.608
-      fructose: 1.11
+      oligos: 0.708
+      fructose: 1.077
       polyols: 0.035
       lactose: 0.429
     perServing:
-      fructan_g: 0.083
-      gos_g: 0.092
-      excessFructose_g: 0.167
+      fructan_g: 0.084
+      gos_g: 0.12
+      excessFructose_g: 0.162
       lactose_g: 0.429
       sorbitol_g: 0.007
       mannitol_g: 0
-      total_g: 0.777
+      total_g: 0.802
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -264,12 +264,12 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

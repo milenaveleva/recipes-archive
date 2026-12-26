@@ -125,23 +125,23 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 773
-    energyKj: 3234
-    protein_g: 32.8
-    fat_g: 38.2
+    energyKcal: 794
+    energyKj: 3323
+    protein_g: 32.4
+    fat_g: 37.9
     satFat_g: 13.4
-    carbs_g: 84.1
-    fiber_g: 12.6
-    sugar_g: 6.8
-    sodium_mg: 688
-    availableCarb_g: 71.6
+    carbs_g: 87.1
+    fiber_g: 12.5
+    sugar_g: 6.2
+    sodium_mg: 690
+    availableCarb_g: 74.6
   glycemic:
-    gi: 65
-    gl: 45
+    gi: 61
+    gl: 44
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 2
@@ -156,46 +156,46 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.1
-    nr: 43.8
-    lim: 12.6
+    nrf: 30.3
+    nr: 42.6
+    lim: 12.3
     penalties:
-      satFat: 8.7
+      satFat: 8.4
       freeSugar: 0.1
-      sodium: 3.9
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 36
+        pct: 34
       - name: "tempeh"
-        pct: 23
-      - name: "reduced-fat coconut milk"
+        pct: 25
+      - name: "peanut butter"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 223
-    manganese: 161
+    manganese: 163
     copper: 126
-    niacin: 103
-    magnesium: 64
-    phosphorus: 51
-    iron: 47
+    niacin: 102
+    magnesium: 65
+    phosphorus: 52
+    iron: 48
     riboflavin: 39
-    vitE: 38
+    vitE: 36
     thiamin: 35
+    vitB6: 34
+    folate: 34
     zinc: 34
-    vitB6: 33
-    folate: 32
     selenium: 28
     pantothenicAcid: 27
     vitA: 26
-    potassium: 23
-    vitC: 15
-    calcium: 14
+    potassium: 24
+    vitC: 16
+    calcium: 15
   processing:
-    minimallyProcessedPct: 84.2
-    ultraProcessedPct: 13.2
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 13.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -210,17 +210,17 @@ nutrition:
     estimatedShare: 0.289
     ratios:
       oligos: 12.419
-      fructose: 0.195
+      fructose: 0.175
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.393
       gos_g: 0.212
-      excessFructose_g: 0.029
+      excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.634
+      total_g: 2.631
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

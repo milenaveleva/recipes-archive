@@ -111,56 +111,56 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2040
-    protein_g: 42.7
-    fat_g: 3.2
+    energyKcal: 436
+    energyKj: 1822
+    protein_g: 33.9
+    fat_g: 3
     satFat_g: 0.6
-    carbs_g: 73.2
-    fiber_g: 3.7
-    sugar_g: 8.1
+    carbs_g: 70
+    fiber_g: 3.6
+    sugar_g: 7.9
     sodium_mg: 2502
-    availableCarb_g: 69.4
+    availableCarb_g: 66.5
   glycemic:
     gi: 68
-    gl: 45
+    gl: 43
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 5
     band: moderate
-    nrf: 29.4
-    nr: 54.5
-    lim: 25.1
+    nrf: 28.8
+    nr: 56.8
+    lim: 28.1
     penalties:
-      satFat: 0.6
-      freeSugar: 2.2
-      sodium: 22.3
+      satFat: 0.7
+      freeSugar: 2.4
+      sodium: 25
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 59
+        pct: 61
       - name: "raw prawns in their shells"
-        pct: 30
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 143
     copper: 97
-    niacin: 73
+    niacin: 64
     magnesium: 55
     vitB6: 40
     phosphorus: 40
@@ -175,8 +175,8 @@ nutrition:
     calcium: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 97.6
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 97.2
+    ultraProcessedPct: 0.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

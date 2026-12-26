@@ -94,8 +94,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1791
+    energyKcal: 430
+    energyKj: 1799
     protein_g: 6.6
     fat_g: 21.6
     satFat_g: 3.4
@@ -118,15 +118,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 16.8
-    nr: 22.1
-    lim: 5.3
+    score: 4
+    band: low
+    nrf: 15.6
+    nr: 20.9
+    lim: 5.2
     penalties:
       satFat: 3.9
       freeSugar: 0.5
@@ -134,7 +134,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "gluten-free flour blend"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 25
       - name: "plant-based whipping cream"
@@ -142,7 +142,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 36
+    vitE: 31
     manganese: 27
     copper: 22
     vitB6: 14
@@ -154,8 +154,8 @@ nutrition:
     choline: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 43.8
-    ultraProcessedPct: 46.8
+    minimallyProcessedPct: 44
+    ultraProcessedPct: 46.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -171,16 +171,16 @@ nutrition:
     ratios:
       oligos: 3.332
       fructose: 0.484
-      polyols: 0
+      polyols: 0.034
       lactose: 0
     perServing:
       fructan_g: 0.58
       gos_g: 0.338
       excessFructose_g: 0.073
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.007
       mannitol_g: 0
-      total_g: 0.991
+      total_g: 0.998
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

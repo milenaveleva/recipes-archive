@@ -121,18 +121,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1498
-    protein_g: 19.2
+    energyKcal: 356
+    energyKj: 1489
+    protein_g: 18.5
     fat_g: 17.8
     satFat_g: 8
-    carbs_g: 34.3
+    carbs_g: 33.8
     fiber_g: 6.5
     sugar_g: 13
     sodium_mg: 506
-    availableCarb_g: 27.8
+    availableCarb_g: 27.3
   glycemic:
-    gi: 28
+    gi: 29
     gl: 7
     giBand: low
     glBand: low
@@ -140,7 +140,7 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -152,19 +152,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 98.8
-    nr: 116.1
-    lim: 17.3
+    nrf: 98.3
+    nr: 115.7
+    lim: 17.4
     penalties:
-      satFat: 11.1
+      satFat: 11.2
       freeSugar: 0
-      sodium: 6.1
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "mozzarella cheese"
         pct: 27
       - name: "lentils"
-        pct: 20
+        pct: 18
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,8 +173,8 @@ nutrition:
     vitC: 223
     vitB6: 45
     copper: 43
-    vitE: 39
     niacin: 39
+    vitE: 37
     manganese: 35
     riboflavin: 33
     folate: 26
@@ -191,7 +191,7 @@ nutrition:
     magnesium: 14
     selenium: 10
   processing:
-    minimallyProcessedPct: 52.5
+    minimallyProcessedPct: 52.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -206,15 +206,15 @@ nutrition:
       oligos: 7.335
       fructose: 4.741
       polyols: 0.279
-      lactose: 0.148
+      lactose: 0.223
     perServing:
       fructan_g: 1.35
       gos_g: 0.177
       excessFructose_g: 0.711
-      lactose_g: 0.148
+      lactose_g: 0.223
       sorbitol_g: 0.056
       mannitol_g: 0
-      total_g: 2.442
+      total_g: 2.517
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -222,7 +222,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

@@ -105,7 +105,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp whole-wheat pastry flour
@@ -188,19 +188,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2762
-    protein_g: 30.1
+    energyKcal: 664
+    energyKj: 2778
+    protein_g: 29.9
     fat_g: 25.2
-    satFat_g: 3.6
-    carbs_g: 89.5
-    fiber_g: 14.2
-    sugar_g: 10.7
-    sodium_mg: 297
-    availableCarb_g: 75.2
+    satFat_g: 3.8
+    carbs_g: 86.5
+    fiber_g: 14.1
+    sugar_g: 10.6
+    sodium_mg: 296
+    availableCarb_g: 72.4
   glycemic:
     gi: 55
-    gl: 40
+    gl: 39
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -212,24 +212,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 7
     band: moderate
-    nrf: 50.8
-    nr: 55.4
-    lim: 4.7
+    nrf: 49.9
+    nr: 54.7
+    lim: 4.8
     penalties:
-      satFat: 2.7
+      satFat: 2.9
       freeSugar: 0
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 43
+        pct: 41
       - name: "olive oil"
         pct: 18
       - name: "extra-firm tofu"
@@ -239,15 +239,15 @@ nutrition:
   micronutrients:
     manganese: 161
     selenium: 138
-    copper: 82
+    copper: 83
     vitC: 80
     niacin: 67
-    thiamin: 49
+    thiamin: 48
     calcium: 41
     magnesium: 40
     zinc: 38
     phosphorus: 37
-    vitE: 35
+    vitE: 34
     iron: 33
     vitB6: 22
     riboflavin: 20
@@ -256,7 +256,7 @@ nutrition:
     potassium: 16
     vitK: 10
   processing:
-    minimallyProcessedPct: 72.5
+    minimallyProcessedPct: 71.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -270,21 +270,22 @@ nutrition:
     ratios:
       oligos: 10.452
       fructose: 2.927
-      polyols: 1.464
+      polyols: 1.461
       lactose: 0
     perServing:
       fructan_g: 1.879
       gos_g: 0.378
       excessFructose_g: 0.439
       lactose_g: 0
-      sorbitol_g: 0.293
+      sorbitol_g: 0.292
       mannitol_g: 0
-      total_g: 2.989
+      total_g: 2.988
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

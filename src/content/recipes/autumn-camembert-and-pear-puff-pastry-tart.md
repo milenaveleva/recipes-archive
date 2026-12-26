@@ -58,7 +58,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: sliced almonds
-    grams: 12
+    grams: 11.5
     milliliters: 29.5736
     fdcId: 170567
     matchConfidence: high
@@ -114,23 +114,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 994
-    protein_g: 6.3
+    energyKcal: 233
+    energyKj: 976
+    protein_g: 6.1
     fat_g: 15.1
     satFat_g: 7.2
     carbs_g: 20.9
-    fiber_g: 3.4
-    sugar_g: 9.7
+    fiber_g: 3.7
+    sugar_g: 9.3
     sodium_mg: 164
-    availableCarb_g: 16.3
+    availableCarb_g: 15.3
   glycemic:
-    gi: 44
+    gi: 45
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: C
     points: 9
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.5
-    nr: 30
-    lim: 20.5
+    nrf: 9.8
+    nr: 30.7
+    lim: 20.9
     penalties:
-      satFat: 15.1
-      freeSugar: 2.4
-      sodium: 3
+      satFat: 15.4
+      freeSugar: 2.5
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
@@ -166,8 +166,8 @@ nutrition:
     vitA: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 28.4
-    ultraProcessedPct: 42.6
+    minimallyProcessedPct: 27.8
+    ultraProcessedPct: 43.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -177,21 +177,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.403
+    load: 23.215
     estimatedShare: 0
     ratios:
-      oligos: 0.463
+      oligos: 0.462
       fructose: 16.503
-      polyols: 6.9
+      polyols: 6.713
       lactose: 0
     perServing:
       fructan_g: 0.08
       gos_g: 0.059
       excessFructose_g: 2.475
       lactose_g: 0
-      sorbitol_g: 1.38
+      sorbitol_g: 1.343
       mannitol_g: 0
-      total_g: 3.994
+      total_g: 3.957
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -199,12 +199,11 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

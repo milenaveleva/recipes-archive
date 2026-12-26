@@ -75,23 +75,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1247
+    energyKcal: 289
+    energyKj: 1211
     protein_g: 10
     fat_g: 16
     satFat_g: 6.2
-    carbs_g: 28.2
-    fiber_g: 2.3
-    sugar_g: 20.6
+    carbs_g: 27.3
+    fiber_g: 2
+    sugar_g: 20
     sodium_mg: 81
-    availableCarb_g: 25.9
+    availableCarb_g: 25.2
   glycemic:
     gi: 56
     gl: 14
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 89
   nutriScore:
     grade: D
     points: 13
@@ -99,36 +99,36 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 0
-    nr: 23.2
-    lim: 23.2
+    nrf: -1.4
+    nr: 22.5
+    lim: 23.9
     penalties:
-      satFat: 10.3
-      freeSugar: 11.7
+      satFat: 10.6
+      freeSugar: 12
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "chocolate-coated quark bars"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "whole-wheat breadcrumbs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 27
-    vitE: 17
     niacin: 15
+    vitE: 14
   processing:
-    minimallyProcessedPct: 39.5
-    ultraProcessedPct: 60.5
+    minimallyProcessedPct: 40.1
+    ultraProcessedPct: 59.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

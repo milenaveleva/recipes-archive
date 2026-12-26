@@ -90,23 +90,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 112
-    energyKj: 469
+    energyKcal: 111
+    energyKj: 464
     protein_g: 3
     fat_g: 7.1
     satFat_g: 1.1
-    carbs_g: 11.1
+    carbs_g: 11
     fiber_g: 4.5
     sugar_g: 6.3
     sodium_mg: 15
-    availableCarb_g: 6.6
+    availableCarb_g: 6.5
   glycemic:
-    gi: 46
+    gi: 47
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 96
   nutriScore:
     grade: A
     points: -5
@@ -114,17 +114,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 84.6
-    nr: 89.9
-    lim: 5.3
+    nrf: 85.6
+    nr: 91
+    lim: 5.4
     penalties:
-      satFat: 4.7
+      satFat: 4.8
       freeSugar: 0
       sodium: 0.6
     coverage: 1
@@ -132,9 +132,9 @@ nutrition:
       - name: "extra-virgin olive oil"
         pct: 36
       - name: "kumquats"
-        pct: 24
+        pct: 23
       - name: "toasted pumpkin seeds"
-        pct: 20
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -152,38 +152,35 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.218
-    estimatedShare: 0.076
+    load: 1.471
+    estimatedShare: 0
     ratios:
       oligos: 0.586
-      fructose: 1.16
+      fructose: 1.413
       polyols: 0.059
       lactose: 0
     perServing:
       fructan_g: 0.083
       gos_g: 0.057
-      excessFructose_g: 0.174
+      excessFructose_g: 0.212
       lactose_g: 0
       sorbitol_g: 0.012
       mannitol_g: 0
-      total_g: 0.325
+      total_g: 0.363
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

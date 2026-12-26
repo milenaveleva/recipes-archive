@@ -81,15 +81,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2125
+    energyKcal: 509
+    energyKj: 2131
     protein_g: 17.2
     fat_g: 24.3
     satFat_g: 10.4
     carbs_g: 58.1
     fiber_g: 5.4
     sugar_g: 13.6
-    sodium_mg: 422
+    sodium_mg: 427
     availableCarb_g: 52.6
   glycemic:
     gi: 45
@@ -110,10 +110,10 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 46
-    nr: 59.8
+    nrf: 49
+    nr: 62.8
     lim: 13.8
     penalties:
       satFat: 10.2
@@ -130,27 +130,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 110
-    copper: 50
-    vitC: 42
+    vitA: 120
+    copper: 52
+    vitC: 44
+    pantothenicAcid: 42
     vitB6: 36
-    pantothenicAcid: 34
+    manganese: 36
     calcium: 33
-    manganese: 33
-    phosphorus: 30
-    selenium: 29
+    phosphorus: 31
+    selenium: 30
     riboflavin: 28
     niacin: 27
-    zinc: 25
+    zinc: 26
     vitE: 24
     vitB12: 23
-    potassium: 18
-    thiamin: 17
-    magnesium: 15
-    folate: 12
+    potassium: 20
+    thiamin: 18
+    magnesium: 16
+    folate: 13
   processing:
-    minimallyProcessedPct: 45.4
-    ultraProcessedPct: 54.6
+    minimallyProcessedPct: 45.2
+    ultraProcessedPct: 54.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -165,17 +165,17 @@ nutrition:
     estimatedShare: 0
     ratios:
       oligos: 9.27
-      fructose: 0.039
+      fructose: 0.034
       polyols: 0
       lactose: 0.06
     perServing:
       fructan_g: 1.619
       gos_g: 0.33
-      excessFructose_g: 0.006
+      excessFructose_g: 0.005
       lactose_g: 0.06
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.014
+      total_g: 2.013
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -183,6 +183,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

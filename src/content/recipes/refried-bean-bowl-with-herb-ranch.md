@@ -290,52 +290,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 451
-    energyKj: 1886
-    protein_g: 15.5
-    fat_g: 22.9
-    satFat_g: 4.7
-    carbs_g: 49.8
-    fiber_g: 11.6
+    energyKcal: 440
+    energyKj: 1839
+    protein_g: 15.3
+    fat_g: 22.8
+    satFat_g: 4.6
+    carbs_g: 49.7
+    fiber_g: 12.7
     sugar_g: 8.8
     sodium_mg: 662
-    availableCarb_g: 37.8
+    availableCarb_g: 36.6
   glycemic:
-    gi: 45
+    gi: 44
     gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.7
-    nr: 59.3
-    lim: 11.6
+    nrf: 49.5
+    nr: 61.4
+    lim: 11.9
     penalties:
-      satFat: 5.2
+      satFat: 5.3
       freeSugar: 0
-      sodium: 6.4
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 24
+        pct: 25
       - name: "pinto beans"
-        pct: 21
+        pct: 19
       - name: "brown rice"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -350,7 +350,7 @@ nutrition:
     pantothenicAcid: 31
     selenium: 30
     thiamin: 29
-    vitE: 27
+    vitE: 26
     magnesium: 25
     phosphorus: 25
     potassium: 22
@@ -360,7 +360,7 @@ nutrition:
     vitA: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 86.4
+    minimallyProcessedPct: 86
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: true
@@ -377,20 +377,19 @@ nutrition:
       oligos: 7.075
       fructose: 1.854
       polyols: 0.522
-      lactose: 1.478
+      lactose: 2.267
     perServing:
       fructan_g: 1.283
       gos_g: 0.28
       excessFructose_g: 0.278
-      lactose_g: 1.478
+      lactose_g: 2.267
       sorbitol_g: 0.104
       mannitol_g: 0
-      total_g: 3.423
+      total_g: 4.212
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

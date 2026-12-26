@@ -82,9 +82,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1167
-    protein_g: 26.5
+    energyKcal: 269
+    energyKj: 1124
+    protein_g: 25.3
     fat_g: 12.4
     satFat_g: 2
     carbs_g: 15.5
@@ -113,21 +113,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.6
-    nr: 83.2
-    lim: 5.6
+    nrf: 78.3
+    nr: 84
+    lim: 5.8
     penalties:
-      satFat: 3.6
+      satFat: 3.7
       freeSugar: 0.1
-      sodium: 1.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "squid tubes"
-        pct: 49
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 34
       - name: "shallots"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -135,10 +135,10 @@ nutrition:
     vitK: 257
     selenium: 125
     vitB12: 77
-    niacin: 50
+    niacin: 49
     riboflavin: 48
-    vitE: 36
     manganese: 36
+    vitE: 32
     phosphorus: 32
     vitA: 31
     vitC: 30

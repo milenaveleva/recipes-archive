@@ -63,7 +63,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -76,8 +76,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 144
-    energyKj: 604
+    energyKcal: 146
+    energyKj: 609
     protein_g: 2.1
     fat_g: 4.4
     satFat_g: 0.8
@@ -110,9 +110,9 @@ nutrition:
     nr: 26.9
     lim: 13.6
     penalties:
-      satFat: 2.6
-      freeSugar: 8.6
-      sodium: 2.4
+      satFat: 2.8
+      freeSugar: 8.5
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -128,7 +128,7 @@ nutrition:
     vitA: 12
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 88
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -156,8 +156,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

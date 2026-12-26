@@ -23,7 +23,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: 1 small yellow onion, diced
@@ -130,23 +130,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 310
-    energyKj: 1298
-    protein_g: 12.5
+    energyKcal: 301
+    energyKj: 1258
+    protein_g: 12.3
     fat_g: 7.8
     satFat_g: 1.1
-    carbs_g: 51.6
+    carbs_g: 49.9
     fiber_g: 9
-    sugar_g: 8.3
-    sodium_mg: 750
-    availableCarb_g: 42.6
+    sugar_g: 8.1
+    sodium_mg: 751
+    availableCarb_g: 40.9
   glycemic:
     gi: 47
-    gl: 19
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: B
     points: 2
@@ -161,17 +161,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.8
-    nr: 51.3
-    lim: 12.4
+    nrf: 40.2
+    nr: 53.2
+    lim: 13
     penalties:
-      satFat: 1.7
-      freeSugar: 0.2
-      sodium: 10.5
+      satFat: 1.9
+      freeSugar: 0.3
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 35
+        pct: 34
       - name: "whole-wheat orzo"
         pct: 32
       - name: "olive oil"
@@ -179,7 +179,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 100
+    manganese: 101
     vitK: 54
     selenium: 41
     copper: 37
@@ -189,17 +189,16 @@ nutrition:
     thiamin: 19
     zinc: 17
     vitB6: 16
+    phosphorus: 16
     riboflavin: 15
     iron: 15
     magnesium: 15
-    phosphorus: 15
     pantothenicAcid: 14
-    vitC: 12
-    vitE: 10
+    vitC: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 90.1
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 89.6
+    ultraProcessedPct: 2.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -209,21 +208,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.064
+    load: 9.068
     estimatedShare: 0.144
     ratios:
-      oligos: 9.064
+      oligos: 9.068
       fructose: 0.257
-      polyols: 0.333
+      polyols: 1.728
       lactose: 0
     perServing:
-      fructan_g: 1.694
+      fructan_g: 1.695
       gos_g: 0.29
       excessFructose_g: 0.039
       lactose_g: 0
-      sorbitol_g: 0.012
-      mannitol_g: 0.067
-      total_g: 2.102
+      sorbitol_g: 0.048
+      mannitol_g: 0.346
+      total_g: 2.418
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -232,7 +231,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

@@ -141,9 +141,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2469
-    protein_g: 27.7
+    energyKcal: 583
+    energyKj: 2441
+    protein_g: 27.6
     fat_g: 30.5
     satFat_g: 12.3
     carbs_g: 54.2
@@ -172,19 +172,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.4
+    nrf: 48.2
     nr: 66.7
-    lim: 18.3
+    lim: 18.5
     penalties:
-      satFat: 10.4
+      satFat: 10.5
       freeSugar: 0
-      sodium: 7.9
-    coverage: 1
+      sodium: 8
+    coverage: 0.68
     energySources:
-      - name: "whole-wheat flour"
-        pct: 31
       - name: "Roquefort"
-        pct: 31
+        pct: 32
+      - name: "whole-wheat flour"
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -200,19 +200,19 @@ nutrition:
     niacin: 64
     magnesium: 47
     phosphorus: 47
-    pantothenicAcid: 46
+    pantothenicAcid: 45
     zinc: 40
-    vitE: 39
     calcium: 39
-    vitB6: 38
+    vitB6: 37
     iron: 37
     vitC: 36
+    vitE: 34
     thiamin: 33
     potassium: 28
     vitB12: 23
     choline: 21
   processing:
-    minimallyProcessedPct: 63
+    minimallyProcessedPct: 62.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -226,7 +226,7 @@ nutrition:
     ratios:
       oligos: 16.544
       fructose: 0.794
-      polyols: 4.198
+      polyols: 4.483
       lactose: 0
     perServing:
       fructan_g: 3.307
@@ -234,8 +234,8 @@ nutrition:
       excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0.046
-      mannitol_g: 0.84
-      total_g: 4.568
+      mannitol_g: 0.897
+      total_g: 4.625
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

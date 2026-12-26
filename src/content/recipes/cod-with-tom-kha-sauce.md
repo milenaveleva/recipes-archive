@@ -96,7 +96,7 @@ ingredients:
     quantity: 1
     item: red chili
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: boiled
   - raw: 500 ml vegetable broth
@@ -150,23 +150,23 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 605
-    energyKj: 2531
-    protein_g: 35
-    fat_g: 46.5
-    satFat_g: 15.7
-    carbs_g: 16
-    fiber_g: 1.8
-    sugar_g: 6.7
-    sodium_mg: 2260
-    availableCarb_g: 14.3
+    energyKcal: 548
+    energyKj: 2292
+    protein_g: 33.5
+    fat_g: 39.1
+    satFat_g: 14.5
+    carbs_g: 16.4
+    fiber_g: 1.9
+    sugar_g: 7
+    sodium_mg: 2261
+    availableCarb_g: 14.6
   glycemic:
     gi: 35
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 13
+    measuredGiPct: 12
   nutriScore:
     grade: C
     points: 5
@@ -174,42 +174,42 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
     score: 4
     band: low
-    nrf: 11
-    nr: 40.5
-    lim: 29.4
+    nrf: 11.2
+    nr: 42.6
+    lim: 31.4
     penalties:
-      satFat: 13
+      satFat: 13.2
       freeSugar: 0.2
-      sodium: 16.2
+      sodium: 17.9
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 29
+        pct: 33
       - name: "skin-on cod fillet"
-        pct: 22
+        pct: 23
       - name: "reduced-fat coconut milk"
-        pct: 20
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 77
-    niacin: 45
+    vitE: 57
+    niacin: 44
+    manganese: 29
     magnesium: 28
-    manganese: 28
-    copper: 25
+    copper: 26
     potassium: 22
-    iron: 19
-    vitB6: 14
-    vitC: 11
+    vitC: 21
+    iron: 20
+    vitB6: 16
   processing:
-    minimallyProcessedPct: 63.8
-    ultraProcessedPct: 21.8
+    minimallyProcessedPct: 70.8
+    ultraProcessedPct: 25.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -224,28 +224,27 @@ nutrition:
     estimatedShare: 0.143
     ratios:
       oligos: 16.585
-      fructose: 0.633
-      polyols: 0.165
+      fructose: 0.795
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 3.257
       gos_g: 0.102
-      excessFructose_g: 0.095
+      excessFructose_g: 0.119
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 3.487
+      total_g: 3.482
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

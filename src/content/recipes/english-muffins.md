@@ -82,8 +82,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1088
+    energyKcal: 249
+    energyKj: 1043
     protein_g: 8.6
     fat_g: 6.1
     satFat_g: 0.8
@@ -112,19 +112,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.5
-    nr: 33.7
-    lim: 2.3
+    nrf: 32.1
+    nr: 34.5
+    lim: 2.4
     penalties:
-      satFat: 1.5
+      satFat: 1.6
       freeSugar: 0.5
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 76
+        pct: 75
       - name: "sunflower oil"
-        pct: 9
+        pct: 10
       - name: "oat milk"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -138,10 +138,10 @@ nutrition:
     magnesium: 18
     zinc: 18
     phosphorus: 17
-    vitE: 13
     iron: 12
+    vitE: 11
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 92.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -155,7 +155,7 @@ nutrition:
     ratios:
       oligos: 2.619
       fructose: 0.273
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.584

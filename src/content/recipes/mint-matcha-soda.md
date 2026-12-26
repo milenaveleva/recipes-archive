@@ -69,8 +69,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 26
-    energyKj: 110
+    energyKcal: 27
+    energyKj: 113
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -99,17 +99,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32
-    nr: 64.5
-    lim: 32.5
+    nrf: 31
+    nr: 62.6
+    lim: 31.6
     penalties:
       satFat: 0.2
-      freeSugar: 30.9
+      freeSugar: 30.1
       sodium: 1.3
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "maple syrup"
-        pct: 66
+        pct: 67
       - name: "vanilla extract"
         pct: 23
       - name: "matcha powder"
@@ -147,7 +147,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -139,16 +139,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1446
+    energyKcal: 352
+    energyKj: 1471
     protein_g: 9.3
     fat_g: 22.9
     satFat_g: 2.8
-    carbs_g: 29.8
-    fiber_g: 4.9
-    sugar_g: 6.8
+    carbs_g: 29.7
+    fiber_g: 5
+    sugar_g: 6.7
     sodium_mg: 28
-    availableCarb_g: 24.9
+    availableCarb_g: 24.7
   glycemic:
     gi: 47
     gl: 11
@@ -169,21 +169,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29
-    nr: 36.2
-    lim: 7.2
+    nrf: 28.5
+    nr: 35.6
+    lim: 7
     penalties:
-      satFat: 4
-      freeSugar: 2.8
-      sodium: 0.4
+      satFat: 3.9
+      freeSugar: 2.7
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 33
+        pct: 34
       - name: "walnuts"
         pct: 25
       - name: "quinoa"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -201,7 +201,8 @@ nutrition:
     vitB6: 15
     iron: 14
     vitC: 13
-    pantothenicAcid: 11
+    selenium: 13
+    pantothenicAcid: 12
     calcium: 11
     potassium: 11
   processing:
@@ -219,7 +220,7 @@ nutrition:
     ratios:
       oligos: 2.074
       fructose: 0.649
-      polyols: 0.25
+      polyols: 0.11
       lactose: 0
     perServing:
       fructan_g: 0.274
@@ -227,8 +228,8 @@ nutrition:
       excessFructose_g: 0.097
       lactose_g: 0
       sorbitol_g: 0.008
-      mannitol_g: 0.05
-      total_g: 0.738
+      mannitol_g: 0.022
+      total_g: 0.71
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

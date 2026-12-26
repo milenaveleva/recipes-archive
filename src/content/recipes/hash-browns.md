@@ -69,9 +69,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1784
-    protein_g: 9.2
+    energyKcal: 422
+    energyKj: 1765
+    protein_g: 9.1
     fat_g: 23.3
     satFat_g: 2.9
     carbs_g: 46.9
@@ -88,20 +88,20 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 46.7
+    nrf: 39.8
+    nr: 43.8
     lim: 4
     penalties:
       satFat: 3.5
@@ -110,15 +110,15 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 42
+        pct: 44
       - name: "potatoes"
-        pct: 41
+        pct: 40
       - name: "egg"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 58
+    vitE: 44
     vitB6: 42
     vitC: 40
     copper: 34
@@ -166,7 +166,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

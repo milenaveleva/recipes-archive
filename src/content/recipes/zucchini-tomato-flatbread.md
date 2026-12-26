@@ -22,7 +22,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 185
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: baked
   - raw: ½ medium zucchini, thinly sliced
@@ -191,23 +191,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1862
-    protein_g: 8.2
-    fat_g: 0.7
+    energyKcal: 455
+    energyKj: 1905
+    protein_g: 8.3
+    fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 105.6
-    fiber_g: 10.8
-    sugar_g: 7.6
-    sodium_mg: 38
-    availableCarb_g: 94.8
+    carbs_g: 108.9
+    fiber_g: 10.5
+    sugar_g: 8.6
+    sodium_mg: 36
+    availableCarb_g: 98.5
   glycemic:
-    gi: 74
-    gl: 68
+    gi: 73
+    gl: 69
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: 0
@@ -222,35 +222,35 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.9
-    nr: 51.5
+    nrf: 52.8
+    nr: 53.4
     lim: 0.6
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 35
+        pct: 36
       - name: "potatoes"
-        pct: 32
+        pct: 30
       - name: "potato starch"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 69
+    vitC: 75
     vitB6: 46
     copper: 45
     manganese: 39
-    potassium: 31
+    potassium: 32
     niacin: 27
-    magnesium: 24
+    vitA: 23
+    magnesium: 23
     thiamin: 21
-    iron: 20
+    iron: 19
     phosphorus: 18
-    vitA: 17
     pantothenicAcid: 17
     folate: 17
     zinc: 14
@@ -265,32 +265,32 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.594
+    load: 14.599
     estimatedShare: 0.012
     ratios:
-      oligos: 14.594
+      oligos: 14.599
       fructose: 3.128
-      polyols: 0.16
+      polyols: 0.83
       lactose: 0
     perServing:
-      fructan_g: 2.787
+      fructan_g: 2.788
       gos_g: 0.183
       excessFructose_g: 0.469
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.032
-      total_g: 3.472
+      sorbitol_g: 0.018
+      mannitol_g: 0.166
+      total_g: 3.625
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

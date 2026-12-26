@@ -244,12 +244,12 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1236
+    energyKcal: 300
+    energyKj: 1255
     protein_g: 5.9
     fat_g: 22.9
     satFat_g: 3.2
-    carbs_g: 19.2
+    carbs_g: 19.1
     fiber_g: 3.1
     sugar_g: 9.2
     sodium_mg: 188
@@ -268,28 +268,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.015
   balance:
     score: 6
     band: moderate
-    nrf: 37.2
-    nr: 49.8
-    lim: 12.6
+    nrf: 36.6
+    nr: 49
+    lim: 12.4
     penalties:
       satFat: 5.3
       freeSugar: 4.4
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 33
       - name: "cashews"
-        pct: 22
+        pct: 23
       - name: "sunflower seed kernels"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -308,7 +308,7 @@ nutrition:
     folate: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 95.4
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -317,21 +317,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.334
-    estimatedShare: 0.705
+    load: 3.337
+    estimatedShare: 0.704
     ratios:
-      oligos: 3.334
-      fructose: 2.649
-      polyols: 0.24
+      oligos: 3.337
+      fructose: 2.639
+      polyols: 1.244
       lactose: 0
     perServing:
-      fructan_g: 0.485
+      fructan_g: 0.486
       gos_g: 0.345
-      excessFructose_g: 0.397
+      excessFructose_g: 0.396
       lactose_g: 0
-      sorbitol_g: 0.001
-      mannitol_g: 0.048
-      total_g: 1.277
+      sorbitol_g: 0.027
+      mannitol_g: 0.249
+      total_g: 1.503
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

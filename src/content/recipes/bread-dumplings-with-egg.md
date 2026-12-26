@@ -39,7 +39,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -61,11 +61,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 725
-    energyKj: 3035
+    energyKcal: 685
+    energyKj: 2866
     protein_g: 34
-    fat_g: 40.7
-    satFat_g: 8.7
+    fat_g: 38.5
+    satFat_g: 8.4
     carbs_g: 54.3
     fiber_g: 7.6
     sugar_g: 6.6
@@ -80,7 +80,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -92,13 +92,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.6
-    nr: 38.4
-    lim: 11.8
+    nrf: 26.8
+    nr: 39
+    lim: 12.3
     penalties:
-      satFat: 6
-      freeSugar: 1.2
-      sodium: 4.6
+      satFat: 6.1
+      freeSugar: 1.3
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat bread dumplings"
@@ -106,7 +106,7 @@ nutrition:
       - name: "eggs"
         pct: 30
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -115,7 +115,7 @@ nutrition:
     choline: 74
     niacin: 70
     riboflavin: 67
-    vitE: 64
+    vitE: 53
     pantothenicAcid: 53
     vitB12: 47
     phosphorus: 45
@@ -128,12 +128,12 @@ nutrition:
     folate: 26
     magnesium: 26
     calcium: 22
-    vitK: 19
+    vitK: 18
     vitD: 14
     potassium: 12
   processing:
-    minimallyProcessedPct: 58.3
-    ultraProcessedPct: 41.7
+    minimallyProcessedPct: 57.9
+    ultraProcessedPct: 42.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

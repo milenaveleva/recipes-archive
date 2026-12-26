@@ -141,16 +141,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 207
-    energyKj: 864
-    protein_g: 4.3
-    fat_g: 9.3
-    satFat_g: 3.7
-    carbs_g: 28.2
-    fiber_g: 2.8
-    sugar_g: 2.5
+    energyKcal: 202
+    energyKj: 846
+    protein_g: 4.2
+    fat_g: 9.2
+    satFat_g: 3.6
+    carbs_g: 27
+    fiber_g: 2.7
+    sugar_g: 2.4
     sodium_mg: 180
-    availableCarb_g: 25.4
+    availableCarb_g: 24.3
   glycemic:
     gi: 73
     gl: 18
@@ -165,26 +165,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 27.7
+    nrf: 27.4
     nr: 40.4
-    lim: 12.7
+    lim: 12.9
     penalties:
-      satFat: 8.9
+      satFat: 9
       freeSugar: 0
-      sodium: 3.8
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 55
+        pct: 53
       - name: "desiccated coconut"
-        pct: 16
+        pct: 17
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,11 +192,11 @@ nutrition:
   micronutrients:
     manganese: 38
     copper: 25
-    niacin: 21
     vitC: 20
+    niacin: 20
     vitK: 14
     magnesium: 14
-    vitE: 13
+    vitE: 12
     selenium: 12
     thiamin: 10
     phosphorus: 10
@@ -210,17 +210,17 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.697
+    load: 0.696
     estimatedShare: 0.025
     ratios:
       oligos: 0.358
-      fructose: 0.684
+      fructose: 0.683
       polyols: 0.013
       lactose: 0
     perServing:
       fructan_g: 0.065
       gos_g: 0.034
-      excessFructose_g: 0.103
+      excessFructose_g: 0.102
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
@@ -231,10 +231,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -51,16 +51,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 185
-    energyKj: 774
+    energyKcal: 183
+    energyKj: 767
     protein_g: 0.2
     fat_g: 20.2
     satFat_g: 2.8
-    carbs_g: 0.1
+    carbs_g: 0.2
     fiber_g: 0.1
     sugar_g: 0
     sodium_mg: 44
-    availableCarb_g: 0
+    availableCarb_g: 0.1
+  glycemic:
+    gi: 0
+    gl: 0
+    giBand: low
+    glBand: low
+    gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
+    measuredGiPct: 0
   nutriScore:
     grade: D
     points: 16
@@ -75,9 +82,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9
-    nr: 17.7
-    lim: 8.7
+    nrf: 9.1
+    nr: 17.9
+    lim: 8.8
     penalties:
       satFat: 7.7
       freeSugar: 0
@@ -85,14 +92,14 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 97
+        pct: 98
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 30
     vitK: 10
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -121,9 +128,9 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)

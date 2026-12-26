@@ -134,8 +134,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 566
-    energyKj: 2368
+    energyKcal: 572
+    energyKj: 2392
     protein_g: 11.6
     fat_g: 42.3
     satFat_g: 5.5
@@ -158,28 +158,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
-    nr: 45.1
+    nrf: 39.3
+    nr: 44.6
     lim: 5.3
     penalties:
-      satFat: 4.9
+      satFat: 4.8
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 31
       - name: "tahini"
-        pct: 30
+        pct: 31
       - name: "eggplants"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -200,6 +200,7 @@ nutrition:
     vitB6: 24
     iron: 21
     calcium: 15
+    selenium: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -210,21 +211,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.345
-    estimatedShare: 0
+    load: 4.856
+    estimatedShare: 0.246
     ratios:
       oligos: 4.856
       fructose: 4.694
-      polyols: 1.65
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.845
       gos_g: 0.325
       excessFructose_g: 0.704
       lactose_g: 0
-      sorbitol_g: 0.33
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.204
+      total_g: 1.874
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

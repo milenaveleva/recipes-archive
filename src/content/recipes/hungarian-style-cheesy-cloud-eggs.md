@@ -91,9 +91,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2432
-    protein_g: 33.2
+    energyKcal: 566
+    energyKj: 2367
+    protein_g: 32.8
     fat_g: 32.9
     satFat_g: 13.4
     carbs_g: 37.5
@@ -115,26 +115,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 24.5
-    nr: 43.3
-    lim: 18.8
+    nrf: 24.6
+    nr: 43.9
+    lim: 19.3
     penalties:
-      satFat: 11.6
-      freeSugar: 1
-      sodium: 6.2
+      satFat: 11.9
+      freeSugar: 1.1
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
-        pct: 35
+        pct: 34
       - name: "Trappist cheese"
-        pct: 27
+        pct: 28
       - name: "eggs"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,7 +142,7 @@ nutrition:
   micronutrients:
     selenium: 104
     manganese: 81
-    niacin: 59
+    niacin: 58
     riboflavin: 56
     phosphorus: 49
     choline: 48
@@ -152,7 +152,7 @@ nutrition:
     calcium: 38
     vitK: 37
     copper: 35
-    vitE: 34
+    vitE: 32
     thiamin: 30
     vitA: 29
     iron: 26
@@ -162,8 +162,8 @@ nutrition:
     vitD: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 36.3
-    ultraProcessedPct: 29
+    minimallyProcessedPct: 36.7
+    ultraProcessedPct: 29.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

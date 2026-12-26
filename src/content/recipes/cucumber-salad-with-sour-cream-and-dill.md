@@ -96,8 +96,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 101
-    energyKj: 422
+    energyKcal: 103
+    energyKj: 430
     protein_g: 4.4
     fat_g: 3.9
     satFat_g: 0.5
@@ -105,7 +105,7 @@ nutrition:
     fiber_g: 1.3
     sugar_g: 8.8
     sodium_mg: 35
-    availableCarb_g: 11.9
+    availableCarb_g: 12
   glycemic:
     gi: 44
     gl: 5
@@ -127,21 +127,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 57.7
-    lim: 15.6
+    nrf: 41.3
+    nr: 56.6
+    lim: 15.3
     penalties:
       satFat: 2.3
-      freeSugar: 11.8
+      freeSugar: 11.6
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "plant-based sour cream"
-        pct: 35
-      - name: "plant-based cooking cream"
-        pct: 23
+        pct: 33
       - name: "honey"
-        pct: 21
+        pct: 23
+      - name: "plant-based cooking cream"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,8 +150,8 @@ nutrition:
     vitC: 14
     manganese: 14
   processing:
-    minimallyProcessedPct: 42
-    ultraProcessedPct: 58
+    minimallyProcessedPct: 45
+    ultraProcessedPct: 55
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -167,7 +167,7 @@ nutrition:
     ratios:
       oligos: 0.944
       fructose: 3.374
-      polyols: 0.6
+      polyols: 0.043
       lactose: 0.144
     perServing:
       fructan_g: 0.017
@@ -175,15 +175,14 @@ nutrition:
       excessFructose_g: 0.506
       lactose_g: 0.144
       sorbitol_g: 0
-      mannitol_g: 0.12
-      total_g: 1.053
+      mannitol_g: 0.009
+      total_g: 0.941
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

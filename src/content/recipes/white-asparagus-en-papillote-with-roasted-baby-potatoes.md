@@ -75,23 +75,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1361
-    protein_g: 7.2
+    energyKcal: 324
+    energyKj: 1356
+    protein_g: 7
     fat_g: 20.5
     satFat_g: 2.9
-    carbs_g: 31.6
-    fiber_g: 6.7
-    sugar_g: 5.7
+    carbs_g: 31.2
+    fiber_g: 6.4
+    sugar_g: 5.3
     sodium_mg: 34
-    availableCarb_g: 24.8
+    availableCarb_g: 24.7
   glycemic:
-    gi: 72
+    gi: 73
     gl: 18
     giBand: high
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -106,8 +106,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.3
-    nr: 59.3
+    nrf: 54.1
+    nr: 59.1
     lim: 5
     penalties:
       satFat: 4.5
@@ -116,7 +116,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 55
+        pct: 56
       - name: "baby potatoes"
         pct: 32
       - name: "white asparagus (about 500 g)"
@@ -152,27 +152,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.534
+    load: 17.414
     estimatedShare: 1
     ratios:
-      oligos: 17.534
+      oligos: 17.414
       fructose: 4.375
-      polyols: 0.844
+      polyols: 0.871
       lactose: 0
     perServing:
-      fructan_g: 3.507
+      fructan_g: 3.483
       gos_g: 0
       excessFructose_g: 0.656
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.169
-      total_g: 4.332
+      mannitol_g: 0.174
+      total_g: 4.313
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

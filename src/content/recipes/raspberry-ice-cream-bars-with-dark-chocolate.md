@@ -96,8 +96,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1261
+    energyKcal: 302
+    energyKj: 1265
     protein_g: 3.4
     fat_g: 20.9
     satFat_g: 14.6
@@ -126,19 +126,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 0.8
-    nr: 31.4
-    lim: 30.7
+    nrf: 0.5
+    nr: 31
+    lim: 30.6
     penalties:
-      satFat: 24.3
+      satFat: 24.2
       freeSugar: 6.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "dark chocolate chips"
-        pct: 42
+        pct: 41
       - name: "coconut cream"
-        pct: 33
+        pct: 35
       - name: "ripe banana"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -151,8 +151,8 @@ nutrition:
     vitC: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 57.8
-    ultraProcessedPct: 42.2
+    minimallyProcessedPct: 59.5
+    ultraProcessedPct: 40.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -162,7 +162,7 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.03
+    load: 1.051
     estimatedShare: 0
     ratios:
       oligos: 0.852
@@ -174,9 +174,9 @@ nutrition:
       gos_g: 0.018
       excessFructose_g: 0.155
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0.031
-      total_g: 0.391
+      total_g: 0.395
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -186,6 +186,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -119,8 +119,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1288
+    energyKcal: 296
+    energyKj: 1237
     protein_g: 12.6
     fat_g: 7.4
     satFat_g: 2.3
@@ -149,21 +149,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.3
-    nr: 38
-    lim: 5.7
+    nrf: 33.6
+    nr: 39.5
+    lim: 5.9
     penalties:
-      satFat: 3.7
-      freeSugar: 1.3
-      sodium: 0.6
+      satFat: 3.8
+      freeSugar: 1.4
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 75
+        pct: 74
+      - name: "sesame seeds"
+        pct: 6
       - name: "cream cheese"
         pct: 6
-      - name: "sesame seeds"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -181,8 +181,8 @@ nutrition:
     vitB6: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 91.1
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 90.7
+    ultraProcessedPct: 9.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -198,16 +198,16 @@ nutrition:
     ratios:
       oligos: 3.212
       fructose: 0.917
-      polyols: 0.025
+      polyols: 0.006
       lactose: 0.181
     perServing:
       fructan_g: 0.705
       gos_g: 0.257
       excessFructose_g: 0.137
       lactose_g: 0.181
-      sorbitol_g: 0.002
-      mannitol_g: 0.005
-      total_g: 1.288
+      sorbitol_g: 0.001
+      mannitol_g: 0
+      total_g: 1.283
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

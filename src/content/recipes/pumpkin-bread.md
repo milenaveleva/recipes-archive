@@ -99,8 +99,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 501
-    energyKj: 2096
+    energyKcal: 515
+    energyKj: 2156
     protein_g: 9.6
     fat_g: 7.7
     satFat_g: 2.7
@@ -129,19 +129,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.4
-    nr: 36.7
-    lim: 25.3
+    nrf: 11
+    nr: 35.6
+    lim: 24.6
     penalties:
-      satFat: 2.7
-      freeSugar: 20.9
-      sodium: 1.7
+      satFat: 2.6
+      freeSugar: 20.3
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 39
+        pct: 41
       - name: "gluten-free oat flour"
-        pct: 35
+        pct: 33
       - name: "brown rice flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,8 +163,8 @@ nutrition:
     vitK: 10
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 96.9
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 96.7
+    ultraProcessedPct: 3.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

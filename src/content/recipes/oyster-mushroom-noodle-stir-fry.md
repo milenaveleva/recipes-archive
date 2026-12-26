@@ -126,19 +126,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 505
-    energyKj: 2112
-    protein_g: 17.1
+    energyKcal: 499
+    energyKj: 2087
+    protein_g: 16.9
     fat_g: 13.2
     satFat_g: 1.9
-    carbs_g: 87.3
+    carbs_g: 84.9
     fiber_g: 13.3
-    sugar_g: 19.2
+    sugar_g: 19.1
     sodium_mg: 1063
-    availableCarb_g: 73.7
+    availableCarb_g: 71.5
   glycemic:
     gi: 51
-    gl: 37
+    gl: 36
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -150,23 +150,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 39.4
-    nr: 55.6
-    lim: 16.2
+    nrf: 39.8
+    nr: 56.2
+    lim: 16.4
     penalties:
-      satFat: 1.8
+      satFat: 1.9
       freeSugar: 5.2
-      sodium: 9.2
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "whole-wheat noodles"
-        pct: 54
+        pct: 52
       - name: "honey"
         pct: 9
       - name: "toasted sesame oil"
@@ -178,22 +178,22 @@ nutrition:
     vitK: 57
     niacin: 44
     vitC: 37
+    riboflavin: 36
+    vitB6: 35
     magnesium: 34
     copper: 33
     folate: 28
-    riboflavin: 27
     iron: 27
     manganese: 27
     pantothenicAcid: 22
+    thiamin: 21
     potassium: 21
     phosphorus: 15
     zinc: 13
-    thiamin: 12
     vitE: 11
-    vitB6: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 41.4
+    minimallyProcessedPct: 43.1
     ultraProcessedPct: 2.8
     band: moderately-processed
     containsUltraProcessed: true
@@ -204,28 +204,26 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.178
+    load: 6.182
     estimatedShare: 0.131
     ratios:
-      oligos: 6.178
+      oligos: 6.182
       fructose: 5.127
-      polyols: 0.972
+      polyols: 2.658
       lactose: 0
     perServing:
-      fructan_g: 1.206
+      fructan_g: 1.207
       gos_g: 0.115
       excessFructose_g: 0.769
       lactose_g: 0
-      sorbitol_g: 0.072
-      mannitol_g: 0.194
-      total_g: 2.356
+      sorbitol_g: 0.111
+      mannitol_g: 0.532
+      total_g: 2.734
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

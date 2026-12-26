@@ -32,7 +32,7 @@ ingredients:
     item: olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: pinch of garlic powder
@@ -63,19 +63,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1093
+    energyKcal: 289
+    energyKj: 1208
     protein_g: 21.1
     fat_g: 16.5
-    satFat_g: 2.2
-    carbs_g: 11.2
+    satFat_g: 2.4
+    carbs_g: 17.9
     fiber_g: 7.8
-    sugar_g: 1
+    sugar_g: 0.3
     sodium_mg: 9
-    availableCarb_g: 3.4
+    availableCarb_g: 10
   glycemic:
     gi: 18
-    gl: 1
+    gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -87,26 +87,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 49.1
-    nr: 53.5
-    lim: 4.4
+    nrf: 43.9
+    nr: 48.1
+    lim: 4.2
     penalties:
-      satFat: 4.3
+      satFat: 4.1
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 77
+        pct: 79
       - name: "olive oil"
-        pct: 23
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -115,9 +115,9 @@ nutrition:
     niacin: 41
     riboflavin: 31
     phosphorus: 24
-    vitK: 23
+    vitK: 22
     magnesium: 21
-    vitE: 16
+    vitE: 15
     vitB6: 15
     iron: 15
     zinc: 12
@@ -152,11 +152,13 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

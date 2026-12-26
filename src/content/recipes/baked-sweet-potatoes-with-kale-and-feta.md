@@ -59,16 +59,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1642
-    protein_g: 11.5
+    energyKcal: 390
+    energyKj: 1633
+    protein_g: 11.2
     fat_g: 15.7
     satFat_g: 6.5
-    carbs_g: 54.9
+    carbs_g: 54.6
     fiber_g: 7.1
     sugar_g: 12
     sodium_mg: 798
-    availableCarb_g: 47.8
+    availableCarb_g: 47.5
   glycemic:
     gi: 87
     gl: 41
@@ -89,13 +89,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.2
-    nr: 80.4
-    lim: 17.1
+    nrf: 63.4
+    nr: 80.7
+    lim: 17.2
     penalties:
-      satFat: 8.3
+      satFat: 8.4
       freeSugar: 0
-      sodium: 8.8
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -128,7 +128,7 @@ nutrition:
     magnesium: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 74.2
+    minimallyProcessedPct: 74.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

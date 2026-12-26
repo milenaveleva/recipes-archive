@@ -89,8 +89,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 984
+    energyKcal: 234
+    energyKj: 977
     protein_g: 2
     fat_g: 12.8
     satFat_g: 3.7
@@ -120,16 +120,16 @@ nutrition:
     score: 2
     band: poor
     nrf: -1.8
-    nr: 19.7
-    lim: 21.5
+    nr: 19.8
+    lim: 21.6
     penalties:
       satFat: 7.8
-      freeSugar: 12.2
+      freeSugar: 12.3
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "dairy-free dark chocolate (60–65 % cocoa)"
-        pct: 32
+        pct: 31
       - name: "canola oil"
         pct: 27
       - name: "brown rice flour"
@@ -143,8 +143,8 @@ nutrition:
     vitE: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 68.2
-    ultraProcessedPct: 31.8
+    minimallyProcessedPct: 69.1
+    ultraProcessedPct: 30.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -176,7 +176,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -71,9 +71,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 116
-    energyKj: 484
-    protein_g: 4.1
+    energyKcal: 115
+    energyKj: 481
+    protein_g: 4
     fat_g: 6.4
     satFat_g: 3.2
     carbs_g: 12
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37
-    nr: 52
-    lim: 15
+    nrf: 37.1
+    nr: 52.2
+    lim: 15.1
     penalties:
-      satFat: 14
+      satFat: 14.1
       freeSugar: 0
       sodium: 1
     coverage: 1
     energySources:
       - name: "baking chocolate (100% cacao)"
-        pct: 53
+        pct: 50
       - name: "Medjool dates"
-        pct: 24
+        pct: 26
       - name: "tahini"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -126,8 +126,8 @@ nutrition:
     magnesium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 93.3
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 93
+    ultraProcessedPct: 7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -140,18 +140,18 @@ nutrition:
     load: 3.052
     estimatedShare: 0.058
     ratios:
-      oligos: 0.338
+      oligos: 0.339
       fructose: 0.129
       polyols: 3.052
       lactose: 0
     perServing:
-      fructan_g: 0.049
+      fructan_g: 0.05
       gos_g: 0.033
       excessFructose_g: 0.019
       lactose_g: 0
       sorbitol_g: 0.038
       mannitol_g: 0.61
-      total_g: 0.749
+      total_g: 0.75
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

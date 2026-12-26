@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: strawberries
     grams: 600
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: baked
   - raw: 150 g honey
@@ -132,16 +132,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 996
+    energyKcal: 239
+    energyKj: 1002
     protein_g: 3.7
     fat_g: 13.5
     satFat_g: 3.6
-    carbs_g: 27.3
+    carbs_g: 27.5
     fiber_g: 3.5
-    sugar_g: 12.2
+    sugar_g: 12.4
     sodium_mg: 55
-    availableCarb_g: 24
+    availableCarb_g: 23.9
   glycemic:
     gi: 60
     gl: 14
@@ -162,30 +162,30 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.6
-    nr: 30.9
-    lim: 17.3
+    nrf: 15.2
+    nr: 32.4
+    lim: 17.2
     penalties:
       satFat: 7.5
-      freeSugar: 8.8
+      freeSugar: 8.7
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
         pct: 35
+      - name: "honey"
+        pct: 17
       - name: "extra virgin olive oil"
         pct: 17
-      - name: "honey"
-        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 20
+    vitC: 19
     vitE: 17
-    vitC: 15
   processing:
-    minimallyProcessedPct: 57.8
-    ultraProcessedPct: 42.2
+    minimallyProcessedPct: 58
+    ultraProcessedPct: 42
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,21 +196,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.217
+    load: 4.801
     estimatedShare: 0
     ratios:
       oligos: 0.805
-      fructose: 5.217
+      fructose: 4.801
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.161
       gos_g: 0.079
-      excessFructose_g: 0.783
+      excessFructose_g: 0.72
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.024
+      total_g: 0.961
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

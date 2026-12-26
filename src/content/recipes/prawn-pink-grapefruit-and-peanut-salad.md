@@ -104,81 +104,82 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp fish sauce
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: fish sauce
-    grams: 36
-    milliliters: 29.5736
+    grams: 48.7
+    milliliters: 40
     fdcId: 174531
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1157
-    protein_g: 18.5
+    energyKcal: 275
+    energyKj: 1152
+    protein_g: 15.7
     fat_g: 16.2
     satFat_g: 8.4
-    carbs_g: 19.1
+    carbs_g: 19.2
     fiber_g: 5.1
-    sugar_g: 10.2
-    sodium_mg: 831
-    availableCarb_g: 13.9
+    sugar_g: 10.4
+    sodium_mg: 1081
+    availableCarb_g: 14
   glycemic:
     gi: 54
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 63
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 38.6
-    nr: 70.5
-    lim: 31.9
+    nrf: 34.4
+    nr: 70.4
+    lim: 36
     penalties:
-      satFat: 15.2
+      satFat: 15.3
       freeSugar: 3.6
-      sodium: 13.1
-    coverage: 1
+      sodium: 17.1
+    coverage: 0.99
     energySources:
       - name: "roasted peanuts"
-        pct: 31
+        pct: 32
       - name: "shredded coconut"
         pct: 30
       - name: "peeled prawns"
-        pct: 22
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 42
+    manganese: 39
     vitC: 38
-    manganese: 38
-    niacin: 35
     vitK: 33
-    magnesium: 25
+    niacin: 32
+    magnesium: 27
     iron: 24
-    vitE: 20
-    folate: 17
+    vitE: 23
+    folate: 18
     pantothenicAcid: 16
     thiamin: 14
+    vitB6: 14
     potassium: 14
-    vitB6: 13
     calcium: 12
     phosphorus: 10
     zinc: 10
+    selenium: 10
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -190,29 +191,26 @@ nutrition:
     load: 1.302
     estimatedShare: 0.011
     ratios:
-      oligos: 0.994
+      oligos: 1.001
       fructose: 1.292
-      polyols: 0.438
+      polyols: 0.031
       lactose: 0
     perServing:
-      fructan_g: 0.233
+      fructan_g: 0.234
       gos_g: 0.031
       excessFructose_g: 0.194
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 0.088
-      total_g: 0.547
+      mannitol_g: 0.006
+      total_g: 0.467
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

@@ -102,8 +102,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1057
+    energyKcal: 251
+    energyKj: 1049
     protein_g: 5
     fat_g: 13.4
     satFat_g: 2.5
@@ -126,15 +126,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 20.2
-    nr: 30.3
-    lim: 10.1
+    nrf: 20.3
+    nr: 30.5
+    lim: 10.2
     penalties:
       satFat: 5
       freeSugar: 4.2
@@ -144,9 +144,9 @@ nutrition:
       - name: "rapeseed oil"
         pct: 34
       - name: "whole-wheat flour"
-        pct: 27
+        pct: 25
       - name: "bananas"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -161,8 +161,8 @@ nutrition:
     iron: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 88.2
-    ultraProcessedPct: 11.8
+    minimallyProcessedPct: 88.5
+    ultraProcessedPct: 11.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -172,21 +172,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.732
+    load: 1.76
     estimatedShare: 0
     ratios:
       oligos: 1.535
       fructose: 1.732
-      polyols: 0
+      polyols: 0.028
       lactose: 0
     perServing:
       fructan_g: 0.329
       gos_g: 0.065
       excessFructose_g: 0.26
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 0.654
+      total_g: 0.659
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

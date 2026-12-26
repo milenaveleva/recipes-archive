@@ -116,16 +116,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1667
-    protein_g: 15.6
+    energyKcal: 402
+    energyKj: 1683
+    protein_g: 15.4
     fat_g: 3.5
     satFat_g: 0.7
-    carbs_g: 81.9
-    fiber_g: 8.8
-    sugar_g: 15.4
+    carbs_g: 81.6
+    fiber_g: 8.7
+    sugar_g: 15.3
     sodium_mg: 1122
-    availableCarb_g: 72.9
+    availableCarb_g: 72.8
   glycemic:
     gi: 69
     gl: 48
@@ -134,8 +134,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -147,17 +147,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
-    nr: 60.6
-    lim: 15.1
+    nrf: 44.8
+    nr: 59.8
+    lim: 15
     penalties:
       satFat: 0.9
-      freeSugar: 2
-      sodium: 12.2
+      freeSugar: 1.9
+      sodium: 12.1
     coverage: 1
     energySources:
       - name: "millet"
-        pct: 71
+        pct: 70
       - name: "cherry tomatoes"
         pct: 10
       - name: "asparagus"
@@ -167,7 +167,7 @@ nutrition:
   micronutrients:
     copper: 110
     manganese: 82
-    niacin: 60
+    niacin: 59
     vitK: 53
     vitC: 49
     thiamin: 44
@@ -176,16 +176,16 @@ nutrition:
     iron: 32
     zinc: 31
     magnesium: 30
+    pantothenicAcid: 28
     phosphorus: 26
-    pantothenicAcid: 25
     selenium: 25
     riboflavin: 24
     potassium: 23
     vitA: 21
     vitE: 18
   processing:
-    minimallyProcessedPct: 95.3
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 4.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -195,21 +195,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.578
-    estimatedShare: 0.621
+    load: 24.506
+    estimatedShare: 0.62
     ratios:
-      oligos: 24.578
+      oligos: 24.506
       fructose: 5.825
-      polyols: 0.506
+      polyols: 0.523
       lactose: 0
     perServing:
-      fructan_g: 4.944
+      fructan_g: 4.93
       gos_g: 0.128
       excessFructose_g: 0.874
       lactose_g: 0
       sorbitol_g: 0.002
-      mannitol_g: 0.101
-      total_g: 6.049
+      mannitol_g: 0.105
+      total_g: 6.038
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

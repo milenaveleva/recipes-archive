@@ -86,39 +86,39 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 370
-    energyKj: 1547
+    energyKcal: 368
+    energyKj: 1542
     protein_g: 6
     fat_g: 19.8
     satFat_g: 2.3
-    carbs_g: 50.4
-    fiber_g: 12.4
-    sugar_g: 30.7
+    carbs_g: 50.2
+    fiber_g: 16.6
+    sugar_g: 26.1
     sodium_mg: 40
-    availableCarb_g: 36.9
+    availableCarb_g: 32.5
   glycemic:
-    gi: 44
-    gl: 16
+    gi: 45
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 59
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
     score: 7
     band: moderate
-    nrf: 62.5
-    nr: 68
+    nrf: 66.8
+    nr: 72.3
     lim: 5.5
     penalties:
       satFat: 3.2
@@ -127,11 +127,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "pecans"
-        pct: 34
+        pct: 36
       - name: "red apples"
         pct: 21
-      - name: "dried cranberries"
-        pct: 17
+      - name: "avocado"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -163,28 +163,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.874
+    load: 38.869
     estimatedShare: 0
     ratios:
       oligos: 0.551
       fructose: 35.303
-      polyols: 2.571
+      polyols: 3.566
       lactose: 0
     perServing:
       fructan_g: 0.118
       gos_g: 0.037
       excessFructose_g: 5.295
       lactose_g: 0
-      sorbitol_g: 0.514
+      sorbitol_g: 0.713
       mannitol_g: 0
-      total_g: 5.965
+      total_g: 6.164
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

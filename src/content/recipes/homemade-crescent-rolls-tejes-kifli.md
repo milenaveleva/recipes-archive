@@ -72,8 +72,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 668
+    energyKcal: 154
+    energyKj: 643
     protein_g: 5.1
     fat_g: 4.8
     satFat_g: 0.5
@@ -102,35 +102,35 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.5
-    nr: 35.7
-    lim: 2.1
+    nrf: 34.8
+    nr: 37.1
+    lim: 2.2
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 72
+        pct: 71
       - name: "sunflower oil"
-        pct: 19
+        pct: 20
       - name: "oat milk"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 51
     copper: 18
     niacin: 16
-    thiamin: 14
     selenium: 14
+    thiamin: 13
     vitE: 11
     magnesium: 11
     zinc: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 94.7
+    minimallyProcessedPct: 94.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -144,7 +144,7 @@ nutrition:
     ratios:
       oligos: 1.546
       fructose: 0.076
-      polyols: 0.002
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.345
@@ -153,7 +153,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.476
+      total_g: 0.475
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

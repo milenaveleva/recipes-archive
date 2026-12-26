@@ -92,26 +92,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 61
-    energyKj: 254
-    protein_g: 2.4
+    energyKcal: 60
+    energyKj: 251
+    protein_g: 2.3
     fat_g: 2.2
     satFat_g: 0.3
-    carbs_g: 9.2
+    carbs_g: 9.1
     fiber_g: 2
-    sugar_g: 2.8
+    sugar_g: 2.7
     sodium_mg: 0
-    availableCarb_g: 6.7
+    availableCarb_g: 6.5
   glycemic:
     gi: 32
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 49
   nutriScore:
     grade: A
-    points: -5
+    points: -6
     category: general
     version: "2023"
     coverage: 1
@@ -123,8 +123,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 170.9
-    nr: 173.7
+    nrf: 171.5
+    nr: 174.4
     lim: 2.8
     penalties:
       satFat: 2.8
@@ -133,7 +133,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 40
+        pct: 39
       - name: "extra virgin olive oil"
         pct: 30
       - name: "red bell peppers"
@@ -176,7 +176,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

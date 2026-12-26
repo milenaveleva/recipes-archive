@@ -116,20 +116,20 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1876
-    protein_g: 16.1
-    fat_g: 1.3
-    satFat_g: 0.3
-    carbs_g: 98.3
-    fiber_g: 17.6
-    sugar_g: 23.6
+    energyKcal: 407
+    energyKj: 1704
+    protein_g: 14.9
+    fat_g: 1.2
+    satFat_g: 0.2
+    carbs_g: 92.4
+    fiber_g: 16.5
+    sugar_g: 22
     sodium_mg: 41
-    availableCarb_g: 80.6
+    availableCarb_g: 75.9
   glycemic:
-    gi: 55
-    gl: 42
-    giBand: low
+    gi: 56
+    gl: 40
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
@@ -147,19 +147,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.9
-    nr: 84.3
-    lim: 3.4
+    nrf: 87.4
+    nr: 91.2
+    lim: 3.7
     penalties:
       satFat: 0.3
-      freeSugar: 2.7
+      freeSugar: 3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "Yukon Gold potatoes"
-        pct: 58
+        pct: 59
       - name: "frozen peas"
-        pct: 20
+        pct: 18
       - name: "cherry tomatoes"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,7 +168,7 @@ nutrition:
     vitC: 138
     vitB6: 84
     copper: 82
-    niacin: 60
+    niacin: 59
     manganese: 56
     vitK: 51
     thiamin: 50
@@ -197,17 +197,17 @@ nutrition:
     estimatedShare: 0.019
     ratios:
       oligos: 16.353
-      fructose: 6.335
+      fructose: 6.315
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 3.091
       gos_g: 0.18
-      excessFructose_g: 0.95
+      excessFructose_g: 0.947
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.221
+      total_g: 4.218
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

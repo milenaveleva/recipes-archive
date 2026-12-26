@@ -89,7 +89,6 @@ ingredients:
     milliliters: 59.1472
     fdcId: 92008112
     matchConfidence: high
-    eatenFraction: 0.5
     cooking: fried
   - raw: 1 tsp salt
     group: Seasoning and frying
@@ -159,16 +158,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 323
-    energyKj: 1350
-    protein_g: 17.3
-    fat_g: 21.3
-    satFat_g: 8.6
+    energyKcal: 383
+    energyKj: 1601
+    protein_g: 16.9
+    fat_g: 28
+    satFat_g: 9.6
     carbs_g: 17.3
     fiber_g: 3.3
-    sugar_g: 7.7
+    sugar_g: 7.5
     sodium_mg: 1321
-    availableCarb_g: 14
+    availableCarb_g: 14.1
   glycemic:
     gi: 40
     gl: 5
@@ -178,50 +177,50 @@ nutrition:
     measuredGiPct: 56
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 5
     band: moderate
-    nrf: 22.1
-    nr: 53.4
-    lim: 31.2
+    nrf: 18.5
+    nr: 46
+    lim: 27.6
     penalties:
-      satFat: 13.4
+      satFat: 12.5
       freeSugar: 0.1
-      sodium: 17.8
+      sodium: 15
     coverage: 1
     energySources:
-      - name: "feta cheese"
-        pct: 31
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 34
+      - name: "feta cheese"
+        pct: 26
       - name: "Greek yogurt"
-        pct: 19
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     riboflavin: 55
-    vitK: 39
+    vitK: 42
     vitB12: 38
     manganese: 34
     selenium: 33
     vitC: 32
-    niacin: 29
+    niacin: 28
     phosphorus: 27
     vitB6: 26
     pantothenicAcid: 23
     zinc: 23
     calcium: 22
     copper: 22
-    vitE: 16
+    vitE: 21
     folate: 16
     thiamin: 15
     magnesium: 15
@@ -230,7 +229,7 @@ nutrition:
     iron: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 68.6
+    minimallyProcessedPct: 73.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -239,21 +238,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.348
+    load: 4.343
     estimatedShare: 0
     ratios:
-      oligos: 4.348
+      oligos: 4.343
       fructose: 3.27
-      polyols: 0.375
-      lactose: 1.641
+      polyols: 0.027
+      lactose: 2.511
     perServing:
-      fructan_g: 0.854
+      fructan_g: 0.853
       gos_g: 0.054
       excessFructose_g: 0.491
-      lactose_g: 1.641
+      lactose_g: 2.511
       sorbitol_g: 0
-      mannitol_g: 0.075
-      total_g: 3.114
+      mannitol_g: 0.005
+      total_g: 3.914
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

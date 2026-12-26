@@ -165,73 +165,73 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2546
-    protein_g: 34
-    fat_g: 21.2
-    satFat_g: 2.4
-    carbs_g: 75
-    fiber_g: 5.3
-    sugar_g: 6.3
+    energyKcal: 567
+    energyKj: 2374
+    protein_g: 32.9
+    fat_g: 17.5
+    satFat_g: 1.8
+    carbs_g: 72.4
+    fiber_g: 5.4
+    sugar_g: 6.2
     sodium_mg: 1159
-    availableCarb_g: 69.7
+    availableCarb_g: 67
   glycemic:
     gi: 50
-    gl: 34
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 5
     band: moderate
-    nrf: 27.6
-    nr: 38.9
-    lim: 11.3
+    nrf: 29.3
+    nr: 40.9
+    lim: 11.6
     penalties:
-      satFat: 2
+      satFat: 1.6
       freeSugar: 1.1
-      sodium: 8.3
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 47
+        pct: 48
       - name: "cod fillet"
         pct: 16
       - name: "sunflower oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 47
-    vitE: 45
+    niacin: 46
     vitK: 40
     magnesium: 40
+    vitE: 36
     manganese: 27
-    copper: 22
-    iron: 19
-    potassium: 17
-    vitC: 15
+    copper: 23
+    vitC: 21
+    iron: 20
+    potassium: 18
     folate: 14
-    vitB6: 12
+    vitB6: 13
   processing:
-    minimallyProcessedPct: 93.7
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -244,17 +244,17 @@ nutrition:
     estimatedShare: 0.03
     ratios:
       oligos: 11.944
-      fructose: 1.788
-      polyols: 0.083
+      fructose: 1.835
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 2.302
       gos_g: 0.127
-      excessFructose_g: 0.268
+      excessFructose_g: 0.275
       lactose_g: 0
-      sorbitol_g: 0.017
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.713
+      total_g: 2.706
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -262,7 +262,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

@@ -62,9 +62,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 339
-    energyKj: 1417
-    protein_g: 25.1
+    energyKcal: 331
+    energyKj: 1386
+    protein_g: 23.9
     fat_g: 18.4
     satFat_g: 8.3
     carbs_g: 18.6
@@ -92,27 +92,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.2
-    nr: 50.6
-    lim: 24.4
+    nrf: 24.7
+    nr: 49.6
+    lim: 25
     penalties:
-      satFat: 12.3
+      satFat: 12.6
       freeSugar: 2.4
-      sodium: 9.8
+      sodium: 10
     coverage: 1
     energySources:
-      - name: "sea fish fillet"
-        pct: 36
       - name: "pouch (300 g) ready-made creamy curry sauce"
-        pct: 34
+        pct: 35
+      - name: "sea fish fillet"
+        pct: 33
       - name: "sunflower oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 83
-    vitE: 55
-    niacin: 40
+    vitE: 50
+    niacin: 39
     vitD: 32
     vitB6: 27
     phosphorus: 21
@@ -126,8 +126,8 @@ nutrition:
     thiamin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 53.9
-    ultraProcessedPct: 46.1
+    minimallyProcessedPct: 52
+    ultraProcessedPct: 48
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

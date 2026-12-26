@@ -120,19 +120,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1493
-    protein_g: 16.9
+    energyKcal: 350
+    energyKj: 1464
+    protein_g: 16.7
     fat_g: 12.7
     satFat_g: 1.7
-    carbs_g: 49.3
+    carbs_g: 48.1
     fiber_g: 11.7
-    sugar_g: 11.8
+    sugar_g: 11.5
     sodium_mg: 100
-    availableCarb_g: 37.4
+    availableCarb_g: 36.1
   glycemic:
     gi: 36
-    gl: 12
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -144,27 +144,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 57.5
-    nr: 61.3
-    lim: 3.8
+    nrf: 58.5
+    nr: 62.4
+    lim: 3.9
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 0.3
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 53
+        pct: 50
       - name: "tahini"
-        pct: 30
+        pct: 32
       - name: "tomatoes"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -173,7 +173,7 @@ nutrition:
     folate: 52
     thiamin: 40
     vitC: 34
-    niacin: 34
+    niacin: 33
     phosphorus: 27
     vitB6: 26
     magnesium: 26
@@ -186,6 +186,7 @@ nutrition:
     vitA: 16
     calcium: 14
     choline: 12
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -201,7 +202,7 @@ nutrition:
     ratios:
       oligos: 13.353
       fructose: 1.821
-      polyols: 1.45
+      polyols: 1.264
       lactose: 0
     perServing:
       fructan_g: 2.441
@@ -209,8 +210,8 @@ nutrition:
       excessFructose_g: 0.273
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.29
-      total_g: 3.611
+      mannitol_g: 0.253
+      total_g: 3.574
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

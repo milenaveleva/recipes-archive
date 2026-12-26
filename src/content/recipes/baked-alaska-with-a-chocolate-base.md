@@ -113,8 +113,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 456
-    energyKj: 1906
+    energyKcal: 461
+    energyKj: 1927
     protein_g: 7.9
     fat_g: 25.6
     satFat_g: 9.6
@@ -143,21 +143,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.1
-    nr: 20.8
-    lim: 26.9
+    nrf: -6
+    nr: 20.6
+    lim: 26.6
     penalties:
-      satFat: 10.6
-      freeSugar: 15.3
+      satFat: 10.5
+      freeSugar: 15.1
       sodium: 1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 27
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 24
       - name: "vanilla ice cream"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -175,8 +175,8 @@ nutrition:
     calcium: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 91.8
-    ultraProcessedPct: 8.2
+    minimallyProcessedPct: 92.2
+    ultraProcessedPct: 7.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

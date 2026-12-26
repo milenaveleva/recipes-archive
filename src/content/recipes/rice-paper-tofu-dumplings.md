@@ -154,9 +154,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1593
-    protein_g: 16.9
+    energyKcal: 385
+    energyKj: 1613
+    protein_g: 16.8
     fat_g: 10.4
     satFat_g: 1.5
     carbs_g: 59.9
@@ -185,21 +185,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.6
-    nr: 83
-    lim: 21.4
+    nrf: 60.8
+    nr: 81.9
+    lim: 21.1
     penalties:
       satFat: 2
       freeSugar: 3.6
-      sodium: 15.7
+      sodium: 15.5
     coverage: 1
     energySources:
       - name: "rice paper wrappers"
         pct: 33
       - name: "extra-firm tofu"
-        pct: 22
+        pct: 23
       - name: "heads napa cabbage"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -221,8 +221,8 @@ nutrition:
     vitE: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 39.9
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 38.5
+    ultraProcessedPct: 0.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -232,21 +232,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.654
-    estimatedShare: 0
+    load: 3.971
+    estimatedShare: 0.102
     ratios:
-      oligos: 3.044
-      fructose: 3.104
-      polyols: 0.61
+      oligos: 3.051
+      fructose: 3.094
+      polyols: 3.163
       lactose: 0
     perServing:
-      fructan_g: 0.542
+      fructan_g: 0.544
       gos_g: 0.14
-      excessFructose_g: 0.466
+      excessFructose_g: 0.464
       lactose_g: 0
-      sorbitol_g: 0.11
-      mannitol_g: 0.122
-      total_g: 1.38
+      sorbitol_g: 0.176
+      mannitol_g: 0.633
+      total_g: 1.956
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -254,7 +254,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

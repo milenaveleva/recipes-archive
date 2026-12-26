@@ -121,16 +121,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 485
-    energyKj: 2030
-    protein_g: 36
-    fat_g: 33.6
-    satFat_g: 6.3
-    carbs_g: 10.7
-    fiber_g: 5.7
+    energyKcal: 457
+    energyKj: 1911
+    protein_g: 34.4
+    fat_g: 31.6
+    satFat_g: 5.8
+    carbs_g: 12.4
+    fiber_g: 7.3
     sugar_g: 3.2
     sodium_mg: 96
-    availableCarb_g: 5
+    availableCarb_g: 5.1
   glycemic:
     gi: 4
     gl: 0
@@ -145,32 +145,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 46
-    nr: 53.4
+    nrf: 49.9
+    nr: 57.3
     lim: 7.4
     penalties:
-      satFat: 6.5
+      satFat: 6.4
       freeSugar: 0.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole trout"
-        pct: 48
+        pct: 43
       - name: "avocados"
-        pct: 31
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 222
-    niacin: 108
+    niacin: 106
     vitD: 105
     vitK: 81
     pantothenicAcid: 73
@@ -200,10 +200,10 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.687
+    load: 4.685
     estimatedShare: 0
     ratios:
-      oligos: 4.687
+      oligos: 4.685
       fructose: 1.673
       polyols: 0
       lactose: 0
@@ -220,7 +220,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

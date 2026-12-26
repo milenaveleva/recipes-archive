@@ -86,9 +86,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1078
-    protein_g: 11.8
+    energyKcal: 247
+    energyKj: 1032
+    protein_g: 9.5
     fat_g: 19.2
     satFat_g: 2.6
     carbs_g: 9.9
@@ -105,7 +105,7 @@ nutrition:
     measuredGiPct: 41
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -114,23 +114,23 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 48.6
-    nr: 57.3
-    lim: 8.7
+    nrf: 47.5
+    nr: 56.5
+    lim: 9.1
     penalties:
-      satFat: 5.1
+      satFat: 5.3
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 37
       - name: "plant-based cooking cream"
-        pct: 29
+        pct: 31
       - name: "mussels"
-        pct: 25
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -138,10 +138,10 @@ nutrition:
     vitK: 140
     manganese: 111
     selenium: 56
-    vitE: 38
+    vitE: 34
     vitC: 22
-    niacin: 21
     iron: 20
+    niacin: 19
     copper: 19
     zinc: 15
     folate: 14
@@ -154,8 +154,8 @@ nutrition:
     vitA: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 70.5
-    ultraProcessedPct: 29.5
+    minimallyProcessedPct: 68.9
+    ultraProcessedPct: 31.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,7 +184,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

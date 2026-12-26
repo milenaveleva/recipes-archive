@@ -103,19 +103,19 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1709
-    protein_g: 10.3
+    energyKcal: 388
+    energyKj: 1623
+    protein_g: 9.7
     fat_g: 3.1
-    satFat_g: 0.5
-    carbs_g: 90.1
-    fiber_g: 10.5
-    sugar_g: 12.9
+    satFat_g: 0.4
+    carbs_g: 85.7
+    fiber_g: 10
+    sugar_g: 12.7
     sodium_mg: 121
-    availableCarb_g: 78.4
+    availableCarb_g: 74.5
   glycemic:
     gi: 83
-    gl: 65
+    gl: 62
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79
-    nr: 80.9
-    lim: 1.9
+    nrf: 82.1
+    nr: 84.1
+    lim: 2
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
-      - name: "potato flour"
-        pct: 44
       - name: "sweet potatoes"
-        pct: 42
+        pct: 44
+      - name: "potato flour"
+        pct: 41
       - name: "cauliflower"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,19 +155,19 @@ nutrition:
     vitK: 114
     vitC: 88
     vitA: 83
-    vitB6: 61
+    vitB6: 60
     copper: 52
     manganese: 48
     pantothenicAcid: 46
-    niacin: 35
+    niacin: 34
+    thiamin: 31
     potassium: 31
-    thiamin: 30
-    folate: 29
+    folate: 28
     magnesium: 21
     phosphorus: 21
     riboflavin: 20
-    vitE: 18
     iron: 18
+    vitE: 17
     choline: 17
     zinc: 14
     calcium: 13
@@ -184,18 +184,18 @@ nutrition:
     load: 11.972
     estimatedShare: 0.06
     ratios:
-      oligos: 4.567
+      oligos: 4.573
       fructose: 0.844
       polyols: 11.972
       lactose: 0
     perServing:
-      fructan_g: 0.83
+      fructan_g: 0.831
       gos_g: 0.084
       excessFructose_g: 0.127
       lactose_g: 0
       sorbitol_g: 0.154
       mannitol_g: 2.394
-      total_g: 3.589
+      total_g: 3.59
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -203,7 +203,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

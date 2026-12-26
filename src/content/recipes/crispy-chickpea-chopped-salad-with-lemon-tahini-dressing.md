@@ -35,7 +35,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: black pepper, to taste
@@ -93,7 +93,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 140
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g cucumber, chopped
@@ -134,7 +134,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     eatenFraction: 0.75
     cooking: raw
@@ -192,16 +192,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 742
+    energyKcal: 178
+    energyKj: 744
     protein_g: 4.7
     fat_g: 12.1
-    satFat_g: 1.6
-    carbs_g: 14.2
-    fiber_g: 3.6
-    sugar_g: 3.4
+    satFat_g: 1.8
+    carbs_g: 14.4
+    fiber_g: 3.5
+    sugar_g: 3.6
     sodium_mg: 55
-    availableCarb_g: 10.6
+    availableCarb_g: 10.8
   glycemic:
     gi: 35
     gl: 3
@@ -223,19 +223,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 48.2
-    lim: 6.1
+    nrf: 44.3
+    nr: 50.8
+    lim: 6.5
     penalties:
-      satFat: 4.6
+      satFat: 5
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 45
       - name: "chickpeas"
-        pct: 33
+        pct: 30
       - name: "tahini"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -245,9 +245,9 @@ nutrition:
     vitK: 35
     folate: 21
     copper: 19
-    vitA: 15
-    vitC: 14
-    vitE: 11
+    vitA: 16
+    vitC: 16
+    vitE: 13
     thiamin: 11
   processing:
     minimallyProcessedPct: 98.4
@@ -262,9 +262,9 @@ nutrition:
     load: 1.439
     estimatedShare: 0.001
     ratios:
-      oligos: 1.222
+      oligos: 1.224
       fructose: 1.438
-      polyols: 0.083
+      polyols: 0.006
       lactose: 0
     perServing:
       fructan_g: 0.178
@@ -272,18 +272,19 @@ nutrition:
       excessFructose_g: 0.216
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.017
-      total_g: 0.58
+      mannitol_g: 0.001
+      total_g: 0.565
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
+    - Livsmedelsverket Swedish food composition database
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

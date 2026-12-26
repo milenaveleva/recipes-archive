@@ -177,19 +177,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 651
-    energyKj: 2725
-    protein_g: 32.9
+    energyKcal: 653
+    energyKj: 2732
+    protein_g: 32.8
     fat_g: 21.7
     satFat_g: 9.9
-    carbs_g: 91.6
+    carbs_g: 88.9
     fiber_g: 14.7
-    sugar_g: 20.9
+    sugar_g: 20.8
     sodium_mg: 1101
-    availableCarb_g: 76.9
+    availableCarb_g: 74.2
   glycemic:
     gi: 45
-    gl: 34
+    gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -208,17 +208,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.3
-    nr: 91.5
+    nrf: 75.9
+    nr: 91.1
     lim: 15.2
     penalties:
       satFat: 7.6
       freeSugar: 0.3
-      sodium: 7.4
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 43
+        pct: 42
       - name: "sliced cheese"
         pct: 16
       - name: "mozzarella"
@@ -233,7 +233,7 @@ nutrition:
     niacin: 92
     vitK: 84
     vitB6: 61
-    vitE: 53
+    vitE: 52
     phosphorus: 51
     riboflavin: 50
     zinc: 47
@@ -247,7 +247,7 @@ nutrition:
     potassium: 30
     vitB12: 27
   processing:
-    minimallyProcessedPct: 58.5
+    minimallyProcessedPct: 58.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -262,15 +262,15 @@ nutrition:
       oligos: 4.46
       fructose: 6.569
       polyols: 0.227
-      lactose: 0.148
+      lactose: 0.336
     perServing:
       fructan_g: 0.89
       gos_g: 0.057
       excessFructose_g: 0.985
-      lactose_g: 0.148
+      lactose_g: 0.336
       sorbitol_g: 0.045
       mannitol_g: 0
-      total_g: 2.126
+      total_g: 2.314
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -283,6 +283,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

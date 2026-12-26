@@ -40,7 +40,7 @@ ingredients:
     item: lemon zest
     grams: 1
     milliliters: 0.3080575
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp coriander seeds
@@ -119,23 +119,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1056
+    energyKcal: 255
+    energyKj: 1066
     protein_g: 7.5
     fat_g: 17.7
     satFat_g: 2.5
-    carbs_g: 19.3
+    carbs_g: 18.9
     fiber_g: 5
-    sugar_g: 1.4
+    sugar_g: 1.2
     sodium_mg: 84
-    availableCarb_g: 14.3
+    availableCarb_g: 13.9
   glycemic:
-    gi: 35
+    gi: 36
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 67
   nutriScore:
     grade: A
     points: -2
@@ -148,23 +148,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.3
-    nr: 37.1
-    lim: 6.8
+    nrf: 29.9
+    nr: 36.7
+    lim: 6.7
     penalties:
       satFat: 4.9
       freeSugar: 0.4
-      sodium: 1.5
+      sodium: 1.4
     coverage: 1
     energySources:
-      - name: "extra-virgin olive oil"
-        pct: 36
       - name: "tahini"
-        pct: 34
+        pct: 35
+      - name: "extra-virgin olive oil"
+        pct: 35
       - name: "cannellini beans"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -177,6 +177,7 @@ nutrition:
     phosphorus: 14
     zinc: 13
     magnesium: 11
+    selenium: 11
     iron: 10
   processing:
     minimallyProcessedPct: 97.6
@@ -192,7 +193,7 @@ nutrition:
     estimatedShare: 0.165
     ratios:
       oligos: 2.655
-      fructose: 0.155
+      fructose: 0.153
       polyols: 0
       lactose: 0
     perServing:

@@ -196,8 +196,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 707
-    energyKj: 2956
+    energyKcal: 729
+    energyKj: 3051
     protein_g: 9.7
     fat_g: 31.8
     satFat_g: 4.9
@@ -227,20 +227,20 @@ nutrition:
     score: 2
     band: poor
     nrf: -0.1
-    nr: 20.1
-    lim: 20.2
+    nr: 19.5
+    lim: 19.6
     penalties:
-      satFat: 3.5
-      freeSugar: 15.9
+      satFat: 3.4
+      freeSugar: 15.4
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 29
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "cashews"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -293,6 +293,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

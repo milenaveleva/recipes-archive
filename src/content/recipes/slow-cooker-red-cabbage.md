@@ -94,19 +94,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 660
-    protein_g: 2.5
+    energyKcal: 149
+    energyKj: 625
+    protein_g: 2.2
     fat_g: 2.9
     satFat_g: 0.4
-    carbs_g: 34.4
-    fiber_g: 5.3
-    sugar_g: 25.9
+    carbs_g: 31
+    fiber_g: 4.7
+    sugar_g: 23.5
     sodium_mg: 109
-    availableCarb_g: 29
+    availableCarb_g: 26.3
   glycemic:
-    gi: 47
-    gl: 13
+    gi: 48
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -124,21 +124,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.9
-    nr: 73.3
-    lim: 17.5
+    nrf: 56.9
+    nr: 75.5
+    lim: 18.6
     penalties:
       satFat: 1.4
-      freeSugar: 13.1
-      sodium: 3
-    coverage: 1
+      freeSugar: 14
+      sodium: 3.2
+    coverage: 0.99
     energySources:
-      - name: "Granny Smith apples"
-        pct: 26
-      - name: "red cabbage"
-        pct: 25
       - name: "honey"
+        pct: 28
+      - name: "red cabbage"
         pct: 24
+      - name: "Granny Smith apples"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -147,8 +147,8 @@ nutrition:
     vitB6: 16
     manganese: 16
   processing:
-    minimallyProcessedPct: 99.2
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 99.1
+    ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -158,28 +158,27 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.931
-    estimatedShare: 0.063
+    load: 27.095
+    estimatedShare: 0
     ratios:
       oligos: 5.356
-      fructose: 25.207
-      polyols: 1.724
+      fructose: 25.205
+      polyols: 1.89
       lactose: 0
     perServing:
       fructan_g: 0.996
       gos_g: 0.075
       excessFructose_g: 3.781
       lactose_g: 0
-      sorbitol_g: 0.345
+      sorbitol_g: 0.378
       mannitol_g: 0
-      total_g: 5.197
+      total_g: 5.23
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

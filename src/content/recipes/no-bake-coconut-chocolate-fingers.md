@@ -84,8 +84,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 745
+    energyKcal: 177
+    energyKj: 742
     protein_g: 1.9
     fat_g: 12.7
     satFat_g: 4.3
@@ -114,30 +114,30 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2.7
-    nr: 22.7
-    lim: 19.9
+    nrf: 1.4
+    nr: 21.4
+    lim: 20
     penalties:
-      satFat: 12.1
-      freeSugar: 7.7
+      satFat: 12.2
+      freeSugar: 7.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 42
       - name: "whole-wheat semolina"
-        pct: 17
+        pct: 16
       - name: "dark chocolate"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 21
     copper: 17
-    vitE: 13
+    vitE: 11
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 16.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

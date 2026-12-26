@@ -92,9 +92,9 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 536
-    protein_g: 8.9
+    energyKcal: 126
+    energyKj: 526
+    protein_g: 8.5
     fat_g: 7.5
     satFat_g: 3.8
     carbs_g: 6.9
@@ -108,7 +108,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: 0
@@ -116,24 +116,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 62.9
-    lim: 20.2
+    nrf: 42.4
+    nr: 63
+    lim: 20.6
     penalties:
-      satFat: 14.7
+      satFat: 15
       freeSugar: 0
-      sodium: 5.5
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "parmesan"
-        pct: 38
+        pct: 37
       - name: "quark"
         pct: 30
       - name: "tomatoes"
@@ -144,9 +144,9 @@ nutrition:
     vitC: 15
     calcium: 15
     vitK: 13
-    niacin: 13
+    niacin: 12
   processing:
-    minimallyProcessedPct: 61.8
+    minimallyProcessedPct: 62.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -177,7 +177,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

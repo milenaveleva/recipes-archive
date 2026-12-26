@@ -160,9 +160,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1162
-    protein_g: 5.1
+    energyKcal: 286
+    energyKj: 1195
+    protein_g: 5
     fat_g: 18.7
     satFat_g: 8.6
     carbs_g: 24.9
@@ -190,19 +190,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.7
-    nr: 20.4
-    lim: 30.1
+    nrf: -9.5
+    nr: 19.7
+    lim: 29.3
     penalties:
-      satFat: 15.5
-      freeSugar: 12.7
+      satFat: 15.1
+      freeSugar: 12.4
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "lactose-free cream cheese"
-        pct: 35
+        pct: 34
       - name: "semisweet chocolate"
-        pct: 24
+        pct: 26
       - name: "sugar"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -213,8 +213,8 @@ nutrition:
     vitA: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 35.9
-    ultraProcessedPct: 64.1
+    minimallyProcessedPct: 35.4
+    ultraProcessedPct: 64.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -63,23 +63,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 402
+    energyKcal: 94
+    energyKj: 395
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 24.8
-    fiber_g: 1.5
-    sugar_g: 21.7
+    carbs_g: 23.9
+    fiber_g: 1.2
+    sugar_g: 21.3
     sodium_mg: 1
-    availableCarb_g: 23.4
+    availableCarb_g: 22.7
   glycemic:
-    gi: 63
-    gl: 15
+    gi: 64
+    gl: 14
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 7
@@ -87,25 +87,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -25.2
-    nr: 16.4
-    lim: 41.6
+    nrf: -26.8
+    nr: 15.6
+    lim: 42.4
     penalties:
       satFat: 0
-      freeSugar: 41.6
+      freeSugar: 42.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 81
+        pct: 85
       - name: "cranberries"
-        pct: 19
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -138,8 +138,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

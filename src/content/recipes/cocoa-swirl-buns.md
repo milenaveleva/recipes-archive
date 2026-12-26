@@ -137,8 +137,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 806
+    energyKcal: 192
+    energyKj: 801
     protein_g: 4.7
     fat_g: 7.1
     satFat_g: 1.4
@@ -167,17 +167,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 16.8
-    nr: 29
+    nrf: 16.9
+    nr: 29.1
     lim: 12.2
     penalties:
       satFat: 3.6
-      freeSugar: 8.3
+      freeSugar: 8.4
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 29
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 23
       - name: "whole spelt flour"
@@ -200,12 +200,12 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.375
+    load: 3.374
     estimatedShare: 0
     ratios:
       oligos: 1.201
       fructose: 3.374
-      polyols: 0.001
+      polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.261

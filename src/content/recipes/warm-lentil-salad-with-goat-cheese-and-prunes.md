@@ -111,23 +111,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 566
-    energyKj: 2367
-    protein_g: 22.6
+    energyKcal: 552
+    energyKj: 2309
+    protein_g: 22.3
     fat_g: 28.5
     satFat_g: 5.8
-    carbs_g: 58.8
+    carbs_g: 57.2
     fiber_g: 10.1
     sugar_g: 11.8
     sodium_mg: 142
-    availableCarb_g: 46.9
+    availableCarb_g: 45.3
   glycemic:
-    gi: 20
+    gi: 21
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: -5
@@ -135,26 +135,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
     score: 6
     band: moderate
-    nrf: 33.3
-    nr: 39.6
-    lim: 6.3
+    nrf: 34.1
+    nr: 40.5
+    lim: 6.4
     penalties:
-      satFat: 5.1
+      satFat: 5.2
       freeSugar: 0.1
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 39
+        pct: 37
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 22
       - name: "walnuts"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,7 +164,7 @@ nutrition:
     manganese: 76
     copper: 73
     folate: 50
-    niacin: 36
+    niacin: 35
     thiamin: 34
     vitE: 30
     iron: 27
@@ -180,7 +180,7 @@ nutrition:
     vitC: 15
     choline: 14
   processing:
-    minimallyProcessedPct: 90.3
+    minimallyProcessedPct: 90.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

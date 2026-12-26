@@ -105,8 +105,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 156
-    energyKj: 651
+    energyKcal: 157
+    energyKj: 657
     protein_g: 2.6
     fat_g: 9.6
     satFat_g: 4.6
@@ -135,26 +135,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.7
-    nr: 18.6
-    lim: 28.2
+    nrf: -9.6
+    nr: 18.4
+    lim: 28
     penalties:
-      satFat: 14.7
-      freeSugar: 11.4
+      satFat: 14.5
+      freeSugar: 11.3
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "white chocolate"
-        pct: 43
+        pct: 44
       - name: "cream cheese"
         pct: 20
       - name: "wholemeal biscuits"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 17.8
-    ultraProcessedPct: 82.2
+    minimallyProcessedPct: 18.1
+    ultraProcessedPct: 81.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,21 +166,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.774
+    load: 0.854
     estimatedShare: 0
     ratios:
       oligos: 0.241
-      fructose: 0.774
+      fructose: 0.854
       polyols: 0.239
       lactose: 0.321
     perServing:
       fructan_g: 0.043
       gos_g: 0.025
-      excessFructose_g: 0.116
+      excessFructose_g: 0.128
       lactose_g: 0.321
       sorbitol_g: 0
       mannitol_g: 0.048
-      total_g: 0.553
+      total_g: 0.565
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

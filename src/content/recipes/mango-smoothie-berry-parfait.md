@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 125
-    energyKj: 523
+    energyKcal: 130
+    energyKj: 543
     protein_g: 1.7
     fat_g: 0.8
     satFat_g: 0.2
@@ -76,25 +76,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 101.9
-    nr: 113.7
-    lim: 11.8
+    nrf: 98.1
+    nr: 109.5
+    lim: 11.4
     penalties:
       satFat: 0.6
-      freeSugar: 11.1
+      freeSugar: 10.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "frozen mango"
-        pct: 79
+        pct: 81
       - name: "mixed berries"
-        pct: 15
+        pct: 14
       - name: "orange juice"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -138,7 +138,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

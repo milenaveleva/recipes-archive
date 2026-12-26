@@ -59,7 +59,7 @@ ingredients:
     quantity: 12
     item: spears green asparagus
     grams: 200
-    fdcId: 84000155
+    fdcId: 168389
     matchConfidence: high
     cooking: fried
   - raw: 1 small onion
@@ -141,7 +141,7 @@ ingredients:
     item: olive oil
     grams: 27
     milliliters: 29.5736
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: fried
   - raw: salt, to taste
@@ -162,18 +162,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 934
-    energyKj: 3906
-    protein_g: 35.8
+    energyKcal: 915
+    energyKj: 3828
+    protein_g: 34.5
     fat_g: 54.1
-    satFat_g: 10.7
-    carbs_g: 75.7
-    fiber_g: 5.9
+    satFat_g: 10.8
+    carbs_g: 75.5
+    fiber_g: 5.7
     sugar_g: 7.5
     sodium_mg: 2434
-    availableCarb_g: 69.8
+    availableCarb_g: 69.7
   glycemic:
-    gi: 63
+    gi: 62
     gl: 42
     giBand: medium
     glBand: high
@@ -181,12 +181,12 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.009
@@ -194,12 +194,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 17
-    nr: 34.4
-    lim: 17.4
+    nr: 34.8
+    lim: 17.8
     penalties:
-      satFat: 5.7
+      satFat: 5.9
       freeSugar: 0.4
-      sodium: 11.3
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -211,31 +211,31 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 147
-    niacin: 124
+    manganese: 146
+    niacin: 122
     vitB12: 105
-    vitE: 76
-    vitB6: 69
+    vitE: 77
+    vitB6: 68
+    pantothenicAcid: 61
     thiamin: 59
-    pantothenicAcid: 55
+    copper: 54
     vitK: 53
-    selenium: 50
+    selenium: 52
     phosphorus: 49
-    copper: 48
     vitD: 44
     magnesium: 42
-    riboflavin: 36
-    vitC: 32
-    zinc: 28
-    vitA: 21
-    potassium: 21
+    riboflavin: 37
+    zinc: 29
+    vitC: 28
+    vitA: 22
+    iron: 21
+    potassium: 20
     folate: 19
+    calcium: 19
     choline: 18
-    calcium: 18
-    iron: 18
   processing:
-    minimallyProcessedPct: 91.1
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 90.7
+    ultraProcessedPct: 3.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -245,21 +245,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.971
-    estimatedShare: 0.667
+    load: 14.649
+    estimatedShare: 0.66
     ratios:
-      oligos: 14.971
-      fructose: 1.546
-      polyols: 0.246
-      lactose: 0.019
+      oligos: 14.649
+      fructose: 1.713
+      polyols: 0.232
+      lactose: 0.113
     perServing:
-      fructan_g: 2.861
+      fructan_g: 2.797
       gos_g: 0.15
-      excessFructose_g: 0.232
-      lactose_g: 0.019
+      excessFructose_g: 0.257
+      lactose_g: 0.113
       sorbitol_g: 0
-      mannitol_g: 0.049
-      total_g: 3.311
+      mannitol_g: 0.046
+      total_g: 3.362
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

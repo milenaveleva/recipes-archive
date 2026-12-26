@@ -84,26 +84,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1225
+    energyKcal: 274
+    energyKj: 1146
     protein_g: 1
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 72.4
+    carbs_g: 67.1
     fiber_g: 0.5
-    sugar_g: 62
+    sugar_g: 57.9
     sodium_mg: 21
-    availableCarb_g: 71.8
+    availableCarb_g: 66.5
   glycemic:
     gi: 52
-    gl: 37
+    gl: 35
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 9
+    points: 8
     category: beverage
     version: "2023"
     coverage: 1
@@ -114,21 +114,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -29.8
-    nr: 13
-    lim: 42.8
+    nrf: -28.9
+    nr: 13.8
+    lim: 42.7
     penalties:
       satFat: 0.1
-      freeSugar: 42.4
+      freeSugar: 42.3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "apple juice"
-        pct: 40
+        pct: 43
       - name: "wild blueberry juice"
-        pct: 38
+        pct: 32
       - name: "raw honey"
-        pct: 22
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -143,21 +143,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 90.38
-    estimatedShare: 0.048
+    load: 90.798
+    estimatedShare: 0
     ratios:
       oligos: 0
       fructose: 87.099
-      polyols: 3.281
+      polyols: 3.699
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 13.065
       lactose_g: 0
-      sorbitol_g: 0.656
+      sorbitol_g: 0.74
       mannitol_g: 0
-      total_g: 13.721
+      total_g: 13.805
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

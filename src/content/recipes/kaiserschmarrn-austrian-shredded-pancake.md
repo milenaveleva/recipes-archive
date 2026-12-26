@@ -78,9 +78,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1095
-    energyKj: 4582
-    protein_g: 37.2
+    energyKcal: 1078
+    energyKj: 4511
+    protein_g: 37.1
     fat_g: 37.6
     satFat_g: 7.6
     carbs_g: 155.1
@@ -97,7 +97,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -108,20 +108,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.3
-    nr: 29.1
-    lim: 9.8
+    nrf: 18.9
+    nr: 28.9
+    lim: 10
     penalties:
       satFat: 3.5
-      freeSugar: 5.3
+      freeSugar: 5.4
       sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
-      - name: "eggs"
-        pct: 16
+        pct: 40
       - name: "extra virgin olive oil"
+        pct: 17
+      - name: "eggs"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -135,10 +135,10 @@ nutrition:
     riboflavin: 58
     zinc: 55
     thiamin: 51
-    vitE: 49
     magnesium: 48
-    pantothenicAcid: 46
+    pantothenicAcid: 45
     iron: 43
+    vitE: 41
     vitB12: 39
     vitB6: 34
     vitA: 22
@@ -148,7 +148,7 @@ nutrition:
     vitD: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 91.7
+    minimallyProcessedPct: 91.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

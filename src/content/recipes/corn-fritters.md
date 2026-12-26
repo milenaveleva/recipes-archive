@@ -93,9 +93,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1208
-    protein_g: 4.5
+    energyKcal: 291
+    energyKj: 1219
+    protein_g: 4.4
     fat_g: 15.5
     satFat_g: 1.5
     carbs_g: 34.7
@@ -122,11 +122,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 5
-    band: moderate
-    nrf: 16.8
-    nr: 22.2
-    lim: 5.4
+    score: 4
+    band: low
+    nrf: 15.8
+    nr: 21.1
+    lim: 5.3
     penalties:
       satFat: 2.6
       freeSugar: 0.5
@@ -134,7 +134,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 42
+        pct: 41
       - name: "fine cornmeal"
         pct: 21
       - name: "brown rice flour"
@@ -143,11 +143,11 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 26
-    vitE: 19
     phosphorus: 19
+    vitE: 16
     niacin: 13
   processing:
-    minimallyProcessedPct: 93.7
+    minimallyProcessedPct: 93.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -155,16 +155,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1590
-    protein_g: 9.4
+    energyKcal: 368
+    energyKj: 1539
+    protein_g: 9.3
     fat_g: 14.1
     satFat_g: 2.2
-    carbs_g: 56.7
-    fiber_g: 12.2
+    carbs_g: 57.4
+    fiber_g: 12.9
     sugar_g: 9.6
     sodium_mg: 668
-    availableCarb_g: 44.5
+    availableCarb_g: 44.6
   glycemic:
     gi: 68
     gl: 30
@@ -185,26 +185,26 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46
-    nr: 59.7
-    lim: 13.7
+    nrf: 47.5
+    nr: 61.7
+    lim: 14.2
     penalties:
-      satFat: 2.9
-      freeSugar: 3.2
-      sodium: 7.6
+      satFat: 3
+      freeSugar: 3.3
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-wheat burger buns"
-        pct: 58
+        pct: 60
       - name: "avocado"
-        pct: 16
-      - name: "canned young jackfruit"
-        pct: 9
+        pct: 17
+      - name: "sunflower oil"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 50
-    vitE: 41
+    vitE: 39
     vitC: 35
     magnesium: 27
     iron: 22
@@ -217,8 +217,8 @@ nutrition:
     manganese: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 29.6
-    ultraProcessedPct: 60.9
+    minimallyProcessedPct: 31.4
+    ultraProcessedPct: 62.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -233,7 +233,7 @@ nutrition:
     estimatedShare: 0.036
     ratios:
       oligos: 7.076
-      fructose: 3.644
+      fructose: 3.649
       polyols: 0.145
       lactose: 0
     perServing:

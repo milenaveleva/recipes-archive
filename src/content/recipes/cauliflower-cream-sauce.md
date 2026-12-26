@@ -141,9 +141,9 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lemon juice
@@ -157,18 +157,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 432
-    protein_g: 7
+    energyKcal: 102
+    energyKj: 426
+    protein_g: 6.8
     fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 19.4
-    fiber_g: 6.2
-    sugar_g: 5.5
+    carbs_g: 18.9
+    fiber_g: 6
+    sugar_g: 5.3
     sodium_mg: 441
-    availableCarb_g: 11.7
+    availableCarb_g: 11.6
   glycemic:
-    gi: 44
+    gi: 45
     gl: 5
     giBand: low
     glBand: low
@@ -188,17 +188,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 126.8
-    nr: 147
-    lim: 20.2
+    nrf: 126.9
+    nr: 147.3
+    lim: 20.5
     penalties:
       satFat: 1.1
       freeSugar: 0.5
-      sodium: 18.6
+      sodium: 18.8
     coverage: 1
     energySources:
       - name: "cauliflower florets"
-        pct: 23
+        pct: 22
       - name: "oat milk"
         pct: 18
       - name: "white miso"
@@ -207,7 +207,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 88
-    vitC: 69
+    vitC: 68
     thiamin: 56
     folate: 32
     pantothenicAcid: 20
@@ -221,7 +221,7 @@ nutrition:
     magnesium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 49.7
+    minimallyProcessedPct: 49.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -230,21 +230,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.605
-    estimatedShare: 0.67
+    load: 25.521
+    estimatedShare: 0.669
     ratios:
-      oligos: 25.605
-      fructose: 0.761
+      oligos: 25.521
+      fructose: 0.754
       polyols: 14.085
       lactose: 0
     perServing:
-      fructan_g: 4.17
+      fructan_g: 4.153
       gos_g: 0.961
-      excessFructose_g: 0.114
+      excessFructose_g: 0.113
       lactose_g: 0
-      sorbitol_g: 0.003
+      sorbitol_g: 0
       mannitol_g: 2.817
-      total_g: 8.064
+      total_g: 8.044
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -252,7 +252,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

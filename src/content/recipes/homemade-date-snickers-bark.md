@@ -47,8 +47,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 507
-    energyKj: 2122
+    energyKcal: 521
+    energyKj: 2180
     protein_g: 12
     fat_g: 29.4
     satFat_g: 8.9
@@ -77,21 +77,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.5
-    nr: 30.7
-    lim: 11.2
+    nrf: 19
+    nr: 29.9
+    lim: 10.9
     penalties:
-      satFat: 8.7
-      freeSugar: 2.4
+      satFat: 8.5
+      freeSugar: 2.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "crunchy peanut butter"
         pct: 35
-      - name: "salted dark chocolate"
-        pct: 29
       - name: "Medjool dates"
-        pct: 27
+        pct: 28
+      - name: "salted dark chocolate"
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -108,8 +108,8 @@ nutrition:
     potassium: 17
     folate: 13
   processing:
-    minimallyProcessedPct: 70.5
-    ultraProcessedPct: 29.5
+    minimallyProcessedPct: 72.3
+    ultraProcessedPct: 27.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -140,7 +140,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

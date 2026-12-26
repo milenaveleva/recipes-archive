@@ -77,18 +77,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1692
-    protein_g: 2.5
+    energyKcal: 393
+    energyKj: 1644
+    protein_g: 2.3
     fat_g: 30.6
     satFat_g: 4.2
-    carbs_g: 33.3
-    fiber_g: 6.8
-    sugar_g: 19.2
+    carbs_g: 30.4
+    fiber_g: 6.2
+    sugar_g: 17.6
     sodium_mg: 22
-    availableCarb_g: 25.2
+    availableCarb_g: 24
   glycemic:
-    gi: 51
+    gi: 52
     gl: 12
     giBand: low
     glBand: medium
@@ -96,7 +96,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -107,20 +107,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
-    nr: 29.1
-    lim: 8.5
+    nrf: 20.5
+    nr: 29.3
+    lim: 8.8
     penalties:
-      satFat: 5.3
-      freeSugar: 3
+      satFat: 5.4
+      freeSugar: 3.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 67
+        pct: 69
       - name: "parsnips"
-        pct: 19
-      - name: "apple"
+        pct: 17
+      - name: "honey"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -144,21 +144,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.68
+    load: 13.985
     estimatedShare: 0
     ratios:
       oligos: 7.203
       fructose: 13.005
-      polyols: 0.675
+      polyols: 0.98
       lactose: 0
     perServing:
       fructan_g: 1.362
       gos_g: 0.079
       excessFructose_g: 1.951
       lactose_g: 0
-      sorbitol_g: 0.135
+      sorbitol_g: 0.196
       mannitol_g: 0
-      total_g: 3.526
+      total_g: 3.587
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -166,10 +166,10 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

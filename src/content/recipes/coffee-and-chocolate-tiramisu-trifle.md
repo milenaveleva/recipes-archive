@@ -167,8 +167,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1468
+    energyKcal: 353
+    energyKj: 1478
     protein_g: 6.7
     fat_g: 21.3
     satFat_g: 5.6
@@ -197,9 +197,9 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5
-    nr: 24.8
-    lim: 19.8
+    nrf: 4.9
+    nr: 24.6
+    lim: 19.7
     penalties:
       satFat: 8
       freeSugar: 10.6
@@ -207,11 +207,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "walnut roll"
-        pct: 25
+        pct: 24
       - name: "plant-based whipping cream"
         pct: 16
       - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -224,8 +224,8 @@ nutrition:
     niacin: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 43.1
-    ultraProcessedPct: 45
+    minimallyProcessedPct: 43.8
+    ultraProcessedPct: 44.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

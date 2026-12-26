@@ -46,8 +46,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 7
-    energyKj: 28
+    energyKcal: 6
+    energyKj: 26
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
@@ -70,25 +70,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -1083.7
-    nr: 148.3
-    lim: 1232
+    nrf: -1195.4
+    nr: 152.8
+    lim: 1348.2
     penalties:
-      satFat: 2.1
-      freeSugar: 7.7
-      sodium: 1222.2
+      satFat: 2.3
+      freeSugar: 8.4
+      sodium: 1337.5
     coverage: 1
     energySources:
-      - name: "lemons"
-        pct: 67
       - name: "lemon juice"
-        pct: 33
+        pct: 51
+      - name: "lemons"
+        pct: 49
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -122,7 +122,7 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

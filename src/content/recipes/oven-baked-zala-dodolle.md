@@ -92,19 +92,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 676
-    energyKj: 2830
-    protein_g: 20.5
+    energyKcal: 635
+    energyKj: 2657
+    protein_g: 20.2
     fat_g: 18.9
     satFat_g: 2.7
-    carbs_g: 108
-    fiber_g: 15.7
-    sugar_g: 6.5
+    carbs_g: 103.7
+    fiber_g: 15.3
+    sugar_g: 6.3
     sodium_mg: 49
-    availableCarb_g: 92.2
+    availableCarb_g: 88.4
   glycemic:
     gi: 71
-    gl: 63
+    gl: 60
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -123,11 +123,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 45
-    lim: 2.3
+    nrf: 44.3
+    nr: 46.8
+    lim: 2.5
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0
       sodium: 0.3
     coverage: 1
@@ -135,9 +135,9 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 41
       - name: "potatoes"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -154,14 +154,14 @@ nutrition:
     zinc: 33
     iron: 32
     potassium: 32
-    vitE: 29
+    vitE: 23
     pantothenicAcid: 21
     folate: 21
     riboflavin: 15
     choline: 11
   processing:
-    minimallyProcessedPct: 95
-    ultraProcessedPct: 5
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 4.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,11 +190,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

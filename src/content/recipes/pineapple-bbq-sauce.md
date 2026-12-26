@@ -105,16 +105,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 57
-    energyKj: 240
+    energyKcal: 56
+    energyKj: 235
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
-    carbs_g: 14.2
+    carbs_g: 14
     fiber_g: 0.1
-    sugar_g: 13.2
+    sugar_g: 13.1
     sodium_mg: 87
-    availableCarb_g: 14.1
+    availableCarb_g: 13.9
   glycemic:
     gi: 67
     gl: 9
@@ -135,25 +135,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -26.1
-    nr: 21.7
-    lim: 47.8
+    nrf: -24.8
+    nr: 25.7
+    lim: 50.5
     penalties:
       satFat: 0
-      freeSugar: 41.2
-      sodium: 6.6
+      freeSugar: 43.8
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 66
+        pct: 68
       - name: "molasses"
         pct: 15
       - name: "ketchup"
-        pct: 13
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 89.3
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -167,26 +167,24 @@ nutrition:
     load: 0.346
     estimatedShare: 0
     ratios:
-      oligos: 0.116
+      oligos: 0.13
       fructose: 0.346
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.021
-      gos_g: 0.002
+      fructan_g: 0.023
+      gos_g: 0.003
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.075
+      total_g: 0.078
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

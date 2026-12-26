@@ -200,19 +200,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 207
-    energyKj: 866
+    energyKcal: 206
+    energyKj: 860
     protein_g: 3.2
     fat_g: 11
     satFat_g: 3.4
-    carbs_g: 24.4
+    carbs_g: 24.2
     fiber_g: 1.8
-    sugar_g: 15.4
+    sugar_g: 15.2
     sodium_mg: 36
-    availableCarb_g: 22.6
+    availableCarb_g: 22.4
   glycemic:
     gi: 60
-    gl: 14
+    gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -230,21 +230,21 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2.5
-    nr: 25.9
+    nrf: 2.6
+    nr: 26
     lim: 23.4
     penalties:
       satFat: 8.3
-      freeSugar: 14.4
+      freeSugar: 14.3
       sodium: 0.8
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "dark chocolate"
-        pct: 27
+        pct: 26
+      - name: "honey"
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 22
-      - name: "honey"
-        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -252,8 +252,8 @@ nutrition:
     manganese: 20
     vitE: 11
   processing:
-    minimallyProcessedPct: 70.2
-    ultraProcessedPct: 27.1
+    minimallyProcessedPct: 71
+    ultraProcessedPct: 26.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -263,21 +263,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.982
+    load: 5.029
     estimatedShare: 0
     ratios:
       oligos: 0.366
-      fructose: 4.982
+      fructose: 5.029
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.08
       gos_g: 0.026
-      excessFructose_g: 0.747
+      excessFructose_g: 0.754
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.853
+      total_g: 0.86
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

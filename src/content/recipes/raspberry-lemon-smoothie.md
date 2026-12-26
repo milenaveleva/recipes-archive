@@ -41,7 +41,7 @@ ingredients:
     item: lemon zest
     grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: raw
     prep: blended
@@ -80,14 +80,14 @@ nutrition:
     protein_g: 7.5
     fat_g: 2.6
     satFat_g: 0.7
-    carbs_g: 123.3
+    carbs_g: 122.9
     fiber_g: 24.5
-    sugar_g: 76.3
+    sugar_g: 75.9
     sodium_mg: 257
-    availableCarb_g: 96.9
+    availableCarb_g: 96.6
   glycemic:
     gi: 49
-    gl: 48
+    gl: 47
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -105,8 +105,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.9
-    nr: 67.7
+    nrf: 54.8
+    nr: 67.6
     lim: 12.8
     penalties:
       satFat: 0.7
@@ -115,11 +115,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 43
+        pct: 45
       - name: "Medjool dates, pitted"
-        pct: 27
+        pct: 29
       - name: "raspberries"
-        pct: 20
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -151,21 +151,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.669
-    estimatedShare: 0.11
+    load: 10.81
+    estimatedShare: 0.108
     ratios:
-      oligos: 4.785
-      fructose: 9.768
-      polyols: 0.925
+      oligos: 4.777
+      fructose: 9.74
+      polyols: 1.07
       lactose: 0
     perServing:
-      fructan_g: 0.947
+      fructan_g: 0.946
       gos_g: 0.04
-      excessFructose_g: 1.465
+      excessFructose_g: 1.461
       lactose_g: 0
-      sorbitol_g: 0.18
+      sorbitol_g: 0.214
       mannitol_g: 0.185
-      total_g: 2.818
+      total_g: 2.846
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -174,7 +174,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

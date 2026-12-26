@@ -161,9 +161,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 451
-    energyKj: 1888
-    protein_g: 29.2
+    energyKcal: 471
+    energyKj: 1972
+    protein_g: 29.1
     fat_g: 28.2
     satFat_g: 2.9
     carbs_g: 30.1
@@ -192,21 +192,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79
-    nr: 84.2
-    lim: 5.2
+    nrf: 75.6
+    nr: 80.6
+    lim: 5
     penalties:
-      satFat: 3.2
+      satFat: 3
       freeSugar: 0.1
-      sodium: 1.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "almond butter"
-        pct: 44
+        pct: 43
       - name: "firm tofu"
-        pct: 36
+        pct: 37
       - name: "Medjool dates"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -230,7 +230,7 @@ nutrition:
     potassium: 23
     pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 63.2
+    minimallyProcessedPct: 62.3
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -245,22 +245,21 @@ nutrition:
     estimatedShare: 0.214
     ratios:
       oligos: 9.529
-      fructose: 2.375
-      polyols: 0.36
+      fructose: 2.35
+      polyols: 1.867
       lactose: 0
     perServing:
       fructan_g: 1.77
       gos_g: 0.3
-      excessFructose_g: 0.356
+      excessFructose_g: 0.352
       lactose_g: 0
-      sorbitol_g: 0.045
-      mannitol_g: 0.072
-      total_g: 2.543
+      sorbitol_g: 0.084
+      mannitol_g: 0.373
+      total_g: 2.879
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

@@ -40,7 +40,7 @@ ingredients:
     unit: g
     item: fine rolled oats
     grams: 90
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: raw
   - raw: 70 g honey
@@ -115,16 +115,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 396
-    energyKj: 1659
-    protein_g: 13.8
-    fat_g: 26.3
+    energyKcal: 405
+    energyKj: 1695
+    protein_g: 13.7
+    fat_g: 26.2
     satFat_g: 8.8
-    carbs_g: 29.9
+    carbs_g: 29.7
     fiber_g: 2.9
-    sugar_g: 11.6
+    sugar_g: 11.5
     sodium_mg: 120
-    availableCarb_g: 26.9
+    availableCarb_g: 26.8
   glycemic:
     gi: 60
     gl: 16
@@ -133,8 +133,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: C
-    points: 7
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -145,17 +145,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.7
-    nr: 27.1
-    lim: 15.3
+    nrf: 11.2
+    nr: 26.2
+    lim: 15
     penalties:
-      satFat: 11.1
-      freeSugar: 2.9
+      satFat: 10.9
+      freeSugar: 2.8
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 27
+        pct: 28
       - name: "plain cream cheese"
         pct: 26
       - name: "unsalted peanuts"
@@ -163,21 +163,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 39
-    copper: 27
-    manganese: 26
+    niacin: 40
+    manganese: 36
+    copper: 30
     vitE: 21
-    magnesium: 17
-    pantothenicAcid: 12
-    folate: 12
-    phosphorus: 12
+    magnesium: 16
+    pantothenicAcid: 14
+    phosphorus: 14
+    thiamin: 13
+    folate: 13
+    zinc: 12
     vitA: 10
-    thiamin: 10
     riboflavin: 10
-    zinc: 10
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 70.3
-    ultraProcessedPct: 26.3
+    minimallyProcessedPct: 70.9
+    ultraProcessedPct: 25.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,18 +191,18 @@ nutrition:
     load: 2.422
     estimatedShare: 0
     ratios:
-      oligos: 0.978
+      oligos: 0.992
       fructose: 2.422
       polyols: 0
       lactose: 2.069
     perServing:
-      fructan_g: 0.227
+      fructan_g: 0.232
       gos_g: 0.066
       excessFructose_g: 0.363
       lactose_g: 2.069
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.726
+      total_g: 2.73
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -216,8 +217,10 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

@@ -95,23 +95,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 153
-    energyKj: 640
+    energyKcal: 152
+    energyKj: 635
     protein_g: 2.7
     fat_g: 9.4
     satFat_g: 1.2
-    carbs_g: 15.1
+    carbs_g: 14.9
     fiber_g: 1.6
     sugar_g: 4.3
     sodium_mg: 7
-    availableCarb_g: 13.5
+    availableCarb_g: 13.4
   glycemic:
     gi: 58
     gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
     grade: C
     points: 9
@@ -125,9 +125,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.1
-    nr: 24.6
-    lim: 9.6
+    nrf: 15.2
+    nr: 24.8
+    lim: 9.7
     penalties:
       satFat: 4
       freeSugar: 5.4
@@ -135,11 +135,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "whole-wheat flour"
-        pct: 24
+        pct: 23
       - name: "ground hazelnuts"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

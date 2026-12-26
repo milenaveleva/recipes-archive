@@ -77,8 +77,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 139
-    energyKj: 582
+    energyKcal: 146
+    energyKj: 609
     protein_g: 6.4
     fat_g: 12.2
     satFat_g: 1.7
@@ -108,21 +108,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.5
-    nr: 58.6
-    lim: 7.2
+    nrf: 49.2
+    nr: 56
+    lim: 6.9
     penalties:
-      satFat: 6
+      satFat: 5.7
       freeSugar: 1.1
       sodium: 0
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 49
+        pct: 50
       - name: "hulled hemp seeds"
         pct: 20
       - name: "sunflower seeds"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,7 +148,7 @@ nutrition:
     estimatedShare: 0.516
     ratios:
       oligos: 1.069
-      fructose: 0.055
+      fructose: 0.053
       polyols: 0
       lactose: 0.004
     perServing:
@@ -163,14 +163,14 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

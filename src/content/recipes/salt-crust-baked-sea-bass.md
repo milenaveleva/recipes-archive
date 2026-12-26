@@ -97,10 +97,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1579
-    protein_g: 36.9
-    fat_g: 24
+    energyKcal: 359
+    energyKj: 1502
+    protein_g: 35.1
+    fat_g: 23.8
     satFat_g: 3.8
     carbs_g: 1.1
     fiber_g: 0.1
@@ -128,24 +128,24 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.9
-    nr: 44.3
-    lim: 13.5
+    nrf: 31.5
+    nr: 45.6
+    lim: 14.1
     penalties:
-      satFat: 5.1
+      satFat: 5.3
       freeSugar: 0.2
-      sodium: 8.2
+      sodium: 8.6
     coverage: 1
     energySources:
-      - name: "whole sea bass (about 400 g each)"
-        pct: 51
       - name: "extra virgin olive oil"
-        pct: 48
+        pct: 50
+      - name: "whole sea bass (about 400 g each)"
+        pct: 49
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 133
-    niacin: 58
+    niacin: 56
     vitD: 50
     vitB6: 43
     vitE: 41

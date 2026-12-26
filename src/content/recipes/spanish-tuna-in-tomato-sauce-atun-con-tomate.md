@@ -139,9 +139,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 424
-    energyKj: 1773
-    protein_g: 38.5
+    energyKcal: 409
+    energyKj: 1712
+    protein_g: 36.7
     fat_g: 21.3
     satFat_g: 3.9
     carbs_g: 20.3
@@ -170,33 +170,33 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 91.8
-    nr: 99.8
-    lim: 8
+    nrf: 93
+    nr: 101.2
+    lim: 8.3
     penalties:
-      satFat: 4.6
+      satFat: 4.8
       freeSugar: 0.1
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "bluefin tuna"
-        pct: 51
+        pct: 49
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "canned chopped tomatoes"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 530
-    niacin: 134
+    niacin: 132
     vitA: 107
     vitC: 103
     selenium: 102
     vitK: 67
     vitB6: 63
-    vitE: 46
     copper: 44
+    vitE: 41
     riboflavin: 41
     thiamin: 39
     vitD: 38
@@ -210,7 +210,7 @@ nutrition:
     zinc: 14
     folate: 13
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 91.3
     ultraProcessedPct: 0.3
     band: minimally-processed
     containsUltraProcessed: true
@@ -240,7 +240,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -248,6 +247,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

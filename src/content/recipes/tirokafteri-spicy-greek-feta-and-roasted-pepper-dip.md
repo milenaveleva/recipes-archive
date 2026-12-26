@@ -66,7 +66,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp red wine vinegar
@@ -99,26 +99,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 471
-    energyKj: 1970
-    protein_g: 18.4
-    fat_g: 27.4
-    satFat_g: 10.2
-    carbs_g: 41.3
+    energyKcal: 442
+    energyKj: 1848
+    protein_g: 18.5
+    fat_g: 23.7
+    satFat_g: 9.6
+    carbs_g: 41.6
     fiber_g: 5.1
-    sugar_g: 7.6
+    sugar_g: 7.8
     sodium_mg: 1140
-    availableCarb_g: 35.3
+    availableCarb_g: 35.5
   glycemic:
     gi: 51
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -130,46 +130,46 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 64.4
-    lim: 22.2
+    nrf: 46.6
+    nr: 69.6
+    lim: 22.9
     penalties:
       satFat: 10.9
       freeSugar: 0.8
-      sodium: 10.5
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
-        pct: 34
+        pct: 37
       - name: "feta cheese"
-        pct: 29
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 134
+    vitC: 139
     selenium: 66
     manganese: 53
     riboflavin: 52
     vitB12: 43
-    vitB6: 40
-    niacin: 39
-    vitE: 31
-    thiamin: 28
+    vitB6: 41
+    niacin: 40
+    vitE: 29
+    thiamin: 29
     pantothenicAcid: 27
     phosphorus: 27
-    copper: 26
+    copper: 27
     zinc: 25
     vitA: 24
     calcium: 22
-    folate: 19
+    folate: 20
     iron: 15
     magnesium: 14
     vitK: 12
   processing:
-    minimallyProcessedPct: 30.4
-    ultraProcessedPct: 33.8
+    minimallyProcessedPct: 32.8
+    ultraProcessedPct: 36.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -179,21 +179,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.464
-    estimatedShare: 0.098
+    load: 3.472
+    estimatedShare: 0.071
     ratios:
       oligos: 1.7
-      fructose: 3.204
-      polyols: 0.26
-      lactose: 0.675
+      fructose: 3.285
+      polyols: 0.187
+      lactose: 1.023
     perServing:
       fructan_g: 0.311
       gos_g: 0.132
-      excessFructose_g: 0.481
-      lactose_g: 0.675
-      sorbitol_g: 0.052
+      excessFructose_g: 0.493
+      lactose_g: 1.023
+      sorbitol_g: 0.037
       mannitol_g: 0
-      total_g: 1.65
+      total_g: 1.996
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

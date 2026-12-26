@@ -67,8 +67,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 383
+    energyKcal: 90
+    energyKj: 377
     protein_g: 1.5
     fat_g: 7.1
     satFat_g: 4.1
@@ -97,19 +97,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5
-    nr: 33.5
-    lim: 28.5
+    nrf: 5.1
+    nr: 34
+    lim: 28.9
     penalties:
-      satFat: 22.5
-      freeSugar: 5.8
+      satFat: 22.9
+      freeSugar: 5.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 73
+        pct: 71
       - name: "peanuts"
-        pct: 10
+        pct: 11
       - name: "desiccated coconut"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -118,8 +118,8 @@ nutrition:
     copper: 28
     manganese: 14
   processing:
-    minimallyProcessedPct: 20.7
-    ultraProcessedPct: 79.3
+    minimallyProcessedPct: 21.7
+    ultraProcessedPct: 78.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -150,7 +150,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"

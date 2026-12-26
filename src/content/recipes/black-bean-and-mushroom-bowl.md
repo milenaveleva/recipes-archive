@@ -31,7 +31,7 @@ ingredients:
     item: cherry tomatoes
     note: halved
     grams: 150
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 1 medium onion, diced
@@ -142,16 +142,16 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1529
-    protein_g: 19.9
+    energyKcal: 361
+    energyKj: 1509
+    protein_g: 19.8
     fat_g: 7.6
     satFat_g: 0.8
-    carbs_g: 60.9
-    fiber_g: 13.7
-    sugar_g: 7.1
-    sodium_mg: 259
-    availableCarb_g: 47.1
+    carbs_g: 60
+    fiber_g: 13.5
+    sugar_g: 7.6
+    sodium_mg: 258
+    availableCarb_g: 46.4
   glycemic:
     gi: 33
     gl: 14
@@ -173,9 +173,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.4
-    nr: 66.5
-    lim: 4.1
+    nrf: 64.5
+    nr: 68.7
+    lim: 4.2
     penalties:
       satFat: 1.1
       freeSugar: 0
@@ -183,9 +183,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rice-shaped chickpea pasta"
-        pct: 37
+        pct: 39
       - name: "black beans"
-        pct: 36
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -195,10 +195,10 @@ nutrition:
     copper: 47
     niacin: 36
     folate: 34
-    iron: 31
     manganese: 31
-    vitA: 27
-    vitC: 27
+    vitA: 30
+    vitC: 30
+    iron: 30
     thiamin: 27
     magnesium: 25
     potassium: 22
@@ -206,11 +206,11 @@ nutrition:
     riboflavin: 17
     pantothenicAcid: 16
     vitB6: 16
-    vitE: 13
+    vitE: 14
     zinc: 12
   processing:
-    minimallyProcessedPct: 61.8
-    ultraProcessedPct: 37.2
+    minimallyProcessedPct: 60
+    ultraProcessedPct: 39
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,35 +221,34 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.16
+    load: 14.165
     estimatedShare: 0.026
     ratios:
-      oligos: 14.16
+      oligos: 14.165
       fructose: 1.48
-      polyols: 0.523
+      polyols: 1.337
       lactose: 0
     perServing:
-      fructan_g: 2.42
+      fructan_g: 2.421
       gos_g: 0.818
       excessFructose_g: 0.222
       lactose_g: 0
-      sorbitol_g: 0.036
-      mannitol_g: 0.105
-      total_g: 3.6
+      sorbitol_g: 0.045
+      mannitol_g: 0.267
+      total_g: 3.773
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

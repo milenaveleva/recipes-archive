@@ -91,8 +91,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 700
+    energyKcal: 161
+    energyKj: 673
     protein_g: 5.5
     fat_g: 5.5
     satFat_g: 0.9
@@ -121,19 +121,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.8
-    nr: 32.3
-    lim: 4.5
+    nrf: 29
+    nr: 33.6
+    lim: 4.6
     penalties:
-      satFat: 2.6
-      freeSugar: 1.6
+      satFat: 2.7
+      freeSugar: 1.7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 70
+        pct: 69
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -160,7 +160,7 @@ nutrition:
     ratios:
       oligos: 1.5
       fructose: 0.577
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.338
@@ -169,7 +169,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.537
+      total_g: 0.536
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

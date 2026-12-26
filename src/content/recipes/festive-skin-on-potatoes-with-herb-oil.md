@@ -83,14 +83,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1935
+    energyKcal: 455
+    energyKj: 1902
     protein_g: 8.2
     fat_g: 19
     satFat_g: 2.7
     carbs_g: 67
     fiber_g: 8.4
-    sugar_g: 3.5
+    sugar_g: 3.4
     sodium_mg: 28
     availableCarb_g: 58.6
   glycemic:
@@ -114,11 +114,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 48.6
-    nr: 51.8
-    lim: 3.2
+    nrf: 49.4
+    nr: 52.7
+    lim: 3.3
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0
       sodium: 0.3
     coverage: 1
@@ -126,7 +126,7 @@ nutrition:
       - name: "roasting potatoes"
         pct: 62
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -178,7 +178,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -186,7 +185,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

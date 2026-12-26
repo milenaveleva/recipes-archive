@@ -115,26 +115,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2445
-    protein_g: 24.8
+    energyKcal: 553
+    energyKj: 2314
+    protein_g: 24.6
     fat_g: 17.1
     satFat_g: 1.4
-    carbs_g: 88.4
-    fiber_g: 22.6
-    sugar_g: 15.2
+    carbs_g: 86.5
+    fiber_g: 22.4
+    sugar_g: 15.1
     sodium_mg: 96
-    availableCarb_g: 65.5
+    availableCarb_g: 63.9
   glycemic:
     gi: 66
-    gl: 42
+    gl: 41
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -146,21 +146,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.9
-    nr: 67.8
-    lim: 1.9
+    nrf: 69
+    nr: 71
+    lim: 2
     penalties:
-      satFat: 1.2
+      satFat: 1.3
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 28
+        pct: 27
       - name: "almond flour"
-        pct: 25
+        pct: 27
       - name: "chickpea breadcrumbs"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -168,12 +168,12 @@ nutrition:
     copper: 98
     manganese: 74
     niacin: 58
-    magnesium: 58
+    magnesium: 57
     vitB6: 56
     vitC: 53
     vitE: 53
     folate: 48
-    potassium: 43
+    potassium: 42
     iron: 40
     thiamin: 30
     riboflavin: 29
@@ -182,40 +182,38 @@ nutrition:
     zinc: 23
     calcium: 11
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.376
-    estimatedShare: 0.131
+    load: 4.172
+    estimatedShare: 0.175
     ratios:
-      oligos: 5.376
+      oligos: 4.172
       fructose: 0.326
-      polyols: 1.26
+      polyols: 0.023
       lactose: 0
     perServing:
-      fructan_g: 0.93
+      fructan_g: 0.568
       gos_g: 0.494
       excessFructose_g: 0.049
       lactose_g: 0
-      sorbitol_g: 0.252
+      sorbitol_g: 0.005
       mannitol_g: 0
-      total_g: 1.724
+      total_g: 1.116
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

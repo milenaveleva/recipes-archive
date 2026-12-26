@@ -99,16 +99,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 979
+    energyKcal: 250
+    energyKj: 1044
     protein_g: 1
     fat_g: 6.4
     satFat_g: 4.7
-    carbs_g: 47
+    carbs_g: 46.7
     fiber_g: 0.3
     sugar_g: 41.7
     sodium_mg: 63
-    availableCarb_g: 46.7
+    availableCarb_g: 46.4
   glycemic:
     gi: 61
     gl: 28
@@ -123,35 +123,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -35.8
-    nr: 9.9
-    lim: 45.7
+    nrf: -33.6
+    nr: 9.3
+    lim: 42.9
     penalties:
-      satFat: 10
-      freeSugar: 34.6
-      sodium: 1.2
+      satFat: 9.4
+      freeSugar: 32.4
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 64
+        pct: 65
       - name: "reduced-fat coconut milk"
         pct: 20
       - name: "potato starch"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 12
     copper: 11
   processing:
-    minimallyProcessedPct: 74.7
-    ultraProcessedPct: 20.2
+    minimallyProcessedPct: 74.9
+    ultraProcessedPct: 20.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -182,9 +182,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

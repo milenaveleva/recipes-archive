@@ -98,7 +98,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 23
-    energyKj: 94
+    energyKj: 95
     protein_g: 1.2
     fat_g: 1.2
     satFat_g: 0.1
@@ -128,19 +128,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 200.9
-    nr: 205.8
+    nrf: 198.9
+    nr: 203.8
     lim: 4.9
     penalties:
       satFat: 2.6
       freeSugar: 0.8
-      sodium: 1.5
-    coverage: 1
+      sodium: 1.4
+    coverage: 0.88
     energySources:
       - name: "sunflower seeds"
         pct: 55
       - name: "mint leaves"
-        pct: 13
+        pct: 12
       - name: "cilantro leaves"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,22 +163,21 @@ nutrition:
     estimatedShare: 0.1
     ratios:
       oligos: 0.973
-      fructose: 0.084
+      fructose: 0.078
       polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 0.193
       gos_g: 0.007
-      excessFructose_g: 0.013
+      excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.214
+      total_g: 0.213
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

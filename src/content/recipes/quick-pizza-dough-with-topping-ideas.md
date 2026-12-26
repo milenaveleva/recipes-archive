@@ -46,20 +46,20 @@ ingredients:
     liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: extra virgin olive oil
-    grams: 13.5
-    milliliters: 14.7868
+    grams: 18.3
+    milliliters: 20
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1412
+    energyKcal: 350
+    energyKj: 1463
     protein_g: 6
-    fat_g: 5.7
-    satFat_g: 1
+    fat_g: 6.9
+    satFat_g: 1.1
     carbs_g: 67.7
     fiber_g: 3.4
     sugar_g: 0.1
@@ -85,19 +85,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.5
-    nr: 27.5
-    lim: 5
+    nrf: 22
+    nr: 27.1
+    lim: 5.1
     penalties:
-      satFat: 1.5
+      satFat: 1.6
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 91
+        pct: 87
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -111,7 +111,7 @@ nutrition:
     pantothenicAcid: 20
     calcium: 20
     zinc: 19
-    vitE: 12
+    vitE: 13
     iron: 10
   processing:
     minimallyProcessedPct: 100

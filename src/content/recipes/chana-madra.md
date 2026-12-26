@@ -41,7 +41,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 22.5
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 502
-    energyKj: 2102
+    energyKcal: 492
+    energyKj: 2057
     protein_g: 18.8
-    fat_g: 13.6
+    fat_g: 13
     satFat_g: 3.2
-    carbs_g: 78.4
+    carbs_g: 77.9
     fiber_g: 6.2
-    sugar_g: 6.1
+    sugar_g: 6
     sodium_mg: 38
-    availableCarb_g: 72.3
+    availableCarb_g: 71.7
   glycemic:
     gi: 66
     gl: 47
@@ -127,7 +127,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -139,8 +139,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.3
-    nr: 30.8
+    nrf: 27.4
+    nr: 30.9
     lim: 3.5
     penalties:
       satFat: 3.2
@@ -149,11 +149,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 56
+        pct: 57
       - name: "chickpeas"
-        pct: 16
+        pct: 15
       - name: "Greek yogurt"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -165,14 +165,14 @@ nutrition:
     magnesium: 31
     thiamin: 28
     iron: 28
-    pantothenicAcid: 23
+    pantothenicAcid: 26
     zinc: 23
     riboflavin: 20
     folate: 19
     vitB12: 19
     vitK: 15
-    vitE: 14
     vitB6: 13
+    vitE: 11
     potassium: 10
   processing:
     minimallyProcessedPct: 100
@@ -181,24 +181,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.956
-    estimatedShare: 0
+    load: 3
+    estimatedShare: 1
     ratios:
       oligos: 1.341
-      fructose: 0.028
+      fructose: 0.004
       polyols: 0.001
-      lactose: 1.956
+      lactose: 3
     perServing:
       fructan_g: 0.183
       gos_g: 0.216
-      excessFructose_g: 0.004
-      lactose_g: 1.956
+      excessFructose_g: 0.001
+      lactose_g: 3
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.36
+      total_g: 3.4
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -208,10 +208,11 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

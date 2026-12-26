@@ -108,8 +108,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 180
-    energyKj: 755
+    energyKcal: 170
+    energyKj: 710
     protein_g: 7.4
     fat_g: 4.7
     satFat_g: 2.9
@@ -136,23 +136,23 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.3
-    nr: 71.9
-    lim: 24.6
+    nrf: 50.3
+    nr: 76.4
+    lim: 26.1
     penalties:
-      satFat: 8
-      freeSugar: 11.7
-      sodium: 4.9
+      satFat: 8.5
+      freeSugar: 12.4
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "coconut flour"
-        pct: 36
+        pct: 32
+      - name: "honey"
+        pct: 21
       - name: "eggs"
         pct: 20
-      - name: "honey"
-        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -180,21 +180,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.661
-    estimatedShare: 0.019
+    load: 12.267
+    estimatedShare: 0.436
     ratios:
       oligos: 0.844
       fructose: 7.485
-      polyols: 6.176
+      polyols: 4.783
       lactose: 0
     perServing:
       fructan_g: 0.178
       gos_g: 0.027
       excessFructose_g: 1.123
       lactose_g: 0
-      sorbitol_g: 1.235
+      sorbitol_g: 0.957
       mannitol_g: 0.652
-      total_g: 3.215
+      total_g: 2.936
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

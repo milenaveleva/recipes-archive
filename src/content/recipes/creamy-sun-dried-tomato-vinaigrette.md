@@ -88,8 +88,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 491
+    energyKcal: 122
+    energyKj: 511
     protein_g: 4.1
     fat_g: 8.4
     satFat_g: 1.2
@@ -112,24 +112,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
     score: 7
     band: moderate
-    nrf: 68.9
-    nr: 78.9
-    lim: 10
+    nrf: 66.2
+    nr: 75.9
+    lim: 9.6
     penalties:
-      satFat: 5
+      satFat: 4.9
       freeSugar: 0.3
-      sodium: 4.6
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 73
+        pct: 72
       - name: "oil-packed sun-dried tomatoes"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -143,7 +143,7 @@ nutrition:
     phosphorus: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 79.5
+    minimallyProcessedPct: 79.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -152,21 +152,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.136
-    estimatedShare: 0.199
+    load: 2.132
+    estimatedShare: 0.197
     ratios:
       oligos: 2.032
       fructose: 2.097
-      polyols: 0.039
+      polyols: 0.035
       lactose: 0
     perServing:
       fructan_g: 0.34
       gos_g: 0.154
       excessFructose_g: 0.315
       lactose_g: 0
-      sorbitol_g: 0.008
+      sorbitol_g: 0.007
       mannitol_g: 0
-      total_g: 0.817
+      total_g: 0.816
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

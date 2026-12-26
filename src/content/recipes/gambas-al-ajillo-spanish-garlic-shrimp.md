@@ -68,9 +68,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1544
-    protein_g: 25.6
+    energyKcal: 364
+    energyKj: 1523
+    protein_g: 24.3
     fat_g: 28.9
     satFat_g: 4.1
     carbs_g: 1.9
@@ -92,16 +92,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.5
-    nr: 37.8
-    lim: 7.3
+    nrf: 27.3
+    nr: 34.7
+    lim: 7.4
     penalties:
       satFat: 5.6
       freeSugar: 0
@@ -109,16 +109,16 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 69
+        pct: 70
       - name: "shrimp"
-        pct: 29
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 57
-    vitE: 51
+    vitE: 41
     vitK: 31
-    niacin: 27
+    niacin: 26
     phosphorus: 22
     zinc: 16
     magnesium: 11
@@ -151,13 +151,13 @@ nutrition:
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

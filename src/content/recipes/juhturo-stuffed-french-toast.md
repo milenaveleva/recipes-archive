@@ -100,9 +100,9 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2606
-    protein_g: 33.4
+    energyKcal: 608
+    energyKj: 2544
+    protein_g: 32.8
     fat_g: 37.5
     satFat_g: 15.4
     carbs_g: 37.8
@@ -131,13 +131,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.8
-    nr: 40.1
-    lim: 26.3
+    nrf: 13.3
+    nr: 40.2
+    lim: 27
     penalties:
-      satFat: 12.3
+      satFat: 12.6
       freeSugar: 1
-      sodium: 13
+      sodium: 13.3
     coverage: 1
     energySources:
       - name: "juhtúró"
@@ -159,9 +159,9 @@ nutrition:
     pantothenicAcid: 41
     choline: 40
     vitK: 39
-    vitE: 38
     calcium: 37
     thiamin: 36
+    vitE: 34
     vitB6: 34
     copper: 34
     vitA: 28
@@ -170,8 +170,8 @@ nutrition:
     magnesium: 20
     potassium: 10
   processing:
-    minimallyProcessedPct: 33.3
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 33.7
+    ultraProcessedPct: 1.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

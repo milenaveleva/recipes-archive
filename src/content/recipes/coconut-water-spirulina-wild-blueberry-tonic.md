@@ -67,8 +67,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 662
+    energyKcal: 138
+    energyKj: 577
     protein_g: 7.5
     fat_g: 1.6
     satFat_g: 1.3
@@ -95,19 +95,21 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 7
-    band: moderate
-    nrf: 69.1
-    nr: 120.9
-    lim: 51.8
+    score: 8
+    band: high
+    nrf: 79.2
+    nr: 138.6
+    lim: 59.4
     penalties:
-      satFat: 4.2
-      freeSugar: 25.6
-      sodium: 22
+      satFat: 4.8
+      freeSugar: 29.4
+      sodium: 25.2
     coverage: 0.94
     energySources:
       - name: "coconut water"
-        pct: 86
+        pct: 85
+      - name: "spirulina powder"
+        pct: 6
       - name: "barley grass juice powder"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,6 +159,7 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

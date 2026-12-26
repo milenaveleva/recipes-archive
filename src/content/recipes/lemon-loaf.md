@@ -52,7 +52,7 @@ ingredients:
     item: olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 198 g sugar
@@ -72,7 +72,7 @@ ingredients:
     note: from 1 lemon
     grams: 4
     milliliters: 9.85784
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -126,12 +126,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1113
-    protein_g: 3.7
+    energyKcal: 269
+    energyKj: 1127
+    protein_g: 3.6
     fat_g: 10.6
     satFat_g: 1.8
-    carbs_g: 40.3
+    carbs_g: 40.2
     fiber_g: 0.8
     sugar_g: 24.9
     sodium_mg: 97
@@ -156,19 +156,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.6
-    nr: 17.3
-    lim: 22.9
+    nrf: -5.5
+    nr: 17.2
+    lim: 22.7
     penalties:
-      satFat: 3.3
-      freeSugar: 18
+      satFat: 3.4
+      freeSugar: 17.7
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 25
       - name: "sugar"
-        pct: 24
+        pct: 25
       - name: "canola oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,7 +176,7 @@ nutrition:
   micronutrients:
     manganese: 32
     phosphorus: 15
-    vitE: 11
+    vitE: 12
     niacin: 10
   processing:
     minimallyProcessedPct: 100
@@ -191,8 +191,8 @@ nutrition:
     load: 0.603
     estimatedShare: 0
     ratios:
-      oligos: 0.047
-      fructose: 0.033
+      oligos: 0.046
+      fructose: 0.03
       polyols: 0
       lactose: 0.603
     perServing:
@@ -212,7 +212,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

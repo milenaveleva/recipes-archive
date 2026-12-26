@@ -85,8 +85,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 91
-    energyKj: 381
+    energyKcal: 92
+    energyKj: 387
     protein_g: 4.6
     fat_g: 7.6
     satFat_g: 3.9
@@ -116,26 +116,26 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.8
-    nr: 38
-    lim: 28.2
+    nrf: 9.6
+    nr: 37.4
+    lim: 27.8
     penalties:
-      satFat: 21.6
+      satFat: 21.3
       freeSugar: 0
-      sodium: 6.6
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "lactose-free cream cheese"
-        pct: 72
+        pct: 71
       - name: "salmon roe"
-        pct: 23
+        pct: 24
       - name: "plant-based sour cream"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 0.4
-    ultraProcessedPct: 76.5
+    minimallyProcessedPct: 0.5
+    ultraProcessedPct: 75
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

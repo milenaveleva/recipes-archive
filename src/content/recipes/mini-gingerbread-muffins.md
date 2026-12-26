@@ -53,7 +53,7 @@ ingredients:
     item: olive oil
     grams: 54
     milliliters: 59.1472
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 60 ml maple syrup
@@ -164,7 +164,7 @@ ingredients:
     item: olive oil
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp dried cranberries, chopped
@@ -180,23 +180,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 130
-    energyKj: 545
+    energyKcal: 131
+    energyKj: 549
     protein_g: 1.5
     fat_g: 5.5
     satFat_g: 1.3
-    carbs_g: 19.2
-    fiber_g: 0.7
-    sugar_g: 9.1
+    carbs_g: 19.1
+    fiber_g: 0.9
+    sugar_g: 8.8
     sodium_mg: 83
-    availableCarb_g: 18.5
+    availableCarb_g: 18.2
   glycemic:
     gi: 66
     gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
     grade: D
     points: 15
@@ -211,12 +211,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -0.3
-    nr: 19.8
+    nrf: 0.3
+    nr: 20.4
     lim: 20.1
     penalties:
-      satFat: 4.9
-      freeSugar: 12.4
+      satFat: 5
+      freeSugar: 12.3
       sodium: 2.8
     coverage: 1
     energySources:
@@ -231,8 +231,8 @@ nutrition:
   micronutrients:
     manganese: 34
   processing:
-    minimallyProcessedPct: 83.9
-    ultraProcessedPct: 12.7
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 12.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

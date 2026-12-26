@@ -96,8 +96,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 1000
+    energyKcal: 248
+    energyKj: 1036
     protein_g: 2.3
     fat_g: 12
     satFat_g: 3.1
@@ -126,29 +126,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.4
-    nr: 16.4
-    lim: 23.9
+    nrf: -7.3
+    nr: 15.8
+    lim: 23
     penalties:
-      satFat: 6.4
-      freeSugar: 16.4
+      satFat: 6.2
+      freeSugar: 15.8
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "semisweet chocolate chunks"
-        pct: 28
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
       - name: "brown rice flour"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 25
-    vitE: 13
+    vitE: 12
   processing:
-    minimallyProcessedPct: 71.9
-    ultraProcessedPct: 28.1
+    minimallyProcessedPct: 69.8
+    ultraProcessedPct: 30.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -179,7 +179,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

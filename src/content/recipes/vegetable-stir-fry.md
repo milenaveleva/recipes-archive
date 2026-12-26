@@ -159,9 +159,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1919
-    protein_g: 23.5
+    energyKcal: 466
+    energyKj: 1952
+    protein_g: 22.7
     fat_g: 13.9
     satFat_g: 2.2
     carbs_g: 75.7
@@ -190,19 +190,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 139.8
-    nr: 150.4
-    lim: 10.6
+    nrf: 136.6
+    nr: 147
+    lim: 10.4
     penalties:
       satFat: 2.4
       freeSugar: 2.4
-      sodium: 5.8
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "cauliflower rice"
         pct: 15
       - name: "pineapple chunks in juice"
-        pct: 14
+        pct: 15
       - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -214,7 +214,7 @@ nutrition:
     copper: 106
     pantothenicAcid: 105
     vitB6: 95
-    niacin: 78
+    niacin: 77
     folate: 75
     riboflavin: 66
     thiamin: 55
@@ -225,11 +225,11 @@ nutrition:
     zinc: 41
     choline: 36
     selenium: 31
-    vitE: 23
+    vitE: 20
     calcium: 20
     vitA: 12
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -238,21 +238,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 43.159
-    estimatedShare: 0.003
+    load: 42.961
+    estimatedShare: 0.044
     ratios:
-      oligos: 17.837
+      oligos: 17.858
       fructose: 5.621
-      polyols: 43.159
+      polyols: 42.961
       lactose: 0.212
     perServing:
-      fructan_g: 3.101
+      fructan_g: 3.106
       gos_g: 0.592
       excessFructose_g: 0.843
       lactose_g: 0.212
-      sorbitol_g: 0.519
-      mannitol_g: 8.632
-      total_g: 13.899
+      sorbitol_g: 0.488
+      mannitol_g: 8.592
+      total_g: 13.832
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

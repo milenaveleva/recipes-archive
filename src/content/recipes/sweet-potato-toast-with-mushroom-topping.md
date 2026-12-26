@@ -125,23 +125,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 475
-    energyKj: 1986
-    protein_g: 10.8
+    energyKcal: 483
+    energyKj: 2022
+    protein_g: 10.6
     fat_g: 28
     satFat_g: 4.4
-    carbs_g: 54
-    fiber_g: 14.5
+    carbs_g: 55.2
+    fiber_g: 15.7
     sugar_g: 18.8
     sodium_mg: 331
-    availableCarb_g: 39.2
+    availableCarb_g: 39.4
   glycemic:
-    gi: 75
+    gi: 74
     gl: 27
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: 0
@@ -156,17 +156,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63
-    nr: 72.1
-    lim: 9.1
+    nrf: 61.6
+    nr: 70.6
+    lim: 9
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 1.5
       sodium: 3
     coverage: 1
     energySources:
       - name: "orange sweet potato"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 25
       - name: "avocado"
@@ -184,8 +184,8 @@ nutrition:
     vitB6: 49
     riboflavin: 46
     folate: 38
-    vitE: 36
     potassium: 34
+    vitE: 31
     zinc: 29
     magnesium: 28
     phosphorus: 24
@@ -195,7 +195,7 @@ nutrition:
     selenium: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 96.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -208,17 +208,17 @@ nutrition:
     estimatedShare: 0.054
     ratios:
       oligos: 4.208
-      fructose: 0.455
-      polyols: 0.961
+      fructose: 0.448
+      polyols: 1.051
       lactose: 0
     perServing:
       fructan_g: 0.78
       gos_g: 0.091
-      excessFructose_g: 0.068
+      excessFructose_g: 0.067
       lactose_g: 0
       sorbitol_g: 0.052
-      mannitol_g: 0.192
-      total_g: 1.184
+      mannitol_g: 0.21
+      total_g: 1.201
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

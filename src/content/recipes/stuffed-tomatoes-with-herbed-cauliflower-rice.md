@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 106
-    energyKj: 444
+    energyKcal: 110
+    energyKj: 459
     protein_g: 6
     fat_g: 1
     satFat_g: 0.2
@@ -128,21 +128,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 200.9
-    nr: 212.1
-    lim: 11.2
+    nrf: 197.7
+    nr: 208.5
+    lim: 10.8
     penalties:
       satFat: 0.8
-      freeSugar: 8.5
-      sodium: 1.9
+      freeSugar: 8.2
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "tomatoes"
         pct: 38
       - name: "cauliflower florets"
-        pct: 35
+        pct: 34
       - name: "raw honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -176,18 +176,18 @@ nutrition:
     load: 22.536
     estimatedShare: 0
     ratios:
-      oligos: 3.541
+      oligos: 3.552
       fructose: 4.744
       polyols: 22.536
       lactose: 0
     perServing:
-      fructan_g: 0.67
+      fructan_g: 0.672
       gos_g: 0.038
       excessFructose_g: 0.712
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 4.507
-      total_g: 5.929
+      total_g: 5.931
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

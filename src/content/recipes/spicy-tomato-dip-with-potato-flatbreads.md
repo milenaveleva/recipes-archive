@@ -75,7 +75,7 @@ ingredients:
     group: Dip
     item: zest of ½ lemon
     grams: 1
-    fdcId: 83140130
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp raw honey
@@ -151,19 +151,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 131
-    energyKj: 548
+    energyKcal: 137
+    energyKj: 574
     protein_g: 3.2
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 31.3
+    carbs_g: 32
     fiber_g: 4.1
     sugar_g: 7.9
     sodium_mg: 44
-    availableCarb_g: 27.2
+    availableCarb_g: 27.9
   glycemic:
     gi: 58
-    gl: 15
+    gl: 16
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -175,27 +175,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 81.5
-    nr: 86.5
-    lim: 5.1
+    nrf: 78
+    nr: 82.8
+    lim: 4.8
     penalties:
       satFat: 0.4
-      freeSugar: 3.2
-      sodium: 1.5
+      freeSugar: 3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "cassava flour"
         pct: 38
       - name: "potato"
-        pct: 22
+        pct: 20
       - name: "ripe tomatoes"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -222,8 +222,8 @@ nutrition:
     estimatedShare: 0.022
     ratios:
       oligos: 2.501
-      fructose: 2.194
-      polyols: 0.375
+      fructose: 2.196
+      polyols: 0.027
       lactose: 0
     perServing:
       fructan_g: 0.473
@@ -231,8 +231,8 @@ nutrition:
       excessFructose_g: 0.329
       lactose_g: 0
       sorbitol_g: 0.003
-      mannitol_g: 0.075
-      total_g: 0.908
+      mannitol_g: 0.005
+      total_g: 0.838
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -242,6 +242,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

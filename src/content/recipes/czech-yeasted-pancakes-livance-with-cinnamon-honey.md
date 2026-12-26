@@ -61,7 +61,7 @@ ingredients:
     unit: tbsp
     item: extra virgin olive oil
     note: for frying and brushing
-    grams: 23
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -86,10 +86,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 492
-    energyKj: 2059
+    energyKcal: 483
+    energyKj: 2019
     protein_g: 15.5
-    fat_g: 9.8
+    fat_g: 9.4
     satFat_g: 2
     carbs_g: 88.2
     fiber_g: 8.4
@@ -116,19 +116,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.6
-    nr: 28.2
-    lim: 15.6
+    nrf: 12.5
+    nr: 28.4
+    lim: 15.8
     penalties:
-      satFat: 2.1
-      freeSugar: 12.8
+      satFat: 2
+      freeSugar: 13
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
+        pct: 48
       - name: "honey"
-        pct: 24
+        pct: 26
       - name: "eggs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,10 +148,10 @@ nutrition:
     choline: 19
     folate: 18
     vitB6: 15
-    vitE: 13
+    vitE: 11
     vitB12: 11
   processing:
-    minimallyProcessedPct: 92.3
+    minimallyProcessedPct: 92.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -160,21 +160,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.276
+    load: 13.271
     estimatedShare: 0
     ratios:
       oligos: 3.352
       fructose: 13.271
-      polyols: 0.005
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.743
       gos_g: 0.262
       excessFructose_g: 1.991
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.997
+      total_g: 2.996
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

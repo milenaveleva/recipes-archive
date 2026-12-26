@@ -107,8 +107,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 481
+    energyKcal: 117
+    energyKj: 491
     protein_g: 3
     fat_g: 7.3
     satFat_g: 1
@@ -138,21 +138,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.8
-    nr: 32.8
-    lim: 19
+    nrf: 13.5
+    nr: 32.1
+    lim: 18.6
     penalties:
-      satFat: 4.5
-      freeSugar: 7.9
-      sodium: 6.6
+      satFat: 4.4
+      freeSugar: 7.8
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 74
+        pct: 75
       - name: "honey"
-        pct: 9
+        pct: 10
       - name: "coconut aminos"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -161,7 +161,7 @@ nutrition:
     manganese: 13
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.4
+    minimallyProcessedPct: 92.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

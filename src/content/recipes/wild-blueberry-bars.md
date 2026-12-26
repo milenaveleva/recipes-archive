@@ -125,18 +125,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 266
-    energyKj: 1112
+    energyKj: 1111
     protein_g: 3.4
     fat_g: 10.8
     satFat_g: 1.6
-    carbs_g: 40.3
+    carbs_g: 40
     fiber_g: 2.9
     sugar_g: 22.1
     sodium_mg: 5
-    availableCarb_g: 37.3
+    availableCarb_g: 37.2
   glycemic:
     gi: 58
-    gl: 22
+    gl: 21
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -154,8 +154,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 1
-    nr: 19.4
+    nrf: 0.9
+    nr: 19.3
     lim: 18.4
     penalties:
       satFat: 3
@@ -163,10 +163,10 @@ nutrition:
       sodium: 0.1
     coverage: 1
     energySources:
+      - name: "raw honey"
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 30
-      - name: "raw honey"
-        pct: 28
       - name: "gluten-free oat flour"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)

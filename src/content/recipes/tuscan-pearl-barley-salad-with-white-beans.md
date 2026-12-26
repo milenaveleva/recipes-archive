@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: cherry tomatoes
     grams: 200
-    fdcId: 84009190
+    fdcId: 81006183
     matchConfidence: high
     cooking: raw
   - raw: 100 g rocket
@@ -136,39 +136,39 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 634
-    energyKj: 2651
-    protein_g: 22.6
-    fat_g: 24
-    satFat_g: 4.6
-    carbs_g: 91
-    fiber_g: 13.9
-    sugar_g: 13.7
-    sodium_mg: 186
-    availableCarb_g: 77.1
+    energyKcal: 631
+    energyKj: 2640
+    protein_g: 22.2
+    fat_g: 23.9
+    satFat_g: 4.5
+    carbs_g: 90.6
+    fiber_g: 17.6
+    sugar_g: 14
+    sodium_mg: 185
+    availableCarb_g: 73
   glycemic:
     gi: 30
-    gl: 22
+    gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 47.2
+    nrf: 45.8
+    nr: 50.7
     lim: 5
     penalties:
       satFat: 3.6
@@ -177,11 +177,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 42
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 19
-      - name: "white beans"
-        pct: 10
+      - name: "sun-dried tomatoes"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -190,21 +190,22 @@ nutrition:
     niacin: 75
     vitK: 51
     magnesium: 41
+    vitC: 39
     selenium: 38
-    vitC: 35
     phosphorus: 35
     potassium: 35
     iron: 34
+    vitE: 31
     thiamin: 30
     zinc: 29
-    vitE: 28
     folate: 24
     vitB6: 22
     pantothenicAcid: 21
     calcium: 21
     riboflavin: 20
+    vitA: 13
   processing:
-    minimallyProcessedPct: 92.3
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -216,18 +217,18 @@ nutrition:
     load: 13.605
     estimatedShare: 0
     ratios:
-      oligos: 9.154
+      oligos: 9.157
       fructose: 13.605
       polyols: 0
       lactose: 0.014
     perServing:
-      fructan_g: 2.343
+      fructan_g: 2.344
       gos_g: 0.242
       excessFructose_g: 2.041
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.64
+      total_g: 4.641
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -235,7 +236,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

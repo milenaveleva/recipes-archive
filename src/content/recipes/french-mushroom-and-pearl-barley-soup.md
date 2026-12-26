@@ -136,23 +136,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1249
-    protein_g: 8
-    fat_g: 12.8
+    energyKcal: 297
+    energyKj: 1241
+    protein_g: 7.7
+    fat_g: 12.7
     satFat_g: 1.9
-    carbs_g: 42
-    fiber_g: 5.4
+    carbs_g: 41.5
+    fiber_g: 7.2
     sugar_g: 6.6
-    sodium_mg: 938
-    availableCarb_g: 36.5
+    sodium_mg: 939
+    availableCarb_g: 34.3
   glycemic:
     gi: 29
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 2
@@ -167,21 +167,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.2
-    nr: 51.5
-    lim: 17.4
+    nrf: 35
+    nr: 52.5
+    lim: 17.5
     penalties:
       satFat: 3.2
       freeSugar: 0.5
-      sodium: 13.7
+      sodium: 13.8
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 42
+        pct: 40
       - name: "extra virgin olive oil"
         pct: 35
       - name: "chestnut (cremini) mushrooms"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -193,18 +193,18 @@ nutrition:
     vitA: 36
     pantothenicAcid: 35
     manganese: 35
-    vitE: 20
     thiamin: 20
     vitB6: 19
     phosphorus: 18
     potassium: 18
     zinc: 17
+    vitE: 16
     vitC: 15
     iron: 12
     magnesium: 12
   processing:
-    minimallyProcessedPct: 94.9
-    ultraProcessedPct: 5.1
+    minimallyProcessedPct: 94.5
+    ultraProcessedPct: 5.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,21 +215,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.748
+    load: 13.752
     estimatedShare: 0.167
     ratios:
-      oligos: 13.748
+      oligos: 13.752
       fructose: 0.308
-      polyols: 8.747
+      polyols: 10.781
       lactose: 0
     perServing:
-      fructan_g: 2.961
+      fructan_g: 2.962
       gos_g: 0.085
       excessFructose_g: 0.046
       lactose_g: 0
-      sorbitol_g: 0.092
-      mannitol_g: 1.749
-      total_g: 4.933
+      sorbitol_g: 0.129
+      mannitol_g: 2.156
+      total_g: 5.378
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -237,12 +237,12 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -95,9 +95,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1541
-    protein_g: 17.2
+    energyKcal: 361
+    energyKj: 1511
+    protein_g: 16.8
     fat_g: 21.7
     satFat_g: 8.6
     carbs_g: 26.6
@@ -126,20 +126,20 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.6
-    nr: 72.3
-    lim: 14.7
+    nrf: 58.6
+    nr: 73.6
+    lim: 15
     penalties:
-      satFat: 11.7
+      satFat: 11.9
       freeSugar: 0
-      sodium: 3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "goat cheese"
-        pct: 29
-      - name: "whole-wheat flour"
-        pct: 20
+        pct: 30
       - name: "eggs"
+        pct: 19
+      - name: "whole-wheat flour"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -163,7 +163,7 @@ nutrition:
     iron: 12
     magnesium: 12
   processing:
-    minimallyProcessedPct: 63
+    minimallyProcessedPct: 62.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

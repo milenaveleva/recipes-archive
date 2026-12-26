@@ -92,7 +92,7 @@ ingredients:
     item: grated lemon zest
     grams: 1
     milliliters: 2.46446
-    fdcId: 167746
+    fdcId: 167749
     matchConfidence: high
     cooking: boiled
     prep: blended
@@ -128,26 +128,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1411
+    energyKcal: 335
+    energyKj: 1402
     protein_g: 6.5
     fat_g: 9.8
     satFat_g: 1.1
-    carbs_g: 61.2
-    fiber_g: 4.4
-    sugar_g: 50.9
+    carbs_g: 57.2
+    fiber_g: 3.6
+    sugar_g: 48.5
     sodium_mg: 57
-    availableCarb_g: 56.8
+    availableCarb_g: 53.5
   glycemic:
     gi: 59
-    gl: 33
+    gl: 32
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -158,21 +158,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.6
-    nr: 57.1
-    lim: 26.5
+    nrf: 30.3
+    nr: 56.6
+    lim: 26.2
     penalties:
       satFat: 1.6
-      freeSugar: 24.1
+      freeSugar: 23.9
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 41
-      - name: "kiwis"
-        pct: 24
+        pct: 45
       - name: "plant-based whipping cream"
         pct: 23
+      - name: "kiwis"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -188,8 +188,8 @@ nutrition:
     magnesium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 77.5
-    ultraProcessedPct: 22.5
+    minimallyProcessedPct: 77.1
+    ultraProcessedPct: 22.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -199,11 +199,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.065
+    load: 18.066
     estimatedShare: 0
     ratios:
       oligos: 1.5
-      fructose: 18.062
+      fructose: 18.063
       polyols: 0.004
       lactose: 0.016
     perServing:

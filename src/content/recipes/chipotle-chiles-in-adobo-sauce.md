@@ -93,14 +93,14 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 14
-    energyKj: 58
-    protein_g: 0.5
+    energyKcal: 13
+    energyKj: 54
+    protein_g: 0.4
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 2.9
+    carbs_g: 2.8
     fiber_g: 0.9
-    sugar_g: 1.1
+    sugar_g: 1
     sodium_mg: 27
     availableCarb_g: 1.9
   glycemic:
@@ -109,7 +109,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -1
@@ -124,25 +124,25 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 132.5
-    nr: 148.9
-    lim: 16.4
+    nrf: 141.7
+    nr: 159.3
+    lim: 17.6
     penalties:
-      satFat: 1
-      freeSugar: 6.9
-      sodium: 8.5
+      satFat: 1.1
+      freeSugar: 7.4
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "canned tomato purée"
-        pct: 54
+        pct: 55
       - name: "dried chipotle chillies"
-        pct: 27
+        pct: 30
       - name: "sugar"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 45.6
+    minimallyProcessedPct: 44.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -171,7 +171,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

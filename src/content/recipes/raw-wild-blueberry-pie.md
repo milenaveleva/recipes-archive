@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 595
-    energyKj: 2491
+    energyKcal: 607
+    energyKj: 2539
     protein_g: 7
     fat_g: 7.3
     satFat_g: 5.9
@@ -103,27 +103,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 49.6
-    nr: 57.1
-    lim: 7.5
+    nrf: 48.7
+    nr: 56.1
+    lim: 7.4
     penalties:
-      satFat: 4.9
-      freeSugar: 2.4
+      satFat: 4.8
+      freeSugar: 2.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 41
+        pct: 43
       - name: "dried mulberries"
         pct: 19
-      - name: "frozen wild blueberries"
-        pct: 13
+      - name: "bananas"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -151,21 +151,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.439
-    estimatedShare: 0.366
+    load: 8.504
+    estimatedShare: 0.363
     ratios:
       oligos: 2.557
-      fructose: 6.796
-      polyols: 1.643
+      fructose: 6.798
+      polyols: 1.706
       lactose: 0
     perServing:
       fructan_g: 0.479
       gos_g: 0.057
-      excessFructose_g: 1.019
+      excessFructose_g: 1.02
       lactose_g: 0
-      sorbitol_g: 0.329
+      sorbitol_g: 0.341
       mannitol_g: 0
-      total_g: 1.884
+      total_g: 1.897
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -173,6 +173,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

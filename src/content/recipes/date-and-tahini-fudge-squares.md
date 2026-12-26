@@ -53,8 +53,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 82
-    energyKj: 344
+    energyKcal: 87
+    energyKj: 363
     protein_g: 1.1
     fat_g: 1.8
     satFat_g: 0.3
@@ -83,19 +83,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.2
-    nr: 24.8
-    lim: 10.5
+    nrf: 13.4
+    nr: 23.4
+    lim: 10
     penalties:
       satFat: 1.5
-      freeSugar: 8.8
+      freeSugar: 8.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "Medjool dates"
         pct: 74
       - name: "tahini"
-        pct: 26
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

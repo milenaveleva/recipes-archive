@@ -140,9 +140,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 520
-    energyKj: 2176
-    protein_g: 15.7
+    energyKcal: 514
+    energyKj: 2150
+    protein_g: 15.2
     fat_g: 26.6
     satFat_g: 8.3
     carbs_g: 56.9
@@ -171,19 +171,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.9
-    nr: 31.3
-    lim: 17.5
+    nrf: 12.9
+    nr: 30.6
+    lim: 17.7
     penalties:
-      satFat: 8
+      satFat: 8.1
       freeSugar: 0.5
-      sodium: 9
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
       - name: "whole-wheat baguette"
-        pct: 29
+        pct: 28
       - name: "goat cheese"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -195,8 +195,8 @@ nutrition:
     vitB6: 32
     copper: 31
     folate: 29
-    vitE: 27
     riboflavin: 23
+    vitE: 22
     phosphorus: 21
     manganese: 21
     magnesium: 17
@@ -208,8 +208,8 @@ nutrition:
     vitK: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 48.4
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 48.8
+    ultraProcessedPct: 2.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

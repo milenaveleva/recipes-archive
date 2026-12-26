@@ -31,7 +31,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 40.5
     milliliters: 44.3604
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 16 g spring onion greens, finely chopped
@@ -118,19 +118,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 823
-    protein_g: 4.4
-    fat_g: 6.5
-    satFat_g: 0.8
-    carbs_g: 31.6
-    fiber_g: 2.4
+    energyKcal: 191
+    energyKj: 798
+    protein_g: 4.3
+    fat_g: 6.4
+    satFat_g: 0.9
+    carbs_g: 30.2
+    fiber_g: 2.3
     sugar_g: 2.5
     sodium_mg: 2
-    availableCarb_g: 29.2
+    availableCarb_g: 27.8
   glycemic:
-    gi: 73
-    gl: 21
+    gi: 72
+    gl: 20
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -149,19 +149,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.8
-    nr: 30
-    lim: 2.2
+    nrf: 28
+    nr: 30.4
+    lim: 2.4
     penalties:
-      satFat: 2.2
+      satFat: 2.3
       freeSugar: 0
       sodium: 0
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 67
+        pct: 66
       - name: "garlic-infused olive oil"
-        pct: 15
+        pct: 16
       - name: "blanched almonds"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -210,8 +210,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Livsmedelsverket Swedish food composition database
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

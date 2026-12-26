@@ -22,7 +22,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 20.3
     milliliters: 22.1802
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 2 tsp Worcestershire sauce
@@ -72,18 +72,18 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 45
+    energyKcal: 46
     energyKj: 190
     protein_g: 1
     fat_g: 2.7
     satFat_g: 0.4
-    carbs_g: 4.7
+    carbs_g: 4.6
     fiber_g: 0.4
     sugar_g: 0.3
     sodium_mg: 16
-    availableCarb_g: 4.3
+    availableCarb_g: 4.2
   glycemic:
-    gi: 73
+    gi: 72
     gl: 3
     giBand: high
     glBand: low
@@ -103,20 +103,20 @@ nutrition:
     score: 5
     band: moderate
     nrf: 18.1
-    nr: 24.4
-    lim: 6.3
+    nr: 24.5
+    lim: 6.4
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 0.4
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "mixed nuts"
-        pct: 39
+        pct: 41
       - name: "puffed rice cereal squares"
-        pct: 32
+        pct: 30
       - name: "garlic-infused olive oil"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -153,6 +153,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

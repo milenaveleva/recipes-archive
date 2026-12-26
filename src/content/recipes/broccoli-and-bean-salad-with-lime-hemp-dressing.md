@@ -207,23 +207,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 493
-    energyKj: 2064
-    protein_g: 28.2
+    energyKcal: 489
+    energyKj: 2045
+    protein_g: 28
     fat_g: 16.2
     satFat_g: 1.6
-    carbs_g: 67.7
+    carbs_g: 66.1
     fiber_g: 16.3
-    sugar_g: 16.2
+    sugar_g: 16
     sodium_mg: 273
-    availableCarb_g: 50.9
+    availableCarb_g: 49.4
   glycemic:
     gi: 45
     gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: A
     points: -7
@@ -238,21 +238,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.4
-    nr: 83.6
+    nrf: 80
+    nr: 84.2
     lim: 4.2
     penalties:
-      satFat: 1.6
+      satFat: 1.7
       freeSugar: 0.1
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "hemp seeds"
-        pct: 31
+        pct: 33
       - name: "kidney beans"
-        pct: 30
+        pct: 27
       - name: "chickpeas"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -290,7 +290,7 @@ nutrition:
     ratios:
       oligos: 10.932
       fructose: 2.349
-      polyols: 2.77
+      polyols: 2.403
       lactose: 0.019
     perServing:
       fructan_g: 1.798
@@ -298,13 +298,12 @@ nutrition:
       excessFructose_g: 0.352
       lactose_g: 0.019
       sorbitol_g: 0.26
-      mannitol_g: 0.554
-      total_g: 3.861
+      mannitol_g: 0.481
+      total_g: 3.788
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

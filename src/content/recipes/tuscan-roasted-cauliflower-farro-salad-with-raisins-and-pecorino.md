@@ -104,26 +104,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 601
-    energyKj: 2517
-    protein_g: 19.6
-    fat_g: 27.8
+    energyKcal: 596
+    energyKj: 2492
+    protein_g: 19.1
+    fat_g: 27.6
     satFat_g: 6.5
-    carbs_g: 76.3
-    fiber_g: 10.1
-    sugar_g: 17.3
+    carbs_g: 73.5
+    fiber_g: 9.8
+    sugar_g: 17
     sodium_mg: 459
-    availableCarb_g: 64.1
+    availableCarb_g: 61.5
   glycemic:
     gi: 57
-    gl: 37
+    gl: 36
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -136,16 +136,16 @@ nutrition:
     score: 6
     band: moderate
     nrf: 38.4
-    nr: 47.1
+    nr: 47.3
     lim: 8.8
     penalties:
-      satFat: 5.4
+      satFat: 5.5
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 20
       - name: "aged pecorino"
@@ -156,7 +156,7 @@ nutrition:
     manganese: 135
     vitC: 72
     copper: 62
-    niacin: 57
+    niacin: 56
     vitK: 46
     zinc: 38
     magnesium: 37
@@ -173,7 +173,7 @@ nutrition:
     riboflavin: 16
     choline: 13
   processing:
-    minimallyProcessedPct: 86.9
+    minimallyProcessedPct: 87.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -185,18 +185,18 @@ nutrition:
     load: 21.128
     estimatedShare: 0
     ratios:
-      oligos: 4.684
+      oligos: 4.694
       fructose: 4.176
       polyols: 21.128
       lactose: 0
     perServing:
-      fructan_g: 0.94
+      fructan_g: 0.942
       gos_g: 0.378
       excessFructose_g: 0.626
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 4.226
-      total_g: 6.169
+      total_g: 6.172
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -210,7 +210,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -40,7 +40,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: extra virgin olive oil
-    grams: 30
+    grams: 27
     milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
@@ -82,11 +82,11 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 673
-    protein_g: 7
-    fat_g: 9.3
-    satFat_g: 3.4
+    energyKcal: 155
+    energyKj: 650
+    protein_g: 6.8
+    fat_g: 8.9
+    satFat_g: 3.3
     carbs_g: 12.6
     fiber_g: 1.5
     sugar_g: 0.2
@@ -113,29 +113,29 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.5
-    nr: 34.8
-    lim: 14.2
+    nrf: 20.8
+    nr: 35.4
+    lim: 14.6
     penalties:
-      satFat: 10.5
+      satFat: 10.7
       freeSugar: 0
-      sodium: 3.8
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 36
+        pct: 37
       - name: "cheddar"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 62.8
-    ultraProcessedPct: 21.9
+    minimallyProcessedPct: 62.4
+    ultraProcessedPct: 22.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -167,7 +167,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

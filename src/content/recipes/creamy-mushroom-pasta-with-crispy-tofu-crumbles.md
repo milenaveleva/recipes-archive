@@ -240,19 +240,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 496
-    energyKj: 2075
+    energyKcal: 501
+    energyKj: 2096
     protein_g: 39.6
     fat_g: 15.8
     satFat_g: 2.1
-    carbs_g: 58.5
+    carbs_g: 56.8
     fiber_g: 13.1
     sugar_g: 6.4
-    sodium_mg: 402
-    availableCarb_g: 45.3
+    sodium_mg: 406
+    availableCarb_g: 43.6
   glycemic:
     gi: 37
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -271,21 +271,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.8
-    nr: 59.6
+    nrf: 53.3
+    nr: 59
     lim: 5.8
     penalties:
-      satFat: 2.2
+      satFat: 2.1
       freeSugar: 0.1
       sodium: 3.5
     coverage: 1
     energySources:
       - name: "red lentil pasta"
-        pct: 46
+        pct: 45
       - name: "extra-firm tofu"
-        pct: 23
-      - name: "silken tofu"
-        pct: 9
+        pct: 25
+      - name: "extra virgin olive oil"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -306,7 +306,7 @@ nutrition:
     vitB6: 17
     vitE: 14
   processing:
-    minimallyProcessedPct: 65.7
+    minimallyProcessedPct: 64.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -320,16 +320,16 @@ nutrition:
     ratios:
       oligos: 14.309
       fructose: 0.289
-      polyols: 0.32
+      polyols: 0.4
       lactose: 0
     perServing:
       fructan_g: 2.302
       gos_g: 1
       excessFructose_g: 0.043
       lactose_g: 0
-      sorbitol_g: 0.022
-      mannitol_g: 0.064
-      total_g: 3.431
+      sorbitol_g: 0.02
+      mannitol_g: 0.08
+      total_g: 3.445
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

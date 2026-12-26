@@ -114,8 +114,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 629
+    energyKcal: 153
+    energyKj: 640
     protein_g: 1.7
     fat_g: 5.9
     satFat_g: 0.9
@@ -145,20 +145,20 @@ nutrition:
     score: 2
     band: poor
     nrf: -2.1
-    nr: 17.7
-    lim: 19.8
+    nr: 17.4
+    lim: 19.4
     penalties:
       satFat: 2.8
-      freeSugar: 14.9
+      freeSugar: 14.6
       sodium: 2
     coverage: 1
     energySources:
       - name: "sugar"
         pct: 29
       - name: "brown rice flour"
-        pct: 26
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -178,16 +178,16 @@ nutrition:
     ratios:
       oligos: 0.331
       fructose: 0.002
-      polyols: 0
+      polyols: 0.011
       lactose: 0
     perServing:
       fructan_g: 0.064
       gos_g: 0.01
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.074
+      total_g: 0.077
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

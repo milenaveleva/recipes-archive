@@ -83,7 +83,7 @@ ingredients:
     unit: g
     item: quick oats
     grams: 28
-    fdcId: 82032140
+    fdcId: 84006143
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 693
-    energyKj: 2898
-    protein_g: 15
-    fat_g: 49.9
-    satFat_g: 17.1
-    carbs_g: 55.2
-    fiber_g: 7.8
+    energyKcal: 716
+    energyKj: 2995
+    protein_g: 15.8
+    fat_g: 49.7
+    satFat_g: 17
+    carbs_g: 55.1
+    fiber_g: 7.4
     sugar_g: 27.6
     sodium_mg: 8
-    availableCarb_g: 47.4
+    availableCarb_g: 47.7
   glycemic:
     gi: 56
     gl: 26
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16.1
-    nr: 31.9
-    lim: 15.9
+    nrf: 15.9
+    nr: 31.2
+    lim: 15.3
     penalties:
-      satFat: 12.3
-      freeSugar: 3.5
-      sodium: 0.1
+      satFat: 11.9
+      freeSugar: 3.4
+      sodium: 0
     coverage: 1
     energySources:
       - name: "pecan halves"
         pct: 25
       - name: "hulled hemp seeds"
-        pct: 24
+        pct: 25
       - name: "coconut butter"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,20 +163,20 @@ nutrition:
   micronutrients:
     manganese: 215
     copper: 101
-    magnesium: 66
-    thiamin: 55
-    phosphorus: 54
+    magnesium: 68
+    thiamin: 54
+    phosphorus: 53
     zinc: 47
     vitA: 39
-    niacin: 37
+    niacin: 38
     riboflavin: 30
     iron: 24
-    vitB6: 19
+    vitB6: 17
+    pantothenicAcid: 16
     potassium: 16
-    folate: 15
-    pantothenicAcid: 14
+    folate: 13
   processing:
-    minimallyProcessedPct: 90.9
+    minimallyProcessedPct: 91.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -188,18 +188,18 @@ nutrition:
     load: 5.49
     estimatedShare: 1
     ratios:
-      oligos: 3.507
+      oligos: 3.57
       fructose: 0.223
       polyols: 5.49
       lactose: 0.021
     perServing:
-      fructan_g: 0.583
-      gos_g: 0.404
+      fructan_g: 0.601
+      gos_g: 0.405
       excessFructose_g: 0.033
       lactose_g: 0.021
       sorbitol_g: 0
       mannitol_g: 1.098
-      total_g: 2.14
+      total_g: 2.159
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -207,12 +207,15 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

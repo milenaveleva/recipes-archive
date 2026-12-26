@@ -39,7 +39,7 @@ ingredients:
     item: garlic-infused olive oil
     grams: 13.5
     milliliters: 14.7868
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp garlic-infused olive oil, for drizzling
@@ -49,7 +49,7 @@ ingredients:
     note: for drizzling
     grams: 4.5
     milliliters: 4.92892
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 2.5 ml lemon juice
@@ -90,10 +90,10 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 100
-    energyKj: 417
+    energyKj: 418
     protein_g: 2.7
     fat_g: 8
-    satFat_g: 1.6
+    satFat_g: 1.7
     carbs_g: 4.6
     fiber_g: 0.8
     sugar_g: 3.1
@@ -120,10 +120,10 @@ nutrition:
     score: 5
     band: moderate
     nrf: 20.4
-    nr: 29.6
-    lim: 9.2
+    nr: 29.8
+    lim: 9.4
     penalties:
-      satFat: 8.1
+      satFat: 8.3
       freeSugar: 0
       sodium: 1
     coverage: 1

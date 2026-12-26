@@ -136,26 +136,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1326
-    protein_g: 8.7
+    energyKcal: 308
+    energyKj: 1289
+    protein_g: 8.5
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 72.3
-    fiber_g: 8.2
-    sugar_g: 4.5
+    carbs_g: 70.8
+    fiber_g: 7.9
+    sugar_g: 4.3
     sodium_mg: 43
-    availableCarb_g: 64.1
+    availableCarb_g: 62.8
   glycemic:
     gi: 73
-    gl: 45
+    gl: 44
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -167,8 +167,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66
-    nr: 67
+    nrf: 67.5
+    nr: 68.6
     lim: 1
     penalties:
       satFat: 0.3
@@ -177,9 +177,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 54
+        pct: 55
       - name: "potato"
-        pct: 36
+        pct: 35
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -209,21 +209,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.165
+    load: 4.169
     estimatedShare: 0
     ratios:
-      oligos: 4.165
+      oligos: 4.169
       fructose: 0.477
-      polyols: 0.305
+      polyols: 1.581
       lactose: 0
     perServing:
       fructan_g: 0.816
       gos_g: 0.017
       excessFructose_g: 0.072
       lactose_g: 0
-      sorbitol_g: 0.006
-      mannitol_g: 0.061
-      total_g: 0.972
+      sorbitol_g: 0.039
+      mannitol_g: 0.316
+      total_g: 1.261
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -231,7 +231,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023

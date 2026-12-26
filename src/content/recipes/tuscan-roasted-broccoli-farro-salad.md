@@ -105,23 +105,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 922
-    energyKj: 3860
-    protein_g: 36.1
-    fat_g: 48.2
+    energyKcal: 931
+    energyKj: 3896
+    protein_g: 35.6
+    fat_g: 47.9
     satFat_g: 9.7
-    carbs_g: 102
-    fiber_g: 19.2
-    sugar_g: 26.3
+    carbs_g: 99.1
+    fiber_g: 18.9
+    sugar_g: 26
     sodium_mg: 542
-    availableCarb_g: 82
+    availableCarb_g: 79.4
   glycemic:
-    gi: 52
-    gl: 41
+    gi: 51
+    gl: 40
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: 0
@@ -136,17 +136,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65
-    nr: 73
-    lim: 7.9
+    nrf: 64.2
+    nr: 72.1
+    lim: 7.8
     penalties:
-      satFat: 5.3
+      satFat: 5.2
       freeSugar: 0.1
-      sodium: 2.6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 26
       - name: "sliced almonds"
@@ -158,7 +158,7 @@ nutrition:
     vitC: 201
     manganese: 167
     copper: 142
-    niacin: 103
+    niacin: 102
     vitE: 92
     magnesium: 71
     phosphorus: 67
@@ -176,7 +176,7 @@ nutrition:
     choline: 18
     vitB12: 15
   processing:
-    minimallyProcessedPct: 88.8
+    minimallyProcessedPct: 89
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -185,21 +185,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.745
-    estimatedShare: 0
+    load: 26.435
+    estimatedShare: 0.178
     ratios:
       oligos: 8.715
       fructose: 22.745
-      polyols: 4
-      lactose: 0.457
+      polyols: 3.69
+      lactose: 0.645
     perServing:
       fructan_g: 1.463
       gos_g: 0.691
       excessFructose_g: 3.412
-      lactose_g: 0.457
-      sorbitol_g: 0.8
+      lactose_g: 0.645
+      sorbitol_g: 0.738
       mannitol_g: 0
-      total_g: 6.822
+      total_g: 6.948
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -207,7 +207,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

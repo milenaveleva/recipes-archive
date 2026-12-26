@@ -193,26 +193,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1789
-    protein_g: 24.2
+    energyKcal: 431
+    energyKj: 1803
+    protein_g: 24
     fat_g: 13.6
     satFat_g: 1.7
-    carbs_g: 60.2
+    carbs_g: 59.2
     fiber_g: 12
-    sugar_g: 6.4
+    sugar_g: 5.9
     sodium_mg: 364
-    availableCarb_g: 48.2
+    availableCarb_g: 47.2
   glycemic:
-    gi: 43
+    gi: 44
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 41
+    measuredGiPct: 40
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -224,8 +224,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.2
-    nr: 62.5
+    nrf: 55.6
+    nr: 61.9
     lim: 6.3
     penalties:
       satFat: 1.9
@@ -234,9 +234,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 29
+        pct: 28
       - name: "hemp hearts"
-        pct: 26
+        pct: 27
       - name: "amaranth"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -244,7 +244,7 @@ nutrition:
   micronutrients:
     manganese: 158
     copper: 98
-    thiamin: 69
+    thiamin: 68
     magnesium: 68
     vitK: 57
     phosphorus: 55
@@ -257,11 +257,11 @@ nutrition:
     selenium: 23
     riboflavin: 22
     vitC: 17
-    pantothenicAcid: 16
+    pantothenicAcid: 17
     calcium: 14
   processing:
-    minimallyProcessedPct: 88.1
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 88.5
+    ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -271,21 +271,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.556
+    load: 25.553
     estimatedShare: 0.127
     ratios:
-      oligos: 25.556
+      oligos: 25.553
       fructose: 1.549
-      polyols: 0.052
+      polyols: 0.044
       lactose: 0.014
     perServing:
-      fructan_g: 4.625
+      fructan_g: 4.624
       gos_g: 1.068
       excessFructose_g: 0.232
       lactose_g: 0.014
-      sorbitol_g: 0.01
+      sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 5.95
+      total_g: 5.947
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
@@ -295,7 +295,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

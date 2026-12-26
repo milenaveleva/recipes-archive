@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: quick-cooking rolled oats
     grams: 140
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: raw
   - raw: 40 g unsalted pistachios
@@ -141,16 +141,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1651
+    energyKcal: 400
+    energyKj: 1672
     protein_g: 8.7
     fat_g: 25.8
     satFat_g: 7.2
-    carbs_g: 35.5
+    carbs_g: 35.3
     fiber_g: 4
     sugar_g: 20.2
     sodium_mg: 27
-    availableCarb_g: 31.5
+    availableCarb_g: 31.2
   glycemic:
     gi: 46
     gl: 14
@@ -171,38 +171,40 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.4
-    nr: 33.4
-    lim: 18.9
+    nrf: 13.8
+    nr: 32.5
+    lim: 18.7
     penalties:
-      satFat: 9.1
-      freeSugar: 9.5
+      satFat: 9
+      freeSugar: 9.4
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "white chocolate"
         pct: 27
       - name: "quick-cooking rolled oats"
-        pct: 14
+        pct: 13
       - name: "cashews"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 51
+    copper: 57
+    manganese: 42
     vitK: 37
     vitE: 31
-    manganese: 26
     magnesium: 24
+    phosphorus: 18
     riboflavin: 15
-    iron: 15
-    phosphorus: 15
-    niacin: 14
-    zinc: 12
+    niacin: 15
+    zinc: 15
+    iron: 14
+    thiamin: 13
     vitC: 10
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 64.2
-    ultraProcessedPct: 35.8
+    minimallyProcessedPct: 64.4
+    ultraProcessedPct: 35.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -214,21 +216,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.212
-    estimatedShare: 0.86
+    load: 2.233
+    estimatedShare: 0.852
     ratios:
-      oligos: 2.212
+      oligos: 2.233
       fructose: 2.15
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.202
-      gos_g: 0.459
+      fructan_g: 0.209
+      gos_g: 0.458
       excessFructose_g: 0.322
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.984
+      total_g: 0.99
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -242,8 +244,11 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

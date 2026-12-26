@@ -113,19 +113,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1931
-    protein_g: 35
+    energyKcal: 454
+    energyKj: 1901
+    protein_g: 34.7
     fat_g: 13.5
     satFat_g: 3.6
-    carbs_g: 53.5
-    fiber_g: 7.5
-    sugar_g: 10.3
+    carbs_g: 52.1
+    fiber_g: 7.3
+    sugar_g: 10
     sodium_mg: 595
-    availableCarb_g: 46
+    availableCarb_g: 44.8
   glycemic:
     gi: 63
-    gl: 29
+    gl: 28
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -143,33 +143,33 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.9
-    nr: 68.1
-    lim: 10.2
+    nrf: 58.3
+    nr: 68.6
+    lim: 10.3
     penalties:
       satFat: 3.9
       freeSugar: 0.7
-      sodium: 5.6
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "whole-wheat breadcrumbs"
-        pct: 24
+        pct: 23
       - name: "canned tuna in water"
         pct: 20
       - name: "sweet potato"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 176
-    niacin: 124
+    niacin: 123
     vitB12: 121
     manganese: 67
     vitA: 59
     vitB6: 40
     copper: 40
     vitC: 36
-    vitE: 36
+    vitE: 34
     phosphorus: 34
     magnesium: 28
     zinc: 27
@@ -182,8 +182,8 @@ nutrition:
     choline: 15
     folate: 11
   processing:
-    minimallyProcessedPct: 47.8
-    ultraProcessedPct: 32.4
+    minimallyProcessedPct: 48.5
+    ultraProcessedPct: 31.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -191,24 +191,24 @@ nutrition:
       - "reduced-fat cheddar"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.813
-    estimatedShare: 0.968
+    load: 6.597
+    estimatedShare: 1
     ratios:
-      oligos: 2.184
+      oligos: 2.187
       fructose: 0.032
-      polyols: 5.813
+      polyols: 6.597
       lactose: 0.023
     perServing:
-      fructan_g: 0.379
+      fructan_g: 0.38
       gos_g: 0.156
       excessFructose_g: 0.005
       lactose_g: 0.023
-      sorbitol_g: 0
-      mannitol_g: 1.163
-      total_g: 1.725
+      sorbitol_g: 0.02
+      mannitol_g: 1.319
+      total_g: 1.903
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

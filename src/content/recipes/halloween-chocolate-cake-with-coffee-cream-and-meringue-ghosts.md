@@ -216,13 +216,13 @@ ingredients:
     unit: g
     item: fresh strawberries
     grams: 100
-    fdcId: 167762
+    fdcId: 84008952
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 770
-    energyKj: 3220
+    energyKcal: 778
+    energyKj: 3254
     protein_g: 15.1
     fat_g: 44.9
     satFat_g: 15.1
@@ -245,25 +245,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 5.3
-    nr: 30.3
-    lim: 25
+    nrf: 5.5
+    nr: 30.2
+    lim: 24.7
     penalties:
-      satFat: 9.8
-      freeSugar: 13.4
+      satFat: 9.7
+      freeSugar: 13.2
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 22
+        pct: 24
       - name: "dark chocolate"
-        pct: 18
+        pct: 17
       - name: "plant-based whipping cream"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -285,10 +285,11 @@ nutrition:
     potassium: 13
     calcium: 12
     thiamin: 11
+    vitC: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 61.8
-    ultraProcessedPct: 38.2
+    minimallyProcessedPct: 62.7
+    ultraProcessedPct: 37.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -301,21 +302,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.653
+    load: 19.458
     estimatedShare: 0
     ratios:
       oligos: 2.484
-      fructose: 19.653
+      fructose: 19.458
       polyols: 0
       lactose: 2.305
     perServing:
       fructan_g: 0.248
       gos_g: 0.497
-      excessFructose_g: 2.948
+      excessFructose_g: 2.919
       lactose_g: 2.305
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.998
+      total_g: 5.969
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

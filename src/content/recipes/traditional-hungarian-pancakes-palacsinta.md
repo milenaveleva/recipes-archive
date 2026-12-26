@@ -81,8 +81,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 739
+    energyKcal: 174
+    energyKj: 728
     protein_g: 4.6
     fat_g: 4.3
     satFat_g: 0.7
@@ -100,7 +100,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -111,19 +111,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47
-    nr: 62.9
-    lim: 15.9
+    nrf: 47.3
+    nr: 63.4
+    lim: 16.1
     penalties:
       satFat: 2
-      freeSugar: 13.2
+      freeSugar: 13.4
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
+        pct: 40
       - name: "apricot fruit spread"
-        pct: 20
+        pct: 21
       - name: "oat milk"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -135,8 +135,8 @@ nutrition:
     copper: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 69.4
-    ultraProcessedPct: 20.3
+    minimallyProcessedPct: 68.4
+    ultraProcessedPct: 21.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -67,7 +67,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: extra virgin olive oil
-    grams: 15
+    grams: 13.5
     milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
@@ -77,7 +77,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: extra virgin olive oil
-    grams: 18
+    grams: 20.3
     milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
@@ -113,23 +113,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 981
-    energyKj: 4104
-    protein_g: 27.6
-    fat_g: 59.9
+    energyKcal: 977
+    energyKj: 4087
+    protein_g: 27.5
+    fat_g: 60.3
     satFat_g: 22.5
-    carbs_g: 89.8
+    carbs_g: 87.2
     fiber_g: 12.2
-    sugar_g: 11.4
+    sugar_g: 11.3
     sodium_mg: 292
-    availableCarb_g: 77.5
+    availableCarb_g: 75.1
   glycemic:
     gi: 47
-    gl: 31
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: C
     points: 4
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.5
-    nr: 34.3
-    lim: 12.7
+    nrf: 21
+    nr: 33.8
+    lim: 12.8
     penalties:
-      satFat: 11.4
+      satFat: 11.5
       freeSugar: 0
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 29
+        pct: 28
       - name: "mascarpone"
         pct: 23
       - name: "extra virgin olive oil"
@@ -166,13 +166,13 @@ nutrition:
     selenium: 127
     copper: 101
     vitK: 86
-    niacin: 64
+    niacin: 63
     phosphorus: 45
-    vitE: 44
     magnesium: 44
     vitA: 43
     vitB6: 43
     iron: 40
+    vitE: 38
     zinc: 38
     calcium: 36
     folate: 34
@@ -183,7 +183,7 @@ nutrition:
     vitB12: 17
     potassium: 13
   processing:
-    minimallyProcessedPct: 69.4
+    minimallyProcessedPct: 69.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -123,19 +123,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 463
-    energyKj: 1938
-    protein_g: 12.3
+    energyKcal: 446
+    energyKj: 1864
+    protein_g: 12.2
     fat_g: 16.8
     satFat_g: 2.5
-    carbs_g: 68.6
-    fiber_g: 7.4
-    sugar_g: 27.2
+    carbs_g: 65.7
+    fiber_g: 7.1
+    sugar_g: 24.7
     sodium_mg: 64
-    availableCarb_g: 59.5
+    availableCarb_g: 57.3
   glycemic:
-    gi: 64
-    gl: 38
+    gi: 65
+    gl: 37
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -153,29 +153,29 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.2
+    nrf: 23.8
     nr: 32.6
-    lim: 8.4
+    lim: 8.7
     penalties:
-      satFat: 2.7
-      freeSugar: 5.1
+      satFat: 2.8
+      freeSugar: 5.3
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 39
       - name: "sunflower oil"
-        pct: 13
-      - name: "plums"
-        pct: 12
+        pct: 14
+      - name: "honey"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 90
     copper: 38
     selenium: 36
-    vitE: 34
     niacin: 32
+    vitE: 30
     thiamin: 21
     phosphorus: 21
     magnesium: 20
@@ -188,7 +188,7 @@ nutrition:
     vitC: 11
     vitK: 11
   processing:
-    minimallyProcessedPct: 92.6
+    minimallyProcessedPct: 92.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

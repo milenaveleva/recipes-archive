@@ -122,9 +122,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 444
-    energyKj: 1857
-    protein_g: 13.1
+    energyKcal: 438
+    energyKj: 1834
+    protein_g: 12.8
     fat_g: 27.7
     satFat_g: 7.8
     carbs_g: 39
@@ -153,20 +153,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 62.2
-    lim: 19.1
+    nrf: 43.5
+    nr: 62.8
+    lim: 19.4
     penalties:
-      satFat: 8.8
+      satFat: 8.9
       freeSugar: 2
-      sodium: 8.4
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "sheep curd cheese"
         pct: 23
-      - name: "walnuts"
-        pct: 20
       - name: "extra virgin olive oil"
+        pct: 21
+      - name: "walnuts"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -192,7 +192,7 @@ nutrition:
     vitB12: 15
     selenium: 14
   processing:
-    minimallyProcessedPct: 77.2
+    minimallyProcessedPct: 77.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -201,21 +201,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.922
+    load: 15.931
     estimatedShare: 0.021
     ratios:
-      oligos: 15.922
-      fructose: 3.974
-      polyols: 3.312
+      oligos: 15.931
+      fructose: 3.996
+      polyols: 3.889
       lactose: 0.011
     perServing:
-      fructan_g: 2.981
+      fructan_g: 2.983
       gos_g: 0.224
-      excessFructose_g: 0.596
+      excessFructose_g: 0.599
       lactose_g: 0.011
-      sorbitol_g: 0
-      mannitol_g: 0.663
-      total_g: 4.475
+      sorbitol_g: 0.081
+      mannitol_g: 0.778
+      total_g: 4.676
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

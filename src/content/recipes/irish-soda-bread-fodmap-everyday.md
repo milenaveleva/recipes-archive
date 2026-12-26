@@ -88,9 +88,9 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 809
-    protein_g: 4
+    energyKcal: 195
+    energyKj: 817
+    protein_g: 3.9
     fat_g: 2
     satFat_g: 0.4
     carbs_g: 41.4
@@ -118,17 +118,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.5
-    nr: 22.7
+    nrf: 17.3
+    nr: 22.5
     lim: 5.2
     penalties:
       satFat: 1.1
       freeSugar: 1.2
-      sodium: 2.9
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 75
+        pct: 74
       - name: "raisins"
         pct: 11
       - name: "oat milk"
@@ -139,14 +139,14 @@ nutrition:
     manganese: 72
     niacin: 19
     vitB6: 17
-    thiamin: 14
     copper: 14
+    thiamin: 13
     phosphorus: 13
     magnesium: 12
     pantothenicAcid: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 91.8
+    minimallyProcessedPct: 91.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

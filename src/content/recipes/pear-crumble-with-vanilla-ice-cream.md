@@ -135,19 +135,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2161
-    protein_g: 7.5
-    fat_g: 22.8
+    energyKcal: 507
+    energyKj: 2120
+    protein_g: 7.4
+    fat_g: 22.7
     satFat_g: 5.3
-    carbs_g: 77.3
+    carbs_g: 76.9
     fiber_g: 11.9
     sugar_g: 42.1
     sodium_mg: 18
-    availableCarb_g: 60.8
+    availableCarb_g: 58
   glycemic:
-    gi: 48
-    gl: 29
+    gi: 49
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -165,21 +165,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.9
-    nr: 30.1
-    lim: 12.1
+    nrf: 18.3
+    nr: 30.6
+    lim: 12.4
     penalties:
-      satFat: 5.1
-      freeSugar: 6.9
-      sodium: 0.1
+      satFat: 5.2
+      freeSugar: 7
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "pears"
-        pct: 25
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 22
       - name: "honey"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -206,21 +206,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 92.53
+    load: 91.811
     estimatedShare: 0
     ratios:
       oligos: 1.284
       fructose: 66.079
-      polyols: 26.45
+      polyols: 25.732
       lactose: 1.317
     perServing:
       fructan_g: 0.281
       gos_g: 0.104
       excessFructose_g: 9.912
       lactose_g: 1.317
-      sorbitol_g: 5.29
+      sorbitol_g: 5.146
       mannitol_g: 0
-      total_g: 16.904
+      total_g: 16.76
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -231,7 +231,6 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

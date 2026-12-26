@@ -96,51 +96,51 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 382
-    energyKj: 1600
-    protein_g: 24.4
+    energyKcal: 411
+    energyKj: 1719
+    protein_g: 24.3
     fat_g: 17
     satFat_g: 2.2
-    carbs_g: 38.7
+    carbs_g: 45.3
     fiber_g: 9.9
-    sugar_g: 20.2
+    sugar_g: 19.5
     sodium_mg: 994
-    availableCarb_g: 28.2
+    availableCarb_g: 34.8
   glycemic:
-    gi: 60
-    gl: 17
-    giBand: medium
+    gi: 52
+    gl: 18
+    giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 66
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 56.5
-    nr: 79.2
-    lim: 22.7
+    nrf: 51.3
+    nr: 72.4
+    lim: 21.1
     penalties:
-      satFat: 2.9
-      freeSugar: 8.5
-      sodium: 11.3
+      satFat: 2.7
+      freeSugar: 7.9
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 53
+        pct: 55
       - name: "avocado oil"
-        pct: 16
+        pct: 15
       - name: "maple syrup"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,7 +150,7 @@ nutrition:
     riboflavin: 61
     vitK: 57
     niacin: 50
-    vitE: 39
+    vitE: 34
     magnesium: 29
     phosphorus: 28
     vitB6: 27
@@ -163,9 +163,9 @@ nutrition:
     pantothenicAcid: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 87.5
-    ultraProcessedPct: 10.5
-    band: moderately-processed
+    minimallyProcessedPct: 88.5
+    ultraProcessedPct: 9.5
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "gochujang"
@@ -177,7 +177,7 @@ nutrition:
     load: 1.197
     estimatedShare: 0.114
     ratios:
-      oligos: 0.831
+      oligos: 0.83
       fructose: 1.092
       polyols: 0.106
       lactose: 0
@@ -195,8 +195,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

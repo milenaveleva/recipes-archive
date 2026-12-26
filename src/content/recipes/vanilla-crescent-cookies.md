@@ -111,8 +111,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 101
-    energyKj: 424
+    energyKcal: 103
+    energyKj: 432
     protein_g: 1.9
     fat_g: 5
     satFat_g: 0.6
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.4
-    nr: 28
-    lim: 16.7
+    nrf: 11.1
+    nr: 27.5
+    lim: 16.4
     penalties:
-      satFat: 2.8
-      freeSugar: 13.8
+      satFat: 2.7
+      freeSugar: 13.5
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "almond flour"
         pct: 29
       - name: "raw honey"
-        pct: 25
+        pct: 27
       - name: "oat flour"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

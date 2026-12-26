@@ -146,30 +146,30 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: lemon zest
-    grams: 2.2
+    grams: 1
     milliliters: 2.46446
-    fdcId: 169103
+    fdcId: 167749
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1833
-    protein_g: 17.5
-    fat_g: 17.1
+    energyKcal: 441
+    energyKj: 1843
+    protein_g: 17.3
+    fat_g: 16.9
     satFat_g: 2.8
-    carbs_g: 61
-    fiber_g: 11.3
-    sugar_g: 26.1
+    carbs_g: 59.7
+    fiber_g: 11.1
+    sugar_g: 25.9
     sodium_mg: 40
-    availableCarb_g: 49.2
+    availableCarb_g: 48.1
   glycemic:
     gi: 50
-    gl: 24
+    gl: 23
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 50
   nutriScore:
     grade: B
     points: 1
@@ -183,21 +183,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.6
-    nr: 53.2
+    nrf: 48.9
+    nr: 52.5
     lim: 3.6
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "amaranth"
-        pct: 28
+        pct: 26
       - name: "hemp seeds"
-        pct: 17
+        pct: 18
       - name: "Medjool dates"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -205,7 +205,7 @@ nutrition:
     copper: 102
     magnesium: 71
     phosphorus: 52
-    niacin: 38
+    niacin: 37
     zinc: 36
     iron: 32
     thiamin: 28
@@ -215,11 +215,11 @@ nutrition:
     pantothenicAcid: 18
     folate: 18
     selenium: 18
-    vitC: 16
+    vitC: 15
     calcium: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 90.9
+    minimallyProcessedPct: 91
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -228,21 +228,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.068
-    estimatedShare: 0.034
+    load: 17.472
+    estimatedShare: 0.033
     ratios:
-      oligos: 5.982
-      fructose: 15.708
-      polyols: 1.361
+      oligos: 5.979
+      fructose: 15.7
+      polyols: 1.772
       lactose: 0.009
     perServing:
       fructan_g: 0.711
       gos_g: 1.061
-      excessFructose_g: 2.356
+      excessFructose_g: 2.355
       lactose_g: 0.009
-      sorbitol_g: 0.272
+      sorbitol_g: 0.354
       mannitol_g: 0.047
-      total_g: 4.457
+      total_g: 4.537
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

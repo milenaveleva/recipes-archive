@@ -112,7 +112,7 @@ ingredients:
     quantity: 1
     item: red chilli
     grams: 15
-    fdcId: 88143836
+    fdcId: 170106
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lime juice, plus wedges (from 1 lime)
@@ -138,16 +138,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 864
-    energyKj: 3616
-    protein_g: 44.6
-    fat_g: 42.8
-    satFat_g: 18.6
-    carbs_g: 79.3
-    fiber_g: 3.8
-    sugar_g: 12.3
-    sodium_mg: 1368
-    availableCarb_g: 75.6
+    energyKcal: 809
+    energyKj: 3385
+    protein_g: 44.8
+    fat_g: 35.3
+    satFat_g: 17.4
+    carbs_g: 80
+    fiber_g: 3.9
+    sugar_g: 12.7
+    sodium_mg: 1356
+    availableCarb_g: 76.1
   glycemic:
     gi: 65
     gl: 48
@@ -157,54 +157,55 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: 0.1
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 4
     band: low
-    nrf: 12.5
-    nr: 32.2
-    lim: 19.7
+    nrf: 13.8
+    nr: 34.1
+    lim: 20.3
     penalties:
       satFat: 10.8
-      freeSugar: 2.1
-      sodium: 6.9
+      freeSugar: 2.2
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 34
-      - name: "cod fillet"
-        pct: 18
+        pct: 35
       - name: "reduced-fat coconut milk"
-        pct: 18
+        pct: 21
+      - name: "cod fillet"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 132
     niacin: 85
-    vitE: 56
-    copper: 51
-    magnesium: 48
-    thiamin: 31
-    vitB6: 29
+    copper: 52
+    magnesium: 47
+    vitE: 43
+    thiamin: 32
+    vitB6: 31
     iron: 28
-    selenium: 27
+    selenium: 28
     phosphorus: 26
     potassium: 23
+    vitC: 21
+    pantothenicAcid: 21
     zinc: 21
-    pantothenicAcid: 17
-    vitK: 14
+    vitK: 15
   processing:
-    minimallyProcessedPct: 70.9
-    ultraProcessedPct: 18.5
-    band: moderately-processed
+    minimallyProcessedPct: 75.9
+    ultraProcessedPct: 21.2
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
@@ -213,21 +214,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.623
+    load: 5.622
     estimatedShare: 0.479
     ratios:
-      oligos: 5.623
-      fructose: 3.768
-      polyols: 0.165
+      oligos: 5.622
+      fructose: 3.88
+      polyols: 0.02
       lactose: 0
     perServing:
       fructan_g: 1.094
       gos_g: 0.103
-      excessFructose_g: 0.565
+      excessFructose_g: 0.582
       lactose_g: 0
-      sorbitol_g: 0.033
+      sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 1.795
+      total_g: 1.783
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

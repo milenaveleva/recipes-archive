@@ -101,7 +101,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 239
-    energyKj: 1000
+    energyKj: 998
     protein_g: 6.4
     fat_g: 5.3
     satFat_g: 3.2
@@ -140,11 +140,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 43
+        pct: 40
       - name: "+ 2 tbsp raw honey"
-        pct: 33
+        pct: 36
       - name: "reduced-fat coconut milk"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -159,8 +159,8 @@ nutrition:
     calcium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 86.8
-    ultraProcessedPct: 13.2
+    minimallyProcessedPct: 85.9
+    ultraProcessedPct: 14.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -173,24 +173,23 @@ nutrition:
     load: 9.844
     estimatedShare: 0
     ratios:
-      oligos: 2.906
+      oligos: 1.51
       fructose: 9.844
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.481
+      fructan_g: 0.063
       gos_g: 0.39
       excessFructose_g: 1.477
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.348
+      total_g: 1.929
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

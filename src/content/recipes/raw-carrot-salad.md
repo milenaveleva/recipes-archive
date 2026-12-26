@@ -65,11 +65,11 @@ ingredients:
     grams: 43
     fdcId: 170556
     matchConfidence: high
-    cooking: raw
+    cooking: baked
 nutrition:
   perServing:
-    energyKcal: 118
-    energyKj: 494
+    energyKcal: 121
+    energyKj: 506
     protein_g: 4
     fat_g: 8.8
     satFat_g: 1.4
@@ -99,21 +99,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 103.2
-    nr: 111.1
-    lim: 8
+    nrf: 100.8
+    nr: 108.5
+    lim: 7.8
     penalties:
-      satFat: 6.1
+      satFat: 5.9
       freeSugar: 0.2
-      sodium: 1.7
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "roasted pumpkin seeds"
-        pct: 51
+        pct: 53
       - name: "extra-virgin olive oil"
         pct: 25
       - name: "carrots"
-        pct: 21
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -122,10 +122,10 @@ nutrition:
     manganese: 26
     copper: 20
     magnesium: 17
-    phosphorus: 13
     vitC: 12
-    niacin: 12
+    niacin: 11
     vitE: 10
+    phosphorus: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -133,33 +133,33 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.34
-    estimatedShare: 0.246
+    load: 3.163
+    estimatedShare: 1
     ratios:
-      oligos: 1.34
+      oligos: 1.347
       fructose: 0.056
-      polyols: 0.61
+      polyols: 3.163
       lactose: 0
     perServing:
-      fructan_g: 0.225
+      fructan_g: 0.226
       gos_g: 0.102
       excessFructose_g: 0.008
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0.122
-      total_g: 0.458
+      sorbitol_g: 0.066
+      mannitol_g: 0.633
+      total_g: 1.035
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

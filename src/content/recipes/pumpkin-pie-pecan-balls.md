@@ -44,19 +44,19 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp pure maple syrup
     quantity: 2
-    unit: tbsp
+    unit: AU tbsp
     item: pure maple syrup
-    grams: 40
-    milliliters: 29.5736
+    grams: 54.1
+    milliliters: 40
     fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp pumpkin pie spice
     quantity: 1
-    unit: tbsp
+    unit: AU tbsp
     item: pumpkin pie spice
-    grams: 5.6
-    milliliters: 14.7868
+    grams: 7.6
+    milliliters: 20
     fdcId: 171332
     matchConfidence: high
     cooking: raw
@@ -79,27 +79,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 171
-    energyKj: 714
+    energyKcal: 181
+    energyKj: 757
     protein_g: 2.8
     fat_g: 14.8
     satFat_g: 4.9
-    carbs_g: 10
+    carbs_g: 10.7
     fiber_g: 3.2
-    sugar_g: 4.4
-    sodium_mg: 3
-    availableCarb_g: 6.8
+    sugar_g: 5.1
+    sodium_mg: 4
+    availableCarb_g: 7.6
   glycemic:
-    gi: 50
-    gl: 3
+    gi: 49
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: C
-    points: 5
-    category: fat-oil-nut-seed
+    grade: D
+    points: 14
+    category: general
     version: "2023"
     coverage: 1
   inflammation:
@@ -107,27 +107,27 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 17
-    nr: 33.7
-    lim: 16.7
+    score: 4
+    band: low
+    nrf: 15.6
+    nr: 32.1
+    lim: 16.6
     penalties:
-      satFat: 14.3
-      freeSugar: 2.4
+      satFat: 13.5
+      freeSugar: 3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pecans"
-        pct: 51
+        pct: 50
       - name: "desiccated coconut"
-        pct: 26
-      - name: "kabocha squash"
+        pct: 25
+      - name: "pumpkin seeds"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 45
+    manganese: 48
     copper: 27
     magnesium: 10
   processing:

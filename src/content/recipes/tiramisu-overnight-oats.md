@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: quick-cooking rolled oats
     grams: 150
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: medium
     cooking: raw
   - raw: 10 g Dutch-process cocoa powder
@@ -97,19 +97,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1274
-    protein_g: 9.5
-    fat_g: 8.2
+    energyKcal: 301
+    energyKj: 1261
+    protein_g: 9.4
+    fat_g: 8
     satFat_g: 3.4
-    carbs_g: 50.9
+    carbs_g: 50.1
     fiber_g: 5.9
-    sugar_g: 14.7
-    sodium_mg: 58
-    availableCarb_g: 44.9
+    sugar_g: 14.6
+    sodium_mg: 59
+    availableCarb_g: 44.2
   glycemic:
     gi: 56
-    gl: 25
+    gl: 24
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -121,36 +121,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 19.8
-    nr: 33.8
-    lim: 14
+    nrf: 18.1
+    nr: 32.2
+    lim: 14.2
     penalties:
       satFat: 5.6
-      freeSugar: 7.6
-      sodium: 0.8
+      freeSugar: 7.7
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "quick-cooking rolled oats"
-        pct: 63
+        pct: 61
       - name: "honey"
-        pct: 14
+        pct: 15
       - name: "mascarpone"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    magnesium: 23
-    iron: 16
-    copper: 16
-    niacin: 11
+    manganese: 65
+    copper: 35
+    magnesium: 20
+    thiamin: 17
+    niacin: 15
+    phosphorus: 15
+    iron: 14
+    zinc: 14
+    pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 89.2
+    minimallyProcessedPct: 89.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -162,27 +167,33 @@ nutrition:
     load: 4.89
     estimatedShare: 0
     ratios:
-      oligos: 1.168
+      oligos: 1.242
       fructose: 4.89
       polyols: 0
       lactose: 0.199
     perServing:
-      fructan_g: 0.187
-      gos_g: 0.163
+      fructan_g: 0.212
+      gos_g: 0.16
       excessFructose_g: 0.734
       lactose_g: 0.199
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.283
+      total_g: 1.305
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

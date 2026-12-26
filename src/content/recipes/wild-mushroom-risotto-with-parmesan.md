@@ -140,23 +140,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2470
-    protein_g: 17.2
-    fat_g: 25.3
+    energyKcal: 571
+    energyKj: 2388
+    protein_g: 16.7
+    fat_g: 25.1
     satFat_g: 6
-    carbs_g: 74.7
-    fiber_g: 4.5
-    sugar_g: 6.2
+    carbs_g: 71.6
+    fiber_g: 4.4
+    sugar_g: 6.1
     sodium_mg: 987
-    availableCarb_g: 70.2
+    availableCarb_g: 67.3
   glycemic:
     gi: 65
-    gl: 43
+    gl: 41
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -171,19 +171,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.3
-    nr: 33.9
-    lim: 12.6
+    nrf: 20.6
+    nr: 33.6
+    lim: 13
     penalties:
-      satFat: 5.1
+      satFat: 5.2
       freeSugar: 0.3
-      sodium: 7.3
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 49
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "parmesan"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -192,7 +192,7 @@ nutrition:
     manganese: 143
     copper: 87
     vitK: 80
-    niacin: 64
+    niacin: 63
     selenium: 57
     pantothenicAcid: 52
     riboflavin: 49
@@ -200,8 +200,8 @@ nutrition:
     vitB6: 37
     thiamin: 36
     magnesium: 34
-    vitE: 33
     zinc: 32
+    vitE: 27
     calcium: 24
     potassium: 18
     vitC: 16
@@ -210,8 +210,8 @@ nutrition:
     vitA: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 84.6
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 84.3
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -226,7 +226,7 @@ nutrition:
     ratios:
       oligos: 13.313
       fructose: 0.115
-      polyols: 8.397
+      polyols: 8.966
       lactose: 0.022
     perServing:
       fructan_g: 2.503
@@ -234,13 +234,12 @@ nutrition:
       excessFructose_g: 0.017
       lactose_g: 0.022
       sorbitol_g: 0.092
-      mannitol_g: 1.679
-      total_g: 4.49
+      mannitol_g: 1.793
+      total_g: 4.604
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -248,6 +247,7 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

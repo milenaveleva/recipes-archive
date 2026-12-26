@@ -68,23 +68,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1466
-    protein_g: 7
-    fat_g: 14.8
-    satFat_g: 1.5
-    carbs_g: 52.3
-    fiber_g: 8.3
-    sugar_g: 21.8
+    energyKcal: 333
+    energyKj: 1395
+    protein_g: 6.8
+    fat_g: 14.4
+    satFat_g: 1.4
+    carbs_g: 47.8
+    fiber_g: 7.5
+    sugar_g: 19.7
     sodium_mg: 2
-    availableCarb_g: 44
+    availableCarb_g: 40.3
   glycemic:
     gi: 52
-    gl: 23
+    gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -98,8 +98,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.8
-    nr: 39
+    nrf: 37.7
+    nr: 39.9
     lim: 2.2
     penalties:
       satFat: 2.2
@@ -110,9 +110,9 @@ nutrition:
       - name: "gluten-free rolled oats"
         pct: 36
       - name: "rapeseed oil"
-        pct: 20
+        pct: 21
       - name: "pitted dates"
-        pct: 13
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -146,16 +146,16 @@ nutrition:
     ratios:
       oligos: 1.978
       fructose: 1.333
-      polyols: 0.313
+      polyols: 0.341
       lactose: 0
     perServing:
       fructan_g: 0.387
       gos_g: 0.118
       excessFructose_g: 0.2
       lactose_g: 0
-      sorbitol_g: 0.063
+      sorbitol_g: 0.068
       mannitol_g: 0
-      total_g: 0.767
+      total_g: 0.773
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

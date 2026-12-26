@@ -79,23 +79,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1291
-    protein_g: 19.9
-    fat_g: 16.8
+    energyKcal: 300
+    energyKj: 1257
+    protein_g: 19.3
+    fat_g: 16.7
     satFat_g: 8.1
-    carbs_g: 19.5
-    fiber_g: 2.3
+    carbs_g: 19.3
+    fiber_g: 2.2
     sugar_g: 2.3
     sodium_mg: 445
-    availableCarb_g: 17.2
+    availableCarb_g: 17
   glycemic:
-    gi: 70
+    gi: 71
     gl: 12
     giBand: high
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 5
@@ -110,13 +110,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.1
-    nr: 47.5
-    lim: 19.4
+    nrf: 28.4
+    nr: 48.3
+    lim: 19.9
     penalties:
-      satFat: 13.1
+      satFat: 13.5
       freeSugar: 0
-      sodium: 6.3
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "Gruyère"
@@ -124,7 +124,7 @@ nutrition:
       - name: "eggs"
         pct: 23
       - name: "whole-wheat sourdough bread"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -132,8 +132,8 @@ nutrition:
     selenium: 53
     riboflavin: 36
     calcium: 33
-    niacin: 30
     phosphorus: 30
+    niacin: 29
     vitB12: 27
     vitA: 25
     choline: 23
@@ -147,7 +147,7 @@ nutrition:
     vitB6: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 25.7
+    minimallyProcessedPct: 25.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1626
+    energyKcal: 382
+    energyKj: 1600
     protein_g: 8.3
     fat_g: 25
     satFat_g: 2.7
@@ -94,27 +94,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 46.8
-    nr: 53.2
-    lim: 6.4
+    nrf: 47.5
+    nr: 54
+    lim: 6.5
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0.8
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 52
+        pct: 54
       - name: "slices whole-grain sourdough bread"
-        pct: 26
+        pct: 25
       - name: "aubergines"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -136,7 +136,7 @@ nutrition:
     zinc: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 74.1
+    minimallyProcessedPct: 74.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -150,16 +150,16 @@ nutrition:
     ratios:
       oligos: 5.124
       fructose: 0.48
-      polyols: 1.375
+      polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.941
       gos_g: 0.129
       excessFructose_g: 0.072
       lactose_g: 0.004
-      sorbitol_g: 0.275
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.42
+      total_g: 1.145
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

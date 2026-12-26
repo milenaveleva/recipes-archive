@@ -172,16 +172,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2183
-    protein_g: 21.4
+    energyKcal: 517
+    energyKj: 2164
+    protein_g: 21.3
     fat_g: 7.9
     satFat_g: 1.1
     carbs_g: 98.8
     fiber_g: 15.8
     sugar_g: 11.7
-    sodium_mg: 265
-    availableCarb_g: 80.8
+    sodium_mg: 266
+    availableCarb_g: 81.5
   glycemic:
     gi: 42
     gl: 34
@@ -203,8 +203,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.6
-    nr: 57.2
+    nrf: 54
+    nr: 57.6
     lim: 3.6
     penalties:
       satFat: 1.1
@@ -213,7 +213,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 34
+        pct: 33
       - name: "whole-grain cornmeal"
         pct: 33
       - name: "sunflower oil"
@@ -221,27 +221,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 124
-    manganese: 68
-    pantothenicAcid: 61
-    niacin: 59
-    thiamin: 48
-    vitB6: 45
-    vitK: 43
-    folate: 40
+    copper: 130
+    pantothenicAcid: 76
+    manganese: 69
+    niacin: 60
+    thiamin: 50
+    vitB6: 46
+    vitK: 44
+    folate: 44
     vitA: 39
-    iron: 35
-    zinc: 35
-    phosphorus: 34
+    iron: 36
+    zinc: 36
+    phosphorus: 35
     riboflavin: 33
     vitC: 32
-    magnesium: 31
-    potassium: 29
-    vitE: 26
-    selenium: 26
+    magnesium: 32
+    potassium: 30
+    selenium: 27
+    vitE: 23
     choline: 19
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 94.1
     ultraProcessedPct: 0.8
     band: minimally-processed
     containsUltraProcessed: true
@@ -252,21 +252,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.618
+    load: 12.622
     estimatedShare: 0.326
     ratios:
-      oligos: 12.618
-      fructose: 2.639
-      polyols: 9.059
+      oligos: 12.622
+      fructose: 3.084
+      polyols: 10.442
       lactose: 0
     perServing:
-      fructan_g: 2.149
+      fructan_g: 2.15
       gos_g: 0.681
-      excessFructose_g: 0.396
+      excessFructose_g: 0.463
       lactose_g: 0
-      sorbitol_g: 0.187
-      mannitol_g: 1.812
-      total_g: 5.225
+      sorbitol_g: 0.164
+      mannitol_g: 2.088
+      total_g: 5.546
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -274,7 +274,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

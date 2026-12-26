@@ -86,8 +86,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 528
-    energyKj: 2208
+    energyKcal: 550
+    energyKj: 2299
     protein_g: 7.4
     fat_g: 6.1
     satFat_g: 3.1
@@ -110,23 +110,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 52
-    nr: 63
-    lim: 11
+    nrf: 50
+    nr: 60.5
+    lim: 10.6
     penalties:
-      satFat: 2.9
-      freeSugar: 7.9
+      satFat: 2.8
+      freeSugar: 7.5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "pitted dates"
-        pct: 59
+        pct: 60
       - name: "dried mulberries"
         pct: 21
       - name: "shredded coconut"
@@ -156,11 +156,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.609
+    load: 11.611
     estimatedShare: 0.318
     ratios:
       oligos: 1.261
-      fructose: 9.497
+      fructose: 9.499
       polyols: 2.112
       lactose: 0
     perServing:
@@ -177,7 +177,6 @@ nutrition:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

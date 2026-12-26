@@ -22,7 +22,7 @@ ingredients:
     item: olive oil
     grams: 168.7
     milliliters: 184.83499999999998
-    fdcId: 171413
+    fdcId: 84006177
     matchConfidence: high
     cooking: baked
   - raw: 284 g light brown sugar
@@ -64,7 +64,7 @@ ingredients:
     unit: g
     item: rolled oats
     grams: 208
-    fdcId: 89000153
+    fdcId: 84006143
     matchConfidence: high
     cooking: baked
     starchForm: biscuit
@@ -113,21 +113,21 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 676
-    protein_g: 2.1
+    energyKcal: 164
+    energyKj: 685
+    protein_g: 2
     fat_g: 8.3
-    satFat_g: 1.6
-    carbs_g: 21.1
+    satFat_g: 1.7
+    carbs_g: 20.8
     fiber_g: 1.3
     sugar_g: 11.7
     sodium_mg: 41
-    availableCarb_g: 19.8
+    availableCarb_g: 19.5
   glycemic:
     gi: 54
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
@@ -143,12 +143,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -1.4
-    nr: 17
-    lim: 18.5
+    nrf: -1.8
+    nr: 16.6
+    lim: 18.4
     penalties:
-      satFat: 4.9
-      freeSugar: 12.5
+      satFat: 5.1
+      freeSugar: 12.3
       sodium: 1.1
     coverage: 1
     energySources:
@@ -156,15 +156,15 @@ nutrition:
         pct: 26
       - name: "light brown sugar"
         pct: 19
-      - name: "rolled oats"
-        pct: 14
+      - name: "mini semisweet chocolate chips"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 13
+    manganese: 20
   processing:
-    minimallyProcessedPct: 86.1
-    ultraProcessedPct: 13.9
+    minimallyProcessedPct: 84.8
+    ultraProcessedPct: 15.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -177,18 +177,18 @@ nutrition:
     load: 0.64
     estimatedShare: 0
     ratios:
-      oligos: 0.194
+      oligos: 0.202
       fructose: 0.64
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.031
+      fructan_g: 0.034
       gos_g: 0.025
       excessFructose_g: 0.096
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.152
+      total_g: 0.155
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -204,6 +204,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
