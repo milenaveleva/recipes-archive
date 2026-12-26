@@ -165,6 +165,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 120 ml vegetable broth
     group: For the chili
     quantity: 120
@@ -282,20 +283,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.04
+    load: 18.587
     ratios:
-      oligos: 19.326
-      fructose: 1.279
-      polyols: 0.148
+      oligos: 18.587
+      fructose: 1.023
+      polyols: 0.159
       lactose: 0
     perServing:
-      fructan_g: 3.488
-      gos_g: 0.652
-      excessFructose_g: 0.192
+      fructan_g: 3.368
+      gos_g: 0.568
+      excessFructose_g: 0.154
       lactose_g: 0
-      sorbitol_g: 0.03
+      sorbitol_g: 0.032
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.121
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

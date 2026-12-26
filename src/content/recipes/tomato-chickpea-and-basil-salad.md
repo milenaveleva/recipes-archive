@@ -87,6 +87,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 6 mint leaves, fresh, thinly sliced
     quantity: 6
     item: mint leaves
@@ -197,20 +198,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.319
+    load: 28.713
     ratios:
-      oligos: 29.235
-      fructose: 2.152
+      oligos: 28.713
+      fructose: 2.03
       polyols: 0.015
       lactose: 0
     perServing:
-      fructan_g: 4.317
-      gos_g: 1.913
-      excessFructose_g: 0.323
+      fructan_g: 4.233
+      gos_g: 1.84
+      excessFructose_g: 0.305
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 6.381
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

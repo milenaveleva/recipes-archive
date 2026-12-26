@@ -33,6 +33,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 400 g canned chopped tomatoes
     group: Vegetables and ragout
     quantity: 400
@@ -178,23 +179,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 6.17
+    load: 3.82
     ratios:
-      oligos: 4.696
-      fructose: 2.103
+      oligos: 3.82
+      fructose: 2.097
       polyols: 0.825
-      lactose: 0.019
+      lactose: 0.129
     perServing:
-      fructan_g: 0.82
-      gos_g: 0.382
+      fructan_g: 0.682
+      gos_g: 0.257
       excessFructose_g: 0.315
-      lactose_g: 0.019
+      lactose_g: 0.129
       sorbitol_g: 0.165
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.548
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

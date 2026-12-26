@@ -53,10 +53,10 @@ ingredients:
     fdcId: 84009812
     matchConfidence: medium
     cooking: boiled
-  - raw: 480 ml fish stock
+  - raw: 480 ml low-FODMAP fish stock
     quantity: 480
     unit: ml
-    item: fish stock
+    item: low-FODMAP fish stock
     grams: 495
     milliliters: 480
     fdcId: 171606
@@ -204,20 +204,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.179
+    load: 12.97
     ratios:
-      oligos: 5.116
+      oligos: 2.527
       fructose: 1.51
-      polyols: 7.111
+      polyols: 12.97
       lactose: 0
     perServing:
-      fructan_g: 0.963
-      gos_g: 0.074
+      fructan_g: 0.464
+      gos_g: 0.055
       excessFructose_g: 0.227
       lactose_g: 0
       sorbitol_g: 0.25
       mannitol_g: 2.594
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.59
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

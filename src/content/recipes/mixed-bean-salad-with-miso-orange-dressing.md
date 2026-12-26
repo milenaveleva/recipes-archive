@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 4 scallions, chopped
     quantity: 4
     item: scallions
@@ -215,20 +216,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.039
+    load: 7.29
     ratios:
-      oligos: 10.619
-      fructose: 2.633
+      oligos: 7.29
+      fructose: 3.171
       polyols: 0.204
       lactose: 0.004
     perServing:
-      fructan_g: 1.925
-      gos_g: 0.57
-      excessFructose_g: 0.395
+      fructan_g: 1.287
+      gos_g: 0.431
+      excessFructose_g: 0.476
       lactose_g: 0.004
       sorbitol_g: 0.041
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.238
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

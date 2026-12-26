@@ -107,6 +107,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 120 g curly kale, chopped
     group: For the salad
     quantity: 120
@@ -222,23 +223,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.617
+    load: 3.867
     ratios:
-      oligos: 4.628
-      fructose: 1.567
-      polyols: 0.406
+      oligos: 3.867
+      fructose: 2.438
+      polyols: 0.597
       lactose: 0.005
     perServing:
-      fructan_g: 0.724
-      gos_g: 0.59
-      excessFructose_g: 0.235
+      fructan_g: 0.602
+      gos_g: 0.484
+      excessFructose_g: 0.366
       lactose_g: 0.005
       sorbitol_g: 0.043
       mannitol_g: 0.119
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.619
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

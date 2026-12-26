@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 red bell peppers
     group: Curry base
     quantity: 2
@@ -210,20 +211,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.751
+    load: 14.593
     ratios:
-      oligos: 15.832
-      fructose: 4.4
+      oligos: 14.593
+      fructose: 5.269
       polyols: 0.134
       lactose: 1.304
     perServing:
-      fructan_g: 2.872
-      gos_g: 0.654
-      excessFructose_g: 0.66
+      fructan_g: 2.671
+      gos_g: 0.493
+      excessFructose_g: 0.79
       lactose_g: 1.304
       sorbitol_g: 0.027
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.285
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

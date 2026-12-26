@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 stalks celery, finely diced
     group: For the tuna base
     quantity: 2
@@ -233,20 +234,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.605
+    load: 9.591
     ratios:
-      oligos: 11.245
-      fructose: 0.584
-      polyols: 2.134
+      oligos: 9.591
+      fructose: 0.168
+      polyols: 2.133
       lactose: 0
     perServing:
-      fructan_g: 1.966
-      gos_g: 0.782
-      excessFructose_g: 0.088
+      fructan_g: 1.701
+      gos_g: 0.559
+      excessFructose_g: 0.025
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.004
       mannitol_g: 0.427
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.716
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

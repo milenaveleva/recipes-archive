@@ -136,6 +136,10 @@ export interface IngredientRow {
   prep: Prep | null;
   /** Whether the water the food boiled in stays in the dish or is poured off; null = the default by food class (core/fodmap.ts). */
   liquid: 'kept' | 'drained' | null;
+  /** The pulse was bought canned and is stored as its dry equivalent (FODMAP retention). */
+  canned?: boolean;
+  /** An excluded aromatic simmered in the dish's liquid (counted by the FODMAP estimate). */
+  infused?: boolean;
 }
 
 let rowCounter = 0;
@@ -407,6 +411,7 @@ export function normalizeRows(
     cooking: r.userSetCooking ? r.cooking : null,
     proxyOk: r.proxyFdcId != null && r.proxyFdcId === r.selectedFdcId,
     eatenFraction: r.eatenFraction ?? null,
+    canned: r.canned,
   }));
   const steps = splitLines(form.instructions);
   const { value, changes } = normalizeRecipe(
@@ -436,6 +441,7 @@ export function normalizeRows(
     }
     if (line.proxyOk) row.proxyFdcId = row.selectedFdcId;
     if (line.eatenFraction != null) row.eatenFraction = line.eatenFraction;
+    if (line.canned) row.canned = true;
     return row;
   });
   // The method is written back only when a step changed, so its own line structure survives.
@@ -495,7 +501,7 @@ export function computeRecipeScores(
 ): ScoreResult {
   const scores = computeScores(rowsToScored(rows), clampServings(servings), options);
   const fodmap = fodmapFor(
-    rows.map((r) => ({ grams: eatenGrams(r), fdcId: r.selectedFdcId, cooking: r.cooking, excludeFromNutrition: r.excludeFromNutrition, liquid: r.liquid, prep: r.prep, raw: rowRaw(r) })),
+    rows.map((r) => ({ grams: eatenGrams(r), fdcId: r.selectedFdcId, cooking: r.cooking, excludeFromNutrition: r.excludeFromNutrition, liquid: r.liquid, canned: r.canned, infused: r.infused, prep: r.prep, raw: rowRaw(r), item: r.parsed.item })),
     clampServings(servings),
     fodmapData as unknown as FodmapTable,
     FOOD_BY_ID,
@@ -523,6 +529,8 @@ function rowToDraftIngredient(row: IngredientRow): DraftIngredient {
     starchForm: row.starchForm ?? undefined,
     prep: row.prep ?? undefined,
     liquid: row.liquid ?? undefined,
+    canned: row.canned ? true : undefined,
+    infused: row.infused && row.excludeFromNutrition ? true : undefined,
   };
 }
 
@@ -623,6 +631,8 @@ export interface StoredIngredient {
   starchForm?: string;
   prep?: string;
   liquid?: string;
+  canned?: boolean;
+  infused?: boolean;
 }
 
 /** The stored recipe frontmatter fields the editor re-seeds the form from. */
@@ -710,6 +720,8 @@ export function rowsFromIngredients(ingredients: StoredIngredient[]): Ingredient
       starchForm: ing.starchForm === 'dough' ? 'dough' : null,
       prep: ing.prep === 'blended' || ing.prep === 'juiced' ? ing.prep : null,
       liquid: ing.liquid === 'kept' || ing.liquid === 'drained' ? ing.liquid : null,
+      ...(ing.canned === true ? { canned: true } : {}),
+      ...(ing.infused === true ? { infused: true } : {}),
     };
   });
 }

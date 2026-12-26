@@ -59,6 +59,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 scoop unsweetened pea protein powder
     quantity: 1
     item: scoop unsweetened pea protein powder
@@ -175,20 +176,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.959
+    load: 5.165
     ratios:
-      oligos: 3.418
+      oligos: 3.021
       fructose: 0.268
-      polyols: 2.808
+      polyols: 5.165
       lactose: 0.005
     perServing:
-      fructan_g: 0.558
-      gos_g: 0.372
+      fructan_g: 0.495
+      gos_g: 0.316
       excessFructose_g: 0.04
       lactose_g: 0.005
       sorbitol_g: 0.09
       mannitol_g: 1.033
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.979
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

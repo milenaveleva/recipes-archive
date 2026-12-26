@@ -71,6 +71,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 133 g lentils, dry
     group: Main ingredients
     quantity: 133
@@ -81,6 +82,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 100 ml oat milk, unsweetened
     group: Main ingredients
     quantity: 100
@@ -262,20 +264,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.998
+    load: 6.807
     ratios:
-      oligos: 7.8
-      fructose: 3.283
-      polyols: 1.115
+      oligos: 6.807
+      fructose: 3.278
+      polyols: 2.099
       lactose: 0
     perServing:
-      fructan_g: 1.347
-      gos_g: 0.505
+      fructan_g: 1.206
+      gos_g: 0.351
       excessFructose_g: 0.492
       lactose_g: 0
       sorbitol_g: 0.026
       mannitol_g: 0.42
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.495
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

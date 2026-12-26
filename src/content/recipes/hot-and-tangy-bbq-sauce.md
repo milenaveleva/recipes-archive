@@ -121,10 +121,10 @@ ingredients:
     fdcId: 84005972
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp hot sauce
+  - raw: 1 tsp low-FODMAP hot sauce
     quantity: 1
     unit: tsp
-    item: hot sauce
+    item: low-FODMAP hot sauce
     grams: 6.5
     milliliters: 4.92892
     fdcId: 171186
@@ -166,19 +166,19 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp garlic seasoning
+  - raw: 1 tsp low-FODMAP garlic seasoning
     quantity: 1
     unit: tsp
-    item: garlic seasoning
+    item: low-FODMAP garlic seasoning
     milliliters: 4.92892
     fdcId: 93000519
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1/2 tsp onion seasoning
+  - raw: 1/2 tsp low-FODMAP onion seasoning
     quantity: 0.5
     unit: tsp
-    item: onion seasoning
+    item: low-FODMAP onion seasoning
     grams: 1.2
     milliliters: 2.46446
     fdcId: 9000112
@@ -248,23 +248,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.196
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.798
     ratios:
-      oligos: 0.79
-      fructose: 0.796
+      oligos: 0.366
+      fructose: 0.793
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 0.149
-      gos_g: 0.009
+      fructan_g: 0.067
+      gos_g: 0.007
       excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.193
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

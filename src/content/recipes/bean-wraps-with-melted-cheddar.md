@@ -58,6 +58,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 2 tbsp sunflower oil
     group: Ingredients
     quantity: 2
@@ -211,20 +212,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.218
+    load: 10.766
     ratios:
-      oligos: 11.432
-      fructose: 1.394
+      oligos: 10.766
+      fructose: 1.829
       polyols: 0.067
       lactose: 0.113
     perServing:
-      fructan_g: 2.036
-      gos_g: 0.555
-      excessFructose_g: 0.209
+      fructan_g: 1.936
+      gos_g: 0.463
+      excessFructose_g: 0.274
       lactose_g: 0.113
       sorbitol_g: 0.013
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.798
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

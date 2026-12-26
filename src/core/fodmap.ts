@@ -4,24 +4,27 @@
  * Each ingredient brings its six FODMAP groups per 100 g of the raw food (fructans, galacto-
  * oligosaccharides, free fructose and glucose for the excess-fructose term, lactose, sorbitol,
  * mannitol; the food data's `fodmap` block). Grams per serving are the raw grams × the content ×
- * a retention factor for what boiling water carries away and is poured off (pasta and pulses
- * cooked and drained); with the cooking liquid kept (soups, stews, grains that absorb it) all of
- * it stays in the dish. Dry heat, steaming and frying change no published FODMAP value enough to
- * model, so they keep everything.
+ * a retention factor for what water carries away and is poured off (pasta and pulses boiled and
+ * drained, pulses bought canned); with the cooking liquid kept (soups, stews, grains that absorb
+ * it) all of it stays in the dish. Dry heat, steaming and frying change no published FODMAP value
+ * enough to model, so they keep everything.
  *
- * Every group is read against its per-serving cut-off (Varney 2017, Monash University):
- * oligosaccharides (fructans + GOS) 0.30 g from grains, pulses, nuts and seeds and 0.20 g from
- * other foods; excess fructose (fructose above glucose, per food) 0.15 g, or 0.40 g when it is the
- * only FODMAP present; polyols (sorbitol + mannitol) 0.40 g, or 0.20 g when only one of them is
- * present; lactose 1.0 g. A group's ratio is its grams over the cut-off, so 1 is at the limit.
+ * Every group is read against its per-serving cut-off (Varney 2017, Monash University, as quoted
+ * by Galgano 2023 and Torbica 2025): oligosaccharides (fructans + GOS) 0.30 g from grains, pulses,
+ * nuts and seeds and 0.20 g from other foods; excess fructose (fructose above glucose, per food)
+ * 0.15 g, or 0.40 g for a single food whose only FODMAP it is; sorbitol 0.20 g and mannitol
+ * 0.20 g each, and the two together 0.40 g; lactose 1.0 g. A group's ratio is its grams over
+ * the cut-off, so 1 is at the limit.
  *
- * Groups that act the same way add up: excess fructose and polyols both draw water into the
- * small intestine, and eaten together they are malabsorbed more than either alone (Rumessen
- * 1987, 1988), so they form one osmotic channel (the sum of their ratios); fructans and GOS form
- * the oligosaccharide channel, as Monash pools them; lactose is its own channel. The dish load
- * is the worst channel plus half of the other two, as groups with different mechanisms add
- * partly at most (Shepherd 2008; Murray 2014). The cross-channel weight, the dial mapping and the
- * low-FODMAP stacking guard are design choices; no combination rule is validated.
+ * A food is high FODMAP when any one group exceeds its cut-off (Varney 2017), so the dish load is
+ * the largest ratio, with one pooled term: excess fructose and sorbitol, which share the small
+ * intestine's fructose transport and were malabsorbed more together than either alone (Rumessen
+ * 1987, 1988), count as one channel, the sum of the fructose ratio and the sorbitol ratio.
+ * Mannitol, the oligosaccharides and lactose are each their own full-weight channel: they were
+ * the triggers of different patients in a blinded reintroduction (Van den Houte 2024), and no
+ * rule for adding groups across a meal has been validated (Rej 2021), so none is assumed. The
+ * total FODMAP grams per serving are kept as context next to the 0.5 g per meal of the Halmos
+ * 2014 low-FODMAP diet, not as a cut-off. The dial mapping is a design choice.
  *
  * Every figure is an estimate, never a clinical verdict: tolerance differs a lot between people
  * and groups, so the per-group ratios are kept for the per-group chips.
@@ -45,8 +48,29 @@ export interface FodmapPer100 {
  */
 export type FodmapTable = Record<string, { v: number[]; q: string; c: FodmapFoodClass; m?: number }>;
 
-/** What the oligosaccharide cut-off and the drained-water retention depend on. */
-export type FodmapFoodClass = 'pasta' | 'grain' | 'pulse' | 'nut' | 'other';
+/**
+ * Variants of one record that the line's own words select, keyed "<fdcId>:<variant>" in the
+ * table: a stock, sauce or seasoning the line names low-FODMAP (or onion- or garlic-free) takes
+ * the record's values without its onion and garlic share; a bread the line names sourdough takes
+ * the sourdough fermentation's values (scripts/build-fodmap.mjs).
+ */
+export const FODMAP_VARIANTS: [string, RegExp][] = [
+  ['low-fodmap', /\blow[- ]?fodmap\b|\b(onion|garlic)[- ]free\b/i],
+  ['sourdough', /\bsourdough\b/i],
+];
+
+/** The table key of a line: a variant its words name when the table has one, else the record. */
+export function fodmapKey(table: FodmapTable, fdcId: number, text: string): string {
+  for (const [v, re] of FODMAP_VARIANTS) if (re.test(text) && table[`${fdcId}:${v}`]) return `${fdcId}:${v}`;
+  return String(fdcId);
+}
+
+/**
+ * What the oligosaccharide cut-off and the drained-water retention depend on: pasta, grains,
+ * whole pulses, pulse products (tofu, soy milk and cream, peanuts: the pulse cut-off, never
+ * drained), nuts and seeds, or other foods.
+ */
+export type FodmapFoodClass = 'pasta' | 'grain' | 'pulse' | 'pulse-product' | 'nut' | 'other';
 
 export interface FodmapLine {
   /** Raw grams of the ingredient in the whole recipe. */
@@ -57,21 +81,25 @@ export interface FodmapLine {
   cooking?: string | null;
   /** Whether the water the food boiled in is kept in the dish or poured off. */
   liquid?: 'kept' | 'drained' | null;
+  /** The pulse was bought canned (stored as its dry equivalent, `cooking: boiled`). */
+  canned?: boolean;
+  /** Left out of nutrition but simmered in the dish's water-based liquid and lifted out: its water-soluble FODMAPs stay. */
+  infused?: boolean;
 }
 
 export type FodmapGroup = 'oligos' | 'fructose' | 'polyols' | 'lactose';
 
 export interface FodmapResult {
-  /** Grams per serving: fructans, GOS, excess fructose, lactose, sorbitol, mannitol. */
-  perServing: { fructan_g: number; gos_g: number; excessFructose_g: number; lactose_g: number; sorbitol_g: number; mannitol_g: number };
+  /** Grams per serving: fructans, GOS, excess fructose, lactose, sorbitol, mannitol, and their total. */
+  perServing: { fructan_g: number; gos_g: number; excessFructose_g: number; lactose_g: number; sorbitol_g: number; mannitol_g: number; total_g: number };
   /** Each group's grams per serving over its cut-off (1 = at the limit). */
   ratios: Record<FodmapGroup, number>;
-  /** The dish load: worst channel + half of the others. */
+  /** The dish load: the largest channel ratio (excess fructose and sorbitol pooled). */
   load: number;
   /** 1–10 dial, 1 = least FODMAP (shared concern scale). */
   rating: number;
   band: 'low' | 'moderate' | 'high';
-  /** Every group within its cut-off and the groups together within the stacking guard. */
+  /** Every group within its cut-off, and excess fructose with sorbitol within theirs. */
   lowFodmap: boolean;
 }
 
@@ -85,22 +113,34 @@ export const CUTOFF = {
   lactose: 1.0,
 } as const;
 
-/** Sum of the group ratios a low-FODMAP dish may reach (design choice). */
-export const STACKING_GUARD = 1.5;
-/** A ratio at or below this counts as "absent" for the sole-FODMAP and single-polyol cut-offs. */
-const ABSENT = 0.1;
+/**
+ * The water a pulse's GOS leach into, as a share of the dry seed's: soaked, boiled and drained,
+ * common bean keeps about three quarters of its raffinose and stachyose on a dry-weight basis
+ * (Queiroz 2002; an upper estimate, since solids leach too); canned and drained, dry beans keep
+ * 0.31–0.70 of their raffinose-family oligosaccharides across varieties (O'Leary 2026; Pedrosa
+ * 2015 finds more than a quarter lost), and the midpoint is used. The fructans of a pulse take
+ * the same share (no study measures their retention). Pasta boiled and drained loses about half
+ * its fructans to the water (Gélinas 2016).
+ */
+export const RETENTION = { pasta: 0.5, pulseBoiled: 0.75, pulseCanned: 0.5 } as const;
 
 /**
- * Retained fraction per group when the food boils and its water is poured off: pasta loses about
- * half its fructans to the water (Torbica 2025); pulses lose about a quarter of their GOS when
- * boiled and drained (Njoumi 2019). Everything else, and any food whose liquid is kept, keeps all.
+ * Retained fraction per group: pasta boiled and drained, pulses boiled and drained, and pulses
+ * bought canned (drained of their brine whatever the dish does with its own liquid). Everything
+ * else, and any food whose cooking liquid is kept, keeps all.
  */
-export function fodmapRetention(foodClass: FodmapFoodClass, cooking: string | null | undefined, liquid: 'kept' | 'drained' | null | undefined): { fructan: number; gos: number } {
+export function fodmapRetention(
+  foodClass: FodmapFoodClass,
+  cooking: string | null | undefined,
+  liquid: 'kept' | 'drained' | null | undefined,
+  canned = false,
+): { fructan: number; gos: number } {
+  if (canned && foodClass === 'pulse') return { fructan: RETENTION.pulseCanned, gos: RETENTION.pulseCanned };
   if (cooking !== 'boiled' && cooking !== 'blanched') return { fructan: 1, gos: 1 };
   const drained = liquid ? liquid === 'drained' : foodClass === 'pasta' || foodClass === 'pulse';
   if (!drained) return { fructan: 1, gos: 1 };
-  if (foodClass === 'pasta') return { fructan: 0.5, gos: 0.5 };
-  if (foodClass === 'pulse') return { fructan: 0.75, gos: 0.75 };
+  if (foodClass === 'pasta') return { fructan: RETENTION.pasta, gos: RETENTION.pasta };
+  if (foodClass === 'pulse') return { fructan: RETENTION.pulseBoiled, gos: RETENTION.pulseBoiled };
   return { fructan: 1, gos: 1 };
 }
 
@@ -113,13 +153,13 @@ export function fodmapRating(load: number): number {
 export function computeFodmap(lines: FodmapLine[], servings: number): FodmapResult | null {
   const per = servings > 0 ? servings : 1;
   let oligosGrain = 0, oligosOther = 0, fructan = 0, gos = 0, excess = 0, lactose = 0, sorbitol = 0, mannitol = 0;
-  let any = false;
+  const foods: FodmapPer100[] = [];
   for (const l of lines) {
-    if (l.excluded || !l.fodmap || !(l.rawGrams && l.rawGrams > 0)) continue;
-    any = true;
+    if ((l.excluded && !l.infused) || !l.fodmap || !(l.rawGrams && l.rawGrams > 0)) continue;
+    foods.push(l.fodmap);
     const k = l.rawGrams / 100 / per;
     const f = l.fodmap;
-    const r = fodmapRetention(l.foodClass, l.cooking, l.liquid);
+    const r = fodmapRetention(l.foodClass, l.cooking, l.liquid, l.canned);
     const oligo = (f.fructan_g * r.fructan + f.gos_g * r.gos) * k;
     fructan += f.fructan_g * r.fructan * k;
     gos += f.gos_g * r.gos * k;
@@ -130,26 +170,27 @@ export function computeFodmap(lines: FodmapLine[], servings: number): FodmapResu
     sorbitol += f.sorbitol_g * k;
     mannitol += f.mannitol_g * k;
   }
-  if (!any) return null;
+  if (!foods.length) return null;
 
   const oligos = oligosGrain / CUTOFF.oligosGrain + oligosOther / CUTOFF.oligosOther;
   const lac = lactose / CUTOFF.lactose;
-  const singlePolyol = Math.min(sorbitol, mannitol) <= ABSENT * CUTOFF.polyolSingle;
-  const polyols = (sorbitol + mannitol) / (singlePolyol ? CUTOFF.polyolSingle : CUTOFF.polyols);
-  const fructoseOnly = Math.max(oligos, lac, polyols) <= ABSENT;
+  const sorb = sorbitol / CUTOFF.polyolSingle;
+  const polyols = Math.max(sorb, mannitol / CUTOFF.polyolSingle, (sorbitol + mannitol) / CUTOFF.polyols);
+  // The 0.40 g cut-off is for a single fruit or vegetable whose only FODMAP is excess fructose,
+  // a property of the food, so it holds for a one-food dish whose food carries no other group.
+  const f0 = foods.length === 1 ? foods[0] : null;
+  const fructoseOnly = !!f0 && f0.fructan_g === 0 && f0.gos_g === 0 && f0.lactose_g === 0 && f0.sorbitol_g === 0 && f0.mannitol_g === 0;
   const fructose = excess / (fructoseOnly ? CUTOFF.fructoseSole : CUTOFF.fructose);
 
   const ratios: Record<FodmapGroup, number> = { oligos, fructose, polyols, lactose: lac };
-  const channels = [fructose + polyols, oligos, lac].sort((a, b) => b - a);
-  const load = channels[0] + 0.5 * (channels[1] + channels[2]);
-  const sum = oligos + fructose + polyols + lac;
-  const lowFodmap = Object.values(ratios).every((x) => x <= 1) && sum <= STACKING_GUARD;
-  // The dial agrees with the filter: a low-FODMAP dish is green, any other dish is not.
-  const rating = lowFodmap ? Math.min(3, fodmapRating(load)) : Math.max(4, fodmapRating(load));
+  const load = Math.max(oligos, lac, polyols, fructose + sorb);
+  const lowFodmap = load <= 1;
+  const rating = fodmapRating(load);
   const r3 = (x: number) => Math.round(x * 1000) / 1000;
   return {
     perServing: {
       fructan_g: r3(fructan), gos_g: r3(gos), excessFructose_g: r3(excess), lactose_g: r3(lactose), sorbitol_g: r3(sorbitol), mannitol_g: r3(mannitol),
+      total_g: r3(fructan + gos + excess + lactose + sorbitol + mannitol),
     },
     ratios: { oligos: r3(oligos), fructose: r3(fructose), polyols: r3(polyols), lactose: r3(lac) },
     load: r3(load),
@@ -159,7 +200,7 @@ export function computeFodmap(lines: FodmapLine[], servings: number): FodmapResu
   };
 }
 
-export const FODMAP_METHOD = 'FODMAP v1 (Varney 2017 cut-offs)';
+export const FODMAP_METHOD = 'FODMAP v2 (Varney 2017 cut-offs)';
 
 /** The committed nutrition.fodmap block, in the key order both serializers emit. */
 export function storedFodmap(r: FodmapResult) {

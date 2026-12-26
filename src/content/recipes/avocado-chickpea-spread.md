@@ -33,6 +33,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 45 g tahini
     quantity: 45
     unit: g
@@ -168,23 +169,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.892
+    load: 3.221
     ratios:
-      oligos: 3.797
-      fructose: 0.189
-      polyols: 0
+      oligos: 3.221
+      fructose: 0.115
+      polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 0.635
-      gos_g: 0.366
-      excessFructose_g: 0.028
+      fructan_g: 0.543
+      gos_g: 0.286
+      excessFructose_g: 0.017
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.846
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

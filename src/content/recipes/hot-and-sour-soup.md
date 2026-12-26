@@ -43,11 +43,11 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 2 L vegetable stock
+  - raw: 2 L low-FODMAP vegetable stock
     group: Soup
     quantity: 2
     unit: L
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 1868.2
     milliliters: 2000
     fdcId: 171583
@@ -218,7 +218,7 @@ nutrition:
         pct: 40
       - name: "cornstarch"
         pct: 15
-      - name: "vegetable stock"
+      - name: "low-FODMAP vegetable stock"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -236,23 +236,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.539
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.305
     ratios:
-      oligos: 2.322
-      fructose: 0.067
-      polyols: 0.367
+      oligos: 0.305
+      fructose: 0.077
+      polyols: 0.284
       lactose: 0
     perServing:
-      fructan_g: 0.426
-      gos_g: 0.062
-      excessFructose_g: 0.01
+      fructan_g: 0.03
+      gos_g: 0.054
+      excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 0.057
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.169
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

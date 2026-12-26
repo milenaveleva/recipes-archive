@@ -34,6 +34,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 2 red bell peppers, diced
     quantity: 2
     item: red bell peppers
@@ -255,20 +256,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.234
+    load: 10.168
     ratios:
-      oligos: 11.094
-      fructose: 1.071
+      oligos: 10.168
+      fructose: 1.848
       polyols: 3.612
       lactose: 1.597
     perServing:
-      fructan_g: 1.978
-      gos_g: 0.575
-      excessFructose_g: 0.161
+      fructan_g: 1.832
+      gos_g: 0.444
+      excessFructose_g: 0.277
       lactose_g: 1.597
       sorbitol_g: 0.722
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.873
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

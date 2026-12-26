@@ -26,6 +26,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 91 g quinoa, dry
     quantity: 91
     unit: g
@@ -304,20 +305,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.074
+    load: 9.059
     ratios:
-      oligos: 11.353
-      fructose: 1.253
-      polyols: 0.188
+      oligos: 9.059
+      fructose: 1.627
+      polyols: 0.269
       lactose: 0
     perServing:
-      fructan_g: 1.906
-      gos_g: 0.924
-      excessFructose_g: 0.188
+      fructan_g: 1.487
+      gos_g: 0.766
+      excessFructose_g: 0.244
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0.054
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.574
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

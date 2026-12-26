@@ -39,6 +39,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 20 g sesame seeds
     quantity: 20
     unit: g
@@ -185,23 +186,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.647
+    load: 5.391
     ratios:
-      oligos: 5.868
+      oligos: 5.391
       fructose: 1.557
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.168
-      gos_g: 0.586
+      fructan_g: 1.092
+      gos_g: 0.519
       excessFructose_g: 0.234
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.844
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

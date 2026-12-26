@@ -77,6 +77,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 60 ml balsamic vinegar
     group: Balsamic glaze
     quantity: 60
@@ -192,23 +193,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.966
+    load: 3.656
     ratios:
-      oligos: 4.569
-      fructose: 2.307
-      polyols: 0.487
+      oligos: 3.656
+      fructose: 2.306
+      polyols: 0.541
       lactose: 0
     perServing:
-      fructan_g: 0.804
-      gos_g: 0.394
+      fructan_g: 0.658
+      gos_g: 0.266
       excessFructose_g: 0.346
       lactose_g: 0
       sorbitol_g: 0.108
       mannitol_g: 0.086
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.465
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

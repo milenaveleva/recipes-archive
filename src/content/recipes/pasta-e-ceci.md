@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 320 g whole-wheat pasta, dry
     quantity: 320
     unit: g
@@ -173,20 +174,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.72
+    load: 7.015
     ratios:
-      oligos: 8.46
-      fructose: 0.502
+      oligos: 7.015
+      fructose: 0.494
       polyols: 0.001
       lactose: 0.017
     perServing:
-      fructan_g: 1.536
-      gos_g: 0.641
-      excessFructose_g: 0.075
+      fructan_g: 1.304
+      gos_g: 0.441
+      excessFructose_g: 0.074
       lactose_g: 0.017
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.836
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central

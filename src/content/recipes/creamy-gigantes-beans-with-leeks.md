@@ -72,6 +72,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 42 g kale, chopped
     quantity: 42
     unit: g
@@ -236,20 +237,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.979
+    load: 20.125
     ratios:
-      oligos: 21.206
-      fructose: 1.446
-      polyols: 0.085
+      oligos: 20.125
+      fructose: 1.496
+      polyols: 0.061
       lactose: 0.014
     perServing:
-      fructan_g: 3.897
-      gos_g: 0.812
-      excessFructose_g: 0.217
+      fructan_g: 3.726
+      gos_g: 0.658
+      excessFructose_g: 0.224
       lactose_g: 0.014
       sorbitol_g: 0.012
       mannitol_g: 0.005
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.64
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

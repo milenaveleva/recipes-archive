@@ -62,6 +62,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 340 g marinated artichoke hearts
     quantity: 340
     unit: g
@@ -191,20 +192,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 70.413
+    load: 69.221
     ratios:
-      oligos: 70.08
-      fructose: 0.384
-      polyols: 0.281
+      oligos: 69.221
+      fructose: 0.188
+      polyols: 0.289
       lactose: 0
     perServing:
-      fructan_g: 10.752
-      gos_g: 3.834
-      excessFructose_g: 0.058
+      fructan_g: 10.617
+      gos_g: 3.714
+      excessFructose_g: 0.028
       lactose_g: 0
-      sorbitol_g: 0.056
+      sorbitol_g: 0.058
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 14.416
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

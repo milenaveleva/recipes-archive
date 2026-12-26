@@ -51,6 +51,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 3 tbsp tomato paste
     group: Ingredients
     quantity: 3
@@ -225,20 +226,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.857
+    load: 15.838
     ratios:
-      oligos: 17.114
-      fructose: 1.151
-      polyols: 0.335
+      oligos: 15.838
+      fructose: 1.142
+      polyols: 0.3
       lactose: 0
     perServing:
-      fructan_g: 3.127
-      gos_g: 0.747
-      excessFructose_g: 0.173
+      fructan_g: 2.922
+      gos_g: 0.58
+      excessFructose_g: 0.171
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0.06
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.741
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

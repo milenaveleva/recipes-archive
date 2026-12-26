@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 ½ tsp smoked paprika
     quantity: 1.5
     unit: tsp
@@ -250,20 +251,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.039
+    load: 8.699
     ratios:
-      oligos: 9.471
-      fructose: 0.211
+      oligos: 8.699
+      fructose: 0.346
       polyols: 0.924
       lactose: 0
     perServing:
-      fructan_g: 1.717
-      gos_g: 0.556
-      excessFructose_g: 0.032
+      fructan_g: 1.593
+      gos_g: 0.449
+      excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.185
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.279
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

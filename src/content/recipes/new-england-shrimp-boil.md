@@ -52,10 +52,10 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1080 ml vegetable broth
+  - raw: 1080 ml low-FODMAP vegetable broth
     quantity: 1080
     unit: ml
-    item: vegetable broth
+    item: low-FODMAP vegetable broth
     grams: 1008.8
     milliliters: 1080
     fdcId: 171583
@@ -163,20 +163,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.025
+    load: 0.024
     ratios:
       oligos: 0.024
-      fructose: 0.001
+      fructose: 0.012
       polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.005
-      excessFructose_g: 0
+      excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.007
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

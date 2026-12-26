@@ -175,6 +175,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 150 g frozen shelled edamame, thawed
     group: For the salad
     quantity: 150
@@ -296,20 +297,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 66.133
+    load: 63.185
     ratios:
-      oligos: 64.124
-      fructose: 3.697
-      polyols: 0.307
+      oligos: 63.185
+      fructose: 3.911
+      polyols: 0.335
       lactose: 0.014
     perServing:
-      fructan_g: 10.458
-      gos_g: 2.874
-      excessFructose_g: 0.555
+      fructan_g: 10.306
+      gos_g: 2.76
+      excessFructose_g: 0.587
       lactose_g: 0.014
-      sorbitol_g: 0.056
+      sorbitol_g: 0.057
       mannitol_g: 0.067
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 13.791
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

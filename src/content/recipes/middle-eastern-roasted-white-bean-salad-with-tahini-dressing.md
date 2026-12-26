@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 cucumber
     group: Roasted spiced beans and fresh vegetables
     quantity: 1
@@ -239,20 +240,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.057
+    load: 16.858
     ratios:
-      oligos: 18.008
-      fructose: 3.333
-      polyols: 0.751
+      oligos: 16.858
+      fructose: 3.31
+      polyols: 0.75
       lactose: 0.015
     perServing:
-      fructan_g: 3.267
-      gos_g: 0.828
-      excessFructose_g: 0.5
+      fructan_g: 3.083
+      gos_g: 0.678
+      excessFructose_g: 0.497
       lactose_g: 0.015
       sorbitol_g: 0
       mannitol_g: 0.15
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.422
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

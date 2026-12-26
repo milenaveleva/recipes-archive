@@ -138,6 +138,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 pinch mustard powder
     group: Other
     quantity: 1
@@ -222,20 +223,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.01
+    load: 7.683
     ratios:
-      oligos: 10.679
-      fructose: 0.502
-      polyols: 0.155
+      oligos: 7.683
+      fructose: 0.674
+      polyols: 0.159
       lactose: 0.005
     perServing:
-      fructan_g: 1.977
-      gos_g: 0.427
-      excessFructose_g: 0.075
+      fructan_g: 1.391
+      gos_g: 0.337
+      excessFructose_g: 0.101
       lactose_g: 0.005
-      sorbitol_g: 0.031
+      sorbitol_g: 0.032
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.865
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

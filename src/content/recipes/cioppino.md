@@ -106,19 +106,19 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: boiled
-  - raw: 240 ml vegetable broth
+  - raw: 240 ml low-FODMAP vegetable broth
     quantity: 240
     unit: ml
-    item: vegetable broth
+    item: low-FODMAP vegetable broth
     grams: 224.2
     milliliters: 240
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
-  - raw: 240 ml fish stock
+  - raw: 240 ml low-FODMAP fish stock
     quantity: 240
     unit: ml
-    item: fish stock
+    item: low-FODMAP fish stock
     grams: 247.5
     milliliters: 240
     fdcId: 171606
@@ -265,23 +265,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 4.471
+    load: 2.333
     ratios:
-      oligos: 3.735
-      fructose: 1.439
+      oligos: 2.333
+      fructose: 0.759
       polyols: 0.029
       lactose: 0.004
     perServing:
-      fructan_g: 0.706
-      gos_g: 0.092
-      excessFructose_g: 0.216
+      fructan_g: 0.422
+      gos_g: 0.083
+      excessFructose_g: 0.114
       lactose_g: 0.004
       sorbitol_g: 0.006
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.629
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

@@ -35,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 tbsp sweet paprika
     group: Main ingredients
     quantity: 1
@@ -227,23 +228,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.325
+    load: 4.499
     ratios:
-      oligos: 4.985
-      fructose: 0.645
-      polyols: 0.035
+      oligos: 4.499
+      fructose: 0.567
+      polyols: 0.038
       lactose: 0
     perServing:
-      fructan_g: 0.517
-      gos_g: 0.911
-      excessFructose_g: 0.097
+      fructan_g: 0.439
+      gos_g: 0.844
+      excessFructose_g: 0.085
       lactose_g: 0
-      sorbitol_g: 0.007
+      sorbitol_g: 0.008
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.375
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

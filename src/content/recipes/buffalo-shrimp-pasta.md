@@ -67,10 +67,10 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 2 tsp hot sauce
+  - raw: 2 tsp low-FODMAP hot sauce
     quantity: 2
     unit: tsp
-    item: hot sauce
+    item: low-FODMAP hot sauce
     grams: 13
     milliliters: 9.85784
     fdcId: 171186
@@ -152,23 +152,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.799
+    load: 2.285
     ratios:
-      oligos: 2.406
-      fructose: 0.786
+      oligos: 2.285
+      fructose: 0.701
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.509
-      gos_g: 0.028
-      excessFructose_g: 0.118
+      fructan_g: 0.485
+      gos_g: 0.027
+      excessFructose_g: 0.105
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.618
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

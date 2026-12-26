@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 pinch paprika
     quantity: 1
     unit: pinch
@@ -197,20 +198,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.773
+    load: 13.767
     ratios:
-      oligos: 14.793
-      fructose: 1.56
-      polyols: 0.391
+      oligos: 13.767
+      fructose: 1.459
+      polyols: 0.36
       lactose: 0.01
     perServing:
-      fructan_g: 2.65
-      gos_g: 0.683
-      excessFructose_g: 0.234
+      fructan_g: 2.483
+      gos_g: 0.554
+      excessFructose_g: 0.219
       lactose_g: 0.01
       sorbitol_g: 0.006
       mannitol_g: 0.072
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.344
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

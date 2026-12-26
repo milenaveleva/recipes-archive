@@ -27,6 +27,7 @@ ingredients:
     fdcId: 175199
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 3 green onions, ends trimmed and bruised
     group: For the refried beans
     quantity: 3
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 170005
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 1 small jalapeño, scored at the base
     group: For the refried beans
@@ -47,6 +49,7 @@ ingredients:
     fdcId: 168576
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 1/2 tsp chili powder
     group: For the refried beans
@@ -361,23 +364,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.276
+    load: 7.075
     ratios:
-      oligos: 3.828
-      fructose: 0.906
-      polyols: 0.513
+      oligos: 7.075
+      fructose: 1.854
+      polyols: 0.522
       lactose: 1.478
     perServing:
-      fructan_g: 0.649
-      gos_g: 0.335
-      excessFructose_g: 0.136
+      fructan_g: 1.283
+      gos_g: 0.28
+      excessFructose_g: 0.278
       lactose_g: 1.478
-      sorbitol_g: 0.103
+      sorbitol_g: 0.104
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.423
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

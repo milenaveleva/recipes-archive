@@ -77,6 +77,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 100 g frozen green peas, thawed
     group: For the salad
     quantity: 100
@@ -296,20 +297,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.147
+    load: 12.201
     ratios:
-      oligos: 12.793
-      fructose: 2.517
-      polyols: 0.192
+      oligos: 12.201
+      fructose: 2.867
+      polyols: 0.138
       lactose: 0
     perServing:
-      fructan_g: 2.146
-      gos_g: 1.238
-      excessFructose_g: 0.378
+      fructan_g: 2.05
+      gos_g: 1.158
+      excessFructose_g: 0.43
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0.028
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.676
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

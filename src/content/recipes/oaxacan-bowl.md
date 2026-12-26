@@ -93,6 +93,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: ¼ red cabbage, shredded
     group: Slaw
     quantity: 0.25
@@ -221,20 +222,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.282
+    load: 12.058
     ratios:
-      oligos: 13.659
-      fructose: 2.73
+      oligos: 12.058
+      fructose: 3.908
       polyols: 0.515
       lactose: 0
     perServing:
-      fructan_g: 2.457
-      gos_g: 0.799
-      excessFructose_g: 0.409
+      fructan_g: 2.202
+      gos_g: 0.581
+      excessFructose_g: 0.586
       lactose_g: 0
       sorbitol_g: 0.103
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.472
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central

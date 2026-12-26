@@ -196,20 +196,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.409
+    load: 12.419
     ratios:
-      oligos: 12.307
-      fructose: 0.204
+      oligos: 12.419
+      fructose: 0.195
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.365
-      gos_g: 0.2
-      excessFructose_g: 0.031
+      fructan_g: 2.393
+      gos_g: 0.212
+      excessFructose_g: 0.029
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.634
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

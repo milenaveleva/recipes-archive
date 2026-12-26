@@ -145,6 +145,7 @@ ingredients:
     fdcId: 173758
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 small cucumber, diced
     group: For the salad
     quantity: 1
@@ -243,23 +244,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.819
+    load: 5.451
     ratios:
-      oligos: 5.805
-      fructose: 3.6
-      polyols: 0.429
+      oligos: 5.451
+      fructose: 4.466
+      polyols: 0.463
       lactose: 0
     perServing:
-      fructan_g: 0.663
-      gos_g: 0.803
-      excessFructose_g: 0.54
+      fructan_g: 0.654
+      gos_g: 0.706
+      excessFructose_g: 0.67
       lactose_g: 0
       sorbitol_g: 0.093
       mannitol_g: 0.079
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.201
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

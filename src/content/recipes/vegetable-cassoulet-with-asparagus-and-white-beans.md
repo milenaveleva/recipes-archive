@@ -35,6 +35,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 150 g oyster mushrooms
     group: Cassoulet
     quantity: 150
@@ -240,20 +241,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.943
+    load: 17.697
     ratios:
-      oligos: 18.354
-      fructose: 2.445
-      polyols: 0.715
+      oligos: 17.697
+      fructose: 2.431
+      polyols: 0.638
       lactose: 0.019
     perServing:
-      fructan_g: 3.533
-      gos_g: 0.364
-      excessFructose_g: 0.367
+      fructan_g: 3.429
+      gos_g: 0.27
+      excessFructose_g: 0.365
       lactose_g: 0.019
       sorbitol_g: 0.015
       mannitol_g: 0.128
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.226
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

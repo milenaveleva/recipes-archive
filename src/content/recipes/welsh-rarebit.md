@@ -43,10 +43,10 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: boiled
-  - raw: 120 ml vegetable broth
+  - raw: 120 ml low-FODMAP vegetable broth
     quantity: 120
     unit: ml
-    item: vegetable broth
+    item: low-FODMAP vegetable broth
     grams: 112.1
     milliliters: 120
     fdcId: 171583
@@ -170,23 +170,24 @@ nutrition:
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.199
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.313
     ratios:
-      oligos: 0.515
-      fructose: 1.927
+      oligos: 0.313
+      fructose: 0.027
       polyols: 0
       lactose: 0.029
     perServing:
-      fructan_g: 0.091
+      fructan_g: 0.042
       gos_g: 0.051
-      excessFructose_g: 0.289
+      excessFructose_g: 0.004
       lactose_g: 0.029
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.126
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

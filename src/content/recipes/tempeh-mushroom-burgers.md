@@ -50,6 +50,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 3 tbsp flaxseed meal
     quantity: 3
     unit: tbsp
@@ -242,23 +243,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 6.119
+    load: 4.379
     ratios:
-      oligos: 4.819
-      fructose: 0.644
-      polyols: 1.954
+      oligos: 4.379
+      fructose: 0.718
+      polyols: 3.689
       lactose: 0
     perServing:
-      fructan_g: 0.878
-      gos_g: 0.276
-      excessFructose_g: 0.097
+      fructan_g: 0.809
+      gos_g: 0.215
+      excessFructose_g: 0.108
       lactose_g: 0
       sorbitol_g: 0.044
       mannitol_g: 0.738
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.913
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

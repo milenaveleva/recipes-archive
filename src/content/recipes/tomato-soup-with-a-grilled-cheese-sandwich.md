@@ -74,6 +74,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 200 ml plant-based cooking cream
     quantity: 200
     unit: ml
@@ -224,20 +225,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.25
+    load: 11.817
     ratios:
-      oligos: 12.611
-      fructose: 1.802
+      oligos: 11.817
+      fructose: 0.274
       polyols: 1.45
       lactose: 0.026
     perServing:
-      fructan_g: 2.194
-      gos_g: 0.515
-      excessFructose_g: 0.27
+      fructan_g: 2.047
+      gos_g: 0.538
+      excessFructose_g: 0.041
       lactose_g: 0.026
       sorbitol_g: 0
       mannitol_g: 0.29
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.941
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

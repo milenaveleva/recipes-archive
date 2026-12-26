@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 150 g carrots
     group: Kofta and curry base
     quantity: 150
@@ -248,20 +249,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.607
+    load: 14.669
     ratios:
-      oligos: 15.337
-      fructose: 2.163
-      polyols: 0.377
+      oligos: 14.669
+      fructose: 2.154
+      polyols: 0.375
       lactose: 0
     perServing:
-      fructan_g: 2.855
-      gos_g: 0.477
-      excessFructose_g: 0.324
+      fructan_g: 2.746
+      gos_g: 0.396
+      excessFructose_g: 0.323
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.075
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.54
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

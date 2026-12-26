@@ -678,6 +678,8 @@ export interface NormalizableLine {
   /** The eaten share of a mostly discarded ingredient (a brine, a frying oil); kept by every fix. */
   eatenFraction?: number | null;
   group?: string;
+  /** The pulse was bought canned; set when the canned line becomes its dry equivalent. */
+  canned?: boolean;
 }
 
 export interface NormalizableRecipe {
@@ -1314,6 +1316,8 @@ function oilNote(note: string | null): string | null {
 interface LineContext {
   course: ReturnType<typeof normalizeCourse>;
   foodById?: Map<number, FoodRecord>;
+  /** A low-FODMAP recipe: a broth the rules swap in is the low-FODMAP (onion- and garlic-free) kind. */
+  lowFodmap?: boolean;
 }
 
 /** Dry-matter fraction of a record (from its water), or the fallback. */
@@ -1340,7 +1344,7 @@ export function normalizeIngredient(
   line: NormalizableLine,
   ctx: { course?: string; foodById?: Map<number, FoodRecord>; keepSalt?: boolean; lowFodmap?: boolean } = {},
 ): NormalizeResult<NormalizedLine> {
-  const c: LineContext = { course: normalizeCourse(ctx.course), foodById: ctx.foodById };
+  const c: LineContext = { course: normalizeCourse(ctx.course), foodById: ctx.foodById, lowFodmap: ctx.lowFodmap };
   const reasons: string[] = [];
   let cur: NormalizedLine = { ...line };
   const set = (next: Partial<NormalizedLine>, why: string) => {
@@ -1421,7 +1425,7 @@ export function normalizeIngredient(
         const soak = rec.legume && !rec.noSoak;
         const fdcId = rec.otherVariety?.test(fold(name)) ? null : rec.dryId;
         set(
-          { raw: lineText(`${g} g`, name, 'dry'), fdcId, grams: g, cooking: 'boiled', proxyOk: undefined, step: stapleStep(name, rec, soak) },
+          { raw: lineText(`${g} g`, name, 'dry'), fdcId, grams: g, cooking: 'boiled', proxyOk: undefined, step: stapleStep(name, rec, soak), ...(rec.legume && cans != null ? { canned: true } : {}) },
           'cooked staple → dry weight by dry matter',
         );
         p = parseIngredientLine(cur.raw);
@@ -1616,7 +1620,7 @@ function swapForbidden(
     const kind = fold(`${p.item} ${p.note ?? ''}`);
     const wine = /\b(wines?|sherry|vermouth|marsala|madeira|port|prosecco|champagne|cava|shaoxing)\b/.test(kind);
     const red = /\bred\b|\bport\b|\bmarsala\b/.test(kind);
-    const base = sameAmount('vegetable broth', HOUSE_FOODS.vegetableBroth, 1.0);
+    const base = sameAmount(c.lowFodmap ? 'low-FODMAP vegetable broth' : 'vegetable broth', HOUSE_FOODS.vegetableBroth, 1.0);
     if (!wine || ml == null) return base;
     const tbsp = Math.max(0.5, Math.round((ml / 100) * 2) / 2);
     const extra: NormalizableLine = red

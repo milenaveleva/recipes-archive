@@ -71,10 +71,10 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1/2 tsp garlic powder
+  - raw: 1/2 tsp low-FODMAP garlic powder
     quantity: 0.5
     unit: tsp
-    item: garlic powder
+    item: low-FODMAP garlic powder
     grams: 1.6
     milliliters: 2.46446
     fdcId: 171325
@@ -124,6 +124,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 411 g canned fire-roasted diced tomatoes
     quantity: 411
     unit: g
@@ -229,20 +230,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.575
+    load: 8.144
     ratios:
-      oligos: 3.836
-      fructose: 1.299
-      polyols: 8.147
+      oligos: 1.94
+      fructose: 1.318
+      polyols: 8.144
       lactose: 0.421
     perServing:
-      fructan_g: 0.684
-      gos_g: 0.24
-      excessFructose_g: 0.195
+      fructan_g: 0.329
+      gos_g: 0.164
+      excessFructose_g: 0.198
       lactose_g: 0.421
       sorbitol_g: 0.001
       mannitol_g: 1.629
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.741
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

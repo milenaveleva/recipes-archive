@@ -68,10 +68,10 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: fried
-  - raw: 720 ml vegetable stock
+  - raw: 720 ml low-FODMAP vegetable stock
     quantity: 720
     unit: ml
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 672.6
     milliliters: 720
     fdcId: 171583
@@ -208,23 +208,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.76
+    load: 3.424
     ratios:
-      oligos: 2.438
+      oligos: 0.729
       fructose: 3.174
-      polyols: 0.368
+      polyols: 0.485
       lactose: 0
     perServing:
-      fructan_g: 0.471
-      gos_g: 0.052
+      fructan_g: 0.143
+      gos_g: 0.038
       excessFructose_g: 0.476
       lactose_g: 0
       sorbitol_g: 0.05
       mannitol_g: 0.097
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.805
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

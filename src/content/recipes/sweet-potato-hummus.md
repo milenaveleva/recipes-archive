@@ -34,6 +34,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 small clove garlic
     quantity: 1
     unit: small
@@ -249,20 +250,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.196
+    load: 3.585
     ratios:
-      oligos: 4.045
-      fructose: 0.299
+      oligos: 3.585
+      fructose: 0.3
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.658
-      gos_g: 0.403
+      fructan_g: 0.584
+      gos_g: 0.339
       excessFructose_g: 0.045
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.969
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

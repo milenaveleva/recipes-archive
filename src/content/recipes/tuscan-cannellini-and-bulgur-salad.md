@@ -45,6 +45,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 100 g sun-dried tomatoes
     group: Salad
     quantity: 100
@@ -218,20 +219,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.525
+    load: 13.605
     ratios:
-      oligos: 13.713
-      fructose: 13.609
+      oligos: 13.135
+      fructose: 13.605
       polyols: 0
       lactose: 0.014
     perServing:
-      fructan_g: 2.68
-      gos_g: 0.616
+      fructan_g: 2.587
+      gos_g: 0.541
       excessFructose_g: 2.041
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.183
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

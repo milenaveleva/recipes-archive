@@ -33,6 +33,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 150 g grated gouda
     group: Molletes base and topping
     quantity: 150
@@ -194,20 +195,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.571
+    load: 9.681
     ratios:
-      oligos: 10.169
-      fructose: 0.797
+      oligos: 9.681
+      fructose: 0.793
       polyols: 0.007
       lactose: 0
     perServing:
-      fructan_g: 1.859
-      gos_g: 0.488
-      excessFructose_g: 0.12
+      fructan_g: 1.78
+      gos_g: 0.426
+      excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.326
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

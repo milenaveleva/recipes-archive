@@ -126,6 +126,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 tsp ground cumin
     group: Refried beans
     quantity: 1
@@ -399,20 +400,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.117
+    load: 27.345
     ratios:
-      oligos: 29.953
-      fructose: 2.148
-      polyols: 0.181
+      oligos: 27.345
+      fructose: 2.185
+      polyols: 0.16
       lactose: 0
     perServing:
-      fructan_g: 5.632
-      gos_g: 1.256
-      excessFructose_g: 0.322
+      fructan_g: 5.217
+      gos_g: 0.903
+      excessFructose_g: 0.328
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.032
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 6.484
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

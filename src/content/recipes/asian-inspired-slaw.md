@@ -68,10 +68,10 @@ ingredients:
     fdcId: 81017016
     matchConfidence: high
     cooking: raw
-  - raw: 1/2 tsp garlic powder
+  - raw: 1/2 tsp low-FODMAP garlic powder
     quantity: 0.5
     unit: tsp
-    item: garlic powder
+    item: low-FODMAP garlic powder
     grams: 1.6
     milliliters: 2.46446
     fdcId: 171325
@@ -192,23 +192,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.907
+    load: 0.464
     ratios:
-      oligos: 0.713
-      fructose: 0.171
-      polyols: 0.218
+      oligos: 0.305
+      fructose: 0.346
+      polyols: 0.118
       lactose: 0
     perServing:
-      fructan_g: 0.128
-      gos_g: 0.024
-      excessFructose_g: 0.026
+      fructan_g: 0.049
+      gos_g: 0.021
+      excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.024
       mannitol_g: 0.02
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.166
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

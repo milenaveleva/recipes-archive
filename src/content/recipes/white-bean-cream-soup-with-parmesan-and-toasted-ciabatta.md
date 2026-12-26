@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 300 g onions
     quantity: 300
     unit: g
@@ -179,20 +180,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.482
+    load: 18.169
     ratios:
-      oligos: 18.96
-      fructose: 3.035
+      oligos: 18.169
+      fructose: 3.024
       polyols: 0
       lactose: 0.009
     perServing:
-      fructan_g: 3.532
-      gos_g: 0.513
-      excessFructose_g: 0.455
+      fructan_g: 3.404
+      gos_g: 0.417
+      excessFructose_g: 0.454
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.284
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

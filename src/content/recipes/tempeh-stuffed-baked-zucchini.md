@@ -76,6 +76,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 50 g canned sweetcorn, drained
     quantity: 50
     unit: g
@@ -251,20 +252,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.872
+    load: 15.59
     ratios:
-      oligos: 16.236
-      fructose: 6.588
+      oligos: 15.59
+      fructose: 7.568
       polyols: 0.632
       lactose: 0.054
     perServing:
-      fructan_g: 3.019
-      gos_g: 0.432
-      excessFructose_g: 0.988
+      fructan_g: 2.917
+      gos_g: 0.351
+      excessFructose_g: 1.135
       lactose_g: 0.054
       sorbitol_g: 0.126
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.584
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

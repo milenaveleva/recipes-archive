@@ -27,6 +27,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 2 fennel bulbs
     group: For the curry base
     quantity: 2
@@ -227,20 +228,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.096
+    load: 10.69
     ratios:
-      oligos: 11.896
-      fructose: 2.146
+      oligos: 10.69
+      fructose: 2.139
       polyols: 0.254
       lactose: 0
     perServing:
-      fructan_g: 2.096
-      gos_g: 0.672
-      excessFructose_g: 0.322
+      fructan_g: 1.901
+      gos_g: 0.511
+      excessFructose_g: 0.321
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.051
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.783
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central

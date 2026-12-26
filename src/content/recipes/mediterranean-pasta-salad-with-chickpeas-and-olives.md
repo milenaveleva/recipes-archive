@@ -84,6 +84,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 75 g roasted red peppers, drained and chopped
     group: Salad
     quantity: 75
@@ -239,23 +240,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.507
+    load: 1.507
     ratios:
-      oligos: 1.899
-      fructose: 1.014
-      polyols: 0.202
+      oligos: 1.507
+      fructose: 1.234
+      polyols: 0.169
       lactose: 0
     perServing:
-      fructan_g: 0.361
-      gos_g: 0.191
-      excessFructose_g: 0.152
+      fructan_g: 0.299
+      gos_g: 0.137
+      excessFructose_g: 0.185
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0.034
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.661
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

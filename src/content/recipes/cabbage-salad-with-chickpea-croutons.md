@@ -27,6 +27,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 tbsp olive oil
     group: For the chickpea croutons
     quantity: 1
@@ -275,23 +276,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.955
+    load: 4.969
     ratios:
-      oligos: 6.142
-      fructose: 1.315
-      polyols: 0.309
+      oligos: 4.969
+      fructose: 0.999
+      polyols: 0.322
       lactose: 0.004
     perServing:
-      fructan_g: 1.041
-      gos_g: 0.642
-      excessFructose_g: 0.197
+      fructan_g: 0.853
+      gos_g: 0.481
+      excessFructose_g: 0.15
       lactose_g: 0.004
-      sorbitol_g: 0.062
+      sorbitol_g: 0.064
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.552
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

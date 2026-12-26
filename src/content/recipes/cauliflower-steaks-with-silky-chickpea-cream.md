@@ -78,6 +78,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 tbsp tahini
     quantity: 2
     unit: tbsp
@@ -221,20 +222,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.991
+    load: 31.691
     ratios:
-      oligos: 12.675
-      fructose: 1.939
-      polyols: 31.714
+      oligos: 12.006
+      fructose: 1.873
+      polyols: 31.691
       lactose: 0
     perServing:
-      fructan_g: 2.367
-      gos_g: 0.426
-      excessFructose_g: 0.291
+      fructan_g: 2.26
+      gos_g: 0.333
+      excessFructose_g: 0.281
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 6.338
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 9.217
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

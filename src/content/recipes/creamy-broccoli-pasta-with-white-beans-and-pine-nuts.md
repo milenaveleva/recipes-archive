@@ -56,6 +56,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: juice of ½ lemon
     group: Main ingredients
     item: juice of ½ lemon
@@ -209,20 +210,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.572
+    load: 9.565
     ratios:
-      oligos: 10.237
-      fructose: 2.459
-      polyols: 2
+      oligos: 9.565
+      fructose: 1.676
+      polyols: 2.033
       lactose: 0.21
     perServing:
-      fructan_g: 1.801
-      gos_g: 0.499
-      excessFructose_g: 0.369
+      fructan_g: 1.695
+      gos_g: 0.418
+      excessFructose_g: 0.251
       lactose_g: 0.21
-      sorbitol_g: 0.4
+      sorbitol_g: 0.407
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.981
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central

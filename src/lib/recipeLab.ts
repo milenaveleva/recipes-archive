@@ -116,10 +116,11 @@ export function createLab(data: LabData): Lab {
   const options = { servings: data.servings, ...data.options };
   return {
     base,
-    scoring: base.map((x) => !x.excludeFromNutrition && x.fdcId != null && !!(x.grams && x.grams > 0) && foodById.has(x.fdcId)),
+    // An infused aromatic (excluded from nutrition, kept by the FODMAP estimate) is a scoring line too.
+    scoring: base.map((x) => (!x.excludeFromNutrition || !!x.infused) && x.fdcId != null && !!(x.grams && x.grams > 0) && foodById.has(x.fdcId)),
     score: (on) =>
       scoreRecipe(
-        base.map((x, i) => (on[i] ? x : { ...x, excludeFromNutrition: true })),
+        base.map((x, i) => (on[i] ? x : { ...x, excludeFromNutrition: true, infused: undefined })),
         options,
         foodById,
         data.scoring,

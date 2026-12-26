@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 tbsp garlic-infused olive oil
     group: Crispy Chickpeas
     quantity: 1
@@ -115,11 +116,11 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.75
     cooking: raw
-  - raw: 1 tsp garlic seasoning
+  - raw: 1 tsp low-FODMAP garlic seasoning
     group: Tahini Dressing
     quantity: 1
     unit: tsp
-    item: garlic seasoning
+    item: low-FODMAP garlic seasoning
     milliliters: 4.92892
     fdcId: 93000519
     matchConfidence: medium
@@ -254,23 +255,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 2.932
+    load: 1.439
     ratios:
-      oligos: 2.172
-      fructose: 1.434
-      polyols: 0.085
+      oligos: 1.222
+      fructose: 1.438
+      polyols: 0.083
       lactose: 0
     perServing:
-      fructan_g: 0.349
-      gos_g: 0.23
-      excessFructose_g: 0.215
+      fructan_g: 0.178
+      gos_g: 0.17
+      excessFructose_g: 0.216
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.017
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.58
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

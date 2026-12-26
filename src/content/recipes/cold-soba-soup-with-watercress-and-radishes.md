@@ -41,10 +41,10 @@ ingredients:
     fdcId: 83130527
     matchConfidence: high
     cooking: blanched
-  - raw: 720 ml vegetable broth, chilled
+  - raw: 720 ml low-FODMAP vegetable broth, chilled
     quantity: 720
     unit: ml
-    item: vegetable broth
+    item: low-FODMAP vegetable broth
     note: chilled
     grams: 672.6
     milliliters: 720
@@ -205,23 +205,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 3.063
+    load: 1.272
     ratios:
-      oligos: 2.88
+      oligos: 1.272
       fructose: 0.225
-      polyols: 0.141
+      polyols: 0.145
       lactose: 0
     perServing:
-      fructan_g: 0.49
-      gos_g: 0.157
+      fructan_g: 0.182
+      gos_g: 0.144
       excessFructose_g: 0.034
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0.029
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.416
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

@@ -76,11 +76,11 @@ ingredients:
     fdcId: 173469
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 tbsp vegetable stock
+  - raw: 2 tbsp low-FODMAP vegetable stock
     group: Hot & Sour Sauce
     quantity: 2
     unit: tbsp
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 27.6
     milliliters: 29.5736
     fdcId: 171583
@@ -107,11 +107,11 @@ ingredients:
     fdcId: 171016
     matchConfidence: medium
     cooking: boiled
-  - raw: 360 ml vegetable stock, at room temperature
+  - raw: 360 ml low-FODMAP vegetable stock, at room temperature
     group: Hot & Sour Sauce
     quantity: 360
     unit: ml
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     note: at room temperature
     grams: 336.3
     milliliters: 360
@@ -263,23 +263,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.751
+    load: 1.873
     ratios:
-      oligos: 1.756
+      oligos: 0.716
       fructose: 1.198
       polyols: 0.674
       lactose: 0
     perServing:
-      fructan_g: 0.256
-      gos_g: 0.13
+      fructan_g: 0.054
+      gos_g: 0.121
       excessFructose_g: 0.18
       lactose_g: 0
       sorbitol_g: 0.135
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.49
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

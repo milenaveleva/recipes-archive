@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 86 g chickpeas, dry
     group: Pulses and vegetables
     quantity: 86
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 250 g cherry tomatoes
     group: Pulses and vegetables
     quantity: 250
@@ -218,20 +220,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.432
+    load: 12.244
     ratios:
-      oligos: 13.416
-      fructose: 3.649
+      oligos: 12.244
+      fructose: 3.645
       polyols: 0.375
       lactose: 0.008
     perServing:
-      fructan_g: 2.426
-      gos_g: 0.688
+      fructan_g: 2.237
+      gos_g: 0.533
       excessFructose_g: 0.547
       lactose_g: 0.008
       sorbitol_g: 0
       mannitol_g: 0.075
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.4
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

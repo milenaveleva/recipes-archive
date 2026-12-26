@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 150 g fresh figs
     group: Salad base
     quantity: 150
@@ -191,23 +192,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.958
+    load: 3.888
     ratios:
-      oligos: 4.006
+      oligos: 2.866
       fructose: 3.888
       polyols: 0
       lactose: 0.015
     perServing:
-      fructan_g: 0.658
-      gos_g: 0.51
+      fructan_g: 0.475
+      gos_g: 0.351
       excessFructose_g: 0.583
       lactose_g: 0.015
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.425
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

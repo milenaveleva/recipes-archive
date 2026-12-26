@@ -40,6 +40,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 100 g feta cheese
     group: Ingredients
     quantity: 100
@@ -207,20 +208,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.013
+    load: 17.846
     ratios:
-      oligos: 19.121
-      fructose: 5.749
+      oligos: 17.846
+      fructose: 5.877
       polyols: 0.021
       lactose: 0.015
     perServing:
-      fructan_g: 3.525
-      gos_g: 0.641
-      excessFructose_g: 0.862
+      fructan_g: 3.318
+      gos_g: 0.48
+      excessFructose_g: 0.882
       lactose_g: 0.015
       sorbitol_g: 0.004
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.698
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

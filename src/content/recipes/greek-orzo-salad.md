@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 160 g whole-wheat orzo
     group: Salad
     quantity: 160
@@ -210,20 +211,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.296
+    load: 13.528
     ratios:
-      oligos: 14.767
-      fructose: 4.675
+      oligos: 13.528
+      fructose: 4.671
       polyols: 0.375
       lactose: 0.008
     perServing:
-      fructan_g: 2.732
-      gos_g: 0.619
+      fructan_g: 2.531
+      gos_g: 0.458
       excessFructose_g: 0.701
       lactose_g: 0.008
       sorbitol_g: 0
       mannitol_g: 0.075
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.773
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

@@ -145,6 +145,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 283 g frozen sweet corn, thawed
     group: Bowl
     quantity: 283
@@ -269,23 +270,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.22
+    load: 5.49
     ratios:
-      oligos: 6.062
-      fructose: 2.041
-      polyols: 2.276
+      oligos: 5.49
+      fructose: 2.085
+      polyols: 2.209
       lactose: 0
     perServing:
-      fructan_g: 0.993
-      gos_g: 0.536
-      excessFructose_g: 0.306
+      fructan_g: 0.903
+      gos_g: 0.455
+      excessFructose_g: 0.313
       lactose_g: 0
       sorbitol_g: 0.442
       mannitol_g: 0.013
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.125
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

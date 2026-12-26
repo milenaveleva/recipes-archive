@@ -34,6 +34,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 400 g canned chopped tomatoes
     group: For the curry base
     quantity: 400
@@ -217,20 +218,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.087
+    load: 8.192
     ratios:
-      oligos: 8.811
-      fructose: 2.14
+      oligos: 8.192
+      fructose: 2.134
       polyols: 0.413
       lactose: 0
     perServing:
-      fructan_g: 1.602
-      gos_g: 0.362
-      excessFructose_g: 0.321
+      fructan_g: 1.502
+      gos_g: 0.281
+      excessFructose_g: 0.32
       lactose_g: 0
       sorbitol_g: 0.083
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.186
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

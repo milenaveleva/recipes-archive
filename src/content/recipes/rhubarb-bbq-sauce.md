@@ -34,10 +34,10 @@ ingredients:
     fdcId: 81006308
     matchConfidence: medium
     cooking: fried
-  - raw: 340 g barbecue sauce
+  - raw: 340 g low-FODMAP barbecue sauce
     quantity: 340
     unit: g
-    item: barbecue sauce
+    item: low-FODMAP barbecue sauce
     grams: 340
     fdcId: 174523
     matchConfidence: high
@@ -162,7 +162,7 @@ nutrition:
       sodium: 7.9
     coverage: 1
     energySources:
-      - name: "barbecue sauce"
+      - name: "low-FODMAP barbecue sauce"
         pct: 35
       - name: "light brown sugar"
         pct: 29
@@ -178,23 +178,24 @@ nutrition:
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.84
+    load: 1.223
     ratios:
-      oligos: 1.239
-      fructose: 1.198
+      oligos: 0.886
+      fructose: 1.22
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 0.235
-      gos_g: 0.013
-      excessFructose_g: 0.18
+      fructan_g: 0.167
+      gos_g: 0.01
+      excessFructose_g: 0.183
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.361
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

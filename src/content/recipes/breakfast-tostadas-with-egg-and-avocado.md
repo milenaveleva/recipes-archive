@@ -76,6 +76,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 tbsp rapeseed oil
     quantity: 1
     unit: tbsp
@@ -179,23 +180,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.684
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.964
     ratios:
-      oligos: 1.428
-      fructose: 0.216
+      oligos: 0.964
+      fructose: 0.219
       polyols: 0.001
       lactose: 0.296
     perServing:
-      fructan_g: 0.22
-      gos_g: 0.204
-      excessFructose_g: 0.032
+      fructan_g: 0.147
+      gos_g: 0.138
+      excessFructose_g: 0.033
       lactose_g: 0.296
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.614
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

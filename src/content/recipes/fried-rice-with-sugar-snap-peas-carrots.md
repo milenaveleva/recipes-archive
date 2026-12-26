@@ -68,10 +68,10 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
-  - raw: 60 ml oyster sauce
+  - raw: 60 ml low-FODMAP oyster sauce
     quantity: 60
     unit: ml
-    item: oyster sauce
+    item: low-FODMAP oyster sauce
     grams: 73
     milliliters: 60
     fdcId: 174529
@@ -86,10 +86,10 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp hot sauce
+  - raw: 1 tsp low-FODMAP hot sauce
     quantity: 1
     unit: tsp
-    item: hot sauce
+    item: low-FODMAP hot sauce
     grams: 6.5
     milliliters: 4.92892
     fdcId: 171186
@@ -171,23 +171,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 2.442
+    load: 1.067
     ratios:
-      oligos: 1.943
-      fructose: 0.541
+      oligos: 1.067
+      fructose: 0.417
       polyols: 0.458
       lactose: 0
     perServing:
-      fructan_g: 0.334
-      gos_g: 0.072
-      excessFructose_g: 0.081
+      fructan_g: 0.164
+      gos_g: 0.066
+      excessFructose_g: 0.063
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.092
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.384
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

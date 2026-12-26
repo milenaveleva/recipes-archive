@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 86 g chickpeas, dry
     group: Salad
     quantity: 86
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 180 g broccoli florets, finely chopped
     group: Salad
     quantity: 180
@@ -280,20 +282,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.848
+    load: 10.932
     ratios:
-      oligos: 12.66
-      fructose: 2.323
-      polyols: 2.035
+      oligos: 10.932
+      fructose: 2.349
+      polyols: 2.77
       lactose: 0.019
     perServing:
-      fructan_g: 2.073
-      gos_g: 1.117
-      excessFructose_g: 0.348
+      fructan_g: 1.798
+      gos_g: 0.878
+      excessFructose_g: 0.352
       lactose_g: 0.019
       sorbitol_g: 0.26
       mannitol_g: 0.554
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.861
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

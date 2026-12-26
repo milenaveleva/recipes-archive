@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 eggplant
     group: Ingredients
     quantity: 1
@@ -216,23 +217,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 10.82
+    load: 6.069
     ratios:
-      oligos: 7.21
-      fructose: 3.503
+      oligos: 6.069
+      fructose: 3.489
       polyols: 1.1
       lactose: 2.616
     perServing:
-      fructan_g: 1.223
-      gos_g: 0.796
-      excessFructose_g: 0.526
+      fructan_g: 1.041
+      gos_g: 0.636
+      excessFructose_g: 0.523
       lactose_g: 2.616
       sorbitol_g: 0.22
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.037
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

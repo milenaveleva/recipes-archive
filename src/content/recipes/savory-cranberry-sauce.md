@@ -34,19 +34,19 @@ ingredients:
     fdcId: 170006
     matchConfidence: medium
     cooking: fried
-  - raw: 1/2 tsp dried Italian herb seasoning
+  - raw: 1/2 tsp low-FODMAP dried Italian herb seasoning
     quantity: 0.5
     unit: tsp
-    item: dried Italian herb seasoning
+    item: low-FODMAP dried Italian herb seasoning
     grams: 0.6
     milliliters: 2.46446
     fdcId: 9000107
     matchConfidence: medium
     cooking: boiled
-  - raw: 180 ml vegetable broth
+  - raw: 180 ml low-FODMAP vegetable broth
     quantity: 180
     unit: ml
-    item: vegetable broth
+    item: low-FODMAP vegetable broth
     grams: 168.1
     milliliters: 180
     fdcId: 171583
@@ -146,20 +146,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.432
+    load: 0.288
     ratios:
-      oligos: 0.288
+      oligos: 0.035
       fructose: 0.288
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.054
-      gos_g: 0.003
+      fructan_g: 0.006
+      gos_g: 0.001
       excessFructose_g: 0.043
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.05
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

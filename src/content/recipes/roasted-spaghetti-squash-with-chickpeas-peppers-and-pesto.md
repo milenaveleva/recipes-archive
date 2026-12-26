@@ -32,6 +32,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 240 g red peppers, sliced 1 cm thick
     quantity: 240
     unit: g
@@ -41,10 +42,10 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: baked
-  - raw: 240 g basil pesto
+  - raw: 240 g low-FODMAP basil pesto
     quantity: 240
     unit: g
-    item: basil pesto
+    item: low-FODMAP basil pesto
     grams: 240
     fdcId: 86001958
     matchConfidence: high
@@ -110,7 +111,7 @@ nutrition:
     energySources:
       - name: "chickpeas"
         pct: 37
-      - name: "basil pesto"
+      - name: "low-FODMAP basil pesto"
         pct: 34
       - name: "spaghetti squash"
         pct: 14
@@ -145,20 +146,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.112
+    load: 13.429
     ratios:
-      oligos: 9.083
-      fructose: 0.57
-      polyols: 6.768
+      oligos: 6.065
+      fructose: 1.272
+      polyols: 13.429
       lactose: 0.72
     perServing:
-      fructan_g: 1.526
-      gos_g: 0.862
-      excessFructose_g: 0.086
+      fructan_g: 1.002
+      gos_g: 0.591
+      excessFructose_g: 0.191
       lactose_g: 0.72
       sorbitol_g: 0.021
       mannitol_g: 2.686
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.212
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

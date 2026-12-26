@@ -112,3 +112,12 @@ describe('slugifyRecipe / recipeFilename', () => {
     expect(recipeFilename(draft)).toBe('src/content/recipes/spinach-lentil-dahl.md');
   });
 });
+
+describe('canned pulse lines', () => {
+  it('emit canned: true only when set', () => {
+    const md = toRecipeMarkdown({ ...draft, ingredients: [{ raw: '82 g chickpeas, dry', item: 'chickpeas', grams: 82, fdcId: 173756, cooking: 'boiled', canned: true }, { raw: '50 g lentils, dry', item: 'lentils', grams: 50, cooking: 'boiled' }] });
+    const fm = parse(md.split('---')[1]);
+    expect(fm.ingredients[0].canned).toBe(true);
+    expect('canned' in fm.ingredients[1]).toBe(false);
+  });
+});

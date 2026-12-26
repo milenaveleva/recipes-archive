@@ -25,10 +25,10 @@ ingredients:
     fdcId: 81017044
     matchConfidence: medium
     cooking: grilled
-  - raw: 60 ml vegetable broth
+  - raw: 60 ml low-FODMAP vegetable broth
     quantity: 60
     unit: ml
-    item: vegetable broth
+    item: low-FODMAP vegetable broth
     grams: 56
     milliliters: 60
     fdcId: 171583
@@ -167,20 +167,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.149
+    load: 0.033
     ratios:
-      oligos: 0.142
+      oligos: 0.033
       fructose: 0.014
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.027
-      gos_g: 0.001
+      fructan_g: 0.006
+      gos_g: 0
       excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.009
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

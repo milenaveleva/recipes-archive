@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 100 g oyster mushrooms
     group: Ingredients
     quantity: 100
@@ -222,20 +223,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.478
+    load: 8.926
     ratios:
-      oligos: 9.746
+      oligos: 8.926
       fructose: 3.082
-      polyols: 2.382
+      polyols: 4.465
       lactose: 0
     perServing:
-      fructan_g: 1.785
-      gos_g: 0.448
+      fructan_g: 1.652
+      gos_g: 0.341
       excessFructose_g: 0.462
       lactose_g: 0
       sorbitol_g: 0.06
       mannitol_g: 0.893
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.408
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

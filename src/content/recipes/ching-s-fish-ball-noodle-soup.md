@@ -104,11 +104,11 @@ ingredients:
     fdcId: 169997
     matchConfidence: medium
     cooking: boiled
-  - raw: 1.4 l fish stock
+  - raw: 1.4 l low-FODMAP fish stock
     group: For the Broth
     quantity: 1.4
     unit: l
-    item: fish stock
+    item: low-FODMAP fish stock
     grams: 1443.9
     milliliters: 1400
     fdcId: 171606
@@ -239,7 +239,7 @@ nutrition:
     energySources:
       - name: "brown rice vermicelli"
         pct: 29
-      - name: "fish stock"
+      - name: "low-FODMAP fish stock"
         pct: 27
       - name: "skinless haddock fillet"
         pct: 18
@@ -268,23 +268,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 6.562
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.774
     ratios:
-      oligos: 6.417
-      fructose: 0.064
+      oligos: 0.774
+      fructose: 0.042
       polyols: 0.215
       lactose: 0.012
     perServing:
-      fructan_g: 1.223
-      gos_g: 0.075
-      excessFructose_g: 0.01
+      fructan_g: 0.14
+      gos_g: 0.023
+      excessFructose_g: 0.006
       lactose_g: 0.012
       sorbitol_g: 0.043
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.224
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

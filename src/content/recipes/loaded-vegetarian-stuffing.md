@@ -16,10 +16,10 @@ course: Side Dish
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 600 ml vegetable broth
+  - raw: 600 ml low-FODMAP vegetable broth
     quantity: 600
     unit: ml
-    item: vegetable broth
+    item: low-FODMAP vegetable broth
     grams: 560.5
     milliliters: 600
     fdcId: 171583
@@ -217,23 +217,24 @@ nutrition:
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 4.411
+    load: 2.406
     ratios:
-      oligos: 3.16
+      oligos: 2.406
       fructose: 1.18
-      polyols: 1.322
+      polyols: 2.098
       lactose: 0
     perServing:
-      fructan_g: 0.575
-      gos_g: 0.176
+      fructan_g: 0.431
+      gos_g: 0.169
       excessFructose_g: 0.177
       lactose_g: 0
       sorbitol_g: 0.024
-      mannitol_g: 0.505
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 0.42
+      total_g: 1.221
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

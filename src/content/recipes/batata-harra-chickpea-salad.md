@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 500 g potatoes
     group: Ingredients
     quantity: 500
@@ -216,20 +217,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.913
+    load: 16.595
     ratios:
-      oligos: 17.842
-      fructose: 3.374
-      polyols: 0.768
+      oligos: 16.595
+      fructose: 3.482
+      polyols: 0.75
       lactose: 0
     perServing:
-      fructan_g: 3.293
-      gos_g: 0.618
-      excessFructose_g: 0.506
+      fructan_g: 3.09
+      gos_g: 0.457
+      excessFructose_g: 0.522
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.15
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.223
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

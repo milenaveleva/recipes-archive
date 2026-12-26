@@ -52,6 +52,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 4 large cloves garlic, minced
     quantity: 4
     unit: large
@@ -153,20 +154,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.283
+    load: 12.334
     ratios:
-      oligos: 12.904
-      fructose: 2.366
-      polyols: 0.392
+      oligos: 12.334
+      fructose: 2.418
+      polyols: 0.382
       lactose: 0
     perServing:
-      fructan_g: 2.531
-      gos_g: 0.277
-      excessFructose_g: 0.355
+      fructan_g: 2.44
+      gos_g: 0.197
+      excessFructose_g: 0.363
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0.077
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.077
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

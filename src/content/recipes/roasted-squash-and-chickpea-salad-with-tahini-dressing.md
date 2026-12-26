@@ -35,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 100 g baby spinach
     group: Ingredients
     quantity: 100
@@ -192,20 +193,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.452
+    load: 9.656
     ratios:
-      oligos: 4.758
-      fructose: 2.412
+      oligos: 3.803
+      fructose: 2.402
       polyols: 9.656
       lactose: 0.011
     perServing:
-      fructan_g: 0.746
-      gos_g: 0.58
-      excessFructose_g: 0.362
+      fructan_g: 0.593
+      gos_g: 0.447
+      excessFructose_g: 0.36
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 1.931
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.343
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 50 g coconut chips, unsweetened
     group: Main ingredients
     quantity: 50
@@ -215,23 +216,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.243
+    load: 4.019
     ratios:
-      oligos: 5.206
-      fructose: 0.064
+      oligos: 4.019
+      fructose: 0.544
       polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 0.706
-      gos_g: 0.853
-      excessFructose_g: 0.01
+      fructan_g: 0.516
+      gos_g: 0.687
+      excessFructose_g: 0.082
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.286
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

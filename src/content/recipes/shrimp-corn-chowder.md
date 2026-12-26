@@ -43,10 +43,10 @@ ingredients:
     fdcId: 170006
     matchConfidence: medium
     cooking: fried
-  - raw: 1.4 l vegetable stock
+  - raw: 1.4 l low-FODMAP vegetable stock
     quantity: 1.4
     unit: l
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 1307.8
     milliliters: 1400
     fdcId: 171583
@@ -77,6 +77,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: ½ celery stalk, halved crosswise
     quantity: 0.5
@@ -86,6 +87,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 2 tbsp basil, fresh, minced
     quantity: 2
@@ -191,23 +193,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.557
+    load: 2
     ratios:
-      oligos: 2.557
+      oligos: 0.448
       fructose: 0.848
       polyols: 1.152
       lactose: 0
     perServing:
-      fructan_g: 0.473
-      gos_g: 0.038
+      fructan_g: 0.068
+      gos_g: 0.021
       excessFructose_g: 0.127
       lactose_g: 0
       sorbitol_g: 0.23
-      mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 0.053
+      total_g: 0.501
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

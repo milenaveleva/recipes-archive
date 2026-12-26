@@ -215,11 +215,11 @@ ingredients:
     fdcId: 169260
     matchConfidence: high
     cooking: boiled
-  - raw: 720 ml vegetable stock
+  - raw: 720 ml low-FODMAP vegetable stock
     group: Gumbo
     quantity: 720
     unit: ml
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 672.6
     milliliters: 720
     fdcId: 171583
@@ -272,6 +272,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 10 g flat-leaf parsley, chopped
     group: Gumbo
     quantity: 10
@@ -282,11 +283,11 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp hot sauce, to serve (optional)
+  - raw: 1 tsp low-FODMAP hot sauce, to serve (optional)
     group: Optional Additions
     quantity: 1
     unit: tsp
-    item: hot sauce, to serve
+    item: low-FODMAP hot sauce, to serve
     note: optional
     grams: 4.8
     milliliters: 4.92892
@@ -369,23 +370,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 9.649
+    load: 5.608
     ratios:
-      oligos: 7.769
-      fructose: 3.495
-      polyols: 0.267
+      oligos: 5.608
+      fructose: 3.945
+      polyols: 0.417
       lactose: 0
     perServing:
-      fructan_g: 1.491
-      gos_g: 0.125
-      excessFructose_g: 0.524
+      fructan_g: 1.081
+      gos_g: 0.082
+      excessFructose_g: 0.592
       lactose_g: 0
       sorbitol_g: 0.023
       mannitol_g: 0.083
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.862
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

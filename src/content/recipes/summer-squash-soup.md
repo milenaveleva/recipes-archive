@@ -116,10 +116,10 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 L vegetable stock
+  - raw: 1 L low-FODMAP vegetable stock
     quantity: 1
     unit: L
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 934.1
     milliliters: 1000
     fdcId: 171583
@@ -227,23 +227,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 7.887
+    load: 3.003
     ratios:
-      oligos: 5.586
-      fructose: 4.138
-      polyols: 0.464
+      oligos: 2.148
+      fructose: 2.989
+      polyols: 0.45
       lactose: 0
     perServing:
-      fructan_g: 1.075
-      gos_g: 0.054
-      excessFructose_g: 0.621
+      fructan_g: 0.413
+      gos_g: 0.029
+      excessFructose_g: 0.448
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0.09
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.983
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

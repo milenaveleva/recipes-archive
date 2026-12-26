@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 8 corn tortillas (about 200 g)
     group: Flautas
     quantity: 8
@@ -208,20 +209,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.69
+    load: 7.758
     ratios:
-      oligos: 8.554
-      fructose: 0.186
+      oligos: 7.758
+      fructose: 0.182
       polyols: 0.011
       lactose: 0.074
     perServing:
-      fructan_g: 1.494
-      gos_g: 0.464
-      excessFructose_g: 0.028
+      fructan_g: 1.374
+      gos_g: 0.35
+      excessFructose_g: 0.027
       lactose_g: 0.074
       sorbitol_g: 0.002
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.827
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

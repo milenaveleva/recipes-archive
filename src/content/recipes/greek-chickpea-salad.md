@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 medium red onion
     quantity: 1
     unit: medium
@@ -196,20 +197,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.419
+    load: 6.979
     ratios:
-      oligos: 7.701
+      oligos: 6.979
       fructose: 1.115
       polyols: 0.313
       lactose: 0.008
     perServing:
-      fructan_g: 1.396
-      gos_g: 0.343
+      fructan_g: 1.279
+      gos_g: 0.25
       excessFructose_g: 0.167
       lactose_g: 0.008
       sorbitol_g: 0
       mannitol_g: 0.063
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.766
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

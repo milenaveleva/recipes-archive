@@ -34,6 +34,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 tsp za'atar
     quantity: 2
     unit: tsp
@@ -151,23 +152,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.428
+    load: 2.948
     ratios:
-      oligos: 3.518
-      fructose: 1.741
+      oligos: 2.948
+      fructose: 1.74
       polyols: 0.072
       lactose: 0.008
     perServing:
-      fructan_g: 0.602
-      gos_g: 0.38
+      fructan_g: 0.511
+      gos_g: 0.301
       excessFructose_g: 0.261
       lactose_g: 0.008
       sorbitol_g: 0.014
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.095
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

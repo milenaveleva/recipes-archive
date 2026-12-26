@@ -95,6 +95,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 1/2 tbsp nutritional yeast
     group: For blending
     quantity: 2.5
@@ -253,20 +254,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.891
+    load: 18.963
     ratios:
-      oligos: 19.556
-      fructose: 2.564
-      polyols: 16.104
+      oligos: 18.963
+      fructose: 2.403
+      polyols: 16.094
       lactose: 0
     perServing:
-      fructan_g: 3.663
-      gos_g: 0.541
-      excessFructose_g: 0.385
+      fructan_g: 3.569
+      gos_g: 0.463
+      excessFructose_g: 0.36
       lactose_g: 0
-      sorbitol_g: 0.002
+      sorbitol_g: 0.004
       mannitol_g: 3.219
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 7.615
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

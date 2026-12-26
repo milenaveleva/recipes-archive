@@ -26,6 +26,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 chili pepper
     group: Ingredients
     quantity: 1
@@ -182,20 +183,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.238
+    load: 22.914
     ratios:
-      oligos: 25.197
-      fructose: 2.043
+      oligos: 22.914
+      fructose: 2.309
       polyols: 0.041
       lactose: 0
     perServing:
-      fructan_g: 4.557
-      gos_g: 1.108
-      excessFructose_g: 0.306
+      fructan_g: 4.192
+      gos_g: 0.808
+      excessFructose_g: 0.346
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.355
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

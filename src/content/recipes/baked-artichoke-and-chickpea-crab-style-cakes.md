@@ -35,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: ½ medium zucchini, coarsely grated
     quantity: 0.5
     unit: medium
@@ -165,20 +166,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 93.819
+    load: 92.389
     ratios:
-      oligos: 92.959
+      oligos: 92.389
       fructose: 0.545
       polyols: 0.001
       lactose: 1.174
     perServing:
-      fructan_g: 14.591
-      gos_g: 4.223
+      fructan_g: 14.499
+      gos_g: 4.144
       excessFructose_g: 0.082
       lactose_g: 1.174
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 19.899
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 60 g whole-wheat flour
     quantity: 60
     unit: g
@@ -153,23 +154,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 6.015
+    load: 4.033
     ratios:
-      oligos: 5.618
-      fructose: 0.794
-      polyols: 0
+      oligos: 4.033
+      fructose: 0.169
+      polyols: 0.027
       lactose: 0
     perServing:
-      fructan_g: 0.963
-      gos_g: 0.711
-      excessFructose_g: 0.119
+      fructan_g: 0.71
+      gos_g: 0.496
+      excessFructose_g: 0.025
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.005
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.236
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

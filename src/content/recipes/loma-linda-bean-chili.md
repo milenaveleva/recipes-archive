@@ -20,6 +20,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 85 g white beans, dry
     quantity: 85
     unit: g
@@ -29,6 +30,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 180 g canned sweetcorn, drained
     quantity: 180
     unit: g
@@ -258,20 +260,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.906
+    load: 12.698
     ratios:
-      oligos: 13.886
-      fructose: 1.153
+      oligos: 12.698
+      fructose: 1.235
       polyols: 0.888
       lactose: 0
     perServing:
-      fructan_g: 2.537
-      gos_g: 0.579
-      excessFructose_g: 0.173
+      fructan_g: 2.348
+      gos_g: 0.417
+      excessFructose_g: 0.185
       lactose_g: 0
       sorbitol_g: 0.178
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.128
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

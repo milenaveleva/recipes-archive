@@ -26,6 +26,7 @@ ingredients:
     fdcId: 86001805
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 medium onion, diced
     quantity: 1
     unit: medium
@@ -276,20 +277,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.928
+    load: 18.14
     ratios:
-      oligos: 19.795
-      fructose: 0.155
+      oligos: 18.14
+      fructose: 0.173
       polyols: 0.11
       lactose: 0
     perServing:
-      fructan_g: 3.129
-      gos_g: 1.254
-      excessFructose_g: 0.023
+      fructan_g: 2.923
+      gos_g: 1.138
+      excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.11
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

@@ -76,10 +76,10 @@ ingredients:
     fdcId: 168421
     matchConfidence: medium
     cooking: boiled
-  - raw: 680 g marinara sauce
+  - raw: 680 g low-FODMAP marinara sauce
     quantity: 680
     unit: g
-    item: marinara sauce
+    item: low-FODMAP marinara sauce
     grams: 680
     fdcId: 171597
     matchConfidence: high
@@ -187,23 +187,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 9.136
+    load: 5.119
     ratios:
-      oligos: 3.175
-      fructose: 0.491
-      polyols: 6.49
-      lactose: 1.135
+      oligos: 1.318
+      fructose: 0.666
+      polyols: 5.119
+      lactose: 1.285
     perServing:
-      fructan_g: 0.73
-      gos_g: 0.076
-      excessFructose_g: 0.074
-      lactose_g: 1.135
+      fructan_g: 0.268
+      gos_g: 0.052
+      excessFructose_g: 0.1
+      lactose_g: 1.285
       sorbitol_g: 0.016
-      mannitol_g: 1.282
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 1.024
+      total_g: 2.744
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

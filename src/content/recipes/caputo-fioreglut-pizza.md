@@ -66,11 +66,11 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 360 ml tomato sauce
+  - raw: 360 ml low-FODMAP tomato sauce
     group: Sauce & Toppings
     quantity: 360
     unit: ml
-    item: tomato sauce
+    item: low-FODMAP tomato sauce
     grams: 372.8
     milliliters: 360
     fdcId: 169074
@@ -183,23 +183,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.549
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.952
     ratios:
-      oligos: 0.986
-      fructose: 0.107
-      polyols: 0.067
+      oligos: 0.303
+      fructose: 0.545
+      polyols: 0.072
       lactose: 0.952
     perServing:
-      fructan_g: 0.138
-      gos_g: 0.09
-      excessFructose_g: 0.016
+      fructan_g: 0.008
+      gos_g: 0.079
+      excessFructose_g: 0.082
       lactose_g: 0.952
-      sorbitol_g: 0.013
+      sorbitol_g: 0.014
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.135
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

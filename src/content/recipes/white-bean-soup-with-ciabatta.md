@@ -24,6 +24,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 tomato
     quantity: 1
     item: tomato
@@ -191,20 +192,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.367
+    load: 19.833
     ratios:
-      oligos: 21.062
-      fructose: 2.601
+      oligos: 19.833
+      fructose: 2.587
       polyols: 0
       lactose: 0.009
     perServing:
-      fructan_g: 3.897
-      gos_g: 0.689
-      excessFructose_g: 0.39
+      fructan_g: 3.699
+      gos_g: 0.531
+      excessFructose_g: 0.388
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.627
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

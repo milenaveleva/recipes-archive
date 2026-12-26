@@ -135,6 +135,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 145 g kidney beans, dry
     quantity: 145
     unit: g
@@ -144,6 +145,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 200 ml water
     quantity: 200
     unit: ml
@@ -235,20 +237,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.927
+    load: 12.497
     ratios:
-      oligos: 14.216
-      fructose: 4.685
-      polyols: 0.737
+      oligos: 12.497
+      fructose: 5.564
+      polyols: 1.3
       lactose: 0
     perServing:
-      fructan_g: 2.536
-      gos_g: 0.802
-      excessFructose_g: 0.703
+      fructan_g: 2.263
+      gos_g: 0.567
+      excessFructose_g: 0.835
       lactose_g: 0
       sorbitol_g: 0.035
       mannitol_g: 0.26
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.959
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central

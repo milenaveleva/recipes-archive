@@ -108,11 +108,11 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1/4 tsp garlic-flavour seasoning
+  - raw: 1/4 tsp low-FODMAP garlic-flavour seasoning
     group: Sauce & Toppings
     quantity: 0.25
     unit: tsp
-    item: garlic-flavour seasoning
+    item: low-FODMAP garlic-flavour seasoning
     milliliters: 1.23223
     fdcId: 93000519
     matchConfidence: medium
@@ -197,10 +197,10 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.723
+    load: 1.057
     ratios:
       oligos: 1.057
       fructose: 0.8
@@ -213,7 +213,8 @@ nutrition:
       lactose_g: 0.532
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.967
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

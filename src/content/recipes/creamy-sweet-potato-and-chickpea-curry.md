@@ -34,6 +34,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 400 ml reduced-fat coconut milk
     group: Curry base
     quantity: 400
@@ -230,20 +231,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.172
+    load: 11.892
     ratios:
-      oligos: 13.099
-      fructose: 2.145
+      oligos: 11.892
+      fructose: 2.139
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.379
-      gos_g: 0.628
-      excessFructose_g: 0.322
+      fructan_g: 2.183
+      gos_g: 0.467
+      excessFructose_g: 0.321
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.972
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

@@ -27,6 +27,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 400 g pumpkin
     group: Main ingredients
     quantity: 400
@@ -227,20 +228,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.311
+    load: 9.164
     ratios:
-      oligos: 9.842
-      fructose: 2.957
-      polyols: 3.98
+      oligos: 9.164
+      fructose: 2.951
+      polyols: 3.979
       lactose: 0
     perServing:
-      fructan_g: 1.696
-      gos_g: 0.505
-      excessFructose_g: 0.444
+      fructan_g: 1.619
+      gos_g: 0.384
+      excessFructose_g: 0.443
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.796
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.242
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central

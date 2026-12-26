@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 red kapia pepper
     group: Main ingredients
     quantity: 1
@@ -173,20 +174,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.972
+    load: 8.127
     ratios:
-      oligos: 8.698
-      fructose: 0.287
+      oligos: 8.127
+      fructose: 0.702
       polyols: 0.067
       lactose: 0.196
     perServing:
-      fructan_g: 1.623
-      gos_g: 0.309
-      excessFructose_g: 0.043
+      fructan_g: 1.532
+      gos_g: 0.23
+      excessFructose_g: 0.105
       lactose_g: 0.196
       sorbitol_g: 0.013
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.076
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

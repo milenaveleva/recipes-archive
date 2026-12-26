@@ -705,7 +705,7 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
       key: 'fodmap',
       label: 'FODMAP',
       blurb:
-        'Fermentable carbohydrates per serving (FODMAPs), each group read against the Monash cut-offs of Varney 2017: fructans and GOS (oligosaccharides), fructose in excess of glucose, the polyols sorbitol and mannitol, and lactose. Fructose and polyols both draw water into the gut, so they add up; the other groups add half. “Low FODMAP” means every group is within its cut-off. Pasta and pulses boiled and drained lose part of their fructans and GOS to the water. Shown as the serving’s load in multiples of the cut-off: 1× or less is at the limit, 14× is fourteen times it. The ring is green when low, amber when moderate and red when high; it fills up to 10×. An estimate from published values, many borrowed from similar foods; tolerance differs a lot between people and groups.',
+        'Fermentable carbohydrates per serving (FODMAPs), each group read against the Monash cut-offs of Varney 2017: fructans and GOS (oligosaccharides), fructose in excess of glucose, sorbitol and mannitol (each, and the two together), and lactose. “Low FODMAP” means every group is within its cut-off, and excess fructose and sorbitol, which are absorbed through the same route, within theirs taken together; no other groups are added up, because no rule for combining them has been tested. Pasta and pulses boiled and drained, and pulses bought canned, lose part of their fructans and GOS to the water. Shown as the serving’s largest load in multiples of its cut-off: 1× or less is within it, 14× is fourteen times it. The ring is green when low, amber when moderate and red when high; it fills up to 10×. An estimate from published values, many borrowed from similar foods; tolerance differs a lot between people and groups.',
       ...dial(fodmapRatingOf(fm), fm?.rating != null ? fodmapCaption(fm) : undefined),
       ...(fm?.rating != null && fm.load != null
         ? { value: fodmapLoadLabel(fm.load), ariaValue: `${fodmapLoadLabel(fm.load).replace('×', '').replace('<', 'less than ')} times the cut-off`, fill: Math.min(1, fm.load / 10) }
@@ -735,7 +735,7 @@ export function fodmapCaption(fm: { lowFodmap?: boolean | null; ratios?: Record<
     .filter(([, r]) => r != null && r > 1)
     .sort((a, b) => (b[1] ?? 0) - (a[1] ?? 0))
     .map(([k]) => FODMAP_GROUP_LABELS[k] ?? k);
-  return over.length ? `Over: ${over.join(', ')}` : 'Several groups add up';
+  return over.length ? `Over: ${over.join(', ')}` : 'Over: fructose + sorbitol together';
 }
 
 /** Whether a nutrition block carries any of the scored figures. Gates the detail-page

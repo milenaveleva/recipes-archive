@@ -85,6 +85,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 360 ml water
     group: Pantry staples
     quantity: 360
@@ -178,23 +179,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.306
+    load: 4.471
     ratios:
-      oligos: 5.145
-      fructose: 0.253
+      oligos: 4.471
+      fructose: 0.689
       polyols: 0.07
       lactose: 0
     perServing:
-      fructan_g: 0.883
-      gos_g: 0.358
-      excessFructose_g: 0.038
+      fructan_g: 0.776
+      gos_g: 0.265
+      excessFructose_g: 0.103
       lactose_g: 0
       sorbitol_g: 0.014
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.158
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

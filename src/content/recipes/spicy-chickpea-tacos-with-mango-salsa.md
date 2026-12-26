@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 6 small corn tortillas
     group: Tacos and spiced chickpeas
     quantity: 6
@@ -199,20 +200,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.892
+    load: 18.43
     ratios:
-      oligos: 13.811
-      fructose: 17.918
+      oligos: 12.564
+      fructose: 18.362
       polyols: 0.068
       lactose: 0
     perServing:
-      fructan_g: 2.492
-      gos_g: 0.612
-      excessFructose_g: 2.688
+      fructan_g: 2.29
+      gos_g: 0.451
+      excessFructose_g: 2.754
       lactose_g: 0
       sorbitol_g: 0.014
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.509
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

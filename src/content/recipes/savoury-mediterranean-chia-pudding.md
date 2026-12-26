@@ -52,6 +52,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 55 g cucumber, grated and squeezed dry
     quantity: 55
     unit: g
@@ -193,20 +194,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.978
+    load: 8.834
     ratios:
-      oligos: 9.604
-      fructose: 1.291
-      polyols: 0.329
+      oligos: 8.834
+      fructose: 1.282
+      polyols: 0.275
       lactose: 3.13
     perServing:
-      fructan_g: 1.326
-      gos_g: 1.281
-      excessFructose_g: 0.194
+      fructan_g: 1.203
+      gos_g: 1.173
+      excessFructose_g: 0.192
       lactose_g: 3.13
       sorbitol_g: 0.011
       mannitol_g: 0.055
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.764
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

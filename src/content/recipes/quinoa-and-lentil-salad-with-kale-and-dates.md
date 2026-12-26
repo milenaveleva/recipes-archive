@@ -24,6 +24,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 320 g quinoa, dry
     quantity: 320
     unit: g
@@ -195,23 +196,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.726
+    load: 2.03
     ratios:
-      oligos: 2.28
-      fructose: 0.411
-      polyols: 0.48
+      oligos: 2.03
+      fructose: 0.415
+      polyols: 0.586
       lactose: 0
     perServing:
-      fructan_g: 0.265
-      gos_g: 0.401
+      fructan_g: 0.238
+      gos_g: 0.353
       excessFructose_g: 0.062
       lactose_g: 0
       sorbitol_g: 0.117
       mannitol_g: 0.075
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.846
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

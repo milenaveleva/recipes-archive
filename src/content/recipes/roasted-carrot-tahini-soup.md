@@ -59,10 +59,10 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 960 ml vegetable stock, divided
+  - raw: 960 ml low-FODMAP vegetable stock, divided
     quantity: 960
     unit: ml
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     note: divided
     grams: 896.7
     milliliters: 960
@@ -228,23 +228,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.318
+    load: 4.727
     ratios:
-      oligos: 7.278
-      fructose: 0.38
+      oligos: 4.727
+      fructose: 0.368
       polyols: 1.7
       lactose: 0
     perServing:
-      fructan_g: 1.319
-      gos_g: 0.278
-      excessFructose_g: 0.057
+      fructan_g: 0.829
+      gos_g: 0.257
+      excessFructose_g: 0.055
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.34
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.482
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

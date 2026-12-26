@@ -15,19 +15,19 @@ course: Condiment
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 1 tbsp garlic seasoning
+  - raw: 1 tbsp low-FODMAP garlic seasoning
     quantity: 1
     unit: tbsp
-    item: garlic seasoning
+    item: low-FODMAP garlic seasoning
     milliliters: 14.7868
     fdcId: 93000519
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 tbsp onion seasoning
+  - raw: 1 tbsp low-FODMAP onion seasoning
     quantity: 1
     unit: tbsp
-    item: onion seasoning
+    item: low-FODMAP onion seasoning
     grams: 7.2
     milliliters: 14.7868
     fdcId: 9000112
@@ -193,20 +193,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.013
+    load: 0.069
     ratios:
       oligos: 0.002
-      fructose: 0.005
+      fructose: 0.061
       polyols: 0.008
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.002
+      excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.011
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

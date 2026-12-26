@@ -51,10 +51,10 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp lemon and herb seasoning
+  - raw: ½ tsp low-FODMAP lemon and herb seasoning
     quantity: 0.5
     unit: tsp
-    item: lemon and herb seasoning
+    item: low-FODMAP lemon and herb seasoning
     milliliters: 2.46446
     fdcId: 93000519
     matchConfidence: medium
@@ -193,23 +193,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.607
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.97
     ratios:
-      oligos: 0.773
+      oligos: 0.162
       fructose: 0.97
       polyols: 0.25
       lactose: 0
     perServing:
-      fructan_g: 0.146
-      gos_g: 0.009
+      fructan_g: 0.027
+      gos_g: 0.005
       excessFructose_g: 0.146
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.05
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.228
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

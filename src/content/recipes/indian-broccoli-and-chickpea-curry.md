@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 400 g broccoli florets
     group: Curry base
     quantity: 400
@@ -229,20 +230,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.715
+    load: 9.904
     ratios:
-      oligos: 10.908
-      fructose: 3.403
+      oligos: 9.904
+      fructose: 3.397
       polyols: 2
       lactose: 0.21
     perServing:
-      fructan_g: 1.833
-      gos_g: 0.68
-      excessFructose_g: 0.511
+      fructan_g: 1.671
+      gos_g: 0.546
+      excessFructose_g: 0.51
       lactose_g: 0.21
       sorbitol_g: 0.4
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.336
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

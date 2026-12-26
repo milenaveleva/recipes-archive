@@ -103,6 +103,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 30 g parsley, fresh
     group: Main ingredients
     quantity: 30
@@ -244,20 +245,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.353
+    load: 16.545
     ratios:
-      oligos: 17.916
-      fructose: 1.385
+      oligos: 16.545
+      fructose: 1.355
       polyols: 0.011
       lactose: 1.478
     perServing:
-      fructan_g: 3.3
-      gos_g: 0.698
-      excessFructose_g: 0.208
+      fructan_g: 3.08
+      gos_g: 0.511
+      excessFructose_g: 0.203
       lactose_g: 1.478
       sorbitol_g: 0.002
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.274
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

@@ -22,7 +22,7 @@ import type { FoodRecord } from './match';
 import { applyCooking, cookingApplies, isCookingMethod, type CookingMethod } from './cooking';
 import type { NutrientVector, ResolvedIngredient } from './types';
 import { PREPS, type Prep } from './fii';
-import { computeFodmap, type FodmapLine, type FodmapResult, type FodmapTable } from './fodmap';
+import { computeFodmap, fodmapKey, type FodmapLine, type FodmapResult, type FodmapTable } from './fodmap';
 import { juiceIngredient, juicedGrams } from './juice';
 
 const isPrep = (v: unknown): v is Prep => typeof v === 'string' && (PREPS as readonly string[]).includes(v);
@@ -107,6 +107,10 @@ export interface StoredScoringIngredient {
   prep?: Prep | null;
   /** Whether the water the food boiled in stays in the dish or is poured off (FODMAP retention). */
   liquid?: 'kept' | 'drained' | null;
+  /** The pulse was bought canned (FODMAP retention of a drained canned pulse). */
+  canned?: boolean | null;
+  /** An excluded aromatic simmered in the dish's liquid and lifted out: counted by the FODMAP estimate only. */
+  infused?: boolean | null;
 }
 
 /** Pick the scoring fields from a stored frontmatter ingredient — shared by the
@@ -125,6 +129,8 @@ export function storedScoringFields(ing: Record<string, unknown>): StoredScoring
     starchForm: ing.starchForm === 'dough' ? 'dough' : undefined,
     prep: isPrep(ing.prep) ? ing.prep : undefined,
     liquid: ing.liquid === 'kept' || ing.liquid === 'drained' ? ing.liquid : undefined,
+    canned: ing.canned === true ? true : undefined,
+    infused: ing.infused === true ? true : undefined,
   };
 }
 
@@ -220,8 +226,8 @@ export function fodmapFor(
 ): FodmapResult | null {
   const lines: FodmapLine[] = [];
   for (const ing of ingredients) {
-    if (ing.excludeFromNutrition || ing.fdcId == null || !(ing.grams && ing.grams > 0)) continue;
-    const e = table[String(ing.fdcId)];
+    if ((ing.excludeFromNutrition && !ing.infused) || ing.fdcId == null || !(ing.grams && ing.grams > 0)) continue;
+    const e = table[fodmapKey(table, ing.fdcId, `${ing.raw ?? ''} ${ing.item ?? ''}`)];
     if (!e) return null;
     const [fructan_g, gos_g, fructose_g, glucose_g, lactose_g, sorbitol_g, mannitol_g] = e.v;
     lines.push({
@@ -230,6 +236,7 @@ export function fodmapFor(
       foodClass: e.c,
       cooking: ing.cooking ?? null,
       liquid: ing.liquid ?? null,
+      canned: ing.canned === true,
     });
   }
   return computeFodmap(lines, servings);

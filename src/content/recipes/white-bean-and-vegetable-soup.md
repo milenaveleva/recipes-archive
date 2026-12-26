@@ -44,6 +44,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 2 medium carrots, peeled
     quantity: 2
     unit: medium
@@ -211,20 +212,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.779
+    load: 11.35
     ratios:
-      oligos: 13.249
-      fructose: 0.758
-      polyols: 0.302
+      oligos: 11.35
+      fructose: 1.08
+      polyols: 0.244
       lactose: 0
     perServing:
-      fructan_g: 2.343
-      gos_g: 0.881
-      excessFructose_g: 0.114
+      fructan_g: 2.042
+      gos_g: 0.616
+      excessFructose_g: 0.162
       lactose_g: 0
       sorbitol_g: 0.012
       mannitol_g: 0.049
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.881
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

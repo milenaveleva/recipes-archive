@@ -173,6 +173,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 121 g quinoa, dry
     group: Bowl
     quantity: 121
@@ -269,23 +270,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.194
+    load: 3.081
     ratios:
-      oligos: 3.485
-      fructose: 0.704
-      polyols: 0.714
+      oligos: 3.081
+      fructose: 0.88
+      polyols: 0.795
       lactose: 0
     perServing:
-      fructan_g: 0.609
-      gos_g: 0.375
-      excessFructose_g: 0.106
+      fructan_g: 0.544
+      gos_g: 0.319
+      excessFructose_g: 0.132
       lactose_g: 0
       sorbitol_g: 0.159
       mannitol_g: 0.127
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.281
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

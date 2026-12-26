@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 87 g red kidney beans, dry
     group: Main ingredients
     quantity: 87
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 cucumber
     group: Main ingredients
     quantity: 1
@@ -202,20 +204,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.636
+    load: 8.32
     ratios:
-      oligos: 9.5
-      fructose: 1.898
+      oligos: 8.32
+      fructose: 1.893
       polyols: 0.375
       lactose: 0
     perServing:
-      fructan_g: 1.699
-      gos_g: 0.54
-      excessFructose_g: 0.285
+      fructan_g: 1.51
+      gos_g: 0.38
+      excessFructose_g: 0.284
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.075
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.249
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

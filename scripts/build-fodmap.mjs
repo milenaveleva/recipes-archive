@@ -51,6 +51,7 @@ import { fileURLToPath } from 'node:url';
 import { speciesOf, FAMILY_FALLBACK, SPECIES } from './lib/fodmap/species.mjs';
 import { compositeOf, INGREDIENTS } from './lib/fodmap/composites.mjs';
 import { freezeCategoryDefaults, categoryDefault, categoryKey, serializeCategoryDefaults } from './lib/fodmap/category.mjs';
+import { SOURCES } from './lib/tables/contract.mjs';
 
 const HERE = fileURLToPath(new URL('.', import.meta.url));
 const log = (s) => writeSync(2, `${s}\n`);
@@ -187,8 +188,14 @@ for (const f of merged) {
   for (const field of FIELDS) {
     const v = f.per100g[field];
     if (v == null || isPartial(f, field) || statedQuality(f, field)) continue;
-    const e = { dm: v / (100 - w), ref: sourceOf(f, field), cooked: COOKED_NAME.test(f.name) };
+    const e = { dm: v / (100 - w), share: (100 - w) / 100, ref: sourceOf(f, field), cooked: COOKED_NAME.test(f.name) };
     if (f.sp) { push(pools.species, f.sp.id, field, e); push(pools.family, f.sp.family, field, e); }
+  }
+  // Fructose and glucose lend only as a pair measured on one sample.
+  const pf = f.per100g.fructose_g, pg = f.per100g.glucose_g;
+  if (f.sp && pf != null && pg != null && sourceOf(f, 'fructose_g') === sourceOf(f, 'glucose_g') && !statedQuality(f, 'fructose_g') && !statedQuality(f, 'glucose_g')) {
+    const e = { f: pf / (100 - w), g: pg / (100 - w), share: (100 - w) / 100, ref: sourceOf(f, 'fructose_g'), cooked: COOKED_NAME.test(f.name) };
+    push(pools.species, f.sp.id, 'sugars', e); push(pools.family, f.sp.family, 'sugars', e);
   }
 }
 for (const l of lit) {
@@ -197,27 +204,65 @@ for (const l of lit) {
   const w = litWater(l);
   const cooked = COOKED_STATES.has(l.state);
   for (const [field, v] of Object.entries(l.v)) {
-    const e = { dm: v / (100 - w), ref: l.ref, cooked };
+    const e = { dm: v / (100 - w), share: (100 - w) / 100, ref: l.ref, cooked };
     if (l.sp) { push(pools.species, l.sp.id, field, e); push(pools.family, l.sp.family, field, e); }
   }
+  if (l.sp && l.v.fructose_g != null && l.v.glucose_g != null) {
+    const e = { f: l.v.fructose_g / (100 - w), g: l.v.glucose_g / (100 - w), share: (100 - w) / 100, ref: l.ref, cooked };
+    push(pools.species, l.sp.id, 'sugars', e); push(pools.family, l.sp.family, 'sugars', e);
+  }
 }
-/** Median per g dry matter of a pool, preferring uncooked values; null when empty. */
+/**
+ * Median per g dry matter of a pool, preferring uncooked values, with the donors' median dry
+ * share; null when empty. `refs` are the independent sources (tables and papers) behind it.
+ */
 function pooled(entries) {
   if (!entries?.length) return null;
   const raw = entries.filter((e) => !e.cooked);
   const use = raw.length ? raw : entries;
   const refs = [...new Set(use.map((e) => e.ref.split(':')[0]))].sort();
-  return { dm: median(use.map((e) => e.dm)), n: use.length, refs };
+  return { dm: median(use.map((e) => e.dm)), share: median(use.map((e) => e.share)), n: use.length, refs };
 }
+/**
+ * The donor pair of a fructose + glucose pool: the one donor whose excess fructose per g dry
+ * matter is the median (the lower middle one of an even count), so the two values come from one
+ * sample and the excess is one that was measured.
+ */
+function pooledPair(entries) {
+  if (!entries?.length) return null;
+  const raw = entries.filter((e) => !e.cooked);
+  const use = (raw.length ? raw : entries).slice().sort((a, b) => (a.f - a.g) - (b.f - b.g) || a.ref.localeCompare(b.ref));
+  const e = use[(use.length - 1) >> 1];
+  const refs = [...new Set(use.map((x) => x.ref.split(':')[0]))].sort();
+  return { f: e.f, g: e.g, share: e.share, n: use.length, refs, donor: e.ref };
+}
+/**
+ * The dry share a borrowed value is scaled to: the food's own, except that a fresh food borrowing
+ * from a wetter relative is lifted at most twice the donors' dry share (a high-dry-matter variety
+ * does not hold proportionally more of every component); a dried, flour or powder form of the
+ * same food scales fully.
+ */
+const DM_CAP = 2;
+function scaledShare(f, dmShare, donorShare) {
+  const dryForm = DRY_NAME.test(f.name) || (f.per100g.water_g != null && f.per100g.water_g < 30);
+  return !dryForm && donorShare > 0 && dmShare > DM_CAP * donorShare ? DM_CAP * donorShare : dmShare;
+}
+/** A borrowed value's quality: one independent source is a single-source estimate. */
+const borrowQuality = (refs) => (refs.length < 2 ? 'single-source' : 'borrowed');
 
 // --- none by nature
 const ANIMAL = /Finfish|Shellfish|Pork|Beef|Poultry|Lamb|Sausages|Egg/;
 const isDairy = (f) => /Dairy/.test(f.category ?? '') && !/substitute/i.test(f.category ?? '') && !/\beggs?\b/i.test(f.name);
 const isEgg = (f) => /\beggs?\b|\byolk|\balbumen/i.test(f.name) && /Dairy|Egg/.test(f.category ?? '');
 const MILKY = /\b(milk|cream|cheese|butter|yog(h)?urt|yogourt|whey|ghee|kefir|curd|quark|skyr|lactose)\b/i;
-const INERT = /^((common|table|sea|kosher|rock|iodi[sz]ed|himalayan|flaky) )?salt\b|^(water|mineral water|beverages, water|sugar|white sugar|granulated sugar|cane sugar|caster sugar|icing sugar|powdered sugar|gelatin|baking soda|sodium bicarbonate|cream of tartar|vodka|gin|whisky|whiskey|rum|brandy|shochu|spirits?)\b/i;
-// Purified compounds and starches: the extraction leaves no oligosaccharides or polyols.
-const PURIFIED = /\b(protein isolate|collagen|creatine|liquid smoke|(arrowroot|tapioca) (flour|starch|powder)|psyllium)\b/i;
+const INERT = /^((common|table|sea|kosher|rock|iodi[sz]ed|himalayan|flaky) )?salt\b|^(water|mineral water|beverages, water|sugar|white sugar|granulated sugar|cane sugar|caster sugar|icing sugar|powdered sugar|gelatin|vodka|gin|whisky|whiskey|rum|brandy|shochu|spirits?)\b|^(leavening agents?, )?(baking soda|bicarbonate of soda|sodium bicarbonate|baking powder|cream of tartar)\b/i;
+// Purified compounds and starches: the extraction leaves no oligosaccharides or polyols. Baking
+// powder's starch carrier is such a starch.
+const PURIFIED = /\b(protein isolate|collagen|creatine|liquid smoke|(arrowroot|tapioca) (flour|starch|powder)|corn ?starch|(maize|corn|potato|rice|wheat|pea) starch|psyllium)\b/i;
+// A flavouring extract (vanilla, almond, peppermint) is the flavour taken up in alcohol and water,
+// used by the teaspoon: it carries none of the plant's oligosaccharides or polyols, and its sugars
+// are the sugar added to it.
+const EXTRACT = /\b(vanilla|almond|peppermint|mint|lemon|orange|coffee|rum|anise) (extract|essence)\b|\bextract, (vanilla|almond|peppermint)\b|^vanilla extract\b/i;
 function zeroReason(f, field) {
   const cat = f.category ?? '';
   if (field === 'lactose_g' && !isDairy(f) && !MILKY.test(f.name)) return 'non-dairy';
@@ -225,9 +270,14 @@ function zeroReason(f, field) {
   if (!PLANT_ONLY.includes(field)) {
     if (field !== 'lactose_g' && (ANIMAL.test(cat) || isEgg(f) || /Fats and Oils/.test(cat))) return 'animal or fat';
     if (INERT.test(f.name) || /\b(collagen|creatine|liquid smoke)\b/i.test(f.name)) return 'inert';
+    if (EXTRACT.test(f.name) && (field === 'fructose_g' || field === 'glucose_g')) return 'extract';
     return null;
   }
   if (PURIFIED.test(f.name)) return 'purified';
+  if (EXTRACT.test(f.name)) return 'extract';
+  // Yeast is a fungus: it makes no fructans or raffinose-family oligosaccharides (its invertase
+  // and the brewing break the plant ones down).
+  if ((field === 'fructan_g' || field === 'gos_g') && f.sp?.id === 'yeast') return 'fungal';
   // Koji fermentation hydrolyses the soybean's raffinose and stachyose (fermented soybeans fall
   // below detection, Sarkar 1997), so miso and doenjang keep no GOS.
   if (field === 'gos_g' && FERMENTED_SOY_PASTE.test(f.name) && !/\bpickled\b/i.test(f.name)) return 'fermented';
@@ -240,11 +290,12 @@ function zeroReason(f, field) {
 const FERMENTED_SOY_PASTE = /\b(miso|doenjang|soybean paste)\b/i;
 
 const GRAIN_FAMILIES = new Set(['wheat', 'rice', 'oat', 'maize', 'millet', 'pseudocereal', 'gluten']);
-/** pasta | grain | pulse | nut | other (src/core/fodmap.ts FodmapFoodClass). */
+/** pasta | grain | pulse | pulse-product | nut | other (src/core/fodmap.ts FodmapFoodClass). */
 function classOf(f) {
   if (f.sp && (f.sp.id.startsWith('pasta') || f.sp.id === 'rice-noodle')) return 'pasta';
   if (f.sp && GRAIN_FAMILIES.has(f.sp.family)) return 'grain';
-  if (f.sp && ['pulse', 'soy-product', 'soymilk', 'groundnut'].includes(f.sp.family)) return 'pulse';
+  if (f.sp && f.sp.family === 'pulse') return 'pulse';
+  if (f.sp && ['soy-product', 'soymilk', 'groundnut'].includes(f.sp.family)) return 'pulse-product';
   if (f.sp && ['nut', 'nut-gos', 'seed', 'coconut'].includes(f.sp.family)) return 'nut';
   if (f.sp) return 'other';
   const cat = f.category ?? '';
@@ -291,8 +342,43 @@ const SWEETENED = /\b(sweeten\w*|sugar\w*|flavou?r\w*|fruit\w*|chocolate|cocoa|v
 /** A partial table value (inulin only, or raffinose alone) is a floor: it wins when the borrowed total is lower. */
 function applyFloor(rec, field) {
   const fl = rec.floor?.[field];
-  if (fl && fl.v > rec.v[field]) { rec.v[field] = fl.v; rec.q[field] = 'measured'; rec.s[field] = `${fl.s} (${PARTIAL_LABEL[field]}, lower bound)`; tally[field].floor++; }
+  if (fl && fl.v > rec.v[field]) { rec.v[field] = fl.v; rec.q[field] = 'lower-bound'; rec.s[field] = `${fl.s} (${PARTIAL_LABEL[field]}, lower bound)`; tally[field].floor++; }
 }
+
+// --- fructose and glucose as one pair. Excess fructose is the difference of the two, so they are
+// taken from one analysis: the food's own pair when one table gave both, else the pair of one of
+// its member records (the table that gave its fructose first), else a donor's pair.
+log('reading the member tables\' fructose and glucose pairs …');
+const SUGAR_PAIRS = new Map();
+for (const id of Object.keys(SOURCES)) {
+  const { readTable } = await import(new URL(`./lib/tables/${id}.mjs`, import.meta.url).href);
+  for (const r of await readTable({ root: `${HERE}data-raw/tables/${id}/` })) {
+    const p = r.per100g ?? {};
+    if (p.fructose_g != null && p.glucose_g != null) SUGAR_PAIRS.set(`${r.source}:${r.code}`, { f: p.fructose_g, g: p.glucose_g, w: p.water_g ?? null });
+  }
+}
+for (const c of JSON.parse(readFileSync(`${HERE}../src/data/custom-foods.json`, 'utf8'))) {
+  const p = c.per100g ?? c.n ?? {};
+  if (p.fructose_g != null && p.glucose_g != null) SUGAR_PAIRS.set(`CUSTOM:${c.fdcId}`, { f: p.fructose_g, g: p.glucose_g, w: p.water_g ?? null });
+}
+log(`  ${SUGAR_PAIRS.size} table records with both fructose and glucose`);
+/** The food's measured fructose + glucose pair from one record, on its own water; null when none. */
+function sugarPair(f) {
+  const p = f.per100g;
+  const sf = sourceOf(f, 'fructose_g'), sg = sourceOf(f, 'glucose_g');
+  if (p.fructose_g != null && p.glucose_g != null && sf === sg) {
+    return { f: p.fructose_g, g: p.glucose_g, s: sf, q: statedQuality(f, 'fructose_g') ?? statedQuality(f, 'glucose_g') ?? 'measured' };
+  }
+  const tags = [...new Set([p.fructose_g != null ? sf : null, p.glucose_g != null ? sg : null, `${f.source}:${f.code}`, ...(f.members ?? [])].filter(Boolean))];
+  for (const tag of tags) {
+    const m = SUGAR_PAIRS.get(tag);
+    if (!m) continue;
+    const k = m.w != null && p.water_g != null && m.w < 100 ? (100 - p.water_g) / (100 - m.w) : 1;
+    return { f: r4(m.f * k), g: r4(m.g * k), s: tag, q: 'measured' };
+  }
+  return null;
+}
+let pairedFromMember = 0;
 
 // --- fill
 const out = {};
@@ -300,7 +386,36 @@ const tally = Object.fromEntries(FIELDS.map((f) => [f, { measured: 0, sugars: 0,
 for (const f of targets) {
   const dmShare = dryShareOf(f);
   const rec = { v: {}, q: {}, s: {}, c: classOf(f) };
+  const pair = sugarPair(f);
+  if (pair && !(f.per100g.fructose_g != null && f.per100g.glucose_g != null && sourceOf(f, 'fructose_g') === sourceOf(f, 'glucose_g'))) pairedFromMember++;
   for (const field of FIELDS) {
+    if (field === 'fructose_g' || field === 'glucose_g') {
+      if (pair) {
+        rec.v[field] = field === 'fructose_g' ? pair.f : pair.g; rec.q[field] = pair.q; rec.s[field] = pair.s;
+        tally[field].measured++; continue;
+      }
+      const zero = zeroReason(f, field);
+      if (zero) { rec.v[field] = 0; rec.q[field] = 'estimated'; rec.s[field] = `none:${zero}`; tally[field].zero++; continue; }
+      // No pair of its own: both from one donor of the species, else of the family.
+      let hit = null;
+      if (f.sp && dmShare != null) {
+        const p = pooledPair(pools.species.get(f.sp.id)?.sugars);
+        if (p) hit = { p, s: `species:${f.sp.id} (n ${p.n}; ${p.refs.join(', ')}; pair of ${p.donor})`, t: 'species' };
+        let fam = f.sp.family;
+        while (!hit && fam) {
+          const q = pooledPair(pools.family.get(fam)?.sugars);
+          if (q) hit = { p: q, s: `family:${fam} (n ${q.n}; ${q.refs.join(', ')}; pair of ${q.donor})`, t: 'family' };
+          fam = FAMILY_FALLBACK[fam];
+        }
+      }
+      if (hit) {
+        const share = scaledShare(f, dmShare, hit.p.share);
+        rec.v[field] = r4((field === 'fructose_g' ? hit.p.f : hit.p.g) * 100 * share);
+        rec.q[field] = borrowQuality(hit.p.refs); rec.s[field] = hit.s; tally[field][hit.t]++; continue;
+      }
+      rec.v[field] = null; // category default (both from the category), second pass
+      continue;
+    }
     const own = f.per100g[field];
     if (own != null && !isPartial(f, field)) {
       rec.v[field] = own; rec.q[field] = statedQuality(f, field) ?? 'measured'; rec.s[field] = sourceOf(f, field);
@@ -318,15 +433,22 @@ for (const f of targets) {
     let hit = null;
     if (f.sp && dmShare != null) {
       const p = pooled(pools.species.get(f.sp.id)?.[field]);
-      if (p) hit = { v: p.dm * 100 * dmShare, s: `species:${f.sp.id} (n ${p.n}; ${p.refs.join(', ')})`, t: 'species' };
+      if (p) hit = { v: p.dm * 100 * scaledShare(f, dmShare, p.share), s: `species:${f.sp.id} (n ${p.n}; ${p.refs.join(', ')})`, t: 'species', refs: p.refs };
+      for (const b of f.sp.borrow) {
+        const q = !hit && pooled(pools.species.get(b)?.[field]);
+        if (q) hit = { v: q.dm * 100 * scaledShare(f, dmShare, q.share), s: `species:${b} (n ${q.n}; ${q.refs.join(', ')}; borrowed by ${f.sp.id})`, t: 'species', refs: q.refs };
+      }
+      if (!hit && f.sp.estimate?.[field] != null) {
+        rec.v[field] = f.sp.estimate[field]; rec.q[field] = 'estimated'; rec.s[field] = `estimate:${f.sp.id} (${f.sp.estimateNote})`; tally[field].species++; continue;
+      }
       let fam = f.sp.family;
       while (!hit && fam) {
         const q = pooled(pools.family.get(fam)?.[field]);
-        if (q) hit = { v: q.dm * 100 * dmShare * (factorOf.get(f.sp.id) ?? 1), s: `family:${fam} (n ${q.n}; ${q.refs.join(', ')})`, t: 'family' };
+        if (q) hit = { v: q.dm * 100 * scaledShare(f, dmShare, q.share) * (factorOf.get(f.sp.id) ?? 1), s: `family:${fam} (n ${q.n}; ${q.refs.join(', ')})`, t: 'family', refs: q.refs };
         fam = FAMILY_FALLBACK[fam];
       }
     }
-    if (hit) { rec.v[field] = r4(hit.v); rec.q[field] = 'borrowed'; rec.s[field] = hit.s; tally[field][hit.t]++; applyFloor(rec, field); continue; }
+    if (hit) { rec.v[field] = r4(hit.v); rec.q[field] = borrowQuality(hit.refs); rec.s[field] = hit.s; tally[field][hit.t]++; applyFloor(rec, field); continue; }
     rec.v[field] = null; // category default, second pass
   }
   out[f.fdcId] = rec;
@@ -388,6 +510,32 @@ for (const f of targets) {
   rec.s.lactose_g = `composite:curd-bar (quark ${QUARK_SHARE * 100} g per 100 g; quark ${QUARK_ID})`;
 }
 
+// --- fresh cheeses keep lactose: they are not ripened, so their whey sugar is not fermented away,
+// yet several tables print 0 for them (an aged-cheese convention). A fresh cheese whose value is
+// with no non-zero value of its own below what it was measured to hold takes the measurement: fresh (high-moisture) mozzarella the
+// Mozzarella di Bufala Campana mean of Facioni 2021 (0.354 g, n 4, HPAEC-PAD), burrata the day-0
+// mean of Natrella 2023 (1.48 g, HPLC), ricotta the cow whey ricotta of Paskaš 2019 (4.29 g, n 15).
+// Mascarpone has no measured value: it takes the lowest of the fresh cheeses Dodevska 2025 measured
+// (2.05 g, enzymatic), an estimate. Low-moisture, part-skim and grated mozzarella are ripened and
+// keep their own values.
+const FRESH_CHEESE = [
+  [/\bburrata\b|\bstracciatella\b/i, 1.48, 'single-source', 'literature:natrella-2023 (burrata, day 0)'],
+  [/^(?!.*\b(low[- ]moisture|part[- ]skim|grated|shredded|pizza|smoked|sticks?)\b).*\bmozzarella\b|\bfior di latte\b/i, 0.354, 'single-source', 'literature:facioni-2021 (Mozzarella di Bufala Campana)'],
+  [/\bricotta\b/i, 4.29, 'single-source', 'literature:paskas-2019 (cow whey ricotta)'],
+  [/\bmascarpone\b/i, 2.05, 'estimated', 'literature:dodevska-2025 (lowest fresh cheese measured)'],
+];
+let freshCheese = 0;
+for (const f of targets) {
+  if (!isDairy(f)) continue;
+  if (/\b(plant[- ]based|vegan|almond|cashew|soy|lactose[- ]free|filling|pasta|tortellon|ravioli|pizza|sauce|dip)\b/i.test(f.name)) continue;
+  const rule = FRESH_CHEESE.find(([re]) => re.test(f.name));
+  const rec = out[f.fdcId];
+  // A table's own non-zero measurement of the cheese stands; a 0 or a borrowed value below the measurement does not.
+  if (!rule || rec.v.lactose_g >= rule[1] || (rec.q.lactose_g === 'measured' && rec.v.lactose_g > 0)) continue;
+  rec.v.lactose_g = rule[1]; rec.q.lactose_g = rule[2]; rec.s.lactose_g = rule[3]; freshCheese++;
+}
+log(`  ${freshCheese} fresh cheeses given their measured lactose (Facioni 2021, Natrella 2023, Paskaš 2019, Dodevska 2025)`);
+
 // --- mixed products with onion or garlic: add the allium ingredients' share
 const COMPOSITE_FIELDS = ['fructan_g', 'gos_g'];
 /** g of a field per 100 g of an allium ingredient (composites.mjs INGREDIENTS), from its species pool, else the onion family's. */
@@ -402,6 +550,9 @@ let composites = 0;
 for (const f of targets) {
   if (!f.comp) continue;
   const rec = out[f.fdcId];
+  // The low-FODMAP product (a stock, sauce or seasoning made without onion and garlic) is the
+  // product without its allium share: the line that names it low-FODMAP takes this variant.
+  (rec.variants ??= {})['low-fodmap'] = { v: { ...rec.v }, q: { ...rec.q }, s: Object.fromEntries(Object.entries(rec.s).map(([k, x]) => [k, `${x} (low-FODMAP product: no onion or garlic share)`])), c: rec.c };
   const shares = Object.entries(f.comp.shares).map(([k, g]) => `${k} ${g} g`).join(' + ');
   for (const field of COMPOSITE_FIELDS) {
     // A value measured on the product itself already holds its onion and garlic.
@@ -414,6 +565,51 @@ for (const f of targets) {
   composites++;
 }
 log(`  ${composites} mixed products given their onion and garlic share (composites.mjs)`);
+
+// A bread the line names sourdough: the same bread made with a sourdough stage. Its fructans are
+// the record's times the sourdough-to-yeast ratio of breads baked from one flour (Pejcz 2019,
+// wheat: white 0.23 / 0.38 and wholegrain 0.25 / 0.47 g per 100 g dry matter; Pejcz 2020, rye:
+// 1.90 / 2.61), and its fructose and glucose one pair from the bread species' donors, never a
+// sweetened commercial loaf's own sugars. The mannitol sourdough lactobacilli make from fructose
+// (Schmidt & Sciurba 2020) is not modelled: no table gives it per bread.
+const lit2 = (ref, name) => lit.find((l) => l.ref === ref && l.name === name)?.v.fructan_g;
+const SOURDOUGH = {
+  wheat: median([lit2('pejcz-2019', 'Bread, wheat, white, sourdough') / lit2('pejcz-2019', 'Bread, wheat, white, yeast-leavened'),
+    lit2('pejcz-2019', 'Bread, wheat, wholegrain, sourdough') / lit2('pejcz-2019', 'Bread, wheat, wholegrain, yeast-leavened')]),
+  rye: lit2('pejcz-2020', 'Bread, rye, sourdough') / lit2('pejcz-2020', 'Bread, rye, yeast (dry leaven)'),
+};
+if (!(SOURDOUGH.wheat > 0 && SOURDOUGH.rye > 0)) throw new Error('sourdough ratios: Pejcz 2019/2020 rows not found');
+const breadPair = pooledPair(pools.species.get('bread')?.sugars);
+for (const f of targets) {
+  if (f.sp?.id !== 'bread' && f.sp?.id !== 'bread-rye') continue;
+  const rec = out[f.fdcId];
+  const k = f.sp.id === 'bread-rye' ? SOURDOUGH.rye : SOURDOUGH.wheat;
+  const v = { ...rec.v, fructan_g: r4(rec.v.fructan_g * k) };
+  const q = { ...rec.q, fructan_g: 'estimated' };
+  const s = { ...rec.s, fructan_g: `sourdough:${f.sp.id === 'bread-rye' ? 'pejcz-2020' : 'pejcz-2019'} (× ${r4(k)} of ${rec.s.fructan_g})` };
+  const share = dryShareOf(f);
+  if (breadPair && share != null) {
+    const sh = scaledShare(f, share, breadPair.share);
+    v.fructose_g = r4(breadPair.f * 100 * sh); v.glucose_g = r4(breadPair.g * 100 * sh);
+    q.fructose_g = q.glucose_g = borrowQuality(breadPair.refs);
+    s.fructose_g = s.glucose_g = `species:bread (n ${breadPair.n}; ${breadPair.refs.join(', ')}; pair of ${breadPair.donor})`;
+  }
+  (rec.variants ??= {}).sourdough = { v, q, s, c: rec.c };
+}
+log(`  sourdough variants: wheat × ${r4(SOURDOUGH.wheat)}, rye × ${r4(SOURDOUGH.rye)} of the yeast bread's fructans`);
+
+// A seasoning or powder of the onion family that the line names low-FODMAP is a certified
+// onion- or garlic-free replacer (or an enzyme-treated one): it carries none of the allium's
+// fructans or GOS, its other values those of the record.
+for (const f of targets) {
+  if (f.sp?.family !== 'allium') continue;
+  const rec = out[f.fdcId];
+  const v = { ...rec.v, fructan_g: 0, gos_g: 0 };
+  const q = { ...rec.q, fructan_g: 'estimated', gos_g: 'estimated' };
+  const s = { ...rec.s, fructan_g: 'none:low-FODMAP replacer', gos_g: 'none:low-FODMAP replacer' };
+  (rec.variants ??= {})['low-fodmap'] = { v, q, s, c: rec.c };
+}
+log(`  ${pairedFromMember} foods take fructose and glucose as one member record's pair`);
 
 writeFileSync(`${outDir}/fodmap.json`, JSON.stringify(out));
 log(`→ ${Object.keys(out).length} foods (${merged.length} merged) with all ${FIELDS.length} components → ${outDir}/fodmap.json`);

@@ -36,6 +36,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 225 g frozen shelled edamame
     group: For the salad
     quantity: 225
@@ -255,20 +256,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.666
+    load: 44.34
     ratios:
-      oligos: 45.126
-      fructose: 4.816
+      oligos: 44.34
+      fructose: 4.808
       polyols: 0.256
       lactose: 0.007
     perServing:
-      fructan_g: 7.309
-      gos_g: 2.188
-      excessFructose_g: 0.722
+      fructan_g: 7.183
+      gos_g: 2.078
+      excessFructose_g: 0.721
       lactose_g: 0.007
       sorbitol_g: 0.051
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 10.041
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

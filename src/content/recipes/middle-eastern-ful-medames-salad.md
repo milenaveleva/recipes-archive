@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 86 g chickpeas, dry
     group: Salad base
     quantity: 86
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 200 g cherry tomatoes
     group: Salad base
     quantity: 200
@@ -218,20 +220,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.824
+    load: 16.514
     ratios:
-      oligos: 18.787
-      fructose: 3.323
+      oligos: 16.514
+      fructose: 3.305
       polyols: 0.75
       lactose: 0
     perServing:
-      fructan_g: 3.313
-      gos_g: 1.187
-      excessFructose_g: 0.499
+      fructan_g: 2.95
+      gos_g: 0.878
+      excessFructose_g: 0.496
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.15
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.474
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

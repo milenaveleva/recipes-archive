@@ -51,10 +51,10 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 2 tsp garlic-flavour seasoning
+  - raw: 2 tsp low-FODMAP garlic-flavour seasoning
     quantity: 2
     unit: tsp
-    item: garlic-flavour seasoning
+    item: low-FODMAP garlic-flavour seasoning
     milliliters: 9.85784
     fdcId: 93000519
     matchConfidence: medium
@@ -69,10 +69,10 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp onion-flavour seasoning
+  - raw: 1 tsp low-FODMAP onion-flavour seasoning
     quantity: 1
     unit: tsp
-    item: onion-flavour seasoning
+    item: low-FODMAP onion-flavour seasoning
     milliliters: 4.92892
     fdcId: 93000519
     matchConfidence: medium
@@ -165,20 +165,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.073
+    load: 0.145
     ratios:
       oligos: 0.052
-      fructose: 0.027
+      fructose: 0.128
       polyols: 0.017
       lactose: 0
     perServing:
       fructan_g: 0.009
       gos_g: 0.001
-      excessFructose_g: 0.011
+      excessFructose_g: 0.019
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.033
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

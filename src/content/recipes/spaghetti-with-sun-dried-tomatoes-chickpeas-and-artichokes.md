@@ -61,6 +61,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 15 g sun-dried tomatoes, chopped
     quantity: 15
     unit: g
@@ -184,20 +185,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.598
+    load: 22.506
     ratios:
-      oligos: 22.771
-      fructose: 5.617
+      oligos: 22.506
+      fructose: 5.439
       polyols: 0
       lactose: 0.038
     perServing:
-      fructan_g: 3.646
-      gos_g: 1.065
-      excessFructose_g: 0.843
+      fructan_g: 3.603
+      gos_g: 1.028
+      excessFructose_g: 0.816
       lactose_g: 0.038
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.484
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

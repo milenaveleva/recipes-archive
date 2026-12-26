@@ -10,7 +10,7 @@ import polyphenolData from '../data/polyphenols.json';
 import fodmapData from '../data/fodmap.json';
 import type { FoodRecord } from '../core/match';
 import type { FoodScoring, PolyphenolTable } from '../core/recipeScore';
-import type { FodmapTable } from '../core/fodmap';
+import { FODMAP_VARIANTS, type FodmapTable } from '../core/fodmap';
 import type { NutriCategory } from '../core/nutriscore';
 import type { LabData } from './recipeLab';
 
@@ -43,6 +43,7 @@ export function labDataFor(recipe: RecipeLike): LabData | null {
     if (SCORING[k]) scoring[k] = SCORING[k];
     if (POLYPHENOLS[k]) polyphenols[k] = POLYPHENOLS[k];
     if (FODMAP[k]) fodmap[k] = FODMAP[k];
+    for (const [v] of FODMAP_VARIANTS) if (FODMAP[`${k}:${v}`]) fodmap[`${k}:${v}`] = FODMAP[`${k}:${v}`];
   }
   return {
     servings: recipe.servings ?? 4,

@@ -50,6 +50,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 200 g frozen green peas, thawed
     quantity: 200
     unit: g
@@ -245,20 +246,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.541
+    load: 7.072
     ratios:
-      oligos: 7.452
-      fructose: 1.927
-      polyols: 0.25
+      oligos: 7.072
+      fructose: 1.849
+      polyols: 0.259
       lactose: 0
     perServing:
-      fructan_g: 1.285
-      gos_g: 0.531
-      excessFructose_g: 0.289
+      fructan_g: 1.224
+      gos_g: 0.478
+      excessFructose_g: 0.277
       lactose_g: 0
       sorbitol_g: 0.052
       mannitol_g: 0.048
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.08
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

@@ -150,6 +150,13 @@ describe('house rules: each mistake the owner caught is flagged and auto-fixed',
     expect(value.raw).toBe(`${dry} g chickpeas, dry`);
   });
 
+  it('marks a canned pulse converted to dry as canned, and a cooked one not', () => {
+    expect(normalizeIngredient({ raw: '400 g canned chickpeas, drained and rinsed' }, { foodById }).value.canned).toBe(true);
+    expect(normalizeIngredient({ raw: '1 can chickpeas' }, { foodById }).value.canned).toBe(true);
+    expect(normalizeIngredient({ raw: '250 g cooked chickpeas' }, { foodById }).value.canned).toBeUndefined();
+    expect(normalizeIngredient({ raw: '200 g dried chickpeas' }, { foodById }).value.canned).toBeUndefined();
+  });
+
   it('"(in place of butter)" annotation is removed', () => {
     const fixed = flagsAndFixes(main([{ raw: '2 tbsp extra virgin olive oil (in place of butter)' }]), 'FORBIDDEN_WORDING');
     expect(fixed.value.ingredients[0].raw).toBe('2 tbsp extra virgin olive oil');
@@ -874,6 +881,12 @@ describe('low-FODMAP recipes keep their sugars as written', () => {
     expect(isLowFodmapRecipe({ title: 'Low FODMAP Pancakes' })).toBe(true);
     expect(isLowFodmapRecipe({ source: { name: 'x', url: 'https://example.com/vegan-low-fodmap-cookies/' } })).toBe(true);
     expect(isLowFodmapRecipe({ source: { name: 'kifli.hu', url: 'https://www.kifli.hu/sef/1' }, lists: ['Kifli favourites'], title: 'Pancakes' })).toBe(false);
+  });
+  it('swaps wine for a low-FODMAP broth in a low-FODMAP recipe, and for plain broth elsewhere', () => {
+    const low = normalizeRecipe({ ...main([{ raw: '100 ml dry white wine' }]), ...monash }, foodById);
+    expect(low.value.ingredients.map((l) => l.raw)).toEqual(['100 ml low-FODMAP vegetable broth', '1 tbsp lemon juice']);
+    const plain = normalizeRecipe(main([{ raw: '100 ml dry white wine' }]), foodById);
+    expect(plain.value.ingredients[0].raw).toBe('100 ml vegetable broth');
   });
   it('keeps sugar, maple, golden and rice malt syrup and molasses; still swaps agave and polyols', () => {
     for (const raw of ['100 g caster sugar', '2 tbsp pure maple syrup', '2½ tbsp golden syrup', '170 g rice malt syrup', '60 ml molasses', '2 tbsp light brown sugar, firmly packed', '1 tbsp icing sugar, for dusting', '60 ml light corn syrup']) {

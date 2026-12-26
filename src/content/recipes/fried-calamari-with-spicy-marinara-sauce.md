@@ -16,11 +16,11 @@ course: Appetizer
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 550 g marinara sauce
+  - raw: 550 g low-FODMAP marinara sauce
     group: Spicy Marinara Sauce
     quantity: 550
     unit: g
-    item: marinara sauce
+    item: low-FODMAP marinara sauce
     grams: 550
     fdcId: 171597
     matchConfidence: high
@@ -152,7 +152,7 @@ nutrition:
         pct: 32
       - name: "cornstarch"
         pct: 20
-      - name: "marinara sauce"
+      - name: "low-FODMAP marinara sauce"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -170,23 +170,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.66
+    load: 0.089
     ratios:
-      oligos: 0.654
-      fructose: 0.007
+      oligos: 0.089
+      fructose: 0.037
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 0.174
-      gos_g: 0.022
-      excessFructose_g: 0.001
+      fructan_g: 0.011
+      gos_g: 0.009
+      excessFructose_g: 0.006
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.026
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

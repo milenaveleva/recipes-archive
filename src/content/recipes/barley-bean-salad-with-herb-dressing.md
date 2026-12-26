@@ -35,6 +35,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 66 g French lentils, dry
     quantity: 66
     unit: g
@@ -245,20 +246,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.889
+    load: 11.5
     ratios:
-      oligos: 11.985
-      fructose: 1.58
-      polyols: 0.228
+      oligos: 11.5
+      fructose: 1.578
+      polyols: 0.183
       lactose: 0
     perServing:
-      fructan_g: 2.352
-      gos_g: 0.497
+      fructan_g: 2.275
+      gos_g: 0.427
       excessFructose_g: 0.237
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 0.037
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.985
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

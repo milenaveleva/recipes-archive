@@ -16,11 +16,11 @@ course: Main Course
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 1.26 l vegetable stock, warm
+  - raw: 1.26 l low-FODMAP vegetable stock, warm
     group: Risotto
     quantity: 1.26
     unit: l
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     note: warm
     grams: 1177
     milliliters: 1260
@@ -220,23 +220,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.535
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.222
     ratios:
-      oligos: 2.5
-      fructose: 0.052
+      oligos: 0.222
+      fructose: 0.051
       polyols: 0
       lactose: 0.019
     perServing:
-      fructan_g: 0.444
-      gos_g: 0.072
+      fructan_g: 0.009
+      gos_g: 0.052
       excessFructose_g: 0.008
       lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.088
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

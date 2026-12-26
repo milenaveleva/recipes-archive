@@ -131,6 +131,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 250 ml water
     quantity: 250
     unit: ml
@@ -229,20 +230,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.952
+    load: 20.25
     ratios:
-      oligos: 8.331
-      fructose: 2.416
-      polyols: 25.371
+      oligos: 4.912
+      fructose: 2.446
+      polyols: 20.25
       lactose: 0
     perServing:
-      fructan_g: 1.459
-      gos_g: 0.527
-      excessFructose_g: 0.362
+      fructan_g: 0.847
+      gos_g: 0.36
+      excessFructose_g: 0.367
       lactose_g: 0
       sorbitol_g: 0.001
-      mannitol_g: 5.073
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 4.05
+      total_g: 5.625
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

@@ -82,6 +82,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 60 ml water
     group: For the Green Goddess Dressing
     quantity: 60
@@ -220,20 +221,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.1
+    load: 4.719
     ratios:
-      oligos: 5.514
-      fructose: 0.627
-      polyols: 0.535
+      oligos: 4.719
+      fructose: 0.617
+      polyols: 0.807
       lactose: 0.009
     perServing:
-      fructan_g: 0.744
-      gos_g: 0.838
-      excessFructose_g: 0.094
+      fructan_g: 0.617
+      gos_g: 0.727
+      excessFructose_g: 0.093
       lactose_g: 0.009
       sorbitol_g: 0.161
       mannitol_g: 0.053
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.659
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

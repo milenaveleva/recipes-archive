@@ -42,6 +42,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 tsp ground cumin
     quantity: 1
     unit: tsp
@@ -132,23 +133,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.554
+    load: 5.353
     ratios:
-      oligos: 6.548
-      fructose: 0.012
+      oligos: 5.353
+      fructose: 0.01
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.129
-      gos_g: 0.531
+      fructan_g: 0.94
+      gos_g: 0.365
       excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.306
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

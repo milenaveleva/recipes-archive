@@ -33,6 +33,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1½ tbsp extra virgin olive oil
     quantity: 1.5
     unit: tbsp
@@ -150,23 +151,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.028
+    load: 1.667
     ratios:
-      oligos: 1.873
-      fructose: 0.204
+      oligos: 1.667
+      fructose: 0.902
       polyols: 0.107
       lactose: 0
     perServing:
-      fructan_g: 0.344
-      gos_g: 0.093
-      excessFructose_g: 0.031
+      fructan_g: 0.311
+      gos_g: 0.063
+      excessFructose_g: 0.135
       lactose_g: 0
       sorbitol_g: 0.021
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.531
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

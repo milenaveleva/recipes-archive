@@ -66,6 +66,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 200 g tomato purée
     group: Chilli beans
     quantity: 200
@@ -187,20 +188,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.99
+    load: 7.302
     ratios:
-      oligos: 7.956
+      oligos: 7.302
       fructose: 0
       polyols: 0
       lactose: 0.068
     perServing:
-      fructan_g: 1.432
-      gos_g: 0.48
+      fructan_g: 1.334
+      gos_g: 0.388
       excessFructose_g: 0
       lactose_g: 0.068
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.789
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

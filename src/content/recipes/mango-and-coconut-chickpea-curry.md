@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 mango
     group: For the curry
     quantity: 1
@@ -225,20 +226,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.544
+    load: 9.039
     ratios:
-      oligos: 8.997
-      fructose: 9.045
+      oligos: 8.378
+      fructose: 9.039
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.648
-      gos_g: 0.367
-      excessFructose_g: 1.357
+      fructan_g: 1.548
+      gos_g: 0.286
+      excessFructose_g: 1.356
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.19
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

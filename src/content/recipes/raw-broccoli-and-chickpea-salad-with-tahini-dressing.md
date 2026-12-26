@@ -34,6 +34,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 large bell peppers, finely diced
     quantity: 2
     unit: large
@@ -230,20 +231,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.019
+    load: 12.17
     ratios:
-      oligos: 9.075
-      fructose: 7.805
+      oligos: 7.429
+      fructose: 8.493
       polyols: 3.677
       lactose: 0
     perServing:
-      fructan_g: 1.326
-      gos_g: 0.906
-      excessFructose_g: 1.171
+      fructan_g: 1.019
+      gos_g: 0.808
+      excessFructose_g: 1.274
       lactose_g: 0
       sorbitol_g: 0.735
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.836
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

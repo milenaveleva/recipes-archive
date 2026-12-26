@@ -16,10 +16,10 @@ course: Main Course
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 120 ml vegetable stock
+  - raw: 120 ml low-FODMAP vegetable stock
     quantity: 120
     unit: ml
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 112.1
     milliliters: 120
     fdcId: 171583
@@ -34,10 +34,10 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp garlic powder
+  - raw: 1 tsp low-FODMAP garlic powder
     quantity: 1
     unit: tsp
-    item: garlic powder
+    item: low-FODMAP garlic powder
     grams: 3.2
     milliliters: 4.92892
     fdcId: 171325
@@ -183,23 +183,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.897
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.754
     ratios:
-      oligos: 2.862
-      fructose: 0.07
+      oligos: 0.754
+      fructose: 0.073
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.543
-      gos_g: 0.103
+      fructan_g: 0.131
+      gos_g: 0.093
       excessFructose_g: 0.011
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.235
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

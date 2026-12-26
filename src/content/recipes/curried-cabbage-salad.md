@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 tsp olive oil
     group: For the curry chickpeas (optional)
     quantity: 1
@@ -220,20 +221,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.295
+    load: 10.623
     ratios:
-      oligos: 11.454
+      oligos: 10.623
       fructose: 2.992
-      polyols: 0.299
+      polyols: 0.407
       lactose: 0.391
     perServing:
-      fructan_g: 1.842
-      gos_g: 0.855
+      fructan_g: 1.707
+      gos_g: 0.747
       excessFructose_g: 0.449
       lactose_g: 0.391
       sorbitol_g: 0.038
       mannitol_g: 0.081
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.415
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

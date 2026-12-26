@@ -131,6 +131,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 5 jarred sweet piquanté peppers, chopped
     quantity: 5
     item: jarred sweet piquanté peppers
@@ -275,20 +276,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.327
+    load: 17.322
     ratios:
-      oligos: 18.011
-      fructose: 0.475
-      polyols: 0.131
+      oligos: 17.322
+      fructose: 1.015
+      polyols: 0.153
       lactose: 0.027
     perServing:
-      fructan_g: 3.473
-      gos_g: 0.693
-      excessFructose_g: 0.071
+      fructan_g: 3.362
+      gos_g: 0.607
+      excessFructose_g: 0.152
       lactose_g: 0.027
       sorbitol_g: 0.022
       mannitol_g: 0.031
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.201
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

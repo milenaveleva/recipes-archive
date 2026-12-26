@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 60 ml lemon juice
     quantity: 60
     unit: ml
@@ -136,20 +137,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.429
+    load: 2.004
     ratios:
-      oligos: 2.384
-      fructose: 0.089
+      oligos: 2.004
+      fructose: 0.076
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.346
-      gos_g: 0.368
-      excessFructose_g: 0.013
+      fructan_g: 0.285
+      gos_g: 0.315
+      excessFructose_g: 0.011
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.611
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

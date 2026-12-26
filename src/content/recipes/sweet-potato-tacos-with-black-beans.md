@@ -146,6 +146,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 170 g red cabbage, shredded
     group: Bean Filling & Tacos
     quantity: 170
@@ -292,23 +293,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 2.417
+    load: 1.256
     ratios:
-      oligos: 1.515
-      fructose: 0.394
+      oligos: 0.962
+      fructose: 0.401
       polyols: 0.154
       lactose: 1.256
     perServing:
-      fructan_g: 0.259
-      gos_g: 0.118
-      excessFructose_g: 0.059
+      fructan_g: 0.161
+      gos_g: 0.081
+      excessFructose_g: 0.06
       lactose_g: 1.256
       sorbitol_g: 0.031
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.589
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

@@ -75,6 +75,7 @@ ingredients:
     fdcId: 82020990
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 3 tsp miso
     quantity: 3
@@ -191,20 +192,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.637
+    load: 14.467
     ratios:
-      oligos: 0.844
+      oligos: 0.849
       fructose: 2.467
-      polyols: 6.748
+      polyols: 14.467
       lactose: 0
     perServing:
       fructan_g: 0.114
-      gos_g: 0.082
+      gos_g: 0.083
       excessFructose_g: 0.37
       lactose_g: 0
       sorbitol_g: 0.257
-      mannitol_g: 2.442
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 2.893
+      total_g: 3.718
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

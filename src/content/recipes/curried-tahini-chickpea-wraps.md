@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 tsp olive oil
     group: Optional for roasting chickpeas
     quantity: 1
@@ -233,20 +234,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.313
+    load: 7.008
     ratios:
-      oligos: 7.921
-      fructose: 0.67
+      oligos: 7.008
+      fructose: 0.654
       polyols: 0.115
       lactose: 0
     perServing:
-      fructan_g: 1.284
-      gos_g: 0.905
-      excessFructose_g: 0.1
+      fructan_g: 1.138
+      gos_g: 0.777
+      excessFructose_g: 0.098
       lactose_g: 0
       sorbitol_g: 0.023
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.036
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

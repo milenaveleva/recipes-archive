@@ -35,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 tsp cornstarch
     group: For the sauce
     quantity: 1
@@ -285,23 +286,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.41
+    load: 5.111
     ratios:
-      oligos: 5.711
-      fructose: 2.795
+      oligos: 5.111
+      fructose: 3.23
       polyols: 0.602
       lactose: 0
     perServing:
-      fructan_g: 0.978
-      gos_g: 0.386
-      excessFructose_g: 0.419
+      fructan_g: 0.881
+      gos_g: 0.306
+      excessFructose_g: 0.484
       lactose_g: 0
       sorbitol_g: 0.12
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.791
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

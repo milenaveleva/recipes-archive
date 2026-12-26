@@ -87,6 +87,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 360 ml vegetable broth
     quantity: 360
     unit: ml
@@ -266,20 +267,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.883
+    load: 13.102
     ratios:
-      oligos: 14.537
-      fructose: 2.232
-      polyols: 0.461
+      oligos: 13.102
+      fructose: 2.383
+      polyols: 0.425
       lactose: 0
     perServing:
-      fructan_g: 2.633
-      gos_g: 0.683
-      excessFructose_g: 0.335
+      fructan_g: 2.405
+      gos_g: 0.489
+      excessFructose_g: 0.357
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0.085
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.343
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

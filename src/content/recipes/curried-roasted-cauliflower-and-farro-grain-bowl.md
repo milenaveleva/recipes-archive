@@ -43,6 +43,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 large yellow onion, roughly sliced
     quantity: 1
     unit: large
@@ -259,20 +260,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.906
+    load: 20.188
     ratios:
-      oligos: 17.365
-      fructose: 1.034
-      polyols: 20.189
+      oligos: 16.52
+      fructose: 0.995
+      polyols: 20.188
       lactose: 0
     perServing:
-      fructan_g: 3.268
-      gos_g: 0.829
-      excessFructose_g: 0.155
+      fructan_g: 3.131
+      gos_g: 0.721
+      excessFructose_g: 0.149
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 4.038
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 8.039
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

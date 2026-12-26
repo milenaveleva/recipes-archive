@@ -70,6 +70,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 tbsp olive oil
     group: Spice paste
     quantity: 1
@@ -158,10 +159,10 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
-  - raw: 250 ml vegetable stock
+  - raw: 250 ml low-FODMAP vegetable stock
     quantity: 250
     unit: ml
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 233.5
     milliliters: 250
     fdcId: 171583
@@ -316,20 +317,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.105
+    load: 6
     ratios:
-      oligos: 4.076
-      fructose: 0.261
-      polyols: 3.797
+      oligos: 2.356
+      fructose: 0.275
+      polyols: 6
       lactose: 0
     perServing:
-      fructan_g: 0.732
-      gos_g: 0.198
-      excessFructose_g: 0.039
+      fructan_g: 0.413
+      gos_g: 0.141
+      excessFructose_g: 0.041
       lactose_g: 0
       sorbitol_g: 0.046
-      mannitol_g: 1.473
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 1.2
+      total_g: 1.841
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

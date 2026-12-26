@@ -36,6 +36,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 2 large potatoes
     quantity: 2
     unit: large
@@ -143,23 +144,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.468
+    load: 5.643
     ratios:
-      oligos: 7.345
-      fructose: 0.018
-      polyols: 0.227
+      oligos: 5.643
+      fructose: 0.092
+      polyols: 0.3
       lactose: 0
     perServing:
-      fructan_g: 1.233
-      gos_g: 0.748
-      excessFructose_g: 0.003
+      fructan_g: 0.965
+      gos_g: 0.505
+      excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0.031
       mannitol_g: 0.06
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.575
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central

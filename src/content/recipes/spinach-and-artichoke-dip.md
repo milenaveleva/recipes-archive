@@ -61,6 +61,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 400 g artichoke hearts in brine, drained and rinsed
     quantity: 400
     unit: g
@@ -226,20 +227,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 37.527
+    load: 37.104
     ratios:
-      oligos: 37.366
-      fructose: 0.311
-      polyols: 0
+      oligos: 37.104
+      fructose: 0.257
+      polyols: 0.003
       lactose: 0.011
     perServing:
-      fructan_g: 5.989
-      gos_g: 1.649
-      excessFructose_g: 0.047
+      fructan_g: 5.948
+      gos_g: 1.615
+      excessFructose_g: 0.039
       lactose_g: 0.011
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 7.612
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

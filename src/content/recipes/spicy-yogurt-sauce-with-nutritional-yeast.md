@@ -22,10 +22,10 @@ ingredients:
     fdcId: 171304
     matchConfidence: high
     cooking: raw
-  - raw: 2 tsp hot sauce
+  - raw: 2 tsp low-FODMAP hot sauce
     quantity: 2
     unit: tsp
-    item: hot sauce
+    item: low-FODMAP hot sauce
     grams: 13
     milliliters: 9.85784
     fdcId: 171186
@@ -93,7 +93,7 @@ nutrition:
     energySources:
       - name: "plain Greek yogurt"
         pct: 86
-      - name: "hot sauce"
+      - name: "low-FODMAP hot sauce"
         pct: 7
       - name: "nutritional yeast"
         pct: 6
@@ -105,23 +105,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.667
+    load: 0.522
     ratios:
-      oligos: 0.066
-      fructose: 0.222
-      polyols: 0.003
+      oligos: 0.003
+      fructose: 0.199
+      polyols: 0.004
       lactose: 0.522
     perServing:
-      fructan_g: 0.013
-      gos_g: 0.001
-      excessFructose_g: 0.033
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0.03
       lactose_g: 0.522
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.553
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

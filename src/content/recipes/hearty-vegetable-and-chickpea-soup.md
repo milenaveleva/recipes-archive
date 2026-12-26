@@ -125,6 +125,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 150 g silverbeet, chopped
     quantity: 150
     unit: g
@@ -225,23 +226,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.334
+    load: 5.1
     ratios:
-      oligos: 5.308
-      fructose: 2.325
-      polyols: 3.355
+      oligos: 4.727
+      fructose: 2.676
+      polyols: 5.1
       lactose: 0
     perServing:
-      fructan_g: 0.989
-      gos_g: 0.141
-      excessFructose_g: 0.349
+      fructan_g: 0.889
+      gos_g: 0.102
+      excessFructose_g: 0.401
       lactose_g: 0
       sorbitol_g: 0.072
-      mannitol_g: 1.27
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 1.02
+      total_g: 2.484
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

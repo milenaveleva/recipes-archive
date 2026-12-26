@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 200 ml water
     group: Warm chickpeas and tahini
     quantity: 200
@@ -196,23 +197,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.072
+    load: 4.989
     ratios:
-      oligos: 5.705
-      fructose: 2.725
+      oligos: 4.989
+      fructose: 2.711
       polyols: 0
       lactose: 0.008
     perServing:
-      fructan_g: 0.966
-      gos_g: 0.606
-      excessFructose_g: 0.409
+      fructan_g: 0.851
+      gos_g: 0.506
+      excessFructose_g: 0.407
       lactose_g: 0.008
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.773
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

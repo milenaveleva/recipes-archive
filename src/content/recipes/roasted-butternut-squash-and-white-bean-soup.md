@@ -77,6 +77,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 15 g fresh ginger, peeled
     quantity: 15
     unit: g
@@ -178,20 +179,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.831
+    load: 17.52
     ratios:
-      oligos: 17.985
-      fructose: 0.182
+      oligos: 17.52
+      fructose: 0.154
       polyols: 17.51
       lactose: 0
     perServing:
-      fructan_g: 3.394
-      gos_g: 0.328
-      excessFructose_g: 0.027
+      fructan_g: 3.319
+      gos_g: 0.268
+      excessFructose_g: 0.023
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 3.502
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 7.113
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

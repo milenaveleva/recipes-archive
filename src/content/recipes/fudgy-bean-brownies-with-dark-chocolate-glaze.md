@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 4 eggs
     group: Batter
     quantity: 4
@@ -166,23 +167,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.053
+    load: 2.451
     ratios:
-      oligos: 1.204
+      oligos: 0.791
       fructose: 2.451
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.19
-      gos_g: 0.171
+      fructan_g: 0.125
+      gos_g: 0.112
       excessFructose_g: 0.368
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.605
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

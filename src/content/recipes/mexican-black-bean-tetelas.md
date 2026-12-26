@@ -35,6 +35,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 onion
     group: Tetelas and filling
     quantity: 1
@@ -209,20 +210,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.628
+    load: 7.766
     ratios:
-      oligos: 8.563
-      fructose: 0.042
+      oligos: 7.766
+      fructose: 0.112
       polyols: 0.011
       lactose: 0.075
     perServing:
-      fructan_g: 1.495
-      gos_g: 0.465
-      excessFructose_g: 0.006
+      fructan_g: 1.375
+      gos_g: 0.352
+      excessFructose_g: 0.017
       lactose_g: 0.075
       sorbitol_g: 0.002
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.82
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

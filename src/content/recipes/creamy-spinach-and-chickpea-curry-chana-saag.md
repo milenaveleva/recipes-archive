@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 200 g fresh spinach
     group: Main ingredients
     quantity: 200
@@ -218,20 +219,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.136
+    load: 8.384
     ratios:
-      oligos: 9.004
-      fructose: 2.265
+      oligos: 8.384
+      fructose: 2.259
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.641
-      gos_g: 0.362
-      excessFructose_g: 0.34
+      fructan_g: 1.54
+      gos_g: 0.281
+      excessFructose_g: 0.339
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.161
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

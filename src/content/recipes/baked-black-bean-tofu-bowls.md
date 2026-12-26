@@ -49,11 +49,11 @@ ingredients:
     fdcId: 88565961
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tbsp vegetable broth
+  - raw: 1 tbsp low-FODMAP vegetable broth
     group: Sauce
     quantity: 1
     unit: tbsp
-    item: vegetable broth
+    item: low-FODMAP vegetable broth
     grams: 13.8
     milliliters: 14.7868
     fdcId: 171583
@@ -226,20 +226,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.989
+    load: 6.555
     ratios:
-      oligos: 2.868
+      oligos: 2.459
       fructose: 3.878
       polyols: 2.677
       lactose: 0
     perServing:
-      fructan_g: 0.23
-      gos_g: 0.423
+      fructan_g: 0.151
+      gos_g: 0.42
       excessFructose_g: 0.582
       lactose_g: 0
       sorbitol_g: 0.535
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.688
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 10 cloves garlic, crushed
     group: Broth
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 100 g green onions, chopped
     group: Broth
@@ -47,6 +49,7 @@ ingredients:
     fdcId: 170005
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 1 leek, roughly chopped
     group: Broth
@@ -57,6 +60,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 1.4 l water
     group: Broth
@@ -78,6 +82,7 @@ ingredients:
     fdcId: 82020990
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 10 dried shiitake mushrooms
     group: Broth
@@ -244,20 +249,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.453
+    load: 38.963
     ratios:
-      oligos: 6.957
-      fructose: 1.518
-      polyols: 1.473
+      oligos: 38.963
+      fructose: 3.38
+      polyols: 8.415
       lactose: 0
     perServing:
-      fructan_g: 1.314
-      gos_g: 0.13
-      excessFructose_g: 0.228
+      fructan_g: 7.473
+      gos_g: 0.372
+      excessFructose_g: 0.507
       lactose_g: 0
       sorbitol_g: 0.172
-      mannitol_g: 0.418
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 1.683
+      total_g: 10.207
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

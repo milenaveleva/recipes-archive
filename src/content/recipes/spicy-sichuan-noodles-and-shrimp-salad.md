@@ -66,11 +66,11 @@ ingredients:
     fdcId: 173469
     matchConfidence: medium
     cooking: raw
-  - raw: 2 tbsp vegetable stock
+  - raw: 2 tbsp low-FODMAP vegetable stock
     group: Dressing
     quantity: 2
     unit: tbsp
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 27.6
     milliliters: 29.5736
     fdcId: 171583
@@ -137,11 +137,11 @@ ingredients:
     fdcId: 170006
     matchConfidence: medium
     cooking: raw
-  - raw: 2 tbsp vegetable stock, for the marinade
+  - raw: 2 tbsp low-FODMAP vegetable stock, for the marinade
     group: Noodles & Shrimp
     quantity: 2
     unit: tbsp
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     note: for the marinade
     grams: 27.6
     milliliters: 29.5736
@@ -273,23 +273,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 2.175
+    load: 1.191
     ratios:
-      oligos: 1.398
-      fructose: 1.003
-      polyols: 0.473
+      oligos: 0.783
+      fructose: 1.185
+      polyols: 0.467
       lactose: 0
     perServing:
-      fructan_g: 0.239
-      gos_g: 0.073
-      excessFructose_g: 0.151
+      fructan_g: 0.12
+      gos_g: 0.069
+      excessFructose_g: 0.178
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0.093
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.461
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

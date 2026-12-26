@@ -23,6 +23,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 125 g zucchini, shredded
     quantity: 125
     unit: g
@@ -261,20 +262,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.451
+    load: 29.084
     ratios:
-      oligos: 31.084
-      fructose: 2.561
-      polyols: 0.173
+      oligos: 29.084
+      fructose: 2.544
+      polyols: 0.15
       lactose: 0
     perServing:
-      fructan_g: 5.679
-      gos_g: 1.331
-      excessFructose_g: 0.384
+      fructan_g: 5.359
+      gos_g: 1.069
+      excessFructose_g: 0.382
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0.03
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 6.844
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central

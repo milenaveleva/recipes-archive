@@ -106,11 +106,11 @@ ingredients:
     fdcId: 171317
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch garlic-flavour seasoning
+  - raw: 1 pinch low-FODMAP garlic-flavour seasoning
     group: Pizza Sauce
     quantity: 1
     unit: pinch
-    item: garlic-flavour seasoning
+    item: low-FODMAP garlic-flavour seasoning
     milliliters: 0.3080575
     fdcId: 93000519
     matchConfidence: medium
@@ -235,20 +235,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.845
+    load: 1.738
     ratios:
-      oligos: 0.304
-      fructose: 1.325
-      polyols: 0.053
+      oligos: 0.234
+      fructose: 1.676
+      polyols: 0.061
       lactose: 0.63
     perServing:
-      fructan_g: 0.018
-      gos_g: 0.07
-      excessFructose_g: 0.199
+      fructan_g: 0.006
+      gos_g: 0.061
+      excessFructose_g: 0.251
       lactose_g: 0.63
-      sorbitol_g: 0.011
+      sorbitol_g: 0.012
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.961
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

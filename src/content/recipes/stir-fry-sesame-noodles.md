@@ -73,6 +73,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 25 g spring onion greens, chopped
     group: Stir-fry
     quantity: 25
@@ -256,20 +257,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.937
+    load: 12.157
     ratios:
-      oligos: 13.606
-      fructose: 9.09
-      polyols: 1.336
+      oligos: 12.157
+      fructose: 9.489
+      polyols: 2.312
       lactose: 0.236
     perServing:
-      fructan_g: 2.357
-      gos_g: 0.662
-      excessFructose_g: 1.363
+      fructan_g: 2.103
+      gos_g: 0.551
+      excessFructose_g: 1.423
       lactose_g: 0.236
       sorbitol_g: 0.462
       mannitol_g: 0.072
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.847
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

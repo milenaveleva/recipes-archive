@@ -105,6 +105,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 86 g smooth peanut butter
     group: For the chili
     quantity: 86
@@ -212,23 +213,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.048
+    load: 6.238
     ratios:
-      oligos: 6.961
-      fructose: 0.156
+      oligos: 6.238
+      fructose: 0.18
       polyols: 0.018
       lactose: 0
     perServing:
-      fructan_g: 1.292
-      gos_g: 0.394
-      excessFructose_g: 0.023
+      fructan_g: 1.191
+      gos_g: 0.278
+      excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.5
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

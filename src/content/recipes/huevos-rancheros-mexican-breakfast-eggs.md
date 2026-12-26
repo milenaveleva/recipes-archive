@@ -64,6 +64,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: ½ tsp ground chili (or sweet paprika)
     group: Main ingredients
     quantity: 0.5
@@ -203,20 +204,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.527
+    load: 8.939
     ratios:
-      oligos: 9.466
-      fructose: 2.111
+      oligos: 8.939
+      fructose: 2.138
       polyols: 0.005
       lactose: 0.006
     perServing:
-      fructan_g: 1.755
-      gos_g: 0.277
-      excessFructose_g: 0.317
+      fructan_g: 1.67
+      gos_g: 0.21
+      excessFructose_g: 0.321
       lactose_g: 0.006
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.208
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

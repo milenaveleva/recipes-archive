@@ -16,10 +16,10 @@ course: Side Dish
 lists:
   - Monash FODMAP
 ingredients:
-  - raw: 655 ml vegetable stock
+  - raw: 655 ml low-FODMAP vegetable stock
     quantity: 655
     unit: ml
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 611.8
     milliliters: 655
     fdcId: 171583
@@ -142,23 +142,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.256
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.198
     ratios:
-      oligos: 1.208
+      oligos: 0.198
       fructose: 0.095
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.211
-      gos_g: 0.041
+      fructan_g: 0.017
+      gos_g: 0.033
       excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.064
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

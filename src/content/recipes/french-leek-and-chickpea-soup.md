@@ -34,6 +34,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 300 g potatoes
     group: Soup ingredients
     quantity: 300
@@ -201,20 +202,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.115
+    load: 27.132
     ratios:
-      oligos: 28.083
-      fructose: 2.065
+      oligos: 27.132
+      fructose: 2.058
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 5.351
-      gos_g: 0.552
-      excessFructose_g: 0.31
+      fructan_g: 5.199
+      gos_g: 0.419
+      excessFructose_g: 0.309
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.926
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
