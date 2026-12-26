@@ -174,8 +174,11 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 85.4
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 14.6
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "apricot jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

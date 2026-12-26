@@ -179,8 +179,11 @@ nutrition:
     vitB6: 12
   processing:
     minimallyProcessedPct: 77.7
-    ultraProcessedPct: 1.6
-    band: minimally-processed
+    ultraProcessedPct: 20.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

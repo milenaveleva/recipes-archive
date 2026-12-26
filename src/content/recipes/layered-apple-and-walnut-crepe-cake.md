@@ -197,8 +197,12 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 83
-    ultraProcessedPct: 7.9
-    band: minimally-processed
+    ultraProcessedPct: 11.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "apricot jam"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

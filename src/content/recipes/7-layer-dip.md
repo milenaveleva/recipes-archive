@@ -128,8 +128,13 @@ nutrition:
     anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 2.6
-    ultraProcessedPct: 14.9
-    band: moderately-processed
+    ultraProcessedPct: 58.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "tomato salsa"
+      - "plant-based sour cream"
+      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

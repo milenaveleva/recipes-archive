@@ -92,8 +92,11 @@ nutrition:
     pantothenicAcid: 16
   processing:
     minimallyProcessedPct: 19.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 80.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "grated gouda"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

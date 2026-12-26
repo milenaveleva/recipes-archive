@@ -184,9 +184,12 @@ nutrition:
     zinc: 15
     iron: 14
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 86.8
     ultraProcessedPct: 2.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat panko breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

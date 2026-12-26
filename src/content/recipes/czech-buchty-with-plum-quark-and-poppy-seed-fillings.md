@@ -250,8 +250,11 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 89.6
-    ultraProcessedPct: 3.9
+    ultraProcessedPct: 6.5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plum fruit spread (lekvár)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -252,9 +252,12 @@ nutrition:
     vitK: 15
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 84.3
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 85.3
+    ultraProcessedPct: 0.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

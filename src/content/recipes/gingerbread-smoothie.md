@@ -160,8 +160,9 @@ nutrition:
     folate: 13
   processing:
     minimallyProcessedPct: 91.6
-    ultraProcessedPct: 8.4
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -203,8 +203,12 @@ nutrition:
     vitB12: 12
   processing:
     minimallyProcessedPct: 78.1
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 21.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cottage cheese"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

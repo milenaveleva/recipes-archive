@@ -204,8 +204,11 @@ nutrition:
     iron: 17
   processing:
     minimallyProcessedPct: 76.3
-    ultraProcessedPct: 6.8
+    ultraProcessedPct: 1.5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

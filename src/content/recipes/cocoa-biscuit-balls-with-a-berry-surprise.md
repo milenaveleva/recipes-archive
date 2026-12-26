@@ -111,8 +111,11 @@ nutrition:
     anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 13
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 25.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "lactose-free cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

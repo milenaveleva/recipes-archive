@@ -150,7 +150,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 70.6
     ultraProcessedPct: 14.6
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

@@ -200,8 +200,12 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 92.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 6.5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "gochujang"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

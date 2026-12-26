@@ -238,6 +238,9 @@ nutrition:
     minimallyProcessedPct: 96.4
     ultraProcessedPct: 0.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

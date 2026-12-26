@@ -232,8 +232,11 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 81.6
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 18.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

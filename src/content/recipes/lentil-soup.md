@@ -146,8 +146,11 @@ nutrition:
     phosphorus: 11
   processing:
     minimallyProcessedPct: 94
-    ultraProcessedPct: 0
+    ultraProcessedPct: 6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -142,9 +142,12 @@ nutrition:
     vitB6: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 36.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 36
+    ultraProcessedPct: 63.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -202,9 +202,15 @@ nutrition:
     magnesium: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 0.8
-    band: minimally-processed
+    minimallyProcessedPct: 33
+    ultraProcessedPct: 35.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "soy curls"
+      - "vegetable bouillon cube"
+      - "chili garlic sauce"
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -105,8 +105,11 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 78.3
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 21.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "fruit spread (apricot"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

@@ -219,6 +219,10 @@ nutrition:
     minimallyProcessedPct: 33.9
     ultraProcessedPct: 66.1
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "dark chocolate (about 66 %)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

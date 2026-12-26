@@ -163,8 +163,12 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 73.7
-    ultraProcessedPct: 4.5
-    band: minimally-processed
+    ultraProcessedPct: 26.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Gouda cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

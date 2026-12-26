@@ -138,8 +138,9 @@ nutrition:
     anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 88
-    ultraProcessedPct: 12
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

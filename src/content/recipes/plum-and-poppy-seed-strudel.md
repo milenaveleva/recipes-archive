@@ -165,9 +165,13 @@ nutrition:
     vitK: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 92.9
-    ultraProcessedPct: 7.1
-    band: minimally-processed
+    minimallyProcessedPct: 79.6
+    ultraProcessedPct: 20.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sheets whole-wheat filo pastry"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

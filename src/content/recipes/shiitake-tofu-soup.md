@@ -183,9 +183,12 @@ nutrition:
     iron: 18
     potassium: 15
   processing:
-    minimallyProcessedPct: 44
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 33.4
+    ultraProcessedPct: 9.3
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-sodium vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

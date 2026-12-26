@@ -152,8 +152,11 @@ nutrition:
     copper: 11
   processing:
     minimallyProcessedPct: 74.7
-    ultraProcessedPct: 5.1
-    band: minimally-processed
+    ultraProcessedPct: 20.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

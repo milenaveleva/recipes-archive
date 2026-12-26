@@ -190,8 +190,12 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 14.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 56
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "whole-grain toast bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

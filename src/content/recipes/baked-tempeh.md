@@ -124,9 +124,12 @@ nutrition:
     folate: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 5.5
+    minimallyProcessedPct: 97.2
     ultraProcessedPct: 1.1
-    band: moderately-processed
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -201,8 +201,12 @@ nutrition:
     copper: 12
   processing:
     minimallyProcessedPct: 45.2
-    ultraProcessedPct: 12.2
-    band: moderately-processed
+    ultraProcessedPct: 28.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain cream cheese"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

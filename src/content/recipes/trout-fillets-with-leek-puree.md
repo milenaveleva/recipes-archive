@@ -169,8 +169,12 @@ nutrition:
     zinc: 12
   processing:
     minimallyProcessedPct: 79
-    ultraProcessedPct: 11.6
-    band: minimally-processed
+    ultraProcessedPct: 18.6
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "aged cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

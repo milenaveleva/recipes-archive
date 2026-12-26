@@ -163,9 +163,13 @@ nutrition:
     potassium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 74.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 50.5
+    ultraProcessedPct: 37.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cottage cheese"
+      - "sheets filo dough"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

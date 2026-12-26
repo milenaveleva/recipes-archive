@@ -202,6 +202,10 @@ nutrition:
     minimallyProcessedPct: 33.7
     ultraProcessedPct: 14.7
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

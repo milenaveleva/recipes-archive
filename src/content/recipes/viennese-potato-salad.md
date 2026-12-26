@@ -145,8 +145,11 @@ nutrition:
     vitK: 10
   processing:
     minimallyProcessedPct: 98.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 1.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

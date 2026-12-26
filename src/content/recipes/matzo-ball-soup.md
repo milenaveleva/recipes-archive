@@ -153,9 +153,12 @@ nutrition:
     vitK: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 62.1
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 82.1
+    ultraProcessedPct: 17.9
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

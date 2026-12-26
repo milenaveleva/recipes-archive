@@ -255,8 +255,12 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 95.9
-    ultraProcessedPct: 1
+    ultraProcessedPct: 2.5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "vegan sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

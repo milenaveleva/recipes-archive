@@ -134,9 +134,12 @@ nutrition:
     manganese: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 85.5
-    ultraProcessedPct: 14.5
-    band: minimally-processed
+    minimallyProcessedPct: 85.9
+    ultraProcessedPct: 14.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chocolate-covered espresso beans"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -154,9 +154,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 36.6
-    ultraProcessedPct: 43.3
+    minimallyProcessedPct: 17.8
+    ultraProcessedPct: 82.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "wholemeal biscuits"
+      - "cream cheese"
+      - "white chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

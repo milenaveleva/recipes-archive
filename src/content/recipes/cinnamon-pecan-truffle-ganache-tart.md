@@ -150,8 +150,12 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 18.6
-    ultraProcessedPct: 64.6
+    ultraProcessedPct: 64.5
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate (50–55 %)"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

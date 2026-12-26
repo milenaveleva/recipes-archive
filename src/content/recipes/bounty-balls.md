@@ -107,8 +107,12 @@ nutrition:
     manganese: 20
   processing:
     minimallyProcessedPct: 44.2
-    ultraProcessedPct: 47.5
+    ultraProcessedPct: 55.8
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

@@ -209,8 +209,12 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 81.1
-    ultraProcessedPct: 2.7
-    band: minimally-processed
+    ultraProcessedPct: 18.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Trappista cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

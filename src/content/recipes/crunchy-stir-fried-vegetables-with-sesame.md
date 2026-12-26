@@ -178,8 +178,11 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 92.8
-    ultraProcessedPct: 0
+    ultraProcessedPct: 7.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "teriyaki sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

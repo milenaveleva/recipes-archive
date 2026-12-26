@@ -169,6 +169,9 @@ nutrition:
     minimallyProcessedPct: 53.6
     ultraProcessedPct: 10.5
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

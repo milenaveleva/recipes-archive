@@ -108,8 +108,12 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 15.3
-    ultraProcessedPct: 38.7
+    ultraProcessedPct: 84.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat bread"
+      - "sliced Edam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

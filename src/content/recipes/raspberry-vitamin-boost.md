@@ -165,7 +165,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 82.6
     ultraProcessedPct: 17.4
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "coconut milk drink"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

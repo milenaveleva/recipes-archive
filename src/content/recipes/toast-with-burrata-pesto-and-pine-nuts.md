@@ -214,8 +214,11 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 24
-    ultraProcessedPct: 12.7
+    ultraProcessedPct: 10.5
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

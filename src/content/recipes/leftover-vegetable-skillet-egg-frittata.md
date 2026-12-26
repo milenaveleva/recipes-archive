@@ -172,8 +172,12 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 61.7
-    ultraProcessedPct: 4.2
-    band: moderately-processed
+    ultraProcessedPct: 38.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "Trappist cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

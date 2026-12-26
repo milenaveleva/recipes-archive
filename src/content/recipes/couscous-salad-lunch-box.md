@@ -186,8 +186,11 @@ nutrition:
     vitE: 14
   processing:
     minimallyProcessedPct: 62.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 16.1
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sliced Edam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

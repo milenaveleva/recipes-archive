@@ -227,6 +227,9 @@ nutrition:
     minimallyProcessedPct: 91.4
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plum jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

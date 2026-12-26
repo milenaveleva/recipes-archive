@@ -143,9 +143,13 @@ nutrition:
     phosphorus: 11
     copper: 10
   processing:
-    minimallyProcessedPct: 95.9
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 18.4
+    ultraProcessedPct: 78.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vital wheat gluten"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

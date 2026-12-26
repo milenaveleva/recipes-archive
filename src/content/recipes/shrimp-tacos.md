@@ -189,8 +189,12 @@ nutrition:
     potassium: 12
   processing:
     minimallyProcessedPct: 61.3
-    ultraProcessedPct: 3.8
-    band: moderately-processed
+    ultraProcessedPct: 38.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chipotle chillies in adobo sauce"
+      - "corn tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

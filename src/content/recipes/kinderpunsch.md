@@ -157,9 +157,10 @@ nutrition:
     vitC: 30
     manganese: 28
   processing:
-    minimallyProcessedPct: 52.9
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

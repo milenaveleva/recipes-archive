@@ -146,6 +146,10 @@ nutrition:
     minimallyProcessedPct: 29.4
     ultraProcessedPct: 31.5
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat toast bread"
+      - "ricotta cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

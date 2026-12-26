@@ -134,9 +134,12 @@ nutrition:
     vitB6: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 12.6
+    minimallyProcessedPct: 91.9
     ultraProcessedPct: 1.2
-    band: moderately-processed
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

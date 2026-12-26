@@ -163,9 +163,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 94.8
+    ultraProcessedPct: 4.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

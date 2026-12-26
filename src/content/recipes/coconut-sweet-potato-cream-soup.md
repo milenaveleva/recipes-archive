@@ -167,8 +167,12 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 68
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 32
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth or water"
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

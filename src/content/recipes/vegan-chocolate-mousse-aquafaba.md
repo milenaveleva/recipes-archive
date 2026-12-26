@@ -108,8 +108,11 @@ nutrition:
     phosphorus: 13
   processing:
     minimallyProcessedPct: 9.3
-    ultraProcessedPct: 87.2
+    ultraProcessedPct: 83.8
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

@@ -262,9 +262,13 @@ nutrition:
     potassium: 15
     vitK: 13
   processing:
-    minimallyProcessedPct: 99.9
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 96
+    ultraProcessedPct: 4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "cashew yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

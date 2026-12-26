@@ -308,8 +308,11 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 83.7
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 16.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain soy yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -206,6 +206,9 @@ nutrition:
     minimallyProcessedPct: 98.5
     ultraProcessedPct: 1.5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

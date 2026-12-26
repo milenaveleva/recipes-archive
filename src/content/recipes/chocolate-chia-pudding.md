@@ -154,6 +154,10 @@ nutrition:
     minimallyProcessedPct: 89.8
     ultraProcessedPct: 10.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain soy yoghurt"
+      - "cacao nibs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

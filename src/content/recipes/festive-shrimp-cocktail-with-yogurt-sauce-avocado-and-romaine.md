@@ -197,9 +197,12 @@ nutrition:
     iron: 13
     niacin: 10
   processing:
-    minimallyProcessedPct: 98.5
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 0.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

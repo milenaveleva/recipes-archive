@@ -163,6 +163,9 @@ nutrition:
     minimallyProcessedPct: 79.4
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

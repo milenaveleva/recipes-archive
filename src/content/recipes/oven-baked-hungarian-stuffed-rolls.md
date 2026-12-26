@@ -168,8 +168,13 @@ nutrition:
     vitC: 10
   processing:
     minimallyProcessedPct: 36.4
-    ultraProcessedPct: 33.2
+    ultraProcessedPct: 63.6
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat rolls"
+      - "plant-based sour cream"
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -123,8 +123,11 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 25.3
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 74.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

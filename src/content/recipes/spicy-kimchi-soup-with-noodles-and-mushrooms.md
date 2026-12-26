@@ -223,9 +223,12 @@ nutrition:
     potassium: 14
     vitB12: 10
   processing:
-    minimallyProcessedPct: 89.5
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 83.7
+    ultraProcessedPct: 6.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gochujang"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

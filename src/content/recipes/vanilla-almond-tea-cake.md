@@ -155,6 +155,9 @@ nutrition:
     minimallyProcessedPct: 98.2
     ultraProcessedPct: 1.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "xanthan gum"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

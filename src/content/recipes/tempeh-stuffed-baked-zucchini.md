@@ -247,6 +247,10 @@ nutrition:
     minimallyProcessedPct: 45.8
     ultraProcessedPct: 1.8
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "aged cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

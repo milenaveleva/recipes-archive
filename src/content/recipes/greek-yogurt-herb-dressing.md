@@ -157,9 +157,12 @@ nutrition:
     vitB12: 15
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 1.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

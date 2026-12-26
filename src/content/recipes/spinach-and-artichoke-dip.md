@@ -220,8 +220,11 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 77.6
-    ultraProcessedPct: 6.3
+    ultraProcessedPct: 0.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

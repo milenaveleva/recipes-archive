@@ -183,8 +183,11 @@ nutrition:
     potassium: 16
   processing:
     minimallyProcessedPct: 66.2
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 7.2
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

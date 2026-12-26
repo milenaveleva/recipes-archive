@@ -316,9 +316,13 @@ nutrition:
     vitE: 13
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 61.5
-    ultraProcessedPct: 0.3
-    band: moderately-processed
+    minimallyProcessedPct: 61.9
+    ultraProcessedPct: 3.1
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

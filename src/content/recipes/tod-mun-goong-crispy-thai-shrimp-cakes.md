@@ -211,7 +211,11 @@ nutrition:
   processing:
     minimallyProcessedPct: 72.4
     ultraProcessedPct: 27.1
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat panko breadcrumbs"
+      - "sweet chilli sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -172,9 +172,12 @@ nutrition:
     vitB12: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 53
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 82.2
+    ultraProcessedPct: 10
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "apricot jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -10,7 +10,8 @@
  * the bulk Branded Foods JSON (FoodData_Central_branded_food_json_2025-04-24.json) with
  * --index. Writes the records into src/data/custom-foods.json (merged as custom records by
  * scripts/merge-tables.mjs on every rebuild), adds or replaces them in src/data/usda-foods.json
- * and records their NOVA group in food-nova-overrides.json. Idempotent.
+ * and records the spec's NOVA group in food-nova-overrides.json for a record that has no reviewed group there
+ * yet (a reviewed group wins and is stamped into both records). Idempotent.
  *
  * Usage:
  *   node scripts/build-branded-foods.mjs --index   # (re)build the Branded index from the bulk JSON
@@ -82,6 +83,8 @@ async function build() {
   const nova = JSON.parse(readFileSync(path('food-nova-overrides.json'), 'utf8'));
   for (const [key, e] of entries) {
     const fdcId = Number(key);
+    // A reviewed group in food-nova-overrides.json wins over the spec's starting value.
+    const group = nova[fdcId]?.nova ?? e.nova;
     const labels = e.products.map((id) => products.get(id));
     const n = {};
     for (const field of Object.values(FIELDS)) {
@@ -95,12 +98,12 @@ async function build() {
     }
     n.energyKj = sig(n.energyKcal * 4.184);
     const source = `${labels.length === 1 ? 'USDA FDC Branded' : 'Median of USDA FDC Branded'} ${labels.map((p) => `${p.id} (${p.b ?? ''}, ${p.d})`).join('; ')} (label data${labels[0].date ? `, ${labels.map((p) => p.date).sort().at(-1)}` : ''})${e.pureOil ? '; scaled to 100 g fat' : ''}`;
-    const custom = { fdcId, description: e.description, category: e.category, nova: e.nova, portions: e.portions, n, source };
+    const custom = { fdcId, description: e.description, category: e.category, nova: group, portions: e.portions, n, source };
     const idx = customs.findIndex((c) => c.fdcId === fdcId);
     if (idx >= 0) customs[idx] = custom; else customs.push(custom);
     const p = e.portions[0];
     const ml = /cup/.test(p.label) ? 236.588 * (parseFloat(p.label) || (p.label.includes('1/4') ? 0.25 : 1)) : /tbsp/.test(p.label) ? 14.787 : /tsp/.test(p.label) ? 4.929 : null;
-    const usda = { fdcId, description: e.description, n, category: e.category, nova: e.nova, source };
+    const usda = { fdcId, description: e.description, n, category: e.category, nova: group, source };
     if (ml) { const gPerMl = p.grams / ml; usda.per100g = { cup: r(100 / (gPerMl * 236.588), 4), flOz: r(100 / (gPerMl * 29.5735), 4), tbsp: r(100 / (gPerMl * 14.787), 4), tsp: r(100 / (gPerMl * 4.929), 4) }; }
     const lines = usdaText.split('\n').filter((l) => !l.startsWith(`  {"fdcId":${fdcId},`));
     const close = lines.lastIndexOf(']');
@@ -109,7 +112,7 @@ async function build() {
     if (!lines[prev].endsWith(',')) lines[prev] += ',';
     lines.splice(close, 0, '  ' + JSON.stringify(usda));
     usdaText = lines.join('\n');
-    nova[fdcId] = { nova: e.nova, reason: `${e.note} — label data (scripts/branded-foods.json)` };
+    nova[fdcId] ??= { nova: e.nova, reason: `${e.note} — label data (scripts/branded-foods.json)` };
     log(`  ${fdcId} ${e.description}: ${n.energyKcal} kcal, fat ${n.fat_g}, sugar ${n.sugar_g}, Na ${n.sodium_mg} (${labels.length} label${labels.length > 1 ? 's' : ''})`);
   }
   JSON.parse(usdaText);

@@ -242,9 +242,13 @@ nutrition:
     zinc: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.7
-    ultraProcessedPct: 0.2
+    minimallyProcessedPct: 68.9
+    ultraProcessedPct: 1.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-sodium vegetable stock"
+      - "oyster sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

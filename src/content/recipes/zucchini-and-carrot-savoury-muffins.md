@@ -131,8 +131,11 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 90
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 10
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "grated Trappist cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

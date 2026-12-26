@@ -232,8 +232,12 @@ nutrition:
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 9.5
-    ultraProcessedPct: 49
+    ultraProcessedPct: 20.9
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "sharp cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

@@ -225,8 +225,11 @@ nutrition:
     choline: 12
   processing:
     minimallyProcessedPct: 69.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 0.2
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chili paste"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

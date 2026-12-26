@@ -158,9 +158,10 @@ nutrition:
     zinc: 26
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 90.8
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

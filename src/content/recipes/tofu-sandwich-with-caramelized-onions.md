@@ -186,6 +186,10 @@ nutrition:
     minimallyProcessedPct: 13.7
     ultraProcessedPct: 39.4
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
+      - "whole-wheat hamburger buns"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

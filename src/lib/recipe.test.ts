@@ -22,6 +22,7 @@ import {
   NUTRI_LOW_DATA_COVERAGE,
 } from './recipe';
 import { glBandOf, DEFAULT_GL_BASIS } from '../core/gi';
+import { processingBandFor } from '../core/processing';
 
 describe('formatIngredientAmount (display unit ≠ calc basis)', () => {
   it('shows tsp/tbsp as written even when grams/ml are stored for the math', () => {
@@ -310,7 +311,23 @@ describe('buildScoreDials', () => {
     });
     expect(proc.key).toBe('processing');
     expect(proc.tone).toBe('mid');
-    expect(proc.caption).toBe('Moderately Processed');
+    expect(proc.caption).toBe('Moderately Processed · 0 % UPF');
+  });
+
+  it('shows both energy shares, the UPF ingredients and the display-choice note', () => {
+    const [, , , , , proc] = buildScoreDials({
+      processing: {
+        minimallyProcessedPct: 80,
+        ultraProcessedPct: 0,
+        band: 'minimally-processed',
+        containsUltraProcessed: true,
+        ultraProcessedIngredients: ['liquid smoke'],
+      },
+    });
+    expect(proc.caption).toBe('Minimally Processed · 0 % UPF · contains UPF ingredients');
+    expect(proc.blurb).toContain('0 % of its energy from ultra-processed foods, 80 % from groups 1–2');
+    expect(proc.blurb).toContain('Ultra-processed ingredients: liquid smoke.');
+    expect(proc.blurb).toContain('display choice');
   });
 
   it('captions GI as a rounded estimate and GL with the serving carbs', () => {
@@ -384,7 +401,7 @@ describe('buildScoreDials', () => {
 describe('processingRating', () => {
   it('gives each band one tone: minimally good, moderately amber, highly red', () => {
     expect(ratingTone(processingRating(95, 0, 'minimally-processed'))).toBe('good');
-    expect(ratingTone(processingRating(70, 10, 'minimally-processed'))).toBe('good');
+    expect(ratingTone(processingRating(70, 5, 'minimally-processed'))).toBe('good');
     // A dish whose energy is mostly NOVA 3 (canned legumes, cheese) is processed, not ultra-processed.
     expect(ratingTone(processingRating(10, 0, 'moderately-processed'))).toBe('mid');
     expect(ratingTone(processingRating(50, UPF_ALARM_PCT - 1, 'moderately-processed'))).toBe('mid');
@@ -394,9 +411,7 @@ describe('processingRating', () => {
   });
 
   it('is monotone: never falls as the UPF share rises or the whole-food share falls', () => {
-    const band = (m: number, u: number) =>
-      u >= UPF_ALARM_PCT ? 'highly-processed' : m >= 70 ? 'minimally-processed' : 'moderately-processed';
-    const r = (m: number, u: number) => processingRating(m, u, band(m, u))!;
+    const r = (m: number, u: number) => processingRating(m, u, processingBandFor(m, u))!;
     for (let m = 0; m <= 100; m += 5) {
       for (let u = 0; u + m <= 100; u += 5) {
         if (u + 5 + m <= 100) expect(r(m, u + 5), `m ${m} u ${u}→${u + 5}`).toBeGreaterThanOrEqual(r(m, u));

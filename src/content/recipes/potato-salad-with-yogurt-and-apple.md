@@ -172,8 +172,11 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 98.8
-    ultraProcessedPct: 0
+    ultraProcessedPct: 1.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pickled gherkins"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

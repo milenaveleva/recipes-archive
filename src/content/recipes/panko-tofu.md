@@ -253,6 +253,10 @@ nutrition:
     minimallyProcessedPct: 31.1
     ultraProcessedPct: 18.5
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat panko breadcrumbs"
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

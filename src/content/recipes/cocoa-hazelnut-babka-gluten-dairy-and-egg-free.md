@@ -216,9 +216,14 @@ nutrition:
     niacin: 13
     selenium: 13
   processing:
-    minimallyProcessedPct: 79.9
-    ultraProcessedPct: 20.1
-    band: minimally-processed
+    minimallyProcessedPct: 50
+    ultraProcessedPct: 48.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gluten-free all-purpose flour blend"
+      - "gluten-free flour blend"
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

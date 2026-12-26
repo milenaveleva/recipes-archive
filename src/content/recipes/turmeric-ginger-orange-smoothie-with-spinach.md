@@ -155,8 +155,11 @@ nutrition:
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 69.8
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 30.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

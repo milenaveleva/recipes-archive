@@ -219,8 +219,12 @@ nutrition:
     selenium: 12
   processing:
     minimallyProcessedPct: 90.3
-    ultraProcessedPct: 7
+    ultraProcessedPct: 8.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pickled gherkins"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

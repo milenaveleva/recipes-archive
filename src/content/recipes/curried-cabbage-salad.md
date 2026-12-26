@@ -213,9 +213,12 @@ nutrition:
     calcium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 10.5
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "soy yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

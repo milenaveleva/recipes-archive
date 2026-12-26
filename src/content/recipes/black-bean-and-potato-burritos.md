@@ -241,8 +241,11 @@ nutrition:
     calcium: 12
   processing:
     minimallyProcessedPct: 60.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 1.8
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "tomato salsa"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

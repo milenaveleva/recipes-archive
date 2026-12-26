@@ -140,9 +140,12 @@ nutrition:
   micronutrients:
     vitE: 12
   processing:
-    minimallyProcessedPct: 99.3
-    ultraProcessedPct: 0.7
-    band: minimally-processed
+    minimallyProcessedPct: 45
+    ultraProcessedPct: 54.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sugar-free wholemeal biscuits"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

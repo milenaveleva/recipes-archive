@@ -137,8 +137,11 @@ nutrition:
     anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 75.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 24.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "lingonberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

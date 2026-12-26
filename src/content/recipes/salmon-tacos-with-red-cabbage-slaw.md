@@ -203,9 +203,12 @@ nutrition:
     vitA: 19
     manganese: 11
   processing:
-    minimallyProcessedPct: 68.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 60.7
+    ultraProcessedPct: 29.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

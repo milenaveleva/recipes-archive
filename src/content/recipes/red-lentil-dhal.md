@@ -222,8 +222,12 @@ nutrition:
     calcium: 12
   processing:
     minimallyProcessedPct: 76.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 23.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "whole-wheat naan breads"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

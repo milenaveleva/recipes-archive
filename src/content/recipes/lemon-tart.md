@@ -230,9 +230,12 @@ nutrition:
     niacin: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 94
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 94.8
+    ultraProcessedPct: 5.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

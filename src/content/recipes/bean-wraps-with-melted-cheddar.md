@@ -205,8 +205,14 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 26.9
-    ultraProcessedPct: 2.6
-    band: moderately-processed
+    ultraProcessedPct: 55.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
+      - "cheddar"
+      - "plant-based sour cream"
+      - "Mexican salsa"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

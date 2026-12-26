@@ -182,8 +182,12 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 91.1
-    ultraProcessedPct: 0
+    ultraProcessedPct: 8.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "sliced cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

@@ -263,9 +263,12 @@ nutrition:
     niacin: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 28.8
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 29.8
+    ultraProcessedPct: 33.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "corn tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

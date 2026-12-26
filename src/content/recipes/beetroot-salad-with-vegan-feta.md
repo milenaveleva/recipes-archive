@@ -167,9 +167,12 @@ nutrition:
     thiamin: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 81.8
+    minimallyProcessedPct: 81.1
     ultraProcessedPct: 18.2
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "feta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

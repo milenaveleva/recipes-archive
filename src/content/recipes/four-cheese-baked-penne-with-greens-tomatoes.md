@@ -201,8 +201,11 @@ nutrition:
     vitC: 11
   processing:
     minimallyProcessedPct: 57.6
-    ultraProcessedPct: 8.4
-    band: moderately-processed
+    ultraProcessedPct: 4
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

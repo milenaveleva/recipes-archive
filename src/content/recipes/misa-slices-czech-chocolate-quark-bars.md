@@ -165,8 +165,11 @@ nutrition:
     vitE: 12
   processing:
     minimallyProcessedPct: 78.8
-    ultraProcessedPct: 21.2
-    band: minimally-processed
+    ultraProcessedPct: 20.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

@@ -123,9 +123,12 @@ nutrition:
     thiamin: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 99.2
+    ultraProcessedPct: 0.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "xanthan gum"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

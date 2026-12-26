@@ -198,8 +198,12 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 25.3
-    ultraProcessedPct: 2.5
-    band: moderately-processed
+    ultraProcessedPct: 55.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

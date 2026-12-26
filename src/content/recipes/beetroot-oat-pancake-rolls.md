@@ -170,8 +170,11 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 77.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 22.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

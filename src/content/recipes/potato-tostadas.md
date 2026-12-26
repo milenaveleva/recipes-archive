@@ -275,8 +275,11 @@ nutrition:
     calcium: 12
   processing:
     minimallyProcessedPct: 73.1
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 26.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "corn tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

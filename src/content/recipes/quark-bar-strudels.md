@@ -107,6 +107,10 @@ nutrition:
     minimallyProcessedPct: 57
     ultraProcessedPct: 43
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "filo pastry"
+      - "poppy seed quark bars"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -135,9 +135,12 @@ nutrition:
   micronutrients:
     vitE: 13
   processing:
-    minimallyProcessedPct: 61
-    ultraProcessedPct: 39
+    minimallyProcessedPct: 62.8
+    ultraProcessedPct: 37.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

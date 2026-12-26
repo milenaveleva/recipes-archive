@@ -182,6 +182,10 @@ nutrition:
     minimallyProcessedPct: 88.8
     ultraProcessedPct: 8.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "whole-wheat panko breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

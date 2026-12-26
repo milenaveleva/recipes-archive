@@ -221,9 +221,12 @@ nutrition:
     vitE: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 73.3
+    minimallyProcessedPct: 39.9
     ultraProcessedPct: 0.8
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

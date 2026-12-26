@@ -303,9 +303,12 @@ nutrition:
     calcium: 13
     iron: 13
   processing:
-    minimallyProcessedPct: 96.3
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 96.7
+    ultraProcessedPct: 0.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

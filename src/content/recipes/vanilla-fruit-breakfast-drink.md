@@ -142,8 +142,11 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 53.5
-    ultraProcessedPct: 46.5
+    ultraProcessedPct: 23.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

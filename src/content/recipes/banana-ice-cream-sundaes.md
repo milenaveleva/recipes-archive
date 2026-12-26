@@ -100,8 +100,11 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 68.8
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 31.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "fruit jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

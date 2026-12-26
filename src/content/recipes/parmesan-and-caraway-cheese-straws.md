@@ -144,8 +144,9 @@ nutrition:
     selenium: 11
   processing:
     minimallyProcessedPct: 82.9
-    ultraProcessedPct: 1.2
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

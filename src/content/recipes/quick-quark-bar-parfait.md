@@ -96,6 +96,11 @@ nutrition:
     minimallyProcessedPct: 0
     ultraProcessedPct: 100
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chocolate-coated quark bars"
+      - "plant-based cooking cream"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

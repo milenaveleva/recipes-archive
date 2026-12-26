@@ -173,6 +173,9 @@ nutrition:
     minimallyProcessedPct: 31.3
     ultraProcessedPct: 2
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

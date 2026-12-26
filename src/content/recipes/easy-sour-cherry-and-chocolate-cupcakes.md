@@ -170,9 +170,14 @@ nutrition:
     selenium: 12
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 52.1
-    ultraProcessedPct: 47.9
+    minimallyProcessedPct: 50.8
+    ultraProcessedPct: 49.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
+      - "buttermilk or kefir"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

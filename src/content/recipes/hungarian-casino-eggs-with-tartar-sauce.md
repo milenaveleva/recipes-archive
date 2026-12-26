@@ -189,9 +189,13 @@ nutrition:
     vitB6: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 94.8
-    ultraProcessedPct: 4.4
-    band: minimally-processed
+    minimallyProcessedPct: 63.4
+    ultraProcessedPct: 35.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "whole-wheat bread rolls"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

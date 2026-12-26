@@ -170,9 +170,12 @@ nutrition:
     choline: 15
     selenium: 10
   processing:
-    minimallyProcessedPct: 73
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 89.6
+    ultraProcessedPct: 9.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sugar-free wholemeal oat biscuits"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -157,9 +157,12 @@ nutrition:
     zinc: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 95.2
+    ultraProcessedPct: 4.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "buttermilk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

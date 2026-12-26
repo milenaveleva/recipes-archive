@@ -194,8 +194,12 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 34.5
-    ultraProcessedPct: 11.8
+    ultraProcessedPct: 14.7
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
+      - "vegan Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

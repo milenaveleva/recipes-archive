@@ -200,9 +200,10 @@ nutrition:
     vitK: 14
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 99.1
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

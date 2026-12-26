@@ -172,8 +172,12 @@ nutrition:
     zinc: 11
   processing:
     minimallyProcessedPct: 29.6
-    ultraProcessedPct: 5.9
+    ultraProcessedPct: 6.3
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

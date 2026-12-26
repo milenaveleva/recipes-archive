@@ -172,9 +172,12 @@ nutrition:
     vitA: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 70.8
+    minimallyProcessedPct: 67.6
     ultraProcessedPct: 28.3
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

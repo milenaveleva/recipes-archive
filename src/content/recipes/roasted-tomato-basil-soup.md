@@ -188,9 +188,12 @@ nutrition:
     riboflavin: 14
     pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 93.2
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 95.8
+    ultraProcessedPct: 1.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

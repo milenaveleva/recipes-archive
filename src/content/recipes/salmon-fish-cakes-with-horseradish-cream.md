@@ -247,9 +247,13 @@ nutrition:
     manganese: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 96.3
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 95.8
+    ultraProcessedPct: 4.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "prepared horseradish"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

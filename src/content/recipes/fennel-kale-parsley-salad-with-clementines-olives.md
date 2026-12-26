@@ -119,9 +119,12 @@ nutrition:
     vitK: 108
     vitC: 24
   processing:
-    minimallyProcessedPct: 77.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 17.5
+    ultraProcessedPct: 60.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vinaigrette dressing"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

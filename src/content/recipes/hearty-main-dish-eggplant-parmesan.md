@@ -344,9 +344,13 @@ nutrition:
     magnesium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 61.7
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 42.7
+    ultraProcessedPct: 19.2
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "whole-wheat panko breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

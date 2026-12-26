@@ -160,8 +160,14 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 10.3
-    ultraProcessedPct: 58.8
+    ultraProcessedPct: 89.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "puff pastry"
+      - "Gouda cheese"
+      - "plant-based sour cream"
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

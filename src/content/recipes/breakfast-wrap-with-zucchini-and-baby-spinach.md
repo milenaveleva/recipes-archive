@@ -158,8 +158,12 @@ nutrition:
     vitD: 10
   processing:
     minimallyProcessedPct: 48.2
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 51.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortilla"
+      - "reduced-fat Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

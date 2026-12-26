@@ -152,8 +152,11 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 84.1
-    ultraProcessedPct: 1.2
-    band: minimally-processed
+    ultraProcessedPct: 14.7
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

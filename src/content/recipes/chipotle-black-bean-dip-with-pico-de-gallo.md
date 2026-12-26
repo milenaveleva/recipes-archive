@@ -223,8 +223,11 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 91.6
-    ultraProcessedPct: 0
+    ultraProcessedPct: 8.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "tomato salsa"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

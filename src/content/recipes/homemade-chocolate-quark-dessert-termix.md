@@ -106,9 +106,13 @@ nutrition:
     iron: 18
     magnesium: 17
   processing:
-    minimallyProcessedPct: 4.8
+    minimallyProcessedPct: 33
     ultraProcessedPct: 67
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

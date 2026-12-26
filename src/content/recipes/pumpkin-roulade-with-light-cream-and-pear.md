@@ -206,8 +206,12 @@ nutrition:
     riboflavin: 12
   processing:
     minimallyProcessedPct: 69.3
-    ultraProcessedPct: 9.4
-    band: moderately-processed
+    ultraProcessedPct: 30.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

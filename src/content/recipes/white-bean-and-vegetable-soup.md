@@ -205,8 +205,12 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 96.2
-    ultraProcessedPct: 1.3
+    ultraProcessedPct: 1.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

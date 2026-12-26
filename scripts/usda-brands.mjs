@@ -328,10 +328,9 @@ function applyGapFills(f) {
   return Object.keys(gapFill).length ? { n, gapFill } : { n };
 }
 
-// Per-food NOVA processing-group corrections (fdcId → { nova }), layered over the
-// rule-based estimate in nova.mjs. Only foods whose name carries no marker the
-// rules can see are listed (national-table ferments, plant-milk drink substitutes,
-// prepared condiments). The `_doc` meta key is ignored — its value has no `nova`.
+// Reviewed NOVA groups (fdcId → { nova, reason }), layered over the rule-based estimate
+// in nova.mjs: every food a recipe uses has one (src/core/novaCoverage.test.ts), plus a
+// few curated records. The `_doc` meta key is ignored — its value has no `nova`.
 const NOVA_OVERRIDE_PATH = fileURLToPath(new URL('../src/data/food-nova-overrides.json', import.meta.url));
 const NOVA_OVERRIDES = JSON.parse(readFileSync(NOVA_OVERRIDE_PATH, 'utf8'));
 

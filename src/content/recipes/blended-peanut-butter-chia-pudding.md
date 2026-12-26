@@ -122,6 +122,9 @@ nutrition:
     minimallyProcessedPct: 92
     ultraProcessedPct: 8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "hemp milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

@@ -129,8 +129,11 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 41.7
-    ultraProcessedPct: 58.3
-    band: highly-processed
+    ultraProcessedPct: 10.7
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "tartar sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

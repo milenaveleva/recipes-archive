@@ -252,9 +252,10 @@ nutrition:
     riboflavin: 12
     selenium: 11
   processing:
-    minimallyProcessedPct: 96.1
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -210,9 +210,13 @@ nutrition:
     vitE: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 30
+    ultraProcessedPct: 64
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "soy curls"
+      - "chili garlic sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

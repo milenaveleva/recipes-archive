@@ -242,9 +242,10 @@ nutrition:
     niacin: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 83
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 81.6
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

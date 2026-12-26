@@ -94,6 +94,10 @@ nutrition:
     minimallyProcessedPct: 0
     ultraProcessedPct: 100
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "bittersweet chocolate"
+      - "white chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

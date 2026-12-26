@@ -171,8 +171,11 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 97.7
-    ultraProcessedPct: 0
+    ultraProcessedPct: 1.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pickled gherkins"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

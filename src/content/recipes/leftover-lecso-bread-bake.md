@@ -223,8 +223,13 @@ nutrition:
     potassium: 14
   processing:
     minimallyProcessedPct: 29.5
-    ultraProcessedPct: 42.8
+    ultraProcessedPct: 66.4
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "stale whole-wheat bread"
+      - "plant-based sour cream"
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

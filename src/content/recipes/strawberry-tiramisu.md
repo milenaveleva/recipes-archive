@@ -163,7 +163,11 @@ nutrition:
   processing:
     minimallyProcessedPct: 15.2
     ultraProcessedPct: 26
-    band: moderately-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
+      - "ladyfingers"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

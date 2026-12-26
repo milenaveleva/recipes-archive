@@ -178,9 +178,12 @@ nutrition:
     magnesium: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 82.5
+    ultraProcessedPct: 17.5
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dried banana chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

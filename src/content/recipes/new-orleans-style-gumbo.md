@@ -368,6 +368,10 @@ nutrition:
     minimallyProcessedPct: 80.8
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "hot sauce, to serve"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -188,6 +188,9 @@ nutrition:
     minimallyProcessedPct: 51.7
     ultraProcessedPct: 12.3
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based crème fraîche"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

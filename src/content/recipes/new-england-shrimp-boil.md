@@ -156,8 +156,11 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 99.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 0.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -176,9 +176,12 @@ nutrition:
     thiamin: 17
     iron: 11
   processing:
-    minimallyProcessedPct: 43.5
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 36
+    ultraProcessedPct: 18.4
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "corn tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

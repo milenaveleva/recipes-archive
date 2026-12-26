@@ -118,8 +118,9 @@ nutrition:
     manganese: 11
   processing:
     minimallyProcessedPct: 27.6
-    ultraProcessedPct: 72.4
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

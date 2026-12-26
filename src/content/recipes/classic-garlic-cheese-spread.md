@@ -111,8 +111,11 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 36.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 63.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

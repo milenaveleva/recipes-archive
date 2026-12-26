@@ -210,8 +210,11 @@ nutrition:
     vitK: 10
   processing:
     minimallyProcessedPct: 14.7
-    ultraProcessedPct: 0
+    ultraProcessedPct: 8.8
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

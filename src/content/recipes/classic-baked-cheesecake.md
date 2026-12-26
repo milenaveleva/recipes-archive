@@ -139,9 +139,13 @@ nutrition:
     pantothenicAcid: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 39.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 26.8
+    ultraProcessedPct: 73.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sugar-free wholemeal biscuits"
+      - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

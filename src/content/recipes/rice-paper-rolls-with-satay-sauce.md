@@ -251,9 +251,12 @@ nutrition:
     potassium: 17
     choline: 11
   processing:
-    minimallyProcessedPct: 83.9
+    minimallyProcessedPct: 66.6
     ultraProcessedPct: 0.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

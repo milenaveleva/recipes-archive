@@ -200,8 +200,11 @@ nutrition:
     vitD: 10
   processing:
     minimallyProcessedPct: 79.1
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 20.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

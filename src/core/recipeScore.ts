@@ -210,6 +210,7 @@ export function toScored(
     nova: food?.nova ?? null,
     raw: ing.raw || ing.item || null,
     item: ing.item || null,
+    foodDescription: food?.description ?? null,
   };
 }
 

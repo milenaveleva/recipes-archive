@@ -492,6 +492,7 @@ export function rowsToScored(rows: IngredientRow[]): ScoredIngredient[] {
         // Same name the draft stores as `item` (rowToDraftIngredient), so the energy
         // sources match a rescore.
         item: r.parsed.item || r.raw,
+        foodDescription: food?.description ?? null,
       };
     });
 }
@@ -906,6 +907,9 @@ export function buildDraft(
                 minimallyProcessedPct: scores.processing.minimallyProcessedPct,
                 ultraProcessedPct: scores.processing.ultraProcessedPct,
                 band: scores.processing.band,
+                containsUltraProcessed: scores.processing.containsUltraProcessed,
+                ...(scores.processing.ultraProcessedIngredients.length ? { ultraProcessedIngredients: scores.processing.ultraProcessedIngredients } : {}),
+                ...(scores.processing.unclassified.length ? { unclassified: scores.processing.unclassified } : {}),
                 method: 'NOVA (energy-weighted)',
               }
             : undefined,

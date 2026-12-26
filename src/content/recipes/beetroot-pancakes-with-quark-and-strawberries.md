@@ -188,8 +188,11 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 84.6
-    ultraProcessedPct: 13.2
+    ultraProcessedPct: 3.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

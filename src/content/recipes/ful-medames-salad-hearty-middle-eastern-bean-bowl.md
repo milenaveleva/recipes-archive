@@ -213,8 +213,11 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 66.1
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 33.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pittas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

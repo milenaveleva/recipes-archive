@@ -205,8 +205,12 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 91
-    ultraProcessedPct: 7.7
+    ultraProcessedPct: 9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

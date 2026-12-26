@@ -247,9 +247,10 @@ nutrition:
     selenium: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 80.2
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

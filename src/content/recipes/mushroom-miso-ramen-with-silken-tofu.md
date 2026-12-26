@@ -253,6 +253,9 @@ nutrition:
     minimallyProcessedPct: 82.4
     ultraProcessedPct: 0.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable bouillon cube"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

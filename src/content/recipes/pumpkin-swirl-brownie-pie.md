@@ -252,6 +252,10 @@ nutrition:
     minimallyProcessedPct: 49.2
     ultraProcessedPct: 45
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
+      - "plant-based cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

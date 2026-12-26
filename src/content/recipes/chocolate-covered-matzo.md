@@ -96,9 +96,12 @@ nutrition:
     manganese: 14
     iron: 11
   processing:
-    minimallyProcessedPct: 0
+    minimallyProcessedPct: 24.3
     ultraProcessedPct: 75.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

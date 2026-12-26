@@ -120,8 +120,11 @@ nutrition:
     anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 95
-    ultraProcessedPct: 0
+    ultraProcessedPct: 5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

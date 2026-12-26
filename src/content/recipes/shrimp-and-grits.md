@@ -234,8 +234,11 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 69
-    ultraProcessedPct: 8.3
+    ultraProcessedPct: 17.6
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sharp cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

@@ -248,9 +248,12 @@ nutrition:
     iron: 22
     folate: 18
   processing:
-    minimallyProcessedPct: 90.9
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 85.9
+    ultraProcessedPct: 2.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

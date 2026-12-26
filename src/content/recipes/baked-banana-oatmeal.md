@@ -156,8 +156,11 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 76
-    ultraProcessedPct: 24
-    band: minimally-processed
+    ultraProcessedPct: 12.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

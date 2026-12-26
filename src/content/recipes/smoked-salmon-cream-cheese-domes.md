@@ -129,8 +129,12 @@ nutrition:
     zinc: 12
   processing:
     minimallyProcessedPct: 0.1
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 67.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

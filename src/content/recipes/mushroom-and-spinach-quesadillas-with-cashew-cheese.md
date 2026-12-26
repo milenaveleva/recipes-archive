@@ -223,8 +223,11 @@ nutrition:
     vitC: 10
   processing:
     minimallyProcessedPct: 51.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 46.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "burrito-size whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

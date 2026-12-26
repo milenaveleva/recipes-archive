@@ -255,9 +255,13 @@ nutrition:
     vitE: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 91.1
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 91
+    ultraProcessedPct: 9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Tajin seasoning"
+      - "vegan feta cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

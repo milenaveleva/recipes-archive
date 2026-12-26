@@ -212,8 +212,11 @@ nutrition:
     riboflavin: 15
   processing:
     minimallyProcessedPct: 86.1
-    ultraProcessedPct: 0
+    ultraProcessedPct: 7.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -170,9 +170,10 @@ nutrition:
     pantothenicAcid: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 96.2
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

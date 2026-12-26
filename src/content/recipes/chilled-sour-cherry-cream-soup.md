@@ -125,6 +125,10 @@ nutrition:
     minimallyProcessedPct: 53.3
     ultraProcessedPct: 46.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "tub coconut yogurt"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

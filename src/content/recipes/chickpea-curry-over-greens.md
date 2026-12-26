@@ -221,6 +221,9 @@ nutrition:
     minimallyProcessedPct: 93.5
     ultraProcessedPct: 5.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "macadamia nut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

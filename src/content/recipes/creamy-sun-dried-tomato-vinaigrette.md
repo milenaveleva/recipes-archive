@@ -143,9 +143,10 @@ nutrition:
     phosphorus: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 79.5
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

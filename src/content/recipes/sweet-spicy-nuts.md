@@ -162,8 +162,12 @@ nutrition:
     magnesium: 12
   processing:
     minimallyProcessedPct: 99.6
-    ultraProcessedPct: 0.1
+    ultraProcessedPct: 0.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Worcestershire sauce"
+      - "hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

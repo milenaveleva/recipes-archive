@@ -220,8 +220,13 @@ nutrition:
     calcium: 12
   processing:
     minimallyProcessedPct: 82.4
-    ultraProcessedPct: 16.3
-    band: minimally-processed
+    ultraProcessedPct: 17.6
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based sour cream"
+      - "slices crusty whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

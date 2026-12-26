@@ -210,8 +210,11 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 95.3
-    ultraProcessedPct: 0
+    ultraProcessedPct: 4.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

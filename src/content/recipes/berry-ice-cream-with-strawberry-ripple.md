@@ -138,8 +138,11 @@ nutrition:
     copper: 14
   processing:
     minimallyProcessedPct: 56.9
-    ultraProcessedPct: 43.1
+    ultraProcessedPct: 37.5
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

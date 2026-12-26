@@ -197,9 +197,10 @@ nutrition:
     phosphorus: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

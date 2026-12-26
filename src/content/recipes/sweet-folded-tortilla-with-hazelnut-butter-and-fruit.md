@@ -126,8 +126,11 @@ nutrition:
     pantothenicAcid: 13
   processing:
     minimallyProcessedPct: 46.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 29.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

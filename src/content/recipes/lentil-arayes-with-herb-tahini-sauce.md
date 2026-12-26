@@ -303,9 +303,12 @@ nutrition:
     vitE: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 79.2
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 80.9
+    ultraProcessedPct: 19.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "mini whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

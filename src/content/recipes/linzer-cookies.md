@@ -126,8 +126,11 @@ nutrition:
     manganese: 19
   processing:
     minimallyProcessedPct: 87.2
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 12.8
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

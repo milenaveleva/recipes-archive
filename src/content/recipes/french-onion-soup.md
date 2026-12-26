@@ -238,8 +238,12 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 58.2
-    ultraProcessedPct: 31.3
+    ultraProcessedPct: 35.5
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "slices whole-grain gluten-free bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

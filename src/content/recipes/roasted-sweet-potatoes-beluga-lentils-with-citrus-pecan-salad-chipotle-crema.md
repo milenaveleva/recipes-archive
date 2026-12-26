@@ -183,8 +183,12 @@ nutrition:
     calcium: 14
   processing:
     minimallyProcessedPct: 79.8
-    ultraProcessedPct: 3.4
-    band: minimally-processed
+    ultraProcessedPct: 20.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dairy-free herb and garlic cashew cheese"
+      - "dairy-free cashew yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

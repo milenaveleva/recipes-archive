@@ -147,8 +147,11 @@ nutrition:
     copper: 17
   processing:
     minimallyProcessedPct: 34.3
-    ultraProcessedPct: 65.7
+    ultraProcessedPct: 26.6
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "scoop unsweetened pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

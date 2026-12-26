@@ -247,8 +247,11 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 71.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 7.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "hoisin sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

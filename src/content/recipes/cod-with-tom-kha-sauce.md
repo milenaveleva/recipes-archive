@@ -208,9 +208,13 @@ nutrition:
     vitB6: 14
     vitC: 11
   processing:
-    minimallyProcessedPct: 76.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 63.8
+    ultraProcessedPct: 21.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

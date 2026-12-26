@@ -222,9 +222,12 @@ nutrition:
     vitK: 17
     zinc: 16
   processing:
-    minimallyProcessedPct: 91.1
+    minimallyProcessedPct: 89.4
     ultraProcessedPct: 8.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

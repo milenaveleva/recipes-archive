@@ -129,6 +129,9 @@ nutrition:
     minimallyProcessedPct: 93.3
     ultraProcessedPct: 6.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

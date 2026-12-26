@@ -202,8 +202,12 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 77.4
-    ultraProcessedPct: 20.3
-    band: minimally-processed
+    ultraProcessedPct: 22.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

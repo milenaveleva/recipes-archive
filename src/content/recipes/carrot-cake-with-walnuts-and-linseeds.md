@@ -202,9 +202,12 @@ nutrition:
     vitB6: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 99
-    ultraProcessedPct: 1
+    minimallyProcessedPct: 98.9
+    ultraProcessedPct: 0.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "xanthan gum"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

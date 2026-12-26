@@ -161,9 +161,10 @@ nutrition:
   micronutrients:
     vitK: 19
   processing:
-    minimallyProcessedPct: 78.7
-    ultraProcessedPct: 21.3
+    minimallyProcessedPct: 77.2
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

@@ -200,6 +200,9 @@ nutrition:
     minimallyProcessedPct: 53.7
     ultraProcessedPct: 0
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pickled gherkins"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

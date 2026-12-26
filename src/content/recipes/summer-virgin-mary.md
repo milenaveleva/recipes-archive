@@ -147,9 +147,12 @@ nutrition:
     vitB6: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 15.4
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 82.3
+    ultraProcessedPct: 17.7
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

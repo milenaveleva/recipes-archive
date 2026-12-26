@@ -200,8 +200,12 @@ nutrition:
     zinc: 18
   processing:
     minimallyProcessedPct: 93.7
-    ultraProcessedPct: 4.7
+    ultraProcessedPct: 6.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

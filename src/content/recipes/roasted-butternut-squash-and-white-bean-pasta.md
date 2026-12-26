@@ -247,8 +247,12 @@ nutrition:
     calcium: 16
   processing:
     minimallyProcessedPct: 98.4
-    ultraProcessedPct: 0
+    ultraProcessedPct: 0.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "low-sodium vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

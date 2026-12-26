@@ -174,9 +174,12 @@ nutrition:
     vitE: 12
     manganese: 10
   processing:
-    minimallyProcessedPct: 99
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 66.9
+    ultraProcessedPct: 0.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

@@ -164,9 +164,13 @@ nutrition:
     folate: 12
     vitK: 10
   processing:
-    minimallyProcessedPct: 39.1
-    ultraProcessedPct: 28.4
-    band: moderately-processed
+    minimallyProcessedPct: 39.6
+    ultraProcessedPct: 56.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat sandwich bread"
+      - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

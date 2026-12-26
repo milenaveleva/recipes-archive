@@ -171,8 +171,11 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 87
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 13
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "raspberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

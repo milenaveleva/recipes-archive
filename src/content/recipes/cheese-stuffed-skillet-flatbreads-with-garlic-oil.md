@@ -187,8 +187,11 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 66.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 23.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

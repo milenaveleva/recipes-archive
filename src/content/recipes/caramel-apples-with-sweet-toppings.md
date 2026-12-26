@@ -161,9 +161,14 @@ nutrition:
     thiamin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 82.6
-    ultraProcessedPct: 17.4
-    band: minimally-processed
+    minimallyProcessedPct: 72.7
+    ultraProcessedPct: 27.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
+      - "whole-wheat biscuits"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

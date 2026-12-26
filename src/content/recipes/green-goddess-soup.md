@@ -193,8 +193,12 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 75.9
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 24.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

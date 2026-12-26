@@ -295,9 +295,12 @@ nutrition:
     folate: 17
     vitC: 10
   processing:
-    minimallyProcessedPct: 53.3
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0.2
-    band: moderately-processed
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

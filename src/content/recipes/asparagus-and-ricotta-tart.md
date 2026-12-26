@@ -158,6 +158,10 @@ nutrition:
     minimallyProcessedPct: 20.3
     ultraProcessedPct: 65.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat puff pastry"
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

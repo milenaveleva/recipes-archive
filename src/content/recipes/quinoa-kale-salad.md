@@ -266,9 +266,10 @@ nutrition:
     niacin: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

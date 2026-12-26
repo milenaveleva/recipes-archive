@@ -137,8 +137,11 @@ nutrition:
     pantothenicAcid: 12
   processing:
     minimallyProcessedPct: 81.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 18.5
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

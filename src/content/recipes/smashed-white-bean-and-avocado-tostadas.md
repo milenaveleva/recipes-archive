@@ -183,8 +183,12 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 88.8
-    ultraProcessedPct: 0.7
-    band: minimally-processed
+    ultraProcessedPct: 11.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
+      - "corn tostada shells"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

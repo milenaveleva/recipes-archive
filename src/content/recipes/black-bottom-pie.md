@@ -212,6 +212,11 @@ nutrition:
     minimallyProcessedPct: 60.8
     ultraProcessedPct: 39.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "crunchy chocolate chip cookies"
+      - "plant-based cooking cream"
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

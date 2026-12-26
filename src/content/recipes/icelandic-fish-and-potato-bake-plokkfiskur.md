@@ -194,8 +194,12 @@ nutrition:
     vitA: 14
   processing:
     minimallyProcessedPct: 66.8
-    ultraProcessedPct: 20.9
-    band: moderately-processed
+    ultraProcessedPct: 33.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

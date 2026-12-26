@@ -211,9 +211,12 @@ nutrition:
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 68
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 67.5
+    ultraProcessedPct: 0.9
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

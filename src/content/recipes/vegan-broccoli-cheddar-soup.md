@@ -185,8 +185,11 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 65.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 34.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan cheddar, shredded"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

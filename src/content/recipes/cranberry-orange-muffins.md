@@ -159,9 +159,10 @@ nutrition:
     phosphorus: 13
     copper: 11
   processing:
-    minimallyProcessedPct: 97.6
-    ultraProcessedPct: 1
+    minimallyProcessedPct: 99
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

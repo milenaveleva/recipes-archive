@@ -198,8 +198,11 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 95.1
-    ultraProcessedPct: 0
+    ultraProcessedPct: 4.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

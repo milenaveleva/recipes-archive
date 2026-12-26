@@ -163,9 +163,13 @@ nutrition:
     choline: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 18.5
-    ultraProcessedPct: 5.1
-    band: moderately-processed
+    minimallyProcessedPct: 20.5
+    ultraProcessedPct: 53.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

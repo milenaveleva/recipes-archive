@@ -206,8 +206,13 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 74.3
-    ultraProcessedPct: 4.2
-    band: minimally-processed
+    ultraProcessedPct: 16.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
+      - "plant-based cooking cream"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

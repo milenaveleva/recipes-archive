@@ -197,9 +197,10 @@ nutrition:
     vitC: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 99.1
+    minimallyProcessedPct: 89.8
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

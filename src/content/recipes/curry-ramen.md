@@ -231,8 +231,12 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 75
-    ultraProcessedPct: 2.3
-    band: minimally-processed
+    ultraProcessedPct: 21
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

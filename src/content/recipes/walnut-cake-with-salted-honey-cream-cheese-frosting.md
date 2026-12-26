@@ -217,9 +217,14 @@ nutrition:
     riboflavin: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 72.1
-    ultraProcessedPct: 2.4
-    band: minimally-processed
+    minimallyProcessedPct: 71.3
+    ultraProcessedPct: 24.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "buttermilk"
+      - "plain cream cheese"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

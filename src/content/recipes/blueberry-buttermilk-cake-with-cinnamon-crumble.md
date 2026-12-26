@@ -160,9 +160,12 @@ nutrition:
     riboflavin: 12
     vitB6: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 97.3
+    ultraProcessedPct: 2.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "buttermilk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -147,9 +147,12 @@ nutrition:
     riboflavin: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 53.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 51.6
+    ultraProcessedPct: 42
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat flatbreads"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

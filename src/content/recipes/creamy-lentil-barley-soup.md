@@ -193,8 +193,11 @@ nutrition:
     pantothenicAcid: 13
   processing:
     minimallyProcessedPct: 94.6
-    ultraProcessedPct: 0
+    ultraProcessedPct: 5.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -172,8 +172,12 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 61.8
-    ultraProcessedPct: 25.2
-    band: moderately-processed
+    ultraProcessedPct: 38.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "slice whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

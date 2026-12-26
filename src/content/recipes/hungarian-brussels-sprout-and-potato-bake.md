@@ -193,8 +193,12 @@ nutrition:
     vitB12: 13
   processing:
     minimallyProcessedPct: 59.1
-    ultraProcessedPct: 8.6
-    band: moderately-processed
+    ultraProcessedPct: 40.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -209,8 +209,11 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 93.7
-    ultraProcessedPct: 6.3
+    ultraProcessedPct: 4.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

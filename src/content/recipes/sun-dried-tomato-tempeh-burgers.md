@@ -202,9 +202,12 @@ nutrition:
     pantothenicAcid: 13
     folate: 12
   processing:
-    minimallyProcessedPct: 23.2
+    minimallyProcessedPct: 72.6
     ultraProcessedPct: 16.9
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

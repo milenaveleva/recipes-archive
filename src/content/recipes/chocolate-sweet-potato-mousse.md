@@ -169,8 +169,11 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 82
-    ultraProcessedPct: 18
+    ultraProcessedPct: 9.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

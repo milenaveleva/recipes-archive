@@ -203,9 +203,12 @@ nutrition:
     calcium: 17
     vitA: 14
   processing:
-    minimallyProcessedPct: 91.1
+    minimallyProcessedPct: 89.8
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "liquid smoke"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

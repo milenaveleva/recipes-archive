@@ -148,8 +148,9 @@ nutrition:
     vitB6: 12
   processing:
     minimallyProcessedPct: 89.1
-    ultraProcessedPct: 10.9
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

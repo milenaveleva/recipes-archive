@@ -172,8 +172,12 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 97.2
-    ultraProcessedPct: 2.7
+    ultraProcessedPct: 2.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "oyster sauce"
+      - "sambal oelek"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

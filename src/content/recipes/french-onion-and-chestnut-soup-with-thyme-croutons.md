@@ -168,8 +168,12 @@ nutrition:
     manganese: 10
   processing:
     minimallyProcessedPct: 37.9
-    ultraProcessedPct: 15.5
+    ultraProcessedPct: 17.9
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

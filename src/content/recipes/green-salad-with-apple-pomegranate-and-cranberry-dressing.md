@@ -218,9 +218,12 @@ nutrition:
     magnesium: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 78.2
+    minimallyProcessedPct: 77.8
     ultraProcessedPct: 21.8
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based feta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

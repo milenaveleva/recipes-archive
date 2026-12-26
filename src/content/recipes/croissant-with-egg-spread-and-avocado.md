@@ -135,9 +135,12 @@ nutrition:
     niacin: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 49.7
+    ultraProcessedPct: 50.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat croissant"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

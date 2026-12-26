@@ -163,6 +163,9 @@ nutrition:
     minimallyProcessedPct: 86.7
     ultraProcessedPct: 3.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

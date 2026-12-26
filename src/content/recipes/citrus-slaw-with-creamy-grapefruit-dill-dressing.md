@@ -169,9 +169,13 @@ nutrition:
     vitK: 21
     vitA: 10
   processing:
-    minimallyProcessedPct: 97.6
-    ultraProcessedPct: 2.4
-    band: minimally-processed
+    minimallyProcessedPct: 46.9
+    ultraProcessedPct: 53.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "salad dressing"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

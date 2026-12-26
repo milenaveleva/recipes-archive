@@ -201,8 +201,11 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 79.1
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 20.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

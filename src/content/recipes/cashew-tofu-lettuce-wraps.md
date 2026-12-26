@@ -204,8 +204,12 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 62.6
-    ultraProcessedPct: 0.3
-    band: moderately-processed
+    ultraProcessedPct: 4.2
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "hoisin sauce"
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

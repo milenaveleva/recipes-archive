@@ -114,6 +114,9 @@ describe('recipe nutrition blocks reproduce from the engine', () => {
         expect(scores.processing?.minimallyProcessedPct).toBe(stored.processing.minimallyProcessedPct);
         expect(scores.processing?.ultraProcessedPct).toBe(stored.processing.ultraProcessedPct);
         expect(scores.processing?.band).toBe(stored.processing.band);
+        expect(scores.processing?.containsUltraProcessed).toBe(stored.processing.containsUltraProcessed ?? false);
+        expect(scores.processing?.ultraProcessedIngredients ?? []).toEqual(stored.processing.ultraProcessedIngredients ?? []);
+        expect(scores.processing?.unclassified ?? []).toEqual(stored.processing.unclassified ?? []);
       }
     });
   }

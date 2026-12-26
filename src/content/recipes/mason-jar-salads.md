@@ -206,9 +206,10 @@ nutrition:
     potassium: 16
     calcium: 10
   processing:
-    minimallyProcessedPct: 74.1
+    minimallyProcessedPct: 73.6
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

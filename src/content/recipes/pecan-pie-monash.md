@@ -207,6 +207,10 @@ nutrition:
     minimallyProcessedPct: 94.1
     ultraProcessedPct: 5.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "xanthan gum"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

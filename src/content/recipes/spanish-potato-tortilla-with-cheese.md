@@ -143,8 +143,11 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 82.1
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 17.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sliced Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

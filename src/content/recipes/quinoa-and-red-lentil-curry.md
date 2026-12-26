@@ -261,9 +261,12 @@ nutrition:
     vitE: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 86.8
+    ultraProcessedPct: 13.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "soy yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

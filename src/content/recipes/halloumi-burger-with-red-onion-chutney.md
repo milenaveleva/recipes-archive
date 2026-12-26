@@ -268,9 +268,15 @@ nutrition:
     folate: 14
     thiamin: 10
   processing:
-    minimallyProcessedPct: 28.3
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 15
+    ultraProcessedPct: 34.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "cream cheese"
+      - "whole-wheat burger buns"
+      - "dill pickles"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

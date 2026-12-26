@@ -126,8 +126,12 @@ nutrition:
     vitC: 10
   processing:
     minimallyProcessedPct: 26.3
-    ultraProcessedPct: 44.4
+    ultraProcessedPct: 73.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -242,6 +242,9 @@ nutrition:
     minimallyProcessedPct: 86.9
     ultraProcessedPct: 3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "kelp noodles"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

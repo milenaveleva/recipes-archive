@@ -196,9 +196,13 @@ nutrition:
     pantothenicAcid: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 75.3
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 67.8
+    ultraProcessedPct: 7.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

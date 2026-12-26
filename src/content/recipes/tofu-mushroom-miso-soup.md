@@ -168,8 +168,11 @@ nutrition:
     thiamin: 10
   processing:
     minimallyProcessedPct: 28.8
-    ultraProcessedPct: 0
+    ultraProcessedPct: 11.6
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-sodium vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -175,8 +175,11 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 57.5
-    ultraProcessedPct: 0
+    ultraProcessedPct: 17.9
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "peach preserves"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

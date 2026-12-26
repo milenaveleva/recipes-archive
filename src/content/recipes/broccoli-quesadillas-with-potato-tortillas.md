@@ -204,8 +204,9 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 19.3
-    ultraProcessedPct: 6
+    ultraProcessedPct: 0
     band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

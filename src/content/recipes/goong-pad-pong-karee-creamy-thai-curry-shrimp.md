@@ -220,8 +220,12 @@ nutrition:
     vitB12: 17
   processing:
     minimallyProcessedPct: 92.7
-    ultraProcessedPct: 0.6
+    ultraProcessedPct: 6.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
+      - "oyster sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

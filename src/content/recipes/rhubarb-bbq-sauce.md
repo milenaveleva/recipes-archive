@@ -176,6 +176,9 @@ nutrition:
     minimallyProcessedPct: 65.1
     ultraProcessedPct: 34.9
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "barbecue sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

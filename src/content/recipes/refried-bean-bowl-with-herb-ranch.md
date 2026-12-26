@@ -360,8 +360,11 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 86.4
-    ultraProcessedPct: 2
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Tajin seasoning"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

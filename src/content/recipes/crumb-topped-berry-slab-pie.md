@@ -185,9 +185,12 @@ nutrition:
     manganese: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 37.7
+    ultraProcessedPct: 62.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "shortcrust pastry dough"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

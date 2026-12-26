@@ -231,9 +231,12 @@ nutrition:
     vitC: 18
     niacin: 13
   processing:
-    minimallyProcessedPct: 91
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 67.4
+    ultraProcessedPct: 23.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat mini burger buns"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

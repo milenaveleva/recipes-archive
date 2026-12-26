@@ -116,8 +116,11 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 58.9
-    ultraProcessedPct: 41.1
+    ultraProcessedPct: 36.1
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

@@ -191,7 +191,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
@@ -223,9 +223,16 @@ nutrition:
     phosphorus: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 51.7
-    ultraProcessedPct: 36.3
+    minimallyProcessedPct: 43.1
+    ultraProcessedPct: 45
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
+      - "dark chocolate"
+      - "walnut roll"
+      - "marzipan balls"
+      - "plain biscuits"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

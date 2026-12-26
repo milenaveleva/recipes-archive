@@ -135,9 +135,13 @@ nutrition:
     manganese: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 5.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 3.7
+    ultraProcessedPct: 74.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas or lavash breads"
+      - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

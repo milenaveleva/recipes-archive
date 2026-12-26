@@ -109,8 +109,11 @@ nutrition:
     anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 91.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 8.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sweet pickle relish"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

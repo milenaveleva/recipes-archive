@@ -149,8 +149,11 @@ nutrition:
     vitB12: 10
   processing:
     minimallyProcessedPct: 68.9
-    ultraProcessedPct: 31.1
+    ultraProcessedPct: 27.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

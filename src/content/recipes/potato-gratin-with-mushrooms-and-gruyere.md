@@ -138,8 +138,11 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 47.4
-    ultraProcessedPct: 31.6
+    ultraProcessedPct: 24.3
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

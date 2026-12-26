@@ -235,9 +235,13 @@ nutrition:
     pantothenicAcid: 13
     niacin: 11
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 32.9
+    ultraProcessedPct: 61.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan burger patties"
+      - "whole-wheat hamburger buns"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

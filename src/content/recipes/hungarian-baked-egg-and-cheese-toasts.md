@@ -134,7 +134,7 @@ nutrition:
     version: "2023"
     coverage: 0.85
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
@@ -183,8 +183,13 @@ nutrition:
     vitD: 12
   processing:
     minimallyProcessedPct: 39.2
-    ultraProcessedPct: 31.3
+    ultraProcessedPct: 60.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat bread"
+      - "trappista cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -184,8 +184,11 @@ nutrition:
     vitE: 12
   processing:
     minimallyProcessedPct: 65.8
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 34.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -136,9 +136,12 @@ nutrition:
     iron: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 88.8
+    minimallyProcessedPct: 95.7
     ultraProcessedPct: 4.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vanilla whey protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

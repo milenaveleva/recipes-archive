@@ -204,9 +204,14 @@ nutrition:
     vitE: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 69
-    ultraProcessedPct: 12.9
+    minimallyProcessedPct: 68.7
+    ultraProcessedPct: 15.3
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "xanthan gum"
+      - "plant-based cooking cream"
+      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

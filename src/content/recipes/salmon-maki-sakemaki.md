@@ -132,9 +132,13 @@ nutrition:
     thiamin: 11
     manganese: 10
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 97.1
+    ultraProcessedPct: 2.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "wasabi paste"
+      - "pickled sushi ginger"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

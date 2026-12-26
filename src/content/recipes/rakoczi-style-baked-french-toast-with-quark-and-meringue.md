@@ -189,8 +189,12 @@ nutrition:
     vitK: 10
   processing:
     minimallyProcessedPct: 28.4
-    ultraProcessedPct: 39.8
+    ultraProcessedPct: 46.3
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat braided loaf"
+      - "apricot fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

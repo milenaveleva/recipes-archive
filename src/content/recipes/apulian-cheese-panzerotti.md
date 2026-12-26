@@ -205,8 +205,11 @@ nutrition:
     vitK: 11
   processing:
     minimallyProcessedPct: 69.1
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 6.1
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

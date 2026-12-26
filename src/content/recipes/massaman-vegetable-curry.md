@@ -389,8 +389,12 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 85.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 12.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

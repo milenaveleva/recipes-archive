@@ -196,8 +196,11 @@ nutrition:
     choline: 13
   processing:
     minimallyProcessedPct: 98
-    ultraProcessedPct: 0
+    ultraProcessedPct: 1.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-sodium vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

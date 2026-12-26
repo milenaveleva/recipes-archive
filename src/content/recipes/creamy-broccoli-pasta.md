@@ -192,8 +192,11 @@ nutrition:
     vitA: 11
   processing:
     minimallyProcessedPct: 76.2
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 11.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "grated Gouda"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

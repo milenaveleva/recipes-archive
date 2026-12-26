@@ -277,9 +277,13 @@ nutrition:
     choline: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 95.6
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 97.2
+    ultraProcessedPct: 2.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "vegan Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

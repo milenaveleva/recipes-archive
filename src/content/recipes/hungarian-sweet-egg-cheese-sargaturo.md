@@ -136,9 +136,12 @@ nutrition:
     copper: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 90.5
-    ultraProcessedPct: 9.5
-    band: minimally-processed
+    minimallyProcessedPct: 41.1
+    ultraProcessedPct: 49.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat braided loaf"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

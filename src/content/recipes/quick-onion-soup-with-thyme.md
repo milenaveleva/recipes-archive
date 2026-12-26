@@ -182,9 +182,12 @@ nutrition:
     iron: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 55
-    ultraProcessedPct: 39.9
-    band: highly-processed
+    minimallyProcessedPct: 54.1
+    ultraProcessedPct: 5.1
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

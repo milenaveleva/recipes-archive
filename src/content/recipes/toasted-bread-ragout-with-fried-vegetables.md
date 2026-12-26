@@ -186,8 +186,11 @@ nutrition:
     choline: 12
   processing:
     minimallyProcessedPct: 36.4
-    ultraProcessedPct: 63.6
-    band: highly-processed
+    ultraProcessedPct: 5.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

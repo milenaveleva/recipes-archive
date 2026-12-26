@@ -173,7 +173,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 79.3
     ultraProcessedPct: 20.7
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "white chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

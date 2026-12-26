@@ -169,6 +169,9 @@ nutrition:
     minimallyProcessedPct: 65.4
     ultraProcessedPct: 34.6
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

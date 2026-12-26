@@ -159,6 +159,10 @@ nutrition:
     minimallyProcessedPct: 66
     ultraProcessedPct: 34
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "graham cracker crumbs"
+      - "dark chocolate (about 60 %)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

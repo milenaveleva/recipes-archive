@@ -145,7 +145,11 @@ nutrition:
   processing:
     minimallyProcessedPct: 74.9
     ultraProcessedPct: 25.1
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "curry sauce"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

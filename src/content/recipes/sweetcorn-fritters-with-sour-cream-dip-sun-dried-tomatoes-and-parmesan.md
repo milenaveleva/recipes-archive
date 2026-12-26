@@ -175,9 +175,12 @@ nutrition:
     copper: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 64.6
+    minimallyProcessedPct: 56.7
     ultraProcessedPct: 6.6
-    band: moderately-processed
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

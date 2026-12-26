@@ -142,8 +142,11 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 58.8
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 22.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -254,8 +254,13 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 51.4
-    ultraProcessedPct: 11.1
-    band: moderately-processed
+    ultraProcessedPct: 24.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "sharp cheddar"
+      - "fresh whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

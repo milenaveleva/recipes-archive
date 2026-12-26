@@ -147,8 +147,11 @@ nutrition:
     selenium: 12
   processing:
     minimallyProcessedPct: 89.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 10.5
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "raspberry fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

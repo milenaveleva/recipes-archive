@@ -221,8 +221,12 @@ nutrition:
     manganese: 11
   processing:
     minimallyProcessedPct: 89.1
-    ultraProcessedPct: 1.2
-    band: minimally-processed
+    ultraProcessedPct: 10.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "sriracha sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

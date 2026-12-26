@@ -185,8 +185,11 @@ nutrition:
     phosphorus: 12
   processing:
     minimallyProcessedPct: 89.1
-    ultraProcessedPct: 10.9
+    ultraProcessedPct: 6.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

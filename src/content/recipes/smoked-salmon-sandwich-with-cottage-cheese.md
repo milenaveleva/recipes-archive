@@ -160,8 +160,11 @@ nutrition:
     calcium: 12
   processing:
     minimallyProcessedPct: 7
-    ultraProcessedPct: 0
+    ultraProcessedPct: 17.4
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "light cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

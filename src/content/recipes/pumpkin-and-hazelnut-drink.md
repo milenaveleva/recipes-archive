@@ -132,8 +132,9 @@ nutrition:
     thiamin: 10
   processing:
     minimallyProcessedPct: 58.8
-    ultraProcessedPct: 41.2
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

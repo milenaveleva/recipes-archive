@@ -174,9 +174,13 @@ nutrition:
     potassium: 14
     vitB6: 13
   processing:
-    minimallyProcessedPct: 83
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 63.1
+    ultraProcessedPct: 36.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "whole-wheat croutons"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

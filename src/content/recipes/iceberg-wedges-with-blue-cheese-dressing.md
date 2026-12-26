@@ -211,6 +211,11 @@ nutrition:
     minimallyProcessedPct: 32.8
     ultraProcessedPct: 3.6
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat sandwich bread"
+      - "plant-based sour cream"
+      - "buttermilk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

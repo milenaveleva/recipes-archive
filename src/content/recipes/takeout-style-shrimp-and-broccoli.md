@@ -182,8 +182,13 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 95.7
-    ultraProcessedPct: 1.3
+    ultraProcessedPct: 2.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-sodium vegetable stock"
+      - "oyster sauce"
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -194,9 +194,10 @@ nutrition:
     vitE: 16
     niacin: 16
   processing:
-    minimallyProcessedPct: 66
+    minimallyProcessedPct: 57.9
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

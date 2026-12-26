@@ -181,9 +181,12 @@ nutrition:
     niacin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 73.2
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 50.4
+    ultraProcessedPct: 18.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat croutons"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

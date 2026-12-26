@@ -151,9 +151,12 @@ nutrition:
     vitB6: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 95.2
-    ultraProcessedPct: 4.8
-    band: minimally-processed
+    minimallyProcessedPct: 65.6
+    ultraProcessedPct: 29.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based Greek-style yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

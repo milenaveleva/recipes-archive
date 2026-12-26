@@ -170,9 +170,14 @@ nutrition:
     potassium: 15
     choline: 13
   processing:
-    minimallyProcessedPct: 5.9
-    ultraProcessedPct: 41.9
+    minimallyProcessedPct: 4.7
+    ultraProcessedPct: 86.5
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "Edam cheese"
+      - "slices whole-wheat sandwich bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

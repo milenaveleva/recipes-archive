@@ -193,9 +193,10 @@ nutrition:
     riboflavin: 25
     potassium: 23
   processing:
-    minimallyProcessedPct: 65.8
+    minimallyProcessedPct: 58
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

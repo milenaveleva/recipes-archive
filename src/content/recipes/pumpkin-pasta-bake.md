@@ -189,9 +189,10 @@ nutrition:
     pantothenicAcid: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 88.6
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 90.1
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

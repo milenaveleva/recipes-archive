@@ -157,8 +157,11 @@ nutrition:
     thiamin: 10
   processing:
     minimallyProcessedPct: 81.7
-    ultraProcessedPct: 18.3
-    band: minimally-processed
+    ultraProcessedPct: 12.7
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "squares vegan dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

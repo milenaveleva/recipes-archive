@@ -207,6 +207,10 @@ nutrition:
     minimallyProcessedPct: 64
     ultraProcessedPct: 7.4
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat panko breadcrumbs"
+      - "white cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

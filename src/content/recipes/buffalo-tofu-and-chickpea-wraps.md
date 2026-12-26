@@ -237,8 +237,12 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 47.6
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 32.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "buffalo hot sauce"
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

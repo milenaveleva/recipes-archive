@@ -207,8 +207,12 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 77.6
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 13.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

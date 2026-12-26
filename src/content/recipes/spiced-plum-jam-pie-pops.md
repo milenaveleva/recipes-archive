@@ -160,8 +160,11 @@ nutrition:
     copper: 10
   processing:
     minimallyProcessedPct: 60.7
-    ultraProcessedPct: 1.1
-    band: moderately-processed
+    ultraProcessedPct: 38.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plum jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

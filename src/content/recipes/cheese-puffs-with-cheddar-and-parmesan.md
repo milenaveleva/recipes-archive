@@ -135,8 +135,11 @@ nutrition:
     selenium: 11
   processing:
     minimallyProcessedPct: 62.8
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 21.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

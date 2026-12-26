@@ -278,8 +278,13 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 76.1
-    ultraProcessedPct: 3.5
-    band: minimally-processed
+    ultraProcessedPct: 23.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "apricot fruit spread"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -212,9 +212,13 @@ nutrition:
     calcium: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 34
+    minimallyProcessedPct: 30.2
     ultraProcessedPct: 44.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

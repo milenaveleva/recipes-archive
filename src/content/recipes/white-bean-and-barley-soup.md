@@ -228,8 +228,12 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 94.3
-    ultraProcessedPct: 1
+    ultraProcessedPct: 3.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

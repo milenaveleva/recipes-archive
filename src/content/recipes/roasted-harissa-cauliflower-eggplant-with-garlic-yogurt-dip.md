@@ -229,8 +229,11 @@ nutrition:
     selenium: 12
   processing:
     minimallyProcessedPct: 87.2
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 11.6
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "thick soy yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -142,7 +142,7 @@ nutrition:
     version: "2023"
     coverage: 0.55
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.005
@@ -175,9 +175,13 @@ nutrition:
     manganese: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 44.6
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 37.8
+    ultraProcessedPct: 62.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "soft corn tortillas"
+      - "plain soy yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

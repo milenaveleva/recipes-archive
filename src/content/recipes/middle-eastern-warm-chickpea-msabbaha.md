@@ -193,8 +193,11 @@ nutrition:
     potassium: 12
   processing:
     minimallyProcessedPct: 67.1
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 32.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

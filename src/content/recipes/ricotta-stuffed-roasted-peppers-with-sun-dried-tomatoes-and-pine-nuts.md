@@ -173,8 +173,11 @@ nutrition:
     selenium: 13
   processing:
     minimallyProcessedPct: 58.6
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 29.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

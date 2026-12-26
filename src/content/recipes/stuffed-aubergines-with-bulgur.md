@@ -241,8 +241,12 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 91
-    ultraProcessedPct: 3
+    ultraProcessedPct: 3.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "hot vegetable broth"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

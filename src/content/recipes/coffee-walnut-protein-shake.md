@@ -126,8 +126,11 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 69.3
-    ultraProcessedPct: 30.7
+    ultraProcessedPct: 27.3
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

@@ -87,9 +87,12 @@ nutrition:
     magnesium: 11
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 45.9
+    ultraProcessedPct: 54.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sugar-free wholemeal biscuits"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

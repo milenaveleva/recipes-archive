@@ -133,9 +133,12 @@ nutrition:
     folate: 13
     vitE: 11
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 95.3
+    ultraProcessedPct: 4.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "grated horseradish"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

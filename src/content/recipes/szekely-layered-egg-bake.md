@@ -202,9 +202,14 @@ nutrition:
     vitD: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 70.1
-    ultraProcessedPct: 7.6
-    band: minimally-processed
+    minimallyProcessedPct: 43.2
+    ultraProcessedPct: 55.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat bread rolls"
+      - "plant-based sour cream"
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

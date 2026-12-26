@@ -127,7 +127,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
@@ -167,9 +167,10 @@ nutrition:
     niacin: 14
     potassium: 12
   processing:
-    minimallyProcessedPct: 55
-    ultraProcessedPct: 45
-    band: highly-processed
+    minimallyProcessedPct: 46.5
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

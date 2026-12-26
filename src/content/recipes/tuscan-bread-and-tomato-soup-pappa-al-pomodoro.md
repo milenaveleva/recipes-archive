@@ -169,6 +169,10 @@ nutrition:
     minimallyProcessedPct: 39.6
     ultraProcessedPct: 57.8
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "stale whole-wheat bread"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

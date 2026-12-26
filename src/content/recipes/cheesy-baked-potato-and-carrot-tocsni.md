@@ -214,8 +214,12 @@ nutrition:
     folate: 19
   processing:
     minimallyProcessedPct: 65
-    ultraProcessedPct: 4.6
-    band: moderately-processed
+    ultraProcessedPct: 35
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "trappista cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

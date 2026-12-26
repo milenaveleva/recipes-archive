@@ -207,9 +207,12 @@ nutrition:
     choline: 18
     selenium: 14
   processing:
-    minimallyProcessedPct: 94.3
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 0.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-sodium vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

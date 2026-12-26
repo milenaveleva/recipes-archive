@@ -295,9 +295,13 @@ nutrition:
     vitK: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 30.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 31.3
+    ultraProcessedPct: 45.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
+      - "vegan Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

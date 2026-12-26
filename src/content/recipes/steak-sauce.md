@@ -156,9 +156,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 64.3
-    ultraProcessedPct: 4.9
-    band: moderately-processed
+    minimallyProcessedPct: 60.2
+    ultraProcessedPct: 25
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Worcestershire sauce"
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

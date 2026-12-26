@@ -222,6 +222,9 @@ nutrition:
     minimallyProcessedPct: 65.3
     ultraProcessedPct: 10.5
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

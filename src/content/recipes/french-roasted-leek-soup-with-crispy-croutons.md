@@ -194,8 +194,12 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 59
-    ultraProcessedPct: 10.8
+    ultraProcessedPct: 12.8
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

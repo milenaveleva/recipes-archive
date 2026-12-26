@@ -160,8 +160,12 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 69
-    ultraProcessedPct: 4.5
-    band: moderately-processed
+    ultraProcessedPct: 31
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

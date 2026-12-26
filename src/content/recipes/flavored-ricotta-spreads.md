@@ -305,9 +305,13 @@ nutrition:
     vitC: 12
     copper: 10
   processing:
-    minimallyProcessedPct: 9.1
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 9.4
+    ultraProcessedPct: 88.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta cheese"
+      - "orange marmalade"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

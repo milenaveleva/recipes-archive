@@ -142,9 +142,10 @@ nutrition:
     vitB6: 14
     manganese: 11
   processing:
-    minimallyProcessedPct: 51.2
-    ultraProcessedPct: 48.8
-    band: highly-processed
+    minimallyProcessedPct: 52.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

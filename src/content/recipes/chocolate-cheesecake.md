@@ -217,6 +217,12 @@ nutrition:
     minimallyProcessedPct: 31.8
     ultraProcessedPct: 30.5
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate chips"
+      - "semisweet chocolate"
+      - "cream cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -213,8 +213,12 @@ nutrition:
     niacin: 18
   processing:
     minimallyProcessedPct: 61
-    ultraProcessedPct: 7
-    band: moderately-processed
+    ultraProcessedPct: 39
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "Trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

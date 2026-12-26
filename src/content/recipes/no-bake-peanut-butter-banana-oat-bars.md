@@ -140,6 +140,9 @@ nutrition:
     minimallyProcessedPct: 93.7
     ultraProcessedPct: 6.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "scoops unsweetened protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

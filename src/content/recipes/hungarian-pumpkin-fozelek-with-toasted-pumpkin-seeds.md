@@ -217,8 +217,12 @@ nutrition:
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 89.9
-    ultraProcessedPct: 7.7
-    band: minimally-processed
+    ultraProcessedPct: 10.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

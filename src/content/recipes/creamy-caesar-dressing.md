@@ -142,9 +142,12 @@ nutrition:
     vitE: 19
     vitK: 10
   processing:
-    minimallyProcessedPct: 81.8
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 80.5
+    ultraProcessedPct: 1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

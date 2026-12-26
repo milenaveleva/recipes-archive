@@ -172,9 +172,10 @@ nutrition:
     zinc: 15
     folate: 13
   processing:
-    minimallyProcessedPct: 100
+    minimallyProcessedPct: 91.3
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -224,8 +224,12 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 79.7
-    ultraProcessedPct: 20.3
-    band: minimally-processed
+    ultraProcessedPct: 14.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

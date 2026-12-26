@@ -153,8 +153,11 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 49.6
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 50.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "coconut cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

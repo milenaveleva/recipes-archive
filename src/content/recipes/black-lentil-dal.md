@@ -270,8 +270,13 @@ nutrition:
     calcium: 13
   processing:
     minimallyProcessedPct: 70.4
-    ultraProcessedPct: 22.4
-    band: minimally-processed
+    ultraProcessedPct: 29.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-sodium vegetable broth"
+      - "tomato sauce"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

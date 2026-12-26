@@ -163,8 +163,11 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 84.7
-    ultraProcessedPct: 2.7
-    band: minimally-processed
+    ultraProcessedPct: 12.6
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sour cherry fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

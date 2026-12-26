@@ -121,8 +121,9 @@ nutrition:
     riboflavin: 11
   processing:
     minimallyProcessedPct: 74.7
-    ultraProcessedPct: 3.1
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

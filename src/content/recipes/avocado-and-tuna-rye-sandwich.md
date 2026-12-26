@@ -180,8 +180,11 @@ nutrition:
     potassium: 14
   processing:
     minimallyProcessedPct: 30.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 59.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "rye bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

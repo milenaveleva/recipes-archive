@@ -114,8 +114,11 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 25.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 74.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "herbed cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

@@ -184,8 +184,13 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 31
-    ultraProcessedPct: 3.1
-    band: moderately-processed
+    ultraProcessedPct: 64.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
+      - "cheddar cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

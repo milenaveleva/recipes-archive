@@ -174,9 +174,13 @@ nutrition:
     potassium: 12
     manganese: 10
   processing:
-    minimallyProcessedPct: 90.4
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 88.9
+    ultraProcessedPct: 5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cornichons"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

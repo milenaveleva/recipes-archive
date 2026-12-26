@@ -223,8 +223,9 @@ nutrition:
     calcium: 18
   processing:
     minimallyProcessedPct: 93.6
-    ultraProcessedPct: 6.4
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

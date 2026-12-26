@@ -128,8 +128,11 @@ nutrition:
     potassium: 12
   processing:
     minimallyProcessedPct: 6.2
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 39.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat sandwich bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

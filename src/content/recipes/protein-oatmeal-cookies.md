@@ -244,8 +244,11 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 86.9
-    ultraProcessedPct: 13.1
-    band: minimally-processed
+    ultraProcessedPct: 12.7
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

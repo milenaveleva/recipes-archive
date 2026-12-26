@@ -220,8 +220,11 @@ nutrition:
     vitK: 17
   processing:
     minimallyProcessedPct: 86.8
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-sodium vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

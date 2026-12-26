@@ -227,8 +227,11 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 62.6
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 37.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -130,6 +130,10 @@ nutrition:
     minimallyProcessedPct: 39.5
     ultraProcessedPct: 60.5
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chocolate-coated quark bars"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -255,9 +255,12 @@ nutrition:
     zinc: 13
     folate: 12
   processing:
-    minimallyProcessedPct: 88.7
+    minimallyProcessedPct: 85.5
     ultraProcessedPct: 6.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sweet chilli sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

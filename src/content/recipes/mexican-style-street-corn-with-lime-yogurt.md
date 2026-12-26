@@ -155,6 +155,9 @@ nutrition:
     minimallyProcessedPct: 84.2
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

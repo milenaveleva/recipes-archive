@@ -135,9 +135,10 @@ nutrition:
     phosphorus: 17
     zinc: 15
   processing:
-    minimallyProcessedPct: 86.5
+    minimallyProcessedPct: 85.3
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

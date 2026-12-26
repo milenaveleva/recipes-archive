@@ -128,6 +128,10 @@ nutrition:
     minimallyProcessedPct: 32.8
     ultraProcessedPct: 51.3
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan dark chocolate (about 60 % cacao)"
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

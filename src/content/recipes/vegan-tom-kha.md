@@ -252,8 +252,13 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 36.3
-    ultraProcessedPct: 3.4
-    band: moderately-processed
+    ultraProcessedPct: 32.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
+      - "vegetable broth"
+      - "vegan fish sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

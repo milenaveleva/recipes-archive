@@ -110,8 +110,12 @@ nutrition:
     vitK: 11
   processing:
     minimallyProcessedPct: 4
-    ultraProcessedPct: 35.1
+    ultraProcessedPct: 96
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "curd cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

@@ -160,9 +160,13 @@ nutrition:
     thiamin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 95.9
-    ultraProcessedPct: 4.1
-    band: minimally-processed
+    minimallyProcessedPct: 81.2
+    ultraProcessedPct: 18.8
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sheets whole-wheat filo pastry"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

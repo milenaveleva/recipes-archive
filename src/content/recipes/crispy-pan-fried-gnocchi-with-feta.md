@@ -156,6 +156,7 @@ nutrition:
     minimallyProcessedPct: 24.5
     ultraProcessedPct: 0
     band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

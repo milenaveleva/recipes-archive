@@ -142,9 +142,12 @@ nutrition:
     niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 95.6
+    minimallyProcessedPct: 79.6
     ultraProcessedPct: 4.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

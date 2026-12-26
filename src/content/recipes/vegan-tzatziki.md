@@ -126,9 +126,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 99
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 16.8
+    ultraProcessedPct: 82.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain unsweetened cashew yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

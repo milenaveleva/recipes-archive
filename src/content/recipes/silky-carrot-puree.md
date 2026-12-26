@@ -102,8 +102,11 @@ nutrition:
     manganese: 11
   processing:
     minimallyProcessedPct: 97.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

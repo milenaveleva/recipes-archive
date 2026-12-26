@@ -190,8 +190,12 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 93.4
-    ultraProcessedPct: 4.7
+    ultraProcessedPct: 5.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pickled gherkins"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

@@ -125,9 +125,12 @@ nutrition:
     vitC: 17
     thiamin: 11
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 78.5
+    ultraProcessedPct: 21.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "soy yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

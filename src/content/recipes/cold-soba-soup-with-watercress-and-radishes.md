@@ -203,6 +203,10 @@ nutrition:
     minimallyProcessedPct: 58.5
     ultraProcessedPct: 0.5
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

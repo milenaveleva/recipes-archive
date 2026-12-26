@@ -177,9 +177,13 @@ nutrition:
     potassium: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 3.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 4.9
+    ultraProcessedPct: 63.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pitas"
+      - "grated cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

@@ -168,8 +168,13 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 4.8
-    ultraProcessedPct: 95.2
+    ultraProcessedPct: 76.3
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate (min. 70%)"
+      - "plant-based whipping cream"
+      - "dark chocolate hearts"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

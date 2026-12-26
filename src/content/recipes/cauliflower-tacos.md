@@ -221,8 +221,12 @@ nutrition:
     iron: 17
   processing:
     minimallyProcessedPct: 39.9
-    ultraProcessedPct: 4.3
-    band: moderately-processed
+    ultraProcessedPct: 31
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

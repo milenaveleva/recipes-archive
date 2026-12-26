@@ -188,8 +188,11 @@ nutrition:
     vitB12: 10
   processing:
     minimallyProcessedPct: 95.3
-    ultraProcessedPct: 0
+    ultraProcessedPct: 1.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-sodium vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

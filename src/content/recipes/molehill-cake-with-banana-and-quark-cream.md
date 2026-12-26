@@ -173,9 +173,12 @@ nutrition:
     magnesium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 57.2
-    ultraProcessedPct: 1.9
-    band: moderately-processed
+    minimallyProcessedPct: 63.2
+    ultraProcessedPct: 34.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

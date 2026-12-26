@@ -183,8 +183,13 @@ nutrition:
     vitC: 12
   processing:
     minimallyProcessedPct: 27.7
-    ultraProcessedPct: 0.3
-    band: moderately-processed
+    ultraProcessedPct: 60.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
+      - "plant-based sour cream"
+      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

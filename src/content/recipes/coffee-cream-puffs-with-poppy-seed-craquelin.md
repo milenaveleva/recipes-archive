@@ -309,9 +309,14 @@ nutrition:
     vitB6: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 70
-    ultraProcessedPct: 30
+    minimallyProcessedPct: 71
+    ultraProcessedPct: 23.6
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
+      - "plant-based cooking cream"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

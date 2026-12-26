@@ -201,8 +201,12 @@ nutrition:
     vitA: 11
   processing:
     minimallyProcessedPct: 37.3
-    ultraProcessedPct: 59.3
-    band: highly-processed
+    ultraProcessedPct: 8.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

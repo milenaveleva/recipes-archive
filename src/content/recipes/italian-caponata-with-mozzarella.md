@@ -236,9 +236,12 @@ nutrition:
     iron: 27
     potassium: 24
   processing:
-    minimallyProcessedPct: 25.2
+    minimallyProcessedPct: 25.9
     ultraProcessedPct: 17.8
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

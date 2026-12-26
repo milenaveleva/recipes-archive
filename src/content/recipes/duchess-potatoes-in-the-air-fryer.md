@@ -155,6 +155,9 @@ nutrition:
     minimallyProcessedPct: 29
     ultraProcessedPct: 66.6
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "instant mashed potato flakes"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

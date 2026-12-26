@@ -186,6 +186,10 @@ nutrition:
     minimallyProcessedPct: 76
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

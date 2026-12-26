@@ -135,9 +135,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 23.5
-    ultraProcessedPct: 4.9
-    band: moderately-processed
+    minimallyProcessedPct: 0.4
+    ultraProcessedPct: 76.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

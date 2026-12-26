@@ -191,8 +191,11 @@ nutrition:
     niacin: 20
   processing:
     minimallyProcessedPct: 64.2
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 25.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

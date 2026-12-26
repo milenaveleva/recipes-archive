@@ -175,8 +175,11 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 72.3
-    ultraProcessedPct: 0
+    ultraProcessedPct: 0.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "a few dashes hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

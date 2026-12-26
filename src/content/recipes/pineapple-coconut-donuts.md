@@ -199,9 +199,13 @@ nutrition:
     zinc: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 97.4
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 80.8
+    ultraProcessedPct: 19.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
+      - "cold coconut cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

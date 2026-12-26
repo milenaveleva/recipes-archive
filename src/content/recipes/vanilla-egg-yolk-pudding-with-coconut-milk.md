@@ -111,8 +111,11 @@ nutrition:
     vitB12: 12
   processing:
     minimallyProcessedPct: 77.8
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 22.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

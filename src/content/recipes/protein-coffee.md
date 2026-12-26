@@ -120,8 +120,11 @@ nutrition:
     manganese: 11
   processing:
     minimallyProcessedPct: 4.8
-    ultraProcessedPct: 95.2
+    ultraProcessedPct: 63.9
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

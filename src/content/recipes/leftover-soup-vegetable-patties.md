@@ -214,8 +214,13 @@ nutrition:
     folate: 15
   processing:
     minimallyProcessedPct: 53.7
-    ultraProcessedPct: 21.5
-    band: moderately-processed
+    ultraProcessedPct: 46.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
+      - "trappista cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

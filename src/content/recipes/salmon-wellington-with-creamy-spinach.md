@@ -207,9 +207,13 @@ nutrition:
     copper: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 39.8
-    ultraProcessedPct: 45.3
+    minimallyProcessedPct: 39.4
+    ultraProcessedPct: 60
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sheets puff pastry"
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

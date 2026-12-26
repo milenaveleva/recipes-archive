@@ -167,6 +167,9 @@ nutrition:
     minimallyProcessedPct: 34.9
     ultraProcessedPct: 0
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gochujang"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

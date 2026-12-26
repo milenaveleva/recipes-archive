@@ -237,9 +237,15 @@ nutrition:
     riboflavin: 13
     vitB12: 10
   processing:
-    minimallyProcessedPct: 67.9
-    ultraProcessedPct: 32.1
+    minimallyProcessedPct: 66.3
+    ultraProcessedPct: 33.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "buttermilk"
+      - "dark chocolate"
+      - "milk chocolate truffles"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

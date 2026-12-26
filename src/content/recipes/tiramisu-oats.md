@@ -147,9 +147,12 @@ nutrition:
     iron: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 82.4
-    ultraProcessedPct: 17.6
-    band: minimally-processed
+    minimallyProcessedPct: 63.7
+    ultraProcessedPct: 19.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based Greek-style yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

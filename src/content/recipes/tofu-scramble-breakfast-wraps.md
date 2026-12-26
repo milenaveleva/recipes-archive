@@ -232,9 +232,13 @@ nutrition:
     vitE: 20
     potassium: 19
   processing:
-    minimallyProcessedPct: 36.1
-    ultraProcessedPct: 23.1
-    band: moderately-processed
+    minimallyProcessedPct: 35.7
+    ultraProcessedPct: 44.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
+      - "slices plant-based cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

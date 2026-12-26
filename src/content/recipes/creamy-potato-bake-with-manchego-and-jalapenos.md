@@ -200,9 +200,12 @@ nutrition:
     pantothenicAcid: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 56.3
-    ultraProcessedPct: 21.6
+    minimallyProcessedPct: 54.8
+    ultraProcessedPct: 16.1
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

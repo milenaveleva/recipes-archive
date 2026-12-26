@@ -155,8 +155,12 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 43.8
-    ultraProcessedPct: 56.2
+    ultraProcessedPct: 46.9
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gluten-free flour blend"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

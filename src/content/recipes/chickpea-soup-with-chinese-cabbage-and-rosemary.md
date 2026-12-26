@@ -198,8 +198,11 @@ nutrition:
     niacin: 12
   processing:
     minimallyProcessedPct: 95.4
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -157,8 +157,11 @@ nutrition:
     thiamin: 10
   processing:
     minimallyProcessedPct: 62.4
-    ultraProcessedPct: 17
+    ultraProcessedPct: 13.9
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

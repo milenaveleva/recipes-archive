@@ -3,7 +3,7 @@ import { canonicalUnit, classifyUnit } from '../core/units';
 import { inflammationBandOf } from '../core/inflammation';
 import { DEFAULT_GL_BASIS, type GlBasis } from '../core/gi';
 import { resolveGlBasis } from '../core/course';
-import { MINIMAL_GOOD, UPF_HIGH_PCT } from '../core/processing';
+import { MINIMAL_GOOD, UPF_HIGH_PCT, UPF_MINIMAL_MAX_PCT } from '../core/processing';
 
 export type Recipe = CollectionEntry<'recipes'>;
 export type Tone = 'good' | 'mid' | 'bad' | 'unknown';
@@ -462,9 +462,12 @@ export const UPF_ALARM_PCT = UPF_HIGH_PCT;
  *                  reserves "ultra-processed" for group 4 (Monteiro 2019)
  *   good 1–3     — 'minimally-processed', positioned by the non-whole-food share
  *   caution 4–6  — 'moderately-processed' (a processed, NOVA-3-heavy dish such as canned
- *                  legumes with cheese), positioned by the larger of its whole-food
- *                  shortfall and its approach to the UPF cut-off
- * An unknown UPF share counts as 0, so the band alone decides.
+ *                  legumes with cheese, or one with some ultra-processed energy below the
+ *                  cut-off), positioned by the larger of its whole-food shortfall and its
+ *                  approach to the UPF cut-off
+ * An unknown UPF share counts as 0, so the band alone decides. The position inside a band
+ * is a display choice (no published continuous dish-level NOVA scale exists); the two
+ * energy shares are the measure, and the dial's caption and text show them.
  */
 export function processingRating(
   minimallyProcessedPct?: number | null,
@@ -492,6 +495,25 @@ export function processingLevel(
   if (band === 'minimally-processed') return 1 + Math.min(1, nonWhole / (100 - MINIMAL_GOOD)) * 2;
   const wholeShort = Math.min(1, Math.max(0, (MINIMAL_GOOD - minimallyProcessedPct) / MINIMAL_GOOD));
   return 4 + Math.max(wholeShort, upf / UPF_ALARM_PCT) * 2;
+}
+
+/** A share for display: whole percent, one decimal under 1 % (so a trace never reads 0 %). */
+function fmtPct(pct: number): string {
+  return `${pct > 0 && pct < 1 ? pct.toFixed(1) : Math.round(pct)} %`;
+}
+
+/** The processing dial's caption: the band, its UPF energy share, and the presence flag. */
+export function processingCaption(proc: {
+  band?: string | null;
+  ultraProcessedPct?: number | null;
+  containsUltraProcessed?: boolean | null;
+}): string {
+  const label = processingLabel(proc.band);
+  if (proc.ultraProcessedPct == null) return label;
+  const upf = `${fmtPct(proc.ultraProcessedPct)} UPF`;
+  // An energy-free ultra-processed ingredient (liquid smoke, a sweetener) leaves the share at 0 %.
+  const flag = proc.containsUltraProcessed && proc.ultraProcessedPct === 0 ? ' · contains UPF ingredients' : '';
+  return `${label} · ${upf}${flag}`;
 }
 
 /** Display label for a processing band ('minimally-processed' → 'Minimally Processed'). */
@@ -586,6 +608,9 @@ type NutritionLike =
         minimallyProcessedPct?: number | null;
         ultraProcessedPct?: number | null;
         band?: string | null;
+        containsUltraProcessed?: boolean | null;
+        ultraProcessedIngredients?: string[] | null;
+        unclassified?: string[] | null;
       } | null;
     }
   | null
@@ -698,8 +723,14 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
       key: 'processing',
       label: 'Processing',
       blurb:
-        'How processed the dish is (NOVA), by share of its energy: “minimally processed” when whole foods and basic culinary ingredients (groups 1–2) supply at least 70 %, “highly processed” only when ultra-processed foods (group 4) supply 30 % or more, and “moderately processed” otherwise — including dishes built on processed foods such as canned beans, cheese or bread (group 3). Only a highly-processed dish reads 7–10. Shown as 1 (least processed) to 10 — lower is better. A rough estimate — processing is judged by food type and the ingredient wording.',
-      ...dial(pr, proc?.band ? processingLabel(proc.band) : undefined),
+        `How processed the dish is (NOVA), by share of its energy: “highly processed” when ultra-processed foods (group 4) supply ${UPF_HIGH_PCT} % or more, “minimally processed” when they supply under ${UPF_MINIMAL_MAX_PCT} % and whole foods with basic culinary ingredients (groups 1–2) supply most of it, and “moderately processed” otherwise — including dishes built on processed foods such as canned beans, cheese or bread (group 3). The cut-offs are our design choice: the studies find risk rising steadily with the ultra-processed share, with no safe threshold.` +
+        (proc?.ultraProcessedPct != null && proc?.minimallyProcessedPct != null
+          ? ` This dish: ${fmtPct(proc.ultraProcessedPct)} of its energy from ultra-processed foods, ${fmtPct(proc.minimallyProcessedPct)} from groups 1–2.`
+          : '') +
+        (proc?.ultraProcessedIngredients?.length ? ` Ultra-processed ingredients: ${proc.ultraProcessedIngredients.join(', ')}.` : '') +
+        (proc?.unclassified?.length ? ` Not classified (no food match): ${proc.unclassified.join(', ')}.` : '') +
+        ' Shown as 1 (least processed) to 10 — lower is better; where a dish sits inside its band is a display choice, the energy shares are the measure. A rough estimate — processing is judged by food type and the ingredient wording.',
+      ...dial(pr, proc?.band ? processingCaption(proc) : undefined),
     },
     {
       key: 'fodmap',

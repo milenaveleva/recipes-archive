@@ -225,8 +225,13 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 81.7
-    ultraProcessedPct: 10.5
-    band: minimally-processed
+    ultraProcessedPct: 18.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plum jam"
+      - "dark chocolate"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

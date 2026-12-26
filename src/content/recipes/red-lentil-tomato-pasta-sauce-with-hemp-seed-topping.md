@@ -292,9 +292,12 @@ nutrition:
     choline: 21
     calcium: 11
   processing:
-    minimallyProcessedPct: 85.1
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 89.6
+    ultraProcessedPct: 0.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-sodium vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -170,8 +170,12 @@ nutrition:
     vitC: 10
   processing:
     minimallyProcessedPct: 17.4
-    ultraProcessedPct: 55.6
+    ultraProcessedPct: 61
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "wonton wrappers"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

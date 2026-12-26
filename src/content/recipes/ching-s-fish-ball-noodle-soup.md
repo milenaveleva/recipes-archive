@@ -263,9 +263,13 @@ nutrition:
     vitE: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 71.9
+    minimallyProcessedPct: 67.3
     ultraProcessedPct: 0.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "oyster sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

@@ -273,8 +273,11 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 83.4
-    ultraProcessedPct: 16.6
-    band: minimally-processed
+    ultraProcessedPct: 10.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

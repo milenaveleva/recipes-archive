@@ -183,9 +183,13 @@ nutrition:
     iron: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 97.5
-    ultraProcessedPct: 2.5
-    band: minimally-processed
+    minimallyProcessedPct: 80.6
+    ultraProcessedPct: 19.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sheets filo pastry"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

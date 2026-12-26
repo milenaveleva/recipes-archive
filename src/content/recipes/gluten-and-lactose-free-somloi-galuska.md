@@ -348,8 +348,12 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 92.5
-    ultraProcessedPct: 6.1
+    ultraProcessedPct: 6.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
+      - "apricot spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

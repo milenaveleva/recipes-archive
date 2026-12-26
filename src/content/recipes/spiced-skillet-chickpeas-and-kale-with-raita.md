@@ -236,9 +236,13 @@ nutrition:
     choline: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 87.7
+    minimallyProcessedPct: 89.8
     ultraProcessedPct: 10.2
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

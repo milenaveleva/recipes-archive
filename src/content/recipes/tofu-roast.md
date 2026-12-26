@@ -234,9 +234,13 @@ nutrition:
     vitK: 13
     vitC: 12
   processing:
-    minimallyProcessedPct: 53.5
+    minimallyProcessedPct: 48.5
     ultraProcessedPct: 19.4
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

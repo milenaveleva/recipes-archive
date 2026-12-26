@@ -102,8 +102,11 @@ nutrition:
     anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 14.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 85.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "bitter orange marmalade"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

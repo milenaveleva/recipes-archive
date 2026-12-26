@@ -159,8 +159,12 @@ nutrition:
     niacin: 14
   processing:
     minimallyProcessedPct: 62.5
-    ultraProcessedPct: 16.3
-    band: moderately-processed
+    ultraProcessedPct: 37.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "grated cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

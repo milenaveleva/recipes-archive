@@ -103,7 +103,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
@@ -147,8 +147,12 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 11.6
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 75.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
+      - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

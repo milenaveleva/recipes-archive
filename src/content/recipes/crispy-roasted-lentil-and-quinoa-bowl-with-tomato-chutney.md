@@ -312,9 +312,12 @@ nutrition:
     selenium: 14
     calcium: 12
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 96.3
+    ultraProcessedPct: 3.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain unsweetened soy yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

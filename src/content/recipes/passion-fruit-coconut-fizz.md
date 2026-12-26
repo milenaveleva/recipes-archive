@@ -104,6 +104,9 @@ nutrition:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "coconut-flavoured sparkling water"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

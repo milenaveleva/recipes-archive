@@ -230,6 +230,10 @@ nutrition:
     minimallyProcessedPct: 78.6
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "prepared horseradish"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

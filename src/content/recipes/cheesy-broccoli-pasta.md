@@ -192,8 +192,13 @@ nutrition:
     potassium: 12
   processing:
     minimallyProcessedPct: 55.6
-    ultraProcessedPct: 19.7
-    band: moderately-processed
+    ultraProcessedPct: 42.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
+      - "cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

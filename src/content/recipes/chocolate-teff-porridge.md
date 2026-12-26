@@ -155,9 +155,13 @@ nutrition:
     pantothenicAcid: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 73.2
-    ultraProcessedPct: 26.8
-    band: minimally-processed
+    minimallyProcessedPct: 63.4
+    ultraProcessedPct: 17
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based Greek-style yogurt"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

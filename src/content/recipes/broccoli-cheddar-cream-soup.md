@@ -185,6 +185,11 @@ nutrition:
     minimallyProcessedPct: 31.9
     ultraProcessedPct: 33.1
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "cheddar cheese"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

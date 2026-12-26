@@ -194,9 +194,15 @@ nutrition:
     niacin: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 75.2
-    ultraProcessedPct: 23.6
-    band: minimally-processed
+    minimallyProcessedPct: 55.9
+    ultraProcessedPct: 44.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based fillet steaks"
+      - "vegetable stock"
+      - "plant-based crème fraîche"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -163,9 +163,12 @@ nutrition:
     potassium: 16
     riboflavin: 15
   processing:
-    minimallyProcessedPct: 25
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 28.6
+    ultraProcessedPct: 1.3
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

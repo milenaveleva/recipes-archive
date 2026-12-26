@@ -154,8 +154,11 @@ nutrition:
     niacin: 18
   processing:
     minimallyProcessedPct: 24.7
-    ultraProcessedPct: 0
+    ultraProcessedPct: 1.3
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "apricot spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

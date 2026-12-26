@@ -179,8 +179,12 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 64
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 36
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
+      - "gluten-free breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

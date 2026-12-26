@@ -98,9 +98,12 @@ nutrition:
     potassium: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 99.9
+    ultraProcessedPct: 0.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chilli-lime seasoning"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

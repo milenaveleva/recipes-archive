@@ -159,8 +159,11 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 15.1
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 65.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

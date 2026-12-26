@@ -224,9 +224,15 @@ nutrition:
     thiamin: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 87.4
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 17.7
+    ultraProcessedPct: 74.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan burger patties"
+      - "slices vegan cheddar"
+      - "whole-wheat hamburger buns"
+      - "pickled gherkins"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

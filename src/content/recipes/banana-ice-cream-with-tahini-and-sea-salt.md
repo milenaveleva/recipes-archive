@@ -142,6 +142,11 @@ nutrition:
     minimallyProcessedPct: 59.3
     ultraProcessedPct: 40.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
+      - "wafer cones"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

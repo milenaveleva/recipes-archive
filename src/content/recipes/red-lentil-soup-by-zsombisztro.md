@@ -198,9 +198,12 @@ nutrition:
     magnesium: 13
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 92.3
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 96.5
+    ultraProcessedPct: 3.5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "water or vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

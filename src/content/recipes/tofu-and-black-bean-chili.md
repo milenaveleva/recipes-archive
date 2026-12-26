@@ -276,8 +276,12 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 41.2
-    ultraProcessedPct: 0
+    ultraProcessedPct: 3.1
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "canned tomato sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

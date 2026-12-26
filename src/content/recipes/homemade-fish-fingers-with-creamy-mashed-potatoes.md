@@ -173,8 +173,11 @@ nutrition:
     vitK: 10
   processing:
     minimallyProcessedPct: 84
-    ultraProcessedPct: 16
-    band: minimally-processed
+    ultraProcessedPct: 12.5
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

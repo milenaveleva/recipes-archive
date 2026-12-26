@@ -92,7 +92,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 74.7
     ultraProcessedPct: 25.3
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chipotle chillies in adobo sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

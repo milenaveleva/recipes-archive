@@ -123,8 +123,12 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 14.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 69.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sharp cheddar cheese"
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

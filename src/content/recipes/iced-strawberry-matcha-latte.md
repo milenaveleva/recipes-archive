@@ -128,8 +128,9 @@ nutrition:
     vitE: 11
   processing:
     minimallyProcessedPct: 28.1
-    ultraProcessedPct: 71.9
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

@@ -254,8 +254,12 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 85.6
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 14.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "strawberry fruit spread"
+      - "wild blueberry fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

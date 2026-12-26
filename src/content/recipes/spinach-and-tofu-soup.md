@@ -188,8 +188,12 @@ nutrition:
     riboflavin: 12
   processing:
     minimallyProcessedPct: 57.3
-    ultraProcessedPct: 0.4
+    ultraProcessedPct: 15.8
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chili paste"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

@@ -265,9 +265,13 @@ nutrition:
     calcium: 16
     vitE: 10
   processing:
-    minimallyProcessedPct: 85.3
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 84
+    ultraProcessedPct: 3.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "doubanjiang"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
