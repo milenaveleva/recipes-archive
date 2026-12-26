@@ -216,13 +216,13 @@ nutrition:
       - name: "large prawns"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 118
+    niacin: 83
     selenium: 59
     copper: 59
     magnesium: 53
-    niacin: 48
     thiamin: 41
     vitB6: 39
     vitE: 38

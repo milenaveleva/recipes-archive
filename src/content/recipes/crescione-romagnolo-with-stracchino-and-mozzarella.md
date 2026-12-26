@@ -115,11 +115,11 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: 0
+    grade: D
+    points: 12
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
@@ -132,10 +132,10 @@ nutrition:
     nr: 34.9
     lim: 9.9
     penalties:
-      satFat: 7.6
+      satFat: 11.1
       freeSugar: 0
-      sodium: 2.3
-    coverage: 0.76
+      sodium: 3.5
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 52
@@ -144,17 +144,18 @@ nutrition:
       - name: "mozzarella"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 156
+    niacin: 67
     copper: 50
     selenium: 48
     phosphorus: 47
     calcium: 45
     zinc: 42
+    magnesium: 38
     thiamin: 34
-    magnesium: 34
-    niacin: 32
+    vitA: 24
     riboflavin: 24
     iron: 23
     vitB12: 19
@@ -163,6 +164,7 @@ nutrition:
     vitA: 15
     pantothenicAcid: 11
     folate: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 60.8
     ultraProcessedPct: 0

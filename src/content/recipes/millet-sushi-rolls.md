@@ -158,7 +158,7 @@ nutrition:
     aromaticAdjustment: -0.023
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.7
     nr: 61.1
     lim: 4.4
@@ -166,21 +166,21 @@ nutrition:
       satFat: 0.8
       freeSugar: 2.4
       sodium: 1.2
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "millet"
         pct: 78
       - name: "carrots"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 75
     manganese: 71
     vitA: 62
+    niacin: 45
     vitB12: 40
     vitC: 39
-    niacin: 32
     vitK: 27
     magnesium: 27
     thiamin: 26

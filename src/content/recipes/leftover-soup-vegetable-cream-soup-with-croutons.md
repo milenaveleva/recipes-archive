@@ -153,7 +153,7 @@ nutrition:
       - name: "mixed cooked soup vegetables"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 110
     vitK: 73
@@ -162,7 +162,6 @@ nutrition:
     copper: 25
     thiamin: 23
     vitB6: 20
-    niacin: 19
     selenium: 18
     vitC: 14
     riboflavin: 14

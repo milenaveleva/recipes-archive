@@ -114,7 +114,7 @@ nutrition:
     satFat_g: 0.1
     carbs_g: 0.8
     fiber_g: 0.4
-    sugar_g: 0
+    sugar_g: 0.1
     sodium_mg: 1
     availableCarb_g: 0.4
   glycemic:
@@ -130,7 +130,7 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -141,7 +141,7 @@ nutrition:
     band: high
     nrf: 78.1
     nr: 83.8
-    lim: 5.8
+    lim: 5.7
     penalties:
       satFat: 5.2
       freeSugar: 0
@@ -155,7 +155,7 @@ nutrition:
       - name: "celery seeds"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

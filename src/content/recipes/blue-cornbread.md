@@ -117,7 +117,7 @@ nutrition:
       satFat: 4.1
       freeSugar: 1.4
       sodium: 4.1
-    coverage: 0.81
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 36
@@ -126,7 +126,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 20
     phosphorus: 18

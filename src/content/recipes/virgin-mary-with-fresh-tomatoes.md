@@ -116,8 +116,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 199.6
-    nr: 216.5
+    nrf: 199.9
+    nr: 216.8
     lim: 16.9
     penalties:
       satFat: 0.9
@@ -132,7 +132,7 @@ nutrition:
       - name: "lemon juice"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 46
     vitK: 26
@@ -142,8 +142,8 @@ nutrition:
     vitB6: 14
     folate: 14
     vitA: 13
+    niacin: 13
     vitE: 10
-    niacin: 10
   processing:
     minimallyProcessedPct: 98.1
     ultraProcessedPct: 1.9

@@ -178,7 +178,7 @@ nutrition:
       satFat: 9.1
       freeSugar: 9.5
       sodium: 0.3
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "white chocolate"
         pct: 27
@@ -187,7 +187,7 @@ nutrition:
       - name: "cashews"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 51
     vitK: 37
@@ -197,6 +197,7 @@ nutrition:
     riboflavin: 15
     iron: 15
     phosphorus: 15
+    niacin: 14
     zinc: 12
     vitC: 10
   processing:

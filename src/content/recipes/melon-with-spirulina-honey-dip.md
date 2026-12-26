@@ -94,7 +94,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.4
     nr: 52.5
@@ -110,7 +110,7 @@ nutrition:
       - name: "raw honey"
         pct: 32
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 44
     copper: 26

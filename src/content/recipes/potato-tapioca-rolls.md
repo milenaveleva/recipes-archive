@@ -92,23 +92,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 3
-    band: low
-    nrf: 20.9
+    score: 5
+    band: moderate
+    nrf: 21
     nr: 22.3
     lim: 1.4
     penalties:
       satFat: 0.1
       freeSugar: 1.2
       sodium: 0.1
-    coverage: 0.72
+    coverage: 1
     energySources:
       - name: "tapioca starch"
         pct: 61
       - name: "potatoes"
         pct: 35
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 16
     vitC: 15

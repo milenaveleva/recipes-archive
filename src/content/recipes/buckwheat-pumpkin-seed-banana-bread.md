@@ -164,12 +164,13 @@ nutrition:
       - name: "bananas"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 52
     magnesium: 41
     copper: 39
     phosphorus: 26
+    niacin: 19
     iron: 17
     zinc: 16
     vitB6: 12

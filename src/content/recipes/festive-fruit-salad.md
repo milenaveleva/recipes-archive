@@ -78,8 +78,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 110.6
     nr: 111.2
     lim: 0.6
@@ -96,7 +96,7 @@ nutrition:
       - name: "green kiwis"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 250
     vitK: 57
@@ -109,8 +109,8 @@ nutrition:
     thiamin: 23
     magnesium: 23
     vitE: 21
+    niacin: 21
     riboflavin: 20
-    niacin: 15
     calcium: 12
     phosphorus: 12
     vitA: 11

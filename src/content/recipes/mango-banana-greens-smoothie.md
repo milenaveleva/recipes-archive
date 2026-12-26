@@ -135,7 +135,7 @@ nutrition:
     satFat_g: 0.5
     carbs_g: 98.8
     fiber_g: 15.7
-    sugar_g: 69.8
+    sugar_g: 69.9
     sodium_mg: 190
     availableCarb_g: 83.1
   glycemic:
@@ -151,7 +151,7 @@ nutrition:
     points: 4
     category: beverage
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
     score: -1.1
     band: anti-inflammatory
@@ -159,12 +159,12 @@ nutrition:
     aromaticAdjustment: -0.023
   balance:
     score: 9
-    band: excellent
-    nrf: 113.3
-    nr: 127.3
-    lim: 14
+    band: high
+    nrf: 114.9
+    nr: 128.8
+    lim: 13.9
     penalties:
-      satFat: 0.7
+      satFat: 0.6
       freeSugar: 11.2
       sodium: 2
     coverage: 1
@@ -176,21 +176,21 @@ nutrition:
       - name: "orange juice"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 287
-    vitC: 233
+    vitC: 234
     folate: 84
     copper: 76
     manganese: 67
     vitB6: 62
     vitA: 57
+    magnesium: 42
     potassium: 39
-    magnesium: 36
+    niacin: 35
     vitE: 34
     riboflavin: 31
     pantothenicAcid: 31
-    niacin: 27
     thiamin: 24
     iron: 24
     calcium: 22

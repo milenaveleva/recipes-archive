@@ -132,7 +132,7 @@ nutrition:
     points: 5
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -145,10 +145,10 @@ nutrition:
     nr: 52.6
     lim: 21.3
     penalties:
-      satFat: 14.1
+      satFat: 12
       freeSugar: 0.9
       sodium: 6.3
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
         pct: 30
@@ -157,11 +157,12 @@ nutrition:
       - name: "eggs"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 112
     manganese: 84
     vitC: 67
+    niacin: 63
     riboflavin: 60
     phosphorus: 54
     vitB12: 49
@@ -172,11 +173,10 @@ nutrition:
     vitK: 41
     pantothenicAcid: 40
     copper: 37
-    vitA: 35
+    vitA: 36
     thiamin: 32
     iron: 29
     vitB6: 26
-    niacin: 25
     magnesium: 25
     folate: 23
     potassium: 13

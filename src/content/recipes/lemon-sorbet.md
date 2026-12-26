@@ -107,7 +107,7 @@ nutrition:
       - name: "lemon juice"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 39
   processing:

@@ -222,7 +222,7 @@ nutrition:
     energyKj: 992
     protein_g: 9
     fat_g: 1.1
-    satFat_g: 0.1
+    satFat_g: 0.2
     carbs_g: 51.4
     fiber_g: 26.5
     sugar_g: 10.8
@@ -241,7 +241,7 @@ nutrition:
     points: -8
     category: general
     version: "2023"
-    coverage: 0.66
+    coverage: 1
   inflammation:
     score: -1.1
     band: anti-inflammatory
@@ -249,15 +249,15 @@ nutrition:
     aromaticAdjustment: -0.021
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 138.9
-    nr: 142.4
-    lim: 3.5
+    nr: 142.5
+    lim: 3.6
     penalties:
-      satFat: 0.4
+      satFat: 0.5
       freeSugar: 2.8
       sodium: 0.4
-    coverage: 0.66
+    coverage: 1
     energySources:
       - name: "yellow potatoes"
         pct: 45
@@ -266,15 +266,15 @@ nutrition:
       - name: "tomato"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 127
     copper: 51
+    niacin: 34
     vitB6: 31
     manganese: 31
     potassium: 29
     vitK: 24
-    niacin: 24
     thiamin: 21
     folate: 20
     magnesium: 20

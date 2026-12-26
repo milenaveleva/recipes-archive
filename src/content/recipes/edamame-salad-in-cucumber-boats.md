@@ -163,7 +163,7 @@ nutrition:
       - name: "English cucumber"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     folate: 123
     manganese: 82
@@ -171,6 +171,7 @@ nutrition:
     copper: 69
     vitC: 47
     riboflavin: 38
+    niacin: 36
     magnesium: 33
     pantothenicAcid: 28
     potassium: 27
@@ -181,7 +182,6 @@ nutrition:
     zinc: 23
     choline: 18
     vitE: 12
-    niacin: 12
     calcium: 12
   processing:
     minimallyProcessedPct: 97.8

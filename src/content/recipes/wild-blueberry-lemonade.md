@@ -112,14 +112,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -19.9
-    nr: 23.2
+    nrf: -18.6
+    nr: 24.5
     lim: 43.1
     penalties:
       satFat: 0.1
       freeSugar: 42.8
       sodium: 0.3
-    coverage: 0.56
+    coverage: 1
     energySources:
       - name: "raw honey"
         pct: 49
@@ -128,7 +128,7 @@ nutrition:
       - name: "fresh lemon juice"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 39
   processing:

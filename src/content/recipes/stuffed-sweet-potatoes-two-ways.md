@@ -275,13 +275,14 @@ nutrition:
       - name: "farro"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 120
     manganese: 112
     copper: 104
     thiamin: 54
     vitA: 52
+    niacin: 45
     calcium: 45
     folate: 37
     vitC: 34
@@ -294,7 +295,6 @@ nutrition:
     iron: 26
     potassium: 24
     riboflavin: 23
-    niacin: 20
     vitE: 13
   processing:
     minimallyProcessedPct: 72.3

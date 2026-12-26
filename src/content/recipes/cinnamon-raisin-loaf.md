@@ -143,20 +143,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.7
-    nr: 28.7
+    nr: 28.8
     lim: 9
     penalties:
       satFat: 0.9
       freeSugar: 5.4
       sodium: 2.7
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "oat flour"
         pct: 40
@@ -165,7 +165,7 @@ nutrition:
       - name: "millet flour"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 53
     phosphorus: 28
@@ -175,6 +175,7 @@ nutrition:
     calcium: 15
     iron: 14
     thiamin: 13
+    niacin: 12
     zinc: 10
   processing:
     minimallyProcessedPct: 100

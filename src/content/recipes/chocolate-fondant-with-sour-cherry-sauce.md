@@ -150,7 +150,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: 0.7
     nr: 25.8
@@ -168,7 +168,7 @@ nutrition:
       - name: "honey"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 113
     manganese: 57
@@ -179,6 +179,7 @@ nutrition:
     zinc: 23
     phosphorus: 21
     riboflavin: 20
+    niacin: 18
     vitB12: 18
     choline: 18
     pantothenicAcid: 17

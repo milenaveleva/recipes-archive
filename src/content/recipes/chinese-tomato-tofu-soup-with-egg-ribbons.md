@@ -175,13 +175,14 @@ nutrition:
       - name: "vegetable oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
     vitK: 33
     selenium: 32
     copper: 31
     pantothenicAcid: 23
+    niacin: 20
     calcium: 19
     riboflavin: 18
     vitC: 17

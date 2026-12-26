@@ -200,7 +200,7 @@ nutrition:
     aromaticAdjustment: -0.007
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57
     nr: 65.8
     lim: 8.8
@@ -215,7 +215,7 @@ nutrition:
       - name: "raw honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 51
     vitK: 47
@@ -223,8 +223,8 @@ nutrition:
     copper: 34
     potassium: 24
     manganese: 22
+    niacin: 21
     magnesium: 16
-    niacin: 15
     pantothenicAcid: 15
     thiamin: 14
     folate: 14

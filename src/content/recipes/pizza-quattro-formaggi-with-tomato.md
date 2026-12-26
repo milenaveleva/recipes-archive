@@ -162,7 +162,7 @@ nutrition:
       satFat: 9.7
       freeSugar: 0
       sodium: 3.5
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 56
@@ -171,15 +171,15 @@ nutrition:
       - name: "gouda"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 398
+    niacin: 185
     copper: 148
     selenium: 138
     phosphorus: 132
     thiamin: 125
     zinc: 125
-    niacin: 101
     magnesium: 96
     calcium: 89
     riboflavin: 86

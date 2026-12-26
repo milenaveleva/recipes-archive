@@ -164,19 +164,19 @@ nutrition:
       - name: "celeriac"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 88
     vitK: 75
     selenium: 52
     vitE: 47
+    niacin: 45
     copper: 42
     phosphorus: 39
     vitB6: 31
     riboflavin: 30
     thiamin: 29
     pantothenicAcid: 29
-    niacin: 26
     magnesium: 26
     zinc: 23
     iron: 21

@@ -92,7 +92,7 @@ nutrition:
       - name: "all-purpose potatoes"
         pct: 43
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 44
     vitE: 43
@@ -101,7 +101,6 @@ nutrition:
     potassium: 23
     vitK: 18
     manganese: 17
-    niacin: 16
     thiamin: 14
     pantothenicAcid: 14
     magnesium: 14

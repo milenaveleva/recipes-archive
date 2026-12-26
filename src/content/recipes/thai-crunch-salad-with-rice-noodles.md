@@ -221,7 +221,7 @@ nutrition:
     aromaticAdjustment: -0.023
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 63.3
     nr: 70.2
     lim: 6.9
@@ -238,15 +238,15 @@ nutrition:
       - name: "brown rice vermicelli noodles"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 107
     manganese: 68
     copper: 53
     vitK: 52
+    niacin: 52
     folate: 48
     magnesium: 38
-    niacin: 34
     vitB6: 32
     vitE: 26
     riboflavin: 25

@@ -124,16 +124,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 8.3
-    nr: 39.9
+    nr: 40
     lim: 31.7
     penalties:
       satFat: 15.9
       freeSugar: 0
       sodium: 15.8
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "feta cheese"
         pct: 44
@@ -142,13 +142,14 @@ nutrition:
       - name: "olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 67
     riboflavin: 54
     vitB12: 48
     pantothenicAcid: 36
     vitB6: 32
+    niacin: 31
     copper: 30
     calcium: 25
     phosphorus: 24
@@ -158,7 +159,6 @@ nutrition:
     manganese: 21
     selenium: 20
     thiamin: 16
-    niacin: 16
     potassium: 15
     vitC: 14
     vitA: 12

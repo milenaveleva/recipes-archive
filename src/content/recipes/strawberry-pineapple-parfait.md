@@ -101,16 +101,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
-    nrf: 103.4
-    nr: 111.4
+    score: 8
+    band: high
+    nrf: 106.4
+    nr: 114.5
     lim: 8.1
     penalties:
       satFat: 0.4
       freeSugar: 7.5
       sodium: 0.2
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "frozen bananas"
         pct: 47
@@ -119,19 +119,19 @@ nutrition:
       - name: "strawberries"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 165
     manganese: 69
     vitB6: 35
     copper: 28
     folate: 17
+    magnesium: 17
     potassium: 16
     pantothenicAcid: 15
-    magnesium: 14
+    niacin: 14
     iron: 12
     thiamin: 11
-    niacin: 11
     riboflavin: 10
   processing:
     minimallyProcessedPct: 100

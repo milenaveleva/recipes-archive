@@ -192,14 +192,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 43.6
+    nrf: 40.1
+    nr: 43.8
     lim: 3.8
     penalties:
       satFat: 2.7
       freeSugar: 0.3
       sodium: 0.8
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 52
@@ -208,13 +208,14 @@ nutrition:
       - name: "Medjool date"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 110
     copper: 72
     vitK: 62
     folate: 42
     thiamin: 39
+    niacin: 30
     vitC: 24
     phosphorus: 24
     zinc: 22
@@ -223,7 +224,6 @@ nutrition:
     vitB6: 17
     pantothenicAcid: 16
     magnesium: 16
-    niacin: 14
     calcium: 12
     potassium: 12
     choline: 10

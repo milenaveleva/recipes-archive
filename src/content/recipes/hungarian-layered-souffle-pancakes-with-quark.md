@@ -158,10 +158,11 @@ nutrition:
       - name: "quark"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 66
     selenium: 45
+    niacin: 35
     copper: 29
     choline: 25
     vitE: 24
@@ -173,7 +174,6 @@ nutrition:
     thiamin: 16
     vitB12: 16
     iron: 15
-    niacin: 13
     vitB6: 11
     vitA: 10
   processing:

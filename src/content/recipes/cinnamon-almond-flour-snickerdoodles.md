@@ -135,7 +135,7 @@ nutrition:
       - name: "maple syrup"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 50
     copper: 26

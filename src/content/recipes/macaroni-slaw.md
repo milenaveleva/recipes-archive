@@ -153,7 +153,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -168,21 +168,22 @@ nutrition:
       satFat: 2.1
       freeSugar: 1.7
       sodium: 0.9
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "whole-wheat elbow pasta"
         pct: 69
       - name: "Greek yogurt"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 38
     manganese: 37
     vitC: 28
     vitK: 20
+    niacin: 16
     copper: 15
-    niacin: 10
+    vitA: 10
   processing:
     minimallyProcessedPct: 98.5
     ultraProcessedPct: 1.5

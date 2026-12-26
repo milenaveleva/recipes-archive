@@ -215,7 +215,7 @@ nutrition:
     satFat_g: 2
     carbs_g: 29.8
     fiber_g: 8.6
-    sugar_g: 8.7
+    sugar_g: 8.8
     sodium_mg: 422
     availableCarb_g: 21.3
   glycemic:
@@ -231,23 +231,23 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 8
-    band: high
-    nrf: 70.2
-    nr: 79.5
+    score: 7
+    band: moderate
+    nrf: 70.4
+    nr: 79.7
     lim: 9.3
     penalties:
       satFat: 3.1
       freeSugar: 0.8
       sodium: 5.5
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "extra-firm tofu"
         pct: 39
@@ -256,13 +256,14 @@ nutrition:
       - name: "quinoa"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 91
     copper: 76
     calcium: 55
     folate: 48
     vitK: 41
+    niacin: 40
     magnesium: 37
     selenium: 34
     phosphorus: 30
@@ -272,10 +273,9 @@ nutrition:
     riboflavin: 26
     potassium: 19
     vitB6: 18
+    vitC: 15
     vitA: 14
-    vitC: 14
     pantothenicAcid: 14
-    niacin: 10
   processing:
     minimallyProcessedPct: 49.1
     ultraProcessedPct: 10.4

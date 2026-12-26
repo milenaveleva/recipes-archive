@@ -115,8 +115,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 9.8
     nr: 38
     lim: 28.2
@@ -133,7 +133,7 @@ nutrition:
       - name: "plant-based sour cream"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 0.4
     ultraProcessedPct: 76.5

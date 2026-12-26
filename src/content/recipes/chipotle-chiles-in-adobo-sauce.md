@@ -115,7 +115,7 @@ nutrition:
     points: -4
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: -1.3
     band: anti-inflammatory
@@ -140,7 +140,7 @@ nutrition:
       - name: "sugar"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 45.6
     ultraProcessedPct: 0

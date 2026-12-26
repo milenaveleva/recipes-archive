@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.3
-    nr: 52.5
+    nrf: 46.9
+    nr: 53.1
     lim: 6.2
     penalties:
       satFat: 2.2
       freeSugar: 1.5
       sodium: 2.4
-    coverage: 0.59
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 61
       - name: "marinated tofu"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 86
     manganese: 48
@@ -162,6 +162,7 @@ nutrition:
     iron: 34
     selenium: 32
     calcium: 29
+    niacin: 27
     pantothenicAcid: 25
     riboflavin: 21
     vitB6: 18

@@ -143,7 +143,7 @@ nutrition:
       satFat: 7.9
       freeSugar: 0
       sodium: 2.7
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 44
@@ -152,15 +152,15 @@ nutrition:
       - name: "walnuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 129
     selenium: 119
     vitK: 113
     copper: 86
+    niacin: 63
     phosphorus: 39
     zinc: 39
-    niacin: 37
     magnesium: 31
     vitE: 30
     riboflavin: 25

@@ -208,9 +208,10 @@ nutrition:
       - name: "green (unripe) mango"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 41
+    niacin: 35
     copper: 35
     vitK: 28
     vitA: 24
@@ -219,7 +220,6 @@ nutrition:
     manganese: 22
     folate: 21
     iron: 18
-    niacin: 16
     vitB6: 16
     potassium: 14
     pantothenicAcid: 13

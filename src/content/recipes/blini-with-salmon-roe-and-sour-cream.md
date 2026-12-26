@@ -159,9 +159,10 @@ nutrition:
       - name: "salmon roe"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 44
+    niacin: 26
     magnesium: 25
     vitE: 21
     selenium: 17
@@ -171,7 +172,6 @@ nutrition:
     phosphorus: 11
     zinc: 11
     vitA: 10
-    niacin: 10
   processing:
     minimallyProcessedPct: 71.5
     ultraProcessedPct: 3.1

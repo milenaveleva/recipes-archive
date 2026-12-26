@@ -77,7 +77,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 53.4
     nr: 62.6
     lim: 9.2
@@ -90,7 +90,7 @@ nutrition:
       - name: "diced ripe persimmons"
         pct: 98
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 51
     copper: 35

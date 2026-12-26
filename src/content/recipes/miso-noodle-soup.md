@@ -165,11 +165,12 @@ nutrition:
       - name: "sesame seeds"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 46
     manganese: 43
     calcium: 42
+    niacin: 32
     vitK: 30
     selenium: 29
     iron: 21
@@ -179,7 +180,6 @@ nutrition:
     vitC: 17
     riboflavin: 17
     vitB12: 17
-    niacin: 16
     thiamin: 13
     vitB6: 13
     pantothenicAcid: 12

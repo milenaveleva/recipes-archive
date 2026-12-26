@@ -122,14 +122,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 43.1
+    nrf: 47
+    nr: 47.8
     lim: 0.8
     penalties:
       satFat: 0.1
       freeSugar: 0.1
       sodium: 0.6
-    coverage: 0.57
+    coverage: 1
     energySources:
       - name: "brown rice elbow pasta"
         pct: 63
@@ -138,21 +138,22 @@ nutrition:
       - name: "carrot"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 59
     vitB6: 37
     vitC: 32
+    magnesium: 31
     copper: 27
+    niacin: 26
     potassium: 20
     manganese: 18
     iron: 16
     thiamin: 15
-    niacin: 15
     pantothenicAcid: 13
-    magnesium: 12
     vitK: 11
     phosphorus: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

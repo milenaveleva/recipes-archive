@@ -125,7 +125,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.8
     nr: 50.4
@@ -143,7 +143,7 @@ nutrition:
       - name: "mussels"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 563
     manganese: 219
@@ -156,7 +156,6 @@ nutrition:
     zinc: 28
     copper: 28
     vitC: 26
-    niacin: 26
     phosphorus: 25
     magnesium: 21
     folate: 19

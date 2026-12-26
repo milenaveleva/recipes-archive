@@ -154,7 +154,7 @@ nutrition:
       - name: "prawns"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 27
     vitE: 22
@@ -165,7 +165,6 @@ nutrition:
     vitK: 15
     magnesium: 15
     iron: 14
-    niacin: 13
     potassium: 13
     calcium: 11
   processing:

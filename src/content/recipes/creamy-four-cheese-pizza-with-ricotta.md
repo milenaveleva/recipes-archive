@@ -143,7 +143,7 @@ nutrition:
       satFat: 11.3
       freeSugar: 0
       sodium: 5.4
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "whole-wheat pizza dough"
         pct: 48
@@ -152,9 +152,10 @@ nutrition:
       - name: "gorgonzola or other blue cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 78
+    niacin: 63
     riboflavin: 50
     vitA: 49
     vitB12: 49
@@ -166,7 +167,6 @@ nutrition:
     iron: 21
     magnesium: 19
     pantothenicAcid: 14
-    niacin: 11
     vitB6: 10
     potassium: 10
   processing:

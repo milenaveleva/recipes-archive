@@ -131,9 +131,9 @@ nutrition:
     aromaticAdjustment: -0.017
   balance:
     score: 7
-    band: high
-    nrf: 51.7
-    nr: 63.9
+    band: moderate
+    nrf: 52.1
+    nr: 64.3
     lim: 12.2
     penalties:
       satFat: 5.6
@@ -148,12 +148,13 @@ nutrition:
       - name: "Medjool date"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 50
+    vitC: 51
     copper: 29
     vitB12: 28
     riboflavin: 24
+    niacin: 19
     selenium: 18
     manganese: 18
     folate: 15

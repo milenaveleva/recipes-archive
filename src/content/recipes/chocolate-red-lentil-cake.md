@@ -159,8 +159,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.5
     nr: 40.3
     lim: 17.9
@@ -177,12 +177,13 @@ nutrition:
       - name: "banana"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 71
     manganese: 49
     iron: 32
     phosphorus: 23
+    niacin: 21
     magnesium: 20
     zinc: 18
     thiamin: 15

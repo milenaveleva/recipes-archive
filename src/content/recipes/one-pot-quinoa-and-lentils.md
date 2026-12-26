@@ -187,12 +187,12 @@ nutrition:
     energyKj: 2939
     protein_g: 28.6
     fat_g: 22.4
-    satFat_g: 3.7
+    satFat_g: 3.8
     carbs_g: 105.4
-    fiber_g: 18.6
+    fiber_g: 19.7
     sugar_g: 12.9
     sodium_mg: 796
-    availableCarb_g: 86.6
+    availableCarb_g: 85.5
   glycemic:
     gi: 45
     gl: 38
@@ -200,13 +200,13 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -215,14 +215,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 49.4
-    lim: 8
+    nrf: 44.2
+    nr: 52
+    lim: 7.8
     penalties:
-      satFat: 2.9
+      satFat: 2.7
       freeSugar: 0.1
       sodium: 4.9
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "quinoa"
         pct: 41
@@ -231,11 +231,12 @@ nutrition:
       - name: "avocados"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 119
     copper: 113
     folate: 76
+    niacin: 61
     vitB6: 58
     thiamin: 55
     pantothenicAcid: 54
@@ -246,10 +247,9 @@ nutrition:
     iron: 42
     potassium: 37
     vitK: 36
-    vitE: 32
-    niacin: 32
-    vitA: 27
-    vitC: 22
+    vitE: 35
+    vitC: 32
+    vitA: 28
     choline: 22
     selenium: 14
     calcium: 10

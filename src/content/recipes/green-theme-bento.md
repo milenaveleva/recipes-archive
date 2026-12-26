@@ -148,7 +148,7 @@ nutrition:
     satFat_g: 4.6
     carbs_g: 73.8
     fiber_g: 7.9
-    sugar_g: 5.5
+    sugar_g: 6.2
     sodium_mg: 187
     availableCarb_g: 65.8
   glycemic:
@@ -164,7 +164,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -172,14 +172,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 48.6
+    nrf: 43.5
+    nr: 48.7
     lim: 5.2
     penalties:
       satFat: 3.9
       freeSugar: 0
       sodium: 1.4
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "brown rice"
         pct: 49
@@ -188,17 +188,17 @@ nutrition:
       - name: "egg"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 129
     vitC: 89
     selenium: 69
     copper: 67
+    niacin: 62
     vitK: 45
     thiamin: 45
     vitB6: 42
     magnesium: 42
-    niacin: 40
     phosphorus: 40
     zinc: 34
     pantothenicAcid: 31
@@ -207,8 +207,8 @@ nutrition:
     folate: 27
     calcium: 22
     iron: 21
+    vitA: 16
     vitB12: 16
-    vitA: 15
     vitE: 14
     potassium: 14
   processing:

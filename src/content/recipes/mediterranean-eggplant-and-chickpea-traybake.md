@@ -165,7 +165,7 @@ nutrition:
       - name: "chopped tomatoes"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 73
     vitK: 52
@@ -178,7 +178,6 @@ nutrition:
     potassium: 20
     thiamin: 19
     pantothenicAcid: 19
-    niacin: 16
     magnesium: 16
     riboflavin: 12
     phosphorus: 12

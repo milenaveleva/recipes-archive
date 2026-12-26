@@ -235,7 +235,7 @@ nutrition:
       satFat: 5.3
       freeSugar: 0.8
       sodium: 1.8
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 35
@@ -244,7 +244,7 @@ nutrition:
       - name: "whole-wheat bread rolls"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 78
     vitE: 74
@@ -263,7 +263,7 @@ nutrition:
     choline: 14
     thiamin: 13
     folate: 13
-    vitA: 11
+    vitA: 12
     vitB12: 10
   processing:
     minimallyProcessedPct: 71.4

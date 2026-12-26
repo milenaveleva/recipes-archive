@@ -110,7 +110,7 @@ nutrition:
     points: 14
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
@@ -125,7 +125,7 @@ nutrition:
       satFat: 7.4
       freeSugar: 4.6
       sodium: 0.1
-    coverage: 0.66
+    coverage: 1
     energySources:
       - name: "natural creamy peanut butter"
         pct: 35
@@ -134,8 +134,9 @@ nutrition:
       - name: "roasted peanuts"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 19
     manganese: 14
     vitE: 13
     niacin: 13

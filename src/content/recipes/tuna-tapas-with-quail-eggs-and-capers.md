@@ -180,16 +180,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 23.7
-    nr: 35.4
+    score: 5
+    band: moderate
+    nrf: 24.2
+    nr: 35.9
     lim: 11.6
     penalties:
       satFat: 3.3
       freeSugar: 0.1
       sodium: 8.3
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "whole-wheat baguette"
         pct: 54
@@ -198,11 +198,11 @@ nutrition:
       - name: "cottage cheese"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 44
+    niacin: 28
     vitB12: 19
-    niacin: 18
     thiamin: 15
     riboflavin: 14
     folate: 13

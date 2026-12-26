@@ -123,16 +123,16 @@ nutrition:
       - name: "chilli oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 116
     copper: 79
     manganese: 67
     riboflavin: 57
     magnesium: 44
+    niacin: 30
     phosphorus: 21
     zinc: 20
-    niacin: 15
     iron: 15
     calcium: 14
     vitC: 11

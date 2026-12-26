@@ -287,10 +287,11 @@ nutrition:
       - name: "silken tofu"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 71
     manganese: 64
+    niacin: 62
     thiamin: 58
     calcium: 48
     iron: 40
@@ -300,7 +301,6 @@ nutrition:
     riboflavin: 23
     folate: 23
     zinc: 23
-    niacin: 21
     pantothenicAcid: 21
     potassium: 20
     vitB6: 17

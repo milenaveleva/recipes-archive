@@ -156,16 +156,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.6
-    nr: 35.6
+    nrf: 39.1
+    nr: 40.1
     lim: 1
     penalties:
       satFat: 0.3
       freeSugar: 0
       sodium: 0.7
-    coverage: 0.58
+    coverage: 1
     energySources:
       - name: "brown rice fusilli"
         pct: 60
@@ -174,13 +174,15 @@ nutrition:
       - name: "onion"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 128
     manganese: 110
     vitA: 59
     folate: 43
+    magnesium: 41
     copper: 38
+    niacin: 31
     vitB6: 26
     iron: 26
     vitC: 22
@@ -189,8 +191,8 @@ nutrition:
     zinc: 16
     pantothenicAcid: 15
     riboflavin: 14
-    magnesium: 14
     phosphorus: 14
+    vitE: 12
     choline: 12
     calcium: 10
   processing:

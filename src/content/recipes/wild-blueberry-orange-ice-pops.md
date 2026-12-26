@@ -119,7 +119,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 60.4
     nr: 89
     lim: 28.6
@@ -127,7 +127,7 @@ nutrition:
       satFat: 0.3
       freeSugar: 27.3
       sodium: 1
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "orange juice"
         pct: 34
@@ -136,7 +136,7 @@ nutrition:
       - name: "frozen wild blueberries"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 36
     vitC: 32

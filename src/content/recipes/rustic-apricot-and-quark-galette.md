@@ -105,10 +105,10 @@ nutrition:
     fat_g: 30.2
     satFat_g: 7.6
     carbs_g: 52.5
-    fiber_g: 6.8
+    fiber_g: 7.4
     sugar_g: 15.5
     sodium_mg: 45
-    availableCarb_g: 45.7
+    availableCarb_g: 45.3
   glycemic:
     gi: 62
     gl: 28
@@ -116,13 +116,13 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 4
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -137,7 +137,7 @@ nutrition:
       satFat: 6.8
       freeSugar: 2.2
       sodium: 0.4
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 33
@@ -146,7 +146,7 @@ nutrition:
       - name: "quark"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 84
     vitE: 43
@@ -154,7 +154,6 @@ nutrition:
     selenium: 29
     magnesium: 23
     thiamin: 19
-    niacin: 19
     phosphorus: 19
     zinc: 19
     iron: 15

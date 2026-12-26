@@ -114,7 +114,7 @@ nutrition:
     satFat_g: 7.1
     carbs_g: 79.1
     fiber_g: 13.8
-    sugar_g: 7.3
+    sugar_g: 10
     sodium_mg: 617
     availableCarb_g: 65.3
   glycemic:
@@ -130,23 +130,23 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32
-    nr: 41.5
+    nrf: 32.7
+    nr: 42.2
     lim: 9.5
     penalties:
       satFat: 5.4
       freeSugar: 0
       sodium: 4.1
-    coverage: 0.84
+    coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 43
@@ -155,15 +155,15 @@ nutrition:
       - name: "Parmesan"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 167
     selenium: 125
     copper: 77
+    niacin: 65
     phosphorus: 42
     magnesium: 39
     zinc: 39
-    niacin: 37
     vitK: 36
     calcium: 29
     thiamin: 27
@@ -176,6 +176,7 @@ nutrition:
     vitB6: 17
     potassium: 16
     vitB12: 15
+    vitA: 13
   processing:
     minimallyProcessedPct: 82
     ultraProcessedPct: 0

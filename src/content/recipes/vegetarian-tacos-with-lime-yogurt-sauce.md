@@ -176,7 +176,7 @@ nutrition:
       satFat: 5.6
       freeSugar: 0.1
       sodium: 1.5
-    coverage: 0.74
+    coverage: 1
     energySources:
       - name: "taco shells"
         pct: 37
@@ -185,7 +185,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 74
     vitK: 74
@@ -195,10 +195,11 @@ nutrition:
     copper: 27
     folate: 26
     riboflavin: 25
+    vitE: 24
+    niacin: 24
     manganese: 23
     potassium: 21
     magnesium: 19
-    niacin: 14
     vitB12: 14
     thiamin: 13
     iron: 13

@@ -101,11 +101,12 @@ nutrition:
       - name: "ripe banana"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 38
     manganese: 21
     magnesium: 13
+    niacin: 12
     iron: 12
   processing:
     minimallyProcessedPct: 39

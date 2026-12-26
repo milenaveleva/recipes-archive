@@ -138,7 +138,7 @@ nutrition:
     fat_g: 22.3
     satFat_g: 3.4
     carbs_g: 27.3
-    fiber_g: 6.5
+    fiber_g: 6.6
     sugar_g: 8.8
     sodium_mg: 582
     availableCarb_g: 20.7
@@ -180,16 +180,16 @@ nutrition:
       - name: "beetroot"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 51
     vitE: 35
     folate: 32
+    vitE: 27
     copper: 27
     selenium: 19
     vitK: 17
     thiamin: 17
-    niacin: 15
     pantothenicAcid: 15
     magnesium: 15
     vitB6: 14

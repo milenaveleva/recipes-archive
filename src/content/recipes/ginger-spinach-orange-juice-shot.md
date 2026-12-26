@@ -73,8 +73,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 160.7
     nr: 193.8
     lim: 33
@@ -91,7 +91,7 @@ nutrition:
       - name: "spinach"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 53
     vitC: 28

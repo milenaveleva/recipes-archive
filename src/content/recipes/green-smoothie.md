@@ -125,7 +125,7 @@ nutrition:
       - name: "desiccated coconut"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 157
     manganese: 93
@@ -135,6 +135,7 @@ nutrition:
     magnesium: 24
     vitA: 23
     riboflavin: 21
+    niacin: 20
     thiamin: 18
     vitB6: 18
     phosphorus: 17
@@ -143,7 +144,6 @@ nutrition:
     iron: 14
     potassium: 14
     zinc: 13
-    niacin: 10
     vitB12: 10
     selenium: 10
   processing:

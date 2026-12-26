@@ -182,7 +182,7 @@ nutrition:
       satFat: 4.2
       freeSugar: 1.1
       sodium: 0.7
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "brown rice"
         pct: 43
@@ -191,7 +191,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 132
     manganese: 103

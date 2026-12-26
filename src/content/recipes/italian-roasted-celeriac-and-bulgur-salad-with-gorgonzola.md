@@ -152,7 +152,7 @@ nutrition:
       satFat: 6.5
       freeSugar: 1.2
       sodium: 2.4
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "bulgur"
         pct: 37
@@ -161,13 +161,13 @@ nutrition:
       - name: "gorgonzola or another blue cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 96
     vitK: 78
     copper: 78
+    niacin: 64
     phosphorus: 44
-    niacin: 41
     zinc: 40
     magnesium: 34
     vitB6: 31

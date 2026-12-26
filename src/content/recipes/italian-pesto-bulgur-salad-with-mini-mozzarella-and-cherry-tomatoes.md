@@ -170,17 +170,17 @@ nutrition:
       - name: "basil pesto"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 96
     copper: 58
+    niacin: 56
     vitK: 53
     vitE: 46
     zinc: 43
     vitC: 36
     vitB12: 35
     phosphorus: 35
-    niacin: 33
     magnesium: 29
     vitA: 23
     riboflavin: 23

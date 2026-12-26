@@ -188,13 +188,14 @@ nutrition:
       - name: "chestnut mushrooms"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 78
     copper: 74
     selenium: 64
     riboflavin: 47
     manganese: 46
+    niacin: 39
     pantothenicAcid: 37
     niacin: 30
     vitE: 24

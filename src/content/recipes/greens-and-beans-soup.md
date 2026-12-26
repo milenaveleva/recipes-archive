@@ -195,7 +195,7 @@ nutrition:
     aromaticAdjustment: -0.021
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 67.2
     nr: 79.2
     lim: 11.9
@@ -212,13 +212,14 @@ nutrition:
       - name: "frozen shelled edamame"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 231
     manganese: 148
     copper: 103
     magnesium: 64
     folate: 60
+    niacin: 48
     phosphorus: 47
     thiamin: 46
     zinc: 43
@@ -227,7 +228,6 @@ nutrition:
     potassium: 27
     riboflavin: 26
     vitB6: 26
-    niacin: 21
     calcium: 19
     vitA: 18
     selenium: 16

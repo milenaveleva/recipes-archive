@@ -69,7 +69,7 @@ nutrition:
       - name: "parsley"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 2165
     vitC: 234
@@ -79,9 +79,9 @@ nutrition:
     copper: 26
     magnesium: 19
     potassium: 19
+    niacin: 18
     calcium: 17
     zinc: 15
-    niacin: 13
     pantothenicAcid: 13
     thiamin: 12
     riboflavin: 12

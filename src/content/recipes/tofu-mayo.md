@@ -98,8 +98,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 97.4
     nr: 106.3
     lim: 8.9
@@ -107,14 +107,14 @@ nutrition:
       satFat: 4.2
       freeSugar: 0
       sodium: 4.7
-    coverage: 0.16
+    coverage: 1
     energySources:
       - name: "medium-firm tofu"
         pct: 90
       - name: "whole grain mustard"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     iron: 21
     manganese: 20

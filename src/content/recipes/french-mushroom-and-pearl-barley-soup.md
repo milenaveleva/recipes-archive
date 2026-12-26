@@ -160,7 +160,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.2
     nr: 51.5
@@ -178,13 +178,13 @@ nutrition:
       - name: "chestnut (cremini) mushrooms"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 81
     copper: 81
     selenium: 60
+    niacin: 50
     riboflavin: 44
-    niacin: 42
     vitA: 36
     pantothenicAcid: 35
     manganese: 35

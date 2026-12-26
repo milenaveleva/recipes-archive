@@ -140,13 +140,14 @@ nutrition:
       - name: "aubergines"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 87
     riboflavin: 42
     copper: 39
     vitE: 33
     manganese: 31
+    niacin: 30
     vitB6: 29
     vitC: 23
     pantothenicAcid: 22
@@ -155,7 +156,6 @@ nutrition:
     vitB12: 19
     zinc: 19
     thiamin: 18
-    niacin: 17
     folate: 16
     potassium: 16
     selenium: 16

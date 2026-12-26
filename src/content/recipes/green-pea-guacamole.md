@@ -129,7 +129,7 @@ nutrition:
     aromaticAdjustment: -0.01
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 125.6
     nr: 127.2
     lim: 1.5
@@ -146,15 +146,15 @@ nutrition:
       - name: "lime juice"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 76
     vitK: 35
     copper: 35
     thiamin: 33
     manganese: 30
+    niacin: 29
     folate: 23
-    niacin: 20
     vitB6: 19
     zinc: 18
     riboflavin: 16

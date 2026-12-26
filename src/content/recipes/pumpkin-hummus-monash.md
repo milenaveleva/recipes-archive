@@ -99,8 +99,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 87
     nr: 90.7
     lim: 3.7
@@ -117,7 +117,7 @@ nutrition:
       - name: "tahini"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 46
     vitE: 35

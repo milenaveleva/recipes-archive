@@ -197,13 +197,13 @@ nutrition:
       - name: "cremini mushrooms"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 97
     copper: 93
     vitK: 77
     riboflavin: 62
-    niacin: 46
+    niacin: 56
     thiamin: 42
     pantothenicAcid: 39
     folate: 30

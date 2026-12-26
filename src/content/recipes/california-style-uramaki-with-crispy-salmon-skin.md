@@ -147,16 +147,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.1
-    nr: 48.8
+    nrf: 39.7
+    nr: 49.4
     lim: 9.7
     penalties:
       satFat: 2.9
       freeSugar: 0.5
       sodium: 6.3
-    coverage: 0.62
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 63
@@ -165,13 +165,14 @@ nutrition:
       - name: "black sesame seeds"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 88
     vitB12: 36
     magnesium: 27
     manganese: 23
     phosphorus: 20
+    niacin: 19
     vitA: 18
     copper: 17
     riboflavin: 14

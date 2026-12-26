@@ -97,22 +97,22 @@ nutrition:
     points: 5
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
     score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 6.4
-    nr: 26.4
+    score: 3
+    band: low
+    nrf: 6.5
+    nr: 26.5
     lim: 20
     penalties:
       satFat: 7.7
       freeSugar: 9.7
       sodium: 2.6
-    coverage: 0.67
+    coverage: 1
     energySources:
       - name: "sugar-free wholemeal digestive biscuits"
         pct: 41
@@ -121,8 +121,9 @@ nutrition:
       - name: "honey"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 22
     vitB6: 22
     magnesium: 16
     copper: 12

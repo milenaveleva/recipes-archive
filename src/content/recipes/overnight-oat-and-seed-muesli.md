@@ -165,12 +165,13 @@ nutrition:
       - name: "Greek yogurt"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 148
     copper: 110
     magnesium: 74
     phosphorus: 62
+    niacin: 52
     selenium: 51
     thiamin: 46
     zinc: 39
@@ -178,7 +179,6 @@ nutrition:
     iron: 34
     folate: 23
     potassium: 23
-    niacin: 22
     vitB6: 22
     pantothenicAcid: 21
     calcium: 20

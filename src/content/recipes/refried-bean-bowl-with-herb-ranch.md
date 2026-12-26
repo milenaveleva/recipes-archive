@@ -292,7 +292,7 @@ nutrition:
     energyKj: 1886
     protein_g: 15.5
     fat_g: 22.9
-    satFat_g: 4.6
+    satFat_g: 4.7
     carbs_g: 49.8
     fiber_g: 11.6
     sugar_g: 8.8
@@ -311,7 +311,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -324,10 +324,10 @@ nutrition:
     nr: 58.9
     lim: 11.8
     penalties:
-      satFat: 5.4
+      satFat: 5.2
       freeSugar: 0
       sodium: 6.4
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "avocado"
         pct: 24
@@ -336,11 +336,12 @@ nutrition:
       - name: "brown rice"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 84
+    vitC: 85
     manganese: 52
     copper: 51
+    niacin: 40
     vitK: 39
     folate: 38
     vitB6: 35
@@ -351,7 +352,6 @@ nutrition:
     vitE: 27
     magnesium: 25
     phosphorus: 25
-    niacin: 24
     potassium: 22
     zinc: 19
     vitB12: 18

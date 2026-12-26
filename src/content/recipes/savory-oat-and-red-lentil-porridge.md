@@ -170,10 +170,10 @@ nutrition:
     energyKj: 1797
     protein_g: 22.7
     fat_g: 8.1
-    satFat_g: 0.8
+    satFat_g: 1.1
     carbs_g: 70.4
     fiber_g: 15.3
-    sugar_g: 4
+    sugar_g: 4.3
     sodium_mg: 286
     availableCarb_g: 55.1
   glycemic:
@@ -189,7 +189,7 @@ nutrition:
     points: -7
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -205,7 +205,7 @@ nutrition:
       satFat: 1.1
       freeSugar: 1.3
       sodium: 2.9
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "red lentils"
         pct: 40
@@ -214,19 +214,19 @@ nutrition:
       - name: "nutritional yeast"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 128
     thiamin: 104
     copper: 88
     vitK: 64
+    niacin: 47
     iron: 38
     zinc: 38
     phosphorus: 37
     folate: 35
     magnesium: 33
     selenium: 33
-    niacin: 23
     vitB6: 22
     riboflavin: 16
     potassium: 16

@@ -210,7 +210,7 @@ nutrition:
       - name: "reduced-fat coconut milk"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 167
     vitK: 158
@@ -218,7 +218,6 @@ nutrition:
     vitC: 125
     iron: 67
     thiamin: 58
-    niacin: 54
     magnesium: 49
     phosphorus: 45
     vitB6: 42

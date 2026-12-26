@@ -107,7 +107,7 @@ nutrition:
     version: "2023"
     coverage: 0.86
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v7
   balance:
@@ -129,10 +129,10 @@ nutrition:
       - name: "whey protein powder"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 59
-    vitE: 38
+    vitE: 39
     magnesium: 33
     phosphorus: 32
     manganese: 31

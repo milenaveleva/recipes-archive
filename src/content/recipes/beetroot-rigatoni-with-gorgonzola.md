@@ -141,7 +141,7 @@ nutrition:
       satFat: 7.8
       freeSugar: 0
       sodium: 3.3
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
         pct: 42
@@ -150,13 +150,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 137
     selenium: 120
     copper: 73
+    niacin: 65
     phosphorus: 40
-    niacin: 38
     zinc: 38
     folate: 35
     magnesium: 33

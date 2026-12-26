@@ -64,8 +64,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.7
     nr: 43.8
     lim: 24
@@ -78,7 +78,7 @@ nutrition:
       - name: "sweet corn"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

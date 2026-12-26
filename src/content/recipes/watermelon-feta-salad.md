@@ -118,8 +118,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 8
     nr: 35.1
     lim: 27.1
@@ -136,7 +136,7 @@ nutrition:
       - name: "watermelon"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 35
     riboflavin: 30
@@ -148,6 +148,7 @@ nutrition:
     calcium: 15
     phosphorus: 14
     zinc: 14
+    niacin: 13
     copper: 13
     vitA: 12
     selenium: 12

@@ -164,8 +164,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 72.6
     nr: 76.4
     lim: 3.7
@@ -178,7 +178,7 @@ nutrition:
       - name: "chickpea flour"
         pct: 85
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     folate: 18
     copper: 17

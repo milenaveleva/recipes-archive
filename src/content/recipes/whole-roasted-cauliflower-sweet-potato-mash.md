@@ -204,7 +204,7 @@ nutrition:
       - name: "head cauliflower"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 282
     vitA: 158
@@ -215,6 +215,7 @@ nutrition:
     copper: 110
     thiamin: 103
     folate: 84
+    niacin: 67
     potassium: 65
     riboflavin: 60
     choline: 50

@@ -112,7 +112,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.5
     nr: 44.5
@@ -130,15 +130,15 @@ nutrition:
       - name: "cheddar"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 124
     manganese: 121
     copper: 67
     vitA: 55
+    niacin: 52
     phosphorus: 33
     zinc: 33
-    niacin: 32
     pantothenicAcid: 29
     magnesium: 29
     vitB6: 27

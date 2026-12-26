@@ -178,28 +178,28 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 8
-    band: high
-    nrf: 70.2
-    nr: 72.6
+    score: 7
+    band: moderate
+    nrf: 70.4
+    nr: 72.8
     lim: 2.4
     penalties:
       satFat: 0.2
       freeSugar: 0
       sodium: 2.2
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 90
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 98
     copper: 98
     vitC: 93
     vitB6: 84
+    niacin: 58
     potassium: 51
-    niacin: 45
     pantothenicAcid: 41
     riboflavin: 38
     manganese: 38

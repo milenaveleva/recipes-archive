@@ -164,7 +164,7 @@ nutrition:
       - name: "carrots"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 232
     vitK: 138
@@ -180,7 +180,6 @@ nutrition:
     thiamin: 21
     potassium: 21
     zinc: 21
-    niacin: 20
     folate: 19
     copper: 19
     selenium: 15

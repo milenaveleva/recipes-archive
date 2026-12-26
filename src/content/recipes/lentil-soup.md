@@ -131,12 +131,13 @@ nutrition:
       - name: "vegetable stock"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
     copper: 32
     thiamin: 28
     folate: 28
+    niacin: 22
     vitK: 19
     pantothenicAcid: 16
     iron: 16

@@ -149,7 +149,7 @@ nutrition:
       - name: "pumpkin"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 119
     manganese: 65
@@ -164,7 +164,6 @@ nutrition:
     vitB6: 30
     zinc: 29
     calcium: 25
-    niacin: 24
     potassium: 22
     vitC: 21
     iron: 20

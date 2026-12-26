@@ -215,14 +215,14 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 192.4
+    nrf: 192.1
     nr: 206.9
-    lim: 14.6
+    lim: 14.8
     penalties:
       satFat: 0.7
-      freeSugar: 9.6
+      freeSugar: 9.9
       sodium: 4.2
-    coverage: 1
+    coverage: 0.97
     energySources:
       - name: "cauliflower"
         pct: 35
@@ -231,7 +231,7 @@ nutrition:
       - name: "nori sheets"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 207
     vitK: 144
@@ -244,12 +244,12 @@ nutrition:
     riboflavin: 38
     iron: 36
     potassium: 36
+    niacin: 32
     thiamin: 31
     magnesium: 29
     choline: 26
     phosphorus: 21
     vitA: 19
-    niacin: 19
     zinc: 18
     calcium: 15
     selenium: 15

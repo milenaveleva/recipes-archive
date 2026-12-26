@@ -266,7 +266,7 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -278,10 +278,10 @@ nutrition:
     nr: 29.7
     lim: 11.6
     penalties:
-      satFat: 3.6
+      satFat: 3.4
       freeSugar: 7.8
       sodium: 0.2
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 23
@@ -290,7 +290,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 81
     copper: 50
@@ -298,6 +298,7 @@ nutrition:
     thiamin: 19
     zinc: 18
     phosphorus: 17
+    niacin: 16
     selenium: 15
     vitE: 13
     calcium: 13

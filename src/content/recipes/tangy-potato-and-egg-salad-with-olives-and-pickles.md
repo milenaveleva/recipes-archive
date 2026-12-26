@@ -141,16 +141,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.6
-    nr: 57
+    nr: 57.1
     lim: 9.5
     penalties:
       satFat: 4.4
       freeSugar: 0
       sodium: 5.1
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "small waxy potatoes"
         pct: 54
@@ -159,13 +159,14 @@ nutrition:
       - name: "Greek yogurt"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 28
     vitC: 23
     vitB6: 23
     selenium: 19
     copper: 18
+    niacin: 16
     riboflavin: 15
     vitB12: 14
     choline: 14

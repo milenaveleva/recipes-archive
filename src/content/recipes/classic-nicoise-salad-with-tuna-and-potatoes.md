@@ -169,7 +169,7 @@ nutrition:
       satFat: 5.2
       freeSugar: 0
       sodium: 4.8
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 36
@@ -178,12 +178,12 @@ nutrition:
       - name: "eggs"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 90
     vitB12: 68
     vitK: 64
-    niacin: 43
+    niacin: 62
     vitA: 36
     vitB6: 34
     vitC: 29
@@ -191,6 +191,7 @@ nutrition:
     folate: 27
     copper: 25
     iron: 24
+    vitE: 23
     riboflavin: 23
     choline: 23
     phosphorus: 19

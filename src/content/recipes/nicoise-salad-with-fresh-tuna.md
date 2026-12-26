@@ -192,7 +192,7 @@ nutrition:
       satFat: 6.6
       freeSugar: 0
       sodium: 4.2
-    coverage: 0.8
+    coverage: 1
     energySources:
       - name: "fresh tuna fillet"
         pct: 29
@@ -201,14 +201,15 @@ nutrition:
       - name: "potatoes"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 258
     vitB12: 244
     vitC: 181
+    niacin: 160
     vitB6: 137
-    niacin: 110
     vitA: 79
+    vitE: 62
     vitK: 61
     vitE: 59
     riboflavin: 49

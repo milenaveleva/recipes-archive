@@ -85,7 +85,7 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 123.8
     nr: 135.5
     lim: 11.7
@@ -102,7 +102,7 @@ nutrition:
       - name: "ground turmeric"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

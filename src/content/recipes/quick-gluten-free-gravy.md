@@ -145,7 +145,7 @@ nutrition:
       satFat: 5.2
       freeSugar: 0.7
       sodium: 28.4
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 62
@@ -154,7 +154,7 @@ nutrition:
       - name: "vegetable broth"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 88.2
     ultraProcessedPct: 7.8

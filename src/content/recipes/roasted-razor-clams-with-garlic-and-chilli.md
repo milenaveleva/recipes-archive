@@ -112,7 +112,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.5
     nr: 52.7
@@ -130,7 +130,7 @@ nutrition:
       - name: "razor clams in the shell"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 471
     selenium: 80
@@ -141,7 +141,6 @@ nutrition:
     copper: 23
     thiamin: 20
     iron: 19
-    niacin: 18
     vitB6: 15
     choline: 15
     magnesium: 15

@@ -109,7 +109,7 @@ nutrition:
     satFat_g: 2
     carbs_g: 17.9
     fiber_g: 7
-    sugar_g: 8.8
+    sugar_g: 11.3
     sodium_mg: 15
     availableCarb_g: 10.2
   glycemic:
@@ -125,23 +125,23 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 1
   inflammation:
     score: -1.4
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 9
-    band: excellent
-    nrf: 99.8
-    nr: 105.3
+    score: 8
+    band: high
+    nrf: 101.9
+    nr: 107.4
     lim: 5.5
     penalties:
       satFat: 5.2
       freeSugar: 0
       sodium: 0.3
-    coverage: 0.77
+    coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 61
@@ -150,7 +150,7 @@ nutrition:
       - name: "red bell peppers"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 105
     vitK: 26
@@ -158,13 +158,13 @@ nutrition:
     vitE: 22
     manganese: 22
     copper: 18
+    vitA: 16
     folate: 16
     potassium: 16
     riboflavin: 15
-    vitA: 12
+    niacin: 14
     pantothenicAcid: 12
     magnesium: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

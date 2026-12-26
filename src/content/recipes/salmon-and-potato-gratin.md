@@ -111,10 +111,10 @@ nutrition:
     fat_g: 9
     satFat_g: 3
     carbs_g: 21.2
-    fiber_g: 2.9
+    fiber_g: 3
     sugar_g: 2.2
     sodium_mg: 329
-    availableCarb_g: 18.4
+    availableCarb_g: 18.2
   glycemic:
     gi: 63
     gl: 11
@@ -128,7 +128,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -137,14 +137,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 54.6
+    nrf: 42.1
+    nr: 54.9
     lim: 12.8
     penalties:
       satFat: 6.6
       freeSugar: 0
       sodium: 6.2
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 33
@@ -153,12 +153,12 @@ nutrition:
       - name: "mozzarella"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 102
+    niacin: 45
     selenium: 37
     vitD: 33
-    niacin: 28
     phosphorus: 23
     vitB6: 21
     vitC: 18

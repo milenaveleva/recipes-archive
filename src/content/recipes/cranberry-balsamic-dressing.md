@@ -136,7 +136,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37
     nr: 41.2
@@ -154,7 +154,7 @@ nutrition:
       - name: "cranberries"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 16
   processing:

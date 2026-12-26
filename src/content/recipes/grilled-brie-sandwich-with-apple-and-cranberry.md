@@ -135,10 +135,11 @@ nutrition:
       - name: "cranberry jam"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 62
     manganese: 48
+    niacin: 29
     riboflavin: 27
     copper: 26
     calcium: 25
@@ -152,7 +153,6 @@ nutrition:
     vitE: 13
     folate: 13
     magnesium: 13
-    niacin: 12
     vitA: 10
   processing:
     minimallyProcessedPct: 16.8

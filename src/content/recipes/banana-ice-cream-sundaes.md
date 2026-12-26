@@ -72,31 +72,31 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 8
-    band: high
-    nrf: 71.2
-    nr: 90.7
+    score: 7
+    band: moderate
+    nrf: 71.6
+    nr: 91.1
     lim: 19.4
     penalties:
       satFat: 0.4
       freeSugar: 19
       sodium: 0
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "frozen bananas"
         pct: 69
       - name: "fruit jam"
         pct: 31
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 158
     vitB6: 39
     manganese: 21
     copper: 16
-    potassium: 13
+    potassium: 14
     pantothenicAcid: 12
-    magnesium: 11
+    magnesium: 12
     riboflavin: 10
   processing:
     minimallyProcessedPct: 68.8

@@ -181,7 +181,7 @@ nutrition:
       - name: "eggplants"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 136
     copper: 113
@@ -191,7 +191,6 @@ nutrition:
     vitC: 36
     folate: 34
     phosphorus: 31
-    niacin: 28
     riboflavin: 27
     pantothenicAcid: 27
     magnesium: 27

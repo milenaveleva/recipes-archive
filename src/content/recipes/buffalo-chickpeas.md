@@ -111,8 +111,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20.3
     nr: 35.8
     lim: 15.5
@@ -129,12 +129,13 @@ nutrition:
       - name: "hot sauce"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 41
     copper: 31
     thiamin: 16
     folate: 14
+    niacin: 13
     phosphorus: 10
   processing:
     minimallyProcessedPct: 93.8

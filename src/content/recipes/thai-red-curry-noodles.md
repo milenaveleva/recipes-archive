@@ -147,8 +147,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.4
     nr: 23.2
     lim: 12.8
@@ -165,14 +165,14 @@ nutrition:
       - name: "smooth peanut butter"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     magnesium: 29
+    niacin: 24
     manganese: 23
     copper: 19
     vitK: 17
     iron: 17
-    niacin: 12
     vitE: 11
   processing:
     minimallyProcessedPct: 83.4

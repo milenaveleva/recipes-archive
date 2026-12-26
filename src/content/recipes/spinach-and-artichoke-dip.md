@@ -201,17 +201,17 @@ nutrition:
       - name: "artichoke hearts in brine"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 115
     manganese: 80
     copper: 51
     magnesium: 40
     thiamin: 28
+    niacin: 28
     phosphorus: 24
     zinc: 22
     folate: 21
-    niacin: 17
     iron: 17
     vitA: 14
     potassium: 14

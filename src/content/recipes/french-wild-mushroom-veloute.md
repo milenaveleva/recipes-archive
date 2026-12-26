@@ -171,10 +171,11 @@ nutrition:
       - name: "wild mushrooms"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 73
     riboflavin: 38
+    niacin: 38
     pantothenicAcid: 36
     vitE: 34
     selenium: 33
@@ -184,6 +185,7 @@ nutrition:
     potassium: 17
     zinc: 14
     phosphorus: 13
+    vitA: 12
     vitB6: 12
     thiamin: 11
     vitK: 10

@@ -126,7 +126,7 @@ nutrition:
     aromaticAdjustment: -0.016
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.9
     nr: 64.5
     lim: 11.6
@@ -141,9 +141,10 @@ nutrition:
       - name: "low-fat quark"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 23
+    niacin: 19
     iron: 13
   processing:
     minimallyProcessedPct: 33

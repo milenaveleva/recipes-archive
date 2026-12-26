@@ -130,16 +130,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 5.7
-    nr: 29
+    score: 3
+    band: low
+    nrf: 6.2
+    nr: 29.4
     lim: 23.2
     penalties:
       satFat: 17.6
       freeSugar: 0.4
       sodium: 5.3
-    coverage: 0.6
+    coverage: 1
     energySources:
       - name: "sheet puff pastry"
         pct: 51
@@ -148,9 +148,10 @@ nutrition:
       - name: "cheese"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 16
+    niacin: 14
     vitK: 12
     copper: 12
     riboflavin: 11

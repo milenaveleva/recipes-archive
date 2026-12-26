@@ -122,7 +122,7 @@ nutrition:
       - name: "slices whole-wheat sandwich bread"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 43
     manganese: 34
@@ -133,6 +133,7 @@ nutrition:
     thiamin: 13
     folate: 13
     vitA: 12
+    niacin: 12
     vitC: 10
     magnesium: 10
   processing:

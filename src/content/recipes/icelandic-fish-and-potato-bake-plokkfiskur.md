@@ -172,7 +172,7 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 61
     vitB6: 50
@@ -188,7 +188,6 @@ nutrition:
     zinc: 21
     thiamin: 19
     riboflavin: 16
-    niacin: 16
     folate: 16
     pantothenicAcid: 15
     vitA: 14

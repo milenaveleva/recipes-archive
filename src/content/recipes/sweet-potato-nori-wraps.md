@@ -113,8 +113,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 159.1
     nr: 163.8
     lim: 4.6
@@ -131,7 +131,7 @@ nutrition:
       - name: "nori sheets"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 280
     vitA: 224
@@ -146,9 +146,9 @@ nutrition:
     potassium: 53
     iron: 48
     folate: 47
+    niacin: 45
     thiamin: 43
     phosphorus: 32
-    niacin: 29
     zinc: 29
     vitE: 28
     calcium: 24

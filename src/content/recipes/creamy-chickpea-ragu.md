@@ -188,7 +188,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.4
     nr: 45.5
@@ -206,11 +206,12 @@ nutrition:
       - name: "whole-wheat baguette"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 153
     copper: 78
     folate: 69
+    niacin: 68
     thiamin: 50
     phosphorus: 50
     vitC: 49
@@ -222,7 +223,6 @@ nutrition:
     vitE: 33
     magnesium: 32
     iron: 29
-    niacin: 28
     potassium: 27
     vitK: 23
     pantothenicAcid: 23

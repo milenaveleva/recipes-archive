@@ -191,16 +191,16 @@ nutrition:
       - name: "brie"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 95
     copper: 90
     riboflavin: 69
+    niacin: 60
     vitK: 47
     thiamin: 44
     vitE: 43
     folate: 42
-    niacin: 41
     pantothenicAcid: 37
     manganese: 32
     vitB6: 31

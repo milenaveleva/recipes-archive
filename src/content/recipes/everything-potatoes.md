@@ -100,7 +100,7 @@ nutrition:
     aromaticAdjustment: -0.021
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.8
     nr: 53
     lim: 3.2
@@ -117,19 +117,19 @@ nutrition:
       - name: "black sesame seeds"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 149
     vitB6: 112
     manganese: 94
     vitC: 85
     magnesium: 70
+    niacin: 68
     thiamin: 62
     potassium: 53
     phosphorus: 52
     zinc: 50
     iron: 46
-    niacin: 44
     selenium: 39
     pantothenicAcid: 32
     folate: 32

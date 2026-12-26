@@ -119,7 +119,7 @@ nutrition:
     satFat_g: 6.4
     carbs_g: 41.5
     fiber_g: 4.7
-    sugar_g: 1.8
+    sugar_g: 3.6
     sodium_mg: 135
     availableCarb_g: 36.8
   glycemic:
@@ -135,7 +135,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
@@ -151,7 +151,7 @@ nutrition:
       satFat: 4.4
       freeSugar: 0
       sodium: 0.8
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "gilthead sea bream fillets"
         pct: 39
@@ -160,10 +160,11 @@ nutrition:
       - name: "new potatoes"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 257
     vitB12: 198
+    niacin: 167
     vitC: 141
     vitB6: 124
     niacin: 117
@@ -179,8 +180,8 @@ nutrition:
     zinc: 19
     pantothenicAcid: 16
     selenium: 15
+    vitA: 14
     copper: 14
-    vitA: 13
     manganese: 12
   processing:
     minimallyProcessedPct: 100

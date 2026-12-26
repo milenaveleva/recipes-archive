@@ -151,7 +151,7 @@ nutrition:
       satFat: 12.4
       freeSugar: 1.3
       sodium: 2.4
-    coverage: 0.84
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 41
@@ -160,16 +160,16 @@ nutrition:
       - name: "gorgonzola"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 264
+    niacin: 123
     copper: 114
     zinc: 84
     thiamin: 83
     phosphorus: 83
     selenium: 75
     riboflavin: 66
-    niacin: 66
     magnesium: 63
     vitA: 59
     calcium: 49

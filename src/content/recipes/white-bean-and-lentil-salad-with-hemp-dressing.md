@@ -225,7 +225,7 @@ nutrition:
     satFat_g: 2.1
     carbs_g: 66.6
     fiber_g: 18.8
-    sugar_g: 14.1
+    sugar_g: 14.6
     sodium_mg: 374
     availableCarb_g: 47.2
   glycemic:
@@ -241,15 +241,15 @@ nutrition:
     points: -7
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
     score: -1.4
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 97.1
     nr: 102.3
     lim: 5.2
@@ -266,7 +266,7 @@ nutrition:
       - name: "French lentils"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 357
     vitC: 179
@@ -275,13 +275,13 @@ nutrition:
     folate: 90
     thiamin: 82
     magnesium: 72
+    niacin: 64
     phosphorus: 54
     iron: 50
     zinc: 48
     vitB6: 43
     potassium: 41
     riboflavin: 37
-    niacin: 31
     pantothenicAcid: 29
     vitA: 23
     vitE: 21

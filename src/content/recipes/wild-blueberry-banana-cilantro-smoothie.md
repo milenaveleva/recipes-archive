@@ -124,8 +124,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 74.6
     nr: 88
     lim: 13.4
@@ -133,7 +133,7 @@ nutrition:
       satFat: 0.5
       freeSugar: 11
       sodium: 1.8
-    coverage: 0.99
+    coverage: 0.97
     energySources:
       - name: "bananas"
         pct: 40
@@ -142,7 +142,7 @@ nutrition:
       - name: "fresh orange juice"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 457
     vitK: 175
@@ -151,11 +151,11 @@ nutrition:
     vitB6: 66
     potassium: 49
     iron: 47
+    niacin: 46
     riboflavin: 43
     thiamin: 42
     magnesium: 40
     folate: 37
-    niacin: 36
     pantothenicAcid: 33
     vitA: 32
     zinc: 28

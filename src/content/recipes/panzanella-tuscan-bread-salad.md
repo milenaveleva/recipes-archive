@@ -145,7 +145,7 @@ nutrition:
       - name: "sun-dried tomatoes in oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 78
     vitC: 76
@@ -154,7 +154,6 @@ nutrition:
     copper: 43
     thiamin: 31
     selenium: 30
-    niacin: 27
     magnesium: 23
     vitB6: 22
     potassium: 22

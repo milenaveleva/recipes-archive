@@ -161,7 +161,7 @@ nutrition:
       satFat: 7.6
       freeSugar: 0
       sodium: 2.8
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "whole-wheat orzo"
         pct: 43
@@ -170,19 +170,19 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 154
     manganese: 146
     selenium: 119
+    niacin: 62
     copper: 62
     vitE: 45
     vitB6: 43
     zinc: 41
     riboflavin: 39
     vitK: 38
-    niacin: 38
-    vitA: 36
+    vitA: 37
     phosphorus: 36
     vitB12: 35
     magnesium: 33

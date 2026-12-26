@@ -117,10 +117,10 @@ nutrition:
     fat_g: 41.6
     satFat_g: 6.1
     carbs_g: 45.4
-    fiber_g: 11.9
+    fiber_g: 12
     sugar_g: 15.8
     sodium_mg: 655
-    availableCarb_g: 29.3
+    availableCarb_g: 29.2
   glycemic:
     gi: 49
     gl: 14
@@ -159,7 +159,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 157
     manganese: 109
@@ -170,6 +170,7 @@ nutrition:
     pantothenicAcid: 46
     iron: 44
     riboflavin: 43
+    niacin: 43
     folate: 40
     potassium: 39
     choline: 31
@@ -177,7 +178,6 @@ nutrition:
     selenium: 28
     magnesium: 26
     vitB12: 25
-    niacin: 23
     zinc: 21
     thiamin: 19
     calcium: 19

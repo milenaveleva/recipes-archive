@@ -107,7 +107,7 @@ nutrition:
       satFat: 12.5
       freeSugar: 0.3
       sodium: 11.2
-    coverage: 0.75
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 31
@@ -116,7 +116,7 @@ nutrition:
       - name: "avocado"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 45
     pantothenicAcid: 29
@@ -127,7 +127,7 @@ nutrition:
     copper: 22
     potassium: 20
     riboflavin: 19
-    magnesium: 15
+    magnesium: 19
     manganese: 15
   processing:
     minimallyProcessedPct: 55.6

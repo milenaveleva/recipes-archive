@@ -170,7 +170,7 @@ nutrition:
       - name: "whole-wheat penne"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 137
     selenium: 121
@@ -178,7 +178,6 @@ nutrition:
     vitE: 92
     copper: 80
     vitC: 49
-    niacin: 40
     magnesium: 38
     vitA: 37
     calcium: 37

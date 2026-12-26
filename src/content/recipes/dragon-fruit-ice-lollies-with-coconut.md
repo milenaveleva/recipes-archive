@@ -105,16 +105,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 6
-    nr: 39.4
+    score: 4
+    band: low
+    nrf: 7.9
+    nr: 41.4
     lim: 33.4
     penalties:
       satFat: 7
       freeSugar: 25.6
       sodium: 0.8
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 41
@@ -123,10 +123,10 @@ nutrition:
       - name: "coconut chips"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 13
-    magnesium: 12
+    magnesium: 13
     pantothenicAcid: 11
     folate: 11
     manganese: 11

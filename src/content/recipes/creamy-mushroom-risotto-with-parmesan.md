@@ -153,7 +153,7 @@ nutrition:
       satFat: 6.7
       freeSugar: 0.2
       sodium: 7.6
-    coverage: 0.72
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 33
@@ -162,7 +162,7 @@ nutrition:
       - name: "rapeseed oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 68
     copper: 63
@@ -173,7 +173,6 @@ nutrition:
     magnesium: 37
     pantothenicAcid: 36
     vitB12: 29
-    niacin: 25
     vitK: 24
     zinc: 24
     potassium: 18

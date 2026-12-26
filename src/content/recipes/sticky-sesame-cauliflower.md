@@ -218,7 +218,7 @@ nutrition:
       - name: "cauliflower"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 95
     vitK: 33
@@ -229,13 +229,13 @@ nutrition:
     copper: 22
     potassium: 21
     magnesium: 17
+    niacin: 16
     choline: 16
     riboflavin: 13
     calcium: 13
     thiamin: 12
     iron: 11
     phosphorus: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 80
     ultraProcessedPct: 0

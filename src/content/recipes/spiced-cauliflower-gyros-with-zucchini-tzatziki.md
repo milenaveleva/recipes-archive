@@ -277,7 +277,7 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 64.3
     nr: 77.2
     lim: 12.9
@@ -294,7 +294,7 @@ nutrition:
       - name: "small cauliflower florets"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 117
     manganese: 94
@@ -307,12 +307,12 @@ nutrition:
     magnesium: 32
     thiamin: 29
     phosphorus: 28
+    niacin: 27
     potassium: 26
     selenium: 26
     zinc: 25
     riboflavin: 23
     choline: 16
-    niacin: 14
     vitA: 11
     calcium: 11
   processing:

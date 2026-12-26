@@ -138,7 +138,7 @@ nutrition:
       - name: "peeled shrimp tails"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 97
     copper: 90
@@ -151,7 +151,6 @@ nutrition:
     folate: 28
     magnesium: 25
     vitB6: 23
-    niacin: 21
     riboflavin: 18
     manganese: 17
     potassium: 15

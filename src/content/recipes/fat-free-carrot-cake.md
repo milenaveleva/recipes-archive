@@ -153,7 +153,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -2.2
     nr: 25.3
@@ -162,7 +162,7 @@ nutrition:
       satFat: 0.5
       freeSugar: 25.7
       sodium: 1.3
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "raw honey"
         pct: 47
@@ -171,18 +171,18 @@ nutrition:
       - name: "brown rice flour"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 83
     vitA: 36
     phosphorus: 24
     copper: 24
     thiamin: 18
+    niacin: 18
     vitB6: 15
     magnesium: 15
     zinc: 13
     selenium: 13
-    niacin: 12
     iron: 11
     calcium: 10
   processing:

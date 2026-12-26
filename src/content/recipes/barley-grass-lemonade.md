@@ -100,14 +100,14 @@ nutrition:
       satFat: 0
       freeSugar: 51.3
       sodium: 0.5
-    coverage: 1
+    coverage: 0.97
     energySources:
       - name: "raw honey"
         pct: 92
       - name: "fresh lemon juice"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 27
     copper: 13

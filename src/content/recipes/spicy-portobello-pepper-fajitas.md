@@ -287,7 +287,7 @@ nutrition:
       satFat: 5.7
       freeSugar: 0.1
       sodium: 1.9
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "avocados"
         pct: 49
@@ -296,24 +296,24 @@ nutrition:
       - name: "orange"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 224
     copper: 80
     pantothenicAcid: 73
     vitB6: 66
+    niacin: 62
     vitK: 53
     folate: 53
-    niacin: 52
-    vitE: 43
+    vitE: 52
     riboflavin: 43
     potassium: 42
     manganese: 33
     vitA: 32
     selenium: 32
     thiamin: 26
+    magnesium: 26
     iron: 22
-    magnesium: 22
     phosphorus: 22
     zinc: 20
     choline: 11

@@ -131,10 +131,10 @@ nutrition:
     energyKj: 1496
     protein_g: 17.8
     fat_g: 10.5
-    satFat_g: 1.1
+    satFat_g: 1.4
     carbs_g: 51.7
     fiber_g: 9.3
-    sugar_g: 19.5
+    sugar_g: 19.9
     sodium_mg: 215
     availableCarb_g: 42.1
   glycemic:
@@ -150,7 +150,7 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -159,13 +159,13 @@ nutrition:
     score: 6
     band: moderate
     nrf: 42.9
-    nr: 47.3
-    lim: 4.4
+    nr: 47.5
+    lim: 4.6
     penalties:
-      satFat: 1.8
+      satFat: 2
       freeSugar: 0
       sodium: 2.6
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "steel-cut oats"
         pct: 35
@@ -174,7 +174,7 @@ nutrition:
       - name: "soy milk"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 82
     copper: 62
@@ -182,13 +182,14 @@ nutrition:
     magnesium: 32
     phosphorus: 32
     iron: 28
+    niacin: 27
     zinc: 18
     thiamin: 16
     calcium: 15
     riboflavin: 13
     potassium: 13
+    vitE: 11
     vitB6: 11
-    vitE: 10
   processing:
     minimallyProcessedPct: 79.9
     ultraProcessedPct: 9

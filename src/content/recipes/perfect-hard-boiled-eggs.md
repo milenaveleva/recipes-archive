@@ -60,7 +60,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33.5
     nr: 48.8
@@ -74,7 +74,7 @@ nutrition:
       - name: "fresh eggs"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 56
     choline: 43
@@ -83,6 +83,7 @@ nutrition:
     pantothenicAcid: 24
     vitA: 18
     phosphorus: 16
+    niacin: 14
     zinc: 12
     vitD: 10
     vitB6: 10

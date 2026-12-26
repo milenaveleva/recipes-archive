@@ -171,11 +171,12 @@ nutrition:
       - name: "parmesan, shaved"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 21
     vitB6: 17
     vitC: 16
+    niacin: 16
     vitK: 14
     copper: 14
     selenium: 11

@@ -199,14 +199,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.7
+    nrf: -9.6
     nr: 16.3
     lim: 26
     penalties:
       satFat: 0.8
       freeSugar: 24.6
       sodium: 0.7
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "raw honey"
         pct: 45
@@ -215,7 +215,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 141
     copper: 39
@@ -224,9 +224,9 @@ nutrition:
     thiamin: 32
     magnesium: 25
     zinc: 23
+    niacin: 22
     iron: 18
     vitB6: 13
-    niacin: 12
     riboflavin: 11
     calcium: 11
   processing:

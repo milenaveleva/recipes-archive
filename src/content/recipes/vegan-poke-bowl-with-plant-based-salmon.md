@@ -139,16 +139,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 28.7
-    nr: 35.4
+    score: 5
+    band: moderate
+    nrf: 29.3
+    nr: 36
     lim: 6.7
     penalties:
       satFat: 2.5
       freeSugar: 0
       sodium: 4.2
-    coverage: 0.4
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 63
@@ -157,18 +157,20 @@ nutrition:
       - name: "frozen shelled edamame"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     magnesium: 53
     manganese: 41
     phosphorus: 33
     copper: 32
+    niacin: 24
     folate: 21
     iron: 19
     vitK: 18
     potassium: 13
     zinc: 13
     pantothenicAcid: 12
+    vitE: 10
   processing:
     minimallyProcessedPct: 82.9
     ultraProcessedPct: 0

@@ -173,7 +173,7 @@ nutrition:
       - name: "sashimi-grade salmon"
         pct: 30
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 148
     magnesium: 39
@@ -181,7 +181,6 @@ nutrition:
     vitB6: 30
     thiamin: 27
     vitE: 25
-    niacin: 25
     pantothenicAcid: 23
     phosphorus: 21
     vitC: 20

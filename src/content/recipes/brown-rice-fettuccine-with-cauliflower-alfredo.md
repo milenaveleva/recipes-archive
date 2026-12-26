@@ -119,29 +119,31 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.8
-    nr: 36.9
+    nrf: 42.2
+    nr: 43.3
     lim: 1
     penalties:
       satFat: 0.2
       freeSugar: 0.1
       sodium: 0.8
-    coverage: 0.54
+    coverage: 1
     energySources:
       - name: "brown rice fettuccine"
         pct: 86
       - name: "cauliflower"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 60
     vitK: 50
+    magnesium: 25
     folate: 16
     pantothenicAcid: 14
     vitB6: 14
+    niacin: 13
     manganese: 12
     choline: 10
     potassium: 10

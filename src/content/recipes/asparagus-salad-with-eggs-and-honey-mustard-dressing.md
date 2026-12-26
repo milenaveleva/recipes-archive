@@ -127,10 +127,10 @@ nutrition:
     fat_g: 19.3
     satFat_g: 3.4
     carbs_g: 78.2
-    fiber_g: 8.9
+    fiber_g: 9.3
     sugar_g: 13.8
     sodium_mg: 298
-    availableCarb_g: 69.2
+    availableCarb_g: 68.8
   glycemic:
     gi: 62
     gl: 43
@@ -138,19 +138,19 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36
     nr: 44.2
@@ -159,7 +159,7 @@ nutrition:
       satFat: 3
       freeSugar: 2.9
       sodium: 2.3
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "couscous"
         pct: 51
@@ -168,21 +168,22 @@ nutrition:
       - name: "eggs"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 54
     manganese: 54
+    niacin: 51
     vitK: 45
     vitE: 38
     riboflavin: 38
     selenium: 37
+    vitE: 34
     pantothenicAcid: 34
     vitC: 30
     thiamin: 30
     folate: 30
     magnesium: 30
     phosphorus: 29
-    niacin: 27
     iron: 27
     choline: 26
     vitB6: 22

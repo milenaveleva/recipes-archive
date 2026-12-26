@@ -203,8 +203,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 68.4
     nr: 74.6
     lim: 6.2
@@ -221,7 +221,7 @@ nutrition:
       - name: "canned diced tomatoes"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 36
     vitA: 27
@@ -229,12 +229,12 @@ nutrition:
     manganese: 25
     vitE: 23
     vitC: 21
+    niacin: 21
     thiamin: 18
     iron: 17
     vitK: 16
     folate: 15
     potassium: 14
-    niacin: 13
     pantothenicAcid: 12
     magnesium: 10
   processing:

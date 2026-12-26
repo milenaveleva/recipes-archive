@@ -114,7 +114,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.3
     nr: 40
@@ -132,10 +132,11 @@ nutrition:
       - name: "brown rice flour"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 59
     vitB6: 43
+    niacin: 33
     copper: 32
     vitC: 31
     niacin: 23

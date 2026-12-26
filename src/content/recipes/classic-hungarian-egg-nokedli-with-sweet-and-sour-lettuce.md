@@ -139,7 +139,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.4
     nr: 42.1
@@ -157,11 +157,12 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 123
     selenium: 89
     vitK: 66
+    niacin: 51
     choline: 50
     copper: 47
     riboflavin: 44

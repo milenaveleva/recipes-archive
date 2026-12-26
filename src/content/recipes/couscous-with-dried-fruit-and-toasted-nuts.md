@@ -228,7 +228,7 @@ nutrition:
       - name: "sliced almonds"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 70
     copper: 65
@@ -236,7 +236,6 @@ nutrition:
     vitK: 35
     pantothenicAcid: 25
     magnesium: 24
-    niacin: 23
     phosphorus: 20
     thiamin: 19
     riboflavin: 18

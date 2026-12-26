@@ -90,16 +90,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 25.6
-    nr: 50
+    score: 5
+    band: moderate
+    nrf: 26.2
+    nr: 50.6
     lim: 24.4
     penalties:
       satFat: 12.3
       freeSugar: 2.4
       sodium: 9.8
-    coverage: 0.52
+    coverage: 1
     energySources:
       - name: "sea fish fillet"
         pct: 36
@@ -108,16 +108,16 @@ nutrition:
       - name: "sunflower oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 83
     vitE: 55
+    niacin: 40
     vitD: 32
     vitB6: 27
     phosphorus: 21
     magnesium: 19
     pantothenicAcid: 16
-    niacin: 14
     vitB12: 14
     choline: 14
     vitK: 13

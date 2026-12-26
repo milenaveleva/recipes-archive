@@ -152,11 +152,11 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 29
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
@@ -181,7 +181,7 @@ nutrition:
       - name: "feta"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 109
     vitK: 58
@@ -191,7 +191,6 @@ nutrition:
     magnesium: 15
     potassium: 15
     vitA: 13
-    vitE: 13
     vitB6: 13
     folate: 12
     iron: 12

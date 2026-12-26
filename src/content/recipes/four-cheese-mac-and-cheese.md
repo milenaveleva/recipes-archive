@@ -182,12 +182,13 @@ nutrition:
       - name: "gouda"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 99
     phosphorus: 74
     selenium: 69
     vitK: 63
+    niacin: 62
     vitA: 60
     zinc: 55
     riboflavin: 54

@@ -113,7 +113,7 @@ nutrition:
       - name: "balsamic vinegar"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 94
     vitC: 33
@@ -122,8 +122,8 @@ nutrition:
     magnesium: 18
     copper: 18
     vitE: 16
+    niacin: 15
     thiamin: 13
-    niacin: 13
     pantothenicAcid: 13
     potassium: 13
     folate: 10

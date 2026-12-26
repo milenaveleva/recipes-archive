@@ -99,7 +99,7 @@ nutrition:
     satFat_g: 1.6
     carbs_g: 18.3
     fiber_g: 1.9
-    sugar_g: 6.9
+    sugar_g: 10.1
     sodium_mg: 56
     availableCarb_g: 16.3
   glycemic:
@@ -111,26 +111,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 34
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 54.8
-    nr: 62.4
-    lim: 7.6
+    band: moderate
+    nrf: 52
+    nr: 62.7
+    lim: 10.6
     penalties:
       satFat: 3.9
-      freeSugar: 2.5
+      freeSugar: 5.5
       sodium: 1.2
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "cold plant-based whipping cream"
         pct: 47
@@ -139,13 +139,14 @@ nutrition:
       - name: "plant-based sour cream"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 52
-    vitE: 24
+    vitE: 25
     manganese: 23
     copper: 19
     folate: 13
+    niacin: 10
   processing:
     minimallyProcessedPct: 16
     ultraProcessedPct: 84

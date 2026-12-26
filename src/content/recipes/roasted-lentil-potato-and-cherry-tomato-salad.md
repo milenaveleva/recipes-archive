@@ -177,7 +177,7 @@ nutrition:
     aromaticAdjustment: -0.023
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.6
     nr: 60.5
     lim: 4.9
@@ -194,11 +194,12 @@ nutrition:
       - name: "yellow potatoes"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 77
     vitC: 64
     vitB6: 32
+    niacin: 28
     iron: 24
     thiamin: 22
     potassium: 21
@@ -209,7 +210,6 @@ nutrition:
     phosphorus: 16
     zinc: 14
     selenium: 13
-    niacin: 12
     folate: 11
     pantothenicAcid: 10
   processing:

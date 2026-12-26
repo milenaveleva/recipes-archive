@@ -119,8 +119,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 72.1
     nr: 80.9
     lim: 8.8
@@ -137,7 +137,7 @@ nutrition:
       - name: "frozen blueberries"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 258
     manganese: 77
@@ -149,9 +149,9 @@ nutrition:
     magnesium: 36
     vitA: 32
     riboflavin: 32
+    niacin: 24
     potassium: 22
     iron: 21
-    niacin: 15
     phosphorus: 14
     pantothenicAcid: 13
     calcium: 12

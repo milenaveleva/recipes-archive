@@ -151,7 +151,7 @@ nutrition:
       satFat: 6.1
       freeSugar: 0.4
       sodium: 2.3
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "pearl barley"
         pct: 40
@@ -160,12 +160,12 @@ nutrition:
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 77
     copper: 74
     vitK: 69
-    niacin: 45
+    niacin: 64
     vitB6: 38
     phosphorus: 35
     magnesium: 28

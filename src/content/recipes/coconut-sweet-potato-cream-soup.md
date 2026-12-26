@@ -133,7 +133,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37
     nr: 59.3
@@ -151,7 +151,7 @@ nutrition:
       - name: "vegetable oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 56
     manganese: 40
@@ -162,6 +162,7 @@ nutrition:
     iron: 13
     potassium: 13
     thiamin: 12
+    niacin: 12
     magnesium: 12
     riboflavin: 10
     phosphorus: 10

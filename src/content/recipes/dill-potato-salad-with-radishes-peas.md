@@ -141,7 +141,7 @@ nutrition:
     aromaticAdjustment: -0.001
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 59.2
     nr: 62.2
     lim: 3
@@ -158,14 +158,14 @@ nutrition:
       - name: "green peas"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 56
     vitC: 55
     vitB6: 35
     thiamin: 34
+    niacin: 30
     manganese: 28
-    niacin: 22
     phosphorus: 20
     potassium: 19
     folate: 18

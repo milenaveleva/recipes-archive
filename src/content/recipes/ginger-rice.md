@@ -107,8 +107,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21
     nr: 25.3
     lim: 4.3
@@ -123,14 +123,14 @@ nutrition:
       - name: "aburaage"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 124
     magnesium: 29
+    niacin: 28
     copper: 26
     vitB6: 22
     thiamin: 20
-    niacin: 20
     pantothenicAcid: 17
     phosphorus: 17
     zinc: 15

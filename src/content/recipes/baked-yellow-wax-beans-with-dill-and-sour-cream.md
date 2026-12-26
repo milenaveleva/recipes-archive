@@ -178,15 +178,15 @@ nutrition:
       - name: "yellow wax beans"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 129
+    niacin: 66
     vitK: 56
     copper: 51
     selenium: 48
     phosphorus: 46
     thiamin: 42
-    niacin: 41
     magnesium: 39
     zinc: 37
     vitC: 34
@@ -200,7 +200,7 @@ nutrition:
     vitB12: 17
     potassium: 15
     choline: 14
-    vitA: 12
+    vitA: 13
   processing:
     minimallyProcessedPct: 68.3
     ultraProcessedPct: 31.7

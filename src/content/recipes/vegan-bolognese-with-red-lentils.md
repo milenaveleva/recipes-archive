@@ -171,7 +171,7 @@ nutrition:
     aromaticAdjustment: -0.022
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.1
     nr: 59.7
     lim: 7.6
@@ -188,12 +188,12 @@ nutrition:
       - name: "vegan plant-based mince"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 150
     selenium: 116
     copper: 112
-    niacin: 52
+    niacin: 76
     vitE: 48
     potassium: 47
     magnesium: 46

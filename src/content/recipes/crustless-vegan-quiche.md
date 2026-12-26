@@ -174,7 +174,7 @@ nutrition:
     satFat_g: 2.1
     carbs_g: 12.7
     fiber_g: 5.5
-    sugar_g: 2
+    sugar_g: 2.3
     sodium_mg: 192
     availableCarb_g: 7.2
   glycemic:
@@ -190,7 +190,7 @@ nutrition:
     points: -6
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -215,7 +215,7 @@ nutrition:
       - name: "extra-virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 66
     calcium: 57
@@ -223,6 +223,7 @@ nutrition:
     copper: 50
     thiamin: 46
     selenium: 34
+    niacin: 30
     magnesium: 23
     iron: 22
     phosphorus: 21

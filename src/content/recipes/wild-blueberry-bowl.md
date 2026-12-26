@@ -78,8 +78,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 67.5
     nr: 68.1
     lim: 0.7
@@ -96,14 +96,14 @@ nutrition:
       - name: "banana"
         pct: 29
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 306
     vitC: 97
     vitB6: 43
     copper: 35
     folate: 27
-    niacin: 22
+    niacin: 25
     potassium: 19
     vitE: 17
     zinc: 17

@@ -102,8 +102,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 88
     nr: 97.8
     lim: 9.8
@@ -120,7 +120,7 @@ nutrition:
       - name: "pumpkin purée"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 80
     manganese: 35
@@ -132,6 +132,7 @@ nutrition:
     potassium: 15
     vitK: 13
     iron: 13
+    niacin: 12
     vitE: 11
     riboflavin: 11
   processing:

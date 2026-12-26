@@ -95,15 +95,15 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 49.1
-    nr: 61.5
+    band: moderate
+    nrf: 49.3
+    nr: 61.7
     lim: 12.4
     penalties:
       satFat: 0.5
       freeSugar: 11.9
       sodium: 0.1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "bananas"
         pct: 54
@@ -112,7 +112,7 @@ nutrition:
       - name: "freshly squeezed orange juice"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 55
     vitB6: 29
@@ -120,9 +120,10 @@ nutrition:
     potassium: 16
     manganese: 16
     pantothenicAcid: 13
+    magnesium: 12
     folate: 11
-    magnesium: 11
     riboflavin: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

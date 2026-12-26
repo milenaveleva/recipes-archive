@@ -190,26 +190,26 @@ nutrition:
     energyKj: 1815
     protein_g: 20.2
     fat_g: 5.9
-    satFat_g: 0.6
+    satFat_g: 0.7
     carbs_g: 83.4
-    fiber_g: 14.2
+    fiber_g: 19.2
     sugar_g: 21.3
     sodium_mg: 650
-    availableCarb_g: 68.5
+    availableCarb_g: 63.4
   glycemic:
-    gi: 41
-    gl: 28
+    gi: 43
+    gl: 27
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -225,7 +225,7 @@ nutrition:
       satFat: 1
       freeSugar: 1.3
       sodium: 6.5
-    coverage: 0.76
+    coverage: 1
     energySources:
       - name: "quinoa"
         pct: 47
@@ -234,27 +234,27 @@ nutrition:
       - name: "canned diced tomatoes"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 105
     copper: 86
     vitK: 66
-    vitA: 55
+    vitC: 63
+    vitA: 61
     thiamin: 54
     magnesium: 50
     folate: 45
     potassium: 42
     vitB6: 39
     phosphorus: 39
+    niacin: 38
     zinc: 35
     iron: 34
     riboflavin: 31
-    vitC: 26
+    vitE: 27
     pantothenicAcid: 22
     calcium: 19
     selenium: 18
-    niacin: 17
-    vitE: 16
     choline: 14
   processing:
     minimallyProcessedPct: 85.9

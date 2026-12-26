@@ -115,7 +115,7 @@ nutrition:
     satFat_g: 7.4
     carbs_g: 66.5
     fiber_g: 4.6
-    sugar_g: 2.5
+    sugar_g: 3
     sodium_mg: 795
     availableCarb_g: 61.5
   glycemic:
@@ -131,23 +131,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 33.2
+    nrf: 33.3
     nr: 44.6
     lim: 11.3
     penalties:
       satFat: 5.9
       freeSugar: 0
       sodium: 5.4
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "brown jasmine rice"
         pct: 46
@@ -156,11 +156,11 @@ nutrition:
       - name: "feta"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 138
     manganese: 137
-    niacin: 79
+    niacin: 114
     vitC: 75
     vitB6: 70
     selenium: 51
@@ -173,8 +173,8 @@ nutrition:
     riboflavin: 34
     vitE: 32
     zinc: 26
+    vitA: 17
     choline: 17
-    vitA: 16
     folate: 16
     potassium: 15
     iron: 13

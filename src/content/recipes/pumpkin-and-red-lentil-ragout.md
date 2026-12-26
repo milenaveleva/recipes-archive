@@ -170,7 +170,7 @@ nutrition:
     aromaticAdjustment: -0.016
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 64.1
     nr: 70.4
     lim: 6.3
@@ -187,12 +187,13 @@ nutrition:
       - name: "pumpkin"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 97
     vitA: 79
     manganese: 74
     vitK: 65
+    niacin: 36
     iron: 35
     vitE: 32
     thiamin: 30
@@ -204,7 +205,6 @@ nutrition:
     potassium: 21
     riboflavin: 19
     magnesium: 16
-    niacin: 13
     pantothenicAcid: 13
   processing:
     minimallyProcessedPct: 94.4

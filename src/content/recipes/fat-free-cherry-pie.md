@@ -131,12 +131,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 7.6
     nr: 22.2
     lim: 14.6
@@ -144,7 +144,7 @@ nutrition:
       satFat: 0.7
       freeSugar: 13.8
       sodium: 0.1
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "gluten-free oat flour"
         pct: 32
@@ -153,7 +153,7 @@ nutrition:
       - name: "plus 2 tbsp raw honey"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 70
     copper: 31
@@ -163,6 +163,7 @@ nutrition:
     phosphorus: 16
     iron: 13
     vitC: 12
+    niacin: 12
     zinc: 12
     potassium: 11
   processing:

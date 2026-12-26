@@ -120,7 +120,7 @@ nutrition:
     fat_g: 13.6
     satFat_g: 1.9
     carbs_g: 23.3
-    fiber_g: 2.8
+    fiber_g: 2.9
     sugar_g: 6.3
     sodium_mg: 24
     availableCarb_g: 20.4
@@ -137,7 +137,7 @@ nutrition:
     points: 8
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -152,7 +152,7 @@ nutrition:
       satFat: 4
       freeSugar: 5.1
       sodium: 0.5
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 41
@@ -161,7 +161,7 @@ nutrition:
       - name: "honey"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 39
     vitE: 24

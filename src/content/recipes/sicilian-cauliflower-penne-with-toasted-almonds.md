@@ -121,7 +121,7 @@ nutrition:
     fat_g: 26.8
     satFat_g: 5.1
     carbs_g: 68.7
-    fiber_g: 11
+    fiber_g: 12.5
     sugar_g: 5.9
     sodium_mg: 193
     availableCarb_g: 55.6
@@ -132,13 +132,13 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 94
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -154,7 +154,7 @@ nutrition:
       satFat: 4.4
       freeSugar: 0
       sodium: 1.5
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 49
@@ -163,7 +163,7 @@ nutrition:
       - name: "flaked almonds"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 129
     selenium: 122
@@ -172,7 +172,6 @@ nutrition:
     copper: 63
     vitE: 44
     phosphorus: 37
-    niacin: 36
     magnesium: 36
     pantothenicAcid: 34
     zinc: 33

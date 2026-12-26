@@ -228,7 +228,7 @@ nutrition:
       - name: "raw honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 168
     manganese: 98
@@ -239,13 +239,13 @@ nutrition:
     vitB6: 33
     thiamin: 32
     magnesium: 30
+    niacin: 28
     iron: 28
     potassium: 27
     pantothenicAcid: 26
     zinc: 25
     riboflavin: 24
     phosphorus: 24
-    niacin: 13
     choline: 12
   processing:
     minimallyProcessedPct: 100

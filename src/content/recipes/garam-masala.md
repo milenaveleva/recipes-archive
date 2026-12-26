@@ -130,7 +130,7 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -138,15 +138,15 @@ nutrition:
     aromaticAdjustment: -0.004
   balance:
     score: 9
-    band: excellent
-    nrf: 124.1
-    nr: 129.8
+    band: high
+    nrf: 124.2
+    nr: 129.9
     lim: 5.7
     penalties:
       satFat: 4.6
       freeSugar: 0
       sodium: 1.1
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "ground cumin"
         pct: 44
@@ -155,7 +155,7 @@ nutrition:
       - name: "ground coriander"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 10
   processing:

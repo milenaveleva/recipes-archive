@@ -161,7 +161,7 @@ nutrition:
       - name: "goat cheese"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 107
     manganese: 87
@@ -170,7 +170,6 @@ nutrition:
     magnesium: 40
     riboflavin: 33
     phosphorus: 33
-    niacin: 32
     selenium: 32
     zinc: 31
     folate: 27

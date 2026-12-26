@@ -123,8 +123,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 8.8
     nr: 26.8
     lim: 18
@@ -141,11 +141,12 @@ nutrition:
       - name: "Gouda cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 82
     selenium: 34
     riboflavin: 24
+    niacin: 23
     folate: 23
     vitA: 21
     manganese: 20
@@ -154,7 +155,6 @@ nutrition:
     copper: 13
     calcium: 12
     iron: 12
-    niacin: 11
     vitB12: 11
     zinc: 11
     choline: 10

@@ -187,24 +187,24 @@ nutrition:
     fat_g: 11.4
     satFat_g: 1.5
     carbs_g: 94.2
-    fiber_g: 15
+    fiber_g: 15.5
     sugar_g: 14.8
     sodium_mg: 47
-    availableCarb_g: 77.2
+    availableCarb_g: 76.7
   glycemic:
     gi: 54
-    gl: 42
+    gl: 41
     giBand: low
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -220,7 +220,7 @@ nutrition:
       satFat: 1.4
       freeSugar: 0.1
       sodium: 0.4
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "farro"
         pct: 52
@@ -229,18 +229,18 @@ nutrition:
       - name: "cauliflower florets"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 248
     manganese: 166
     vitC: 101
     copper: 74
+    niacin: 61
     folate: 54
     zinc: 44
     magnesium: 40
     thiamin: 39
     pantothenicAcid: 39
-    niacin: 38
     phosphorus: 38
     vitB6: 35
     iron: 32

@@ -161,7 +161,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
     score: -1.6
     band: anti-inflammatory
@@ -170,14 +170,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.5
-    nr: 100.2
-    lim: 18.7
+    nrf: 82.4
+    nr: 100.9
+    lim: 18.5
     penalties:
-      satFat: 3.3
+      satFat: 3
       freeSugar: 0.1
       sodium: 15.3
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "sunflower oil"
         pct: 41
@@ -186,7 +186,7 @@ nutrition:
       - name: "onions"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 66
     vitK: 49
@@ -194,12 +194,12 @@ nutrition:
     manganese: 36
     copper: 33
     vitB6: 21
+    niacin: 19
     potassium: 19
-    vitA: 14
+    vitA: 15
     folate: 14
     magnesium: 14
     riboflavin: 13
-    niacin: 13
     pantothenicAcid: 13
     thiamin: 12
     iron: 11

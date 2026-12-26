@@ -164,8 +164,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.2
     nr: 45
     lim: 15.7
@@ -182,7 +182,7 @@ nutrition:
       - name: "dark chocolate chips"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 19
     manganese: 15

@@ -114,7 +114,7 @@ nutrition:
       satFat: 7.2
       freeSugar: 10.4
       sodium: 1.2
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 36
@@ -123,19 +123,19 @@ nutrition:
       - name: "honey"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 90
     manganese: 81
     vitE: 40
     phosphorus: 35
-    magnesium: 31
+    magnesium: 32
+    niacin: 28
     selenium: 28
     zinc: 23
     iron: 21
     vitK: 13
     thiamin: 13
-    niacin: 13
     calcium: 13
     riboflavin: 12
     potassium: 10

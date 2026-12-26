@@ -116,7 +116,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.9
     nr: 64.5
@@ -134,7 +134,7 @@ nutrition:
       - name: "cantaloupe melon"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 55
     riboflavin: 37
@@ -142,6 +142,7 @@ nutrition:
     vitA: 30
     vitB6: 22
     pantothenicAcid: 21
+    niacin: 20
     calcium: 18
     phosphorus: 17
     zinc: 17

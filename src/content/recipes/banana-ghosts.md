@@ -72,7 +72,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33.2
     nr: 41.6
@@ -88,7 +88,7 @@ nutrition:
       - name: "dark chocolate"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 13
     copper: 12

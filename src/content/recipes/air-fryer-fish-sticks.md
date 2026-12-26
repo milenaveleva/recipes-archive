@@ -100,8 +100,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.4
     nr: 32.8
     lim: 9.4
@@ -118,8 +118,9 @@ nutrition:
       - name: "potato starch"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 29
     vitE: 20
     magnesium: 16
     selenium: 15

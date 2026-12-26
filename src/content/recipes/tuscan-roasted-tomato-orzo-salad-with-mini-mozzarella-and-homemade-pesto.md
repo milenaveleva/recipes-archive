@@ -172,15 +172,15 @@ nutrition:
       - name: "mini mozzarella balls"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 146
     selenium: 122
     copper: 61
+    niacin: 58
     vitK: 49
     zinc: 41
     phosphorus: 38
-    niacin: 33
     magnesium: 33
     vitB12: 32
     vitE: 30

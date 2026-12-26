@@ -130,7 +130,7 @@ nutrition:
       satFat: 6.4
       freeSugar: 12.2
       sodium: 0.9
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "dark baking chocolate"
         pct: 24
@@ -139,7 +139,7 @@ nutrition:
       - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 52
     manganese: 51
@@ -149,6 +149,7 @@ nutrition:
     vitC: 12
     vitK: 11
     phosphorus: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 49.8
     ultraProcessedPct: 50.2

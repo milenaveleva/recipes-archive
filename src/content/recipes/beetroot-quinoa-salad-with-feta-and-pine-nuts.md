@@ -127,7 +127,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.4
     nr: 49.8
@@ -145,7 +145,7 @@ nutrition:
       - name: "pine nuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 263
     manganese: 219
@@ -166,7 +166,6 @@ nutrition:
     potassium: 26
     calcium: 25
     selenium: 18
-    niacin: 16
   processing:
     minimallyProcessedPct: 66.3
     ultraProcessedPct: 8.2

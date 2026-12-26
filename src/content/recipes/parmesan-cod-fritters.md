@@ -92,7 +92,7 @@ nutrition:
     fiber_g: 0.5
     sugar_g: 0.1
     sodium_mg: 146
-    availableCarb_g: 2.9
+    availableCarb_g: 2.8
   glycemic:
     gi: 46
     gl: 1
@@ -130,9 +130,10 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 28
+    niacin: 25
     selenium: 17
     choline: 12
     riboflavin: 10

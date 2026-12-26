@@ -110,7 +110,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.4
     nr: 42.1
@@ -128,7 +128,7 @@ nutrition:
       - name: "hemp hearts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 93
     copper: 58
@@ -136,6 +136,7 @@ nutrition:
     vitC: 21
     phosphorus: 17
     thiamin: 15
+    niacin: 15
     folate: 15
     zinc: 14
     vitB6: 12

@@ -82,7 +82,7 @@ nutrition:
     satFat_g: 0.3
     carbs_g: 9.7
     fiber_g: 1.7
-    sugar_g: 5.9
+    sugar_g: 6.8
     sodium_mg: 83
     availableCarb_g: 8
   glycemic:
@@ -95,25 +95,25 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
-    coverage: 0.34
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 9
-    band: excellent
-    nrf: 127.2
-    nr: 135.5
-    lim: 8.3
+    band: high
+    nrf: 128.9
+    nr: 136.7
+    lim: 7.8
     penalties:
       satFat: 2.1
-      freeSugar: 0.8
+      freeSugar: 0.3
       sodium: 5.4
-    coverage: 0.34
+    coverage: 1
     energySources:
       - name: "sunflower seeds"
         pct: 50
@@ -122,7 +122,7 @@ nutrition:
       - name: "green bell peppers"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 48
     vitE: 18

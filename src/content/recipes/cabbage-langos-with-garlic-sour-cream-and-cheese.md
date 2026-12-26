@@ -167,7 +167,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33.5
     nr: 44.1
@@ -185,9 +185,10 @@ nutrition:
       - name: "Trappista cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 211
+    niacin: 80
     copper: 74
     vitK: 70
     selenium: 67
@@ -196,7 +197,6 @@ nutrition:
     phosphorus: 57
     thiamin: 55
     magnesium: 49
-    niacin: 46
     vitC: 39
     folate: 34
     iron: 33

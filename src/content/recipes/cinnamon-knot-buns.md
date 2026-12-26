@@ -220,24 +220,24 @@ nutrition:
     fat_g: 19.7
     satFat_g: 2.8
     carbs_g: 35.3
-    fiber_g: 4.5
+    fiber_g: 4.9
     sugar_g: 7.3
     sodium_mg: 22
-    availableCarb_g: 30.8
+    availableCarb_g: 30.6
   glycemic:
-    gi: 67
+    gi: 68
     gl: 21
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -253,7 +253,7 @@ nutrition:
       satFat: 4
       freeSugar: 3.7
       sodium: 0.3
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 40
@@ -262,7 +262,7 @@ nutrition:
       - name: "ground walnuts"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 68
     vitE: 27
@@ -270,7 +270,6 @@ nutrition:
     selenium: 24
     thiamin: 19
     magnesium: 16
-    niacin: 14
     phosphorus: 14
     zinc: 14
     iron: 12

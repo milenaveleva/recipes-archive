@@ -83,7 +83,7 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -74.3
     nr: 19.2
@@ -101,7 +101,7 @@ nutrition:
       - name: "strong brewed coffee"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 75.9
     ultraProcessedPct: 24.1

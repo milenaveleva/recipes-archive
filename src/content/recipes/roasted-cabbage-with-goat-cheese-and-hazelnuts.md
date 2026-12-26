@@ -135,7 +135,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.7
     nr: 54.8
@@ -153,7 +153,7 @@ nutrition:
       - name: "hazelnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 169
     vitC: 73
@@ -171,7 +171,6 @@ nutrition:
     pantothenicAcid: 17
     iron: 17
     zinc: 15
-    niacin: 13
     potassium: 12
   processing:
     minimallyProcessedPct: 59.6

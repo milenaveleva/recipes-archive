@@ -160,7 +160,7 @@ nutrition:
     satFat_g: 8.4
     carbs_g: 51.4
     fiber_g: 10.6
-    sugar_g: 6.8
+    sugar_g: 7.3
     sodium_mg: 801
     availableCarb_g: 40.8
   glycemic:
@@ -176,7 +176,7 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.58
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -190,9 +190,9 @@ nutrition:
     lim: 13.5
     penalties:
       satFat: 7.3
-      freeSugar: 0.2
+      freeSugar: 0.1
       sodium: 6
-    coverage: 0.58
+    coverage: 1
     energySources:
       - name: "fresh shelled borlotti beans"
         pct: 33
@@ -201,13 +201,14 @@ nutrition:
       - name: "feta"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 64
     vitK: 62
     manganese: 58
     thiamin: 47
     riboflavin: 41
+    niacin: 35
     vitB6: 32
     phosphorus: 30
     iron: 29

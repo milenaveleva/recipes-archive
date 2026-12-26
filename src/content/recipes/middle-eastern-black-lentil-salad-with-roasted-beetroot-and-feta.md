@@ -208,7 +208,7 @@ nutrition:
       - name: "feta cheese"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 174
     copper: 82
@@ -216,6 +216,7 @@ nutrition:
     riboflavin: 78
     selenium: 73
     folate: 56
+    niacin: 39
     zinc: 36
     iron: 33
     phosphorus: 32
@@ -229,7 +230,6 @@ nutrition:
     potassium: 23
     vitA: 21
     calcium: 20
-    niacin: 13
   processing:
     minimallyProcessedPct: 82.4
     ultraProcessedPct: 0

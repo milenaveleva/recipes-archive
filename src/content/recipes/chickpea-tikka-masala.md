@@ -168,40 +168,40 @@ nutrition:
     fat_g: 9.3
     satFat_g: 6.1
     carbs_g: 35.2
-    fiber_g: 7.6
+    fiber_g: 9.5
     sugar_g: 11.6
     sodium_mg: 316
-    availableCarb_g: 26.1
+    availableCarb_g: 24.2
   glycemic:
-    gi: 32
+    gi: 34
     gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 58
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 7
-    band: high
-    nrf: 52.2
-    nr: 73.7
-    lim: 21.6
+    band: moderate
+    nrf: 66.5
+    nr: 84.7
+    lim: 18.1
     penalties:
-      satFat: 15.8
+      satFat: 12.4
       freeSugar: 0.2
       sodium: 5.6
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 42
@@ -210,16 +210,17 @@ nutrition:
       - name: "cauliflower rice"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 92
-    vitC: 57
+    vitC: 71
     copper: 41
     folate: 33
     iron: 25
     vitB6: 24
     vitK: 22
     pantothenicAcid: 21
+    niacin: 20
     potassium: 20
     magnesium: 17
     thiamin: 15

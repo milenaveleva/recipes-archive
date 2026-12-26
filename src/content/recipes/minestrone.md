@@ -166,40 +166,40 @@ nutrition:
     fat_g: 14.4
     satFat_g: 2.7
     carbs_g: 63.1
-    fiber_g: 11.6
+    fiber_g: 13.5
     sugar_g: 12.1
     sodium_mg: 1110
-    availableCarb_g: 51.3
+    availableCarb_g: 49.4
   glycemic:
-    gi: 44
+    gi: 45
     gl: 22
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
-    score: 6
+    score: 7
     band: moderate
     nrf: 43.2
     nr: 58.3
     lim: 15.2
     penalties:
-      satFat: 3.6
+      satFat: 3.1
       freeSugar: 0.3
       sodium: 11.3
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 21
@@ -208,14 +208,15 @@ nutrition:
       - name: "cannellini beans"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 138
     manganese: 95
     copper: 57
+    vitC: 46
+    niacin: 35
+    vitA: 34
     folate: 33
-    vitA: 32
-    vitC: 32
     vitB6: 31
     thiamin: 26
     potassium: 26
@@ -226,8 +227,8 @@ nutrition:
     zinc: 21
     riboflavin: 20
     phosphorus: 20
+    vitE: 19
     pantothenicAcid: 19
-    niacin: 18
     calcium: 16
     choline: 10
   processing:

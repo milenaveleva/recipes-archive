@@ -95,7 +95,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33.4
     nr: 45.9
@@ -113,14 +113,14 @@ nutrition:
       - name: "wild blueberries"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 225
     vitC: 81
     vitB6: 78
     copper: 57
+    niacin: 44
     potassium: 43
-    niacin: 34
     thiamin: 29
     magnesium: 28
     iron: 26

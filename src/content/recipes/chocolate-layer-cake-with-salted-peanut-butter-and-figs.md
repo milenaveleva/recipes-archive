@@ -238,7 +238,7 @@ nutrition:
       satFat: 11.2
       freeSugar: 9.5
       sodium: 0.7
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "dark chocolate"
         pct: 20
@@ -247,7 +247,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 72
     manganese: 48
@@ -261,7 +261,6 @@ nutrition:
     zinc: 20
     pantothenicAcid: 17
     vitB12: 16
-    niacin: 15
     vitC: 14
     vitA: 13
     vitB6: 10

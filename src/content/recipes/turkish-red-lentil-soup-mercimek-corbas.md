@@ -175,12 +175,13 @@ nutrition:
       - name: "russet potato"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 39
     manganese: 31
     vitE: 21
     vitA: 19
+    niacin: 16
     vitB6: 16
     iron: 15
     thiamin: 12

@@ -226,7 +226,7 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.6
     nr: 65.6
     lim: 3
@@ -243,7 +243,7 @@ nutrition:
       - name: "cashews"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 76
     vitK: 69
@@ -252,6 +252,7 @@ nutrition:
     magnesium: 28
     iron: 27
     vitB6: 26
+    niacin: 24
     zinc: 22
     phosphorus: 21
     thiamin: 19

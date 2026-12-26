@@ -147,10 +147,10 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 174
-    niacin: 83
+    niacin: 115
     vitD: 67
     selenium: 66
     vitE: 56

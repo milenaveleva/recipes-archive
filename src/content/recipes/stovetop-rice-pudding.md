@@ -111,11 +111,12 @@ nutrition:
       - name: "sugar"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 61
     copper: 18
     thiamin: 16
+    niacin: 13
     magnesium: 12
     phosphorus: 10
   processing:

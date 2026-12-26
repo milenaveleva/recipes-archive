@@ -95,12 +95,12 @@ nutrition:
     fat_g: 10.8
     satFat_g: 1.7
     carbs_g: 1.2
-    fiber_g: 0.2
+    fiber_g: 2
     sugar_g: 0.3
     sodium_mg: 4
-    availableCarb_g: 1
+    availableCarb_g: 0.5
   glycemic:
-    gi: 13
+    gi: 10
     gl: 0
     giBand: low
     glBand: low
@@ -108,36 +108,37 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
-    coverage: 0.35
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 2
-    band: poor
-    nrf: 13.6
-    nr: 22.3
+    score: 5
+    band: moderate
+    nrf: 24.4
+    nr: 33.1
     lim: 8.7
     penalties:
       satFat: 8.4
       freeSugar: 0.1
       sodium: 0.2
-    coverage: 0.35
+    coverage: 1
     energySources:
       - name: "ripe avocado flesh"
         pct: 51
       - name: "garlic-infused olive oil"
         pct: 46
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 34
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

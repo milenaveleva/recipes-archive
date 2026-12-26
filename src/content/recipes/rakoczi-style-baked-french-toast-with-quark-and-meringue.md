@@ -155,7 +155,7 @@ nutrition:
       satFat: 7.2
       freeSugar: 10
       sodium: 3.7
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "whole-wheat braided loaf"
         pct: 37
@@ -164,11 +164,12 @@ nutrition:
       - name: "eggs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 132
     manganese: 99
     selenium: 75
+    niacin: 62
     thiamin: 36
     vitE: 32
     copper: 32

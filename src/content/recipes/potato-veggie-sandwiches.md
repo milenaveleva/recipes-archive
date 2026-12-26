@@ -171,7 +171,7 @@ nutrition:
       - name: "sun-dried tomato spread"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 52
     vitB6: 40
@@ -179,7 +179,7 @@ nutrition:
     manganese: 33
     vitC: 32
     potassium: 32
-    niacin: 23
+    niacin: 31
     vitA: 22
     thiamin: 21
     magnesium: 21

@@ -29,7 +29,7 @@ const isReviewedEstimate = (id: string | number, k: string, prov: string) =>
   ([] as Estimate[]).concat(ESTIMATES[String(id)] ?? []).some((e) =>
     e.zero
       ? e.zero.includes(k) && prov === 'ZERO:reviewed'
-      : (!e.fields || e.fields.includes(k)) && new RegExp(`^ESTIMATED:(fat-scaled|solids-scaled|as-is):${e.source}:${e.code}$`).test(prov));
+      : (!e.fields || e.fields.includes(k)) && new RegExp(`^ESTIMATED:(fat-scaled|solids-scaled|energy-scaled|as-is):${e.source}:${e.code}$`).test(prov));
 const PROVENANCE = /^(ANALYSED:USDA-FDC:\d+#[\d.+]+|CALCULATED:(kcal×4\.184|kJ÷4\.184)|ZERO:(?!reviewed$)[a-z-]+|BORROWED:(USDA-SR|USDA-FOUNDATION|FR-CIQUAL|JP-MEXT|DK-FRIDA|UK-COFID|AU-AFCD|CH-SWISS):[\w-]+)$/;
 
 describe('usda-foods.json nutrient data', () => {

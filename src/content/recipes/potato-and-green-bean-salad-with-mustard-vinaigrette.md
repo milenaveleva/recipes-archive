@@ -151,18 +151,18 @@ nutrition:
       - name: "roasted walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 72
     vitB6: 39
     copper: 36
     vitC: 35
     manganese: 29
-    vitE: 16
+    niacin: 19
+    vitE: 17
     magnesium: 16
     thiamin: 15
     potassium: 15
-    niacin: 13
     folate: 13
     iron: 13
     riboflavin: 11

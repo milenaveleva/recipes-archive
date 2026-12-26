@@ -124,16 +124,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 19.9
-    nr: 50.3
+    score: 5
+    band: moderate
+    nrf: 26.4
+    nr: 56.8
     lim: 30.4
     penalties:
       satFat: 9.9
       freeSugar: 1.9
       sodium: 18.6
-    coverage: 0.8
+    coverage: 1
     energySources:
       - name: "guacamole"
         pct: 30
@@ -142,7 +142,7 @@ nutrition:
       - name: "plant-based sour cream"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 1.7
     ultraProcessedPct: 64.2

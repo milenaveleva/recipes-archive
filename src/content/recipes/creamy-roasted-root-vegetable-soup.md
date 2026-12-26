@@ -182,7 +182,7 @@ nutrition:
       - name: "parsley root"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 49
     vitE: 41
@@ -192,6 +192,7 @@ nutrition:
     copper: 16
     vitB6: 14
     manganese: 14
+    niacin: 12
     magnesium: 11
     thiamin: 10
   processing:

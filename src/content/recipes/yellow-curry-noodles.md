@@ -208,7 +208,7 @@ nutrition:
       satFat: 0.7
       freeSugar: 3.7
       sodium: 8.7
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "medjool dates"
         pct: 46
@@ -217,9 +217,9 @@ nutrition:
       - name: "coconut aminos"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 192
+    vitC: 193
     vitB6: 61
     copper: 52
     vitK: 48
@@ -229,10 +229,10 @@ nutrition:
     folate: 37
     potassium: 37
     calcium: 35
+    magnesium: 34
     pantothenicAcid: 32
-    magnesium: 28
+    niacin: 30
     thiamin: 25
-    niacin: 23
     iron: 23
     phosphorus: 18
     zinc: 16

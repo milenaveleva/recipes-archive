@@ -90,7 +90,7 @@ nutrition:
     satFat_g: 9
     carbs_g: 13.5
     fiber_g: 2.3
-    sugar_g: 2.8
+    sugar_g: 3
     sodium_mg: 249
     availableCarb_g: 11.2
   glycemic:
@@ -106,23 +106,23 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 3
-    band: low
-    nrf: 22.2
+    score: 5
+    band: moderate
+    nrf: 22.3
     nr: 39.7
     lim: 17.5
     penalties:
       satFat: 14.1
       freeSugar: 0
       sodium: 3.4
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "mozzarella"
         pct: 32
@@ -131,7 +131,7 @@ nutrition:
       - name: "eggs"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 49
     vitK: 37
@@ -141,6 +141,7 @@ nutrition:
     vitA: 25
     manganese: 25
     choline: 23
+    niacin: 22
     zinc: 21
     calcium: 20
     pantothenicAcid: 19

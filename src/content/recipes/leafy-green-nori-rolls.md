@@ -140,7 +140,7 @@ nutrition:
       - name: "sheets nori"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 145
     vitB12: 87
@@ -153,10 +153,10 @@ nutrition:
     riboflavin: 24
     thiamin: 23
     potassium: 19
+    niacin: 18
     magnesium: 18
     vitB6: 15
     pantothenicAcid: 13
-    niacin: 12
     phosphorus: 11
     zinc: 11
     vitE: 10

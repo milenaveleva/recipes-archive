@@ -117,7 +117,7 @@ nutrition:
     aromaticAdjustment: -0.005
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.5
     nr: 68
     lim: 5.5
@@ -134,7 +134,7 @@ nutrition:
       - name: "dried cranberries"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 308
     manganese: 94
@@ -147,11 +147,11 @@ nutrition:
     thiamin: 24
     vitB6: 22
     vitE: 20
+    niacin: 20
     potassium: 17
     calcium: 15
     magnesium: 15
     zinc: 15
-    niacin: 14
     phosphorus: 12
     iron: 11
   processing:

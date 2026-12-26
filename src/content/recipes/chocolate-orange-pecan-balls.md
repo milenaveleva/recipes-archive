@@ -100,7 +100,7 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: D
-    points: 12
+    points: 15
     category: general
     version: "2023"
     coverage: 0.79
@@ -127,7 +127,7 @@ nutrition:
       - name: "pecan halves"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 18
     copper: 11

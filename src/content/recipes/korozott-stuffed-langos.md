@@ -214,9 +214,10 @@ nutrition:
       - name: "sheep's curd cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 203
+    niacin: 94
     selenium: 79
     copper: 74
     zinc: 71

@@ -229,7 +229,7 @@ nutrition:
     aromaticAdjustment: -0.017
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.6
     nr: 60.9
     lim: 11.4
@@ -246,11 +246,12 @@ nutrition:
       - name: "brown rice vermicelli"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 91
     copper: 90
     calcium: 66
+    niacin: 55
     selenium: 40
     vitA: 39
     thiamin: 38
@@ -260,7 +261,6 @@ nutrition:
     magnesium: 30
     folate: 29
     iron: 27
-    niacin: 24
     riboflavin: 20
     vitB6: 19
     vitC: 18

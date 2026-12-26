@@ -153,7 +153,7 @@ nutrition:
       - name: "Greek yogurt"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 74
     vitB12: 63
@@ -162,6 +162,7 @@ nutrition:
     vitE: 41
     pantothenicAcid: 32
     phosphorus: 27
+    niacin: 26
     vitA: 22
     zinc: 17
     vitB6: 16

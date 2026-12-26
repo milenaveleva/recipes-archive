@@ -146,15 +146,15 @@ nutrition:
       - name: "mushrooms"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 101
     vitB6: 73
     vitC: 63
+    niacin: 63
     pantothenicAcid: 58
     riboflavin: 53
     manganese: 51
-    niacin: 50
     potassium: 43
     thiamin: 33
     phosphorus: 29

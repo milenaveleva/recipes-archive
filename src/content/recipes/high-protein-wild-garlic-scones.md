@@ -109,7 +109,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.2
     nr: 40.6
@@ -127,17 +127,17 @@ nutrition:
       - name: "plain cottage cheese"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 213
     selenium: 109
+    niacin: 86
     copper: 77
     phosphorus: 68
     zinc: 56
     riboflavin: 50
     thiamin: 49
     magnesium: 47
-    niacin: 42
     vitB6: 42
     vitB12: 39
     iron: 32

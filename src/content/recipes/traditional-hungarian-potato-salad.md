@@ -123,7 +123,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.91
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -131,15 +131,15 @@ nutrition:
     aromaticAdjustment: -0.005
   balance:
     score: 7
-    band: high
-    nrf: 63.3
-    nr: 72.6
-    lim: 9.3
+    band: moderate
+    nrf: 63.9
+    nr: 73
+    lim: 9.1
     penalties:
-      satFat: 3.6
+      satFat: 3.3
       freeSugar: 0
       sodium: 5.7
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "waxy potatoes"
         pct: 57
@@ -148,12 +148,13 @@ nutrition:
       - name: "Greek yogurt"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitC: 36
     vitB6: 36
-    vitC: 35
     vitA: 28
     copper: 27
+    niacin: 24
     selenium: 24
     vitK: 20
     riboflavin: 20
@@ -165,7 +166,6 @@ nutrition:
     thiamin: 15
     vitB12: 15
     magnesium: 14
-    niacin: 13
     iron: 13
     folate: 10
     zinc: 10

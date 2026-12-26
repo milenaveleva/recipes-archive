@@ -116,7 +116,7 @@ nutrition:
       - name: "pumpkin purée"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 212
     manganese: 62
@@ -129,9 +129,9 @@ nutrition:
     vitC: 26
     potassium: 24
     vitE: 19
+    niacin: 19
     riboflavin: 18
     folate: 16
-    niacin: 14
     phosphorus: 13
   processing:
     minimallyProcessedPct: 74.8

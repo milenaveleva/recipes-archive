@@ -202,7 +202,7 @@ nutrition:
       - name: "spinach"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 775
     vitC: 259
@@ -215,9 +215,9 @@ nutrition:
     iron: 56
     vitE: 55
     thiamin: 51
+    niacin: 49
     magnesium: 48
     potassium: 48
-    niacin: 35
     pantothenicAcid: 34
     zinc: 26
     phosphorus: 24

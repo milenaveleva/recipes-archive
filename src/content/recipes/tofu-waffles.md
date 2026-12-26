@@ -109,8 +109,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 68.8
     nr: 72.9
     lim: 4.1
@@ -127,13 +127,14 @@ nutrition:
       - name: "nutritional yeast"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 62
     calcium: 60
     thiamin: 52
     copper: 51
     selenium: 37
+    niacin: 29
     phosphorus: 21
     zinc: 20
     iron: 18

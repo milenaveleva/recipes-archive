@@ -160,7 +160,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.039
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 39.4
     nr: 46.7
@@ -178,11 +178,12 @@ nutrition:
       - name: "sweet potatoes"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 142
     copper: 122
     vitK: 114
+    niacin: 85
     thiamin: 63
     niacin: 56
     iron: 55

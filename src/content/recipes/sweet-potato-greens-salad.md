@@ -169,8 +169,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 74.2
     nr: 89.1
     lim: 15
@@ -185,7 +185,7 @@ nutrition:
       - name: "raw honey"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 113
     vitA: 87
@@ -199,9 +199,9 @@ nutrition:
     riboflavin: 18
     thiamin: 17
     magnesium: 17
+    niacin: 16
     iron: 13
     phosphorus: 12
-    niacin: 10
     calcium: 10
     zinc: 10
   processing:

@@ -163,7 +163,7 @@ nutrition:
     satFat_g: 11.2
     carbs_g: 60.8
     fiber_g: 15.9
-    sugar_g: 4.8
+    sugar_g: 5.5
     sodium_mg: 960
     availableCarb_g: 44.9
   glycemic:
@@ -179,7 +179,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -188,14 +188,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
-    nr: 59.3
+    nrf: 42.7
+    nr: 59.4
     lim: 16.7
     penalties:
       satFat: 9.2
-      freeSugar: 0.6
+      freeSugar: 0.5
       sodium: 6.9
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
         pct: 36
@@ -204,7 +204,7 @@ nutrition:
       - name: "plant-based cheese"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 134
     thiamin: 101
@@ -212,6 +212,7 @@ nutrition:
     selenium: 85
     manganese: 73
     folate: 69
+    niacin: 66
     calcium: 63
     phosphorus: 44
     magnesium: 43
@@ -219,12 +220,11 @@ nutrition:
     vitB6: 38
     riboflavin: 37
     iron: 37
-    niacin: 36
     zinc: 35
     potassium: 24
     vitE: 20
     pantothenicAcid: 20
-    vitA: 15
+    vitA: 16
   processing:
     minimallyProcessedPct: 30.1
     ultraProcessedPct: 49.1

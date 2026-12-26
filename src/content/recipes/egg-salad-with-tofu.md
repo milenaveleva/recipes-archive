@@ -160,7 +160,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -173,10 +173,10 @@ nutrition:
     nr: 69.4
     lim: 19.1
     penalties:
-      satFat: 7.5
+      satFat: 6.6
       freeSugar: 0.2
       sodium: 11.4
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "firm tofu"
         pct: 44
@@ -185,13 +185,14 @@ nutrition:
       - name: "egg"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 37
     calcium: 26
     manganese: 25
     selenium: 24
     copper: 24
+    niacin: 14
     riboflavin: 12
     phosphorus: 11
     iron: 10

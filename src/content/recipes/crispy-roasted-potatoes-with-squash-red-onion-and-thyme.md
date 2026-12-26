@@ -132,7 +132,7 @@ nutrition:
       - name: "winter squash"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 60
     vitA: 57
@@ -142,7 +142,6 @@ nutrition:
     manganese: 30
     potassium: 29
     thiamin: 21
-    niacin: 21
     magnesium: 21
     pantothenicAcid: 20
     iron: 16

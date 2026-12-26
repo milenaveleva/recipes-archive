@@ -148,13 +148,13 @@ nutrition:
       - name: "plums"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 106
     copper: 40
+    niacin: 37
     selenium: 31
     thiamin: 29
-    niacin: 25
     magnesium: 23
     zinc: 23
     phosphorus: 21

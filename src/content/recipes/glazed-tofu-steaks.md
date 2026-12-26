@@ -145,12 +145,13 @@ nutrition:
       - name: "brown sugar"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 94
     calcium: 90
     copper: 75
     selenium: 54
+    niacin: 38
     phosphorus: 28
     iron: 27
     magnesium: 26

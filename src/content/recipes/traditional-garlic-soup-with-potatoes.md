@@ -134,13 +134,14 @@ nutrition:
       - name: "whole-wheat bread croutons"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 21
     manganese: 18
     copper: 17
     vitC: 14
     thiamin: 12
+    niacin: 12
   processing:
     minimallyProcessedPct: 74.4
     ultraProcessedPct: 0

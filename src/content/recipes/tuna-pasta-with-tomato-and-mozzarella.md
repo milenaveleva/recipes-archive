@@ -157,7 +157,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.024
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38
     nr: 47.1
@@ -175,12 +175,12 @@ nutrition:
       - name: "canned tuna in its own juice"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 203
     manganese: 114
+    niacin: 108
     vitB12: 77
-    niacin: 74
     copper: 61
     phosphorus: 41
     zinc: 36

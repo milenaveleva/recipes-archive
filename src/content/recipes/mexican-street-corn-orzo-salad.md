@@ -190,7 +190,7 @@ nutrition:
     energyKj: 1451
     protein_g: 15.5
     fat_g: 10.4
-    satFat_g: 3.8
+    satFat_g: 4.3
     carbs_g: 56.2
     fiber_g: 10.9
     sugar_g: 15.2
@@ -209,7 +209,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.69
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -217,15 +217,15 @@ nutrition:
     aromaticAdjustment: -0.004
   balance:
     score: 7
-    band: high
-    nrf: 51.1
-    nr: 63.4
-    lim: 12.3
+    band: moderate
+    nrf: 55.5
+    nr: 66.1
+    lim: 10.6
     penalties:
-      satFat: 7.9
+      satFat: 6.2
       freeSugar: 0.1
       sodium: 4.3
-    coverage: 0.69
+    coverage: 1
     energySources:
       - name: "frozen sweet corn kernels"
         pct: 29
@@ -234,25 +234,25 @@ nutrition:
       - name: "whole-wheat orzo"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    vitC: 69
     manganese: 63
-    vitC: 61
     vitK: 56
     copper: 42
+    niacin: 39
     riboflavin: 32
     selenium: 32
     vitB6: 26
     magnesium: 24
-    niacin: 23
     phosphorus: 23
     zinc: 22
     thiamin: 21
     folate: 20
     potassium: 19
     iron: 17
-    vitA: 10
-    vitE: 10
+    vitA: 11
+    vitE: 11
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 91

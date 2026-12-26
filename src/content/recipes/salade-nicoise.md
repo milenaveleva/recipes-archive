@@ -194,8 +194,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.2
     nr: 42.8
     lim: 12.7
@@ -212,11 +212,12 @@ nutrition:
       - name: "small waxy potatoes"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 90
     vitK: 88
     vitB12: 57
+    niacin: 47
     vitB6: 42
     vitE: 39
     vitC: 36
@@ -224,7 +225,6 @@ nutrition:
     iron: 29
     riboflavin: 27
     phosphorus: 24
-    niacin: 23
     pantothenicAcid: 22
     folate: 21
     choline: 21

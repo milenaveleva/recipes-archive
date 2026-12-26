@@ -107,8 +107,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.7
     nr: 35.1
     lim: 6.5
@@ -125,10 +125,11 @@ nutrition:
       - name: "dates"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 41
     copper: 18
+    niacin: 13
     folate: 13
   processing:
     minimallyProcessedPct: 100

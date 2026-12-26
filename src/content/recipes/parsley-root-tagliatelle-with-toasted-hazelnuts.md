@@ -142,7 +142,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.1
     nr: 43.5
@@ -160,7 +160,7 @@ nutrition:
       - name: "hazelnuts"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 140
     selenium: 119
@@ -169,7 +169,6 @@ nutrition:
     vitE: 49
     vitC: 42
     magnesium: 35
-    niacin: 30
     phosphorus: 28
     zinc: 28
     thiamin: 25

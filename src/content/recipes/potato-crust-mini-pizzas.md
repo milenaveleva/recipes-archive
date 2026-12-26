@@ -296,7 +296,7 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54.2
     nr: 62.3
     lim: 8.1
@@ -304,7 +304,7 @@ nutrition:
       satFat: 4.8
       freeSugar: 2.5
       sodium: 0.8
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "raw cashews"
         pct: 55
@@ -313,7 +313,7 @@ nutrition:
       - name: "tomato paste"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 244
     vitC: 108
@@ -321,13 +321,13 @@ nutrition:
     manganese: 87
     magnesium: 74
     vitB6: 72
+    niacin: 61
     iron: 55
     potassium: 52
     zinc: 52
     phosphorus: 51
     thiamin: 47
     pantothenicAcid: 40
-    niacin: 38
     vitE: 37
     selenium: 35
     folate: 32

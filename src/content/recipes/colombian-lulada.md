@@ -68,7 +68,7 @@ nutrition:
     energyKj: 609
     protein_g: 1
     fat_g: 0.4
-    satFat_g: 0
+    satFat_g: 0.1
     carbs_g: 38.1
     fiber_g: 2.1
     sugar_g: 33.1
@@ -87,19 +87,19 @@ nutrition:
     points: 6
     category: beverage
     version: "2023"
-    coverage: 0.68
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 1.8
+    score: 3
+    band: low
+    nrf: 1.6
     nr: 40.8
-    lim: 39
+    lim: 39.2
     penalties:
-      satFat: 0
+      satFat: 0.2
       freeSugar: 38.6
       sodium: 0.5
     coverage: 1
@@ -109,10 +109,10 @@ nutrition:
       - name: "lulo fruits"
         pct: 31
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 22
-    niacin: 17
+    niacin: 18
     vitC: 12
     vitB6: 12
     copper: 12

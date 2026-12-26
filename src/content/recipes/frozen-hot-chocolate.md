@@ -131,13 +131,13 @@ nutrition:
     points: 16
     category: beverage
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
     score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: 0.4
     nr: 25.4
@@ -146,7 +146,7 @@ nutrition:
       satFat: 13.2
       freeSugar: 11.1
       sodium: 0.7
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "bittersweet chocolate"
         pct: 23
@@ -155,10 +155,11 @@ nutrition:
       - name: "semisweet chocolate"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 18
     magnesium: 14
+    vitE: 10
     iron: 10
     manganese: 10
   processing:

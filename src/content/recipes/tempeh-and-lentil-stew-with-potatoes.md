@@ -159,26 +159,26 @@ nutrition:
     energyKj: 2268
     protein_g: 29.1
     fat_g: 17.4
-    satFat_g: 2.3
+    satFat_g: 2.5
     carbs_g: 74.2
-    fiber_g: 35.2
+    fiber_g: 37.8
     sugar_g: 13.5
     sodium_mg: 1288
-    availableCarb_g: 38.7
+    availableCarb_g: 36.1
   glycemic:
-    gi: 30
+    gi: 31
     gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 55
   nutriScore:
     grade: A
     points: -3
     category: general
     version: "2023"
-    coverage: 0.63
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -186,15 +186,15 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
-    nrf: 61
-    nr: 75.2
-    lim: 14.2
+    band: moderate
+    nrf: 68.9
+    nr: 82
+    lim: 13.1
     penalties:
-      satFat: 3.4
+      satFat: 2.3
       freeSugar: 0.5
       sodium: 10.3
-    coverage: 0.63
+    coverage: 1
     energySources:
       - name: "tempeh"
         pct: 25
@@ -203,15 +203,15 @@ nutrition:
       - name: "green lentils"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 108
     manganese: 95
-    vitC: 43
+    niacin: 68
+    vitC: 62
+    vitA: 41
     vitB6: 39
     potassium: 39
-    vitA: 38
-    niacin: 37
     phosphorus: 37
     magnesium: 35
     riboflavin: 34
@@ -220,7 +220,7 @@ nutrition:
     thiamin: 32
     zinc: 27
     folate: 26
-    vitE: 19
+    vitE: 25
     pantothenicAcid: 19
     calcium: 15
   processing:

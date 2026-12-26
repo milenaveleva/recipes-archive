@@ -117,7 +117,7 @@ nutrition:
       - name: "shallot"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     pantothenicAcid: 22
     copper: 19
@@ -125,9 +125,9 @@ nutrition:
     folate: 17
     vitK: 16
     vitB6: 16
+    niacin: 12
     vitE: 11
     potassium: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

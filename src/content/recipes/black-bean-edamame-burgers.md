@@ -145,7 +145,7 @@ nutrition:
     aromaticAdjustment: -0.002
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.5
     nr: 68.4
     lim: 5.9
@@ -162,13 +162,14 @@ nutrition:
       - name: "shelled edamame"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 38
     copper: 36
     thiamin: 34
     folate: 34
     manganese: 28
+    niacin: 23
     vitC: 21
     magnesium: 21
     iron: 20
@@ -176,7 +177,6 @@ nutrition:
     potassium: 16
     phosphorus: 14
     zinc: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 83.4
     ultraProcessedPct: 0

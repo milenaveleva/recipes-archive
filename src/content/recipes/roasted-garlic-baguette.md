@@ -136,17 +136,17 @@ nutrition:
       - name: "garlic"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 42
     vitK: 36
     vitE: 31
     thiamin: 31
+    niacin: 24
     vitB6: 23
     copper: 22
     folate: 21
     manganese: 18
-    niacin: 16
     riboflavin: 14
     phosphorus: 11
   processing:

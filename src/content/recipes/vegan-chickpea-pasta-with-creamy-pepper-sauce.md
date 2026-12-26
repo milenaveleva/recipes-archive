@@ -143,7 +143,7 @@ nutrition:
       - name: "plain cashews"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 109
     manganese: 80
@@ -151,6 +151,7 @@ nutrition:
     thiamin: 55
     vitK: 49
     folate: 35
+    niacin: 32
     magnesium: 28
     vitB6: 27
     iron: 24
@@ -161,7 +162,6 @@ nutrition:
     riboflavin: 16
     potassium: 14
     vitA: 12
-    niacin: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

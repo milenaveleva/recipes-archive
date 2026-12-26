@@ -120,7 +120,7 @@ nutrition:
       - name: "Dutch-process cocoa powder"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 81
     manganese: 34
@@ -130,6 +130,7 @@ nutrition:
     zinc: 15
     phosphorus: 14
     riboflavin: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 42.3
     ultraProcessedPct: 57.7

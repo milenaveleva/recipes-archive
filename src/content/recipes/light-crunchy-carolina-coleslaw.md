@@ -151,7 +151,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -1.6
     band: anti-inflammatory
@@ -175,7 +175,7 @@ nutrition:
       - name: "red cabbage"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 26
     vitK: 20

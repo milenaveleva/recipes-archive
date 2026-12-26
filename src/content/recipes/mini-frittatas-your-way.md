@@ -135,7 +135,7 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -144,14 +144,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 62.1
-    lim: 19
+    nrf: 45
+    nr: 62.2
+    lim: 17.2
     penalties:
-      satFat: 14.9
+      satFat: 13.1
       freeSugar: 0
       sodium: 4.1
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "eggs"
         pct: 39
@@ -160,7 +160,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 53
     selenium: 47
@@ -170,6 +170,7 @@ nutrition:
     vitC: 27
     vitB12: 25
     phosphorus: 20
+    niacin: 19
     pantothenicAcid: 19
     zinc: 17
     calcium: 15

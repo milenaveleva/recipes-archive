@@ -148,8 +148,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 95.6
     nr: 103.9
     lim: 8.3
@@ -166,7 +166,7 @@ nutrition:
       - name: "mango, diced"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 298
     manganese: 230
@@ -178,11 +178,11 @@ nutrition:
     pantothenicAcid: 47
     potassium: 45
     thiamin: 42
+    niacin: 40
     vitE: 38
     magnesium: 36
     riboflavin: 32
     iron: 32
-    niacin: 30
     calcium: 18
     phosphorus: 18
     zinc: 17

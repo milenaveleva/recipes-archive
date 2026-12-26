@@ -196,7 +196,7 @@ nutrition:
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 253
     copper: 143
@@ -204,6 +204,7 @@ nutrition:
     vitC: 87
     riboflavin: 77
     thiamin: 71
+    niacin: 62
     folate: 62
     phosphorus: 62
     zinc: 56
@@ -216,7 +217,6 @@ nutrition:
     iron: 40
     potassium: 34
     selenium: 28
-    niacin: 26
     vitA: 21
     choline: 13
   processing:

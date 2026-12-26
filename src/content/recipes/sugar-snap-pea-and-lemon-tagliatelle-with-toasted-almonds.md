@@ -141,11 +141,12 @@ nutrition:
       - name: "flaked almonds"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 124
     selenium: 121
     copper: 60
+    niacin: 54
     vitC: 46
     vitE: 39
     niacin: 33

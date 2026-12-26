@@ -212,7 +212,7 @@ nutrition:
     aromaticAdjustment: -0.028
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.1
     nr: 70.2
     lim: 18.1
@@ -229,7 +229,7 @@ nutrition:
       - name: "trappista cheese"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 83
     vitC: 70
@@ -237,6 +237,7 @@ nutrition:
     riboflavin: 50
     vitE: 47
     copper: 43
+    niacin: 41
     selenium: 33
     phosphorus: 32
     folate: 29
@@ -244,7 +245,6 @@ nutrition:
     magnesium: 28
     zinc: 28
     potassium: 26
-    niacin: 22
     calcium: 22
     pantothenicAcid: 21
     iron: 20

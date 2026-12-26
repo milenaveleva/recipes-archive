@@ -136,16 +136,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 4
-    band: low
-    nrf: 30.3
-    nr: 50.7
+    score: 6
+    band: moderate
+    nrf: 30.8
+    nr: 51.1
     lim: 20.4
     penalties:
       satFat: 8.2
       freeSugar: 1.6
       sodium: 10.6
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "whole-wheat pitas"
         pct: 59
@@ -154,11 +154,12 @@ nutrition:
       - name: "grated mozzarella"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 60
     manganese: 56
     vitK: 34
+    niacin: 31
     copper: 30
     thiamin: 24
     riboflavin: 22
@@ -166,16 +167,15 @@ nutrition:
     vitB6: 19
     phosphorus: 19
     zinc: 18
-    niacin: 16
     pantothenicAcid: 16
     calcium: 16
     magnesium: 16
     vitC: 14
     vitA: 12
     folate: 12
+    vitE: 11
     vitB12: 11
     potassium: 11
-    vitE: 10
   processing:
     minimallyProcessedPct: 4.9
     ultraProcessedPct: 63.9

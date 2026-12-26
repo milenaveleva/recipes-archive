@@ -193,24 +193,24 @@ nutrition:
     fat_g: 11.8
     satFat_g: 1.7
     carbs_g: 47.1
-    fiber_g: 9.9
+    fiber_g: 11.6
     sugar_g: 11.4
     sodium_mg: 350
-    availableCarb_g: 37.2
+    availableCarb_g: 35.5
   glycemic:
-    gi: 36
+    gi: 37
     gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -4
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -223,7 +223,7 @@ nutrition:
     nr: 61.1
     lim: 9.4
     penalties:
-      satFat: 3.3
+      satFat: 2.6
       freeSugar: 1.4
       sodium: 4.6
     coverage: 0.77
@@ -235,15 +235,17 @@ nutrition:
       - name: "white beans"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 44
+    vitC: 57
     copper: 44
     manganese: 43
     folate: 26
+    niacin: 23
     iron: 23
     vitE: 21
     vitB6: 21
+    vitE: 19
     magnesium: 19
     potassium: 19
     thiamin: 18

@@ -119,7 +119,7 @@ nutrition:
       satFat: 8.7
       freeSugar: 0
       sodium: 3.2
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 39
@@ -128,13 +128,13 @@ nutrition:
       - name: "walnuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 131
     selenium: 119
     copper: 76
+    niacin: 68
     phosphorus: 41
-    niacin: 39
     zinc: 39
     magnesium: 31
     riboflavin: 29

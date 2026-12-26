@@ -148,16 +148,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.4
-    nr: 42.9
+    nrf: 34
+    nr: 44.5
     lim: 10.5
     penalties:
       satFat: 0.5
       freeSugar: 9.9
       sodium: 0.1
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "bananas"
         pct: 60
@@ -166,18 +166,18 @@ nutrition:
       - name: "red apple"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 54
     vitC: 52
     manganese: 37
     copper: 26
     potassium: 22
+    magnesium: 19
     pantothenicAcid: 17
-    magnesium: 17
     riboflavin: 16
+    niacin: 15
     folate: 13
-    niacin: 11
     iron: 10
   processing:
     minimallyProcessedPct: 100

@@ -198,7 +198,7 @@ nutrition:
     points: 7
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -222,12 +222,13 @@ nutrition:
       - name: "brown rice flour"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
     vitE: 34
     copper: 21
     magnesium: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 54.6
     ultraProcessedPct: 45.4

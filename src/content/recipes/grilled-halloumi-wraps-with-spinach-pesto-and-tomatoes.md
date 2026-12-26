@@ -160,7 +160,7 @@ nutrition:
       - name: "whole-wheat tortillas"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 160
     calcium: 81
@@ -178,7 +178,6 @@ nutrition:
     vitC: 33
     vitB12: 25
     iron: 21
-    niacin: 19
     vitB6: 18
     potassium: 17
   processing:

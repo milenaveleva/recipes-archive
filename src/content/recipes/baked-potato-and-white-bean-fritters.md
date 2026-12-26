@@ -120,7 +120,7 @@ nutrition:
     points: -7
     category: general
     version: "2023"
-    coverage: 0.51
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -129,14 +129,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78
-    nr: 80.9
-    lim: 2.9
+    nrf: 78.4
+    nr: 81
+    lim: 2.6
     penalties:
-      satFat: 1
+      satFat: 0.7
       freeSugar: 0
       sodium: 1.9
-    coverage: 0.51
+    coverage: 1
     energySources:
       - name: "chickpea flour"
         pct: 35
@@ -145,13 +145,14 @@ nutrition:
       - name: "white beans"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 23
     manganese: 18
     folate: 16
     thiamin: 15
     vitK: 14
+    niacin: 12
     vitC: 11
   processing:
     minimallyProcessedPct: 97.8

@@ -224,7 +224,7 @@ nutrition:
       - name: "white beans"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 180
     copper: 106
@@ -232,6 +232,7 @@ nutrition:
     thiamin: 77
     vitB6: 62
     calcium: 62
+    niacin: 60
     vitK: 43
     folate: 39
     selenium: 39
@@ -240,7 +241,6 @@ nutrition:
     iron: 36
     potassium: 36
     zinc: 34
-    niacin: 28
     riboflavin: 25
     pantothenicAcid: 22
     vitA: 14

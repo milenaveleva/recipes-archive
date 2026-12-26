@@ -99,8 +99,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.6
     nr: 50.7
     lim: 23.1
@@ -117,7 +117,7 @@ nutrition:
       - name: "raspberries"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 174
     vitC: 26
@@ -125,6 +125,7 @@ nutrition:
     vitK: 12
     zinc: 12
     vitE: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

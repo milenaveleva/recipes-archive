@@ -60,7 +60,7 @@ nutrition:
     satFat_g: 9.9
     carbs_g: 28.1
     fiber_g: 5.2
-    sugar_g: 17.6
+    sugar_g: 17.9
     sodium_mg: 160
     availableCarb_g: 23
   glycemic:
@@ -82,23 +82,23 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 2.1
-    nr: 33.5
+    score: 3
+    band: low
+    nrf: 2.2
+    nr: 33.7
     lim: 31.5
     penalties:
       satFat: 17.3
       freeSugar: 11.8
       sodium: 2.4
-    coverage: 0.61
+    coverage: 1
     energySources:
       - name: "vegan dark chocolate"
         pct: 84
       - name: "honey"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 81
     manganese: 51

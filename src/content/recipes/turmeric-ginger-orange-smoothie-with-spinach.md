@@ -120,8 +120,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 99
     nr: 120.1
     lim: 21.1
@@ -138,7 +138,7 @@ nutrition:
       - name: "frozen banana"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 121
     vitC: 91
@@ -153,6 +153,7 @@ nutrition:
     iron: 13
     riboflavin: 11
     pantothenicAcid: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 69.8
     ultraProcessedPct: 30.2

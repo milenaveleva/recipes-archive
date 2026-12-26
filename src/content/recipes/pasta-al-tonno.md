@@ -159,11 +159,11 @@ nutrition:
       - name: "canned tuna in its own juice"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 186
     manganese: 120
-    niacin: 71
+    niacin: 96
     copper: 57
     vitB12: 55
     vitK: 37

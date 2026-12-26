@@ -81,8 +81,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.1
     nr: 42.8
     lim: 14.7
@@ -90,14 +90,14 @@ nutrition:
       satFat: 5.4
       freeSugar: 9.1
       sodium: 0.2
-    coverage: 0.93
+    coverage: 0.19
     energySources:
       - name: "tiger nuts"
         pct: 81
       - name: "Medjool dates, pitted"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

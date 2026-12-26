@@ -92,8 +92,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 111.3
     nr: 122.5
     lim: 11.1
@@ -108,7 +108,7 @@ nutrition:
       - name: "chopped pineapple"
         pct: 44
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 155
     manganese: 72
@@ -116,8 +116,8 @@ nutrition:
     folate: 25
     vitB6: 23
     thiamin: 15
+    niacin: 15
     pantothenicAcid: 14
-    niacin: 12
     vitA: 10
     vitE: 10
     magnesium: 10

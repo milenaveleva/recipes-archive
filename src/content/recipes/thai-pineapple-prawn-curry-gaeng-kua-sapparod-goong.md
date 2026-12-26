@@ -150,8 +150,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 13.3
     nr: 40
     lim: 26.7
@@ -168,14 +168,14 @@ nutrition:
       - name: "prawns"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 180
+    niacin: 74
     copper: 63
     vitC: 59
     magnesium: 56
     vitE: 45
-    niacin: 43
     iron: 42
     thiamin: 38
     vitB6: 36

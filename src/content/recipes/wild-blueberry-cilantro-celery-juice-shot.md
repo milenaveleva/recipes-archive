@@ -112,8 +112,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 97.5
     nr: 130.9
     lim: 33.4
@@ -130,7 +130,7 @@ nutrition:
       - name: "cabbage"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 68
     vitK: 51

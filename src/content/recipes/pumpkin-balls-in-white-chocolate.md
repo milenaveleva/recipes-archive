@@ -143,7 +143,7 @@ nutrition:
       satFat: 14.7
       freeSugar: 11.4
       sodium: 2.1
-    coverage: 0.81
+    coverage: 1
     energySources:
       - name: "white chocolate"
         pct: 43
@@ -152,7 +152,7 @@ nutrition:
       - name: "wholemeal biscuits"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 17.8
     ultraProcessedPct: 82.2

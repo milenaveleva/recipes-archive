@@ -220,7 +220,7 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 40
     selenium: 26
@@ -229,7 +229,6 @@ nutrition:
     thiamin: 14
     folate: 13
     riboflavin: 12
-    niacin: 11
     choline: 10
     iron: 10
   processing:

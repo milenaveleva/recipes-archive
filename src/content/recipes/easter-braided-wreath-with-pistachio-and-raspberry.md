@@ -166,7 +166,7 @@ nutrition:
       satFat: 2.9
       freeSugar: 10
       sodium: 0.3
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 41
@@ -175,17 +175,17 @@ nutrition:
       - name: "honey"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 86
     copper: 39
+    niacin: 30
     selenium: 29
     thiamin: 26
     vitE: 21
     zinc: 20
-    magnesium: 19
     phosphorus: 19
-    niacin: 18
+    vitE: 16
     vitB6: 16
     iron: 15
     riboflavin: 12

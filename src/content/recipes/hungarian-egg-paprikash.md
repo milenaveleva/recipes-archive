@@ -150,7 +150,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
@@ -163,10 +163,10 @@ nutrition:
     nr: 75.9
     lim: 11
     penalties:
-      satFat: 8.3
+      satFat: 7.5
       freeSugar: 0
       sodium: 2.7
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "eggs"
         pct: 53
@@ -175,17 +175,18 @@ nutrition:
       - name: "plant-based sour cream"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 90
     vitK: 84
     vitC: 79
     choline: 67
     riboflavin: 59
+    vitA: 47
     vitB12: 47
-    vitA: 46
     pantothenicAcid: 44
     manganese: 37
+    niacin: 36
     copper: 36
     vitE: 34
     phosphorus: 33

@@ -188,7 +188,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -1.6
     nr: 16.7
@@ -197,7 +197,7 @@ nutrition:
       satFat: 2.6
       freeSugar: 15.6
       sodium: 0.1
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "raw honey"
         pct: 27
@@ -206,7 +206,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 32
     copper: 19

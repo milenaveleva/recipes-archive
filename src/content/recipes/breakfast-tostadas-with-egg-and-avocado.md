@@ -113,7 +113,7 @@ nutrition:
     satFat_g: 4.4
     carbs_g: 22.2
     fiber_g: 5.7
-    sugar_g: 1.5
+    sugar_g: 1.9
     sodium_mg: 140
     availableCarb_g: 16.5
   glycemic:
@@ -129,22 +129,22 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 33.4
-    nr: 43
+    nrf: 34.4
+    nr: 44
     lim: 9.6
     penalties:
       satFat: 7.5
       freeSugar: 0
       sodium: 2.1
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "eggs"
         pct: 24
@@ -153,7 +153,7 @@ nutrition:
       - name: "red kidney beans"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     folate: 29
     selenium: 29
@@ -161,18 +161,19 @@ nutrition:
     choline: 26
     copper: 26
     riboflavin: 24
+    niacin: 23
     phosphorus: 22
     vitB6: 17
     vitB12: 16
     zinc: 16
     manganese: 16
+    vitE: 14
     vitK: 14
-    vitE: 13
+    vitA: 13
     iron: 13
     thiamin: 12
     magnesium: 12
     potassium: 11
-    vitA: 10
     calcium: 10
   processing:
     minimallyProcessedPct: 78.7

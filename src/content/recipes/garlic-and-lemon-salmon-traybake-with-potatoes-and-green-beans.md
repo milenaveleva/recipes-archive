@@ -162,11 +162,11 @@ nutrition:
       - name: "floury potatoes"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 172
+    niacin: 130
     vitK: 101
-    niacin: 93
     vitB6: 82
     selenium: 68
     vitD: 66

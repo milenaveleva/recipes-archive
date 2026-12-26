@@ -157,7 +157,7 @@ nutrition:
       - name: "whole-wheat sourdough baguettes"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 1125
     manganese: 337
@@ -170,7 +170,6 @@ nutrition:
     zinc: 43
     folate: 38
     phosphorus: 37
-    niacin: 36
     copper: 35
     choline: 31
     vitC: 28

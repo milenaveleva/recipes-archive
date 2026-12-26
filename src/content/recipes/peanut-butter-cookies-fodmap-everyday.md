@@ -119,9 +119,10 @@ nutrition:
       - name: "mini dark chocolate chips"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 16
+    niacin: 14
     manganese: 14
     niacin: 10
   processing:

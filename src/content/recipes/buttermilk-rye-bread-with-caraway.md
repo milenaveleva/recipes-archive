@@ -99,7 +99,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.6
     nr: 41.3
@@ -117,9 +117,10 @@ nutrition:
       - name: "buttermilk"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 39
+    niacin: 16
     magnesium: 13
     copper: 13
     selenium: 12

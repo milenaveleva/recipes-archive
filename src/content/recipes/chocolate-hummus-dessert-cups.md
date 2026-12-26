@@ -132,16 +132,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 31.3
-    nr: 41.6
+    score: 6
+    band: moderate
+    nrf: 31.8
+    nr: 42.1
     lim: 10.4
     penalties:
       satFat: 5.2
       freeSugar: 4.4
       sodium: 0.8
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "peanut butter"
         pct: 39
@@ -150,16 +150,16 @@ nutrition:
       - name: "pistachios"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 157
     copper: 124
+    niacin: 80
     vitC: 57
-    magnesium: 52
-    niacin: 49
+    magnesium: 54
     folate: 46
+    vitE: 40
     vitB6: 40
-    vitE: 38
     phosphorus: 36
     zinc: 33
     thiamin: 30

@@ -121,7 +121,7 @@ nutrition:
     satFat_g: 0.3
     carbs_g: 100
     fiber_g: 19.1
-    sugar_g: 23.3
+    sugar_g: 23.6
     sodium_mg: 695
     availableCarb_g: 80.1
   glycemic:
@@ -137,7 +137,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -145,15 +145,15 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 9
-    band: excellent
-    nrf: 119.2
-    nr: 126.7
+    band: high
+    nrf: 123.2
+    nr: 130.7
     lim: 7.4
     penalties:
       satFat: 0.4
       freeSugar: 0
       sodium: 7
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "sweet potatoes"
         pct: 52
@@ -162,26 +162,26 @@ nutrition:
       - name: "kelp powder"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 794
-    vitC: 133
+    vitC: 135
     vitA: 128
     manganese: 105
     copper: 86
     vitB6: 66
     iron: 61
     potassium: 54
+    magnesium: 47
     vitB12: 41
     pantothenicAcid: 40
     folate: 36
     thiamin: 32
-    magnesium: 32
+    niacin: 32
     riboflavin: 30
     calcium: 30
     phosphorus: 22
     zinc: 22
-    niacin: 20
     vitE: 12
     choline: 12
     selenium: 11

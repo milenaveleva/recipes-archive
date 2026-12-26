@@ -137,7 +137,7 @@ nutrition:
       satFat: 4.2
       freeSugar: 7.4
       sodium: 0.8
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "whole-wheat semolina"
         pct: 33
@@ -146,7 +146,7 @@ nutrition:
       - name: "eggs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 185
     vitC: 108

@@ -221,24 +221,24 @@ nutrition:
     fat_g: 7.9
     satFat_g: 1.1
     carbs_g: 67.4
-    fiber_g: 12.2
+    fiber_g: 15.2
     sugar_g: 12
     sodium_mg: 789
-    availableCarb_g: 55
+    availableCarb_g: 52
   glycemic:
-    gi: 48
+    gi: 50
     gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 54
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -263,22 +263,23 @@ nutrition:
       - name: "medium-large russet potato"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 149
     manganese: 62
     copper: 52
+    vitC: 48
+    vitA: 41
+    niacin: 41
     selenium: 41
-    vitA: 37
     thiamin: 33
     vitB6: 33
     iron: 30
     magnesium: 29
     potassium: 28
-    vitC: 25
     folate: 24
     phosphorus: 23
-    niacin: 22
+    vitE: 21
     zinc: 20
     vitE: 18
     riboflavin: 16

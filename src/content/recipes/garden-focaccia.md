@@ -136,20 +136,20 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.6
     nr: 40
     lim: 3.5
     penalties:
       satFat: 2.2
-      freeSugar: 0.5
+      freeSugar: 0.4
       sodium: 0.8
     coverage: 1
     energySources:
@@ -160,14 +160,14 @@ nutrition:
       - name: "sun-dried tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 105
     copper: 46
+    niacin: 37
     vitK: 33
     thiamin: 31
     selenium: 28
-    niacin: 26
     magnesium: 25
     iron: 21
     phosphorus: 21

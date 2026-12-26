@@ -101,7 +101,7 @@ nutrition:
     aromaticAdjustment: -0.01
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 134.3
     nr: 157.4
     lim: 23
@@ -118,7 +118,7 @@ nutrition:
       - name: "red bell pepper"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 32
   processing:

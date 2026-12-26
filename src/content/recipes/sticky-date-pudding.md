@@ -223,8 +223,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 9.7
     nr: 24.9
     lim: 15.2
@@ -232,7 +232,7 @@ nutrition:
       satFat: 0.5
       freeSugar: 13.5
       sodium: 1.1
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "deglet noor dates"
         pct: 24
@@ -241,17 +241,17 @@ nutrition:
       - name: "frozen bananas"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 53
     copper: 30
     vitB6: 23
     magnesium: 16
+    niacin: 15
     phosphorus: 15
     pantothenicAcid: 13
     potassium: 12
     thiamin: 11
-    niacin: 11
   processing:
     minimallyProcessedPct: 98
     ultraProcessedPct: 0

@@ -154,8 +154,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 99.3
     nr: 125.8
     lim: 26.5
@@ -172,13 +172,14 @@ nutrition:
       - name: "broccoli florets"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 177
     manganese: 88
     calcium: 76
     copper: 61
     selenium: 44
+    niacin: 42
     magnesium: 34
     iron: 33
     vitE: 28

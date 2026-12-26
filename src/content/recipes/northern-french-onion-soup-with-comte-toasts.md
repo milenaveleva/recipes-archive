@@ -160,7 +160,7 @@ nutrition:
       satFat: 9.3
       freeSugar: 0.3
       sodium: 10.9
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "Comté cheese"
         pct: 30
@@ -169,11 +169,12 @@ nutrition:
       - name: "onions"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 57
     selenium: 45
     thiamin: 43
+    niacin: 41
     phosphorus: 36
     riboflavin: 34
     calcium: 34
@@ -182,10 +183,10 @@ nutrition:
     vitB6: 26
     zinc: 26
     vitB12: 22
-    niacin: 21
     magnesium: 20
     vitE: 18
     vitC: 17
+    vitA: 16
     vitK: 16
     iron: 13
     potassium: 13

@@ -207,7 +207,7 @@ nutrition:
     aromaticAdjustment: -0.003
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54.6
     nr: 64.3
     lim: 9.7
@@ -215,7 +215,7 @@ nutrition:
       satFat: 5.3
       freeSugar: 0
       sodium: 4.4
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "hot-smoked salmon"
         pct: 40
@@ -224,13 +224,13 @@ nutrition:
       - name: "toasted sesame oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 164
+    niacin: 77
     vitC: 70
     vitK: 64
     vitA: 59
-    niacin: 51
     vitB6: 44
     manganese: 38
     vitE: 36

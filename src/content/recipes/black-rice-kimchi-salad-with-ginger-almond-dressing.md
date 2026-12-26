@@ -194,7 +194,7 @@ nutrition:
     aromaticAdjustment: -0.007
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.8
     nr: 56.7
     lim: 4.9
@@ -211,14 +211,14 @@ nutrition:
       - name: "avocado, diced"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 210
     folate: 103
     vitK: 97
+    niacin: 86
     copper: 86
     vitC: 69
-    niacin: 59
     magnesium: 58
     phosphorus: 44
     riboflavin: 43

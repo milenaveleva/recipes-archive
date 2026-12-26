@@ -144,8 +144,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 104.8
     nr: 112.4
     lim: 7.5
@@ -162,7 +162,7 @@ nutrition:
       - name: "Brussels sprouts"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 233
     vitC: 115
@@ -170,11 +170,11 @@ nutrition:
     copper: 54
     folate: 44
     manganese: 39
+    niacin: 34
     potassium: 33
     iron: 32
     thiamin: 29
     magnesium: 25
-    niacin: 23
     pantothenicAcid: 23
     vitA: 21
     riboflavin: 21

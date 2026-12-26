@@ -131,7 +131,7 @@ nutrition:
     points: 11
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -146,7 +146,7 @@ nutrition:
       satFat: 3.2
       freeSugar: 7.7
       sodium: 0.1
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "ground almonds"
         pct: 35
@@ -155,7 +155,7 @@ nutrition:
       - name: "olive oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 30
     vitE: 26

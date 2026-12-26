@@ -168,11 +168,11 @@ nutrition:
       - name: "potatoes"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 224
+    niacin: 175
     vitK: 159
-    niacin: 121
     vitB6: 102
     vitC: 76
     manganese: 67

@@ -217,7 +217,7 @@ nutrition:
     points: 7
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -241,7 +241,7 @@ nutrition:
       - name: "molasses"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 78.9
     ultraProcessedPct: 0.6

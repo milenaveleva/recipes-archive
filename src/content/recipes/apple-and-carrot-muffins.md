@@ -81,39 +81,39 @@ nutrition:
     fat_g: 3.2
     satFat_g: 0.3
     carbs_g: 10.4
-    fiber_g: 1.5
+    fiber_g: 2
     sugar_g: 3.1
     sodium_mg: 86
-    availableCarb_g: 8.8
+    availableCarb_g: 8.6
   glycemic:
-    gi: 50
+    gi: 51
     gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 92
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 52
-    nr: 59.5
+    band: moderate
+    nrf: 54.4
+    nr: 62
     lim: 7.6
     penalties:
       satFat: 2.3
       freeSugar: 0.3
       sodium: 5
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "gluten-free rolled oats"
         pct: 42
@@ -122,7 +122,7 @@ nutrition:
       - name: "banana"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 23
     phosphorus: 12

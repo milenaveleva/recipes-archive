@@ -105,7 +105,7 @@ nutrition:
     satFat_g: 2.4
     carbs_g: 25.5
     fiber_g: 2
-    sugar_g: 9.4
+    sugar_g: 9.5
     sodium_mg: 5
     availableCarb_g: 23.5
   glycemic:
@@ -121,22 +121,22 @@ nutrition:
     points: 14
     category: general
     version: "2023"
-    coverage: 0.62
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: 1.6
-    nr: 24.9
-    lim: 23.3
+    score: 4
+    band: low
+    nrf: 8.1
+    nr: 25.2
+    lim: 17.1
     penalties:
       satFat: 6.8
-      freeSugar: 16.3
+      freeSugar: 10.2
       sodium: 0.1
-    coverage: 0.62
+    coverage: 1
     energySources:
       - name: "cocoa puffed crispbreads"
         pct: 35
@@ -145,7 +145,7 @@ nutrition:
       - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 28
     manganese: 20

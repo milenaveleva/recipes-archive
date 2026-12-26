@@ -127,7 +127,7 @@ nutrition:
       - name: "baby carrots"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 83
     vitK: 28
@@ -136,6 +136,7 @@ nutrition:
     manganese: 15
     vitE: 14
     potassium: 14
+    niacin: 13
     pantothenicAcid: 13
     vitB6: 12
     vitC: 11

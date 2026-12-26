@@ -133,7 +133,7 @@ nutrition:
     points: 12
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -146,10 +146,10 @@ nutrition:
     nr: 51.7
     lim: 26.2
     penalties:
-      satFat: 14
+      satFat: 11.9
       freeSugar: 0.8
       sodium: 11.4
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "eggs"
         pct: 29
@@ -158,13 +158,14 @@ nutrition:
       - name: "slices whole-grain sourdough bread"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 142
     riboflavin: 112
     manganese: 83
     vitC: 80
     vitB12: 76
+    niacin: 74
     choline: 74
     pantothenicAcid: 59
     phosphorus: 59
@@ -178,7 +179,6 @@ nutrition:
     copper: 39
     iron: 32
     folate: 30
-    niacin: 29
     magnesium: 24
     vitD: 16
     potassium: 14

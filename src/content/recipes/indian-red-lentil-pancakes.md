@@ -75,7 +75,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.8
     nr: 34.3
@@ -91,7 +91,7 @@ nutrition:
       - name: "rapeseed oil"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 25
     manganese: 19

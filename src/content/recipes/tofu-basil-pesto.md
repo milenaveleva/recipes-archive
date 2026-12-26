@@ -148,7 +148,7 @@ nutrition:
       - name: "white miso"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 66
     manganese: 40
@@ -157,6 +157,7 @@ nutrition:
     calcium: 25
     selenium: 24
     pantothenicAcid: 21
+    niacin: 20
     iron: 16
     zinc: 14
     magnesium: 13

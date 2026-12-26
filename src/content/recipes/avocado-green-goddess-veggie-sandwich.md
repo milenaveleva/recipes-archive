@@ -124,10 +124,10 @@ nutrition:
     fat_g: 17.1
     satFat_g: 2.8
     carbs_g: 33.1
-    fiber_g: 5.2
+    fiber_g: 7.1
     sugar_g: 5
     sodium_mg: 302
-    availableCarb_g: 27.8
+    availableCarb_g: 27.3
   glycemic:
     gi: 64
     gl: 17
@@ -141,22 +141,22 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.8
-    nr: 42.7
+    nrf: 36.3
+    nr: 46.2
     lim: 9.9
     penalties:
       satFat: 4.3
       freeSugar: 1.5
       sodium: 4.1
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
         pct: 50
@@ -165,15 +165,15 @@ nutrition:
       - name: "ripe avocado flesh"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 77
     manganese: 69
+    niacin: 31
     selenium: 31
     copper: 28
     thiamin: 26
-    vitE: 21
-    niacin: 20
+    vitE: 25
     magnesium: 20
     pantothenicAcid: 18
     riboflavin: 15

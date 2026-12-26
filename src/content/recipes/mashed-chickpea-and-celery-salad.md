@@ -118,7 +118,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.2
     nr: 40.8
@@ -134,12 +134,13 @@ nutrition:
       - name: "tahini"
         pct: 34
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 107
     copper: 62
     folate: 40
     thiamin: 34
+    niacin: 27
     phosphorus: 22
     zinc: 20
     riboflavin: 16
@@ -148,7 +149,6 @@ nutrition:
     pantothenicAcid: 14
     magnesium: 14
     vitC: 13
-    niacin: 11
     vitK: 10
     choline: 10
     calcium: 10

@@ -127,10 +127,10 @@ nutrition:
     fat_g: 14.6
     satFat_g: 3
     carbs_g: 39
-    fiber_g: 3.1
+    fiber_g: 3.5
     sugar_g: 19.8
     sodium_mg: 91
-    availableCarb_g: 35.4
+    availableCarb_g: 35.2
   glycemic:
     gi: 63
     gl: 22
@@ -138,28 +138,28 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 6
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 16.6
-    nr: 32.1
+    score: 5
+    band: moderate
+    nrf: 17.1
+    nr: 32.6
     lim: 15.5
     penalties:
       satFat: 4.7
       freeSugar: 9.6
       sodium: 1.3
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 29
@@ -168,11 +168,12 @@ nutrition:
       - name: "honey"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 42
     vitE: 31
     copper: 20
+    niacin: 18
     phosphorus: 18
     selenium: 17
     magnesium: 12

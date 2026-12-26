@@ -201,7 +201,7 @@ nutrition:
       - name: "delicata squash"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 145
     vitE: 62
@@ -214,7 +214,6 @@ nutrition:
     thiamin: 18
     folate: 17
     selenium: 17
-    niacin: 16
     pantothenicAcid: 16
     magnesium: 15
     potassium: 15

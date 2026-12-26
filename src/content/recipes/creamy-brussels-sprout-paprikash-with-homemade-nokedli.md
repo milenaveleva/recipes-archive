@@ -193,7 +193,7 @@ nutrition:
     points: -4
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
@@ -206,10 +206,10 @@ nutrition:
     nr: 85.6
     lim: 3.2
     penalties:
-      satFat: 2.6
+      satFat: 2.5
       freeSugar: 0
       sodium: 0.5
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 52
@@ -218,12 +218,13 @@ nutrition:
       - name: "Brussels sprouts"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 247
     vitC: 179
     manganese: 161
     copper: 68
+    niacin: 61
     selenium: 54
     vitE: 51
     thiamin: 44
@@ -231,11 +232,10 @@ nutrition:
     magnesium: 41
     phosphorus: 38
     zinc: 37
-    niacin: 36
     iron: 36
     riboflavin: 31
     folate: 29
-    vitA: 27
+    vitA: 28
     potassium: 26
     pantothenicAcid: 25
     choline: 21

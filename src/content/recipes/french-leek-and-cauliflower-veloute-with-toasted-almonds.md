@@ -151,7 +151,7 @@ nutrition:
       - name: "flaked almonds"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 66
     vitK: 62
@@ -162,6 +162,7 @@ nutrition:
     folate: 26
     riboflavin: 19
     magnesium: 19
+    niacin: 18
     pantothenicAcid: 18
     iron: 18
     thiamin: 14
@@ -169,7 +170,6 @@ nutrition:
     vitA: 13
     choline: 13
     phosphorus: 12
-    niacin: 10
     calcium: 10
   processing:
     minimallyProcessedPct: 78.6

@@ -139,7 +139,7 @@ nutrition:
     aromaticAdjustment: -0.004
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 138
     nr: 151.4
     lim: 13.4
@@ -147,7 +147,7 @@ nutrition:
       satFat: 0.4
       freeSugar: 9.8
       sodium: 3.2
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "carrots"
         pct: 37
@@ -156,7 +156,7 @@ nutrition:
       - name: "honey"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 20
     manganese: 11

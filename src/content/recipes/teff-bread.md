@@ -145,7 +145,7 @@ nutrition:
       - name: "pumpkin seeds"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 106
     copper: 32
@@ -153,6 +153,7 @@ nutrition:
     phosphorus: 23
     magnesium: 22
     iron: 17
+    niacin: 16
     zinc: 15
     selenium: 10
   processing:

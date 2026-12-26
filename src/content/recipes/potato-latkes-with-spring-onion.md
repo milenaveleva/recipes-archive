@@ -116,19 +116,19 @@ nutrition:
       - name: "eggs"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 34
     vitC: 31
     copper: 25
     manganese: 22
+    niacin: 21
     pantothenicAcid: 17
     potassium: 17
     vitK: 16
     choline: 15
     selenium: 15
     riboflavin: 13
-    niacin: 13
     phosphorus: 13
     thiamin: 12
     magnesium: 12

@@ -167,13 +167,14 @@ nutrition:
       - name: "basil mozzarella"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 52
     manganese: 50
     vitE: 33
     vitB12: 30
     vitC: 28
+    niacin: 28
     vitK: 26
     copper: 25
     vitB6: 21
@@ -183,7 +184,6 @@ nutrition:
     vitA: 17
     calcium: 16
     folate: 15
-    niacin: 14
     magnesium: 14
     thiamin: 11
     pantothenicAcid: 11

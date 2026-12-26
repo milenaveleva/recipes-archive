@@ -132,7 +132,7 @@ nutrition:
     satFat_g: 2.2
     carbs_g: 40.9
     fiber_g: 4.6
-    sugar_g: 13.3
+    sugar_g: 13.8
     sodium_mg: 257
     availableCarb_g: 36.3
   glycemic:
@@ -148,7 +148,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.81
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -156,14 +156,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 55.7
-    lim: 14.1
+    nrf: 43.1
+    nr: 55.9
+    lim: 12.8
     penalties:
       satFat: 3.3
-      freeSugar: 7.5
+      freeSugar: 6.1
       sodium: 3.4
-    coverage: 0.81
+    coverage: 1
     energySources:
       - name: "corn tortillas"
         pct: 35
@@ -172,14 +172,15 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 47
     folate: 31
+    niacin: 30
     vitC: 29
     magnesium: 22
     calcium: 21
-    vitE: 19
+    vitE: 20
     iron: 19
     phosphorus: 18
     manganese: 14

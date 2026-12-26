@@ -198,7 +198,7 @@ nutrition:
       - name: "ripe tomatoes"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 34
     vitK: 33
@@ -206,7 +206,7 @@ nutrition:
     vitB6: 17
     potassium: 15
     manganese: 15
-    niacin: 11
+    niacin: 14
     vitE: 10
     magnesium: 10
   processing:

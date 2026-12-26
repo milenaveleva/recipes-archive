@@ -187,7 +187,7 @@ nutrition:
       - name: "tomato passata"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 97
     manganese: 54
@@ -198,7 +198,6 @@ nutrition:
     potassium: 32
     vitC: 29
     thiamin: 29
-    niacin: 28
     magnesium: 23
     pantothenicAcid: 19
     phosphorus: 18

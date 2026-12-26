@@ -167,23 +167,23 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 8
-    band: high
-    nrf: 69.6
-    nr: 74
-    lim: 4.3
+    score: 7
+    band: moderate
+    nrf: 70
+    nr: 74.2
+    lim: 4.2
     penalties:
-      satFat: 2.8
+      satFat: 2.7
       freeSugar: 0
       sodium: 1.5
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 41
@@ -192,7 +192,7 @@ nutrition:
       - name: "mixed soup vegetables"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 100
     vitA: 96
@@ -200,11 +200,11 @@ nutrition:
     vitC: 49
     copper: 47
     vitE: 44
+    niacin: 41
     selenium: 38
     thiamin: 27
     phosphorus: 27
     magnesium: 26
-    niacin: 25
     vitB6: 25
     zinc: 24
     riboflavin: 21

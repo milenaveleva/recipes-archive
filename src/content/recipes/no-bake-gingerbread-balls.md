@@ -129,7 +129,7 @@ nutrition:
       satFat: 4.7
       freeSugar: 1.1
       sodium: 3.2
-    coverage: 0.44
+    coverage: 1
     energySources:
       - name: "sugar-free wholemeal biscuits"
         pct: 54

@@ -100,7 +100,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.9
     nr: 40.2
@@ -118,14 +118,14 @@ nutrition:
       - name: "Dutch-process cocoa powder"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 105
     vitB6: 96
     manganese: 95
+    niacin: 53
     magnesium: 52
     vitC: 39
-    niacin: 39
     potassium: 38
     pantothenicAcid: 34
     riboflavin: 28

@@ -72,8 +72,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 4.9
     nr: 30.1
     lim: 25.3
@@ -88,7 +88,7 @@ nutrition:
       - name: "chipotle chillies in adobo sauce"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 74.7
     ultraProcessedPct: 25.3

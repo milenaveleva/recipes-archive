@@ -124,7 +124,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.3
     nr: 43.6
@@ -142,13 +142,13 @@ nutrition:
       - name: "nutritional yeast flakes"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     thiamin: 175
     selenium: 172
     copper: 123
     manganese: 123
-    niacin: 74
+    niacin: 97
     vitK: 72
     riboflavin: 69
     pantothenicAcid: 65

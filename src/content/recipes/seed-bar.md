@@ -113,8 +113,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.7
     nr: 42.5
     lim: 22.8
@@ -131,7 +131,7 @@ nutrition:
       - name: "large unsweetened coconut flakes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 49
     manganese: 42
@@ -139,6 +139,7 @@ nutrition:
     vitE: 21
     thiamin: 15
     zinc: 15
+    niacin: 14
     phosphorus: 14
     iron: 11
     selenium: 10

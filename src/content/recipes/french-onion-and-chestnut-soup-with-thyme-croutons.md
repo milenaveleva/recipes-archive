@@ -142,7 +142,7 @@ nutrition:
       satFat: 3.3
       freeSugar: 0.2
       sodium: 8
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "chestnuts"
         pct: 25
@@ -151,15 +151,15 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 29
     folate: 23
     copper: 21
     thiamin: 19
     selenium: 18
-    niacin: 16
     vitB6: 16
+    iron: 14
     magnesium: 13
     potassium: 13
     riboflavin: 12

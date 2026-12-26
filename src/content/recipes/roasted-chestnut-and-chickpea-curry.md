@@ -190,7 +190,7 @@ nutrition:
       satFat: 6.9
       freeSugar: 0
       sodium: 1.5
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "brown basmati rice"
         pct: 41
@@ -199,15 +199,16 @@ nutrition:
       - name: "reduced-fat coconut milk"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 156
     copper: 87
-    niacin: 52
+    niacin: 72
+    iron: 47
     magnesium: 43
-    iron: 42
     folate: 41
     thiamin: 39
+    vitC: 35
     phosphorus: 35
     vitB6: 34
     pantothenicAcid: 33
@@ -216,7 +217,6 @@ nutrition:
     vitE: 25
     vitK: 24
     potassium: 22
-    vitC: 18
     riboflavin: 12
     choline: 10
   processing:

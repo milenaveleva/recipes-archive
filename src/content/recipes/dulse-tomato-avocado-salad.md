@@ -117,8 +117,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 90
     nr: 99.1
     lim: 9.1
@@ -135,7 +135,7 @@ nutrition:
       - name: "dulse"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 60
     vitC: 48
@@ -145,9 +145,9 @@ nutrition:
     folate: 27
     potassium: 27
     vitB6: 24
+    niacin: 22
     vitB12: 20
     vitE: 18
-    niacin: 17
     vitA: 16
     magnesium: 16
     iron: 15

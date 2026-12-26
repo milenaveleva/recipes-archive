@@ -235,7 +235,7 @@ nutrition:
       - name: "Yukon Gold potatoes"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 284
     vitC: 166
@@ -250,7 +250,6 @@ nutrition:
     folate: 25
     phosphorus: 24
     zinc: 21
-    niacin: 19
     pantothenicAcid: 18
     selenium: 16
     riboflavin: 14

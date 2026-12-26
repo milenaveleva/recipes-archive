@@ -145,7 +145,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
@@ -158,7 +158,7 @@ nutrition:
       satFat: 7.6
       freeSugar: 0.2
       sodium: 6.5
-    coverage: 0.66
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 38
@@ -167,7 +167,7 @@ nutrition:
       - name: "gorgonzola"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     phosphorus: 39
     magnesium: 37
@@ -175,6 +175,7 @@ nutrition:
     vitE: 27
     calcium: 24
     manganese: 24
+    vitE: 21
     riboflavin: 19
     vitA: 18
     vitB12: 17
@@ -184,7 +185,6 @@ nutrition:
     vitB6: 13
     iron: 13
     thiamin: 11
-    niacin: 10
     potassium: 10
   processing:
     minimallyProcessedPct: 77.2

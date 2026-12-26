@@ -189,13 +189,14 @@ nutrition:
       - name: "cornstarch"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 142
     calcium: 109
     vitC: 105
     copper: 102
     selenium: 67
+    niacin: 53
     vitE: 48
     vitK: 48
     iron: 38
@@ -207,7 +208,6 @@ nutrition:
     riboflavin: 29
     folate: 26
     potassium: 19
-    niacin: 13
     pantothenicAcid: 13
     vitA: 12
   processing:

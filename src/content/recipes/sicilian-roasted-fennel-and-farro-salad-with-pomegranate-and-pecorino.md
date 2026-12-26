@@ -130,7 +130,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.3
     nr: 44.4
@@ -148,12 +148,12 @@ nutrition:
       - name: "shelled plain pistachios"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 180
     manganese: 119
     copper: 76
-    niacin: 36
+    niacin: 56
     magnesium: 36
     zinc: 36
     phosphorus: 33

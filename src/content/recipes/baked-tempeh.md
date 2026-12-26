@@ -94,7 +94,7 @@ nutrition:
     aromaticAdjustment: -0.021
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.6
     nr: 67
     lim: 9.4
@@ -107,15 +107,15 @@ nutrition:
       - name: "tempeh"
         pct: 92
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 73
     manganese: 69
+    niacin: 46
     riboflavin: 35
     thiamin: 28
     phosphorus: 27
     magnesium: 23
-    niacin: 22
     vitK: 19
     vitB6: 19
     iron: 16

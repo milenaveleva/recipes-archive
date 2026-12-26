@@ -193,7 +193,7 @@ nutrition:
       - name: "mung bean sprouts"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 67
     vitK: 63
@@ -201,6 +201,7 @@ nutrition:
     vitC: 51
     magnesium: 38
     vitA: 36
+    niacin: 29
     phosphorus: 28
     folate: 26
     pantothenicAcid: 24
@@ -210,7 +211,6 @@ nutrition:
     zinc: 22
     vitB6: 21
     riboflavin: 19
-    niacin: 17
     vitE: 13
   processing:
     minimallyProcessedPct: 100

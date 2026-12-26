@@ -122,7 +122,7 @@ nutrition:
       satFat: 4
       freeSugar: 0.3
       sodium: 7
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 45
@@ -131,12 +131,14 @@ nutrition:
       - name: "smoked salmon"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 138
     vitB6: 106
     vitE: 93
     copper: 85
+    niacin: 82
+    vitE: 71
     potassium: 69
     manganese: 55
     vitK: 43

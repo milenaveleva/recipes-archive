@@ -112,13 +112,14 @@ nutrition:
       - name: "ripe mango"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 71
     vitB12: 63
     vitC: 61
     manganese: 57
     riboflavin: 49
+    niacin: 44
     selenium: 42
     phosphorus: 38
     calcium: 26
@@ -127,7 +128,6 @@ nutrition:
     pantothenicAcid: 22
     zinc: 22
     vitB6: 21
-    niacin: 19
     vitE: 15
     potassium: 15
     thiamin: 14

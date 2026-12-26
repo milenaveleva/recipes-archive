@@ -124,13 +124,13 @@ nutrition:
       - name: "portobello mushrooms"
         pct: 45
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 94
     copper: 75
     selenium: 70
+    niacin: 69
     pantothenicAcid: 64
-    niacin: 60
     vitB6: 37
     folate: 37
     vitK: 32

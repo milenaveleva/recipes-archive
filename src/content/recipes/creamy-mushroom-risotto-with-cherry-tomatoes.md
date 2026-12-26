@@ -122,13 +122,13 @@ nutrition:
       - name: "parmesan shavings"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 138
     copper: 84
+    niacin: 74
     pantothenicAcid: 62
     selenium: 58
-    niacin: 54
     phosphorus: 44
     magnesium: 36
     thiamin: 34

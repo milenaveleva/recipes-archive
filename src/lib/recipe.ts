@@ -352,7 +352,7 @@ function formatMilliliters(ml: number): string {
  * NRF 1–10, inflammation −2…+2, processing %). To read as one coherent wall they
  * are each normalized to a 1–10 rating where 1 = healthiest and 10 = least healthy
  * — lower is always better. Each metric's own good/medium/high bands land on
- * 1–3 / 4–6 / 7–10, so the shared `ratingTone` colour always agrees with the number,
+ * 1–3 / 4–6 / 7–10 (inflammation, whose bands do not, sets its tone from the band itself), so the dial colour always agrees with the band word,
  * and the ring fills with the rating (empty + green = great, full + red = poor). The
  * two "more is better" metrics — Nutri-Score and nutrient balance — are inverted onto
  * the same scale. Raw values are kept for display, not discarded.
@@ -596,7 +596,7 @@ type NutritionLike =
       } | null;
       nutriScore?: { grade?: string | null; coverage?: number | null } | null;
       inflammation?: { score?: number | null; band?: string | null } | null;
-      balance?: { score?: number | null; band?: string | null } | null;
+      balance?: { score?: number | null; band?: string | null; coverage?: number | null } | null;
       fodmap?: {
         rating?: number | null;
         load?: number | null;
@@ -624,6 +624,9 @@ function inflammationCaptionBand(band: string): string {
 
 /** Nutri-Score data coverage below which the dial carries a "low data" note. */
 export const NUTRI_LOW_DATA_COVERAGE = 0.9;
+/** Nutrient-density coverage (share of the dish's energy reporting every scored nutrient)
+ *  below which the dial carries the same "low data" note. */
+export const BALANCE_LOW_DATA_COVERAGE = 0.9;
 
 /** GI display value: an estimate, so rounded to the nearest 5 (no false precision). */
 export function giEstimateLabel(gi: number): string {
@@ -667,6 +670,7 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
 
   const measured = gly?.measuredGiPct;
   const lowData = nutri?.coverage != null && nutri.coverage < NUTRI_LOW_DATA_COVERAGE;
+  const balanceLowData = bal?.coverage != null && bal.coverage < BALANCE_LOW_DATA_COVERAGE;
   const inflamBand = inflam?.band ?? (inflam?.score != null ? inflammationBandOf(inflam.score) : null);
 
   return [
@@ -706,8 +710,11 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
       key: 'balance',
       label: 'Nutrient Density',
       blurb:
-        'Nutrient density (native NRF9.3, 1–10, where more is denser): nine nutrients to encourage — protein, fibre, vitamins A, C and E, calcium, iron, potassium, magnesium — minus three to limit (saturated fat, free sugars, sodium), per 100 kcal of the finished dish, ranked against this archive’s recipes. Energy-dense foods such as nuts and oils dilute it per calorie. Inverted here to 1 (best) … 10 so every dial reads the same way — lower is better. An estimate.',
-      ...dial(ba, bal?.band ? `${bal.band[0].toUpperCase()}${bal.band.slice(1)} nutrient density` : undefined),
+        'Nutrient density (NRF9.3 per 100 kcal of the finished dish): nine nutrients to encourage — protein, fibre, vitamins A, C and E, calcium, iron, potassium, magnesium — as shares of their FDA Daily Values, minus three to limit (saturated fat, free sugars standing in for added sugar, sodium) as shares of their limits. The bands are fixed by those reference values, not by other recipes: a dish that gives exactly its calorie share of every Daily Value while sitting exactly at every limit reads 5 here; 1–3 means at least twice that share, 7–10 under about 0.7 of it. Energy-dense foods such as nuts and oils dilute it per calorie. The index is validated for foods and diets, not for dishes; the dish is scored as one food. Shown as 1 (best) to 10 — lower is better. An estimate.' +
+        (balanceLowData
+          ? ` Low data: only ${Math.round(bal!.coverage! * 100)}% of the dish’s calories report every scored nutrient. A missing nutrient to encourage counts as zero and a missing one to limit is estimated from the other ingredients, so the score is less certain and more likely too low than too high.`
+          : ''),
+      ...dial(ba, bal?.band ? `${bal.band[0].toUpperCase()}${bal.band.slice(1)} nutrient density${balanceLowData ? ' · low data' : ''}` : undefined),
     },
     {
       key: 'inflam',

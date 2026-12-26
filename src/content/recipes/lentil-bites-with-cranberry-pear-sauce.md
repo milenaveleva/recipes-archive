@@ -231,11 +231,12 @@ nutrition:
       - name: "lentils"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 62
     copper: 61
     manganese: 60
+    niacin: 21
     riboflavin: 20
     pantothenicAcid: 18
     selenium: 18
@@ -243,7 +244,6 @@ nutrition:
     thiamin: 15
     vitB6: 14
     magnesium: 14
-    niacin: 13
     folate: 13
     phosphorus: 13
     zinc: 13

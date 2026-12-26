@@ -108,8 +108,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 67.6
     nr: 76.1
     lim: 8.5
@@ -124,7 +124,7 @@ nutrition:
       - name: "zucchini"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 74
     pantothenicAcid: 50
@@ -133,9 +133,9 @@ nutrition:
     vitB6: 39
     vitK: 38
     riboflavin: 27
+    niacin: 27
     potassium: 25
     vitE: 23
-    niacin: 22
     manganese: 21
     vitA: 20
     thiamin: 16

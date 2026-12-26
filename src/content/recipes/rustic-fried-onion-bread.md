@@ -118,7 +118,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.4
     nr: 39.3
@@ -136,9 +136,10 @@ nutrition:
       - name: "onions"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 41
+    niacin: 15
     copper: 14
     magnesium: 12
     thiamin: 11

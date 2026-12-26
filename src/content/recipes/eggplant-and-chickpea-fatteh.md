@@ -189,11 +189,12 @@ nutrition:
       - name: "whole-wheat pitas"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 220
     copper: 118
     selenium: 71
+    niacin: 68
     thiamin: 59
     folate: 52
     vitE: 50
@@ -204,7 +205,6 @@ nutrition:
     magnesium: 40
     vitB6: 37
     iron: 37
-    niacin: 34
     vitB12: 31
     vitK: 30
     potassium: 26

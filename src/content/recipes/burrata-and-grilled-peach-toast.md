@@ -119,15 +119,15 @@ nutrition:
       - name: "peaches"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 40
+    niacin: 34
     selenium: 26
     copper: 23
     thiamin: 22
     vitA: 20
     folate: 19
-    niacin: 18
     calcium: 15
     vitE: 13
     riboflavin: 13

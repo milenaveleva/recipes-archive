@@ -159,9 +159,10 @@ nutrition:
       - name: "peeled prawns"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 95
+    niacin: 54
     copper: 35
     manganese: 31
     vitE: 30

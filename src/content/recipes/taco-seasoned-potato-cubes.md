@@ -102,7 +102,7 @@ nutrition:
     aromaticAdjustment: -0.007
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65.4
     nr: 65.9
     lim: 0.6
@@ -115,14 +115,14 @@ nutrition:
       - name: "red potatoes"
         pct: 98
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 39
     vitB6: 39
     copper: 28
     potassium: 21
+    niacin: 20
     manganese: 16
-    niacin: 15
     thiamin: 13
     magnesium: 13
     pantothenicAcid: 12

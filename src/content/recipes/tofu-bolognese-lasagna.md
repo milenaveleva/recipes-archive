@@ -320,8 +320,8 @@ nutrition:
     aromaticAdjustment: -0.009
   balance:
     score: 7
-    band: high
-    nrf: 61.6
+    band: moderate
+    nrf: 61.7
     nr: 70.2
     lim: 8.6
     penalties:
@@ -337,13 +337,13 @@ nutrition:
       - name: "low-sodium marinara sauce"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 122
     manganese: 112
+    niacin: 99
     selenium: 79
     thiamin: 71
-    niacin: 66
     calcium: 60
     magnesium: 45
     vitB6: 40

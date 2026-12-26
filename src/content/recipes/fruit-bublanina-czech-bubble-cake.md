@@ -152,14 +152,14 @@ nutrition:
       - name: "cherries"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 49
     copper: 23
     phosphorus: 19
     selenium: 19
+    niacin: 17
     thiamin: 12
-    niacin: 11
     magnesium: 11
     zinc: 11
     iron: 10

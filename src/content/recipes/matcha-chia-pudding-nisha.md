@@ -134,8 +134,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.1
     nr: 54.8
     lim: 7.7
@@ -152,7 +152,7 @@ nutrition:
       - name: "Medjool dates"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 160
     manganese: 103
@@ -160,9 +160,9 @@ nutrition:
     magnesium: 61
     phosphorus: 44
     zinc: 40
+    niacin: 38
     iron: 34
     thiamin: 26
-    niacin: 22
     folate: 20
     vitE: 18
     vitB6: 18

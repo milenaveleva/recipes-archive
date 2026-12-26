@@ -111,10 +111,10 @@ nutrition:
     fat_g: 10.7
     satFat_g: 1.5
     carbs_g: 18
-    fiber_g: 4.5
+    fiber_g: 4.6
     sugar_g: 2.6
     sodium_mg: 52
-    availableCarb_g: 13.5
+    availableCarb_g: 13.4
   glycemic:
     gi: 39
     gl: 5
@@ -128,7 +128,7 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -144,14 +144,14 @@ nutrition:
       satFat: 3.9
       freeSugar: 0.8
       sodium: 1.2
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 48
       - name: "red kidney beans"
         pct: 39
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 141
     vitC: 17
@@ -160,6 +160,7 @@ nutrition:
     copper: 16
     manganese: 16
     iron: 12
+    niacin: 10
   processing:
     minimallyProcessedPct: 98.1
     ultraProcessedPct: 0

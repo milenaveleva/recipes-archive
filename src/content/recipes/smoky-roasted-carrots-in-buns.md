@@ -205,18 +205,20 @@ nutrition:
       satFat: 1
       freeSugar: 5.1
       sodium: 9.6
-    coverage: 0.63
+    coverage: 1
     energySources:
       - name: "gluten-free hot-dog buns"
         pct: 74
       - name: "carrots"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 74
     vitC: 12
     vitK: 12
+    niacin: 11
+    magnesium: 11
     vitB6: 10
     potassium: 10
   processing:

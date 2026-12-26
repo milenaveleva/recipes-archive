@@ -105,27 +105,27 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37
-    nr: 42
+    nrf: 37.1
+    nr: 42.1
     lim: 5
     penalties:
       satFat: 1.6
       freeSugar: 0
       sodium: 3.4
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 67
       - name: "canned tuna in oil"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 183
     manganese: 111
-    niacin: 70
+    niacin: 98
     copper: 53
     vitK: 52
     vitB12: 46

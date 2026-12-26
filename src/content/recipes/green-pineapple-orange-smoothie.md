@@ -119,8 +119,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 95.3
     nr: 103.5
     lim: 8.1
@@ -137,7 +137,7 @@ nutrition:
       - name: "pineapple chunks"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 182
     manganese: 166
@@ -147,11 +147,11 @@ nutrition:
     thiamin: 45
     vitE: 41
     folate: 40
+    niacin: 39
     phosphorus: 39
     riboflavin: 31
     zinc: 28
     vitB6: 27
-    niacin: 25
     iron: 24
     potassium: 21
     vitA: 18

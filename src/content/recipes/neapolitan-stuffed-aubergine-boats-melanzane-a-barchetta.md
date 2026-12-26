@@ -168,7 +168,7 @@ nutrition:
       satFat: 11.4
       freeSugar: 0.3
       sodium: 7.6
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "mozzarella"
         pct: 25
@@ -177,15 +177,17 @@ nutrition:
       - name: "aubergines"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 53
     copper: 40
+    niacin: 36
     vitK: 31
     riboflavin: 27
     calcium: 27
     vitE: 26
     vitC: 25
+    vitE: 24
     phosphorus: 24
     pantothenicAcid: 22
     vitB6: 22
@@ -194,7 +196,6 @@ nutrition:
     potassium: 20
     magnesium: 19
     thiamin: 18
-    niacin: 18
     vitB12: 18
     iron: 18
     selenium: 18

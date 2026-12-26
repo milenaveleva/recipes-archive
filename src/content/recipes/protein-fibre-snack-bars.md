@@ -109,7 +109,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
@@ -124,7 +124,7 @@ nutrition:
       satFat: 4.6
       freeSugar: 3.9
       sodium: 0.5
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "crunchy peanut butter"
         pct: 44
@@ -133,7 +133,7 @@ nutrition:
       - name: "vanilla protein powder"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 30
     niacin: 19

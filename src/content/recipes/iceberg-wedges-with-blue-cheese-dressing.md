@@ -180,7 +180,7 @@ nutrition:
       satFat: 15.3
       freeSugar: 0.3
       sodium: 6.6
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "gorgonzola"
         pct: 52
@@ -189,7 +189,7 @@ nutrition:
       - name: "slices whole-wheat sandwich bread"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 36
     manganese: 25

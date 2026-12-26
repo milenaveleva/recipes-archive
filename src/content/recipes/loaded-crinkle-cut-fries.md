@@ -235,17 +235,17 @@ nutrition:
       - name: "black beans, dry, soaked and cooked, to serve"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 128
     vitB6: 115
     copper: 100
     potassium: 68
+    niacin: 67
     manganese: 65
     vitA: 64
     vitK: 50
     thiamin: 50
-    niacin: 48
     magnesium: 44
     iron: 41
     pantothenicAcid: 40

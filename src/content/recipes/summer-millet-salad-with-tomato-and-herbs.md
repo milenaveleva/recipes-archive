@@ -190,13 +190,14 @@ nutrition:
       - name: "tomatoes"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 76
     vitK: 48
     vitA: 12
     vitE: 12
     vitB6: 11
+    niacin: 10
     iron: 10
     magnesium: 10
   processing:

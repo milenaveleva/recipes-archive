@@ -213,7 +213,7 @@ nutrition:
       - name: "black beans"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 264
     copper: 166
@@ -223,12 +223,12 @@ nutrition:
     manganese: 106
     potassium: 70
     thiamin: 63
+    niacin: 60
     folate: 54
     riboflavin: 45
     magnesium: 45
     vitK: 43
     phosphorus: 43
-    niacin: 39
     iron: 36
     zinc: 32
     vitE: 30

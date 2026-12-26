@@ -222,7 +222,7 @@ nutrition:
       - name: "avocado, diced"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 223
     vitA: 122
@@ -231,6 +231,7 @@ nutrition:
     copper: 80
     thiamin: 48
     vitB6: 41
+    niacin: 40
     vitC: 38
     magnesium: 32
     potassium: 32
@@ -239,7 +240,6 @@ nutrition:
     pantothenicAcid: 30
     iron: 29
     zinc: 26
-    niacin: 24
     calcium: 14
     choline: 13
     vitE: 10

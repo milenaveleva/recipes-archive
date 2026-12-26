@@ -101,8 +101,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 87.8
     nr: 110.4
     lim: 22.6
@@ -110,7 +110,7 @@ nutrition:
       satFat: 1.5
       freeSugar: 15
       sodium: 6.1
-    coverage: 0.99
+    coverage: 0.95
     energySources:
       - name: "frozen mango"
         pct: 50
@@ -119,7 +119,7 @@ nutrition:
       - name: "Medjool date"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 82
     copper: 39
@@ -130,11 +130,11 @@ nutrition:
     vitB6: 19
     iron: 19
     riboflavin: 18
+    niacin: 15
     vitA: 12
     thiamin: 12
     pantothenicAcid: 12
     vitE: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -136,7 +136,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.7
     nr: 45.9
@@ -154,11 +154,11 @@ nutrition:
       - name: "large raw prawns"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 101
     vitC: 60
-    niacin: 36
+    niacin: 52
     magnesium: 31
     copper: 31
     thiamin: 30

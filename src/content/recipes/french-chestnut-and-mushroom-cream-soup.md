@@ -160,7 +160,7 @@ nutrition:
       satFat: 2.7
       freeSugar: 0.2
       sodium: 8.8
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "crusty whole-wheat baguette"
         pct: 33
@@ -169,12 +169,12 @@ nutrition:
       - name: "cooked chestnuts"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 90
     copper: 89
     riboflavin: 64
-    niacin: 50
+    niacin: 62
     thiamin: 41
     folate: 38
     pantothenicAcid: 36
@@ -184,6 +184,7 @@ nutrition:
     potassium: 21
     zinc: 21
     magnesium: 17
+    iron: 16
     manganese: 15
   processing:
     minimallyProcessedPct: 31.7

@@ -137,15 +137,15 @@ nutrition:
       - name: "Medjool date"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 69
     copper: 52
     magnesium: 42
     phosphorus: 27
+    niacin: 26
     thiamin: 22
     zinc: 19
-    niacin: 15
     iron: 15
     potassium: 12
     vitB6: 11

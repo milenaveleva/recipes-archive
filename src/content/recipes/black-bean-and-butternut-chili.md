@@ -178,40 +178,40 @@ nutrition:
     fat_g: 9.4
     satFat_g: 1.7
     carbs_g: 65.4
-    fiber_g: 15.8
+    fiber_g: 17.5
     sugar_g: 12
     sodium_mg: 184
-    availableCarb_g: 49.6
+    availableCarb_g: 47.9
   glycemic:
-    gi: 37
+    gi: 38
     gl: 18
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 28
   nutriScore:
     grade: A
     points: -7
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
-    score: 9
-    band: excellent
-    nrf: 90.8
-    nr: 95.7
-    lim: 5
+    score: 8
+    band: high
+    nrf: 97.6
+    nr: 102.1
+    lim: 4.5
     penalties:
-      satFat: 2.7
+      satFat: 2.3
       freeSugar: 0.1
       sodium: 2.1
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "black beans"
         pct: 42
@@ -220,23 +220,23 @@ nutrition:
       - name: "butternut squash"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 81
+    vitA: 83
     copper: 73
+    vitC: 55
     manganese: 48
     folate: 45
-    vitC: 42
     thiamin: 39
+    niacin: 39
     iron: 37
     vitB6: 36
     magnesium: 35
     potassium: 35
-    vitE: 30
+    vitE: 33
     vitK: 30
     pantothenicAcid: 29
     phosphorus: 25
-    niacin: 23
     riboflavin: 18
     zinc: 17
     calcium: 16

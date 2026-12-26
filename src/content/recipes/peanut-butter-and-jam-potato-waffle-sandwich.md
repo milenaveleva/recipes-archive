@@ -75,15 +75,15 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 59.3
-    nr: 64.8
+    band: moderate
+    nrf: 59.4
+    nr: 64.9
     lim: 5.5
     penalties:
       satFat: 1.8
       freeSugar: 3.4
       sodium: 0.3
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 72
@@ -92,12 +92,12 @@ nutrition:
       - name: "fruit-only jam"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 144
     vitB6: 80
     copper: 60
-    niacin: 41
+    niacin: 55
     potassium: 39
     manganese: 39
     magnesium: 30

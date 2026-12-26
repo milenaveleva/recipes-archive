@@ -109,11 +109,12 @@ nutrition:
       - name: "pecorino"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 55
     vitE: 35
     calcium: 23
+    niacin: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 68.1

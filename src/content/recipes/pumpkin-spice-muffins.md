@@ -216,12 +216,13 @@ nutrition:
       - name: "gluten-free oat flour"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 72
     vitA: 18
     phosphorus: 18
     copper: 17
+    niacin: 15
     thiamin: 14
     vitE: 13
     magnesium: 13

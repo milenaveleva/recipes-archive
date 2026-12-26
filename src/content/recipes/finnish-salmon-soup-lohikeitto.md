@@ -141,10 +141,10 @@ nutrition:
       - name: "fish stock"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 98
-    niacin: 67
+    niacin: 93
     vitA: 54
     vitE: 45
     vitB6: 44

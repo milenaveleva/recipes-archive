@@ -143,8 +143,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 5.5
     nr: 25.2
     lim: 19.7
@@ -161,7 +161,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 94.8
     ultraProcessedPct: 4.6

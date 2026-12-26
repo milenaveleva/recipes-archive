@@ -103,8 +103,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 96.5
     nr: 115.1
     lim: 18.6
@@ -121,7 +121,7 @@ nutrition:
       - name: "dried thyme"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     iron: 12
     vitK: 10

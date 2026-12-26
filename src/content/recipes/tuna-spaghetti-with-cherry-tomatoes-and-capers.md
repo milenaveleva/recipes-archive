@@ -159,11 +159,11 @@ nutrition:
       - name: "anchovy fillets in oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 235
+    niacin: 149
     manganese: 118
-    niacin: 108
     vitB12: 84
     copper: 72
     phosphorus: 45

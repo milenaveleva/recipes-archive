@@ -144,7 +144,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.3
     nr: 61.7
@@ -162,7 +162,7 @@ nutrition:
       - name: "whole-wheat croutons"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 56
     selenium: 46
@@ -170,6 +170,7 @@ nutrition:
     folate: 33
     riboflavin: 32
     vitB12: 29
+    niacin: 27
     choline: 24
     calcium: 21
     pantothenicAcid: 20
@@ -178,7 +179,6 @@ nutrition:
     iron: 13
     zinc: 12
     copper: 12
-    niacin: 10
     vitB6: 10
   processing:
     minimallyProcessedPct: 50.4

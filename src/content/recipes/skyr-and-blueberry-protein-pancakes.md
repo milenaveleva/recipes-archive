@@ -102,7 +102,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.9
     nr: 42.6
@@ -120,12 +120,13 @@ nutrition:
       - name: "plain skyr"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 79
     manganese: 59
     riboflavin: 55
     vitB12: 42
+    niacin: 33
     phosphorus: 29
     copper: 28
     choline: 26

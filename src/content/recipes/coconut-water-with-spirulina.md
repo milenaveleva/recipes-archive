@@ -63,8 +63,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 67.8
     nr: 121.5
     lim: 53.7
@@ -79,7 +79,7 @@ nutrition:
       - name: "spirulina powder"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 37
     manganese: 31

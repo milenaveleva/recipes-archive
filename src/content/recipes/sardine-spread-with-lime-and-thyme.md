@@ -129,7 +129,7 @@ nutrition:
     aromaticAdjustment: -0.017
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.3
     nr: 65.9
     lim: 9.7
@@ -146,13 +146,13 @@ nutrition:
       - name: "shallot"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 149
     selenium: 39
+    niacin: 30
     calcium: 18
     phosphorus: 17
-    niacin: 14
     copper: 11
     vitD: 10
     iron: 10

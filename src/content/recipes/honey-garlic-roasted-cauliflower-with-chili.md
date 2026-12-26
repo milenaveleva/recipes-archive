@@ -154,8 +154,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 87.4
     nr: 99.1
     lim: 11.7
@@ -172,7 +172,7 @@ nutrition:
       - name: "egg"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 121
     vitE: 49
@@ -183,6 +183,7 @@ nutrition:
     choline: 31
     riboflavin: 24
     manganese: 24
+    niacin: 20
     potassium: 19
     copper: 19
     selenium: 18
@@ -190,7 +191,6 @@ nutrition:
     phosphorus: 14
     iron: 13
     thiamin: 12
-    niacin: 11
     magnesium: 11
     zinc: 11
   processing:

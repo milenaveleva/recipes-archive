@@ -88,20 +88,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 62.3
-    nr: 70.8
+    band: moderate
+    nrf: 68.4
+    nr: 76.9
     lim: 8.5
     penalties:
       satFat: 0
       freeSugar: 8.2
       sodium: 0.3
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "Medjool dates"
         pct: 63
@@ -110,18 +110,19 @@ nutrition:
       - name: "fresh blackberries"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 110
     copper: 48
     manganese: 35
     iron: 27
+    magnesium: 23
+    vitE: 19
     potassium: 19
     pantothenicAcid: 18
+    niacin: 17
     vitK: 16
-    magnesium: 14
     vitB6: 13
-    niacin: 12
     calcium: 12
   processing:
     minimallyProcessedPct: 100

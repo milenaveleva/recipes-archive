@@ -169,7 +169,7 @@ nutrition:
       satFat: 17
       freeSugar: 6.7
       sodium: 1.9
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "plant-based mascarpone alternative"
         pct: 43
@@ -178,13 +178,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 55
     manganese: 21
     vitE: 19
     vitA: 18
     copper: 12
+    niacin: 11
     phosphorus: 10
   processing:
     minimallyProcessedPct: 24.2

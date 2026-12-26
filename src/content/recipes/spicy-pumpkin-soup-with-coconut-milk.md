@@ -116,7 +116,7 @@ nutrition:
       - name: "pumpkin, trimmed weight"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 90
     copper: 41
@@ -126,11 +126,11 @@ nutrition:
     iron: 19
     riboflavin: 18
     potassium: 17
+    niacin: 14
     pantothenicAcid: 14
     magnesium: 12
     thiamin: 11
     phosphorus: 11
-    niacin: 10
     vitB6: 10
   processing:
     minimallyProcessedPct: 53.8

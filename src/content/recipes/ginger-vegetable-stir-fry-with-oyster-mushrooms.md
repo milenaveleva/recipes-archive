@@ -149,7 +149,7 @@ nutrition:
     satFat_g: 2.7
     carbs_g: 20.4
     fiber_g: 5.8
-    sugar_g: 7.9
+    sugar_g: 9.6
     sodium_mg: 712
     availableCarb_g: 14.4
   glycemic:
@@ -165,23 +165,23 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.81
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 8
-    band: high
-    nrf: 68.5
-    nr: 82.2
+    score: 7
+    band: moderate
+    nrf: 68.9
+    nr: 82.6
     lim: 13.7
     penalties:
       satFat: 4.1
       freeSugar: 0
       sodium: 9.6
-    coverage: 0.81
+    coverage: 1
     energySources:
       - name: "canola oil"
         pct: 39
@@ -190,17 +190,17 @@ nutrition:
       - name: "mung bean sprouts"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 101
     vitK: 58
     copper: 46
-    vitA: 42
+    vitA: 43
+    niacin: 36
     riboflavin: 34
     manganese: 32
     vitE: 30
     vitB6: 30
-    niacin: 27
     pantothenicAcid: 26
     folate: 22
     thiamin: 18

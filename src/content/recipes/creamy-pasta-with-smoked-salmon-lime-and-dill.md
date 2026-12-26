@@ -152,16 +152,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.2
-    nr: 49.6
+    nrf: 36
+    nr: 51.5
     lim: 15.4
     penalties:
       satFat: 2.5
       freeSugar: 0.4
       sodium: 12.5
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 57
@@ -170,14 +170,14 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 204
     manganese: 129
     selenium: 116
+    niacin: 75
     copper: 61
-    niacin: 42
-    magnesium: 33
+    magnesium: 36
     folate: 30
     vitA: 29
     riboflavin: 29
@@ -186,10 +186,10 @@ nutrition:
     iron: 26
     phosphorus: 26
     pantothenicAcid: 23
+    vitE: 20
     vitB6: 19
     potassium: 17
     vitC: 16
-    vitE: 15
     calcium: 11
   processing:
     minimallyProcessedPct: 70.9

@@ -157,7 +157,7 @@ nutrition:
     aromaticAdjustment: -0.001
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 53.3
     nr: 67.9
     lim: 14.6
@@ -174,7 +174,7 @@ nutrition:
       - name: "avocado"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 79
     vitC: 69
@@ -186,6 +186,7 @@ nutrition:
     vitE: 39
     copper: 39
     vitB12: 38
+    niacin: 36
     phosphorus: 30
     vitB6: 29
     folate: 29
@@ -194,7 +195,6 @@ nutrition:
     iron: 17
     manganese: 17
     potassium: 16
-    niacin: 15
     thiamin: 12
     magnesium: 12
     vitD: 10

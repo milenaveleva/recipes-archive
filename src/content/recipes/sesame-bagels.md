@@ -166,7 +166,7 @@ nutrition:
       - name: "coconut flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 104
     copper: 90
@@ -178,7 +178,6 @@ nutrition:
     zinc: 24
     calcium: 16
     thiamin: 15
-    niacin: 13
     vitB6: 12
     vitK: 11
     potassium: 11

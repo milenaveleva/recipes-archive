@@ -148,7 +148,7 @@ nutrition:
     points: 12
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -163,7 +163,7 @@ nutrition:
       satFat: 7.3
       freeSugar: 4.9
       sodium: 0.3
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 47
@@ -172,7 +172,7 @@ nutrition:
       - name: "light brown sugar"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 36
     manganese: 12

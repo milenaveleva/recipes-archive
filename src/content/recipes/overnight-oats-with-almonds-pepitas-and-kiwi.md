@@ -152,7 +152,7 @@ nutrition:
       - name: "kiwi fruit"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 78
     manganese: 65
@@ -160,6 +160,7 @@ nutrition:
     magnesium: 39
     vitK: 29
     vitE: 26
+    niacin: 21
     iron: 21
     phosphorus: 19
     riboflavin: 15

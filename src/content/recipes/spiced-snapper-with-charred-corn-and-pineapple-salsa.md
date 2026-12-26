@@ -136,7 +136,7 @@ nutrition:
     satFat_g: 0.9
     carbs_g: 89.1
     fiber_g: 5.1
-    sugar_g: 12.9
+    sugar_g: 14.6
     sodium_mg: 108
     availableCarb_g: 84.1
   glycemic:
@@ -152,7 +152,7 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -160,15 +160,15 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 7
-    band: high
-    nrf: 58.2
-    nr: 59.8
+    band: moderate
+    nrf: 62.2
+    nr: 63.8
     lim: 1.6
     penalties:
       satFat: 0.8
       freeSugar: 0.1
       sodium: 0.8
-    coverage: 0.53
+    coverage: 1
     energySources:
       - name: "brown rice"
         pct: 50
@@ -177,25 +177,25 @@ nutrition:
       - name: "fresh pineapple"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 169
     vitC: 163
     selenium: 105
     vitD: 69
     manganese: 63
+    niacin: 54
     vitB6: 53
+    magnesium: 40
     pantothenicAcid: 31
     phosphorus: 29
     copper: 29
     potassium: 23
+    vitE: 22
     choline: 21
-    magnesium: 21
     thiamin: 20
-    vitE: 18
     folate: 15
     iron: 15
-    niacin: 13
     riboflavin: 10
     zinc: 10
   processing:

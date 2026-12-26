@@ -91,7 +91,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.7
     nr: 42.2
@@ -109,7 +109,7 @@ nutrition:
       - name: "rolled oats"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 44
     selenium: 22
@@ -119,6 +119,7 @@ nutrition:
     thiamin: 17
     riboflavin: 16
     magnesium: 16
+    niacin: 15
   processing:
     minimallyProcessedPct: 78.5
     ultraProcessedPct: 0

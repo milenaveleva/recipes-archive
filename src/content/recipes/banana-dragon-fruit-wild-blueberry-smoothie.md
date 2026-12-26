@@ -100,16 +100,16 @@ nutrition:
       - name: "red dragon fruit"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 381
     vitB6: 58
     vitC: 36
     magnesium: 30
     potassium: 29
+    niacin: 27
     pantothenicAcid: 26
     copper: 26
-    niacin: 23
     folate: 23
     zinc: 23
     thiamin: 20

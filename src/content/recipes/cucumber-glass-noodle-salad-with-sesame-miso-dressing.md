@@ -127,16 +127,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 24.6
-    nr: 34.6
+    score: 5
+    band: moderate
+    nrf: 24.7
+    nr: 34.7
     lim: 10
     penalties:
       satFat: 2.5
       freeSugar: 3.6
       sodium: 3.8
-    coverage: 0.71
+    coverage: 1
     energySources:
       - name: "sweet potato glass noodles"
         pct: 37
@@ -145,13 +145,14 @@ nutrition:
       - name: "toasted sesame oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     folate: 29
     copper: 22
     manganese: 19
     vitC: 17
     vitK: 16
+    niacin: 11
     iron: 11
     riboflavin: 10
     magnesium: 10

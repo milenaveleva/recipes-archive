@@ -218,13 +218,13 @@ nutrition:
       - name: "French lentils"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 160
     manganese: 120
     vitC: 91
+    niacin: 86
     copper: 81
-    niacin: 55
     thiamin: 49
     zinc: 47
     magnesium: 45

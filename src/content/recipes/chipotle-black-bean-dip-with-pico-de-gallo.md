@@ -202,20 +202,20 @@ nutrition:
       - name: "tomato salsa"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 54
     vitC: 42
     manganese: 38
     folate: 31
     thiamin: 30
+    niacin: 30
     vitB6: 26
     iron: 26
     potassium: 26
     magnesium: 22
     phosphorus: 21
     vitK: 18
-    niacin: 16
     vitE: 15
     zinc: 13
     pantothenicAcid: 12

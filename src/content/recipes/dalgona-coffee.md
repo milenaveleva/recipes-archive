@@ -110,9 +110,10 @@ nutrition:
       - name: "instant coffee granules"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 15
+    niacin: 11
   processing:
     minimallyProcessedPct: 46.4
     ultraProcessedPct: 0

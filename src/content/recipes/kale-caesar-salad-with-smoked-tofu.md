@@ -174,7 +174,7 @@ nutrition:
       satFat: 8.5
       freeSugar: 1.2
       sodium: 7
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "smoked tofu"
         pct: 28
@@ -183,7 +183,7 @@ nutrition:
       - name: "vegan parmesan"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 170
     manganese: 91
@@ -191,6 +191,7 @@ nutrition:
     vitC: 49
     magnesium: 43
     copper: 42
+    niacin: 32
     phosphorus: 30
     zinc: 23
     riboflavin: 21

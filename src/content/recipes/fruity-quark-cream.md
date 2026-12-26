@@ -98,8 +98,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.2
     nr: 58.8
     lim: 11.7
@@ -116,11 +116,12 @@ nutrition:
       - name: "blossom honey"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 25
     vitE: 19
     manganese: 12
+    niacin: 10
   processing:
     minimallyProcessedPct: 48.9
     ultraProcessedPct: 51.1

@@ -95,7 +95,7 @@ nutrition:
       satFat: 17.5
       freeSugar: 11.5
       sodium: 0.4
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "egg yolks"
         pct: 46
@@ -104,7 +104,7 @@ nutrition:
       - name: "honey"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     choline: 21
     selenium: 17

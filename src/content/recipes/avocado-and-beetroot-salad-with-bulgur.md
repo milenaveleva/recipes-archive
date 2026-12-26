@@ -119,8 +119,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.9
     nr: 36.7
     lim: 10.8
@@ -137,14 +137,14 @@ nutrition:
       - name: "hummus"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 115
     copper: 101
+    niacin: 68
     vitK: 54
     zinc: 48
     folate: 46
-    niacin: 44
     phosphorus: 43
     pantothenicAcid: 42
     magnesium: 42

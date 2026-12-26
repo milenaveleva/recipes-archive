@@ -110,7 +110,7 @@ nutrition:
     satFat_g: 2.7
     carbs_g: 58.7
     fiber_g: 10.3
-    sugar_g: 3.4
+    sugar_g: 4
     sodium_mg: 16
     availableCarb_g: 48.4
   glycemic:
@@ -126,7 +126,7 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.72
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -135,14 +135,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 43.4
-    lim: 2.9
+    nrf: 40.6
+    nr: 43.6
+    lim: 3
     penalties:
       satFat: 2.7
       freeSugar: 0.1
       sodium: 0.1
-    coverage: 0.72
+    coverage: 1
     energySources:
       - name: "sunflower oil"
         pct: 41
@@ -151,14 +151,15 @@ nutrition:
       - name: "black beans"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 68
+    vitE: 69
     folate: 49
     copper: 41
     manganese: 33
     phosphorus: 29
     thiamin: 24
+    niacin: 23
     iron: 23
     magnesium: 22
     vitB6: 20
@@ -167,7 +168,6 @@ nutrition:
     potassium: 13
     zinc: 13
     riboflavin: 11
-    niacin: 11
   processing:
     minimallyProcessedPct: 70.8
     ultraProcessedPct: 29.2

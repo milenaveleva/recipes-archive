@@ -145,24 +145,24 @@ nutrition:
     fat_g: 19.9
     satFat_g: 2.7
     carbs_g: 15.7
-    fiber_g: 2.2
+    fiber_g: 3.8
     sugar_g: 3.5
     sodium_mg: 573
     availableCarb_g: 13.5
   glycemic:
-    gi: 36
+    gi: 37
     gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 67
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -178,7 +178,7 @@ nutrition:
       satFat: 3.6
       freeSugar: 0.6
       sodium: 6.6
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "cod fillet"
         pct: 30
@@ -187,7 +187,7 @@ nutrition:
       - name: "flaked almonds"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 76
     vitE: 46
@@ -201,7 +201,6 @@ nutrition:
     iron: 12
     phosphorus: 12
     vitC: 10
-    niacin: 10
     pantothenicAcid: 10
     vitB6: 10
     zinc: 10

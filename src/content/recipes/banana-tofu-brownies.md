@@ -173,19 +173,19 @@ nutrition:
       - name: "very ripe bananas"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 68
     copper: 56
     calcium: 33
     selenium: 29
+    niacin: 27
     magnesium: 26
     phosphorus: 26
     vitB6: 20
     iron: 18
     zinc: 17
     thiamin: 16
-    niacin: 13
     potassium: 11
     riboflavin: 10
   processing:

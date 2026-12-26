@@ -172,7 +172,7 @@ nutrition:
     satFat_g: 4.9
     carbs_g: 59.3
     fiber_g: 15.9
-    sugar_g: 10.4
+    sugar_g: 13.6
     sodium_mg: 3359
     availableCarb_g: 43.4
   glycemic:
@@ -188,23 +188,23 @@ nutrition:
     points: 8
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.6
-    nr: 68.8
-    lim: 32.2
+    nrf: 40.8
+    nr: 72.9
+    lim: 32.1
     penalties:
       satFat: 4.5
       freeSugar: 0.4
       sodium: 27.2
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
         pct: 24
@@ -213,25 +213,25 @@ nutrition:
       - name: "chickpeas"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 111
     copper: 87
     vitK: 81
     thiamin: 64
+    vitC: 60
     calcium: 57
+    niacin: 55
     selenium: 53
     folate: 51
     magnesium: 39
     phosphorus: 39
-    vitC: 38
     iron: 36
     vitB6: 35
     vitA: 34
     zinc: 34
     riboflavin: 33
     vitE: 28
-    niacin: 25
     potassium: 23
     pantothenicAcid: 16
     choline: 10

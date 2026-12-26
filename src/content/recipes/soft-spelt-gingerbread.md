@@ -154,12 +154,13 @@ nutrition:
       - name: "ground walnuts"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 44
     iron: 36
     magnesium: 36
     manganese: 32
+    niacin: 21
     selenium: 15
     potassium: 13
     vitK: 12

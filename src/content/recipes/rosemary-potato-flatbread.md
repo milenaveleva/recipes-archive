@@ -130,14 +130,14 @@ nutrition:
       - name: "potato starch"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 79
     vitB6: 78
     copper: 62
     potassium: 43
+    niacin: 40
     manganese: 37
-    niacin: 30
     magnesium: 28
     thiamin: 27
     pantothenicAcid: 25

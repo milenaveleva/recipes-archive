@@ -183,7 +183,7 @@ nutrition:
       - name: "kale"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 308
     vitC: 101
@@ -194,11 +194,11 @@ nutrition:
     riboflavin: 20
     vitB6: 20
     thiamin: 15
+    niacin: 15
     potassium: 14
     iron: 13
     magnesium: 13
     pantothenicAcid: 12
-    niacin: 10
     calcium: 10
   processing:
     minimallyProcessedPct: 100

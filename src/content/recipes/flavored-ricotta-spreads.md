@@ -280,14 +280,14 @@ nutrition:
       satFat: 17.6
       freeSugar: 5.5
       sodium: 3.3
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "lactose-free ricotta cheese"
         pct: 81
       - name: "orange marmalade"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 89
     riboflavin: 66
@@ -296,6 +296,7 @@ nutrition:
     phosphorus: 32
     selenium: 28
     pantothenicAcid: 24
+    niacin: 23
     vitB6: 17
     vitK: 15
     zinc: 14

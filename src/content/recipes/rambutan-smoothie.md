@@ -79,7 +79,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.1
     nr: 87.9
     lim: 30.8
@@ -96,7 +96,7 @@ nutrition:
       - name: "pineapple"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 76
     manganese: 36

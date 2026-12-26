@@ -196,13 +196,14 @@ nutrition:
       - name: "slices crusty whole-wheat bread"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 132
     copper: 98
     vitK: 91
     thiamin: 69
     folate: 67
+    niacin: 62
     vitB6: 51
     iron: 42
     pantothenicAcid: 38

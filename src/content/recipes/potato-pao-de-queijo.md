@@ -119,7 +119,7 @@ nutrition:
       satFat: 2.6
       freeSugar: 0
       sodium: 0.3
-    coverage: 0.63
+    coverage: 1
     energySources:
       - name: "tapioca starch"
         pct: 54
@@ -128,7 +128,7 @@ nutrition:
       - name: "potato"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 0

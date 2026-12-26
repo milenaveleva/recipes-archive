@@ -86,16 +86,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.3
+    nrf: 38.4
     nr: 56.5
     lim: 18.1
     penalties:
       satFat: 2.7
       freeSugar: 14.9
       sodium: 0.5
-    coverage: 0.67
+    coverage: 1
     energySources:
       - name: "plant-based whipping cream"
         pct: 49
@@ -104,7 +104,7 @@ nutrition:
       - name: "watermelon, halved"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 38
     vitE: 27

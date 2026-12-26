@@ -74,7 +74,7 @@ nutrition:
     satFat_g: 4.5
     carbs_g: 14.8
     fiber_g: 1.2
-    sugar_g: 0.1
+    sugar_g: 11.3
     sodium_mg: 20
     availableCarb_g: 13.6
   glycemic:
@@ -86,11 +86,11 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 14
+    grade: E
+    points: 21
     category: general
     version: "2023"
-    coverage: 0.48
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -103,9 +103,9 @@ nutrition:
     lim: 11.8
     penalties:
       satFat: 11.4
-      freeSugar: 0
+      freeSugar: 11.5
       sodium: 0.5
-    coverage: 0.48
+    coverage: 1
     energySources:
       - name: "semisweet chocolate (50 to 60 %)"
         pct: 44

@@ -132,8 +132,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 72.8
     nr: 104.2
     lim: 31.4
@@ -150,10 +150,10 @@ nutrition:
       - name: "soft tofu"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 50
     copper: 39
-    niacin: 36
     manganese: 34
     folate: 30
     vitA: 29

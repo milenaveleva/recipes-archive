@@ -167,7 +167,7 @@ nutrition:
       - name: "red cabbage"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 225
     vitC: 201
@@ -184,7 +184,6 @@ nutrition:
     iron: 25
     folate: 22
     phosphorus: 20
-    niacin: 18
     choline: 18
     calcium: 18
     zinc: 16

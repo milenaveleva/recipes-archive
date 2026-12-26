@@ -148,7 +148,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 53
     nr: 61.2
     lim: 8.2
@@ -165,12 +165,13 @@ nutrition:
       - name: "silken tofu"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 122
     manganese: 104
     magnesium: 68
     phosphorus: 35
+    niacin: 32
     vitK: 31
     selenium: 31
     zinc: 30
@@ -181,7 +182,6 @@ nutrition:
     thiamin: 19
     pantothenicAcid: 18
     vitB6: 16
-    niacin: 15
     vitE: 12
     vitA: 11
     riboflavin: 10

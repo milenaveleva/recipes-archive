@@ -131,7 +131,7 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -144,10 +144,10 @@ nutrition:
     nr: 65.9
     lim: 23.7
     penalties:
-      satFat: 17.1
+      satFat: 14.3
       freeSugar: 0.9
       sodium: 5.7
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "gomolya cheese"
         pct: 49
@@ -156,15 +156,16 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 134
     manganese: 88
     vitK: 85
+    niacin: 66
     riboflavin: 54
     selenium: 52
+    vitA: 51
     vitB12: 49
-    vitA: 48
     calcium: 48
     zinc: 48
     phosphorus: 45

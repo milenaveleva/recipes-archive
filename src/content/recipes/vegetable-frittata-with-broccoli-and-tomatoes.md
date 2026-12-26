@@ -117,8 +117,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.3
     nr: 65.7
     lim: 18.4
@@ -135,7 +135,7 @@ nutrition:
       - name: "olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 65
     vitC: 57
@@ -146,6 +146,7 @@ nutrition:
     pantothenicAcid: 33
     phosphorus: 32
     vitA: 27
+    niacin: 27
     zinc: 24
     calcium: 23
     folate: 19

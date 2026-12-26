@@ -102,7 +102,7 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
     score: -1.5
     band: anti-inflammatory
@@ -118,14 +118,14 @@ nutrition:
       satFat: 5
       freeSugar: 0
       sodium: 0.2
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 59
       - name: "eggplant"
         pct: 28
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 57
     manganese: 21

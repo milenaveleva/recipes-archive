@@ -144,7 +144,7 @@ nutrition:
       satFat: 0.6
       freeSugar: 28.3
       sodium: 0.6
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "raw honey"
         pct: 26
@@ -153,17 +153,17 @@ nutrition:
       - name: "gluten-free oat flour"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 93
     copper: 23
     phosphorus: 22
     thiamin: 20
+    niacin: 18
     selenium: 17
     magnesium: 16
     zinc: 15
     vitB6: 14
-    niacin: 12
     iron: 11
     vitC: 10
   processing:

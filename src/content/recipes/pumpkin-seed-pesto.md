@@ -107,7 +107,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.1
     nr: 44.9
@@ -123,7 +123,7 @@ nutrition:
       - name: "roasted pumpkin seeds"
         pct: 41
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 210
     manganese: 59
@@ -132,11 +132,11 @@ nutrition:
     phosphorus: 28
     vitC: 26
     vitE: 26
+    niacin: 21
     zinc: 21
     iron: 20
     thiamin: 19
     folate: 13
-    niacin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

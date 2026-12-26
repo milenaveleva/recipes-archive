@@ -169,16 +169,16 @@ nutrition:
       - name: "plum jam"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 127
     copper: 48
+    niacin: 45
     selenium: 41
     thiamin: 32
     magnesium: 28
     phosphorus: 28
     zinc: 28
-    niacin: 26
     iron: 20
     riboflavin: 15
     pantothenicAcid: 14

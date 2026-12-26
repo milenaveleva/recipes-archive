@@ -169,7 +169,7 @@ nutrition:
       satFat: 7
       freeSugar: 6.8
       sodium: 0.9
-    coverage: 0.75
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 24
@@ -178,7 +178,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 39
     magnesium: 32

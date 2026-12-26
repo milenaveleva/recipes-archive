@@ -145,7 +145,7 @@ nutrition:
     aromaticAdjustment: -0.002
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 66.6
     nr: 76
     lim: 9.4
@@ -162,7 +162,7 @@ nutrition:
       - name: "pomegranate"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 115
     copper: 62
@@ -173,11 +173,11 @@ nutrition:
     thiamin: 28
     magnesium: 27
     phosphorus: 26
+    niacin: 25
     zinc: 20
     iron: 16
     potassium: 16
     riboflavin: 15
-    niacin: 15
     pantothenicAcid: 14
     vitB6: 14
   processing:

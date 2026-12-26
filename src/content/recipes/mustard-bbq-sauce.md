@@ -121,7 +121,7 @@ nutrition:
     points: 13
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0.4
     band: mildly-pro-inflammatory
@@ -146,7 +146,7 @@ nutrition:
       - name: "yellow mustard"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 19
   processing:

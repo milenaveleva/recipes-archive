@@ -104,7 +104,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -1.1
     nr: 22.1
@@ -113,7 +113,7 @@ nutrition:
       satFat: 10.3
       freeSugar: 11.7
       sodium: 1.2
-    coverage: 0.64
+    coverage: 1
     energySources:
       - name: "chocolate-coated quark bars"
         pct: 49
@@ -122,7 +122,7 @@ nutrition:
       - name: "whole-wheat breadcrumbs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 27
     vitE: 17

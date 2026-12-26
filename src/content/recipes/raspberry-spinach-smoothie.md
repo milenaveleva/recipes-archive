@@ -93,7 +93,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 58.8
     nr: 66.3
     lim: 7.6
@@ -110,18 +110,18 @@ nutrition:
       - name: "slightly underripe banana"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 78
     manganese: 27
     vitC: 15
     folate: 14
+    niacin: 13
     copper: 13
     vitB6: 12
     magnesium: 11
     vitA: 10
     vitE: 10
-    niacin: 10
   processing:
     minimallyProcessedPct: 76.9
     ultraProcessedPct: 0

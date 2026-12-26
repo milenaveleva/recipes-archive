@@ -169,7 +169,7 @@ nutrition:
       - name: "nutritional yeast flakes"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     thiamin: 145
     vitK: 133

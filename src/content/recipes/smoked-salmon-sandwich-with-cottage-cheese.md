@@ -124,16 +124,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
-    band: poor
-    nrf: 18.8
-    nr: 38.7
+    score: 5
+    band: moderate
+    nrf: 20.6
+    nr: 40.5
     lim: 19.9
     penalties:
       satFat: 1.4
       freeSugar: 0.3
       sodium: 18.2
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "whole-wheat baguette"
         pct: 58
@@ -142,19 +142,19 @@ nutrition:
       - name: "light cottage cheese"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 74
+    niacin: 62
     thiamin: 48
     folate: 44
     riboflavin: 35
     copper: 30
-    niacin: 26
     vitB12: 26
     phosphorus: 26
     vitK: 25
+    magnesium: 20
     vitB6: 19
-    magnesium: 17
     zinc: 16
     potassium: 13
     calcium: 12

@@ -130,7 +130,7 @@ nutrition:
     aromaticAdjustment: -0.005
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 53.4
     nr: 56.5
     lim: 3.1
@@ -145,7 +145,7 @@ nutrition:
       - name: "mung beans"
         pct: 47
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 30
     folate: 17

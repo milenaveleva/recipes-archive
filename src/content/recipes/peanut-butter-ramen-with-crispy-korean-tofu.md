@@ -237,7 +237,7 @@ nutrition:
       satFat: 3
       freeSugar: 4.3
       sodium: 13.8
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "whole-grain brown rice ramen noodles"
         pct: 35
@@ -246,16 +246,16 @@ nutrition:
       - name: "plain firm tofu"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 75
+    niacin: 62
     copper: 60
     vitA: 56
-    magnesium: 38
-    niacin: 34
+    magnesium: 55
+    vitE: 29
     iron: 27
     phosphorus: 27
-    vitE: 26
     vitC: 25
     zinc: 25
     folate: 24

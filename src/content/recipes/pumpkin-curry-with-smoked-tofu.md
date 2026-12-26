@@ -151,7 +151,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.1
     nr: 42.4
@@ -169,13 +169,13 @@ nutrition:
       - name: "Hokkaido pumpkin"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 155
     copper: 66
+    niacin: 62
     magnesium: 55
     vitB6: 43
-    niacin: 40
     phosphorus: 37
     thiamin: 35
     zinc: 31

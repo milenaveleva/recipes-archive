@@ -40,7 +40,7 @@ nutrition:
     energyKj: 1181
     protein_g: 5.1
     fat_g: 9.7
-    satFat_g: 1.2
+    satFat_g: 1.5
     carbs_g: 45.2
     fiber_g: 39.2
     sugar_g: 1.8
@@ -59,33 +59,33 @@ nutrition:
     points: -4
     category: general
     version: "2023"
-    coverage: 0.04
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 36.1
-    nr: 94.5
-    lim: 58.4
+    score: 8
+    band: high
+    nrf: 92
+    nr: 94.7
+    lim: 2.7
     penalties:
-      satFat: 58.3
+      satFat: 2.6
       freeSugar: 0
       sodium: 0.1
-    coverage: 0.04
+    coverage: 1
     energySources:
       - name: "Yukon Gold potatoes"
         pct: 72
       - name: "olive oil"
         pct: 28
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 59
     copper: 41
-    niacin: 27
+    niacin: 32
     potassium: 27
     vitB6: 22
     manganese: 20

@@ -168,7 +168,7 @@ nutrition:
       - name: "pomegranate seeds"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 451
     manganese: 157
@@ -187,7 +187,6 @@ nutrition:
     vitA: 20
     riboflavin: 19
     choline: 16
-    niacin: 14
     calcium: 14
   processing:
     minimallyProcessedPct: 100

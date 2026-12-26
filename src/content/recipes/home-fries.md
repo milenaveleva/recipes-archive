@@ -91,8 +91,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.1
     nr: 29.2
     lim: 4.1
@@ -107,15 +107,15 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 49
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 34
     copper: 19
     potassium: 16
     vitE: 15
+    niacin: 15
     manganese: 13
     vitK: 11
-    niacin: 11
     vitC: 10
     magnesium: 10
   processing:

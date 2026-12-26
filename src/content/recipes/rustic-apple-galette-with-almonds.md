@@ -147,7 +147,7 @@ nutrition:
       - name: "ripe apples"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 42
     magnesium: 19
@@ -155,6 +155,7 @@ nutrition:
     vitK: 12
     riboflavin: 12
     copper: 12
+    niacin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

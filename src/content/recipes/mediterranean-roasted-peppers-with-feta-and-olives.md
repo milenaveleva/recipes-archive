@@ -165,7 +165,7 @@ nutrition:
       - name: "pitted black olives"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 290
     riboflavin: 53
@@ -183,7 +183,6 @@ nutrition:
     vitB12: 19
     zinc: 19
     thiamin: 18
-    niacin: 17
     potassium: 15
     selenium: 15
     magnesium: 12

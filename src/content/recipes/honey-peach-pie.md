@@ -116,8 +116,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 5.4
     nr: 29
     lim: 23.6
@@ -134,13 +134,13 @@ nutrition:
       - name: "peaches"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 46
     manganese: 29
+    niacin: 16
     pantothenicAcid: 16
     potassium: 15
-    niacin: 13
     vitB6: 13
     magnesium: 13
     vitC: 12

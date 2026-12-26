@@ -39,10 +39,10 @@ describe('computeScores (orchestration)', () => {
     expect(INFLAMMATION_BANDS).toContain(r.inflammation!.band);
 
     // Balance (NRF9.3): macro-only vectors carry no micronutrients, so only
-    // protein + fibre earn points (the seen-mass rule keeps the rest unknown,
-    // never fabricated) → a moderate, conservative score.
+    // protein + fibre earn points (a missing nutrient to encourage counts 0, never
+    // fabricated) → a moderate, conservative score just above the reference dish's 30.
     expect(r.balance?.nrf).toBeCloseTo(38.5, 1); // free sugars only: the vegetables' own sugar is not limited
-    expect(r.balance?.score).toBe(5);
+    expect(r.balance?.score).toBe(6);
     expect(r.balance?.band).toBe('moderate');
   });
 
@@ -183,5 +183,36 @@ describe('computeScores — mixed-meal GI and NOVA markers', () => {
     const marked = computeScores([{ grams: 200, nutrients: RICE, nova: 1, raw: '200 g instant noodles' }], 1);
     expect(marked.processing?.ultraProcessedPct).toBe(100);
     expect(marked.processing?.band).toBe('highly-processed');
+  });
+});
+
+describe('computeScores — nutrient-balance missing data never raises the score', () => {
+  // A dense food that reports everything it is asked for, and a watery one (400 g, 20 kcal/100 g)
+  // that omits vitamin C and sodium.
+  const MINERALS = { vitA_ug: 1, vitE_mg: 0.1, calcium_mg: 10, iron_mg: 0.5, potassium_mg: 100, magnesium_mg: 10 };
+  const DENSE = { energyKcal: 400, protein_g: 10, fat_g: 10, satFat_g: 2, carbs_g: 60, sugar_g: 0, fiber_g: 5, sodium_mg: 400, vitC_mg: 9, ...MINERALS };
+  const WATERY = { energyKcal: 20, protein_g: 1, fat_g: 0, satFat_g: 0, carbs_g: 4, sugar_g: 0, fiber_g: 1, ...MINERALS };
+  const r = computeScores([{ grams: 100, nutrients: DENSE }, { grams: 400, nutrients: WATERY }], 1).balance!;
+
+  it('counts a missing nutrient to encourage as 0 for that food', () => {
+    // 9 mg vitamin C over the dish's 480 kcal = 1.875 mg per 100 kcal = 2.08 %DV: not imputed.
+    const withoutC = computeScores([{ grams: 100, nutrients: { ...DENSE, vitC_mg: undefined } }, { grams: 400, nutrients: WATERY }], 1).balance!;
+    expect(r.nr - withoutC.nr).toBeCloseTo(2.1, 1);
+  });
+
+  it('imputes a missing limit from the dish’s per-kcal density, not its per-gram concentration', () => {
+    // 400 mg over the 400 kcal that report sodium = 1 mg/kcal, given to the watery food's 80 kcal:
+    // 480 mg over 480 kcal = 100 mg per 100 kcal = 4.3 % MRV. A per-gram imputation would charge the
+    // watery food the dense food's 400 mg/100 g (2,000 mg in all, 18.1 %).
+    expect(r.penalties.sodium).toBeCloseTo(4.3, 1);
+  });
+
+  it('stores the least energy share that reports a scored nutrient as coverage', () => {
+    expect(r.coverage).toBeCloseTo(400 / 480, 2); // the watery food's 80 kcal report neither vitamin C nor sodium
+  });
+
+  it('clamps saturated fat to total fat on the imputation path', () => {
+    const bad = computeScores([{ grams: 100, nutrients: { ...DENSE, fat_g: 1, satFat_g: 5 } }], 1).balance!;
+    expect(bad.penalties.satFat).toBeCloseTo(1.3, 1); // 1 g fat per 400 kcal → 0.25 g per 100 kcal → 1.25 % MRV
   });
 });

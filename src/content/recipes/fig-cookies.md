@@ -197,7 +197,7 @@ nutrition:
       satFat: 1.9
       freeSugar: 13
       sodium: 0.8
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "dried figs"
         pct: 29
@@ -206,7 +206,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 15
   processing:

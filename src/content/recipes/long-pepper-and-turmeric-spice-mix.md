@@ -130,7 +130,7 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 122
     nr: 124.6
     lim: 2.6
@@ -147,7 +147,7 @@ nutrition:
       - name: "ground black cumin seeds"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 21
   processing:

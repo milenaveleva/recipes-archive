@@ -70,7 +70,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.1
     nr: 44.8
@@ -86,7 +86,7 @@ nutrition:
       - name: "ripe spotty banana"
         pct: 50
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 26
     manganese: 14

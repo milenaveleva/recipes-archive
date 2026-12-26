@@ -116,7 +116,7 @@ nutrition:
       - name: "coconut water"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 83
     manganese: 58
@@ -127,8 +127,8 @@ nutrition:
     riboflavin: 18
     pantothenicAcid: 15
     folate: 15
+    niacin: 14
     thiamin: 10
-    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

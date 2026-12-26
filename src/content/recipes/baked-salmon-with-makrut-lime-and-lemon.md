@@ -92,7 +92,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34
     nr: 42.5
@@ -106,10 +106,10 @@ nutrition:
       - name: "salmon fillet"
         pct: 99
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 214
-    niacin: 102
+    niacin: 142
     vitD: 83
     selenium: 82
     vitB6: 64

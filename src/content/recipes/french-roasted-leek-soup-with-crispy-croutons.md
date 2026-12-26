@@ -171,7 +171,7 @@ nutrition:
       - name: "leeks"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 72
     copper: 51
@@ -181,9 +181,9 @@ nutrition:
     vitB6: 43
     manganese: 43
     selenium: 40
+    niacin: 37
     vitC: 30
     iron: 26
-    niacin: 25
     magnesium: 24
     riboflavin: 21
     vitA: 18

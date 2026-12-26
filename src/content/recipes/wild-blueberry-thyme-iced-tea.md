@@ -84,22 +84,22 @@ nutrition:
     aromaticAdjustment: -0.005
   balance:
     score: 7
-    band: high
-    nrf: 58.1
-    nr: 89.6
+    band: moderate
+    nrf: 60.7
+    nr: 92.1
     lim: 31.4
     penalties:
       satFat: 0.4
       freeSugar: 30.1
       sodium: 1
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "wild blueberry juice"
         pct: 83
       - name: "thyme sprigs"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 16
   processing:

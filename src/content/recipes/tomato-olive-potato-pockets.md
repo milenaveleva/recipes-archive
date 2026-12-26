@@ -215,7 +215,7 @@ nutrition:
     aromaticAdjustment: -0.005
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 66.4
     nr: 70.7
     lim: 4.3
@@ -223,7 +223,7 @@ nutrition:
       satFat: 0.4
       freeSugar: 2.4
       sodium: 1.5
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 64
@@ -232,14 +232,14 @@ nutrition:
       - name: "tapioca starch"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 41
     copper: 38
     vitB6: 35
+    niacin: 24
     potassium: 23
     manganese: 19
-    niacin: 18
     iron: 17
     magnesium: 14
     vitK: 13

@@ -13,10 +13,9 @@
  * as-eaten mass of foods carrying a usable energy value) — the single-basis model Nutri-Score
  * applies to a labelled product. A food that omits a field contributes 0 to that
  * field's sum but still counts in the basis, so its concentration is diluted
- * rather than re-based per nutrient. The one exception is NRF's nutrients-to-limit
- * (sat fat, sugar, sodium): those read a seen-mass concentration (over only the
- * mass that reported them) so a food omitting a limit datum imputes the typical
- * amount instead of a 0 that would flatter the score. `nutriScore.coverage` records
+ * rather than re-based per nutrient. The exception is NRF9.3, which imputes each of its
+ * twelve nutrients a food omits from the dish's own per-kcal density of it (see the
+ * balance block below). `nutriScore.coverage` records
  * how much of the basis actually reported the profiling nutrients, or provably holds
  * a negligible amount of them (see `negligibleZero`). Foods flagged
  * excludeFromNutrition (water, stock) are left out entirely; this slightly
@@ -79,6 +78,12 @@ export interface ScoredIngredient {
   item?: string | null;
 }
 
+/** The twelve fields the NRF9.3 nutrient-balance score reads (its coverage is the least reported). */
+const BALANCE_FIELDS = [
+  'protein', 'fiber', 'vitA', 'vitC', 'vitE', 'calcium', 'iron', 'potassium', 'magnesium',
+  'satFat', 'freeSugar', 'sodium',
+] as const satisfies readonly Field[];
+
 /** One ingredient's share of the dish's energy (a balance-score explanation). */
 export interface EnergySource {
   name: string;
@@ -88,7 +93,7 @@ export interface EnergySource {
 
 /** The nutrient-balance result plus what explains it. */
 export type BalanceDetail = BalanceResult & {
-  /** Least-reported share of the basis across the nine encouraged nutrients (a missing one counts 0). */
+  /** Least share of the dish's energy that reports a nutrient, across the twelve it reads. */
   coverage: number;
   /** The ingredients supplying the most energy, largest first (at most three, each ≥ 5 %). */
   energySources: EnergySource[];
@@ -131,7 +136,7 @@ export interface ScoreOptions {
  * Per-100g nutrient fields aggregated once and read by both sub-scores: the
  * Nutri-Score basis (energy, sugar, satFat, total fat, salt, protein, fibre) and
  * the NRF9.3 nutrient-balance basis (which also needs raw sodium and the 7
- * encouraged micronutrients). One accumulation, one seen-mass treatment. The
+ * encouraged micronutrients). One accumulation for both. The
  * array is the single source; `Field` is derived from it so the two can't drift.
  */
 const FIELDS = [
@@ -176,8 +181,12 @@ export function computeScores(
 
   // Per-nutrient sums and the mass of foods that reported each (so a missing
   // field is excluded rather than counted as zero).
-  const sum = Object.fromEntries(FIELDS.map((f) => [f, 0])) as Record<Field, number>;
-  const mass = Object.fromEntries(FIELDS.map((f) => [f, 0])) as Record<Field, number>;
+  // Per-nutrient sums, the mass of foods that reported each (so a missing field is
+  // excluded rather than counted as zero), and for NRF's per-kcal imputation the energy
+  // of the reporting foods and the part of the sum those energy-bearing foods carry.
+  const zero = () => Object.fromEntries(FIELDS.map((f) => [f, 0])) as Record<Field, number>;
+  const acc: Accumulator = { sum: zero(), mass: zero(), seenKcal: zero(), energeticSum: zero() };
+  const { sum, mass } = acc;
   let basisGrams = 0; // mass of foods in the Nutri-Score basis (those with energy)
   let fvlGrams = 0;
   const micros = emptyMicronutrientTotals();
@@ -224,25 +233,25 @@ export function computeScores(
     // without one it cannot be profiled and must not dilute the density.
     const kcal = energyKcalOf(n);
     if (kcal == null) continue;
-    addField(sum, mass, 'energyKcal', kcal, grams, factor);
+    addField(acc, 'energyKcal', kcal, grams, factor, kcal * factor);
     const sugar = n.sugar_g ?? negligibleZero(n, 'sugar');
-    addField(sum, mass, 'sugar', sugar, grams, factor);
+    addField(acc, 'sugar', sugar, grams, factor, kcal * factor);
     // WHO free sugars (fii.ts classification, after blending/juicing) → NRF's sugar to limit.
-    addField(sum, mass, 'freeSugar', sugar != null ? sugar * freeSugarFraction(ing.fdcId, ing.prep) : undefined, grams, factor);
-    addField(sum, mass, 'satFat', n.satFat_g ?? negligibleZero(n, 'satFat'), grams, factor);
-    addField(sum, mass, 'fat', n.fat_g, grams, factor); // total fat → SFA/total-fat ratio (fats category)
-    addField(sum, mass, 'salt', saltGrams(n.sodium_mg), grams, factor);
-    addField(sum, mass, 'protein', n.protein_g, grams, factor);
-    addField(sum, mass, 'fiber', n.fiber_g ?? negligibleZero(n, 'fiber'), grams, factor);
+    addField(acc, 'freeSugar', sugar != null ? sugar * freeSugarFraction(ing.fdcId, ing.prep) : undefined, grams, factor, kcal * factor);
+    addField(acc, 'satFat', n.satFat_g ?? negligibleZero(n, 'satFat'), grams, factor, kcal * factor);
+    addField(acc, 'fat', n.fat_g, grams, factor, kcal * factor); // total fat → SFA/total-fat ratio (fats category)
+    addField(acc, 'salt', saltGrams(n.sodium_mg), grams, factor, kcal * factor);
+    addField(acc, 'protein', n.protein_g, grams, factor, kcal * factor);
+    addField(acc, 'fiber', n.fiber_g ?? negligibleZero(n, 'fiber'), grams, factor, kcal * factor);
     // Raw sodium + the 7 encouraged micronutrients feed the NRF9.3 balance score.
-    addField(sum, mass, 'sodium', n.sodium_mg, grams, factor);
-    addField(sum, mass, 'vitA', n.vitA_ug, grams, factor);
-    addField(sum, mass, 'vitC', n.vitC_mg, grams, factor);
-    addField(sum, mass, 'vitE', n.vitE_mg, grams, factor);
-    addField(sum, mass, 'calcium', n.calcium_mg, grams, factor);
-    addField(sum, mass, 'iron', n.iron_mg, grams, factor);
-    addField(sum, mass, 'potassium', n.potassium_mg, grams, factor);
-    addField(sum, mass, 'magnesium', n.magnesium_mg, grams, factor);
+    addField(acc, 'sodium', n.sodium_mg, grams, factor, kcal * factor);
+    addField(acc, 'vitA', n.vitA_ug, grams, factor, kcal * factor);
+    addField(acc, 'vitC', n.vitC_mg, grams, factor, kcal * factor);
+    addField(acc, 'vitE', n.vitE_mg, grams, factor, kcal * factor);
+    addField(acc, 'calcium', n.calcium_mg, grams, factor, kcal * factor);
+    addField(acc, 'iron', n.iron_mg, grams, factor, kcal * factor);
+    addField(acc, 'potassium', n.potassium_mg, grams, factor, kcal * factor);
+    addField(acc, 'magnesium', n.magnesium_mg, grams, factor, kcal * factor);
     const name = (ing.item ?? ing.raw ?? '').trim();
     if (name) energyByName.set(name, (energyByName.get(name) ?? 0) + kcal * factor);
     basisGrams += grams;
@@ -261,9 +270,6 @@ export function computeScores(
     // Single per-100 g basis over the full nutrition-contributing mass: the finished
     // dish profiled as one composition, the way Nutri-Score profiles a product.
     const per100Basis = (f: Field) => (sum[f] / basisGrams) * 100;
-    // Seen-mass concentration: a nutrient over only the mass that reported it — used
-    // for NRF's nutrients-to-limit so a missing datum imputes the typical amount.
-    const per100Seen = (f: Field) => (mass[f] > 0 ? (sum[f] / mass[f]) * 100 : 0);
     // Share of the basis that reported a nutrient (energy defines the basis → 1).
     const coverageOf = (f: Field) => (basisGrams > 0 ? mass[f] / basisGrams : 0);
 
@@ -296,11 +302,25 @@ export function computeScores(
     );
     result.nutriScore = { ...nutri, coverage: round(coverage, 2) };
 
-    // NRF9.3 nutrient-balance is a per-100-kcal RATIO (nutrient ÷ energy). Encouraged
-    // nutrients use the full basis, so a missing one dilutes (biases the score DOWN,
-    // never up — we don't credit a nutrient no food confirms). The nutrients-to-limit
-    // use seen-mass, so a food omitting sat-fat/sugar/sodium imputes the typical
-    // concentration rather than a 0 that would shrink the penalty and inflate the score.
+    // NRF9.3 nutrient-balance is a per-100-kcal RATIO (nutrient ÷ energy). Missing data may
+    // never raise the score. A nutrient to encourage that a food does not report counts 0 for
+    // that food (the score can only be understated); a nutrient to limit it does not report is
+    // given the dish's own density of it per kcal, read over the energy-bearing foods that do
+    // report it (a ratio estimate on the index's own basis, so a missing datum neither drops
+    // the penalty nor charges a watery food the concentration of an energy-dense one).
+    // Energy-free foods that report a limit (salt's sodium) add their amount as it is. The
+    // least share of the dish's energy that reports any of the twelve nutrients is the
+    // score's coverage, shown as a low-data note on the dial.
+    const dishKcal = sum['energyKcal'];
+    const imputedPer100Basis = (f: Field) => {
+      const energyFree = sum[f] - acc.energeticSum[f];
+      const missingKcal = Math.max(0, dishKcal - acc.seenKcal[f]);
+      const imputed = acc.seenKcal[f] > 0 ? (acc.energeticSum[f] / acc.seenKcal[f]) * missingKcal : 0;
+      return ((acc.energeticSum[f] + energyFree + imputed) / basisGrams) * 100;
+    };
+    const kcalCoverageOf = (f: Field) => (dishKcal > 0 ? Math.min(1, acc.seenKcal[f] / dishKcal) : 0);
+    // Saturated fat can't exceed total fat, both read the same way (when fat is reported).
+    const nrfFat = mass['fat'] > 0 ? imputedPer100Basis('fat') : Infinity;
     const balance = computeBalance({
       energyKcalPer100g: per100Basis('energyKcal'),
       protein_g: per100Basis('protein'),
@@ -312,19 +332,18 @@ export function computeScores(
       iron_mg: per100Basis('iron'),
       potassium_mg: per100Basis('potassium'),
       magnesium_mg: per100Basis('magnesium'),
-      satFat_g: per100Seen('satFat'),
-      freeSugar_g: per100Seen('freeSugar'),
-      sodium_mg: per100Seen('sodium'),
+      satFat_g: Math.min(imputedPer100Basis('satFat'), nrfFat),
+      freeSugar_g: imputedPer100Basis('freeSugar'),
+      sodium_mg: imputedPer100Basis('sodium'),
     });
     if (balance) {
-      const encouraged = ['protein', 'fiber', 'vitA', 'vitC', 'vitE', 'calcium', 'iron', 'potassium', 'magnesium'] as const;
-      const dishKcal = sum['energyKcal'];
       const energySources = [...energyByName]
         .map(([name, kcal]) => ({ name, pct: dishKcal > 0 ? Math.round((kcal / dishKcal) * 100) : 0 }))
         .filter((e) => e.pct >= 5)
         .sort((a, b) => b.pct - a.pct)
         .slice(0, 3);
-      result.balance = { ...balance, coverage: round(Math.min(...encouraged.map(coverageOf)), 2), energySources };
+      const coverage = Math.min(...BALANCE_FIELDS.map(kcalCoverageOf));
+      result.balance = { ...balance, coverage: round(coverage, 2), energySources };
     }
   }
 
@@ -366,20 +385,35 @@ function negligibleZero(n: NutrientVector, f: 'sugar' | 'satFat' | 'fiber'): num
 /**
  * Accumulate a per-100g nutrient `value` (scaled to an absolute amount by
  * `factor` = grams/100) into its running sum, recording the food's `grams`
- * as reporting mass — but only when the food actually carries the datum, so a
- * missing field is excluded rather than averaged in as zero.
+ * as reporting mass and its `kcal` as reporting energy — but only when the food
+ * actually carries the datum, so a missing field is excluded rather than averaged in
+ * as zero.
  */
 function addField(
-  sum: Record<Field, number>,
-  mass: Record<Field, number>,
+  acc: Accumulator,
   field: Field,
   value: number | null | undefined,
   grams: number,
   factor: number,
+  kcal: number,
 ): void {
   if (value == null || !Number.isFinite(value)) return;
-  sum[field] += value * factor;
-  mass[field] += grams;
+  acc.sum[field] += value * factor;
+  acc.mass[field] += grams;
+  if (kcal > 0) {
+    acc.seenKcal[field] += kcal;
+    acc.energeticSum[field] += value * factor;
+  }
+}
+
+/** The running per-field totals of one dish (see addField). */
+interface Accumulator {
+  sum: Record<Field, number>;
+  mass: Record<Field, number>;
+  /** Energy (kcal) of the foods that reported the field. */
+  seenKcal: Record<Field, number>;
+  /** The part of `sum` carried by reporting foods that have energy. */
+  energeticSum: Record<Field, number>;
 }
 
 /** Salt (g/100g) from sodium (mg/100g), or null when sodium is unknown (not zero). */

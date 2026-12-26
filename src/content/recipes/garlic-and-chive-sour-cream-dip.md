@@ -75,7 +75,7 @@ nutrition:
     aromaticAdjustment: -0.021
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 60.8
     nr: 65.7
     lim: 5
@@ -90,7 +90,7 @@ nutrition:
       - name: "garlic"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 11
   processing:

@@ -164,7 +164,7 @@ nutrition:
       - name: "apples"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 81
     copper: 26
@@ -173,7 +173,6 @@ nutrition:
     phosphorus: 17
     thiamin: 16
     magnesium: 15
-    niacin: 14
     zinc: 13
     iron: 12
     vitK: 11

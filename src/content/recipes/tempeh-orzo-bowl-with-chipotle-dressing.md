@@ -193,7 +193,7 @@ nutrition:
     satFat_g: 2.3
     carbs_g: 98.9
     fiber_g: 19
-    sugar_g: 14.2
+    sugar_g: 14.4
     sodium_mg: 241
     availableCarb_g: 79.9
   glycemic:
@@ -209,7 +209,7 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -222,10 +222,10 @@ nutrition:
     nr: 49.5
     lim: 4.8
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 1.1
       sodium: 1.7
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "whole-wheat orzo"
         pct: 44
@@ -234,22 +234,22 @@ nutrition:
       - name: "tahini"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 195
     vitK: 144
     copper: 141
     selenium: 130
+    niacin: 104
     riboflavin: 76
-    niacin: 71
     thiamin: 52
     phosphorus: 52
     pantothenicAcid: 48
     zinc: 46
     magnesium: 44
+    vitC: 39
     vitB6: 39
     folate: 37
-    vitC: 35
     iron: 32
     potassium: 24
     calcium: 17

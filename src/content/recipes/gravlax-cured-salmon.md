@@ -103,8 +103,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.2
     nr: 48.1
     lim: 32.9
@@ -117,11 +117,11 @@ nutrition:
       - name: "skin-on salmon fillet"
         pct: 95
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 179
+    niacin: 101
     vitD: 73
-    niacin: 73
     selenium: 59
     vitB6: 51
     pantothenicAcid: 42

@@ -155,7 +155,7 @@ nutrition:
       - name: "zucchini"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 293
     vitK: 110
@@ -167,10 +167,10 @@ nutrition:
     potassium: 52
     riboflavin: 43
     choline: 43
+    niacin: 42
     magnesium: 36
     thiamin: 34
     phosphorus: 29
-    niacin: 26
     zinc: 24
     iron: 22
     calcium: 16

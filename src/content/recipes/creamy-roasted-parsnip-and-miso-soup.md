@@ -145,16 +145,16 @@ nutrition:
       - name: "avocado oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 74
     copper: 50
     magnesium: 42
+    niacin: 34
     phosphorus: 34
     vitK: 32
     thiamin: 28
     vitE: 23
-    niacin: 23
     zinc: 23
     folate: 22
     potassium: 18

@@ -198,7 +198,7 @@ nutrition:
       satFat: 5.3
       freeSugar: 0
       sodium: 3.8
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 35
@@ -207,12 +207,12 @@ nutrition:
       - name: "potatoes"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 549
     vitC: 177
+    niacin: 163
     selenium: 141
-    niacin: 111
     vitA: 107
     vitB6: 95
     vitE: 78

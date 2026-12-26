@@ -159,11 +159,11 @@ nutrition:
       - name: "mozzarella"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 111
+    niacin: 74
     selenium: 65
-    niacin: 54
     vitB12: 51
     copper: 41
     thiamin: 37

@@ -132,7 +132,7 @@ nutrition:
     aromaticAdjustment: -0.002
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 60
     nr: 71.7
     lim: 11.7
@@ -149,15 +149,15 @@ nutrition:
       - name: "parsnips"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 86
     vitA: 56
     vitC: 37
     vitB6: 33
     copper: 31
+    niacin: 30
     potassium: 26
-    niacin: 24
     folate: 22
     manganese: 21
     thiamin: 18

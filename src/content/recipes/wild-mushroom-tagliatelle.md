@@ -165,7 +165,7 @@ nutrition:
       satFat: 4.7
       freeSugar: 0
       sodium: 1.9
-    coverage: 0.76
+    coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 55
@@ -174,13 +174,13 @@ nutrition:
       - name: "Parmesan"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 124
     manganese: 122
     copper: 83
     vitK: 78
-    niacin: 52
+    niacin: 72
     pantothenicAcid: 34
     zinc: 33
     phosphorus: 32
@@ -192,6 +192,7 @@ nutrition:
     iron: 21
     calcium: 17
     vitB6: 16
+    vitA: 15
     potassium: 14
     folate: 12
     vitC: 10

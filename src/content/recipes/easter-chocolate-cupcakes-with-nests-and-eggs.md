@@ -191,7 +191,7 @@ nutrition:
       - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 49
     manganese: 33
@@ -202,6 +202,7 @@ nutrition:
     zinc: 11
     selenium: 11
     vitA: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 55.9
     ultraProcessedPct: 26.3

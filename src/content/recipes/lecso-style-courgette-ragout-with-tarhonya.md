@@ -138,7 +138,7 @@ nutrition:
     energyKj: 2090
     protein_g: 15.5
     fat_g: 17.1
-    satFat_g: 1.9
+    satFat_g: 2
     carbs_g: 79.1
     fiber_g: 13.3
     sugar_g: 13.3
@@ -157,7 +157,7 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -165,15 +165,15 @@ nutrition:
     aromaticAdjustment: -0.022
   balance:
     score: 7
-    band: high
-    nrf: 66
-    nr: 68.4
-    lim: 2.4
+    band: moderate
+    nrf: 66.8
+    nr: 69
+    lim: 2.2
     penalties:
-      satFat: 2.2
+      satFat: 2
       freeSugar: 0
       sodium: 0.2
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "whole-wheat tarhonya (egg barley pasta)"
         pct: 56
@@ -182,15 +182,15 @@ nutrition:
       - name: "onions"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 128
     vitC: 125
     selenium: 115
     vitK: 64
     copper: 60
-    vitE: 46
-    niacin: 36
+    niacin: 53
+    vitE: 47
     vitB6: 35
     magnesium: 34
     thiamin: 29
@@ -201,7 +201,7 @@ nutrition:
     pantothenicAcid: 21
     iron: 21
     potassium: 20
-    vitA: 10
+    vitA: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

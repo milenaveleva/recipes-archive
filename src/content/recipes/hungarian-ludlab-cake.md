@@ -144,7 +144,7 @@ nutrition:
     points: 14
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -156,10 +156,10 @@ nutrition:
     nr: 28.3
     lim: 18.2
     penalties:
-      satFat: 10.1
+      satFat: 9.9
       freeSugar: 7.7
       sodium: 0.4
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 37
@@ -168,7 +168,7 @@ nutrition:
       - name: "honey"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 53
     vitE: 35

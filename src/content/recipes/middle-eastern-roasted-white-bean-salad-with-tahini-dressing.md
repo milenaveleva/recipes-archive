@@ -167,31 +167,31 @@ nutrition:
     fat_g: 60.9
     satFat_g: 13.7
     carbs_g: 50.6
-    fiber_g: 13
+    fiber_g: 15.5
     sugar_g: 10.8
     sodium_mg: 962
-    availableCarb_g: 37.6
+    availableCarb_g: 36.3
   glycemic:
     gi: 26
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 51
   nutriScore:
     grade: B
     points: 1
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.1
     nr: 49.4
@@ -200,7 +200,7 @@ nutrition:
       satFat: 8.2
       freeSugar: 0.1
       sodium: 5
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
@@ -209,7 +209,7 @@ nutrition:
       - name: "white beans"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 174
     copper: 116
@@ -218,6 +218,7 @@ nutrition:
     vitC: 63
     riboflavin: 63
     thiamin: 54
+    niacin: 52
     phosphorus: 51
     zinc: 48
     folate: 46
@@ -229,7 +230,6 @@ nutrition:
     pantothenicAcid: 33
     potassium: 30
     selenium: 26
-    niacin: 22
     vitA: 17
   processing:
     minimallyProcessedPct: 83.8

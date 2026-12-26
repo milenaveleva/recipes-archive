@@ -172,7 +172,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -188,7 +188,7 @@ nutrition:
       satFat: 2.5
       freeSugar: 0.2
       sodium: 2.8
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "brown rice"
         pct: 53
@@ -197,17 +197,17 @@ nutrition:
       - name: "avocado oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 150
     manganese: 144
+    niacin: 64
     copper: 62
     selenium: 52
     calcium: 50
     vitE: 47
     magnesium: 43
     thiamin: 40
-    niacin: 35
     phosphorus: 32
     iron: 29
     zinc: 28

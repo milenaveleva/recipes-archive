@@ -163,7 +163,7 @@ nutrition:
       - name: "feta"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 178
     manganese: 123
@@ -185,7 +185,6 @@ nutrition:
     selenium: 16
     potassium: 15
     choline: 13
-    niacin: 11
   processing:
     minimallyProcessedPct: 80
     ultraProcessedPct: 0

@@ -205,7 +205,7 @@ nutrition:
       - name: "mascarpone"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 53
     copper: 32
@@ -213,6 +213,7 @@ nutrition:
     vitE: 13
     selenium: 11
     riboflavin: 10
+    niacin: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 51.9

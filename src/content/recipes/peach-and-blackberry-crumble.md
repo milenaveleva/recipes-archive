@@ -201,7 +201,7 @@ nutrition:
       - name: "rolled oats"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 83
     copper: 42
@@ -209,7 +209,6 @@ nutrition:
     vitE: 22
     phosphorus: 17
     iron: 14
-    niacin: 13
     vitC: 12
     vitK: 11
     potassium: 10

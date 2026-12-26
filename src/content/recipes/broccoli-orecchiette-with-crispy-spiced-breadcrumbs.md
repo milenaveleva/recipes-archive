@@ -149,14 +149,14 @@ nutrition:
       - name: "whole-wheat breadcrumbs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 139
     selenium: 136
     vitK: 105
     vitC: 102
+    niacin: 64
     copper: 55
-    niacin: 40
     phosphorus: 37
     vitE: 35
     zinc: 34

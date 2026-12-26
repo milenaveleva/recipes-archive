@@ -202,7 +202,7 @@ nutrition:
       - name: "tahini"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 193
     copper: 133
@@ -211,6 +211,7 @@ nutrition:
     thiamin: 59
     folate: 53
     magnesium: 53
+    niacin: 51
     zinc: 48
     vitE: 46
     iron: 46
@@ -218,7 +219,6 @@ nutrition:
     selenium: 34
     potassium: 33
     vitB6: 27
-    niacin: 24
     pantothenicAcid: 24
     riboflavin: 23
     calcium: 21

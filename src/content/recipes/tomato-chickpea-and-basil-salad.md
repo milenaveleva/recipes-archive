@@ -129,7 +129,7 @@ nutrition:
     satFat_g: 4.7
     carbs_g: 28.5
     fiber_g: 10.1
-    sugar_g: 8.6
+    sugar_g: 8.8
     sodium_mg: 245
     availableCarb_g: 18.4
   glycemic:
@@ -145,7 +145,7 @@ nutrition:
     points: -4
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -170,7 +170,7 @@ nutrition:
       - name: "pistachios"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 62
     manganese: 55
@@ -179,12 +179,12 @@ nutrition:
     vitB6: 32
     folate: 31
     thiamin: 27
+    niacin: 26
     pantothenicAcid: 26
     vitK: 24
     potassium: 20
     magnesium: 18
     riboflavin: 17
-    niacin: 15
     phosphorus: 15
     vitA: 14
     iron: 13

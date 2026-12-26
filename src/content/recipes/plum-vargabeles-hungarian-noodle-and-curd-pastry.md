@@ -177,15 +177,15 @@ nutrition:
       - name: "sheets whole-wheat filo pastry"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 70
     manganese: 66
+    niacin: 41
     copper: 34
     vitE: 20
     riboflavin: 18
     phosphorus: 18
-    niacin: 16
     pantothenicAcid: 16
     magnesium: 16
     zinc: 16

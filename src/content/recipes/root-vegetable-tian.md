@@ -137,13 +137,14 @@ nutrition:
       - name: "sweet potato"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 22
     vitB6: 19
     copper: 19
     vitA: 14
     manganese: 14
+    niacin: 13
     potassium: 13
     pantothenicAcid: 11
     folate: 11

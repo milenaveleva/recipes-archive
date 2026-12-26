@@ -65,7 +65,7 @@ nutrition:
     satFat_g: 6.6
     carbs_g: 4.7
     fiber_g: 2.1
-    sugar_g: 0
+    sugar_g: 2.8
     sodium_mg: 185
     availableCarb_g: 2.6
   glycemic:
@@ -81,7 +81,7 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.35
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -97,7 +97,7 @@ nutrition:
       satFat: 20.7
       freeSugar: 0
       sodium: 5
-    coverage: 0.35
+    coverage: 1
     energySources:
       - name: "fresh mozzarella"
         pct: 73
@@ -106,14 +106,15 @@ nutrition:
       - name: "ripe beefsteak tomatoes"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 32
-    vitA: 14
+    vitA: 19
     riboflavin: 14
     vitC: 13
     calcium: 13
     zinc: 11
+    niacin: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 26.9

@@ -167,7 +167,7 @@ nutrition:
       - name: "avocado"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 998
     vitC: 267
@@ -178,12 +178,12 @@ nutrition:
     vitB6: 78
     copper: 77
     riboflavin: 56
+    niacin: 53
     calcium: 51
     pantothenicAcid: 48
     magnesium: 48
     thiamin: 43
     potassium: 38
-    niacin: 36
     iron: 35
     phosphorus: 25
     selenium: 24

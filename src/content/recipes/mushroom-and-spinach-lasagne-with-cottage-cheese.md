@@ -179,8 +179,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48.4
     nr: 57.2
     lim: 8.9
@@ -197,19 +197,19 @@ nutrition:
       - name: "Edam cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 255
     manganese: 138
     selenium: 136
     copper: 65
+    niacin: 63
     magnesium: 41
     phosphorus: 40
     vitA: 39
     vitE: 39
     riboflavin: 37
     zinc: 37
-    niacin: 33
     folate: 32
     vitB6: 31
     iron: 31

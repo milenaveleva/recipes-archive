@@ -170,23 +170,23 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 9
-    band: excellent
-    nrf: 108.6
-    nr: 118.1
-    lim: 9.5
+    score: 8
+    band: high
+    nrf: 109
+    nr: 118.4
+    lim: 9.4
     penalties:
-      satFat: 2.6
+      satFat: 2.5
       freeSugar: 0.4
       sodium: 6.5
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "carrots"
         pct: 17
@@ -195,12 +195,13 @@ nutrition:
       - name: "plain Greek yogurt"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 87
     vitK: 77
-    vitC: 57
+    vitC: 58
     copper: 29
+    niacin: 28
     vitB6: 26
     potassium: 24
     manganese: 24
@@ -208,7 +209,6 @@ nutrition:
     riboflavin: 20
     magnesium: 19
     phosphorus: 18
-    niacin: 16
     folate: 14
     iron: 14
     vitE: 13

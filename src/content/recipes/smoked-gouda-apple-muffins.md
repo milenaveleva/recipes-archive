@@ -162,10 +162,11 @@ nutrition:
       - name: "smoked gouda"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 55
     phosphorus: 19
+    niacin: 17
     copper: 17
     vitE: 16
     vitB6: 13

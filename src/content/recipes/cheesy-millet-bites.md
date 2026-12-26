@@ -121,8 +121,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19
     nr: 30.8
     lim: 11.8
@@ -139,7 +139,7 @@ nutrition:
       - name: "sunflower oil, for frying"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 12
     manganese: 12

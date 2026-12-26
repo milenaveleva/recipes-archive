@@ -100,16 +100,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 12
-    nr: 35.9
+    score: 4
+    band: low
+    nrf: 12.6
+    nr: 36.4
     lim: 23.8
     penalties:
       satFat: 13.6
       freeSugar: 0
       sodium: 10.2
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "grated cheese"
         pct: 32
@@ -118,7 +118,7 @@ nutrition:
       - name: "sunflower oil"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 33
     vitB12: 24
@@ -126,11 +126,12 @@ nutrition:
     vitE: 22
     riboflavin: 22
     phosphorus: 17
+    vitA: 14
     vitK: 14
     calcium: 14
-    vitA: 13
     pantothenicAcid: 13
     zinc: 13
+    niacin: 12
   processing:
     minimallyProcessedPct: 55.1
     ultraProcessedPct: 32.3

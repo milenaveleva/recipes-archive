@@ -164,8 +164,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 26.9
     nr: 39.8
     lim: 12.9
@@ -182,13 +182,13 @@ nutrition:
       - name: "eggs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 114
+    niacin: 51
     selenium: 49
     vitK: 46
     vitA: 42
-    niacin: 37
     copper: 37
     vitB6: 35
     thiamin: 34

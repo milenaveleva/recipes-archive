@@ -115,7 +115,7 @@ nutrition:
     points: 14
     category: beverage
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
     score: 0.6
     band: mildly-pro-inflammatory
@@ -123,21 +123,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -19.4
-    nr: 10.5
+    nrf: -19.1
+    nr: 10.8
     lim: 29.9
     penalties:
       satFat: 1
       freeSugar: 27.2
       sodium: 1.7
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 50
       - name: "oat milk"
         pct: 47
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 14
     manganese: 11

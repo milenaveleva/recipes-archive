@@ -150,12 +150,13 @@ nutrition:
       - name: "ricotta cheese"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 204
     manganese: 184
     selenium: 131
     copper: 79
+    niacin: 73
     vitK: 58
     riboflavin: 52
     vitE: 50

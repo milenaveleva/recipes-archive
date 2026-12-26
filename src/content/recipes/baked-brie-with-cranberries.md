@@ -112,7 +112,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -3.8
     nr: 29.2
@@ -128,7 +128,7 @@ nutrition:
       - name: "sugar"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     riboflavin: 12
     calcium: 12

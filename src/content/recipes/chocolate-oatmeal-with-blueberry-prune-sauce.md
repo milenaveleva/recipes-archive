@@ -165,10 +165,10 @@ nutrition:
     energyKj: 2478
     protein_g: 24.5
     fat_g: 27.1
-    satFat_g: 5.6
+    satFat_g: 5.9
     carbs_g: 69.2
     fiber_g: 12.6
-    sugar_g: 28.2
+    sugar_g: 28.5
     sodium_mg: 60
     availableCarb_g: 54.5
   glycemic:
@@ -184,22 +184,22 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.3
-    nr: 38
-    lim: 5.7
+    nrf: 32.7
+    nr: 38.1
+    lim: 5.5
     penalties:
-      satFat: 5.2
+      satFat: 5
       freeSugar: 0
       sodium: 0.4
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "Greek yogurt"
         pct: 20
@@ -208,13 +208,14 @@ nutrition:
       - name: "steel-cut oats"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 157
     copper: 109
     selenium: 67
     magnesium: 50
     phosphorus: 49
+    niacin: 43
     riboflavin: 40
     zinc: 40
     vitB12: 38
@@ -224,9 +225,8 @@ nutrition:
     iron: 23
     pantothenicAcid: 22
     potassium: 19
-    niacin: 18
+    vitE: 16
     folate: 16
-    vitE: 15
     calcium: 15
   processing:
     minimallyProcessedPct: 97.7

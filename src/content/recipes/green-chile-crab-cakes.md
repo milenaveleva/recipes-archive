@@ -129,7 +129,7 @@ nutrition:
     satFat_g: 1.1
     carbs_g: 18.8
     fiber_g: 2.5
-    sugar_g: 1.5
+    sugar_g: 2.3
     sodium_mg: 1061
     availableCarb_g: 16.3
   glycemic:
@@ -145,7 +145,7 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -153,15 +153,15 @@ nutrition:
     aromaticAdjustment: -0.004
   balance:
     score: 7
-    band: high
-    nrf: 66.4
-    nr: 87.1
-    lim: 20.7
+    band: moderate
+    nrf: 67
+    nr: 87.6
+    lim: 20.6
     penalties:
       satFat: 2.1
-      freeSugar: 0.8
+      freeSugar: 0.6
       sodium: 17.8
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "crab meat"
         pct: 37
@@ -170,21 +170,21 @@ nutrition:
       - name: "whole-wheat panko breadcrumbs"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 480
     zinc: 98
     vitA: 71
     selenium: 61
     copper: 51
+    niacin: 44
     riboflavin: 35
     manganese: 35
-    vitE: 26
+    vitE: 28
     vitB6: 24
     vitK: 23
     iron: 23
     phosphorus: 22
-    niacin: 19
     pantothenicAcid: 19
     folate: 17
     vitC: 15

@@ -150,7 +150,7 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 137.9
     nr: 147.2
     lim: 9.3
@@ -167,7 +167,7 @@ nutrition:
       - name: "garlic cloves"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 50
     manganese: 44

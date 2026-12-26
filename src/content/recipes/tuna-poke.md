@@ -139,10 +139,10 @@ nutrition:
     fat_g: 18.2
     satFat_g: 5.1
     carbs_g: 69.2
-    fiber_g: 3.2
+    fiber_g: 5.2
     sugar_g: 4.8
     sodium_mg: 303
-    availableCarb_g: 66
+    availableCarb_g: 65.5
   glycemic:
     gi: 64
     gl: 42
@@ -150,28 +150,28 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 33.4
-    nr: 41.2
+    nrf: 37.6
+    nr: 45.4
     lim: 7.8
     penalties:
       satFat: 4.4
       freeSugar: 1.1
       sodium: 2.3
-    coverage: 0.73
+    coverage: 1
     energySources:
       - name: "short-grain brown sushi rice"
         pct: 50
@@ -180,19 +180,20 @@ nutrition:
       - name: "ripe avocado flesh"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 228
     selenium: 166
     manganese: 137
+    niacin: 117
     vitB6: 92
-    niacin: 84
     vitA: 57
     thiamin: 40
     magnesium: 40
     phosphorus: 37
     pantothenicAcid: 36
     copper: 30
+    vitE: 24
     potassium: 19
     iron: 18
     zinc: 18

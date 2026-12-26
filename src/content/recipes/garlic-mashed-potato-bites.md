@@ -94,7 +94,7 @@ nutrition:
     energyKj: 397
     protein_g: 2.2
     fat_g: 0.3
-    satFat_g: 0
+    satFat_g: 0.1
     carbs_g: 21.8
     fiber_g: 11.3
     sugar_g: 0.7
@@ -113,7 +113,7 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.25
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -122,14 +122,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.4
-    nr: 85.7
+    nrf: 84.6
+    nr: 85.9
     lim: 1.3
     penalties:
-      satFat: 0.5
+      satFat: 0.4
       freeSugar: 0
       sodium: 0.8
-    coverage: 0.25
+    coverage: 1
     energySources:
       - name: "yellow potatoes"
         pct: 57
@@ -138,13 +138,14 @@ nutrition:
       - name: "garlic"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 17
     copper: 15
     vitB6: 13
     manganese: 13
     vitK: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 99.7
     ultraProcessedPct: 0.3

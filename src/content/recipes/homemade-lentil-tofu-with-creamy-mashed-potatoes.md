@@ -177,22 +177,22 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.91
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.9
     nr: 43.7
     lim: 5.8
     penalties:
-      satFat: 2.5
+      satFat: 2.3
       freeSugar: 0
       sodium: 3.3
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "floury potatoes"
         pct: 34
@@ -201,12 +201,13 @@ nutrition:
       - name: "rapeseed or sunflower oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 83
     manganese: 60
     vitB6: 53
-    vitC: 45
+    vitC: 46
+    niacin: 44
     vitK: 39
     thiamin: 35
     iron: 29

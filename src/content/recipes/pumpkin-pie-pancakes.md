@@ -176,7 +176,7 @@ nutrition:
       - name: "whole-grain gluten-free oat flour"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 173
     copper: 92
@@ -187,11 +187,11 @@ nutrition:
     magnesium: 30
     zinc: 30
     selenium: 30
+    niacin: 25
     calcium: 19
     potassium: 15
     vitE: 13
     pantothenicAcid: 13
-    niacin: 12
     folate: 11
     riboflavin: 10
     vitB6: 10

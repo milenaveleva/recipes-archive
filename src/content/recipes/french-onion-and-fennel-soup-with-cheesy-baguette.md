@@ -180,9 +180,10 @@ nutrition:
       - name: "Emmental"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 76
+    niacin: 44
     calcium: 40
     selenium: 39
     thiamin: 38
@@ -192,7 +193,6 @@ nutrition:
     manganese: 24
     vitC: 23
     riboflavin: 23
-    niacin: 23
     vitB6: 23
     magnesium: 19
     phosphorus: 18

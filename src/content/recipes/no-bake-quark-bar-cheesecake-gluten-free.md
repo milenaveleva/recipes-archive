@@ -89,17 +89,18 @@ nutrition:
       satFat: 12.2
       freeSugar: 5.8
       sodium: 0.3
-    coverage: 0.52
+    coverage: 1
     energySources:
       - name: "chocolate-coated quark bars"
         pct: 50
       - name: "extra virgin olive oil"
         pct: 47
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 32
     vitC: 20
+    niacin: 12
     vitK: 11
   processing:
     minimallyProcessedPct: 50.5

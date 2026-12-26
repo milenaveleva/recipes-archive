@@ -191,8 +191,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 69.6
     nr: 81.5
     lim: 11.9
@@ -209,7 +209,7 @@ nutrition:
       - name: "sweet potato (1 large)"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 76
     vitC: 72
@@ -218,6 +218,7 @@ nutrition:
     vitA: 29
     vitB6: 27
     magnesium: 24
+    niacin: 21
     zinc: 20
     phosphorus: 19
     pantothenicAcid: 18
@@ -228,7 +229,6 @@ nutrition:
     vitE: 13
     riboflavin: 13
     selenium: 12
-    niacin: 11
   processing:
     minimallyProcessedPct: 96.6
     ultraProcessedPct: 3.4

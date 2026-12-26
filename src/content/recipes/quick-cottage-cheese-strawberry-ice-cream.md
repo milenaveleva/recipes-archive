@@ -71,7 +71,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.7
     nr: 64.2
@@ -89,12 +89,13 @@ nutrition:
       - name: "fresh strawberries"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 65
     selenium: 19
     vitB12: 18
     manganese: 18
+    niacin: 16
     phosphorus: 15
     riboflavin: 14
     pantothenicAcid: 14

@@ -150,10 +150,11 @@ nutrition:
       - name: "ripe avocado"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 39
     riboflavin: 21
+    niacin: 19
     folate: 19
     vitK: 17
     thiamin: 17
@@ -162,7 +163,6 @@ nutrition:
     copper: 15
     vitB12: 12
     phosphorus: 11
-    niacin: 10
     vitB6: 10
   processing:
     minimallyProcessedPct: 56.4

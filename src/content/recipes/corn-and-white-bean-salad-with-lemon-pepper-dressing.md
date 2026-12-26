@@ -210,7 +210,7 @@ nutrition:
     energyKj: 1479
     protein_g: 14
     fat_g: 21.7
-    satFat_g: 3.5
+    satFat_g: 3.9
     carbs_g: 31.4
     fiber_g: 9
     sugar_g: 9.5
@@ -229,7 +229,7 @@ nutrition:
     points: -4
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -242,10 +242,10 @@ nutrition:
     nr: 49.5
     lim: 6.6
     penalties:
-      satFat: 6.3
+      satFat: 5.5
       freeSugar: 0.1
       sodium: 0.2
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "avocados"
         pct: 30
@@ -254,11 +254,12 @@ nutrition:
       - name: "silken tofu"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 63
     manganese: 54
     magnesium: 39
+    niacin: 34
     folate: 29
     vitB6: 27
     thiamin: 26
@@ -271,7 +272,6 @@ nutrition:
     niacin: 20
     vitE: 18
     iron: 16
-    vitC: 14
   processing:
     minimallyProcessedPct: 85.4
     ultraProcessedPct: 0

@@ -258,7 +258,7 @@ nutrition:
     aromaticAdjustment: -0.017
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.7
     nr: 63.4
     lim: 7.6
@@ -266,7 +266,7 @@ nutrition:
       satFat: 3.4
       freeSugar: 1
       sodium: 3.2
-    coverage: 1
+    coverage: 0.99
     energySources:
       - name: "quinoa"
         pct: 35
@@ -275,7 +275,7 @@ nutrition:
       - name: "frozen shelled edamame"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 175
     manganese: 163
@@ -283,6 +283,7 @@ nutrition:
     folate: 99
     thiamin: 92
     magnesium: 80
+    niacin: 79
     vitC: 74
     phosphorus: 73
     riboflavin: 68
@@ -293,7 +294,6 @@ nutrition:
     vitA: 46
     potassium: 43
     vitB12: 41
-    niacin: 39
     calcium: 36
     selenium: 32
     vitE: 31

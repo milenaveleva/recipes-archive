@@ -139,13 +139,13 @@ nutrition:
     fat_g: 17.4
     satFat_g: 3.4
     carbs_g: 31.4
-    fiber_g: 2.5
-    sugar_g: 3.9
+    fiber_g: 3.7
+    sugar_g: 4
     sodium_mg: 1183
-    availableCarb_g: 28.7
+    availableCarb_g: 27.5
   glycemic:
     gi: 45
-    gl: 13
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
@@ -156,22 +156,22 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 21.6
-    nr: 43.5
-    lim: 21.8
+    score: 5
+    band: moderate
+    nrf: 23.1
+    nr: 44.8
+    lim: 21.7
     penalties:
       satFat: 5.2
-      freeSugar: 0.8
+      freeSugar: 0.7
       sodium: 15.8
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "soba noodles"
         pct: 30
@@ -180,9 +180,10 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     riboflavin: 35
+    niacin: 34
     copper: 33
     selenium: 32
     pantothenicAcid: 30
@@ -190,7 +191,6 @@ nutrition:
     vitA: 28
     choline: 26
     phosphorus: 21
-    niacin: 19
     thiamin: 18
     folate: 18
     zinc: 18

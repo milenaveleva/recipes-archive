@@ -76,7 +76,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.7
     nr: 37.2
@@ -94,7 +94,7 @@ nutrition:
       - name: "raisins"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 59
     copper: 36
@@ -104,9 +104,9 @@ nutrition:
     riboflavin: 20
     magnesium: 20
     pantothenicAcid: 19
+    niacin: 17
     folate: 14
     thiamin: 12
-    niacin: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

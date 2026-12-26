@@ -146,7 +146,7 @@ nutrition:
       - name: "curry powder"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 71
     vitK: 30
@@ -157,6 +157,7 @@ nutrition:
     choline: 12
     potassium: 11
     copper: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

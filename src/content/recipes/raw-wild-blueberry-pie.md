@@ -108,16 +108,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 45.1
-    nr: 52.7
+    nrf: 49.6
+    nr: 57.1
     lim: 7.5
     penalties:
       satFat: 4.9
       freeSugar: 2.4
       sodium: 0.2
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "Medjool dates"
         pct: 41
@@ -126,17 +126,18 @@ nutrition:
       - name: "frozen wild blueberries"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 209
     vitC: 120
     copper: 52
     iron: 37
     vitB6: 36
+    magnesium: 33
     potassium: 28
+    niacin: 26
     pantothenicAcid: 22
-    magnesium: 21
-    niacin: 18
+    vitE: 19
     zinc: 15
     calcium: 14
     riboflavin: 11

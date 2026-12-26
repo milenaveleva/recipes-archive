@@ -181,7 +181,7 @@ nutrition:
       satFat: 11.9
       freeSugar: 0.8
       sodium: 11.1
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "slices stale whole-wheat bread"
         pct: 26
@@ -190,11 +190,12 @@ nutrition:
       - name: "eggs"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 60
     riboflavin: 52
     manganese: 52
+    niacin: 39
     vitB12: 34
     phosphorus: 31
     zinc: 28

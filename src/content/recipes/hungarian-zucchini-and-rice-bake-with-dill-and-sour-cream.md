@@ -161,7 +161,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.6
     nr: 54.1
@@ -179,10 +179,11 @@ nutrition:
       - name: "sunflower oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 82
     vitC: 48
+    niacin: 44
     copper: 40
     phosphorus: 38
     vitB6: 37
@@ -193,7 +194,6 @@ nutrition:
     calcium: 28
     magnesium: 28
     thiamin: 24
-    niacin: 23
     folate: 22
     pantothenicAcid: 21
     vitA: 20

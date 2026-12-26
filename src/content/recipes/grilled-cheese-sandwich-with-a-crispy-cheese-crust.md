@@ -123,11 +123,12 @@ nutrition:
       - name: "slices whole-grain sourdough bread"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 157
     phosphorus: 119
     vitB12: 111
+    niacin: 99
     copper: 93
     zinc: 91
     manganese: 80
@@ -138,7 +139,6 @@ nutrition:
     magnesium: 35
     thiamin: 31
     vitK: 26
-    niacin: 24
     pantothenicAcid: 20
     vitB6: 17
     folate: 16

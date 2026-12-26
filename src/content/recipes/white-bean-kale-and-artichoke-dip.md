@@ -121,7 +121,7 @@ nutrition:
     satFat_g: 2.9
     carbs_g: 42.7
     fiber_g: 12.4
-    sugar_g: 4.2
+    sugar_g: 4.9
     sodium_mg: 95
     availableCarb_g: 30.2
   glycemic:
@@ -137,21 +137,21 @@ nutrition:
     points: -7
     category: general
     version: "2023"
-    coverage: 0.75
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 8
-    band: high
-    nrf: 69.4
+    score: 7
+    band: moderate
+    nrf: 69.5
     nr: 74.6
-    lim: 5.2
+    lim: 5.1
     penalties:
       satFat: 3.8
-      freeSugar: 0.3
+      freeSugar: 0.2
       sodium: 1.1
     coverage: 1
     energySources:
@@ -162,7 +162,7 @@ nutrition:
       - name: "marinated artichoke hearts"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 231
     copper: 98
@@ -171,6 +171,7 @@ nutrition:
     thiamin: 52
     magnesium: 44
     folate: 31
+    niacin: 30
     iron: 29
     zinc: 29
     phosphorus: 26
@@ -182,7 +183,6 @@ nutrition:
     calcium: 17
     vitE: 16
     pantothenicAcid: 16
-    niacin: 11
   processing:
     minimallyProcessedPct: 79.1
     ultraProcessedPct: 0

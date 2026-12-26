@@ -137,8 +137,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.033
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.6
     nr: 21.9
     lim: 10.2
@@ -155,13 +155,13 @@ nutrition:
       - name: "mushrooms"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 140
     manganese: 118
     copper: 98
     vitK: 97
-    niacin: 61
+    niacin: 79
     riboflavin: 59
     pantothenicAcid: 56
     phosphorus: 32

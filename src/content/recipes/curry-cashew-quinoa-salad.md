@@ -268,7 +268,7 @@ nutrition:
       - name: "dried cherries"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 225
     vitK: 170
@@ -278,6 +278,7 @@ nutrition:
     vitB6: 64
     folate: 64
     zinc: 63
+    niacin: 62
     phosphorus: 59
     thiamin: 58
     pantothenicAcid: 56
@@ -287,7 +288,6 @@ nutrition:
     riboflavin: 43
     selenium: 39
     vitA: 32
-    niacin: 31
     choline: 17
     calcium: 12
   processing:

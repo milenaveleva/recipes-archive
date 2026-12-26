@@ -147,7 +147,7 @@ nutrition:
       - name: "whole-wheat semolina"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 104
     vitC: 63
@@ -157,7 +157,6 @@ nutrition:
     thiamin: 19
     selenium: 18
     magnesium: 17
-    niacin: 16
     zinc: 14
     phosphorus: 13
     vitB6: 12

@@ -237,7 +237,7 @@ nutrition:
     satFat_g: 3.5
     carbs_g: 60.5
     fiber_g: 10.3
-    sugar_g: 16.8
+    sugar_g: 16.9
     sodium_mg: 163
     availableCarb_g: 50.2
   glycemic:
@@ -253,7 +253,7 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -261,7 +261,7 @@ nutrition:
     aromaticAdjustment: -0.014
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.1
     nr: 58.5
     lim: 7.4
@@ -278,7 +278,7 @@ nutrition:
       - name: "plain unsweetened Greek yogurt"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 146
     manganese: 97
@@ -286,6 +286,7 @@ nutrition:
     thiamin: 61
     vitC: 60
     folate: 46
+    niacin: 42
     riboflavin: 37
     phosphorus: 37
     vitB6: 31
@@ -297,7 +298,6 @@ nutrition:
     iron: 22
     potassium: 22
     selenium: 20
-    niacin: 18
     calcium: 16
     choline: 12
     vitA: 10

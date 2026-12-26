@@ -154,9 +154,10 @@ nutrition:
       - name: "Greek yogurt tartare sauce"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 120
+    niacin: 61
     vitE: 46
     vitB6: 44
     vitB12: 40
@@ -170,7 +171,6 @@ nutrition:
     copper: 26
     iron: 22
     potassium: 22
-    niacin: 21
     choline: 20
     thiamin: 18
     vitA: 17

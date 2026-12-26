@@ -75,7 +75,7 @@ nutrition:
     carbs_g: 172.5
     fiber_g: 11.2
     sugar_g: 21.6
-    sodium_mg: 1099
+    sodium_mg: 1393
     availableCarb_g: 161.3
   glycemic:
     gi: 55
@@ -86,26 +86,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
     nrf: 22.1
     nr: 27.5
     lim: 5.4
     penalties:
-      satFat: 1.6
+      satFat: 9.1
       freeSugar: 0
-      sodium: 3.8
-    coverage: 0.9
+      sodium: 4.4
+    coverage: 1
     energySources:
       - name: "whole-wheat pizza dough"
         pct: 58
@@ -114,7 +114,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 57
     copper: 48
@@ -123,14 +123,11 @@ nutrition:
     vitC: 41
     iron: 41
     potassium: 26
-    magnesium: 25
     manganese: 24
     vitB6: 23
-    niacin: 19
     thiamin: 17
     pantothenicAcid: 13
     folate: 11
-    vitA: 10
   processing:
     minimallyProcessedPct: 10.6
     ultraProcessedPct: 0

@@ -148,7 +148,7 @@ nutrition:
     aromaticAdjustment: -0.014
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.8
     nr: 68.7
     lim: 16.9
@@ -165,7 +165,7 @@ nutrition:
       - name: "Dijon mustard"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 71
     copper: 21

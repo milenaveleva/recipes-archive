@@ -129,7 +129,7 @@ nutrition:
     aromaticAdjustment: -0.002
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 61.9
     nr: 97.5
     lim: 35.6
@@ -146,7 +146,7 @@ nutrition:
       - name: "jar sun-dried tomato and cranberry vegetable spread"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 121
     vitC: 108
@@ -155,12 +155,12 @@ nutrition:
     copper: 19
     vitB6: 17
     manganese: 17
+    niacin: 16
     potassium: 16
     riboflavin: 14
     pantothenicAcid: 14
     thiamin: 12
     magnesium: 12
-    niacin: 11
     iron: 11
     vitA: 10
     phosphorus: 10

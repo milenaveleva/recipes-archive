@@ -188,16 +188,16 @@ nutrition:
       - name: "red chilli"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 179
+    niacin: 65
     vitC: 45
     manganese: 41
     vitE: 37
     copper: 36
     magnesium: 27
     potassium: 27
-    niacin: 23
     pantothenicAcid: 22
     iron: 19
     vitB6: 17

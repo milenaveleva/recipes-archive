@@ -97,7 +97,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.6
     nr: 54.1
@@ -113,7 +113,7 @@ nutrition:
       - name: "Greek yogurt"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 49
     choline: 33
@@ -122,6 +122,7 @@ nutrition:
     pantothenicAcid: 20
     vitA: 15
     phosphorus: 15
+    niacin: 13
     zinc: 10
   processing:
     minimallyProcessedPct: 97.8

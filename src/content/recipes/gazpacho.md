@@ -118,7 +118,7 @@ nutrition:
     satFat_g: 1.1
     carbs_g: 22.6
     fiber_g: 4.1
-    sugar_g: 8.3
+    sugar_g: 8.7
     sodium_mg: 72
     availableCarb_g: 18.4
   glycemic:
@@ -134,23 +134,23 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 9
-    band: excellent
-    nrf: 100.2
-    nr: 105.4
+    score: 8
+    band: high
+    nrf: 100.5
+    nr: 105.7
     lim: 5.2
     penalties:
       satFat: 3.3
       freeSugar: 0
       sodium: 1.9
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 36
@@ -159,7 +159,7 @@ nutrition:
       - name: "ripe red tomatoes"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 79
     vitK: 49
@@ -168,9 +168,9 @@ nutrition:
     vitB6: 18
     vitE: 17
     manganese: 17
+    niacin: 15
     potassium: 15
     folate: 13
-    niacin: 11
     thiamin: 10
     magnesium: 10
   processing:

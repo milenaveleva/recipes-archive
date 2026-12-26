@@ -188,7 +188,7 @@ nutrition:
       satFat: 8
       freeSugar: 11.3
       sodium: 0.1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "pecan halves"
         pct: 31
@@ -197,18 +197,18 @@ nutrition:
       - name: "raw honey"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 152
     copper: 118
     vitE: 76
     magnesium: 45
     zinc: 34
+    niacin: 31
     thiamin: 28
     riboflavin: 27
     phosphorus: 27
     iron: 24
-    niacin: 15
     potassium: 13
     calcium: 11
     selenium: 11

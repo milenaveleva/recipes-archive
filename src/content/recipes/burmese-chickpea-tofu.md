@@ -117,13 +117,14 @@ nutrition:
       - name: "chickpea flour"
         pct: 96
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     folate: 34
     copper: 32
     manganese: 24
     thiamin: 13
     magnesium: 13
+    niacin: 11
   processing:
     minimallyProcessedPct: 97.4
     ultraProcessedPct: 2.6

@@ -91,7 +91,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34
     nr: 43.4
@@ -100,7 +100,7 @@ nutrition:
       satFat: 0.4
       freeSugar: 8.7
       sodium: 0.3
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "bananas"
         pct: 55
@@ -109,7 +109,7 @@ nutrition:
       - name: "Medjool date"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 59
     copper: 44
@@ -118,8 +118,8 @@ nutrition:
     potassium: 30
     pantothenicAcid: 26
     magnesium: 26
+    niacin: 19
     riboflavin: 17
-    niacin: 14
     folate: 14
     iron: 12
     thiamin: 11

@@ -76,7 +76,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65.7
     nr: 76.5
     lim: 10.9
@@ -91,7 +91,7 @@ nutrition:
       - name: "watermelon cubes"
         pct: 48
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 32
     pantothenicAcid: 14

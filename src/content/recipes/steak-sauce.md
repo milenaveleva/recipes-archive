@@ -136,7 +136,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -0.9
     nr: 37.8
@@ -154,7 +154,7 @@ nutrition:
       - name: "balsamic vinegar"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 60.2
     ultraProcessedPct: 25

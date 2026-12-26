@@ -129,7 +129,7 @@ nutrition:
     satFat_g: 4.8
     carbs_g: 91.5
     fiber_g: 17
-    sugar_g: 21.2
+    sugar_g: 21.9
     sodium_mg: 33
     availableCarb_g: 74.5
   glycemic:
@@ -145,7 +145,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -161,7 +161,7 @@ nutrition:
       satFat: 3.5
       freeSugar: 0.1
       sodium: 0.2
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "corn tortillas"
         pct: 25
@@ -170,7 +170,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 109
     folate: 92
@@ -179,12 +179,12 @@ nutrition:
     vitE: 46
     vitB6: 45
     vitK: 42
+    vitE: 41
     pantothenicAcid: 40
     iron: 35
     phosphorus: 35
     magnesium: 32
     thiamin: 29
-    niacin: 26
     riboflavin: 25
     potassium: 25
     zinc: 25

@@ -152,7 +152,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.5
     nr: 44.5
@@ -161,7 +161,7 @@ nutrition:
       satFat: 6.1
       freeSugar: 1.3
       sodium: 1.6
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "whole-wheat orzo"
         pct: 43
@@ -170,14 +170,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 147
     selenium: 116
     vitK: 110
     copper: 88
     vitA: 68
-    niacin: 40
+    niacin: 62
     magnesium: 36
     zinc: 36
     phosphorus: 35

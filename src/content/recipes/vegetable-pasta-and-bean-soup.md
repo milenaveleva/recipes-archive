@@ -207,8 +207,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 103.5
     nr: 109.1
     lim: 5.7
@@ -225,20 +225,20 @@ nutrition:
       - name: "canned crushed tomatoes"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 74
     manganese: 48
     vitA: 45
     copper: 43
     vitC: 35
+    niacin: 26
     vitB6: 21
     folate: 19
     magnesium: 19
     selenium: 19
     thiamin: 18
     potassium: 18
-    niacin: 17
     iron: 17
     vitE: 16
     riboflavin: 14

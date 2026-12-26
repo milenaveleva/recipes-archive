@@ -118,24 +118,24 @@ nutrition:
     fat_g: 29.6
     satFat_g: 5.3
     carbs_g: 40.8
-    fiber_g: 4.9
+    fiber_g: 5.9
     sugar_g: 3.9
     sodium_mg: 432
-    availableCarb_g: 35.8
+    availableCarb_g: 35
   glycemic:
-    gi: 64
+    gi: 65
     gl: 23
     giBand: medium
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 1
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -151,7 +151,7 @@ nutrition:
       satFat: 5.1
       freeSugar: 0.2
       sodium: 3.6
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "mackerel fillets"
         pct: 39
@@ -160,13 +160,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 272
     vitK: 118
+    niacin: 97
     selenium: 82
     vitC: 74
-    niacin: 71
     vitD: 64
     vitB6: 60
     copper: 41
@@ -176,6 +176,7 @@ nutrition:
     riboflavin: 30
     potassium: 27
     thiamin: 26
+    vitE: 25
     iron: 25
     pantothenicAcid: 24
     manganese: 22

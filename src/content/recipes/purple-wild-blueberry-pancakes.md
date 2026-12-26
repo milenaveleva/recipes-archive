@@ -141,16 +141,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 11.8
-    nr: 34
+    score: 4
+    band: low
+    nrf: 12
+    nr: 34.2
     lim: 22.2
     penalties:
       satFat: 1
       freeSugar: 17.1
       sodium: 4.1
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "gluten-free rolled oats"
         pct: 51
@@ -159,7 +159,7 @@ nutrition:
       - name: "wild blueberry powder"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 217
     phosphorus: 90
@@ -167,9 +167,10 @@ nutrition:
     selenium: 53
     calcium: 49
     iron: 42
-    magnesium: 40
+    magnesium: 41
     zinc: 33
     thiamin: 32
+    niacin: 28
     pantothenicAcid: 25
     riboflavin: 17
     vitE: 16
@@ -177,7 +178,6 @@ nutrition:
     vitC: 13
     folate: 12
     vitB6: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 94.2
     ultraProcessedPct: 0

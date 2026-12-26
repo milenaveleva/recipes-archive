@@ -249,16 +249,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 33.4
-    nr: 44.9
+    nrf: 34
+    nr: 45.5
     lim: 11.5
     penalties:
       satFat: 1.7
       freeSugar: 1.8
       sodium: 8
-    coverage: 0.42
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 57
@@ -267,16 +267,17 @@ nutrition:
       - name: "sesame oil"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 83
     manganese: 54
     magnesium: 38
     phosphorus: 27
+    niacin: 20
     folate: 19
+    vitE: 17
     iron: 17
     copper: 15
-    vitE: 14
     vitB6: 14
     potassium: 13
     riboflavin: 11

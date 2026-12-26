@@ -89,7 +89,7 @@ nutrition:
     satFat_g: 1
     carbs_g: 9.3
     fiber_g: 1.9
-    sugar_g: 3.3
+    sugar_g: 3.6
     sodium_mg: 178
     availableCarb_g: 7.5
   glycemic:
@@ -101,26 +101,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 39
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
-    coverage: 0.75
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 10.6
-    nr: 29.4
-    lim: 18.8
+    score: 4
+    band: low
+    nrf: 12.7
+    nr: 29.8
+    lim: 17
     penalties:
       satFat: 4.7
-      freeSugar: 7
+      freeSugar: 5.3
       sodium: 7
-    coverage: 0.75
+    coverage: 1
     energySources:
       - name: "tahini"
         pct: 78
@@ -129,10 +129,11 @@ nutrition:
       - name: "honey"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 29
     thiamin: 16
+    niacin: 10
     phosphorus: 10
     manganese: 10
   processing:

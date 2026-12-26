@@ -112,7 +112,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.6
     nr: 59.8
     lim: 8.1
@@ -129,18 +129,18 @@ nutrition:
       - name: "frozen mixed berries"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 89
     copper: 59
     magnesium: 31
     phosphorus: 29
+    niacin: 28
     vitC: 20
     vitB12: 19
     zinc: 19
     riboflavin: 16
     selenium: 16
-    niacin: 15
     calcium: 15
     iron: 15
     pantothenicAcid: 14

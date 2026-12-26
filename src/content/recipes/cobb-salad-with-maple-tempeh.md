@@ -231,14 +231,14 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.2
     nr: 55
@@ -247,7 +247,7 @@ nutrition:
       satFat: 12.7
       freeSugar: 1.9
       sodium: 6.2
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 25
@@ -256,7 +256,7 @@ nutrition:
       - name: "plant-based feta"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 133
     manganese: 66

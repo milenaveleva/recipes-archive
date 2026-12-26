@@ -118,7 +118,7 @@ nutrition:
     points: 14
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -133,7 +133,7 @@ nutrition:
       satFat: 5.1
       freeSugar: 8.5
       sodium: 0.2
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 35
@@ -142,7 +142,7 @@ nutrition:
       - name: "sugar"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 17
   processing:

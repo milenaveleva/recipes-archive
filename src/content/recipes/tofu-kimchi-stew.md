@@ -139,15 +139,15 @@ nutrition:
     aromaticAdjustment: -0.006
   balance:
     score: 7
-    band: high
-    nrf: 56.2
-    nr: 84.8
+    band: moderate
+    nrf: 58.8
+    nr: 87.5
     lim: 28.6
     penalties:
       satFat: 4.5
       freeSugar: 0.5
       sodium: 23.7
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "firm tofu"
         pct: 68
@@ -156,13 +156,14 @@ nutrition:
       - name: "low-FODMAP vegetable stock"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 29
     calcium: 28
     copper: 23
     vitK: 16
     selenium: 16
+    niacin: 13
     iron: 10
   processing:
     minimallyProcessedPct: 22.4

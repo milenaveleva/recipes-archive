@@ -123,7 +123,7 @@ nutrition:
     points: 10
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -136,10 +136,10 @@ nutrition:
     nr: 43
     lim: 26.1
     penalties:
-      satFat: 14.1
+      satFat: 12.6
       freeSugar: 0.4
       sodium: 11.6
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "cheddar"
         pct: 36
@@ -148,19 +148,20 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 102
     thiamin: 74
+    niacin: 74
     phosphorus: 66
     riboflavin: 63
     calcium: 62
     copper: 55
     zinc: 52
     folate: 46
-    niacin: 39
     vitB6: 39
     magnesium: 39
+    vitC: 38
     manganese: 35
     vitC: 34
     vitE: 32

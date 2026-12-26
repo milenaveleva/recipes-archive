@@ -115,8 +115,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 16.9
     nr: 41.2
     lim: 24.4
@@ -124,7 +124,7 @@ nutrition:
       satFat: 17.5
       freeSugar: 1.4
       sodium: 5.5
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "Camembert cheeses"
         pct: 60
@@ -133,13 +133,14 @@ nutrition:
       - name: "pecans"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 71
     vitB12: 68
     riboflavin: 67
     selenium: 58
     calcium: 52
+    niacin: 50
     phosphorus: 47
     copper: 43
     zinc: 40
@@ -151,7 +152,6 @@ nutrition:
     vitB6: 23
     magnesium: 22
     vitC: 18
-    niacin: 18
   processing:
     minimallyProcessedPct: 24.7
     ultraProcessedPct: 1.3

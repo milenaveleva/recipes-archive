@@ -104,7 +104,7 @@ nutrition:
     satFat_g: 0.7
     carbs_g: 12.1
     fiber_g: 2.9
-    sugar_g: 2
+    sugar_g: 2.9
     sodium_mg: 78
     availableCarb_g: 9.3
   glycemic:
@@ -120,7 +120,7 @@ nutrition:
     points: -4
     category: general
     version: "2023"
-    coverage: 0.75
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -136,7 +136,7 @@ nutrition:
       satFat: 2.8
       freeSugar: 0
       sodium: 2.6
-    coverage: 0.75
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 46
@@ -145,12 +145,12 @@ nutrition:
       - name: "canned light tuna in water"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 36
     vitB12: 30
+    niacin: 29
     manganese: 29
-    niacin: 19
     folate: 10
   processing:
     minimallyProcessedPct: 81.2

@@ -213,8 +213,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 99.1
     nr: 104.9
     lim: 5.8
@@ -231,7 +231,7 @@ nutrition:
       - name: "red bell pepper"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 91
     copper: 77
@@ -240,12 +240,12 @@ nutrition:
     manganese: 31
     vitK: 27
     magnesium: 25
+    niacin: 21
     thiamin: 18
     phosphorus: 18
     potassium: 18
     iron: 17
     zinc: 17
-    niacin: 14
     pantothenicAcid: 14
     folate: 14
     vitE: 13

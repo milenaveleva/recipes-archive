@@ -182,12 +182,12 @@ nutrition:
       - name: "dark chocolate (70 %)"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 27
     manganese: 20
     vitE: 17
-    niacin: 12
+    niacin: 16
     vitK: 10
     magnesium: 10
   processing:

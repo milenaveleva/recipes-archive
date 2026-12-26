@@ -139,16 +139,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.008
   balance:
-    score: 3
-    band: low
-    nrf: 23.6
-    nr: 34.6
+    score: 5
+    band: moderate
+    nrf: 23.9
+    nr: 34.9
     lim: 10.9
     penalties:
       satFat: 7.3
       freeSugar: 0.4
       sodium: 3.3
-    coverage: 0.49
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 31
@@ -157,12 +157,13 @@ nutrition:
       - name: "mozzarella"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 51
     selenium: 40
-    vitE: 35
+    vitE: 37
     phosphorus: 35
+    niacin: 34
     magnesium: 28
     riboflavin: 24
     calcium: 24
@@ -174,7 +175,6 @@ nutrition:
     thiamin: 14
     choline: 14
     pantothenicAcid: 13
-    niacin: 12
     vitB6: 10
   processing:
     minimallyProcessedPct: 66.2

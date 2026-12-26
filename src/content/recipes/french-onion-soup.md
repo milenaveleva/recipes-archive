@@ -224,13 +224,14 @@ nutrition:
       - name: "white onions"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 56
     manganese: 28
     magnesium: 18
     thiamin: 14
     phosphorus: 14
+    niacin: 13
     zinc: 13
     selenium: 13
     riboflavin: 12

@@ -149,14 +149,14 @@ nutrition:
     energyKj: 1124
     protein_g: 13.1
     fat_g: 12
-    satFat_g: 2.3
+    satFat_g: 2.4
     carbs_g: 31.2
-    fiber_g: 6.8
+    fiber_g: 8.7
     sugar_g: 6.2
     sodium_mg: 153
-    availableCarb_g: 24.4
+    availableCarb_g: 22.4
   glycemic:
-    gi: 37
+    gi: 39
     gl: 9
     giBand: low
     glBand: low
@@ -168,23 +168,23 @@ nutrition:
     points: -6
     category: general
     version: "2023"
-    coverage: 0.52
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 5
+    score: 7
     band: moderate
-    nrf: 39.4
-    nr: 50.2
-    lim: 10.8
+    nrf: 53.6
+    nr: 60.5
+    lim: 6.9
     penalties:
-      satFat: 8.3
+      satFat: 4.4
       freeSugar: 0
       sodium: 2.5
-    coverage: 0.52
+    coverage: 1
     energySources:
       - name: "smooth peanut butter"
         pct: 48
@@ -193,17 +193,18 @@ nutrition:
       - name: "canned diced tomatoes"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 42
     manganese: 37
+    niacin: 34
     folate: 21
     magnesium: 21
-    niacin: 20
+    vitE: 20
     iron: 20
     thiamin: 18
     phosphorus: 18
-    vitE: 16
+    vitC: 16
     potassium: 15
     vitB6: 13
     zinc: 13

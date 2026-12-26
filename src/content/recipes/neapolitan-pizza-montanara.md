@@ -173,9 +173,10 @@ nutrition:
       - name: "sunflower oil, for frying"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 162
+    niacin: 71
     copper: 63
     vitE: 54
     selenium: 54
@@ -183,7 +184,6 @@ nutrition:
     phosphorus: 49
     zinc: 47
     magnesium: 41
-    niacin: 39
     riboflavin: 35
     calcium: 30
     folate: 28

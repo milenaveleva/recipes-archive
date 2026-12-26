@@ -212,7 +212,7 @@ nutrition:
     satFat_g: 1.4
     carbs_g: 80.9
     fiber_g: 12.3
-    sugar_g: 9.6
+    sugar_g: 10
     sodium_mg: 64
     availableCarb_g: 68.2
   glycemic:
@@ -228,23 +228,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 8
-    band: high
-    nrf: 71.1
-    nr: 75.3
-    lim: 4.2
+    score: 7
+    band: moderate
+    nrf: 71.4
+    nr: 75.5
+    lim: 4
     penalties:
       satFat: 1.7
-      freeSugar: 1.8
+      freeSugar: 1.6
       sodium: 0.7
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 42
@@ -253,24 +253,24 @@ nutrition:
       - name: "avocado"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 122
     vitB6: 70
     copper: 54
     folate: 45
+    niacin: 39
     manganese: 39
     potassium: 31
     vitK: 30
-    niacin: 29
     pantothenicAcid: 28
     magnesium: 28
     phosphorus: 28
     thiamin: 26
     iron: 23
     riboflavin: 21
+    vitE: 17
     zinc: 17
-    vitE: 16
     vitA: 15
     calcium: 12
   processing:

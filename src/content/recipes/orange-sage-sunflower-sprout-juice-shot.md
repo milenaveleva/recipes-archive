@@ -92,8 +92,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 158.2
     nr: 188.8
     lim: 30.7
@@ -110,7 +110,7 @@ nutrition:
       - name: "sage"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 29
   processing:

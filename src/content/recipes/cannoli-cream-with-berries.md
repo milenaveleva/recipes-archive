@@ -106,8 +106,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.7
     nr: 50.2
     lim: 22.4
@@ -124,7 +124,7 @@ nutrition:
       - name: "dark chocolate (about 60 % cacao)"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 17
     copper: 12

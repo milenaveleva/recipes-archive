@@ -124,7 +124,7 @@ nutrition:
     satFat_g: 1.5
     carbs_g: 28.2
     fiber_g: 4.4
-    sugar_g: 1.1
+    sugar_g: 1.5
     sodium_mg: 8
     availableCarb_g: 23.8
   glycemic:
@@ -140,23 +140,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.55
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 4
-    band: low
-    nrf: 30.9
-    nr: 34.9
-    lim: 4
+    score: 6
+    band: moderate
+    nrf: 31.2
+    nr: 35.3
+    lim: 4.1
     penalties:
       satFat: 3.7
-      freeSugar: 0.1
+      freeSugar: 0.2
       sodium: 0.2
-    coverage: 0.55
+    coverage: 1
     energySources:
       - name: "soft corn tortillas"
         pct: 55
@@ -165,11 +165,12 @@ nutrition:
       - name: "olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     folate: 30
     copper: 16
     phosphorus: 14
+    niacin: 13
     vitB6: 13
     pantothenicAcid: 12
     manganese: 12

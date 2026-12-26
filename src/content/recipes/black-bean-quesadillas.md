@@ -159,10 +159,11 @@ nutrition:
       - name: "black beans"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 126
     thiamin: 114
+    niacin: 95
     copper: 95
     folate: 87
     phosphorus: 85

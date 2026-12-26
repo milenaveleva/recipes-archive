@@ -135,7 +135,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.9
     nr: 45.4
@@ -144,7 +144,7 @@ nutrition:
       satFat: 5.8
       freeSugar: 0
       sodium: 2.7
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "whole-wheat bread flour"
         pct: 54
@@ -153,9 +153,10 @@ nutrition:
       - name: "gorgonzola"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 209
+    niacin: 85
     copper: 81
     vitE: 65
     thiamin: 64

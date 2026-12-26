@@ -211,9 +211,9 @@ nutrition:
     lim: 10.5
     penalties:
       satFat: 2.9
-      freeSugar: 4
+      freeSugar: 3.9
       sodium: 3.6
-    coverage: 0.97
+    coverage: 0.99
     energySources:
       - name: "fresh tuna steaks"
         pct: 51
@@ -222,10 +222,10 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 338
-    niacin: 238
+    niacin: 294
     vitB12: 156
     vitB6: 106
     phosphorus: 53
@@ -240,6 +240,7 @@ nutrition:
     iron: 17
     zinc: 17
     vitC: 16
+    vitE: 16
     manganese: 16
     vitD: 15
     pantothenicAcid: 14

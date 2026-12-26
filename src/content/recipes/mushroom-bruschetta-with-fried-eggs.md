@@ -129,8 +129,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.2
     nr: 36.2
     lim: 9
@@ -147,17 +147,17 @@ nutrition:
       - name: "walnuts"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 162
     vitK: 107
     copper: 107
     riboflavin: 91
+    niacin: 75
     thiamin: 58
     pantothenicAcid: 55
     folate: 52
     choline: 52
-    niacin: 48
     phosphorus: 42
     zinc: 37
     vitB12: 36

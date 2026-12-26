@@ -147,13 +147,14 @@ nutrition:
       - name: "red bell peppers"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 228
     vitB6: 54
     vitE: 41
     copper: 32
     manganese: 29
+    niacin: 25
     potassium: 23
     niacin: 19
     vitK: 18

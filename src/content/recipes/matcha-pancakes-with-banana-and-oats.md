@@ -105,7 +105,7 @@ nutrition:
       satFat: 3.5
       freeSugar: 0
       sodium: 0.3
-    coverage: 0.72
+    coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 47
@@ -114,13 +114,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 28
     magnesium: 26
     vitB6: 17
     vitE: 16
     iron: 16
+    niacin: 15
     copper: 15
     potassium: 14
     riboflavin: 13

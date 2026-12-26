@@ -122,8 +122,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 4.6
     nr: 30.8
     lim: 26.2
@@ -140,7 +140,7 @@ nutrition:
       - name: "cashews"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 38
     manganese: 24

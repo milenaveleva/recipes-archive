@@ -114,8 +114,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 16.1
     nr: 28.2
     lim: 12.1
@@ -123,14 +123,14 @@ nutrition:
       satFat: 0.1
       freeSugar: 10.8
       sodium: 1.1
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "Medjool dates"
         pct: 90
       - name: "almond milk"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 32
     pantothenicAcid: 11

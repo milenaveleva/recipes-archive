@@ -179,11 +179,12 @@ nutrition:
       - name: "sheets filo pastry"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 61
     vitA: 44
     manganese: 42
+    niacin: 36
     selenium: 36
     vitE: 34
     phosphorus: 32
@@ -197,7 +198,6 @@ nutrition:
     vitB6: 16
     iron: 16
     magnesium: 16
-    niacin: 14
     pantothenicAcid: 14
     folate: 14
     choline: 13

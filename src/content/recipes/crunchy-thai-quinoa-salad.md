@@ -203,11 +203,12 @@ nutrition:
       - name: "peanuts, chopped"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 106
     manganese: 102
     copper: 77
+    niacin: 53
     magnesium: 53
     vitK: 50
     vitB6: 47
@@ -216,7 +217,6 @@ nutrition:
     phosphorus: 39
     thiamin: 35
     vitE: 34
-    niacin: 33
     zinc: 33
     riboflavin: 32
     pantothenicAcid: 26

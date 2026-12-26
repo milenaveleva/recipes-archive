@@ -129,8 +129,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.8
     nr: 39.2
     lim: 23.4
@@ -147,14 +147,14 @@ nutrition:
       - name: "vegetable oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 116
     manganese: 107
+    niacin: 87
     phosphorus: 54
     magnesium: 51
     zinc: 41
-    niacin: 37
     thiamin: 30
     vitB6: 30
     selenium: 30

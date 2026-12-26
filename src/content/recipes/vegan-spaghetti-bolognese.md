@@ -173,13 +173,13 @@ nutrition:
       - name: "red lentils"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     thiamin: 183
     manganese: 164
     selenium: 121
     copper: 118
-    niacin: 69
+    niacin: 99
     vitC: 68
     folate: 53
     vitB6: 51

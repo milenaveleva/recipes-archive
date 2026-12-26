@@ -140,9 +140,10 @@ nutrition:
       - name: "Pecorino Romano"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 283
+    niacin: 121
     copper: 84
     thiamin: 82
     zinc: 76
@@ -150,7 +151,6 @@ nutrition:
     phosphorus: 72
     calcium: 69
     magnesium: 64
-    niacin: 63
     riboflavin: 54
     vitB12: 39
     vitB6: 38

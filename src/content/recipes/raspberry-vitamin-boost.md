@@ -142,7 +142,7 @@ nutrition:
       - name: "coconut milk drink"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 177
     manganese: 80
@@ -160,7 +160,6 @@ nutrition:
     thiamin: 14
     phosphorus: 13
     zinc: 13
-    niacin: 11
     calcium: 11
   processing:
     minimallyProcessedPct: 82.6

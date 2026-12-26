@@ -83,16 +83,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 19.6
-    nr: 37.5
+    score: 5
+    band: moderate
+    nrf: 19.8
+    nr: 37.6
     lim: 17.9
     penalties:
       satFat: 11.6
       freeSugar: 5
       sodium: 1.3
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
         pct: 68
@@ -101,7 +101,7 @@ nutrition:
       - name: "fruit spread or fruit sauce"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 44
   processing:

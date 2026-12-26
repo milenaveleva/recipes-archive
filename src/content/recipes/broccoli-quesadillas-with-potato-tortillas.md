@@ -186,7 +186,7 @@ nutrition:
       satFat: 3.2
       freeSugar: 1.7
       sodium: 8.4
-    coverage: 0.7
+    coverage: 1
     energySources:
       - name: "potato tortillas"
         pct: 70
@@ -195,12 +195,14 @@ nutrition:
       - name: "almond milk"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 44
     vitK: 41
+    vitE: 25
     iron: 15
     manganese: 14
+    magnesium: 13
     potassium: 11
   processing:
     minimallyProcessedPct: 19.3

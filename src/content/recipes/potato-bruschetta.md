@@ -109,7 +109,7 @@ nutrition:
     aromaticAdjustment: -0.011
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 61.7
     nr: 64.2
     lim: 2.4
@@ -124,15 +124,15 @@ nutrition:
       - name: "cherry tomatoes"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 38
     vitC: 33
     copper: 25
     potassium: 20
+    niacin: 18
     manganese: 18
     thiamin: 13
-    niacin: 13
     pantothenicAcid: 13
     magnesium: 12
     iron: 11

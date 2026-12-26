@@ -138,7 +138,7 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -2.2
     nr: 21
@@ -147,7 +147,7 @@ nutrition:
       satFat: 0.1
       freeSugar: 23
       sodium: 0.1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "raw honey"
         pct: 42
@@ -156,7 +156,7 @@ nutrition:
       - name: "potatoes"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 10
     vitB6: 10

@@ -102,7 +102,7 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -117,7 +117,7 @@ nutrition:
       satFat: 6.4
       freeSugar: 6.5
       sodium: 0.3
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 72
@@ -126,7 +126,7 @@ nutrition:
       - name: "spring onion greens"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 12
   processing:

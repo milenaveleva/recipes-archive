@@ -112,16 +112,16 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
-    nrf: 87
-    nr: 87.6
+    score: 8
+    band: high
+    nrf: 90.1
+    nr: 90.7
     lim: 0.6
     penalties:
       satFat: 0.4
       freeSugar: 0
       sodium: 0.2
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "banana"
         pct: 24
@@ -130,7 +130,7 @@ nutrition:
       - name: "peach"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 188
     manganese: 64
@@ -138,11 +138,11 @@ nutrition:
     copper: 54
     vitK: 44
     potassium: 34
+    niacin: 32
+    magnesium: 31
+    vitE: 30
     pantothenicAcid: 28
-    magnesium: 26
-    niacin: 23
     iron: 23
-    vitE: 22
     riboflavin: 22
     folate: 22
     thiamin: 14

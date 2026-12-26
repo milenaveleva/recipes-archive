@@ -154,7 +154,7 @@ nutrition:
       - name: "kiwis"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 171
     vitC: 110
@@ -165,9 +165,9 @@ nutrition:
     pantothenicAcid: 33
     riboflavin: 28
     potassium: 27
+    niacin: 25
     vitE: 24
     magnesium: 24
-    niacin: 19
     vitA: 18
     thiamin: 17
     iron: 15

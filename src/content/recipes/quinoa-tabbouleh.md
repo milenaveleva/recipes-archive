@@ -170,7 +170,7 @@ nutrition:
       - name: "Kalamata olives"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 191
     manganese: 84
@@ -184,12 +184,12 @@ nutrition:
     iron: 29
     zinc: 28
     thiamin: 26
+    niacin: 25
     riboflavin: 23
     potassium: 20
     pantothenicAcid: 18
     selenium: 13
     choline: 12
-    niacin: 11
   processing:
     minimallyProcessedPct: 85.7
     ultraProcessedPct: 0

@@ -101,7 +101,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33.4
     nr: 44.3
@@ -119,13 +119,14 @@ nutrition:
       - name: "sliced Edam cheese"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 67
     selenium: 36
     vitB6: 34
     vitC: 30
     riboflavin: 29
+    niacin: 28
     choline: 27
     phosphorus: 27
     copper: 26
@@ -140,7 +141,6 @@ nutrition:
     magnesium: 13
     thiamin: 12
     folate: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 82.1
     ultraProcessedPct: 17.9

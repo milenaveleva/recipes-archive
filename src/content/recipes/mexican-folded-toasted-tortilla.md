@@ -95,16 +95,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 22.9
-    nr: 40.2
+    score: 5
+    band: moderate
+    nrf: 23.9
+    nr: 41.2
     lim: 17.4
     penalties:
       satFat: 10.5
       freeSugar: 0.3
       sodium: 6.5
-    coverage: 0.6
+    coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
         pct: 30
@@ -113,10 +113,11 @@ nutrition:
       - name: "canned beans in tomato sauce"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 53
     copper: 50
+    niacin: 43
     thiamin: 41
     phosphorus: 36
     calcium: 35
@@ -124,13 +125,12 @@ nutrition:
     riboflavin: 29
     zinc: 28
     magnesium: 24
-    niacin: 21
     vitK: 19
+    vitE: 18
     manganese: 18
     iron: 17
     vitA: 16
     vitB6: 16
-    vitE: 13
     pantothenicAcid: 13
     potassium: 13
   processing:

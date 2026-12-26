@@ -131,7 +131,7 @@ nutrition:
       - name: "slices whole-wheat bread"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 102
     vitK: 101
@@ -140,13 +140,13 @@ nutrition:
     riboflavin: 20
     vitB6: 19
     selenium: 19
+    niacin: 18
     pantothenicAcid: 18
     folate: 17
     thiamin: 15
     copper: 15
     phosphorus: 12
     choline: 11
-    niacin: 10
     magnesium: 10
     potassium: 10
   processing:

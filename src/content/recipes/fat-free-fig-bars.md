@@ -171,8 +171,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 4.3
     nr: 23.2
     lim: 18.9
@@ -180,7 +180,7 @@ nutrition:
       satFat: 0.6
       freeSugar: 17.6
       sodium: 0.7
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "dried figs"
         pct: 33
@@ -189,20 +189,20 @@ nutrition:
       - name: "gluten-free oat flour"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 114
     copper: 47
     magnesium: 30
     thiamin: 27
     phosphorus: 25
+    niacin: 23
     selenium: 23
     zinc: 19
     iron: 17
     vitB6: 16
     potassium: 16
     calcium: 14
-    niacin: 13
     pantothenicAcid: 12
     vitK: 11
     riboflavin: 11

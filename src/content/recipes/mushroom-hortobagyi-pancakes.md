@@ -170,7 +170,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -178,15 +178,15 @@ nutrition:
     aromaticAdjustment: -0.016
   balance:
     score: 7
-    band: high
-    nrf: 52.5
-    nr: 56.1
-    lim: 3.7
+    band: moderate
+    nrf: 52.8
+    nr: 56.3
+    lim: 3.6
     penalties:
-      satFat: 2.7
+      satFat: 2.6
       freeSugar: 0
       sodium: 1
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 40
@@ -195,13 +195,14 @@ nutrition:
       - name: "eggs"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 99
     vitK: 77
     vitC: 51
     copper: 46
     vitE: 39
+    niacin: 39
     selenium: 38
     magnesium: 28
     phosphorus: 26
@@ -210,12 +211,11 @@ nutrition:
     zinc: 23
     potassium: 22
     vitB6: 20
-    niacin: 19
     riboflavin: 17
     pantothenicAcid: 16
     choline: 16
     folate: 15
-    vitA: 11
+    vitA: 12
   processing:
     minimallyProcessedPct: 84.3
     ultraProcessedPct: 8.4

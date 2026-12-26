@@ -107,7 +107,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65.3
     nr: 66.3
     lim: 1
@@ -122,10 +122,11 @@ nutrition:
       - name: "sun-dried tomatoes"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 80
     manganese: 63
+    niacin: 44
     thiamin: 42
     folate: 42
     vitK: 34
@@ -133,7 +134,6 @@ nutrition:
     potassium: 29
     vitC: 28
     pantothenicAcid: 28
-    niacin: 23
     vitB6: 23
     zinc: 22
     phosphorus: 21

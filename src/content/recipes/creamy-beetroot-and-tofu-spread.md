@@ -99,12 +99,13 @@ nutrition:
       - name: "beetroot"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 69
     calcium: 61
     copper: 55
     selenium: 37
+    niacin: 26
     folate: 23
     iron: 20
     magnesium: 20

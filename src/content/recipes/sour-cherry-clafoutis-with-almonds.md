@@ -120,24 +120,24 @@ nutrition:
     fat_g: 15.6
     satFat_g: 2.5
     carbs_g: 45
-    fiber_g: 3.7
+    fiber_g: 4.7
     sugar_g: 23.9
     sodium_mg: 87
-    availableCarb_g: 41.2
+    availableCarb_g: 40.7
   glycemic:
-    gi: 63
+    gi: 64
     gl: 26
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 72
   nutriScore:
     grade: B
     points: 2
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -152,7 +152,7 @@ nutrition:
       satFat: 3.5
       freeSugar: 6.7
       sodium: 1
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 20
@@ -161,7 +161,7 @@ nutrition:
       - name: "pitted sour cherries"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 48
     copper: 37
@@ -176,7 +176,6 @@ nutrition:
     vitA: 14
     thiamin: 13
     iron: 12
-    niacin: 11
     vitB6: 11
     vitB12: 11
   processing:

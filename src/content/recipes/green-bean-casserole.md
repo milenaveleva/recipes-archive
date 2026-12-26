@@ -222,8 +222,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.03
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.5
     nr: 53.5
     lim: 6
@@ -240,7 +240,7 @@ nutrition:
       - name: "green beans"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 146
     copper: 138
@@ -250,6 +250,7 @@ nutrition:
     vitB6: 41
     iron: 41
     thiamin: 39
+    niacin: 39
     zinc: 38
     phosphorus: 32
     vitC: 28
@@ -257,7 +258,6 @@ nutrition:
     pantothenicAcid: 26
     riboflavin: 24
     potassium: 23
-    niacin: 16
     choline: 16
     vitE: 14
     calcium: 11

@@ -117,7 +117,7 @@ nutrition:
       - name: "oyster mushrooms"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 59
     riboflavin: 53
@@ -127,7 +127,6 @@ nutrition:
     vitB12: 32
     copper: 29
     phosphorus: 23
-    niacin: 21
     vitA: 18
     zinc: 17
     iron: 16

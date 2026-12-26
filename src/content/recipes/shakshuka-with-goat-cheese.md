@@ -196,13 +196,14 @@ nutrition:
       - name: "canned peeled tomatoes"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 204
     vitK: 124
     selenium: 103
     copper: 81
     riboflavin: 79
+    niacin: 76
     manganese: 65
     vitB6: 62
     vitA: 59
@@ -212,7 +213,6 @@ nutrition:
     thiamin: 53
     pantothenicAcid: 53
     choline: 51
-    niacin: 46
     phosphorus: 36
     vitB12: 32
     potassium: 32

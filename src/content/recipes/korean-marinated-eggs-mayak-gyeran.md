@@ -156,7 +156,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -1.8
     nr: 42.6
@@ -174,13 +174,14 @@ nutrition:
       - name: "low-sodium soy sauce"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 29
     choline: 23
     riboflavin: 21
     vitB12: 16
     pantothenicAcid: 14
+    niacin: 11
     phosphorus: 11
     manganese: 11
     vitC: 10

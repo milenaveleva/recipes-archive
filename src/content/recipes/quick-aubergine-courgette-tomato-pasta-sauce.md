@@ -110,7 +110,7 @@ nutrition:
     aromaticAdjustment: -0.001
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 53.7
     nr: 63.4
     lim: 9.7
@@ -127,7 +127,7 @@ nutrition:
       - name: "aubergine"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 23
     vitK: 17
@@ -135,6 +135,7 @@ nutrition:
     vitE: 16
     vitC: 15
     vitB6: 13
+    niacin: 12
     potassium: 10
   processing:
     minimallyProcessedPct: 82.9

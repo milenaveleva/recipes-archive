@@ -96,8 +96,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.6
     nr: 29.1
     lim: 0.5
@@ -114,13 +114,14 @@ nutrition:
       - name: "potatoes, peeled and diced"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 23
     manganese: 20
     vitB6: 14
     folate: 14
     magnesium: 12
+    niacin: 11
     vitC: 10
     thiamin: 10
   processing:

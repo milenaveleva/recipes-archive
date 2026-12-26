@@ -133,8 +133,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 93.3
     nr: 98.4
     lim: 5
@@ -151,7 +151,7 @@ nutrition:
       - name: "sunflower seeds"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 182
     vitC: 71
@@ -162,6 +162,7 @@ nutrition:
     vitB6: 33
     magnesium: 29
     thiamin: 23
+    niacin: 18
     vitA: 16
     phosphorus: 16
     potassium: 16

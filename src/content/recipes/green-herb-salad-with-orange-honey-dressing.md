@@ -175,7 +175,7 @@ nutrition:
     method: fii v7
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 137.8
     nr: 161.2
     lim: 23.4
@@ -192,7 +192,7 @@ nutrition:
       - name: "fresh orange juice"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 537
     vitC: 184
@@ -201,12 +201,12 @@ nutrition:
     manganese: 55
     copper: 49
     thiamin: 46
+    niacin: 37
     riboflavin: 35
     iron: 30
     magnesium: 29
     vitB6: 28
     potassium: 26
-    niacin: 25
     zinc: 22
     pantothenicAcid: 21
     phosphorus: 19

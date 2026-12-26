@@ -92,8 +92,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.2
     nr: 24.6
     lim: 2.3
@@ -108,11 +108,11 @@ nutrition:
       - name: "almond milk"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 67
     manganese: 64
-    niacin: 26
+    niacin: 37
     magnesium: 20
     zinc: 20
     selenium: 19

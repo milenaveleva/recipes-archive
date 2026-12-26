@@ -152,12 +152,13 @@ nutrition:
       - name: "flaxseed meal"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 94
     manganese: 49
     magnesium: 46
     selenium: 35
+    niacin: 24
     phosphorus: 24
     iron: 20
     potassium: 19

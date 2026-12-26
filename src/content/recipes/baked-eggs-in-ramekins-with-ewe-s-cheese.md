@@ -150,12 +150,13 @@ nutrition:
       - name: "bryndza"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 108
     vitK: 106
     manganese: 85
     riboflavin: 79
+    niacin: 62
     vitB12: 49
     choline: 48
     phosphorus: 46
@@ -168,7 +169,6 @@ nutrition:
     vitA: 31
     vitB6: 31
     iron: 28
-    niacin: 27
     folate: 27
     magnesium: 22
     vitC: 15

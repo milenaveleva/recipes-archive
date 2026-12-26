@@ -186,7 +186,7 @@ nutrition:
       - name: "olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 146
     manganese: 137
@@ -194,6 +194,7 @@ nutrition:
     magnesium: 51
     folate: 50
     vitB6: 41
+    niacin: 39
     phosphorus: 39
     vitE: 35
     thiamin: 35
@@ -203,7 +204,6 @@ nutrition:
     vitC: 31
     riboflavin: 28
     pantothenicAcid: 20
-    niacin: 18
     choline: 18
     selenium: 14
   processing:

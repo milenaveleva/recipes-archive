@@ -164,8 +164,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 92.9
     nr: 94.6
     lim: 1.7
@@ -180,7 +180,7 @@ nutrition:
       - name: "garlic powder"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 123
     vitC: 105
@@ -188,10 +188,10 @@ nutrition:
     copper: 79
     manganese: 59
     vitA: 52
+    niacin: 52
     potassium: 52
     thiamin: 39
     iron: 39
-    niacin: 37
     magnesium: 37
     pantothenicAcid: 36
     folate: 36

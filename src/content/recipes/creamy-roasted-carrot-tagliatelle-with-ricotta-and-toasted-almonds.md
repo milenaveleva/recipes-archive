@@ -131,7 +131,7 @@ nutrition:
     fat_g: 26.5
     satFat_g: 7.3
     carbs_g: 78.8
-    fiber_g: 11.8
+    fiber_g: 13
     sugar_g: 9.9
     sodium_mg: 309
     availableCarb_g: 67
@@ -142,13 +142,13 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -164,7 +164,7 @@ nutrition:
       satFat: 5.9
       freeSugar: 0
       sodium: 2.2
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
         pct: 45
@@ -173,11 +173,12 @@ nutrition:
       - name: "ricotta"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 142
     selenium: 125
     manganese: 123
+    niacin: 64
     copper: 62
     vitE: 41
     niacin: 40

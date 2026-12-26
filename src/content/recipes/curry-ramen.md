@@ -215,20 +215,21 @@ nutrition:
       satFat: 9
       freeSugar: 2.9
       sodium: 10.9
-    coverage: 0.71
+    coverage: 1
     energySources:
       - name: "whole-grain millet ramen noodles"
         pct: 63
       - name: "reduced-fat coconut milk"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 29
+    magnesium: 28
     iron: 24
     copper: 23
     vitK: 20
-    magnesium: 10
+    niacin: 20
   processing:
     minimallyProcessedPct: 75
     ultraProcessedPct: 21

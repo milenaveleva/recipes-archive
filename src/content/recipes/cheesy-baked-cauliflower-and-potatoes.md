@@ -113,7 +113,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.6
     nr: 62.8
@@ -131,12 +131,13 @@ nutrition:
       - name: "potatoes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 44
     vitA: 22
     riboflavin: 20
     vitB6: 20
+    niacin: 18
     pantothenicAcid: 16
     phosphorus: 14
     folate: 13

@@ -122,7 +122,7 @@ nutrition:
     satFat_g: 0.9
     carbs_g: 20.4
     fiber_g: 9.8
-    sugar_g: 5.4
+    sugar_g: 5.5
     sodium_mg: 9
     availableCarb_g: 10.6
   glycemic:
@@ -138,7 +138,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -146,14 +146,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.7
-    nr: 81.7
+    nrf: 80.5
+    nr: 84.5
     lim: 4
     penalties:
       satFat: 3.7
       freeSugar: 0
       sodium: 0.3
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "flaxseed meal"
         pct: 30
@@ -162,7 +162,7 @@ nutrition:
       - name: "cocoa powder"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 79
     copper: 38
@@ -172,6 +172,7 @@ nutrition:
     thiamin: 15
     zinc: 14
     phosphorus: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

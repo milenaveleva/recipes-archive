@@ -100,7 +100,7 @@ nutrition:
     fat_g: 25
     satFat_g: 3
     carbs_g: 60.4
-    fiber_g: 6.4
+    fiber_g: 8.1
     sugar_g: 29.6
     sodium_mg: 4
     availableCarb_g: 53.6
@@ -111,13 +111,13 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 72
   nutriScore:
     grade: C
     points: 4
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -132,7 +132,7 @@ nutrition:
       satFat: 3.2
       freeSugar: 8
       sodium: 0
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 28
@@ -141,7 +141,7 @@ nutrition:
       - name: "whole-grain spelt flour"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 49
     vitC: 37

@@ -149,10 +149,10 @@ nutrition:
     energyKj: 1576
     protein_g: 14.9
     fat_g: 14.1
-    satFat_g: 1.2
+    satFat_g: 1.5
     carbs_g: 50
     fiber_g: 9.1
-    sugar_g: 4.5
+    sugar_g: 4.8
     sodium_mg: 113
     availableCarb_g: 40.9
   glycemic:
@@ -168,23 +168,23 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 33.8
-    nr: 37.2
+    nrf: 33.9
+    nr: 37.4
     lim: 3.4
     penalties:
-      satFat: 1.9
-      freeSugar: 0.2
+      satFat: 2
+      freeSugar: 0.1
       sodium: 1.3
-    coverage: 0.84
+    coverage: 1
     energySources:
       - name: "walnuts"
         pct: 31
@@ -193,12 +193,13 @@ nutrition:
       - name: "split red lentils"
         pct: 30
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 101
     copper: 80
     vitK: 52
     zinc: 23
+    niacin: 22
     iron: 22
     phosphorus: 22
     thiamin: 21

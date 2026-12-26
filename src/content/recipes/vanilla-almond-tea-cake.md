@@ -145,12 +145,13 @@ nutrition:
       - name: "almond flour"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 28
     vitE: 21
     copper: 13
     phosphorus: 12
+    niacin: 11
   processing:
     minimallyProcessedPct: 98.2
     ultraProcessedPct: 1.8

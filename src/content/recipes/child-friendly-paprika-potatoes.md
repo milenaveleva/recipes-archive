@@ -145,7 +145,7 @@ nutrition:
     aromaticAdjustment: -0.025
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.9
     nr: 61.6
     lim: 3.8
@@ -162,7 +162,7 @@ nutrition:
       - name: "tomato passata"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 70
     vitC: 47
@@ -170,8 +170,8 @@ nutrition:
     copper: 45
     vitE: 35
     potassium: 32
+    niacin: 30
     manganese: 26
-    niacin: 23
     iron: 20
     magnesium: 19
     thiamin: 18

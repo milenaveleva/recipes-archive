@@ -104,8 +104,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20.2
     nr: 50.2
     lim: 30
@@ -120,7 +120,7 @@ nutrition:
       - name: "brined white cheese"
         pct: 37
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 65
     riboflavin: 56
@@ -129,6 +129,7 @@ nutrition:
     pantothenicAcid: 30
     phosphorus: 26
     vitA: 25
+    niacin: 24
     zinc: 21
     vitB6: 18
     calcium: 16

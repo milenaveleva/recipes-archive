@@ -135,7 +135,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
@@ -150,7 +150,7 @@ nutrition:
       satFat: 4.8
       freeSugar: 2.1
       sodium: 0.3
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 30

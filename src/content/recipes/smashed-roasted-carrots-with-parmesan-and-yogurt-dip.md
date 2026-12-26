@@ -109,8 +109,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.024
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 88.1
     nr: 104.9
     lim: 16.8
@@ -127,12 +127,13 @@ nutrition:
       - name: "plain creamy or Greek yogurt"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 164
     vitK: 126
     calcium: 34
     riboflavin: 30
+    niacin: 30
     vitB12: 29
     phosphorus: 27
     selenium: 24
@@ -145,7 +146,6 @@ nutrition:
     manganese: 15
     zinc: 14
     thiamin: 12
-    niacin: 12
     folate: 11
     magnesium: 11
   processing:

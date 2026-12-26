@@ -101,7 +101,7 @@ nutrition:
     aromaticAdjustment: -0.002
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 134.2
     nr: 136.9
     lim: 2.7
@@ -114,7 +114,7 @@ nutrition:
       - name: "tomatillos"
         pct: 90
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 12
   processing:

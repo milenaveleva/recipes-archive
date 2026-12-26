@@ -97,8 +97,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 46.9
     nr: 47.3
     lim: 0.5
@@ -115,7 +115,7 @@ nutrition:
       - name: "raisins"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 53
     vitC: 49
@@ -126,9 +126,9 @@ nutrition:
     riboflavin: 19
     pantothenicAcid: 18
     magnesium: 18
+    niacin: 16
     folate: 14
     thiamin: 13
-    niacin: 12
     vitE: 11
   processing:
     minimallyProcessedPct: 100

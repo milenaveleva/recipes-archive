@@ -115,10 +115,10 @@ nutrition:
       - name: "cooking oil"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 125
-    niacin: 24
+    niacin: 40
     vitB6: 17
     selenium: 17
     phosphorus: 16

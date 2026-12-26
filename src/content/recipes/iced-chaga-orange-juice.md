@@ -72,8 +72,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 94.8
     nr: 131
     lim: 36.2
@@ -81,12 +81,12 @@ nutrition:
       satFat: 0.3
       freeSugar: 35.8
       sodium: 0.2
-    coverage: 1
+    coverage: 0.96
     energySources:
       - name: "orange juice"
         pct: 96
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 140
     thiamin: 19

@@ -118,8 +118,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77
-    nr: 88.7
+    nrf: 77.3
+    nr: 89
     lim: 11.7
     penalties:
       satFat: 1.8
@@ -134,17 +134,17 @@ nutrition:
       - name: "almonds"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 67
     copper: 48
     vitK: 44
     manganese: 43
     thiamin: 39
-    vitE: 27
+    niacin: 37
+    vitE: 28
     riboflavin: 26
     folate: 25
-    niacin: 24
     vitB6: 24
     magnesium: 21
     zinc: 21

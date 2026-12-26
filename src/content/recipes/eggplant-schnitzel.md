@@ -145,15 +145,15 @@ nutrition:
     aromaticAdjustment: -0.017
   balance:
     score: 7
-    band: high
-    nrf: 62.7
-    nr: 64.6
+    band: moderate
+    nrf: 65.9
+    nr: 67.8
     lim: 1.9
     penalties:
       satFat: 1.2
       freeSugar: 0
       sodium: 0.7
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 28
@@ -162,19 +162,19 @@ nutrition:
       - name: "chickpea breadcrumbs"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 118
     copper: 98
     manganese: 74
+    niacin: 58
+    magnesium: 58
     vitB6: 56
     vitC: 53
-    vitE: 52
+    vitE: 53
     folate: 48
-    magnesium: 46
+    potassium: 43
     iron: 40
-    potassium: 38
-    niacin: 32
     thiamin: 30
     riboflavin: 29
     phosphorus: 29

@@ -131,7 +131,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.4
     nr: 43.2
@@ -149,11 +149,12 @@ nutrition:
       - name: "sweet corn"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 56
     phosphorus: 32
     vitE: 28
+    niacin: 19
     thiamin: 16
     calcium: 15
     selenium: 15
@@ -161,7 +162,6 @@ nutrition:
     magnesium: 14
     copper: 14
     pantothenicAcid: 13
-    niacin: 12
     iron: 11
     riboflavin: 10
   processing:

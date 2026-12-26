@@ -92,8 +92,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 3.8
     nr: 15.4
     lim: 11.7
@@ -110,14 +110,14 @@ nutrition:
       - name: "red pesto"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 38
+    niacin: 27
     thiamin: 24
     folate: 23
     vitE: 22
     riboflavin: 21
-    niacin: 19
     vitK: 18
     manganese: 18
     copper: 15

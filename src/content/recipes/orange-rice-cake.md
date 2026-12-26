@@ -120,16 +120,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 9.1
-    nr: 22.2
+    score: 4
+    band: low
+    nrf: 9.5
+    nr: 22.6
     lim: 13.1
     penalties:
       satFat: 2.2
       freeSugar: 9.5
       sodium: 1.4
-    coverage: 0.73
+    coverage: 1
     energySources:
       - name: "brown short-grain rice"
         pct: 39
@@ -138,7 +138,7 @@ nutrition:
       - name: "honey"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     phosphorus: 12
     selenium: 12

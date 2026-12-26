@@ -165,10 +165,11 @@ nutrition:
       - name: "cod fillet"
         pct: 30
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 112
     manganese: 45
+    niacin: 41
     copper: 35
     vitE: 28
     magnesium: 24

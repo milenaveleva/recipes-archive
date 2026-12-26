@@ -153,7 +153,7 @@ nutrition:
       - name: "nutritional yeast"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 81
     vitC: 63
@@ -161,6 +161,7 @@ nutrition:
     vitA: 20
     folate: 15
     riboflavin: 12
+    niacin: 12
     vitB6: 12
     manganese: 12
     pantothenicAcid: 11

@@ -179,7 +179,7 @@ nutrition:
       satFat: 5
       freeSugar: 0.1
       sodium: 1.7
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "white beans"
         pct: 33
@@ -188,7 +188,7 @@ nutrition:
       - name: "eggs"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 111
     copper: 68
@@ -198,12 +198,14 @@ nutrition:
     iron: 32
     vitC: 31
     thiamin: 30
+    niacin: 29
     riboflavin: 28
     choline: 28
     phosphorus: 28
     zinc: 28
     vitE: 26
     magnesium: 23
+    vitE: 21
     pantothenicAcid: 21
     potassium: 19
     vitB6: 17

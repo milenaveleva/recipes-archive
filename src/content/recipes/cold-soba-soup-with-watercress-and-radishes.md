@@ -155,7 +155,7 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -180,7 +180,7 @@ nutrition:
       - name: "frozen peas"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 88
     manganese: 57
@@ -188,6 +188,7 @@ nutrition:
     calcium: 36
     vitC: 28
     thiamin: 28
+    niacin: 28
     magnesium: 19
     selenium: 19
     phosphorus: 18
@@ -198,7 +199,6 @@ nutrition:
     pantothenicAcid: 12
     vitA: 11
     folate: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 58.5
     ultraProcessedPct: 0.5

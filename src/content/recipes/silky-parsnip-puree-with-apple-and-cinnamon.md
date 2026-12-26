@@ -123,15 +123,15 @@ nutrition:
       - name: "apple"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 47
     vitK: 39
     folate: 16
+    niacin: 14
     vitC: 13
     potassium: 13
     copper: 13
-    niacin: 12
     vitB6: 10
     manganese: 10
   processing:

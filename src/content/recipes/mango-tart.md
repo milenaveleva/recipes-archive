@@ -106,16 +106,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
-    nrf: 88.3
-    nr: 93.7
+    score: 8
+    band: high
+    nrf: 98.8
+    nr: 104.2
     lim: 5.5
     penalties:
       satFat: 0.1
       freeSugar: 4.9
       sodium: 0.4
-    coverage: 0.74
+    coverage: 1
     energySources:
       - name: "dried mulberries"
         pct: 44
@@ -124,12 +124,15 @@ nutrition:
       - name: "mango"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 134
     iron: 28
     copper: 23
+    vitE: 19
+    magnesium: 18
     potassium: 13
+    niacin: 12
     vitB6: 10
     calcium: 10
   processing:

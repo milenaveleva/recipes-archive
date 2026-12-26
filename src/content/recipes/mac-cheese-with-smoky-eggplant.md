@@ -218,16 +218,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.2
-    nr: 36.7
+    nrf: 39
+    nr: 41.4
     lim: 2.5
     penalties:
       satFat: 0.1
       freeSugar: 2
       sodium: 0.4
-    coverage: 0.6
+    coverage: 1
     energySources:
       - name: "brown rice elbow pasta"
         pct: 64
@@ -236,20 +236,20 @@ nutrition:
       - name: "green peas"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 40
+    magnesium: 32
     copper: 31
+    niacin: 29
     vitB6: 27
     manganese: 25
     thiamin: 19
     vitA: 17
     vitK: 16
-    niacin: 16
     iron: 16
     potassium: 16
     folate: 14
-    magnesium: 13
     riboflavin: 11
     pantothenicAcid: 11
     phosphorus: 11

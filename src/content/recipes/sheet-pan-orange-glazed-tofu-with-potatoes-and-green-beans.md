@@ -108,7 +108,7 @@ nutrition:
     energyKj: 1463
     protein_g: 15.6
     fat_g: 12.7
-    satFat_g: 1.9
+    satFat_g: 2
     carbs_g: 48.5
     fiber_g: 21.2
     sugar_g: 18.9
@@ -127,7 +127,7 @@ nutrition:
     points: -4
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -135,15 +135,15 @@ nutrition:
     aromaticAdjustment: -0.017
   balance:
     score: 7
-    band: high
-    nrf: 63
+    band: moderate
+    nrf: 63.8
     nr: 76
-    lim: 13
+    lim: 12.2
     penalties:
-      satFat: 3.6
+      satFat: 2.9
       freeSugar: 6.8
       sodium: 2.5
-    coverage: 0.76
+    coverage: 1
     energySources:
       - name: "super-firm tofu"
         pct: 24
@@ -152,12 +152,13 @@ nutrition:
       - name: "peach preserves"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 55
     manganese: 55
     vitC: 47
     vitK: 47
+    niacin: 35
     calcium: 27
     selenium: 27
     vitB6: 26
@@ -167,7 +168,6 @@ nutrition:
     potassium: 22
     phosphorus: 21
     thiamin: 18
-    niacin: 18
     zinc: 18
     riboflavin: 15
     folate: 13

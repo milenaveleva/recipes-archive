@@ -188,7 +188,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33.1
     nr: 37.2
@@ -197,7 +197,7 @@ nutrition:
       satFat: 3.1
       freeSugar: 0.6
       sodium: 0.4
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 58
@@ -206,13 +206,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 56
     copper: 25
+    niacin: 23
     selenium: 18
     thiamin: 17
-    niacin: 16
     magnesium: 14
     zinc: 14
     pantothenicAcid: 13

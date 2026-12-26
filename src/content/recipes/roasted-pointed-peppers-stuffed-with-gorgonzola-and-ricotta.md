@@ -140,7 +140,7 @@ nutrition:
       satFat: 13.7
       freeSugar: 2.3
       sodium: 3.6
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "gorgonzola"
         pct: 32
@@ -149,19 +149,19 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 165
     vitA: 38
     riboflavin: 33
     copper: 31
+    niacin: 30
     vitB6: 29
     manganese: 29
     vitE: 25
     phosphorus: 20
     calcium: 19
     folate: 18
-    niacin: 16
     pantothenicAcid: 16
     zinc: 15
     vitB12: 14

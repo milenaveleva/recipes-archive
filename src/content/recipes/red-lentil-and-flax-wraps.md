@@ -132,12 +132,13 @@ nutrition:
       - name: "olive oil"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 37
     selenium: 35
     manganese: 27
     magnesium: 14
+    niacin: 11
     zinc: 11
     iron: 10
   processing:

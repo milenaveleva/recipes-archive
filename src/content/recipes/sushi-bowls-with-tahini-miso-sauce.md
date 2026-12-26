@@ -258,7 +258,7 @@ nutrition:
     aromaticAdjustment: -0.017
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 59.4
     nr: 69
     lim: 9.6
@@ -275,7 +275,7 @@ nutrition:
       - name: "brown rice"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 142
     manganese: 132
@@ -283,6 +283,7 @@ nutrition:
     thiamin: 82
     vitC: 81
     folate: 76
+    niacin: 75
     magnesium: 53
     phosphorus: 53
     riboflavin: 52
@@ -290,7 +291,6 @@ nutrition:
     zinc: 46
     vitA: 45
     vitB6: 44
-    niacin: 41
     pantothenicAcid: 41
     vitB12: 41
     iron: 40

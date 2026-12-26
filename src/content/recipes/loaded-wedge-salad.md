@@ -155,13 +155,14 @@ nutrition:
       - name: "cherry tomatoes"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 29
     vitB12: 24
     vitA: 21
     calcium: 20
     riboflavin: 16
+    niacin: 14
     phosphorus: 14
     zinc: 13
     potassium: 12

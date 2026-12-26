@@ -169,8 +169,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 26.1
     nr: 40.8
     lim: 14.7
@@ -187,12 +187,13 @@ nutrition:
       - name: "oat flour"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 31
     manganese: 26
     magnesium: 17
     phosphorus: 13
+    niacin: 11
     iron: 11
   processing:
     minimallyProcessedPct: 77.6

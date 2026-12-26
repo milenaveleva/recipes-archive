@@ -108,8 +108,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.9
     nr: 41.7
     lim: 17.8
@@ -126,17 +126,17 @@ nutrition:
       - name: "whole-wheat bread"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 129
     vitB12: 102
+    niacin: 61
     phosphorus: 60
     vitE: 32
     vitD: 29
     choline: 29
     manganese: 27
     calcium: 23
-    niacin: 22
     vitB6: 17
     magnesium: 17
     zinc: 16

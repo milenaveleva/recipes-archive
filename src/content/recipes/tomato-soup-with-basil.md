@@ -102,7 +102,7 @@ nutrition:
     satFat_g: 4
     carbs_g: 35.5
     fiber_g: 10.6
-    sugar_g: 2.5
+    sugar_g: 14.7
     sodium_mg: 202
     availableCarb_g: 25
   glycemic:
@@ -118,23 +118,23 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.14
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 6
+    score: 7
     band: moderate
     nrf: 42.5
     nr: 58
     lim: 15.5
     penalties:
       satFat: 6.7
-      freeSugar: 5.8
+      freeSugar: 0.8
       sodium: 3
-    coverage: 0.12
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 41
@@ -143,7 +143,7 @@ nutrition:
       - name: "vegan parmesan"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 57
     vitK: 28

@@ -198,7 +198,7 @@ nutrition:
     satFat_g: 0.9
     carbs_g: 61.6
     fiber_g: 12.1
-    sugar_g: 14.5
+    sugar_g: 15.9
     sodium_mg: 152
     availableCarb_g: 49.5
   glycemic:
@@ -214,7 +214,7 @@ nutrition:
     points: -6
     category: general
     version: "2023"
-    coverage: 0.81
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
@@ -223,14 +223,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.5
-    nr: 81.9
+    nrf: 78.9
+    nr: 82.2
     lim: 3.4
     penalties:
       satFat: 1.2
-      freeSugar: 0.4
+      freeSugar: 0.3
       sodium: 1.8
-    coverage: 0.81
+    coverage: 1
     energySources:
       - name: "red lentils"
         pct: 47
@@ -239,7 +239,7 @@ nutrition:
       - name: "sunflower seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 144
     copper: 96
@@ -248,6 +248,7 @@ nutrition:
     thiamin: 52
     vitE: 43
     vitB6: 40
+    niacin: 39
     zinc: 38
     folate: 37
     iron: 32
@@ -256,7 +257,6 @@ nutrition:
     selenium: 25
     riboflavin: 19
     potassium: 19
-    niacin: 18
     pantothenicAcid: 16
   processing:
     minimallyProcessedPct: 100

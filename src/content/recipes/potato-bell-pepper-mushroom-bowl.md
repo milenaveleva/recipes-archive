@@ -128,8 +128,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 91
     nr: 91.9
     lim: 0.9
@@ -146,13 +146,13 @@ nutrition:
       - name: "onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 118
     vitC: 83
     copper: 58
     vitB6: 51
-    niacin: 38
+    niacin: 46
     pantothenicAcid: 32
     selenium: 31
     potassium: 28

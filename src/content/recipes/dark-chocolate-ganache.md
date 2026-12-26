@@ -43,7 +43,7 @@ nutrition:
     satFat_g: 2.5
     carbs_g: 10.9
     fiber_g: 0.8
-    sugar_g: 0.2
+    sugar_g: 8.4
     sodium_mg: 5
     availableCarb_g: 10.1
   glycemic:
@@ -56,32 +56,32 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 11
+    points: 18
     category: general
     version: "2023"
-    coverage: 0.47
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 10.9
-    nr: 23.1
-    lim: 12.2
+    nrf: -4.2
+    nr: 23.7
+    lim: 27.9
     penalties:
       satFat: 12
-      freeSugar: 0
+      freeSugar: 15.7
       sodium: 0.2
-    coverage: 0.47
+    coverage: 1
     energySources:
       - name: "semisweet chocolate"
         pct: 78
       - name: "plant-based cooking cream"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 0
     ultraProcessedPct: 100

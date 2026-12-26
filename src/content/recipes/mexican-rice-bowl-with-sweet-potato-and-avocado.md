@@ -175,7 +175,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33.3
     nr: 42.4
@@ -193,15 +193,15 @@ nutrition:
       - name: "white brined cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 131
     vitK: 93
     copper: 72
+    niacin: 70
     vitB6: 55
     thiamin: 53
     pantothenicAcid: 53
-    niacin: 47
     vitC: 45
     phosphorus: 44
     magnesium: 43

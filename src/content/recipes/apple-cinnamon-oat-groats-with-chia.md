@@ -160,11 +160,12 @@ nutrition:
       - name: "hemp hearts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 69
     copper: 54
     magnesium: 40
+    niacin: 29
     phosphorus: 26
     iron: 22
     thiamin: 21
@@ -173,7 +174,6 @@ nutrition:
     selenium: 14
     vitB6: 13
     riboflavin: 12
-    niacin: 12
     folate: 10
     calcium: 10
   processing:

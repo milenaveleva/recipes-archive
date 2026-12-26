@@ -122,16 +122,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 18.9
-    nr: 56.5
+    score: 5
+    band: moderate
+    nrf: 20.7
+    nr: 58.4
     lim: 37.7
     penalties:
       satFat: 13.3
       freeSugar: 0
       sodium: 24.3
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "medium-firm tofu"
         pct: 44
@@ -140,12 +140,13 @@ nutrition:
       - name: "Greek yogurt"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 25
     manganese: 24
     copper: 22
     selenium: 17
+    niacin: 14
     phosphorus: 10
   processing:
     minimallyProcessedPct: 24.9

@@ -153,7 +153,7 @@ nutrition:
     fat_g: 36
     satFat_g: 11.7
     carbs_g: 95.3
-    fiber_g: 11.5
+    fiber_g: 11.6
     sugar_g: 11.2
     sodium_mg: 656
     availableCarb_g: 83.8
@@ -177,7 +177,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 39.1
     nr: 49.8
@@ -195,12 +195,13 @@ nutrition:
       - name: "ricotta"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 398
     manganese: 178
     selenium: 146
     copper: 74
+    niacin: 72
     vitA: 62
     vitE: 55
     phosphorus: 55
@@ -209,7 +210,6 @@ nutrition:
     folate: 50
     calcium: 45
     zinc: 44
-    niacin: 37
     thiamin: 34
     iron: 34
     vitB6: 33

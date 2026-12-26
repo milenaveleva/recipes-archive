@@ -97,7 +97,7 @@ nutrition:
     points: 22
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
@@ -112,7 +112,7 @@ nutrition:
       satFat: 11.1
       freeSugar: 11.5
       sodium: 0.1
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "smooth peanut butter"
         pct: 44
@@ -121,7 +121,7 @@ nutrition:
       - name: "brown rice cakes"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 33
     niacin: 21

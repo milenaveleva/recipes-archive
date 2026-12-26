@@ -135,7 +135,7 @@ nutrition:
     aromaticAdjustment: -0.025
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54.4
     nr: 57.3
     lim: 2.9
@@ -152,16 +152,16 @@ nutrition:
       - name: "quince"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 82
     vitC: 79
     copper: 57
     vitB6: 51
     potassium: 30
+    niacin: 29
     manganese: 29
     vitE: 23
-    niacin: 20
     magnesium: 20
     thiamin: 18
     pantothenicAcid: 18

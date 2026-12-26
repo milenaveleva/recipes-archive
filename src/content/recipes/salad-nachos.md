@@ -196,16 +196,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 21.9
-    nr: 37
+    score: 5
+    band: moderate
+    nrf: 23.7
+    nr: 38.8
     lim: 15.1
     penalties:
       satFat: 11.6
       freeSugar: 0
       sodium: 3.5
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "corn tortilla chips"
         pct: 47
@@ -214,13 +214,14 @@ nutrition:
       - name: "Havarti"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 39
     calcium: 37
-    vitA: 26
+    vitA: 34
+    vitE: 25
     vitC: 24
-    vitE: 23
+    niacin: 24
     folate: 19
     magnesium: 18
     iron: 16

@@ -102,7 +102,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.5
     nr: 51.1
@@ -111,7 +111,7 @@ nutrition:
       satFat: 2.7
       freeSugar: 11.7
       sodium: 1.2
-    coverage: 0.76
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 47
@@ -120,7 +120,7 @@ nutrition:
       - name: "fruit spread"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 23
     manganese: 19

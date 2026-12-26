@@ -122,7 +122,7 @@ nutrition:
     satFat_g: 1.2
     carbs_g: 2.6
     fiber_g: 1.3
-    sugar_g: 0.6
+    sugar_g: 0.7
     sodium_mg: 16
     availableCarb_g: 1.3
   glycemic:
@@ -138,7 +138,7 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -147,14 +147,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 55.9
+    nrf: 44.2
+    nr: 56.1
     lim: 11.9
     penalties:
       satFat: 10.6
       freeSugar: 0.1
       sodium: 1.2
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "avocado"
         pct: 67
@@ -163,7 +163,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 16
     vitC: 10

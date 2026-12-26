@@ -168,13 +168,14 @@ nutrition:
       - name: "broccoli"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 277
     vitK: 218
     manganese: 116
     copper: 98
     folate: 72
+    niacin: 66
     vitB6: 64
     iron: 61
     pantothenicAcid: 57

@@ -143,11 +143,12 @@ nutrition:
       - name: "canola oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 40
     copper: 19
     vitB6: 13
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

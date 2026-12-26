@@ -161,7 +161,7 @@ nutrition:
       satFat: 6.6
       freeSugar: 0.3
       sodium: 9.9
-    coverage: 0.77
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 49
@@ -170,7 +170,7 @@ nutrition:
       - name: "parmesan"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 280
     vitE: 84
@@ -179,6 +179,7 @@ nutrition:
     phosphorus: 39
     calcium: 32
     manganese: 31
+    niacin: 27
     riboflavin: 25
     vitC: 22
     folate: 22

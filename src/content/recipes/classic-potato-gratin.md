@@ -112,7 +112,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.1
     nr: 41.5
@@ -130,11 +130,12 @@ nutrition:
       - name: "Gruyère cheese"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 18
     vitB6: 14
     copper: 14
+    niacin: 10
   processing:
     minimallyProcessedPct: 31.5
     ultraProcessedPct: 47.8

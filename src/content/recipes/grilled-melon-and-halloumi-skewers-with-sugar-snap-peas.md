@@ -123,7 +123,7 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -136,7 +136,7 @@ nutrition:
     nr: 52.3
     lim: 23.6
     penalties:
-      satFat: 17.7
+      satFat: 13.7
       freeSugar: 0
       sodium: 5.8
     coverage: 0.77
@@ -148,7 +148,7 @@ nutrition:
       - name: "slices watermelon"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 74
     vitK: 59
@@ -157,12 +157,13 @@ nutrition:
     vitA: 33
     phosphorus: 32
     selenium: 26
+    niacin: 21
     zinc: 19
     riboflavin: 18
     pantothenicAcid: 17
+    magnesium: 17
     copper: 17
     potassium: 15
-    magnesium: 14
     manganese: 14
     iron: 13
     folate: 12

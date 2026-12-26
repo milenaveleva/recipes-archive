@@ -156,10 +156,10 @@ nutrition:
     fat_g: 25.1
     satFat_g: 3.6
     carbs_g: 44.8
-    fiber_g: 11
+    fiber_g: 12
     sugar_g: 13.8
     sodium_mg: 46
-    availableCarb_g: 31.6
+    availableCarb_g: 31.1
   glycemic:
     gi: 38
     gl: 12
@@ -167,13 +167,13 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: -5
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -189,7 +189,7 @@ nutrition:
       satFat: 4
       freeSugar: 0.1
       sodium: 0.4
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 30
@@ -198,7 +198,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 100
     manganese: 97
@@ -206,6 +206,7 @@ nutrition:
     copper: 70
     folate: 52
     thiamin: 36
+    niacin: 35
     pantothenicAcid: 33
     vitE: 31
     riboflavin: 29
@@ -216,7 +217,6 @@ nutrition:
     magnesium: 22
     choline: 20
     potassium: 20
-    niacin: 16
     calcium: 14
   processing:
     minimallyProcessedPct: 100

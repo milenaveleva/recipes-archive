@@ -178,7 +178,7 @@ nutrition:
       satFat: 7.1
       freeSugar: 9.4
       sodium: 4.8
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
         pct: 32
@@ -187,9 +187,9 @@ nutrition:
       - name: "quark"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 10
+    vitA: 11
   processing:
     minimallyProcessedPct: 89.8
     ultraProcessedPct: 10.2

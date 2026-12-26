@@ -95,7 +95,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 64.4
     nr: 69.9
     lim: 5.4
@@ -112,7 +112,7 @@ nutrition:
       - name: "parsley roots"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 72
     vitK: 44
@@ -122,9 +122,9 @@ nutrition:
     folate: 25
     manganese: 22
     copper: 21
+    niacin: 20
     magnesium: 18
     vitB6: 17
-    niacin: 15
     pantothenicAcid: 13
     phosphorus: 13
     riboflavin: 11

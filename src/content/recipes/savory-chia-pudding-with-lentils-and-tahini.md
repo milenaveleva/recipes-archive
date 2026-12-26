@@ -163,17 +163,17 @@ nutrition:
       - name: "chia seeds"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 127
     manganese: 106
+    niacin: 52
     phosphorus: 52
     thiamin: 43
     magnesium: 40
     zinc: 39
     riboflavin: 29
     iron: 27
-    niacin: 26
     calcium: 25
     vitB12: 24
     folate: 21

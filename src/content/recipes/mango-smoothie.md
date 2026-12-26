@@ -75,8 +75,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 92.3
     nr: 112.6
     lim: 20.2
@@ -91,7 +91,7 @@ nutrition:
       - name: "coconut water"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 140
     copper: 51
@@ -103,7 +103,7 @@ nutrition:
     riboflavin: 21
     vitA: 20
     vitE: 20
-    niacin: 15
+    niacin: 20
     pantothenicAcid: 15
     thiamin: 14
     vitK: 12

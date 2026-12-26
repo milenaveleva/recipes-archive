@@ -80,8 +80,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 149.9
     nr: 193.7
     lim: 43.9
@@ -98,7 +98,7 @@ nutrition:
       - name: "spinach"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 84
     vitC: 49

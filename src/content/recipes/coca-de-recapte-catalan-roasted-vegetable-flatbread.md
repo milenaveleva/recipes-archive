@@ -157,14 +157,14 @@ nutrition:
       - name: "red kapia peppers"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 133
     vitC: 104
     copper: 52
+    niacin: 49
     thiamin: 45
     folate: 35
-    niacin: 34
     selenium: 34
     vitE: 31
     vitB6: 31

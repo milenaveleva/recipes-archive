@@ -133,16 +133,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 8
-    band: high
-    nrf: 69.4
-    nr: 74.9
+    score: 7
+    band: moderate
+    nrf: 69.9
+    nr: 75.5
     lim: 5.5
     penalties:
       satFat: 4.5
       freeSugar: 0
       sodium: 1.1
-    coverage: 0.5
+    coverage: 1
     energySources:
       - name: "rapeseed oil"
         pct: 32
@@ -151,7 +151,7 @@ nutrition:
       - name: "plain yogurt"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 223
     vitC: 126
@@ -159,7 +159,8 @@ nutrition:
     copper: 77
     manganese: 72
     vitB6: 69
-    vitA: 64
+    vitA: 68
+    niacin: 68
     vitE: 58
     thiamin: 55
     magnesium: 54
@@ -167,7 +168,6 @@ nutrition:
     folate: 53
     iron: 46
     phosphorus: 44
-    niacin: 43
     calcium: 42
     pantothenicAcid: 35
     zinc: 32

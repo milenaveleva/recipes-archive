@@ -150,7 +150,7 @@ nutrition:
     satFat_g: 0.7
     carbs_g: 23.3
     fiber_g: 5.1
-    sugar_g: 4.5
+    sugar_g: 4.6
     sodium_mg: 293
     availableCarb_g: 18.2
   glycemic:
@@ -166,14 +166,14 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.6
     nr: 47.8
@@ -191,12 +191,13 @@ nutrition:
       - name: "Greek yogurt"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 59
     folate: 23
     thiamin: 21
     copper: 18
+    niacin: 14
     phosphorus: 10
   processing:
     minimallyProcessedPct: 85.8

@@ -148,7 +148,7 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
@@ -172,12 +172,13 @@ nutrition:
       - name: "olive oil"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 44
     vitC: 23
     vitK: 21
     phosphorus: 14
+    niacin: 12
     vitE: 11
     vitB6: 10
     calcium: 10

@@ -94,16 +94,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 22.4
-    nr: 43.4
+    score: 5
+    band: moderate
+    nrf: 22.8
+    nr: 43.9
     lim: 21.1
     penalties:
       satFat: 18.1
       freeSugar: 2.5
       sodium: 0.4
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "full-fat quark"
         pct: 53
@@ -112,7 +112,7 @@ nutrition:
       - name: "banana"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 11
     manganese: 11

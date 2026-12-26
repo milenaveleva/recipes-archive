@@ -117,8 +117,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30
     nr: 55.4
     lim: 25.5
@@ -135,7 +135,7 @@ nutrition:
       - name: "sweet potato"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 49
     riboflavin: 46
@@ -145,6 +145,7 @@ nutrition:
     vitB12: 32
     pantothenicAcid: 28
     phosphorus: 21
+    niacin: 20
     vitB6: 19
     zinc: 18
     copper: 15

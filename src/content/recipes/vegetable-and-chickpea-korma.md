@@ -181,7 +181,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.9
     nr: 42.5
@@ -199,13 +199,13 @@ nutrition:
       - name: "sliced almonds"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 209
     copper: 102
+    niacin: 76
     vitE: 53
     magnesium: 51
-    niacin: 50
     thiamin: 47
     folate: 47
     iron: 45

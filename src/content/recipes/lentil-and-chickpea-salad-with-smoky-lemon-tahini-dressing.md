@@ -221,8 +221,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 71.7
     nr: 77.7
     lim: 6
@@ -239,7 +239,7 @@ nutrition:
       - name: "cannellini beans"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 148
     vitC: 84
@@ -247,6 +247,7 @@ nutrition:
     copper: 60
     folate: 46
     thiamin: 41
+    niacin: 30
     iron: 24
     vitB6: 23
     zinc: 23
@@ -255,7 +256,6 @@ nutrition:
     magnesium: 18
     riboflavin: 17
     potassium: 16
-    niacin: 12
     choline: 11
   processing:
     minimallyProcessedPct: 98.5

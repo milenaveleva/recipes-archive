@@ -166,16 +166,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.5
-    nr: 49.2
+    nrf: 38.2
+    nr: 49.8
     lim: 11.7
     penalties:
       satFat: 6.9
       freeSugar: 0
       sodium: 4.7
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 46
@@ -184,11 +184,12 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 28
     vitC: 27
     copper: 25
+    niacin: 19
     potassium: 16
     manganese: 16
     vitE: 14
@@ -196,7 +197,6 @@ nutrition:
     magnesium: 12
     thiamin: 11
     calcium: 11
-    niacin: 10
     pantothenicAcid: 10
     iron: 10
   processing:

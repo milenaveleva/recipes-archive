@@ -177,8 +177,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20.2
     nr: 38.8
     lim: 18.6
@@ -195,10 +195,11 @@ nutrition:
       - name: "shrimp"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 70
     vitK: 66
+    niacin: 58
     magnesium: 51
     copper: 40
     iron: 35
@@ -211,7 +212,6 @@ nutrition:
     vitC: 19
     vitB6: 19
     vitB12: 19
-    niacin: 18
     calcium: 17
     phosphorus: 17
     potassium: 17

@@ -91,7 +91,7 @@ nutrition:
       satFat: 4.3
       freeSugar: 3.6
       sodium: 2.6
-    coverage: 0.3
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 40
@@ -100,7 +100,7 @@ nutrition:
       - name: "toasted pecan halves"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 69.3
     ultraProcessedPct: 0

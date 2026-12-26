@@ -130,7 +130,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.5
     nr: 43.6
@@ -139,7 +139,7 @@ nutrition:
       satFat: 4.5
       freeSugar: 0.1
       sodium: 3.4
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "plant-based cooking cream"
         pct: 28
@@ -148,7 +148,7 @@ nutrition:
       - name: "sunflower oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 188
     vitE: 168

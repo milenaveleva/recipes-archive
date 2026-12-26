@@ -187,7 +187,7 @@ nutrition:
     aromaticAdjustment: -0.01
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.8
     nr: 65.8
     lim: 3
@@ -204,7 +204,7 @@ nutrition:
       - name: "Puy lentils"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 213
     copper: 188
@@ -212,6 +212,7 @@ nutrition:
     manganese: 174
     thiamin: 107
     folate: 91
+    niacin: 84
     phosphorus: 78
     vitB6: 75
     magnesium: 70
@@ -221,7 +222,6 @@ nutrition:
     vitA: 51
     iron: 48
     potassium: 46
-    niacin: 43
     vitE: 33
     choline: 27
     calcium: 22

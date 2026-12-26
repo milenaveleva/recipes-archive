@@ -161,7 +161,7 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.4
     nr: 48.6
@@ -179,7 +179,7 @@ nutrition:
       - name: "leek"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 98.1
     ultraProcessedPct: 1.9

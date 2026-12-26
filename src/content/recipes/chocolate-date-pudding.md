@@ -159,7 +159,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.5
     nr: 40.7
@@ -168,7 +168,7 @@ nutrition:
       satFat: 2.6
       freeSugar: 5
       sodium: 0.6
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "Medjool dates"
         pct: 41
@@ -177,16 +177,16 @@ nutrition:
       - name: "oat milk"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 59
     copper: 56
     magnesium: 29
     phosphorus: 20
+    niacin: 17
     thiamin: 16
     zinc: 15
     iron: 13
-    niacin: 11
     potassium: 11
     vitB6: 10
   processing:

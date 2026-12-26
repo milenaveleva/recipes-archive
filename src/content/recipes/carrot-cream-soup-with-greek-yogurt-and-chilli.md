@@ -173,13 +173,14 @@ nutrition:
       - name: "fat-free Greek yogurt"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 89
     vitK: 17
     vitE: 15
     vitC: 11
     vitB6: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 93.5
     ultraProcessedPct: 6.5

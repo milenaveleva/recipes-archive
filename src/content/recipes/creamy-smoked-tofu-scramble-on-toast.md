@@ -173,7 +173,7 @@ nutrition:
       - name: "cream cheese"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 79
     manganese: 58
@@ -181,13 +181,13 @@ nutrition:
     vitA: 33
     copper: 30
     magnesium: 25
+    niacin: 24
     thiamin: 15
     iron: 15
     phosphorus: 15
     zinc: 14
     pantothenicAcid: 12
     vitB6: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 14.4
     ultraProcessedPct: 56

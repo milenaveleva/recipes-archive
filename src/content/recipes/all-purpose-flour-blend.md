@@ -97,8 +97,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.6
     nr: 11
     lim: 0.4
@@ -106,7 +106,7 @@ nutrition:
       satFat: 0.4
       freeSugar: 0
       sodium: 0.1
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "sweet white rice flour"
         pct: 29
@@ -115,11 +115,11 @@ nutrition:
       - name: "brown rice flour"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 52
+    niacin: 16
     copper: 15
-    niacin: 12
     thiamin: 11
     vitB6: 11
   processing:

@@ -152,7 +152,7 @@ nutrition:
       - name: "soy milk"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 33
     selenium: 22
@@ -160,6 +160,7 @@ nutrition:
     choline: 20
     magnesium: 17
     riboflavin: 15
+    niacin: 15
     folate: 15
     iron: 15
     pantothenicAcid: 13

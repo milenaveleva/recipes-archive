@@ -166,15 +166,15 @@ nutrition:
       - name: "coconut aminos"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 55
     thiamin: 43
     vitE: 24
     vitB6: 19
+    niacin: 17
     potassium: 15
     copper: 14
-    niacin: 13
     manganese: 13
     folate: 11
   processing:

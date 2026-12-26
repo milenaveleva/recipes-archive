@@ -107,14 +107,14 @@ nutrition:
       - name: "Medjool dates"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 147
     manganese: 129
+    niacin: 82
     calcium: 79
     magnesium: 57
     selenium: 54
-    niacin: 43
     phosphorus: 42
     zinc: 39
     iron: 37

@@ -156,11 +156,12 @@ nutrition:
       - name: "potato"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 97
     manganese: 88
     calcium: 70
+    niacin: 54
     selenium: 51
     riboflavin: 41
     vitK: 37
@@ -172,7 +173,6 @@ nutrition:
     magnesium: 30
     iron: 29
     pantothenicAcid: 25
-    niacin: 24
     potassium: 24
     folate: 20
   processing:

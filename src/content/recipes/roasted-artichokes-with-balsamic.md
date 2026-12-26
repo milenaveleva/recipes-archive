@@ -138,7 +138,7 @@ nutrition:
       - name: "balsamic glaze"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 33
     vitK: 25
@@ -147,6 +147,7 @@ nutrition:
     magnesium: 18
     manganese: 18
     vitC: 16
+    niacin: 12
     vitB6: 11
     iron: 11
     potassium: 10

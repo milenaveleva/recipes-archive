@@ -134,7 +134,7 @@ nutrition:
     aromaticAdjustment: -0.026
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 61.6
     nr: 72.5
     lim: 10.8
@@ -151,10 +151,11 @@ nutrition:
       - name: "mozzarella cheese"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 121
     vitC: 45
+    niacin: 31
     vitE: 30
     manganese: 27
     vitB6: 26
@@ -164,7 +165,6 @@ nutrition:
     potassium: 20
     thiamin: 18
     pantothenicAcid: 18
-    niacin: 15
     phosphorus: 15
     folate: 13
     iron: 12

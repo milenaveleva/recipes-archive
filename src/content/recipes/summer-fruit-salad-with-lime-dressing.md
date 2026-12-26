@@ -134,7 +134,7 @@ nutrition:
       - name: "blueberries"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 134
     vitB12: 47
@@ -142,6 +142,7 @@ nutrition:
     copper: 30
     selenium: 28
     manganese: 28
+    niacin: 27
     vitK: 25
     folate: 22
     phosphorus: 21
@@ -152,7 +153,6 @@ nutrition:
     vitE: 13
     magnesium: 12
     zinc: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

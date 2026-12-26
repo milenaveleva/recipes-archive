@@ -163,7 +163,7 @@ nutrition:
       satFat: 3.6
       freeSugar: 2.7
       sodium: 0.8
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 51
@@ -172,15 +172,15 @@ nutrition:
       - name: "oat milk"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 126
+    niacin: 52
     copper: 46
     selenium: 40
     thiamin: 33
-    niacin: 31
+    magnesium: 31
     phosphorus: 29
-    magnesium: 28
     zinc: 28
     iron: 24
     pantothenicAcid: 17

@@ -144,7 +144,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.2
     nr: 46.8
@@ -153,7 +153,7 @@ nutrition:
       satFat: 6.5
       freeSugar: 1.3
       sodium: 1.8
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "bulgur"
         pct: 41
@@ -162,12 +162,12 @@ nutrition:
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 89
     vitA: 85
     copper: 68
-    niacin: 44
+    niacin: 66
     zinc: 36
     magnesium: 35
     phosphorus: 34

@@ -67,8 +67,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 89.7
     nr: 90.1
     lim: 0.4
@@ -83,17 +83,17 @@ nutrition:
       - name: "pectin"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 170
     vitA: 160
     vitC: 156
     vitE: 124
     potassium: 102
+    niacin: 98
     manganese: 95
     pantothenicAcid: 83
     magnesium: 74
-    niacin: 68
     iron: 60
     vitK: 58
     riboflavin: 58

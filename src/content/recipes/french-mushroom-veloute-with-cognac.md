@@ -180,12 +180,12 @@ nutrition:
       - name: "plant-based whipping cream"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 95
     copper: 94
     riboflavin: 61
-    niacin: 44
+    niacin: 55
     thiamin: 41
     vitE: 39
     pantothenicAcid: 39

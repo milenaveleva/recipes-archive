@@ -157,7 +157,7 @@ nutrition:
       satFat: 5.2
       freeSugar: 6.7
       sodium: 2.2
-    coverage: 0.72
+    coverage: 1
     energySources:
       - name: "whole-wheat breadcrumbs"
         pct: 21
@@ -166,10 +166,11 @@ nutrition:
       - name: "quark"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 99
     selenium: 53
+    niacin: 52
     magnesium: 35
     copper: 35
     phosphorus: 31

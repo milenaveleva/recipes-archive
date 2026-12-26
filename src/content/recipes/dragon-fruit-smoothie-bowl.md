@@ -118,7 +118,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.5
     nr: 65.8
     lim: 9.2
@@ -135,7 +135,7 @@ nutrition:
       - name: "dragon fruit"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 94
     manganese: 71
@@ -146,9 +146,9 @@ nutrition:
     pantothenicAcid: 35
     vitE: 34
     potassium: 31
+    niacin: 30
     riboflavin: 27
     thiamin: 21
-    niacin: 21
     phosphorus: 17
     iron: 16
     zinc: 14

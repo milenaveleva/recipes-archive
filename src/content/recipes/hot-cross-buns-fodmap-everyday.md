@@ -223,12 +223,13 @@ nutrition:
       - name: "powdered sugar"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 18
     vitE: 16
     thiamin: 14
     selenium: 12
+    niacin: 10
   processing:
     minimallyProcessedPct: 96.7
     ultraProcessedPct: 3.3

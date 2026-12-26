@@ -187,7 +187,7 @@ nutrition:
       satFat: 7.2
       freeSugar: 0.4
       sodium: 6.8
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "eggs"
         pct: 33
@@ -196,13 +196,13 @@ nutrition:
       - name: "tuna in water, drained"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 130
     vitC: 118
     vitB12: 98
+    niacin: 72
     riboflavin: 47
-    niacin: 45
     vitB6: 38
     choline: 38
     vitA: 29

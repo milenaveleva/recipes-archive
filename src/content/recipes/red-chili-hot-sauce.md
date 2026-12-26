@@ -93,7 +93,7 @@ nutrition:
     aromaticAdjustment: -0.004
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 134.6
     nr: 137.9
     lim: 3.4
@@ -110,7 +110,7 @@ nutrition:
       - name: "distilled white vinegar"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 32
     manganese: 17

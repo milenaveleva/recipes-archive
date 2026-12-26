@@ -119,16 +119,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 22.9
-    nr: 45.5
+    score: 5
+    band: moderate
+    nrf: 23.1
+    nr: 45.7
     lim: 22.7
     penalties:
       satFat: 0.9
       freeSugar: 21.2
       sodium: 0.5
-    coverage: 0.7
+    coverage: 1
     energySources:
       - name: "oat flour"
         pct: 37
@@ -137,7 +137,7 @@ nutrition:
       - name: "fruit-only berry jam"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 24
     manganese: 16

@@ -107,13 +107,13 @@ nutrition:
       - name: "paprika"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 92
     vitC: 84
     copper: 62
+    niacin: 47
     potassium: 42
-    niacin: 36
     manganese: 36
     iron: 32
     pantothenicAcid: 29

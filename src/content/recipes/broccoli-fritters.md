@@ -156,7 +156,7 @@ nutrition:
       - name: "sunflower oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 102
     vitC: 99
@@ -164,6 +164,7 @@ nutrition:
     selenium: 44
     vitE: 39
     riboflavin: 30
+    niacin: 28
     choline: 28
     copper: 27
     pantothenicAcid: 26
@@ -176,7 +177,6 @@ nutrition:
     thiamin: 16
     vitB12: 16
     vitA: 14
-    niacin: 13
     potassium: 12
   processing:
     minimallyProcessedPct: 87.7

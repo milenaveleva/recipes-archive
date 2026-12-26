@@ -196,8 +196,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.1
     nr: 38.6
     lim: 15.5
@@ -214,14 +214,14 @@ nutrition:
       - name: "peeled prawns"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 122
     copper: 82
+    niacin: 75
     vitK: 45
     phosphorus: 45
     selenium: 45
-    niacin: 42
     magnesium: 42
     thiamin: 40
     vitB6: 38

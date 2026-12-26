@@ -175,18 +175,18 @@ nutrition:
       - name: "new potatoes"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 102
     vitK: 101
     vitB6: 66
+    niacin: 61
     vitC: 50
     vitE: 39
     vitD: 38
     phosphorus: 33
     copper: 32
     pantothenicAcid: 29
-    niacin: 27
     magnesium: 27
     potassium: 27
     thiamin: 25

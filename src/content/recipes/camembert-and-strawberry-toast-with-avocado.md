@@ -139,9 +139,10 @@ nutrition:
       - name: "avocados"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 48
+    niacin: 33
     selenium: 30
     pantothenicAcid: 28
     riboflavin: 26
@@ -153,7 +154,6 @@ nutrition:
     vitE: 20
     vitK: 20
     vitC: 19
-    niacin: 19
     zinc: 19
     vitB6: 18
     thiamin: 17

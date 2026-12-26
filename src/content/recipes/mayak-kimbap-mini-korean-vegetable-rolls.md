@@ -170,7 +170,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.9
     nr: 47.1
@@ -179,7 +179,7 @@ nutrition:
       satFat: 2.2
       freeSugar: 0.6
       sodium: 8.5
-    coverage: 0.46
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 65
@@ -188,7 +188,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 59
     vitA: 24

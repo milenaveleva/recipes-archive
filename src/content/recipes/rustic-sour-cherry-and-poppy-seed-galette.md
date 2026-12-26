@@ -117,24 +117,24 @@ nutrition:
     fat_g: 21
     satFat_g: 2.8
     carbs_g: 44.5
-    fiber_g: 7
+    fiber_g: 7.4
     sugar_g: 13.3
     sodium_mg: 12
-    availableCarb_g: 37.5
+    availableCarb_g: 37.3
   glycemic:
-    gi: 65
-    gl: 25
+    gi: 66
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 77
   nutriScore:
     grade: C
     points: 3
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -149,7 +149,7 @@ nutrition:
       satFat: 3.5
       freeSugar: 4.2
       sodium: 0.1
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 31
@@ -158,7 +158,7 @@ nutrition:
       - name: "ground poppy seeds"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 96
     copper: 50

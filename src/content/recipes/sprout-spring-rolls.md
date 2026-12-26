@@ -142,8 +142,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.7
     nr: 45.3
     lim: 21.5
@@ -160,7 +160,7 @@ nutrition:
       - name: "brown rice papers"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 100
     copper: 47
@@ -168,12 +168,12 @@ nutrition:
     pantothenicAcid: 35
     folate: 34
     manganese: 28
+    niacin: 24
     riboflavin: 23
     vitB6: 20
     potassium: 19
     magnesium: 18
     thiamin: 17
-    niacin: 17
     zinc: 17
     vitE: 16
     iron: 16

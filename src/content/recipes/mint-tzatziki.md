@@ -145,13 +145,14 @@ nutrition:
       - name: "cucumber"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 26
     riboflavin: 20
     selenium: 15
     vitK: 14
     phosphorus: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

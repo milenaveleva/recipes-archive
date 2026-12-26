@@ -126,12 +126,12 @@ nutrition:
     fat_g: 13.8
     satFat_g: 2.7
     carbs_g: 81.9
-    fiber_g: 9.5
+    fiber_g: 10.1
     sugar_g: 7.1
     sodium_mg: 675
-    availableCarb_g: 71.6
+    availableCarb_g: 70.9
   glycemic:
-    gi: 49
+    gi: 50
     gl: 35
     giBand: low
     glBand: medium
@@ -143,7 +143,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -151,14 +151,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 47.4
+    nrf: 43.7
+    nr: 51.5
     lim: 7.8
     penalties:
       satFat: 2.5
       freeSugar: 0
       sodium: 5.4
-    coverage: 0.65
+    coverage: 1
     energySources:
       - name: "brown rice ramen noodles"
         pct: 50
@@ -167,27 +167,27 @@ nutrition:
       - name: "eggs"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 113
     vitK: 92
     pantothenicAcid: 61
+    magnesium: 51
     riboflavin: 50
+    niacin: 50
     selenium: 47
     iron: 42
     vitB12: 40
     vitC: 33
     choline: 33
-    magnesium: 33
     manganese: 29
     folate: 28
     zinc: 27
     thiamin: 24
     vitB6: 24
-    niacin: 21
     phosphorus: 21
+    vitE: 20
     vitA: 19
-    vitE: 17
     potassium: 16
     calcium: 11
   processing:

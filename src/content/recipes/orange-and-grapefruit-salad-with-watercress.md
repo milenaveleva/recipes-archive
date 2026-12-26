@@ -96,8 +96,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 146.5
     nr: 149.8
     lim: 3.3
@@ -114,7 +114,7 @@ nutrition:
       - name: "orange"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 253
     vitC: 219
@@ -127,11 +127,11 @@ nutrition:
     vitB6: 26
     potassium: 26
     riboflavin: 24
+    niacin: 20
     vitE: 19
     magnesium: 17
     calcium: 16
     iron: 15
-    niacin: 12
     phosphorus: 12
     choline: 11
   processing:

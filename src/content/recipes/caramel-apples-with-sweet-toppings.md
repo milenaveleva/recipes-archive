@@ -140,7 +140,7 @@ nutrition:
       satFat: 4.9
       freeSugar: 15.8
       sodium: 0.6
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 27
@@ -149,15 +149,13 @@ nutrition:
       - name: "dark chocolate"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 49
     manganese: 26
     vitE: 20
     iron: 17
-    magnesium: 17
     vitC: 16
-    niacin: 12
     thiamin: 10
     potassium: 10
   processing:

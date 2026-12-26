@@ -187,18 +187,18 @@ nutrition:
       - name: "kohlrabi"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 162
     vitC: 126
     copper: 126
+    niacin: 79
     selenium: 69
     vitK: 61
     pantothenicAcid: 60
     riboflavin: 58
     phosphorus: 57
     vitB6: 56
-    niacin: 50
     magnesium: 47
     zinc: 44
     thiamin: 41

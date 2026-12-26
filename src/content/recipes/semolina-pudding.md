@@ -115,17 +115,17 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 97
     copper: 30
+    niacin: 23
     thiamin: 22
     vitE: 20
     selenium: 18
     phosphorus: 17
     magnesium: 16
     zinc: 15
-    niacin: 14
     iron: 11
   processing:
     minimallyProcessedPct: 70.1

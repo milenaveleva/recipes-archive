@@ -100,10 +100,10 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -1.4
     band: anti-inflammatory
@@ -112,11 +112,11 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 308.7
+    nrf: 308.8
     nr: 315.2
-    lim: 6.5
+    lim: 6.4
     penalties:
-      satFat: 5.6
+      satFat: 5.5
       freeSugar: 0
       sodium: 0.9
     coverage: 1
@@ -128,7 +128,7 @@ nutrition:
       - name: "dried rosemary"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

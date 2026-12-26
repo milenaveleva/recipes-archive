@@ -109,8 +109,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.1
     nr: 47.5
     lim: 19.4
@@ -127,12 +127,13 @@ nutrition:
       - name: "whole-wheat sourdough bread"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 75
     selenium: 53
     riboflavin: 36
     calcium: 33
+    niacin: 30
     phosphorus: 30
     vitB12: 27
     vitA: 25

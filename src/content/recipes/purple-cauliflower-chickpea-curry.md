@@ -209,7 +209,7 @@ nutrition:
       - name: "canned fire-roasted diced tomatoes"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 55
     vitC: 38
@@ -217,6 +217,7 @@ nutrition:
     vitK: 17
     folate: 15
     iron: 15
+    niacin: 13
     potassium: 11
     vitE: 10
     vitB6: 10

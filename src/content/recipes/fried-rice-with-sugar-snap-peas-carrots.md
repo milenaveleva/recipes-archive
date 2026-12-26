@@ -126,8 +126,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.9
     nr: 35
     lim: 9.1
@@ -144,12 +144,12 @@ nutrition:
       - name: "eggs"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 105
+    niacin: 50
     selenium: 48
     vitA: 45
-    niacin: 38
     copper: 36
     thiamin: 34
     vitB6: 31

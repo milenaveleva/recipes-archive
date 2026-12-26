@@ -99,12 +99,12 @@ nutrition:
       satFat: 0.3
       freeSugar: 0
       sodium: 0.1
-    coverage: 1
+    coverage: 0.97
     energySources:
       - name: "apples"
         pct: 96
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 37
     manganese: 36

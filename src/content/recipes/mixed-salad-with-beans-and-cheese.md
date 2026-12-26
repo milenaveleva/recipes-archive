@@ -195,10 +195,11 @@ nutrition:
       - name: "cheddar cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 119
     manganese: 82
+    niacin: 78
     phosphorus: 61
     riboflavin: 56
     potassium: 55
@@ -212,7 +213,6 @@ nutrition:
     vitK: 40
     vitB12: 38
     selenium: 38
-    niacin: 37
     vitB6: 36
     vitA: 35
     pantothenicAcid: 35

@@ -191,13 +191,13 @@ nutrition:
     fat_g: 19
     satFat_g: 2.6
     carbs_g: 90
-    fiber_g: 11.1
-    sugar_g: 12.3
+    fiber_g: 14.3
+    sugar_g: 12.7
     sodium_mg: 655
-    availableCarb_g: 78.8
+    availableCarb_g: 75.6
   glycemic:
     gi: 47
-    gl: 37
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
@@ -205,10 +205,10 @@ nutrition:
     measuredGiPct: 6
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
-    coverage: 0.63
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
@@ -216,15 +216,15 @@ nutrition:
     aromaticAdjustment: -0.038
   balance:
     score: 7
-    band: high
-    nrf: 53.4
-    nr: 62.6
-    lim: 9.2
+    band: moderate
+    nrf: 56.2
+    nr: 64.6
+    lim: 8.3
     penalties:
       satFat: 2.2
-      freeSugar: 2.3
+      freeSugar: 1.4
       sodium: 4.7
-    coverage: 0.63
+    coverage: 1
     energySources:
       - name: "soba noodles"
         pct: 45
@@ -233,18 +233,18 @@ nutrition:
       - name: "frozen shelled edamame"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 249
     manganese: 127
     vitC: 107
     folate: 82
     copper: 81
+    niacin: 69
     thiamin: 51
     magnesium: 46
     riboflavin: 43
     vitB6: 38
-    niacin: 37
     phosphorus: 37
     pantothenicAcid: 35
     iron: 35

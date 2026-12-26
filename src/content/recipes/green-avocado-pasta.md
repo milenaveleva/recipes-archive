@@ -150,13 +150,13 @@ nutrition:
       - name: "Parmesan cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 153
     manganese: 124
     selenium: 123
+    niacin: 64
     copper: 64
-    niacin: 40
     phosphorus: 38
     folate: 36
     zinc: 36

@@ -140,7 +140,7 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.1
     nr: 47.2
@@ -158,10 +158,10 @@ nutrition:
       - name: "canned tuna in water"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 125
-    niacin: 64
+    niacin: 86
     folate: 53
     vitB12: 53
     manganese: 48

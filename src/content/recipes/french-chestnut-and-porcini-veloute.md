@@ -161,7 +161,7 @@ nutrition:
       satFat: 4.4
       freeSugar: 0.4
       sodium: 11.1
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
@@ -170,7 +170,7 @@ nutrition:
       - name: "cooked chestnuts"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     pantothenicAcid: 32
     vitE: 24
@@ -180,6 +180,7 @@ nutrition:
     vitB6: 16
     thiamin: 12
     folate: 12
+    iron: 12
     manganese: 11
     vitK: 10
     phosphorus: 10

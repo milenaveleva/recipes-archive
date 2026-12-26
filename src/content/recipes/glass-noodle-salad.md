@@ -216,16 +216,16 @@ nutrition:
       - name: "shelled edamame"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 125
     copper: 100
     manganese: 88
     folate: 87
     vitK: 83
+    niacin: 70
     vitA: 53
     thiamin: 49
-    niacin: 44
     magnesium: 40
     vitE: 38
     iron: 38

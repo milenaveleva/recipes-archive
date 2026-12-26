@@ -190,12 +190,13 @@ nutrition:
       - name: "rapeseed oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 17
     riboflavin: 17
     selenium: 14
     vitB12: 13
+    niacin: 11
     pantothenicAcid: 10
     iron: 10
   processing:

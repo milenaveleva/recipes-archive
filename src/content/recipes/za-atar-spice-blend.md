@@ -101,8 +101,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 106.6
     nr: 112.1
     lim: 5.5
@@ -119,7 +119,7 @@ nutrition:
       - name: "ground coriander"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     iron: 52
     vitK: 43
@@ -129,6 +129,7 @@ nutrition:
     calcium: 12
     zinc: 12
     thiamin: 11
+    niacin: 11
     phosphorus: 10
   processing:
     minimallyProcessedPct: 100

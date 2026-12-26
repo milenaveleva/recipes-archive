@@ -173,11 +173,12 @@ nutrition:
       - name: "red onions"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 61
     vitA: 54
     calcium: 43
+    niacin: 41
     riboflavin: 39
     phosphorus: 34
     selenium: 33

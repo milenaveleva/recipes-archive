@@ -212,7 +212,7 @@ nutrition:
       satFat: 1.9
       freeSugar: 0.3
       sodium: 4.5
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "black beans"
         pct: 34
@@ -221,20 +221,21 @@ nutrition:
       - name: "potatoes"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 63
     iron: 41
     manganese: 40
     vitB6: 38
+    niacin: 36
     thiamin: 35
     potassium: 35
     folate: 34
-    vitC: 28
-    magnesium: 27
+    magnesium: 34
+    vitC: 31
     phosphorus: 25
+    vitE: 22
     vitK: 20
-    niacin: 18
     pantothenicAcid: 16
     zinc: 15
     riboflavin: 12

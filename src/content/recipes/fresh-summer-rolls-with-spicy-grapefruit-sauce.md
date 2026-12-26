@@ -183,7 +183,7 @@ nutrition:
     satFat_g: 0.1
     carbs_g: 67.5
     fiber_g: 4.3
-    sugar_g: 27.8
+    sugar_g: 31.9
     sodium_mg: 2506
     availableCarb_g: 63.1
   glycemic:
@@ -199,23 +199,23 @@ nutrition:
     points: 8
     category: general
     version: "2023"
-    coverage: 0.75
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.8
-    nr: 94.1
-    lim: 61.4
+    nrf: 38.1
+    nr: 94.2
+    lim: 56.1
     penalties:
       satFat: 0.2
-      freeSugar: 21.1
+      freeSugar: 15.8
       sodium: 40
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "rice paper sheets"
         pct: 37
@@ -224,7 +224,7 @@ nutrition:
       - name: "carrots"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 104
     vitA: 70
@@ -233,11 +233,11 @@ nutrition:
     magnesium: 21
     folate: 20
     copper: 20
+    niacin: 17
     manganese: 17
     pantothenicAcid: 16
     potassium: 14
     riboflavin: 13
-    niacin: 13
     thiamin: 12
     iron: 10
   processing:

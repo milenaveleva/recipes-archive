@@ -165,10 +165,10 @@ nutrition:
       - name: "canned chopped tomatoes"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 332
-    niacin: 248
+    niacin: 304
     vitC: 201
     vitB12: 156
     vitB6: 141

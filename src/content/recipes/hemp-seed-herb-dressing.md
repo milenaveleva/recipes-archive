@@ -138,7 +138,7 @@ nutrition:
     aromaticAdjustment: -0.004
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.1
     nr: 65.3
     lim: 14.2
@@ -155,7 +155,7 @@ nutrition:
       - name: "white miso"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 50
     manganese: 42
@@ -163,8 +163,8 @@ nutrition:
     copper: 25
     magnesium: 22
     phosphorus: 18
+    niacin: 15
     zinc: 13
-    niacin: 10
   processing:
     minimallyProcessedPct: 92.9
     ultraProcessedPct: 0

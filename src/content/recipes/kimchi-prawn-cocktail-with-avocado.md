@@ -118,7 +118,7 @@ nutrition:
     energyKj: 617
     protein_g: 15.7
     fat_g: 7.4
-    satFat_g: 1.6
+    satFat_g: 1.7
     carbs_g: 5.5
     fiber_g: 2
     sugar_g: 2
@@ -137,22 +137,22 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 51.6
-    nr: 64.2
-    lim: 12.6
+    band: moderate
+    nrf: 53.4
+    nr: 66.2
+    lim: 12.8
     penalties:
-      satFat: 5.4
+      satFat: 5.6
       freeSugar: 0.6
       sodium: 6.6
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "ripe avocado"
         pct: 41
@@ -161,15 +161,17 @@ nutrition:
       - name: "Greek yogurt"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 33
+    niacin: 22
     vitK: 18
     pantothenicAcid: 13
     phosphorus: 12
     vitC: 11
     vitE: 11
     folate: 11
+    magnesium: 11
     zinc: 11
     riboflavin: 10
   processing:

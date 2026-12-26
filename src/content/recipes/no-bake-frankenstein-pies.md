@@ -159,7 +159,7 @@ nutrition:
       - name: "raw cashews"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 155
     vitK: 137
@@ -171,6 +171,7 @@ nutrition:
     phosphorus: 25
     folate: 23
     vitB6: 21
+    niacin: 20
     thiamin: 19
     potassium: 16
     vitA: 15

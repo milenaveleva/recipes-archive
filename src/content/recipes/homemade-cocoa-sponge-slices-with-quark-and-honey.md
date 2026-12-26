@@ -111,8 +111,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 8.7
     nr: 38.7
     lim: 30
@@ -129,7 +129,7 @@ nutrition:
       - name: "desiccated coconut"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 33
     selenium: 32
@@ -138,6 +138,7 @@ nutrition:
     riboflavin: 19
     calcium: 19
     manganese: 18
+    niacin: 15
     vitB12: 15
     pantothenicAcid: 14
     iron: 11

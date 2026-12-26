@@ -145,26 +145,28 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.031
   balance:
-    score: 3
-    band: low
-    nrf: 24.2
-    nr: 24.5
+    score: 6
+    band: moderate
+    nrf: 30
+    nr: 30.4
     lim: 0.4
     penalties:
       satFat: 0.1
       freeSugar: 0.1
       sodium: 0.2
-    coverage: 0.38
+    coverage: 1
     energySources:
       - name: "gluten-free elbow pasta"
         pct: 78
       - name: "potatoes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    magnesium: 25
     vitC: 17
     vitB6: 17
+    niacin: 15
     vitA: 13
     copper: 13
     manganese: 12

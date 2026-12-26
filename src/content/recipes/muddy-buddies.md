@@ -93,13 +93,13 @@ nutrition:
     points: 14
     category: general
     version: "2023"
-    coverage: 0.51
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -4.4
     nr: 20.5
@@ -108,7 +108,7 @@ nutrition:
       satFat: 5.6
       freeSugar: 19.2
       sodium: 0.1
-    coverage: 0.51
+    coverage: 1
     energySources:
       - name: "puffed rice cereal squares"
         pct: 31
@@ -117,7 +117,7 @@ nutrition:
       - name: "semisweet chocolate"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 82.2
     ultraProcessedPct: 17.8

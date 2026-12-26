@@ -118,16 +118,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 13.5
-    nr: 31.1
+    score: 4
+    band: low
+    nrf: 14.5
+    nr: 32.1
     lim: 17.6
     penalties:
       satFat: 8
       freeSugar: 9.4
       sodium: 0.2
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "Medjool dates"
         pct: 42
@@ -136,13 +136,14 @@ nutrition:
       - name: "shredded coconut"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 30
     manganese: 23
     vitC: 12
     potassium: 11
     vitB6: 10
+    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

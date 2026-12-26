@@ -149,10 +149,10 @@ nutrition:
     energyKj: 1555
     protein_g: 18.3
     fat_g: 5.1
-    satFat_g: 0.4
+    satFat_g: 0.8
     carbs_g: 65.8
     fiber_g: 12.2
-    sugar_g: 2.9
+    sugar_g: 3.3
     sodium_mg: 22
     availableCarb_g: 53.6
   glycemic:
@@ -168,7 +168,7 @@ nutrition:
     points: -6
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -176,28 +176,29 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 7
-    band: high
-    nrf: 56.7
-    nr: 57.7
-    lim: 1
+    band: moderate
+    nrf: 56.6
+    nr: 58
+    lim: 1.4
     penalties:
-      satFat: 0.7
+      satFat: 1.1
       freeSugar: 0
       sodium: 0.3
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "red lentils"
         pct: 46
       - name: "steel-cut oats"
         pct: 41
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 122
     vitK: 87
     copper: 71
     vitC: 47
     iron: 32
+    niacin: 27
     phosphorus: 26
     zinc: 26
     thiamin: 25

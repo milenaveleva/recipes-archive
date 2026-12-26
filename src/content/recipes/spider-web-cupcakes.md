@@ -169,7 +169,7 @@ nutrition:
     points: 18
     category: general
     version: "2023"
-    coverage: 0.74
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
@@ -184,7 +184,7 @@ nutrition:
       satFat: 10.4
       freeSugar: 13.5
       sodium: 0.9
-    coverage: 0.74
+    coverage: 1
     energySources:
       - name: "semisweet chocolate"
         pct: 31
@@ -193,7 +193,7 @@ nutrition:
       - name: "canola oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 18
     manganese: 17

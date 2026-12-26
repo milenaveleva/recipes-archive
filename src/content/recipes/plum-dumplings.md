@@ -118,7 +118,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34
     nr: 40.6
@@ -136,13 +136,13 @@ nutrition:
       - name: "whole-wheat breadcrumbs"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 205
     copper: 90
+    niacin: 87
     selenium: 73
     thiamin: 61
-    niacin: 59
     vitB6: 57
     magnesium: 51
     phosphorus: 47

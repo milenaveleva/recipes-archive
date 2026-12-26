@@ -184,7 +184,7 @@ nutrition:
       - name: "quinoa"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 89
     vitK: 86
@@ -194,13 +194,13 @@ nutrition:
     riboflavin: 24
     folate: 24
     magnesium: 22
+    niacin: 21
     zinc: 21
     riboflavin: 17
     vitE: 16
     vitB6: 15
     iron: 14
     vitC: 13
-    niacin: 12
     pantothenicAcid: 11
     calcium: 11
     potassium: 11

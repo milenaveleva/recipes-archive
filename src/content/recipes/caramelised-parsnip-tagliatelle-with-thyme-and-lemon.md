@@ -149,12 +149,12 @@ nutrition:
       - name: "parsnips"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 129
     selenium: 119
     copper: 70
-    niacin: 41
+    niacin: 61
     phosphorus: 34
     magnesium: 33
     vitK: 31

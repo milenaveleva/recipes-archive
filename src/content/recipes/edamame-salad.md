@@ -216,7 +216,7 @@ nutrition:
       - name: "black lentils"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 94
     manganese: 88
@@ -225,6 +225,7 @@ nutrition:
     folate: 63
     riboflavin: 43
     magnesium: 41
+    niacin: 40
     phosphorus: 32
     thiamin: 31
     zinc: 29
@@ -232,7 +233,6 @@ nutrition:
     vitB6: 25
     selenium: 22
     potassium: 21
-    niacin: 18
     vitE: 17
     pantothenicAcid: 17
     vitA: 12

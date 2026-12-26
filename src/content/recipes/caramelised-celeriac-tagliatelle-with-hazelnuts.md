@@ -142,7 +142,7 @@ nutrition:
       - name: "hazelnuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 184
     selenium: 128
@@ -153,7 +153,6 @@ nutrition:
     magnesium: 43
     vitB6: 41
     zinc: 41
-    niacin: 40
     calcium: 36
     thiamin: 35
     pantothenicAcid: 33

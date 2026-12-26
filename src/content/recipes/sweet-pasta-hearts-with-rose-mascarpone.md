@@ -138,16 +138,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 9.5
-    nr: 29.6
+    score: 4
+    band: low
+    nrf: 9.8
+    nr: 29.9
     lim: 20.1
     penalties:
       satFat: 14.7
       freeSugar: 4.8
       sodium: 0.6
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 38
@@ -156,21 +156,21 @@ nutrition:
       - name: "eggs"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 98
     selenium: 48
+    niacin: 39
     copper: 35
     vitA: 32
     phosphorus: 29
     riboflavin: 26
     zinc: 26
+    magnesium: 25
     vitB12: 24
-    magnesium: 24
     thiamin: 23
-    niacin: 20
+    vitE: 20
     pantothenicAcid: 20
-    vitE: 19
     choline: 19
     iron: 18
     vitB6: 14

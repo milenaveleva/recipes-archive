@@ -116,7 +116,7 @@ nutrition:
       - name: "spaghetti squash"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 168
     vitC: 121
@@ -124,10 +124,10 @@ nutrition:
     copper: 78
     vitK: 71
     folate: 65
+    niacin: 51
     vitB6: 46
     pantothenicAcid: 40
     thiamin: 33
-    niacin: 30
     magnesium: 28
     zinc: 27
     riboflavin: 26

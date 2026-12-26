@@ -109,15 +109,15 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 62.1
-    nr: 70.1
+    band: moderate
+    nrf: 68.7
+    nr: 76.7
     lim: 8
     penalties:
       satFat: 0
       freeSugar: 7.7
       sodium: 0.3
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "pitted dates"
         pct: 64
@@ -126,18 +126,19 @@ nutrition:
       - name: "raspberries"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 130
     copper: 43
     iron: 32
     manganese: 30
+    magnesium: 26
     potassium: 21
+    vitE: 19
     pantothenicAcid: 19
+    niacin: 18
     vitB6: 16
-    magnesium: 15
     calcium: 13
-    niacin: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

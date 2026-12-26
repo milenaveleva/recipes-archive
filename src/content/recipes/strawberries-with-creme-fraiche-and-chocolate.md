@@ -119,7 +119,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.1
     nr: 57.1
@@ -128,7 +128,7 @@ nutrition:
       satFat: 11.3
       freeSugar: 10.1
       sodium: 0.6
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "dark baking chocolate"
         pct: 44
@@ -137,7 +137,7 @@ nutrition:
       - name: "fresh strawberries"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 82
     copper: 63
@@ -147,6 +147,7 @@ nutrition:
     magnesium: 20
     phosphorus: 11
     zinc: 11
+    niacin: 10
     folate: 10
     potassium: 10
   processing:

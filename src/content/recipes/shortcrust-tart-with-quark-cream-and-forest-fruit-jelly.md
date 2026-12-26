@@ -190,7 +190,7 @@ nutrition:
     fat_g: 14.9
     satFat_g: 3.9
     carbs_g: 23.9
-    fiber_g: 3.4
+    fiber_g: 3.5
     sugar_g: 12.4
     sodium_mg: 25
     availableCarb_g: 20.5
@@ -201,7 +201,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 75
   nutriScore:
     grade: C
     points: 4
@@ -231,11 +231,12 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 41
     vitE: 22
     copper: 16
+    niacin: 15
     vitK: 11
   processing:
     minimallyProcessedPct: 85.2

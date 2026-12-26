@@ -169,13 +169,13 @@ nutrition:
     points: 22
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
     score: 0.3
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -0.5
     nr: 22.2
@@ -193,7 +193,7 @@ nutrition:
       - name: "semisweet chocolate"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 21
     niacin: 17

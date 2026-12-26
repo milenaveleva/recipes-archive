@@ -187,7 +187,7 @@ nutrition:
       satFat: 6.8
       freeSugar: 0.8
       sodium: 2.3
-    coverage: 0.55
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 38
@@ -196,10 +196,10 @@ nutrition:
       - name: "cream cheese"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 162
-    niacin: 62
+    niacin: 95
     selenium: 55
     vitB6: 46
     phosphorus: 46

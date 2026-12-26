@@ -158,7 +158,7 @@ nutrition:
       - name: "quick-cooking oats"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 85
     copper: 65
@@ -176,7 +176,6 @@ nutrition:
     vitC: 17
     thiamin: 16
     riboflavin: 16
-    niacin: 15
     folate: 15
     choline: 15
     calcium: 11

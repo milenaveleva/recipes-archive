@@ -75,7 +75,7 @@ nutrition:
     satFat_g: 2.6
     carbs_g: 22.1
     fiber_g: 2.1
-    sugar_g: 10.7
+    sugar_g: 17.7
     sodium_mg: 208
     availableCarb_g: 20
   glycemic:
@@ -91,7 +91,7 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.19
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -115,7 +115,7 @@ nutrition:
       - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 43
     vitE: 41

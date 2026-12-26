@@ -133,16 +133,16 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.1
     nr: 70.5
@@ -160,7 +160,7 @@ nutrition:
       - name: "peeled prawns"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 42
     vitC: 38
@@ -170,7 +170,6 @@ nutrition:
     iron: 24
     vitE: 20
     folate: 17
-    niacin: 16
     pantothenicAcid: 16
     thiamin: 14
     potassium: 14

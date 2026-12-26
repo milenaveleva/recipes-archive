@@ -187,7 +187,7 @@ nutrition:
       satFat: 6.1
       freeSugar: 0
       sodium: 4.7
-    coverage: 0.75
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 35
@@ -196,7 +196,7 @@ nutrition:
       - name: "feta"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 236
     vitK: 99
@@ -206,11 +206,11 @@ nutrition:
     copper: 44
     vitA: 39
     riboflavin: 39
+    niacin: 36
     magnesium: 35
     phosphorus: 30
     folate: 27
     potassium: 24
-    niacin: 23
     iron: 23
     thiamin: 22
     pantothenicAcid: 21

@@ -87,8 +87,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.7
     nr: 37.3
     lim: 22.6
@@ -105,14 +105,14 @@ nutrition:
       - name: "quark"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 59
     selenium: 37
+    niacin: 34
     thiamin: 21
     copper: 21
     riboflavin: 19
-    niacin: 18
     vitA: 17
     pantothenicAcid: 16
     phosphorus: 16

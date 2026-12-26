@@ -88,8 +88,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 68.4
     nr: 107.2
     lim: 38.8
@@ -104,7 +104,7 @@ nutrition:
       - name: "orange juice"
         pct: 47
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 264
     copper: 48
@@ -114,9 +114,9 @@ nutrition:
     potassium: 32
     vitB6: 28
     magnesium: 26
+    niacin: 24
     vitA: 23
     riboflavin: 18
-    niacin: 17
     manganese: 14
     iron: 13
     phosphorus: 11

@@ -143,12 +143,12 @@ nutrition:
       - name: "leek"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 208
     vitD: 96
+    niacin: 91
     selenium: 69
-    niacin: 54
     pantothenicAcid: 44
     vitE: 43
     vitB6: 41

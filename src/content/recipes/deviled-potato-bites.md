@@ -165,14 +165,14 @@ nutrition:
       satFat: 1.5
       freeSugar: 1.6
       sodium: 11.3
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 71
       - name: "tahini"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 99.7
     ultraProcessedPct: 0

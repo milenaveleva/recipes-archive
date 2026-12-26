@@ -165,14 +165,14 @@ nutrition:
       - name: "shiitake mushrooms"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 50
     pantothenicAcid: 49
     vitK: 47
     copper: 46
+    niacin: 44
     selenium: 37
-    niacin: 29
     vitB6: 28
     riboflavin: 26
     calcium: 25

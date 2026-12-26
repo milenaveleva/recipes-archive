@@ -223,8 +223,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 5.4
     nr: 29.2
     lim: 23.7
@@ -241,7 +241,7 @@ nutrition:
       - name: "raw cashews, soaked"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 110
     copper: 101
@@ -251,12 +251,12 @@ nutrition:
     selenium: 32
     zinc: 29
     thiamin: 27
+    niacin: 25
     iron: 24
     riboflavin: 18
     calcium: 12
     vitB6: 11
     potassium: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 0

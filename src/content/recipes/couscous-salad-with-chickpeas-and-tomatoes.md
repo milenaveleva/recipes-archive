@@ -162,14 +162,13 @@ nutrition:
       - name: "chickpeas"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 72
     vitE: 64
     copper: 51
     vitK: 34
     vitC: 27
-    niacin: 24
     magnesium: 24
     folate: 23
     pantothenicAcid: 22

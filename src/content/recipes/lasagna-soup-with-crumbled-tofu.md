@@ -225,13 +225,14 @@ nutrition:
       - name: "whole-wheat lasagna sheets"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 141
     manganese: 108
     copper: 83
     selenium: 66
     calcium: 54
+    niacin: 51
     thiamin: 47
     iron: 38
     vitE: 34
@@ -239,7 +240,6 @@ nutrition:
     phosphorus: 28
     folate: 27
     zinc: 27
-    niacin: 26
     vitB6: 25
     riboflavin: 24
     vitC: 20

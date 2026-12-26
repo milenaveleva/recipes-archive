@@ -133,13 +133,14 @@ nutrition:
       - name: "coconut flakes"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 35
     copper: 32
     manganese: 26
     riboflavin: 16
     magnesium: 14
+    niacin: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

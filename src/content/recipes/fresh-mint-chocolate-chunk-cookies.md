@@ -102,7 +102,7 @@ nutrition:
     satFat_g: 3.1
     carbs_g: 28.3
     fiber_g: 1.4
-    sugar_g: 8.1
+    sugar_g: 14.8
     sodium_mg: 61
     availableCarb_g: 31.8
   glycemic:
@@ -133,7 +133,7 @@ nutrition:
       satFat: 7
       freeSugar: 10.1
       sodium: 1.2
-    coverage: 0.72
+    coverage: 1
     energySources:
       - name: "semisweet chocolate chunks"
         pct: 28
@@ -142,7 +142,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 25
     vitE: 12

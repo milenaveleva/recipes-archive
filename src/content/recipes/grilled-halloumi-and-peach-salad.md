@@ -110,8 +110,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.9
     nr: 50.5
     lim: 22.6
@@ -128,13 +128,14 @@ nutrition:
       - name: "mixed seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 56
     vitK: 56
     calcium: 48
     phosphorus: 44
     copper: 43
+    niacin: 32
     selenium: 31
     zinc: 28
     vitA: 25
@@ -149,7 +150,6 @@ nutrition:
     potassium: 12
     pantothenicAcid: 11
     iron: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 53.9
     ultraProcessedPct: 0

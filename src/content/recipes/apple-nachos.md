@@ -132,8 +132,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.5
     nr: 27.8
     lim: 6.2
@@ -150,18 +150,18 @@ nutrition:
       - name: "walnuts, finely chopped"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 75
     manganese: 48
     thiamin: 21
     pantothenicAcid: 20
     vitB6: 20
+    niacin: 18
     magnesium: 17
     potassium: 17
     riboflavin: 15
     phosphorus: 15
-    niacin: 13
     vitC: 12
     zinc: 11
   processing:

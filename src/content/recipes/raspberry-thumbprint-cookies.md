@@ -111,16 +111,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
-    nr: 50.8
+    score: 6
+    band: moderate
+    nrf: 32
+    nr: 50.9
     lim: 19
     penalties:
       satFat: 3.7
       freeSugar: 15.1
       sodium: 0.2
-    coverage: 0.75
+    coverage: 1
     energySources:
       - name: "plus 2 tbsp almond flour"
         pct: 28
@@ -129,22 +129,23 @@ nutrition:
       - name: "raw honey"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 141
     copper: 118
     manganese: 57
     vitE: 56
     magnesium: 43
+    niacin: 41
     thiamin: 39
     phosphorus: 33
     zinc: 33
     riboflavin: 31
-    niacin: 25
     iron: 18
     calcium: 17
     folate: 13
     selenium: 12
+    potassium: 10
   processing:
     minimallyProcessedPct: 89.5
     ultraProcessedPct: 10.5

@@ -73,7 +73,7 @@ nutrition:
     method: fii v7
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 126
     nr: 133.4
     lim: 7.5
@@ -90,7 +90,7 @@ nutrition:
       - name: "celery"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 143
     vitC: 26

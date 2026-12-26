@@ -199,14 +199,14 @@ nutrition:
       satFat: 1.1
       freeSugar: 0.3
       sodium: 6
-    coverage: 0.6
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 71
       - name: "chickpeas"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 69
     magnesium: 35
@@ -214,9 +214,11 @@ nutrition:
     vitK: 31
     phosphorus: 26
     copper: 22
+    niacin: 21
     vitB6: 21
     iron: 19
     thiamin: 15
+    vitE: 14
     folate: 14
     vitA: 13
     riboflavin: 13

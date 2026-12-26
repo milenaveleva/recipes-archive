@@ -151,7 +151,7 @@ nutrition:
       - name: "mango"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 241
     manganese: 233
@@ -160,6 +160,7 @@ nutrition:
     copper: 74
     vitA: 62
     vitB6: 44
+    niacin: 42
     iron: 38
     thiamin: 36
     magnesium: 33
@@ -171,7 +172,6 @@ nutrition:
     choline: 24
     phosphorus: 24
     calcium: 17
-    niacin: 16
   processing:
     minimallyProcessedPct: 95.7
     ultraProcessedPct: 4.3

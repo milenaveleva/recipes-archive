@@ -146,13 +146,14 @@ nutrition:
       - name: "gochujang"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 75
     calcium: 63
     copper: 61
     selenium: 39
     vitK: 33
+    niacin: 30
     magnesium: 25
     iron: 24
     phosphorus: 23

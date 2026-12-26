@@ -158,7 +158,7 @@ nutrition:
       - name: "tomato paste"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 37
     copper: 33
@@ -166,7 +166,6 @@ nutrition:
     selenium: 23
     manganese: 21
     thiamin: 20
-    niacin: 20
     folate: 17
     iron: 17
     vitC: 16

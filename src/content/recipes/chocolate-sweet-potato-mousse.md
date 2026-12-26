@@ -130,7 +130,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.9
     nr: 68.9
     lim: 6.1
@@ -147,11 +147,12 @@ nutrition:
       - name: "pea protein powder"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 85
     vitA: 67
     manganese: 55
+    niacin: 31
     vitC: 30
     vitB6: 30
     magnesium: 30
@@ -164,7 +165,6 @@ nutrition:
     selenium: 18
     zinc: 15
     vitE: 13
-    niacin: 13
     folate: 11
     calcium: 11
   processing:

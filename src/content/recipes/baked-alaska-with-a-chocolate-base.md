@@ -160,7 +160,7 @@ nutrition:
       - name: "vanilla ice cream"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 31
     copper: 23
@@ -169,6 +169,7 @@ nutrition:
     selenium: 20
     phosphorus: 17
     vitB12: 15
+    niacin: 14
     vitA: 11
     magnesium: 11
     zinc: 11

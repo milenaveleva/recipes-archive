@@ -157,7 +157,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -6
     nr: 12.1
@@ -175,7 +175,7 @@ nutrition:
       - name: "sheets filo dough"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 15
     manganese: 15

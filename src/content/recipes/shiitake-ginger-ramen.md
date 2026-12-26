@@ -212,7 +212,7 @@ nutrition:
       satFat: 0.1
       freeSugar: 8.2
       sodium: 15.3
-    coverage: 0.47
+    coverage: 1
     energySources:
       - name: "brown rice ramen noodles"
         pct: 59
@@ -221,18 +221,18 @@ nutrition:
       - name: "dried shiitake mushrooms"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 108
     vitB12: 81
     pantothenicAcid: 56
     vitK: 44
+    magnesium: 35
     riboflavin: 28
+    niacin: 28
     manganese: 22
     iron: 21
     selenium: 20
-    niacin: 17
-    magnesium: 17
     zinc: 17
     vitC: 16
     potassium: 16

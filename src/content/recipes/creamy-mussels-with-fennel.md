@@ -132,7 +132,7 @@ nutrition:
       - name: "mussels"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 225
     vitK: 140
@@ -140,6 +140,7 @@ nutrition:
     selenium: 56
     vitE: 38
     vitC: 22
+    niacin: 21
     iron: 20
     copper: 19
     zinc: 15

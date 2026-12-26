@@ -170,8 +170,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 93.7
     nr: 96.3
     lim: 2.6
@@ -188,18 +188,18 @@ nutrition:
       - name: "asparagus"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 72
     copper: 56
     vitB6: 49
     vitK: 41
+    niacin: 35
     manganese: 34
     thiamin: 30
     folate: 29
     potassium: 29
     iron: 27
-    niacin: 25
     magnesium: 24
     riboflavin: 21
     pantothenicAcid: 20

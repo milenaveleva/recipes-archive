@@ -116,15 +116,15 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 46.9
-    nr: 57.9
+    band: moderate
+    nrf: 52
+    nr: 63
     lim: 11
     penalties:
       satFat: 2.9
       freeSugar: 7.9
       sodium: 0.2
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "pitted dates"
         pct: 59
@@ -133,19 +133,19 @@ nutrition:
       - name: "shredded coconut"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 126
     manganese: 70
     copper: 60
     iron: 34
+    magnesium: 31
+    vitE: 26
     potassium: 25
+    niacin: 23
     pantothenicAcid: 21
     vitB6: 21
-    magnesium: 20
-    niacin: 16
     calcium: 15
-    vitE: 11
     riboflavin: 11
   processing:
     minimallyProcessedPct: 100

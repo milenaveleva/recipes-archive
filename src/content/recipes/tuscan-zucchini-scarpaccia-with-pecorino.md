@@ -142,9 +142,10 @@ nutrition:
       - name: "aged pecorino"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 61
+    niacin: 29
     copper: 26
     vitC: 24
     vitE: 23
@@ -153,7 +154,6 @@ nutrition:
     vitB6: 19
     thiamin: 18
     selenium: 16
-    niacin: 15
     phosphorus: 15
     zinc: 15
     riboflavin: 13

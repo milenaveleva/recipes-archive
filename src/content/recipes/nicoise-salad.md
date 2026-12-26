@@ -151,10 +151,10 @@ nutrition:
     fat_g: 19
     satFat_g: 3.7
     carbs_g: 31.9
-    fiber_g: 6.8
+    fiber_g: 6.9
     sugar_g: 5.9
     sodium_mg: 717
-    availableCarb_g: 25.2
+    availableCarb_g: 25.1
   glycemic:
     gi: 57
     gl: 14
@@ -168,7 +168,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
@@ -183,7 +183,7 @@ nutrition:
       satFat: 5
       freeSugar: 0
       sodium: 8.5
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 26
@@ -192,12 +192,12 @@ nutrition:
       - name: "eggs"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 71
     vitK: 65
+    niacin: 62
     vitC: 45
-    niacin: 42
     vitB12: 42
     vitB6: 40
     copper: 34
@@ -208,6 +208,7 @@ nutrition:
     vitE: 25
     folate: 23
     phosphorus: 23
+    vitE: 22
     potassium: 22
     manganese: 22
     vitA: 20

@@ -154,7 +154,7 @@ nutrition:
       - name: "pecans"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 78
     manganese: 57
@@ -168,6 +168,7 @@ nutrition:
     vitB6: 29
     vitA: 28
     zinc: 27
+    niacin: 26
     calcium: 26
     phosphorus: 25
     potassium: 23
@@ -175,7 +176,6 @@ nutrition:
     iron: 18
     selenium: 16
     vitK: 15
-    niacin: 12
   processing:
     minimallyProcessedPct: 70
     ultraProcessedPct: 0

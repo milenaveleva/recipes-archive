@@ -142,7 +142,7 @@ nutrition:
     points: 19
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
@@ -166,7 +166,7 @@ nutrition:
       - name: "semisweet chocolate"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 10
   processing:

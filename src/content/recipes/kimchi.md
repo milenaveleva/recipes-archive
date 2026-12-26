@@ -168,7 +168,7 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 9
+    score: 10
     band: excellent
     nrf: 132.1
     nr: 209.7
@@ -186,7 +186,7 @@ nutrition:
       - name: "turbinado sugar"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 95.9
     ultraProcessedPct: 0

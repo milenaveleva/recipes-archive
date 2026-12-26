@@ -114,16 +114,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 33.7
-    nr: 66.4
+    nrf: 34.8
+    nr: 67.5
     lim: 32.7
     penalties:
       satFat: 0.1
       freeSugar: 32.3
       sodium: 0.2
-    coverage: 0.64
+    coverage: 1
     energySources:
       - name: "pure wild blueberry juice"
         pct: 37
@@ -132,7 +132,7 @@ nutrition:
       - name: "raw honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 104
     thiamin: 13

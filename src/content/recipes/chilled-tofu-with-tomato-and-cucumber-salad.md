@@ -122,7 +122,7 @@ nutrition:
       satFat: 5.1
       freeSugar: 0.1
       sodium: 0.4
-    coverage: 0.45
+    coverage: 1
     energySources:
       - name: "medium-firm tofu"
         pct: 56
@@ -131,7 +131,7 @@ nutrition:
       - name: "cherry tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 232
     iron: 96
@@ -140,6 +140,7 @@ nutrition:
     copper: 73
     vitC: 56
     selenium: 46
+    niacin: 34
     magnesium: 29
     thiamin: 27
     phosphorus: 27

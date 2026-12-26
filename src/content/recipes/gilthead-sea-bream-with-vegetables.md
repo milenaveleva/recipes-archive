@@ -112,7 +112,7 @@ nutrition:
     satFat_g: 2.9
     carbs_g: 44.3
     fiber_g: 7.4
-    sugar_g: 7.3
+    sugar_g: 8.4
     sodium_mg: 376
     availableCarb_g: 36.9
   glycemic:
@@ -128,7 +128,7 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -1.1
     band: anti-inflammatory
@@ -141,9 +141,9 @@ nutrition:
     lim: 7.9
     penalties:
       satFat: 3.3
-      freeSugar: 0.8
+      freeSugar: 0.7
       sodium: 3.8
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "whole gilthead sea bream (about 750 g)"
         pct: 28
@@ -152,12 +152,12 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 95
     vitK: 91
     vitC: 89
-    niacin: 56
+    niacin: 84
     manganese: 55
     vitB6: 51
     copper: 33

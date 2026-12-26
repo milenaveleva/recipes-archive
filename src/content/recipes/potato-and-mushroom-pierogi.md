@@ -194,8 +194,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.5
     nr: 29.1
     lim: 1.7
@@ -212,7 +212,7 @@ nutrition:
       - name: "arrowroot powder"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 49
     manganese: 28
@@ -220,6 +220,7 @@ nutrition:
     vitB6: 20
     vitK: 19
     magnesium: 18
+    niacin: 16
     thiamin: 12
     riboflavin: 12
     pantothenicAcid: 12
@@ -227,7 +228,6 @@ nutrition:
     phosphorus: 12
     potassium: 12
     zinc: 12
-    niacin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

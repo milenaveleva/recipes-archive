@@ -139,8 +139,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48.2
     nr: 55
     lim: 6.8
@@ -157,16 +157,16 @@ nutrition:
       - name: "canned salmon"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 88
     vitE: 56
+    niacin: 46
     vitC: 34
     vitK: 33
     vitB6: 32
     selenium: 32
     vitD: 31
-    niacin: 31
     copper: 26
     phosphorus: 21
     potassium: 18

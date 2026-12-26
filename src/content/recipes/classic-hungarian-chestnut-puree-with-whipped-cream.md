@@ -68,41 +68,41 @@ nutrition:
     energyKj: 1433
     protein_g: 5.9
     fat_g: 14.2
-    satFat_g: 3.1
+    satFat_g: 3.3
     carbs_g: 48
-    fiber_g: 0.9
-    sugar_g: 17.5
+    fiber_g: 3.5
+    sugar_g: 23
     sodium_mg: 22
-    availableCarb_g: 47.2
+    availableCarb_g: 44.5
   glycemic:
-    gi: 35
-    gl: 17
+    gi: 36
+    gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 38
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
-    coverage: 0.45
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 1
-    band: poor
-    nrf: -8.3
-    nr: 23.2
-    lim: 31.5
+    score: 5
+    band: moderate
+    nrf: 22.2
+    nr: 37.6
+    lim: 15.4
     penalties:
-      satFat: 10
-      freeSugar: 21.1
+      satFat: 4.9
+      freeSugar: 10.2
       sodium: 0.3
-    coverage: 0.45
+    coverage: 1
     energySources:
       - name: "plain chestnut purée"
         pct: 37
@@ -111,10 +111,12 @@ nutrition:
       - name: "honey"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 27
+    vitC: 29
+    vitE: 29
     copper: 25
+    iron: 17
     manganese: 13
     magnesium: 12
     potassium: 10

@@ -87,7 +87,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.8
     nr: 42.4
@@ -105,18 +105,18 @@ nutrition:
       - name: "oat biscuits"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 92
     copper: 73
     thiamin: 48
+    niacin: 36
     selenium: 36
     magnesium: 35
     vitE: 33
     vitB6: 31
     folate: 27
     vitC: 22
-    niacin: 22
     iron: 22
     phosphorus: 22
     riboflavin: 18

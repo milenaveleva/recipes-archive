@@ -136,7 +136,7 @@ nutrition:
     aromaticAdjustment: -0.005
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.2
     nr: 56.4
     lim: 7.3
@@ -153,7 +153,7 @@ nutrition:
       - name: "lactose-free plain yogurt"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 25
     vitC: 16

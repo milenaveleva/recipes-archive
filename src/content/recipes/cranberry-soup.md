@@ -139,13 +139,14 @@ nutrition:
       - name: "fresh blueberries"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 76
     copper: 55
     vitC: 17
     iron: 16
     vitK: 14
+    niacin: 13
     vitE: 12
     zinc: 12
     phosphorus: 11

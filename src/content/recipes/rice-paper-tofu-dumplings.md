@@ -185,7 +185,7 @@ nutrition:
     aromaticAdjustment: -0.017
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 61.6
     nr: 83
     lim: 21.4
@@ -202,7 +202,7 @@ nutrition:
       - name: "heads napa cabbage"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 96
     vitA: 49
@@ -210,6 +210,7 @@ nutrition:
     copper: 31
     calcium: 30
     magnesium: 27
+    niacin: 26
     selenium: 25
     pantothenicAcid: 23
     iron: 22

@@ -202,13 +202,14 @@ nutrition:
       - name: "canned young jackfruit"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 50
     vitE: 41
     vitC: 35
     magnesium: 27
     iron: 22
+    niacin: 17
     calcium: 17
     potassium: 17
     copper: 16

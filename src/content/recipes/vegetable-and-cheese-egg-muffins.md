@@ -103,8 +103,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.6
     nr: 48.6
     lim: 18.1
@@ -121,7 +121,7 @@ nutrition:
       - name: "oat milk"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 47
     choline: 33
@@ -131,6 +131,7 @@ nutrition:
     vitA: 21
     pantothenicAcid: 20
     phosphorus: 17
+    niacin: 14
     zinc: 13
     folate: 11
   processing:

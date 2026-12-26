@@ -143,14 +143,14 @@ nutrition:
       - name: "buttermilk"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 139
     phosphorus: 52
+    niacin: 42
     vitB6: 36
     pantothenicAcid: 30
     riboflavin: 29
-    niacin: 29
     thiamin: 27
     calcium: 26
     magnesium: 25

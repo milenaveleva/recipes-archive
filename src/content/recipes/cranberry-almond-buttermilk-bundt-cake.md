@@ -244,7 +244,7 @@ nutrition:
       - name: "light brown sugar"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 50
     vitE: 29
@@ -253,7 +253,6 @@ nutrition:
     riboflavin: 11
     vitB6: 11
     magnesium: 11
-    niacin: 10
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 98.1

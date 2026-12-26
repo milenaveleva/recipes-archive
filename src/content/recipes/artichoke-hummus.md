@@ -88,7 +88,7 @@ nutrition:
     satFat_g: 0.6
     carbs_g: 19.4
     fiber_g: 4.6
-    sugar_g: 2.7
+    sugar_g: 3.1
     sodium_mg: 142
     availableCarb_g: 14.8
   glycemic:
@@ -104,7 +104,7 @@ nutrition:
     points: -6
     category: general
     version: "2023"
-    coverage: 0.63
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -112,13 +112,13 @@ nutrition:
     aromaticAdjustment: -0.005
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.2
     nr: 57.1
-    lim: 5.9
+    lim: 5.8
     penalties:
       satFat: 1.9
-      freeSugar: 0.2
+      freeSugar: 0.1
       sodium: 3.8
     coverage: 1
     energySources:
@@ -129,13 +129,14 @@ nutrition:
       - name: "hemp seeds"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 56
     copper: 22
     magnesium: 18
     vitC: 17
     folate: 16
+    niacin: 13
     thiamin: 11
     phosphorus: 11
     iron: 10

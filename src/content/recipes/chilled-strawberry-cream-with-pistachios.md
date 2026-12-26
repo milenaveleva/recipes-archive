@@ -136,7 +136,7 @@ nutrition:
       - name: "fresh strawberries"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 83
     manganese: 28
@@ -145,6 +145,7 @@ nutrition:
     riboflavin: 17
     vitA: 15
     folate: 13
+    niacin: 12
     phosphorus: 12
     vitB12: 10
   processing:

@@ -154,16 +154,16 @@ nutrition:
       - name: "Hokkaido pumpkin"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 309
     copper: 111
+    niacin: 109
     selenium: 93
     phosphorus: 73
     magnesium: 71
     zinc: 68
     thiamin: 66
-    niacin: 66
     vitB6: 52
     iron: 50
     riboflavin: 37

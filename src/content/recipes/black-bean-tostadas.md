@@ -176,14 +176,14 @@ nutrition:
       satFat: 1.7
       freeSugar: 0.1
       sodium: 4.7
-    coverage: 0.67
+    coverage: 1
     energySources:
       - name: "black beans"
         pct: 50
       - name: "grain-free tortillas"
         pct: 35
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 24
     folate: 16
@@ -191,9 +191,10 @@ nutrition:
     manganese: 16
     vitK: 15
     thiamin: 15
+    magnesium: 13
     vitC: 12
+    niacin: 11
     potassium: 11
-    magnesium: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 60.8

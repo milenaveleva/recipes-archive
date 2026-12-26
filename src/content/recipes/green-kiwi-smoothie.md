@@ -100,8 +100,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 104.6
     nr: 115.2
     lim: 10.6
@@ -118,7 +118,7 @@ nutrition:
       - name: "cucumber"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 116
     vitC: 48

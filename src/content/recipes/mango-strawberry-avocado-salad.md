@@ -163,7 +163,7 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 58.1
     nr: 63.1
     lim: 5
@@ -180,7 +180,7 @@ nutrition:
       - name: "mangoes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 118
     folate: 71
@@ -189,11 +189,11 @@ nutrition:
     manganese: 41
     pantothenicAcid: 32
     vitE: 31
+    niacin: 30
     vitB6: 28
     riboflavin: 23
     magnesium: 23
     potassium: 22
-    niacin: 18
     thiamin: 15
     iron: 15
     phosphorus: 13

@@ -60,32 +60,32 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 27
+    score: 5
+    band: moderate
+    nrf: 27.1
     nr: 38.8
     lim: 11.7
     penalties:
       satFat: 7.1
       freeSugar: 0
       sodium: 4.6
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "salmon fillet"
         pct: 92
       - name: "canola oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 170
-    niacin: 80
+    niacin: 112
     vitD: 65
     selenium: 65
     vitB6: 50

@@ -61,13 +61,13 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 100
   nutriScore:
     grade: E
     points: 22
     category: general
     version: "2023"
-    coverage: 0.79
+    coverage: 1
   inflammation:
     score: 0.7
     band: mildly-pro-inflammatory

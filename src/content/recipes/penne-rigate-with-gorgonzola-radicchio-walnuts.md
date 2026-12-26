@@ -128,8 +128,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.1
     nr: 32.1
     lim: 9.1
@@ -137,7 +137,7 @@ nutrition:
       satFat: 6.7
       freeSugar: 0
       sodium: 2.3
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 45
@@ -146,14 +146,14 @@ nutrition:
       - name: "Gorgonzola"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 204
     manganese: 137
     selenium: 116
     copper: 103
+    niacin: 59
     zinc: 37
-    niacin: 36
     magnesium: 32
     phosphorus: 32
     folate: 26

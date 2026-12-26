@@ -147,16 +147,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 11.6
-    nr: 26.9
+    score: 4
+    band: low
+    nrf: 12.3
+    nr: 27.6
     lim: 15.3
     penalties:
       satFat: 9.2
       freeSugar: 4
       sodium: 2.1
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "whole-wheat biscuits"
         pct: 28
@@ -165,12 +165,13 @@ nutrition:
       - name: "Medjool dates"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 39
     manganese: 35
+    niacin: 28
+    vitE: 25
     calcium: 25
-    vitE: 21
     magnesium: 19
     potassium: 18
     pantothenicAcid: 14

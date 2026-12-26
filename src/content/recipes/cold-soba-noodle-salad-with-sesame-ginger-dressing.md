@@ -134,7 +134,7 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.42
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -159,7 +159,7 @@ nutrition:
       - name: "salted roasted peanuts"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 82
     vitK: 33

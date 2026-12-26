@@ -150,7 +150,7 @@ nutrition:
       satFat: 5.1
       freeSugar: 4.1
       sodium: 0.8
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 33
@@ -159,12 +159,13 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 50
     copper: 45
     selenium: 35
     manganese: 35
+    niacin: 34
     vitB6: 30
     riboflavin: 28
     pantothenicAcid: 28
@@ -179,7 +180,6 @@ nutrition:
     vitD: 15
     magnesium: 15
     vitK: 14
-    vitA: 13
     thiamin: 13
     folate: 12
   processing:

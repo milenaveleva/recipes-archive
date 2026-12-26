@@ -166,7 +166,7 @@ nutrition:
       - name: "cleaned squid"
         pct: 29
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 298
     copper: 266
@@ -179,7 +179,6 @@ nutrition:
     riboflavin: 42
     phosphorus: 26
     zinc: 22
-    niacin: 19
     potassium: 18
     pantothenicAcid: 17
     manganese: 17

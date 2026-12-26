@@ -155,16 +155,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 42.6
-    nr: 45.4
+    nrf: 49.7
+    nr: 52.6
     lim: 2.9
     penalties:
       satFat: 0.2
       freeSugar: 0.1
       sodium: 2.6
-    coverage: 0.61
+    coverage: 1
     energySources:
       - name: "brown rice pasta"
         pct: 68
@@ -173,21 +173,21 @@ nutrition:
       - name: "crushed tomatoes"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 42
     vitA: 41
+    magnesium: 35
+    niacin: 27
     iron: 25
     vitC: 23
+    vitE: 23
+    potassium: 20
     manganese: 20
-    vitE: 19
-    potassium: 17
     vitB6: 16
     riboflavin: 13
-    niacin: 13
     thiamin: 12
     pantothenicAcid: 12
-    magnesium: 10
   processing:
     minimallyProcessedPct: 90.1
     ultraProcessedPct: 0

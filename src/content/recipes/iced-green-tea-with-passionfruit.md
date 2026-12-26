@@ -77,8 +77,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 110.5
     nr: 113.2
     lim: 2.6
@@ -93,7 +93,7 @@ nutrition:
       - name: "green tea"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 20
     riboflavin: 12

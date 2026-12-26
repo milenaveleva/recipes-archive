@@ -184,10 +184,11 @@ nutrition:
       - name: "whole spelt flour"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 30
     copper: 22
+    niacin: 11
     magnesium: 11
     selenium: 10
   processing:

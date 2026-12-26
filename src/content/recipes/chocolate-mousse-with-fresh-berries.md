@@ -122,7 +122,7 @@ nutrition:
     satFat_g: 3.7
     carbs_g: 25.5
     fiber_g: 3.5
-    sugar_g: 12.9
+    sugar_g: 15.4
     sodium_mg: 45
     availableCarb_g: 21.9
   glycemic:
@@ -138,22 +138,22 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 24.9
-    nr: 40.7
-    lim: 15.8
+    score: 5
+    band: moderate
+    nrf: 23.5
+    nr: 40.9
+    lim: 17.4
     penalties:
       satFat: 7.4
-      freeSugar: 7.6
+      freeSugar: 9.2
       sodium: 0.8
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "plant-based whipping cream"
         pct: 37
@@ -162,11 +162,11 @@ nutrition:
       - name: "whole-wheat ladyfingers"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 31
     manganese: 27
-    vitE: 25
+    vitE: 26
     vitC: 16
     iron: 12
     magnesium: 11

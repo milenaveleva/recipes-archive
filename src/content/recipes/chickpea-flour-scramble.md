@@ -165,8 +165,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 90.7
     nr: 94.1
     lim: 3.4
@@ -183,7 +183,7 @@ nutrition:
       - name: "almond milk"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 92
     vitK: 75
@@ -193,6 +193,7 @@ nutrition:
     vitB6: 35
     thiamin: 28
     magnesium: 28
+    niacin: 27
     iron: 25
     phosphorus: 19
     potassium: 19
@@ -201,7 +202,6 @@ nutrition:
     vitA: 16
     riboflavin: 15
     pantothenicAcid: 13
-    niacin: 12
     selenium: 11
   processing:
     minimallyProcessedPct: 93

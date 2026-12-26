@@ -85,7 +85,7 @@ nutrition:
     points: 17
     category: beverage
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
     score: 0.5
     band: mildly-pro-inflammatory
@@ -93,14 +93,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -16
-    nr: 12.4
+    nrf: -15.8
+    nr: 12.6
     lim: 28.4
     penalties:
       satFat: 1.4
       freeSugar: 25.5
       sodium: 1.5
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 47
@@ -109,12 +109,13 @@ nutrition:
       - name: "plant-based whipping cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 24
     manganese: 20
     vitE: 13
     copper: 13
+    niacin: 10
   processing:
     minimallyProcessedPct: 48.5
     ultraProcessedPct: 11.2

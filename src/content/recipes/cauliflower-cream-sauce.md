@@ -162,10 +162,10 @@ nutrition:
     fat_g: 1.5
     satFat_g: 0.2
     carbs_g: 19.4
-    fiber_g: 6.1
+    fiber_g: 6.2
     sugar_g: 5.5
     sodium_mg: 441
-    availableCarb_g: 11.8
+    availableCarb_g: 11.7
   glycemic:
     gi: 46
     gl: 5
@@ -179,7 +179,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
@@ -187,15 +187,15 @@ nutrition:
     aromaticAdjustment: -0.024
   balance:
     score: 9
-    band: excellent
-    nrf: 126.3
-    nr: 146.5
+    band: high
+    nrf: 126.8
+    nr: 147
     lim: 20.2
     penalties:
       satFat: 1.1
       freeSugar: 0.5
       sodium: 18.6
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "cauliflower florets"
         pct: 23
@@ -204,18 +204,18 @@ nutrition:
       - name: "white miso"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 88
     vitC: 69
     thiamin: 56
     folate: 32
     pantothenicAcid: 20
+    niacin: 19
     manganese: 19
     copper: 18
     vitB6: 17
     riboflavin: 12
-    niacin: 12
     phosphorus: 12
     potassium: 12
     magnesium: 10

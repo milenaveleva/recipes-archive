@@ -126,7 +126,7 @@ nutrition:
       - name: "extra nuts and seeds"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 160
     copper: 95
@@ -135,13 +135,13 @@ nutrition:
     magnesium: 32
     thiamin: 26
     phosphorus: 25
+    niacin: 24
     zinc: 22
     vitE: 21
     pantothenicAcid: 19
     iron: 19
     folate: 16
     vitB6: 13
-    niacin: 12
     potassium: 10
   processing:
     minimallyProcessedPct: 74.6

@@ -222,8 +222,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 100.6
     nr: 102.6
     lim: 2
@@ -238,7 +238,7 @@ nutrition:
       - name: "roasted chestnuts"
         pct: 36
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 242
     vitE: 133
@@ -248,13 +248,13 @@ nutrition:
     potassium: 67
     vitB6: 48
     magnesium: 42
+    niacin: 36
     riboflavin: 35
     thiamin: 31
     folate: 28
     pantothenicAcid: 27
     vitK: 23
     iron: 22
-    niacin: 20
     selenium: 20
     phosphorus: 17
     calcium: 15

@@ -152,12 +152,12 @@ nutrition:
       - name: "marinara sauce"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 166
     selenium: 116
+    niacin: 92
     copper: 85
-    niacin: 69
     magnesium: 48
     thiamin: 44
     phosphorus: 41

@@ -97,16 +97,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35
-    nr: 43.5
+    nrf: 35.5
+    nr: 44.1
     lim: 8.5
     penalties:
       satFat: 3.2
       freeSugar: 0
       sodium: 5.3
-    coverage: 0.36
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 56
@@ -115,10 +115,10 @@ nutrition:
       - name: "nori sheets"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 148
-    niacin: 29
+    niacin: 45
     vitD: 28
     selenium: 27
     magnesium: 25
@@ -126,8 +126,8 @@ nutrition:
     vitB6: 21
     pantothenicAcid: 16
     iron: 16
+    vitE: 15
     riboflavin: 14
-    vitE: 13
     vitA: 11
     thiamin: 11
     manganese: 10

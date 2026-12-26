@@ -210,15 +210,15 @@ nutrition:
     aromaticAdjustment: -0.016
   balance:
     score: 7
-    band: high
-    nrf: 61.5
-    nr: 71
+    band: moderate
+    nrf: 61.7
+    nr: 71.2
     lim: 9.5
     penalties:
       satFat: 2.2
       freeSugar: 0.3
       sodium: 7
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "long-grain brown rice"
         pct: 54
@@ -227,14 +227,14 @@ nutrition:
       - name: "canned chopped peeled tomatoes"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 135
     manganese: 124
+    niacin: 66
     copper: 66
-    vitE: 62
+    vitE: 63
     vitB6: 57
-    niacin: 53
     thiamin: 48
     vitA: 38
     magnesium: 36

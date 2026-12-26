@@ -181,8 +181,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 74.7
     nr: 92.4
     lim: 17.8
@@ -199,7 +199,7 @@ nutrition:
       - name: "sesame seeds"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 102
     copper: 100
@@ -207,6 +207,7 @@ nutrition:
     vitA: 67
     selenium: 58
     vitK: 57
+    niacin: 54
     vitC: 42
     magnesium: 36
     thiamin: 35
@@ -217,7 +218,6 @@ nutrition:
     zinc: 32
     folate: 30
     potassium: 24
-    niacin: 22
     pantothenicAcid: 22
     vitE: 10
   processing:

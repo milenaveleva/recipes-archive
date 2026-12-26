@@ -150,7 +150,7 @@ nutrition:
       satFat: 5.9
       freeSugar: 1.4
       sodium: 3.8
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "whole-wheat orzo"
         pct: 43
@@ -159,12 +159,12 @@ nutrition:
       - name: "gorgonzola"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 129
     selenium: 114
     copper: 74
-    niacin: 37
+    niacin: 57
     zinc: 33
     magnesium: 31
     phosphorus: 31

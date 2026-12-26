@@ -185,7 +185,7 @@ nutrition:
       - name: "pears"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 80
     copper: 61
@@ -199,7 +199,6 @@ nutrition:
     magnesium: 18
     zinc: 18
     vitB6: 17
-    niacin: 16
     iron: 15
     folate: 12
     vitK: 11

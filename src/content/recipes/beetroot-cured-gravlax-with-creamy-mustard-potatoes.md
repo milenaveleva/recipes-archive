@@ -156,7 +156,7 @@ nutrition:
     fat_g: 55.4
     satFat_g: 9.9
     carbs_g: 39.8
-    fiber_g: 4.8
+    fiber_g: 5
     sugar_g: 5.5
     sodium_mg: 2407
     availableCarb_g: 35.1
@@ -173,7 +173,7 @@ nutrition:
     points: 6
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -198,10 +198,10 @@ nutrition:
       - name: "baby potatoes"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 269
-    niacin: 123
+    niacin: 173
     vitB6: 112
     vitD: 110
     vitE: 97

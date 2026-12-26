@@ -6,26 +6,53 @@
  *
  * NRF9.3 = Σ %DV of 9 nutrients to encourage (protein, fibre, vitamins A, C, E,
  * calcium, iron, potassium, magnesium), each capped at 100% DV, minus Σ %MRV of
- * 3 nutrients to limit (saturated fat, free sugars, sodium), uncapped, computed PER
- * 100 kcal. Nine nutrients validate better than longer lists (NRF11.3, NRF15.3) against
- * diet-quality indices, and the capped, per-100-kcal form better than the uncapped and
- * per-100-g forms (Fulgoni 2009; Sluik 2015). Reference amounts are the FDA 2016 Daily
- * Values (21 CFR 101.9); the USDA data is already in µg RAE / mg, matching them natively.
+ * 3 nutrients to limit (saturated fat, free sugars, sodium), computed PER 100 kcal.
  *
- * The published index limits *added* sugar, which the food tables do not report. The
- * limit term uses the WHO free sugars instead, classified per food and per preparation
- * by the inflammation engine (`freeSugarFraction`, fii.ts), so whole fruit, vegetables
- * and milk are not charged for their own sugar. Swapping free for total sugars changes
- * the validity of NRF6.3 against diet quality little or not at all (Corriveau 2025).
+ * Validation. Sluik 2015 tested fifteen NRF variants against the Dutch Healthy Diet index:
+ * NRF9.3 per 100 kcal explained the most variance (R² 0.32) ahead of NRF11.3 and NRF15.3
+ * and of the uncapped and per-100-g forms, though the authors note that no large differences
+ * existed between the variants, and their limit term used total sugar (90 g), not added or
+ * free sugars. Fulgoni 2009 found per 100 kcal and per serving equivalent. For the limit
+ * subscore alone, Drewnowski, Maillot & Darmon 2009 found 100 g a better basis than 100 kcal;
+ * the index keeps one basis, 100 kcal, as published. Every validation scores foods and then
+ * whole diets against a diet-quality index: none validates a score for a dish, so the dish is
+ * scored as one food and the score is not a validated dish rating.
+ *
+ * References. The FDA 2016 reference set throughout (21 CFR 101.9, 2,000 kcal): the Daily
+ * Values of the nine nutrients, and as maximum recommended values the Daily Reference Values
+ * for saturated fat (20 g) and sodium (2,300 mg) and the added-sugars Daily Reference Value
+ * (50 g, also the WHO 10 %-of-energy free-sugar limit at 2,000 kcal) applied to free sugars.
+ * This is the set the current NRF9.3 papers use (Drewnowski & Fulgoni 2020). The USDA data
+ * is already in µg RAE / mg α-tocopherol, the Daily Values' units.
+ *
+ * The sugar to limit. NRF9.3 limits added sugar; the food tables report none, so the limit
+ * uses WHO free sugars as a stand-in: they contain all added sugars plus the sugars of honey,
+ * syrups and fruit juices, classified per food and per preparation by the inflammation engine
+ * (`freeSugarFraction`, fii.ts), so whole fruit, vegetables and milk are not charged for their
+ * own sugar. Free sugar is one of the documented alternative LIM sugars (Drewnowski 2017), but
+ * no study has validated NRF9.3 with it: Corriveau 2025 swapped total for free sugars in
+ * NRF6.3, Nutri-Score and the Health Star Rating and found little to no effect on validity
+ * against diet quality, not enough to support the swap as an improvement.
+ *
+ * The limit subtotal is not capped. Drewnowski 2017 describes capped %MRVs, while the
+ * published NRF formula caps only the nutrients to encourage (Drewnowski & Fulgoni 2020);
+ * an uncapped LIM keeps the penalty graded for a very salty or sugary dish, and the 1–10
+ * score has its own floor at 1, so only the stored raw NRF can go far below zero.
  *
  * Other vitamins and minerals (folate, B12, zinc, vitamin D, …) are reported per serving
- * as highlights (score.ts `micronutrients`), never added to the index.
+ * as highlights (micronutrients.ts), never added to the index.
  *
- * The raw NRF value is kept for provenance with its encouraged (`nr`) and limit (`lim`)
- * subtotals; the 1–10 score bins it by breakpoints anchored to the per-100-kcal
- * distribution of the archive's dishes at one date (`BALANCE_ANCHORS`), so 5 ≈ a median
- * dish and 10 ≈ top-tier nutrient density, relative to this archive. An estimate for
- * comparison only — never a clinical figure.
+ * The 1–10 bands are fixed by the reference values alone (`SCORE_BREAKPOINTS`), never by
+ * the archive's recipes or foods. 100 kcal is 5 % of the 2,000 kcal reference day, so a
+ * dish that supplies exactly its energy share of every Daily Value (5 %DV of each of the 9,
+ * NR = 45) and sits exactly at each limit (5 % of each MRV, LIM = 15) scores NRF = 30: a
+ * whole day of it would just meet every Daily Value and just reach every limit (the
+ * energy-standardised reference of the Nutrient Balance Concept's qualifying index of 1,
+ * Fern 2015). Breakpoint j is the NRF of that reference dish with its nutrients to
+ * encourage scaled to k = 2^((j − 5) / 2) times the energy share, the limits held at 1×:
+ * nine half-octave steps from ¼× to 4×, so a dish at the reference reads 6 and the cap of
+ * 100 %DV never binds on the ladder (4 × 5 % = 20 %). An estimate for comparison only —
+ * never a clinical figure.
  */
 import { round } from './num';
 
@@ -34,10 +61,10 @@ export type BalanceBand = 'poor' | 'low' | 'moderate' | 'high' | 'excellent';
 /**
  * Per-100g aggregate nutrient concentrations of the finished dish plus its
  * energy density (kcal/100g), the basis the NRF9.3 per-100-kcal figure is
- * derived from. The caller (score.ts) supplies encouraged nutrients over the
- * full dish mass (a nutrient no food carries arrives as 0, biasing the score
- * down, never up) and the nutrients-to-limit over their seen mass (a food that
- * omits one imputes the typical amount, so missing data can't inflate the score).
+ * derived from. The caller (score.ts) applies one rule to missing data: it may never raise
+ * the score. A nutrient to encourage that a food does not report counts 0 for that food; a
+ * nutrient to limit it does not report takes the dish's own per-kcal density of it from the
+ * foods that do; the energy share reporting all twelve is kept as the score's coverage.
  */
 export interface BalanceInput {
   energyKcalPer100g: number;
@@ -69,7 +96,7 @@ export interface BalanceResult {
   /** Each limited nutrient's %MRV per 100 kcal (the parts of `lim`). */
   penalties: { satFat: number; freeSugar: number; sodium: number };
   version: typeof BALANCE_VERSION;
-  /** The recipe distribution the 1–10 breakpoints are anchored to. */
+  /** The fixed reference the 1–10 breakpoints are built on. */
   anchors: typeof BALANCE_ANCHORS;
 }
 
@@ -77,7 +104,7 @@ export interface BalanceResult {
 export const BALANCE_VERSION = 'NRF9.3 (vitamin E, free sugars)';
 
 /** FDA 2016 Daily Values (21 CFR 101.9) for the 9 nutrients to encourage. */
-const DV = {
+export const DV = {
   protein_g: 50,
   fiber_g: 28,
   vitA_ug: 900,
@@ -90,26 +117,44 @@ const DV = {
 } as const satisfies Partial<Record<keyof BalanceInput, number>>;
 const QUALIFYING_KEYS = Object.keys(DV) as (keyof typeof DV)[];
 
-/** Maximum recommended values for the 3 nutrients to limit. */
-const MRV = {
+/**
+ * Maximum recommended values for the 3 nutrients to limit, from the same FDA 2016 set: the
+ * saturated-fat and sodium Daily Reference Values and the added-sugars Daily Reference Value,
+ * here applied to free sugars (module note).
+ */
+export const MRV = {
   satFat_g: 20,
   freeSugar_g: 50,
   sodium_mg: 2300,
 } as const satisfies Partial<Record<keyof BalanceInput, number>>;
 
+/** Energy of the reference day the Daily Values are set for (21 CFR 101.9), kcal. */
+export const REFERENCE_DAY_KCAL = 2000;
+/** The index's basis of calculation, kcal. */
+const BASIS_KCAL = 100;
+/** The basis's share of the reference day, in percent (5 %). */
+const ENERGY_SHARE_PCT = (BASIS_KCAL / REFERENCE_DAY_KCAL) * 100;
+/** NR of the reference dish: every nutrient to encourage at exactly its energy share (45). */
+export const NR_REFERENCE = QUALIFYING_KEYS.length * ENERGY_SHARE_PCT;
+/** LIM of the reference dish: every nutrient to limit exactly at its limit (15). */
+export const LIM_REFERENCE = (Object.keys(MRV).length) * ENERGY_SHARE_PCT;
+
 /**
- * Raw-NRF breakpoints for the integer score, anchored to the per-100-kcal
- * distribution of the archive's own mixed dishes (whole recipes, not single
- * foods: a dish blends nutrient-dense vegetables with energy-dense staples and
- * fats, so single-food anchors would paint most dishes as poor). Breakpoints sit
- * at the recipe p5/p15/p30/p45/p60/p75/p90/p95/p98 of the `BALANCE_ANCHORS`
- * distribution, so a median dish scores 5, the top decile 8+, and only the top ~2 %
- * reaches 10. They are frozen: a rescore never moves them, so an unchanged recipe keeps
- * its score. Re-anchor only together with a change to the formula, with
- * `node scripts/build-nrf-anchors.mjs --recipes`, and bump `BALANCE_ANCHORS`.
+ * The multiples of the energy-proportional share the nine breakpoints sit at:
+ * k = 2^((j − 5) / 2) for j = 1…9, half-octave steps from ¼× to 4×, centred on 1×.
  */
-export const BALANCE_ANCHORS = 'recipes-2026-11-28';
-const SCORE_BREAKPOINTS = [8.6, 20.4, 26.2, 32, 39.5, 46.6, 67.3, 86.2, 141.4];
+export const BREAKPOINT_MULTIPLES = Array.from({ length: 9 }, (_, i) => 2 ** ((i + 1 - 5) / 2));
+
+/**
+ * Raw-NRF breakpoints for the integer score: the NRF of the reference dish whose nutrients to
+ * encourage are at k × their energy share while it sits exactly at the three limits,
+ * NR_REFERENCE × k − LIM_REFERENCE, rounded as the stored NRF is. Built from the reference
+ * values only (see the module note): [−3.7, 0.9, 7.5, 16.8, 30, 48.6, 75, 112.3, 165].
+ */
+export const SCORE_BREAKPOINTS = BREAKPOINT_MULTIPLES.map((k) => round(NR_REFERENCE * k - LIM_REFERENCE, 1));
+
+/** What the 1–10 bands are built on, stored with every score for provenance. */
+export const BALANCE_ANCHORS = 'reference-dish FDA 2016, half-octave ladder';
 
 /** Integer 1–10 from a raw NRF value: 1 + how many breakpoints it reaches. */
 export function balanceScoreOf(nrf: number): number {
@@ -119,10 +164,15 @@ export function balanceScoreOf(nrf: number): number {
   return score; // bounded 1..10 by the breakpoint count
 }
 
-/** 1–10 score → band word: 1–2 poor, 3–4 low, 5–6 moderate, 7–8 high, 9–10 excellent. */
+/**
+ * 1–10 score → band word, on the reference ladder: 1–2 poor (under 0.35× the energy share),
+ * 3–4 low (under 0.71×), 5–7 moderate (0.71× to 2×, the reference dish reads 6), 8–9 high
+ * (2× to 4×), 10 excellent (4× or more). The bands meet the dial colours exactly (inverted
+ * rating 1–3 green = score 8–10, 4–6 amber = 5–7, 7–10 red = 1–4), so word and colour agree.
+ */
 export function balanceBandOf(score: number): BalanceBand {
-  if (score >= 9) return 'excellent';
-  if (score >= 7) return 'high';
+  if (score >= 10) return 'excellent';
+  if (score >= 8) return 'high';
   if (score >= 5) return 'moderate';
   if (score >= 3) return 'low';
   return 'poor';

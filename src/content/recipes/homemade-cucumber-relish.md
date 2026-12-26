@@ -144,8 +144,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 2.1
     nr: 47.1
     lim: 45
@@ -162,7 +162,7 @@ nutrition:
       - name: "onion"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -206,7 +206,7 @@ nutrition:
     aromaticAdjustment: -0.007
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 66.6
     nr: 82.6
     lim: 16
@@ -223,12 +223,13 @@ nutrition:
       - name: "beets"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 78
     copper: 65
     calcium: 59
     vitA: 55
+    niacin: 48
     selenium: 44
     thiamin: 41
     folate: 37
@@ -240,7 +241,6 @@ nutrition:
     vitB6: 24
     potassium: 24
     riboflavin: 20
-    niacin: 14
     pantothenicAcid: 12
   processing:
     minimallyProcessedPct: 59.7

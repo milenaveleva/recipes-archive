@@ -179,10 +179,10 @@ nutrition:
     fat_g: 13.9
     satFat_g: 1.6
     carbs_g: 40.9
-    fiber_g: 8.4
+    fiber_g: 8.5
     sugar_g: 26.7
     sodium_mg: 47
-    availableCarb_g: 32.5
+    availableCarb_g: 32.4
   glycemic:
     gi: 50
     gl: 16
@@ -203,9 +203,9 @@ nutrition:
     method: fii v7
   balance:
     score: 7
-    band: high
-    nrf: 48.3
-    nr: 55.6
+    band: moderate
+    nrf: 49.3
+    nr: 56.7
     lim: 7.4
     penalties:
       satFat: 2.6
@@ -220,20 +220,20 @@ nutrition:
       - name: "Medjool date"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 99
     copper: 74
     magnesium: 37
+    vitC: 32
+    niacin: 29
     phosphorus: 29
-    vitC: 28
     thiamin: 26
     zinc: 23
     vitK: 21
     selenium: 21
     vitB6: 19
     folate: 19
-    niacin: 17
     iron: 17
     riboflavin: 16
     potassium: 14

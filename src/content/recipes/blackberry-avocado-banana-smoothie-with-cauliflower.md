@@ -125,8 +125,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 72.6
     nr: 81.3
     lim: 8.7
@@ -143,18 +143,18 @@ nutrition:
       - name: "avocado"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 120
     vitC: 76
     copper: 72
+    niacin: 60
     iron: 57
     vitK: 47
     folate: 45
     magnesium: 36
     vitB6: 34
     vitE: 32
-    niacin: 27
     riboflavin: 26
     pantothenicAcid: 26
     potassium: 23

@@ -163,7 +163,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.67
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -188,7 +188,7 @@ nutrition:
       - name: "edamame"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 145
     copper: 88

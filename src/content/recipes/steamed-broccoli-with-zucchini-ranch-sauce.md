@@ -134,7 +134,7 @@ nutrition:
       - name: "onion powder"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 265
     vitK: 239
@@ -145,13 +145,13 @@ nutrition:
     pantothenicAcid: 34
     copper: 31
     potassium: 30
+    niacin: 27
     thiamin: 25
     magnesium: 23
     phosphorus: 22
     iron: 18
     zinc: 18
     vitE: 15
-    niacin: 15
     calcium: 14
     selenium: 14
     choline: 13

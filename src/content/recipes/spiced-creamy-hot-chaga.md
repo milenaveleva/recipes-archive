@@ -138,19 +138,20 @@ nutrition:
       satFat: 32.7
       freeSugar: 2.9
       sodium: 0.2
-    coverage: 0.99
+    coverage: 0.96
     energySources:
       - name: "reduced-fat coconut milk"
         pct: 68
       - name: "Medjool date"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 58
     copper: 35
     iron: 23
     magnesium: 15
+    niacin: 10
   processing:
     minimallyProcessedPct: 32.2
     ultraProcessedPct: 67.8

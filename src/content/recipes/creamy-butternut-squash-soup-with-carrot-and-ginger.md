@@ -160,7 +160,7 @@ nutrition:
       - name: "cashews"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 140
     copper: 43
@@ -169,9 +169,9 @@ nutrition:
     manganese: 32
     vitB6: 25
     magnesium: 24
+    niacin: 23
     thiamin: 22
     potassium: 19
-    niacin: 18
     pantothenicAcid: 17
     vitK: 15
     iron: 14

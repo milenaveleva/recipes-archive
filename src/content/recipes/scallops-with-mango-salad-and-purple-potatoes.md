@@ -185,7 +185,7 @@ nutrition:
       - name: "scallops"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 40
     vitE: 40
@@ -199,7 +199,6 @@ nutrition:
     thiamin: 12
     phosphorus: 12
     folate: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 90.8
     ultraProcessedPct: 0

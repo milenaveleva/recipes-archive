@@ -154,7 +154,7 @@ nutrition:
       - name: "maple syrup"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 103
     copper: 60
@@ -171,7 +171,6 @@ nutrition:
     selenium: 13
     choline: 12
     pantothenicAcid: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 90.1
     ultraProcessedPct: 9.9

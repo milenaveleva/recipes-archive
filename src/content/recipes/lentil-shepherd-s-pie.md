@@ -217,7 +217,7 @@ nutrition:
     aromaticAdjustment: -0.017
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54.5
     nr: 60.9
     lim: 6.4
@@ -232,18 +232,18 @@ nutrition:
       - name: "brown lentils"
         pct: 43
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 64
     vitB6: 56
     manganese: 52
     vitC: 49
+    niacin: 45
     thiamin: 41
     folate: 38
     potassium: 30
     pantothenicAcid: 28
     iron: 28
-    niacin: 25
     phosphorus: 23
     zinc: 22
     vitA: 20

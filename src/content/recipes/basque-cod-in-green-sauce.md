@@ -162,9 +162,10 @@ nutrition:
       - name: "frozen peas"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 74
+    niacin: 32
     vitC: 21
     vitE: 21
     manganese: 12

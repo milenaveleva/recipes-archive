@@ -170,8 +170,8 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.8
     nr: 44.4
     lim: 20.6
@@ -188,11 +188,12 @@ nutrition:
       - name: "tofu"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 228
     selenium: 179
     copper: 116
+    niacin: 82
     iron: 57
     magnesium: 55
     vitE: 50
@@ -200,7 +201,6 @@ nutrition:
     zinc: 50
     phosphorus: 48
     vitK: 47
-    niacin: 46
     calcium: 39
     thiamin: 38
     vitB6: 34

@@ -154,16 +154,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 26.6
-    nr: 39.2
+    score: 5
+    band: moderate
+    nrf: 26.9
+    nr: 39.4
     lim: 12.5
     penalties:
       satFat: 3.3
       freeSugar: 8.3
       sodium: 1
-    coverage: 0.76
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 26
@@ -172,11 +172,11 @@ nutrition:
       - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 141
+    niacin: 119
     selenium: 110
-    niacin: 90
     vitB6: 54
     phosphorus: 33
     vitD: 32
@@ -186,7 +186,7 @@ nutrition:
     thiamin: 19
     copper: 19
     vitC: 18
-    vitE: 17
+    vitE: 18
     potassium: 16
     choline: 15
     folate: 12

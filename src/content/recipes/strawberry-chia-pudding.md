@@ -100,12 +100,13 @@ nutrition:
       - name: "almond milk"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 68
     copper: 51
     vitC: 33
     magnesium: 22
+    niacin: 19
     phosphorus: 18
     zinc: 15
     niacin: 13

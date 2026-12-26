@@ -96,16 +96,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 10.4
-    nr: 27.9
-    lim: 17.6
+    score: 4
+    band: low
+    nrf: 13.6
+    nr: 31.1
+    lim: 17.5
     penalties:
       satFat: 12
-      freeSugar: 1.8
+      freeSugar: 1.7
       sodium: 3.8
-    coverage: 0.73
+    coverage: 0.99
     energySources:
       - name: "whole-wheat croissant"
         pct: 50
@@ -114,25 +114,25 @@ nutrition:
       - name: "egg"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 43
     pantothenicAcid: 42
     riboflavin: 35
     choline: 34
+    vitA: 28
+    niacin: 27
     folate: 25
     vitB12: 25
     copper: 24
-    vitE: 21
+    vitE: 22
     vitB6: 21
     phosphorus: 17
-    vitA: 14
     vitK: 14
     zinc: 14
     iron: 13
     potassium: 13
     vitC: 12
-    niacin: 11
     magnesium: 11
   processing:
     minimallyProcessedPct: 49.7

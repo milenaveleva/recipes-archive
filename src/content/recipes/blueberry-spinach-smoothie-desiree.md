@@ -102,7 +102,7 @@ nutrition:
     aromaticAdjustment: -0.014
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.5
     nr: 71.5
     lim: 9.1
@@ -119,20 +119,20 @@ nutrition:
       - name: "blueberries"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 133
     manganese: 101
     copper: 57
     magnesium: 48
     phosphorus: 31
+    niacin: 29
     thiamin: 27
     vitB6: 26
     folate: 25
     vitC: 24
     zinc: 23
     iron: 20
-    niacin: 19
     vitE: 17
     vitA: 16
     riboflavin: 16

@@ -97,8 +97,8 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 8.8
     nr: 53.2
     lim: 44.4
@@ -115,7 +115,7 @@ nutrition:
       - name: "fresh lime juice"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 58
     manganese: 15

@@ -219,7 +219,7 @@ nutrition:
       satFat: 4.8
       freeSugar: 8.4
       sodium: 0.3
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 33
@@ -228,7 +228,7 @@ nutrition:
       - name: "ground poppy seeds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 130
     vitC: 88

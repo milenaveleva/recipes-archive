@@ -293,10 +293,10 @@ nutrition:
     fat_g: 33.6
     satFat_g: 9.9
     carbs_g: 46.9
-    fiber_g: 6.2
+    fiber_g: 7.2
     sugar_g: 3
     sodium_mg: 346
-    availableCarb_g: 40.7
+    availableCarb_g: 40.5
   glycemic:
     gi: 38
     gl: 15
@@ -304,28 +304,28 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 24.5
-    nr: 36.4
+    score: 5
+    band: moderate
+    nrf: 25.6
+    nr: 37.5
     lim: 12
     penalties:
       satFat: 9.1
       freeSugar: 0
       sodium: 2.8
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "tortilla chips"
         pct: 50
@@ -334,11 +334,12 @@ nutrition:
       - name: "tempeh"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 30
+    vitE: 28
+    niacin: 26
     vitA: 25
-    vitE: 25
     selenium: 23
     phosphorus: 21
     copper: 21

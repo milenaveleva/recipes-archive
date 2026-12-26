@@ -152,7 +152,7 @@ nutrition:
       - name: "smoked salmon"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 59
     selenium: 51
@@ -170,6 +170,7 @@ nutrition:
     zinc: 13
     folate: 12
     vitB6: 11
+    magnesium: 11
   processing:
     minimallyProcessedPct: 71.7
     ultraProcessedPct: 14
