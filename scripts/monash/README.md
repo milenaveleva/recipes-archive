@@ -37,7 +37,7 @@ Same shape as the Medical Medium `en/<slug>.json`, with `id` the file name and t
 
 ## Ingredient rules
 
-The kifli ingredient rules apply unchanged (`scripts/kifli/README.md` § Ingredient rules), including the house-rule swaps (milk → oat milk, butter → olive oil, cream → plant-based cream, sugar and maple syrup → honey, refined grains → whole grain). Points specific to this source:
+The kifli ingredient rules apply unchanged (`scripts/kifli/README.md` § Ingredient rules), including the house-rule swaps (milk → oat milk, butter → olive oil, cream → plant-based cream, refined grains → whole grain). Points specific to this source:
 
 - **Weights**: use the source's metric grams (`grams` in the raw line): write mass lines in grams, and give a spoon or count line the engine cannot weigh (miso, rice vinegar) the source's weight as `grams`. Volume lines of liquids stay in ml or spoons and are weighed by the engine (the source's spoon weights are loose: 1 tbsp lime juice = 20 g). Spices and salt stay in tsp/tbsp/pinch, juices in ml, olive oil in tablespoons. "Salt and pepper" to taste becomes two lines, `salt, to taste` (`grams: 1`) and `black pepper, to taste` (`fdcId: 170931`, `grams: 0.5`).
 - **Servings** are never changed from the source; a "6-8" range takes the lower end. The one exception is a whole cake, tray bake or batch the source gives as 1 serve: it gets a sensible slice count.
@@ -48,4 +48,4 @@ The kifli ingredient rules apply unchanged (`scripts/kifli/README.md` § Ingredi
 - **"Of your choice" lines** ("milk of your choice", "low FODMAP fruit e.g. banana, kiwi") name one concrete ingredient the source suggests, at the source's weight; milk is unsweetened oat milk.
 - **Free-from notes** ("lactose free if required", "gluten free") are dropped from the line and the dish uses the plain ingredient under the house rules: gluten-free pasta, bread or gnocchi are the ordinary ones (refined grains → whole grain), and a gluten-free plain flour blend (rice, potato and tapioca) is brown rice flour.
 - **Garlic-infused oil** is written as `garlic-infused olive oil` in tablespoons; it scores as olive oil.
-- **Sugar and maple syrup** → honey at the same amount (caster sugar by weight: 100 g sugar → 100 g honey).
+- **Sugars and syrups stay as written**: a Monash recipe is low FODMAP, so it keeps its sugar, maple syrup, golden syrup, rice malt syrup and molasses (`isLowFodmapRecipe`; honey, the house sweetener elsewhere, is high in excess fructose). A dry sugar is written in the source's metric grams (`100 g brown sugar`), a spoon line keeps its spoons, and the method names the sweetener the source names.

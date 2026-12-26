@@ -25,12 +25,13 @@ ingredients:
     fdcId: 170273
     matchConfidence: high
     cooking: microwaved
-  - raw: 40 g honey
-    quantity: 40
-    unit: g
-    item: honey
-    grams: 40
-    fdcId: 169640
+  - raw: 2 tbsp white sugar
+    quantity: 2
+    unit: tbsp
+    item: white sugar
+    grams: 25.1
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: microwaved
   - raw: 30 g cornstarch
@@ -108,27 +109,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1216
+    energyKcal: 284
+    energyKj: 1190
     protein_g: 9.2
     fat_g: 13.1
     satFat_g: 5.7
-    carbs_g: 35.5
-    fiber_g: 4.1
-    sugar_g: 18.2
+    carbs_g: 33.5
+    fiber_g: 4
+    sugar_g: 16.3
     sodium_mg: 72
-    availableCarb_g: 31.4
+    availableCarb_g: 29.4
   glycemic:
     gi: 50
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 66
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -139,20 +140,20 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.7
-    nr: 36.5
-    lim: 19.9
+    nrf: 18.2
+    nr: 37.1
+    lim: 18.9
     penalties:
-      satFat: 9.8
-      freeSugar: 9
+      satFat: 10
+      freeSugar: 7.8
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 41
+        pct: 42
       - name: "soy milk"
         pct: 26
-      - name: "honey"
+      - name: "cornstarch"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -162,7 +163,7 @@ nutrition:
     magnesium: 25
     iron: 21
     phosphorus: 17
-    riboflavin: 16
+    riboflavin: 15
     vitB6: 14
     potassium: 13
     zinc: 13
@@ -171,24 +172,24 @@ nutrition:
     selenium: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 33.2
-    ultraProcessedPct: 66.8
+    minimallyProcessedPct: 31.7
+    ultraProcessedPct: 68.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.827
+    load: 5.097
     ratios:
       oligos: 4.908
-      fructose: 3.787
+      fructose: 0.327
       polyols: 0.05
       lactose: 0
     perServing:
       fructan_g: 0.398
       gos_g: 1.023
-      excessFructose_g: 0.568
+      excessFructose_g: 0.049
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.01
@@ -196,7 +197,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -218,7 +218,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put the chopped chocolate in a mug with ½ cup of the soy milk and microwave on high for 20 seconds. Stir, then keep heating in 10-second bursts, stirring each time, until smooth.
-2. In a large microwave-safe bowl, whisk the cornstarch, cocoa, coffee (crushed to a fine powder first) and cinnamon with 1 cup of soy milk until there are no lumps, then whisk in the honey, the rest of the milk and the melted chocolate.
+2. In a large microwave-safe bowl, whisk the cornstarch, cocoa, coffee (crushed to a fine powder first) and cinnamon with 1 cup of soy milk until there are no lumps, then whisk in the white sugar, the rest of the milk and the melted chocolate.
 3. Microwave on high for 2 minutes and whisk. Continue in 1-minute bursts, whisking after each, for 6–8 minutes in all, until the pudding is thick enough to coat a spoon.
 4. Let it stand for a few minutes, whisk once more until smooth and divide between four cups.
 5. Top with the banana, crushed raspberries and grated chocolate.

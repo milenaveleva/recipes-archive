@@ -68,13 +68,13 @@ ingredients:
     fdcId: 171333
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp honey
-    quantity: 0.5
+  - raw: 1 tsp sugar
+    quantity: 1
     unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp xanthan gum
@@ -115,19 +115,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1109
+    energyKcal: 266
+    energyKj: 1113
     protein_g: 5.1
     fat_g: 7.3
     satFat_g: 1.2
-    carbs_g: 46.8
+    carbs_g: 47.1
     fiber_g: 2.7
-    sugar_g: 5.5
+    sugar_g: 5.8
     sodium_mg: 13
-    availableCarb_g: 44.1
+    availableCarb_g: 44.4
   glycemic:
     gi: 65
-    gl: 28
+    gl: 29
     giBand: medium
     glBand: high
     glBasis: portion
@@ -135,24 +135,24 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v6
     aromaticAdjustment: -0.02
   balance:
     score: 2
     band: poor
-    nrf: 17.2
-    nr: 21.6
-    lim: 4.4
+    nrf: 16.9
+    nr: 21.5
+    lim: 4.6
     penalties:
       satFat: 2.3
-      freeSugar: 1.9
+      freeSugar: 2.1
       sodium: 0.2
     coverage: 1
     energySources:
@@ -186,16 +186,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.298
+    load: 2.164
     ratios:
       oligos: 0.168
-      fructose: 2.213
+      fructose: 2.079
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.012
       gos_g: 0.036
-      excessFructose_g: 0.332
+      excessFructose_g: 0.312
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -227,7 +227,7 @@ createdAt: "2026-12-25"
 
 1. Line a 23 cm springform tin with parchment and brush the base and sides thinly with olive oil.
 2. Whisk the egg with 2 tablespoons of oil and the honey in a small bowl; a cold egg makes the honey stubborn, so just make sure all three are mixed.
-3. In a stand mixer fitted with the paddle, mix the flour, yeast, 1 teaspoon of the rosemary, honey, xanthan gum and pepper on low speed.
+3. In a stand mixer fitted with the paddle, mix the flour, yeast, 1 teaspoon of the rosemary, sugar, xanthan gum and pepper on low speed.
 4. With the mixer still on low, pour in the warm water and then the egg mixture. Turn it up to medium and beat until the dough looks like a very thick cake batter, adding a little more warm water if it seems stiff; it usually needs a splash extra.
 5. Scrape the dough into the tin, oil your fingertips and push it out to the edges with an even top. Cover with cling film and leave it somewhere warm and draught-free for an hour, until puffy and roughly doubled.
 6. Heat the oven to 200°C (400°F) with a rack in the middle. Uncover the dough, brush it generously with the remaining oil and press the grapes lightly into the surface, spaced out. Sprinkle with the rest of the rosemary.

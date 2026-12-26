@@ -33,12 +33,12 @@ ingredients:
     fdcId: 169410
     matchConfidence: medium
     cooking: baked
-  - raw: 150 g honey
+  - raw: 150 g sugar
     quantity: 150
     unit: g
-    item: honey
+    item: sugar
     grams: 150
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -93,80 +93,80 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1039
-    protein_g: 4
+    energyKcal: 257
+    energyKj: 1074
+    protein_g: 3.9
     fat_g: 15.5
     satFat_g: 4.6
-    carbs_g: 27.6
-    fiber_g: 2.8
-    sugar_g: 14.9
+    carbs_g: 29.4
+    fiber_g: 2.7
+    sugar_g: 16.7
     sodium_mg: 68
-    availableCarb_g: 20.2
+    availableCarb_g: 21.9
   glycemic:
-    gi: 60
-    gl: 12
+    gi: 62
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: E
-    points: 20
+    points: 21
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -0.2
-    nr: 22.3
-    lim: 22.4
+    nrf: -1.8
+    nr: 21.3
+    lim: 23.1
     penalties:
-      satFat: 9.3
-      freeSugar: 11.9
-      sodium: 1.2
+      satFat: 9
+      freeSugar: 12.9
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "dark chocolate chips"
-        pct: 27
+        pct: 26
       - name: "unhulled tahini"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 28
-    copper: 22
+    manganese: 27
+    copper: 21
     thiamin: 13
     iron: 12
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 72.8
-    ultraProcessedPct: 27.2
+    minimallyProcessedPct: 73.7
+    ultraProcessedPct: 26.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.777
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.624
     ratios:
       oligos: 0.621
-      fructose: 3.467
+      fructose: 0.007
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.078
       gos_g: 0.108
-      excessFructose_g: 0.52
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -174,7 +174,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -195,7 +194,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180 °C and line a baking tray with baking paper.
-2. Beat the oil, tahini and honey with an electric mixer on medium speed for about 5 minutes, until light and creamy.
+2. Beat the oil, tahini and sugar with an electric mixer on medium speed for about 5 minutes, until light and creamy.
 3. Add the egg and vanilla and beat for 2 minutes more.
 4. Sift in the flour, baking soda and baking powder and stir with a spatula until a dough forms.
 5. Work in the chocolate chips until evenly spread through.

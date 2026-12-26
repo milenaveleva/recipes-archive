@@ -82,13 +82,13 @@ ingredients:
     fdcId: 170148
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp maple syrup
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: maple syrup
+    grams: 20
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp psyllium husk
@@ -102,24 +102,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1030
+    energyKcal: 234
+    energyKj: 978
     protein_g: 5.3
-    fat_g: 8.9
+    fat_g: 9
     satFat_g: 1.1
-    carbs_g: 42.4
+    carbs_g: 38.3
     fiber_g: 6
-    sugar_g: 29.7
-    sodium_mg: 122
-    availableCarb_g: 36.4
+    sugar_g: 24.4
+    sodium_mg: 123
+    availableCarb_g: 32.3
   glycemic:
-    gi: 56
-    gl: 20
-    giBand: medium
-    glBand: high
+    gi: 52
+    gl: 17
+    giBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 42
   nutriScore:
     grade: B
     points: 1
@@ -127,61 +127,62 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.23
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 64.3
-    nr: 85.7
-    lim: 21.3
+    nrf: 73.2
+    nr: 91.2
+    lim: 18
     penalties:
-      satFat: 2.3
-      freeSugar: 16.9
-      sodium: 2.1
+      satFat: 2.4
+      freeSugar: 13.3
+      sodium: 2.3
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 26
       - name: "papaya flesh"
-        pct: 25
+        pct: 27
       - name: "hemp hearts"
+        pct: 24
+      - name: "maple syrup"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 111
-    manganese: 39
-    copper: 33
-    magnesium: 28
+    manganese: 64
+    copper: 32
+    magnesium: 29
+    riboflavin: 26
     folate: 17
+    thiamin: 15
     phosphorus: 15
-    thiamin: 14
+    zinc: 13
     iron: 12
-    potassium: 11
-    zinc: 11
+    potassium: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 82.3
+    ultraProcessedPct: 17.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 8.284
+    load: 1.633
     ratios:
       oligos: 1.542
-      fructose: 7.51
+      fructose: 0.174
       polyols: 0
       lactose: 0.007
     perServing:
       fructan_g: 0.309
       gos_g: 0.132
-      excessFructose_g: 1.126
+      excessFructose_g: 0.026
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
@@ -209,5 +210,5 @@ createdAt: "2026-12-22"
 
 1. Put everything in a blender and blend until completely smooth.
 2. Drink it straight away, before the psyllium thickens it.
-3. Skip the honey if the papaya is very ripe and sweet.
+3. Skip the maple syrup if the papaya is very ripe and sweet.
 4. With more than a teaspoon of psyllium, add about 120 ml extra water to keep it pourable.

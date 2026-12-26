@@ -24,12 +24,12 @@ ingredients:
     fdcId: 168165
     matchConfidence: high
     cooking: boiled
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 120 ml red grape juice
@@ -61,19 +61,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 178
+    energyKcal: 53
+    energyKj: 223
     protein_g: 0.3
     fat_g: 0
     satFat_g: 0
-    carbs_g: 11
+    carbs_g: 13.6
     fiber_g: 0.4
-    sugar_g: 9.9
+    sugar_g: 12.5
     sodium_mg: 3
-    availableCarb_g: 10.6
+    availableCarb_g: 13.2
   glycemic:
-    gi: 58
-    gl: 6
+    gi: 61
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
@@ -81,7 +81,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 12
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -92,42 +92,42 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.8
-    nr: 14
-    lim: 23.8
+    nrf: -18.1
+    nr: 10.6
+    lim: 28.6
     penalties:
       satFat: 0.1
-      freeSugar: 23.4
-      sodium: 0.3
+      freeSugar: 28.4
+      sodium: 0.2
     coverage: 1
     energySources:
+      - name: "sugar"
+        pct: 49
       - name: "raisins"
-        pct: 53
-      - name: "honey"
-        pct: 36
+        pct: 42
       - name: "red grape juice"
-        pct: 8
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 93.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.561
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.9
     ratios:
       oligos: 0.078
-      fructose: 1.522
+      fructose: 0.861
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.011
       gos_g: 0.004
-      excessFructose_g: 0.609
+      excessFructose_g: 0.344
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -135,9 +135,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -66,31 +66,31 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
-  - raw: 3 tbsp honey, optional
+  - raw: 3 tbsp maple syrup, optional
     quantity: 3
     unit: tbsp
-    item: honey
+    item: maple syrup
     note: optional
-    grams: 63.6
+    grams: 60
     milliliters: 44.3604
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 53
-    energyKj: 223
-    protein_g: 0.5
+    energyKcal: 49
+    energyKj: 204
+    protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 13.4
+    carbs_g: 11.8
     fiber_g: 0.1
-    sugar_g: 11.8
+    sugar_g: 9.8
     sodium_mg: 5
-    availableCarb_g: 13.2
+    availableCarb_g: 11.7
   glycemic:
-    gi: 54
-    gl: 7
+    gi: 50
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
@@ -103,48 +103,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 6
-    band: moderate
-    nrf: 40.2
-    nr: 85
-    lim: 44.8
+    score: 7
+    band: high
+    nrf: 54
+    nr: 95
+    lim: 41
     penalties:
       satFat: 0.2
-      freeSugar: 44.3
-      sodium: 0.4
+      freeSugar: 40.3
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "orange juice"
-        pct: 53
-      - name: "honey"
-        pct: 45
+        pct: 58
+      - name: "maple syrup"
+        pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 35
+    manganese: 18
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 4.516
+    load: 1.765
     ratios:
       oligos: 0.176
-      fructose: 4.428
+      fructose: 1.677
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.035
       gos_g: 0
-      excessFructose_g: 0.664
+      excessFructose_g: 0.252
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -167,5 +168,5 @@ createdAt: "2026-12-22"
 1. Bring the tea water to the boil in a medium pan, then take it off the heat.
 2. Halve the orange; slice one half into rounds and cut the other into four chunks. Taste a sliver of the jalapeño: if it is mild, cut the whole pepper into 3–4 pieces; if it is fiery, scrape out some or all of the seeds first.
 3. Drop the orange chunks, jalapeño and lime half into the hot water, press them lightly with a muddler or spoon, add the tea bags and leave to steep for 15–20 minutes. Squeeze out the tea bags and discard them.
-4. Strain the tea into a jug and stir in the cold water, orange juice and the honey if using. Add the orange slices, plus a few jalapeño rings if you want more heat; the tea gets hotter the longer the pepper stays in.
+4. Strain the tea into a jug and stir in the cold water, orange juice and the maple syrup if using. Add the orange slices, plus a few jalapeño rings if you want more heat; the tea gets hotter the longer the pepper stays in.
 5. Chill and serve over ice; it keeps in the fridge for 3–4 days.

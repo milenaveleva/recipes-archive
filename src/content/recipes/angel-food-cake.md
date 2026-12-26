@@ -25,12 +25,12 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 223 g honey
-    quantity: 223
+  - raw: 297 g superfine sugar
+    quantity: 297
     unit: g
-    item: honey
-    grams: 223
-    fdcId: 169640
+    item: superfine sugar
+    grams: 297
+    fdcId: 92009002
     matchConfidence: high
     cooking: baked
   - raw: 11 egg whites, at room temperature
@@ -69,77 +69,77 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 112
-    energyKj: 469
+    energyKcal: 155
+    energyKj: 647
     protein_g: 4.1
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 23.9
+    carbs_g: 33.3
     fiber_g: 0.4
-    sugar_g: 15.6
-    sodium_mg: 53
-    availableCarb_g: 23.4
+    sugar_g: 25.1
+    sodium_mg: 52
+    availableCarb_g: 32.9
   glycemic:
-    gi: 62
-    gl: 15
+    gi: 65
+    gl: 21
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 23
   nutriScore:
     grade: D
-    points: 11
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 1
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -12.4
-    nr: 17.1
-    lim: 29.5
+    nrf: -22
+    nr: 11.7
+    lim: 33.7
     penalties:
-      satFat: 0.3
-      freeSugar: 27.2
-      sodium: 2
+      satFat: 0.2
+      freeSugar: 32
+      sodium: 1.5
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 50
+      - name: "superfine sugar"
+        pct: 64
       - name: "brown rice flour"
-        pct: 33
+        pct: 24
       - name: "egg whites"
-        pct: 14
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 18
-    selenium: 12
     riboflavin: 11
+    selenium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.436
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.04
     ratios:
       oligos: 0.029
-      fructose: 2.411
+      fructose: 0
       polyols: 0
       lactose: 0.022
     perServing:
       fructan_g: 0.001
       gos_g: 0.007
-      excessFructose_g: 0.964
+      excessFructose_g: 0
       lactose_g: 0.022
       sorbitol_g: 0
       mannitol_g: 0
@@ -147,7 +147,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -165,8 +164,8 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 180°C (350°F). Have ready a 25 cm tube tin with a removable base; do not grease it, as the batter needs to grip the sides to rise.
-2. In a medium bowl, whisk the flour with half of the honey (149 g) until light and evenly combined.
-3. In a large, spotlessly clean bowl, whip the egg whites on medium-high, ideally in a stand mixer with the whisk, until foamy. Add the cream of tartar and keep whipping to soft peaks. Rain in the remaining honey slowly and whip until the peaks stand firm, then beat in both extracts.
+2. In a medium bowl, whisk the flour with half of the sugar (149 g) until light and evenly combined.
+3. In a large, spotlessly clean bowl, whip the egg whites on medium-high, ideally in a stand mixer with the whisk, until foamy. Add the cream of tartar and keep whipping to soft peaks. Rain in the remaining sugar slowly and whip until the peaks stand firm, then beat in both extracts.
 4. Scatter a third of the flour mixture over the meringue and fold it in gently with a large balloon whisk. Repeat with the second and last thirds, folding carefully so the whites keep their air. Spoon the batter into the tin and level the top with a small offset spatula.
 5. Bake for 30 to 40 minutes, until a wooden skewer comes out clean. Straight away turn the tin upside down to cool completely, either on its own feet or balanced over the neck of a bottle so air can circulate.
 6. When cold, run a thin knife around the outside and around the centre tube and lift the cake out. Serve it with the flat base turned up as the top. It keeps under a cake dome at room temperature for up to 2 days.

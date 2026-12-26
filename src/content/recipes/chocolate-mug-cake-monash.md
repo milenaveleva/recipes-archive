@@ -25,13 +25,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: microwaved
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp sugar
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: sugar
+    grams: 13.8
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: microwaved
   - raw: 2 tbsp cocoa powder
@@ -91,24 +91,24 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 1998
+    energyKcal: 467
+    energyKj: 1952
     protein_g: 6.3
     fat_g: 22.7
     satFat_g: 6
-    carbs_g: 63.9
+    carbs_g: 60.2
     fiber_g: 5.5
-    sugar_g: 22.6
-    sodium_mg: 207
-    availableCarb_g: 58.3
+    sugar_g: 18.9
+    sodium_mg: 206
+    availableCarb_g: 54.7
   glycemic:
-    gi: 63
-    gl: 37
+    gi: 64
+    gl: 35
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: D
     points: 11
@@ -116,32 +116,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 14.5
-    nr: 31.2
-    lim: 16.7
+    nrf: 16.2
+    nr: 31.7
+    lim: 15.5
     penalties:
-      satFat: 6.3
-      freeSugar: 8.5
+      satFat: 6.5
+      freeSugar: 7.1
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 30
+        pct: 31
       - name: "sunflower oil"
-        pct: 25
+        pct: 26
       - name: "dark chocolate"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 101
-    copper: 82
+    manganese: 100
+    copper: 81
     vitE: 42
     phosphorus: 39
     magnesium: 31
@@ -151,26 +151,26 @@ nutrition:
     vitB6: 17
     calcium: 15
     thiamin: 14
-    pantothenicAcid: 14
+    pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 80.8
-    ultraProcessedPct: 19.2
+    minimallyProcessedPct: 80.3
+    ultraProcessedPct: 19.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 7.456
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.241
     ratios:
       oligos: 0.241
-      fructose: 7.335
+      fructose: 0
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.026
       gos_g: 0.046
-      excessFructose_g: 1.1
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -178,7 +178,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -203,4 +202,4 @@ createdAt: "2026-12-22"
 1. Put everything into a large microwave-safe mug and stir thoroughly, making sure no pockets of dry flour are left at the bottom.
 2. Microwave on high for 1½–2 minutes, keeping an eye on it so it does not rise over the rim.
 3. Let it stand for a minute before eating.
-4. Add more honey, up to 3 tbsp, for a sweeter cake.
+4. Add more sugar, up to 3 tbsp, for a sweeter cake.

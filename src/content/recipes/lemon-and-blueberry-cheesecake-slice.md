@@ -54,13 +54,13 @@ ingredients:
     fdcId: 81013025
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
+  - raw: 80 g caster sugar
     group: Filling
     quantity: 80
     unit: g
-    item: honey
+    item: caster sugar
     grams: 80
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: baked
   - raw: 30 ml lemon juice
@@ -122,27 +122,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 785
+    energyKcal: 194
+    energyKj: 812
     protein_g: 4
     fat_g: 10
     satFat_g: 4.1
-    carbs_g: 21.3
+    carbs_g: 22.5
     fiber_g: 1
-    sugar_g: 11.1
-    sodium_mg: 178
-    availableCarb_g: 20.4
+    sugar_g: 12.3
+    sodium_mg: 177
+    availableCarb_g: 21.5
   glycemic:
-    gi: 58
-    gl: 12
+    gi: 59
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 18
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -153,42 +153,42 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.1
-    nr: 18.6
-    lim: 23.6
+    nrf: -6.3
+    nr: 17.8
+    lim: 24.1
     penalties:
-      satFat: 10.8
-      freeSugar: 8.7
-      sodium: 4.1
+      satFat: 10.5
+      freeSugar: 9.7
+      sodium: 4
     coverage: 0.8
     energySources:
       - name: "plain sweet biscuits"
-        pct: 41
+        pct: 40
       - name: "reduced-fat cream cheese"
-        pct: 23
-      - name: "extra virgin olive oil"
-        pct: 11
+        pct: 22
+      - name: "caster sugar"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 76.9
+    minimallyProcessedPct: 77.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 3.199
+    load: 1.438
     ratios:
       oligos: 0.413
-      fructose: 2.401
+      fructose: 0.094
       polyols: 0
       lactose: 1.184
     perServing:
       fructan_g: 0.073
       gos_g: 0.051
-      excessFructose_g: 0.36
+      excessFructose_g: 0.014
       lactose_g: 1.184
       sorbitol_g: 0
       mannitol_g: 0
@@ -218,7 +218,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 180 °C and line a 20 cm square tin with baking paper, leaving some hanging over the sides.
 2. Base: blitz the biscuits to fine crumbs in a food processor, add the olive oil and pulse until the crumbs clump together. Press firmly into the tin and bake for 10 minutes, until lightly golden. Let it cool.
-3. Filling: beat the cream cheese and yoghurt until smooth, then beat in the honey, lemon juice, zest, vanilla and cornflour, followed by the egg whites one at a time, until light and fluffy.
+3. Filling: beat the cream cheese and yoghurt until smooth, then beat in the caster sugar, lemon juice, zest, vanilla and cornflour, followed by the egg whites one at a time, until light and fluffy.
 4. Fold the blueberries through gently.
 5. Pour the filling over the base and bake for 25–30 minutes, until just set.
 6. Cool for about 30 minutes, then chill for at least 4 hours, ideally overnight.

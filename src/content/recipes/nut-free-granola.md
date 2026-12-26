@@ -85,13 +85,13 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: 90 ml honey
+  - raw: 90 ml maple syrup
     quantity: 90
     unit: ml
-    item: honey
-    grams: 129
+    item: maple syrup
+    grams: 121.7
     milliliters: 90
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 64 g sunflower seed butter, unsweetened
@@ -114,82 +114,83 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 919
+    energyKcal: 212
+    energyKj: 888
     protein_g: 6.8
     fat_g: 10.4
     satFat_g: 1.2
-    carbs_g: 28.1
-    fiber_g: 4
-    sugar_g: 11.7
-    sodium_mg: 2
-    availableCarb_g: 24.2
+    carbs_g: 25.7
+    fiber_g: 3.9
+    sugar_g: 8.5
+    sodium_mg: 3
+    availableCarb_g: 21.7
   glycemic:
-    gi: 58
-    gl: 14
-    giBand: medium
+    gi: 55
+    gl: 12
+    giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 8
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 4
-    band: low
-    nrf: 29.6
-    nr: 42
-    lim: 12.4
+    score: 5
+    band: moderate
+    nrf: 34.3
+    nr: 44.2
+    lim: 9.8
     penalties:
-      satFat: 2.7
-      freeSugar: 9.6
-      sodium: 0
+      satFat: 2.8
+      freeSugar: 6.9
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 34
-      - name: "honey"
-        pct: 18
+        pct: 36
       - name: "sunflower seed butter"
-        pct: 18
+        pct: 19
+      - name: "maple syrup"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 43
     copper: 32
-    manganese: 28
     magnesium: 25
     vitE: 21
     selenium: 17
+    riboflavin: 14
     iron: 11
+    zinc: 11
     phosphorus: 10
-    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 5.059
+    load: 1.161
     ratios:
       oligos: 1.151
-      fructose: 4.483
+      fructose: 0.02
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.206
       gos_g: 0.14
-      excessFructose_g: 0.672
+      excessFructose_g: 0.003
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
@@ -197,7 +198,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -224,6 +224,6 @@ createdAt: "2026-12-26"
 
 1. Heat the oven to 165°C (325°F) with a rack in the centre.
 2. In a large bowl, combine the oats, all the seeds and the cinnamon.
-3. In a small bowl, whisk the honey, sunflower seed butter and vanilla until smooth, pour it over the oat mixture and stir until every flake is moistened.
+3. In a small bowl, whisk the maple syrup, sunflower seed butter and vanilla until smooth, pour it over the oat mixture and stir until every flake is moistened.
 4. Spread evenly over a large rimmed baking sheet and bake for 20 to 30 minutes, stirring halfway, until golden, dry and crisp. Keep an eye on it towards the end, as seed butter browns quickly.
 5. Let it cool completely on the sheet, then store in an airtight jar for up to 2 weeks. Serve with milk or yogurt, or eat it on its own as a snack.

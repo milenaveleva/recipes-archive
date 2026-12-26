@@ -1,6 +1,6 @@
 ---
 title: Pumpkin, Hemp and Sunflower Seed Butter
-description: A spread of pumpkin, hemp and sunflower seeds ground slowly until glossy, seasoned with cinnamon, fresh ginger and a little honey.
+description: A spread of pumpkin, hemp and sunflower seeds ground slowly until glossy, seasoned with cinnamon, fresh ginger and a little cane sugar.
 imageUrl: https://desireerd.com/wp-content/uploads/2018/09/SuperSeedButter3-e1537813596727.jpg
 imageAlt: Pumpkin, Hemp and Sunflower Seed Butter
 source:
@@ -47,14 +47,15 @@ ingredients:
     fdcId: 173573
     matchConfidence: high
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp cane sugar, optional
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: cane sugar
+    note: optional
+    grams: 12.6
     milliliters: 14.7868
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169655
+    matchConfidence: medium
     cooking: raw
   - raw: 4 g fresh ginger, grated
     quantity: 4
@@ -76,44 +77,44 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 586
+    energyKcal: 139
+    energyKj: 582
     protein_g: 6.4
     fat_g: 12.2
     satFat_g: 1.7
-    carbs_g: 3.6
-    fiber_g: 1.6
-    sugar_g: 1.4
+    carbs_g: 3.3
+    fiber_g: 1.5
+    sugar_g: 1.1
     sodium_mg: 1
-    availableCarb_g: 2.1
+    availableCarb_g: 1.8
   glycemic:
-    gi: 29
-    gl: 1
+    gi: 27
+    gl: 0
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 44
   nutriScore:
     grade: A
-    points: -6
+    points: -7
     category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 50.7
-    nr: 58.3
-    lim: 7.6
+    nrf: 51.5
+    nr: 58.6
+    lim: 7.2
     penalties:
       satFat: 6
-      freeSugar: 1.6
+      freeSugar: 1.1
       sodium: 0
     coverage: 1
     energySources:
@@ -142,16 +143,16 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.328
+    load: 1.098
     ratios:
       oligos: 1.069
-      fructose: 0.513
+      fructose: 0.055
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.161
       gos_g: 0.159
-      excessFructose_g: 0.077
+      excessFructose_g: 0.008
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
@@ -183,6 +184,6 @@ createdAt: "2026-12-22"
 2. With the motor running, pour in the oil. The mixture will clump into a stiff paste at first, so stop often to scrape down the bowl.
 3. Keep processing and scraping. After about 15 minutes it becomes a paste, and after 20–25 minutes the seeds warm up, release their oil and turn into a smooth, shiny butter.
 4. Add the cinnamon and blend briefly to mix them in.
-5. Turn off the machine and stir in the honey and grated ginger by hand, since a liquid sweetener blended in can make the butter seize. Spoon into a clean jar.
+5. Turn off the machine and stir in the cane sugar and grated ginger by hand, since a liquid sweetener blended in can make the butter seize. Spoon into a clean jar.
 6. Keeps in the fridge for up to a month. If it seems too stiff, blend in a little more oil for a couple of minutes.
-7. Blend the honey in on purpose and the butter firms into a dough that can be rolled into snack balls and dusted with cinnamon.
+7. Blend the cane sugar in on purpose and the butter firms into a dough that can be rolled into snack balls and dusted with cinnamon.

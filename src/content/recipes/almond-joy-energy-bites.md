@@ -31,13 +31,13 @@ ingredients:
     fdcId: 168588
     matchConfidence: medium
     cooking: raw
-  - raw: 75 ml honey
+  - raw: 75 ml maple syrup
     quantity: 75
     unit: ml
-    item: honey
-    grams: 107.5
+    item: maple syrup
+    grams: 101.4
     milliliters: 75
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 38 g sweetened shredded coconut
@@ -84,79 +84,79 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 763
+    energyKcal: 177
+    energyKj: 741
     protein_g: 4.5
     fat_g: 11.6
     satFat_g: 3.4
-    carbs_g: 18.6
-    fiber_g: 3.3
-    sugar_g: 10.2
+    carbs_g: 16.9
+    fiber_g: 3.2
+    sugar_g: 7.9
     sodium_mg: 3
-    availableCarb_g: 14.1
+    availableCarb_g: 12.4
   glycemic:
-    gi: 56
-    gl: 8
-    giBand: medium
+    gi: 52
+    gl: 6
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 86
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v6
   balance:
     score: 3
     band: low
-    nrf: 21.1
-    nr: 40.5
-    lim: 19.4
+    nrf: 24.8
+    nr: 42.2
+    lim: 17.5
     penalties:
-      satFat: 9.3
-      freeSugar: 10.1
+      satFat: 9.5
+      freeSugar: 7.9
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "almond butter"
-        pct: 38
+        pct: 39
       - name: "rolled oats"
-        pct: 17
-      - name: "honey"
-        pct: 15
+        pct: 18
+      - name: "maple syrup"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 28
     vitE: 23
+    riboflavin: 19
     copper: 19
-    manganese: 17
-    magnesium: 14
-    riboflavin: 11
+    magnesium: 15
   processing:
-    minimallyProcessedPct: 89.6
-    ultraProcessedPct: 10.4
+    minimallyProcessedPct: 89.3
+    ultraProcessedPct: 10.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.396
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.592
     ratios:
       oligos: 0.592
-      fructose: 3.1
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.131
       gos_g: 0.046
-      excessFructose_g: 0.465
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -164,7 +164,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

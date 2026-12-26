@@ -24,12 +24,12 @@ ingredients:
     fdcId: 172183
     matchConfidence: high
     cooking: baked
-  - raw: 175 g honey
+  - raw: 175 g caster sugar
     quantity: 175
     unit: g
-    item: honey
+    item: caster sugar
     grams: 175
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp cornstarch
@@ -103,79 +103,76 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 576
-    protein_g: 3.2
+    energyKcal: 159
+    energyKj: 663
+    protein_g: 3.1
     fat_g: 1.2
     satFat_g: 0.5
-    carbs_g: 31.2
-    fiber_g: 3.2
-    sugar_g: 25.7
-    sodium_mg: 37
-    availableCarb_g: 28
+    carbs_g: 35
+    fiber_g: 3.1
+    sugar_g: 29.6
+    sodium_mg: 36
+    availableCarb_g: 31.9
   glycemic:
-    gi: 58
-    gl: 16
+    gi: 61
+    gl: 20
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 11
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 7
-    band: high
-    nrf: 47.8
-    nr: 76.9
-    lim: 29.1
+    score: 5
+    band: moderate
+    nrf: 35.7
+    nr: 65.8
+    lim: 30.2
     penalties:
-      satFat: 1.8
-      freeSugar: 26.1
-      sodium: 1.2
+      satFat: 1.6
+      freeSugar: 27.6
+      sodium: 1
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 48
+      - name: "caster sugar"
+        pct: 55
       - name: "kiwi fruit"
-        pct: 17
+        pct: 14
       - name: "plain yoghurt"
-        pct: 11
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 64
     vitK: 14
-    riboflavin: 10
-    copper: 10
-    manganese: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 9.471
+    load: 1.903
     ratios:
       oligos: 0.034
-      fructose: 9.136
+      fructose: 1.567
       polyols: 0
       lactose: 0.637
     perServing:
       fructan_g: 0.007
       gos_g: 0
-      excessFructose_g: 1.37
+      excessFructose_g: 0.235
       lactose_g: 0.637
       sorbitol_g: 0
       mannitol_g: 0
@@ -206,7 +203,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 110 °C and line a large baking tray with baking paper. Split the vanilla bean and scrape out the seeds.
 2. Whisk the egg whites using an electric mixer until they hold soft peaks.
-3. Warm the honey until runny, then pour it into the whites in a thin stream with the mixer running and keep whisking until the meringue is thick, glossy and holds firm peaks.
+3. Warm the caster sugar until runny, then pour it into the whites in a thin stream with the mixer running and keep whisking until the meringue is thick, glossy and holds firm peaks.
 4. Fold in the cornstarch and half the vanilla seeds with a spatula.
 5. Spoon the meringue onto the tray in 8 even rounds, making a shallow dip in each, and bake for about an hour, until dry and crisp but still pale. Switch off the oven, wedge the door slightly open and let them cool inside for 2–3 hours.
 6. Stir the remaining vanilla seeds into the yoghurt. Mix the strawberries and kiwi in a bowl.

@@ -85,35 +85,35 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
-  - raw: 2 tsp honey
+  - raw: 2 tsp sugar
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: sugar
+    grams: 9.2
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 44
-    energyKj: 184
+    energyKcal: 40
+    energyKj: 169
     protein_g: 0.4
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 10.1
+    carbs_g: 8.9
     fiber_g: 0.1
-    sugar_g: 7.4
-    sodium_mg: 22
-    availableCarb_g: 10
+    sugar_g: 6.3
+    sodium_mg: 21
+    availableCarb_g: 8.8
   glycemic:
-    gi: 61
+    gi: 64
     gl: 6
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 3
@@ -121,49 +121,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v6
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: -14
-    nr: 15.3
-    lim: 29.3
+    nrf: -10.4
+    nr: 15.6
+    lim: 26
     penalties:
-      satFat: 0.9
-      freeSugar: 26.3
-      sodium: 2.1
+      satFat: 1
+      freeSugar: 22.7
+      sodium: 2.3
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 49
       - name: "oat milk"
-        pct: 46
+        pct: 51
+      - name: "sugar"
+        pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 22
+    manganese: 21
   processing:
-    minimallyProcessedPct: 53.6
-    ultraProcessedPct: 46.4
+    minimallyProcessedPct: 49.5
+    ultraProcessedPct: 50.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.502
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.122
     ratios:
       oligos: 0.121
-      fructose: 2.442
+      fructose: 0.002
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.019
       gos_g: 0.016
-      excessFructose_g: 0.366
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -171,7 +171,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -196,5 +195,5 @@ createdAt: "2026-12-26"
 1. Pour the water into a small saucepan. Split the cardamom pods open over the pan and drop them in, husks and all, with the clove, peppercorn, cinnamon and the ginger if you like it.
 2. Add the tea leaves and let everything simmer gently for 3 minutes.
 3. Pour in the milk gradually until the tea is as pale as you like it, then simmer for another 3 minutes.
-4. Stir in honey to taste and pour straight through a fine strainer into two cups.
+4. Stir in the sugar to taste and pour straight through a fine strainer into two cups.
 5. For iced chai, let it cool a little and pour it over a glass full of ice.

@@ -94,13 +94,14 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: 10 g honey
+  - raw: 1½ tsp maple syrup
     group: Peanut sauce
-    quantity: 10
-    unit: g
-    item: honey
+    quantity: 1.5
+    unit: tsp
+    item: maple syrup
     grams: 10
-    fdcId: 169640
+    milliliters: 7.39338
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 2 g fresh ginger, grated
@@ -126,24 +127,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 648
-    energyKj: 2712
-    protein_g: 44.1
+    energyKcal: 646
+    energyKj: 2703
+    protein_g: 44
     fat_g: 36.4
     satFat_g: 5.9
-    carbs_g: 46.2
+    carbs_g: 45.5
     fiber_g: 9.7
-    sugar_g: 12.6
+    sugar_g: 11.6
     sodium_mg: 503
-    availableCarb_g: 36.5
+    availableCarb_g: 35.7
   glycemic:
-    gi: 50
-    gl: 18
+    gi: 49
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -2
@@ -158,25 +159,25 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.9
-    nr: 58.9
-    lim: 10
+    nrf: 49.5
+    nr: 59.2
+    lim: 9.7
     penalties:
       satFat: 4.6
-      freeSugar: 2.1
+      freeSugar: 1.7
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "extra firm tofu"
         pct: 38
       - name: "slices whole-wheat bread"
-        pct: 26
+        pct: 27
       - name: "natural peanut butter"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 175
+    manganese: 181
     copper: 105
     calcium: 100
     selenium: 88
@@ -185,33 +186,33 @@ nutrition:
     magnesium: 48
     phosphorus: 46
     niacin: 44
-    zinc: 42
+    zinc: 43
     iron: 39
-    riboflavin: 28
+    riboflavin: 33
     folate: 27
     vitB6: 26
     vitK: 22
     pantothenicAcid: 22
     potassium: 18
   processing:
-    minimallyProcessedPct: 35.4
-    ultraProcessedPct: 26.4
+    minimallyProcessedPct: 35.2
+    ultraProcessedPct: 26.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.963
+    load: 7.233
     ratios:
       oligos: 2.87
-      fructose: 7.275
+      fructose: 5.545
       polyols: 0.25
       lactose: 0.007
     perServing:
       fructan_g: 0.414
       gos_g: 0.446
-      excessFructose_g: 1.091
+      excessFructose_g: 0.832
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0.05
@@ -236,7 +237,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend or whisk the peanut butter, soy sauce, lime juice, honey, ginger and water into a smooth, spreadable sauce.
+1. Blend or whisk the peanut butter, soy sauce, lime juice, maple syrup, ginger and water into a smooth, spreadable sauce.
 2. Cut the tofu through its middle into two thinner slabs.
 3. Warm the oil in a non-stick frying pan over medium heat, lay in the tofu and season with pepper. Fry for 4–6 minutes until golden and crisp, turn, season again and fry the second side the same way.
 4. Toast the bread and spread each slice with about a tablespoon of the sauce.

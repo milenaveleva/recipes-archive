@@ -102,13 +102,13 @@ ingredients:
     fdcId: 84000105
     matchConfidence: medium
     cooking: baked
-  - raw: 60 ml honey
+  - raw: 60 ml maple syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: maple syrup
+    grams: 81.2
     milliliters: 60
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 60 ml canola oil
@@ -131,21 +131,21 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1227
+    energyKcal: 287
+    energyKj: 1200
     protein_g: 5.5
     fat_g: 14.7
     satFat_g: 1.3
-    carbs_g: 37.8
+    carbs_g: 35.8
     fiber_g: 4.2
-    sugar_g: 17.6
-    sodium_mg: 28
-    availableCarb_g: 33.5
+    sugar_g: 14.9
+    sodium_mg: 29
+    availableCarb_g: 31.5
   glycemic:
-    gi: 59
-    gl: 20
+    gi: 58
+    gl: 18
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
@@ -162,12 +162,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.3
-    nr: 30
-    lim: 8.7
+    nrf: 24
+    nr: 31.1
+    lim: 7
     penalties:
       satFat: 2.3
-      freeSugar: 6
+      freeSugar: 4.3
       sodium: 0.4
     coverage: 1
     energySources:
@@ -176,16 +176,18 @@ nutrition:
       - name: "rolled oats"
         pct: 16
       - name: "brown rice flour"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 41
+    manganese: 54
     copper: 29
     vitE: 22
-    magnesium: 19
+    magnesium: 20
+    riboflavin: 13
     thiamin: 12
     phosphorus: 12
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -195,16 +197,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.255
+    load: 7.535
     ratios:
       oligos: 0.814
-      fructose: 10.534
+      fructose: 6.815
       polyols: 0.313
       lactose: 0.002
     perServing:
       fructan_g: 0.14
       gos_g: 0.094
-      excessFructose_g: 1.58
+      excessFructose_g: 1.022
       lactose_g: 0.002
       sorbitol_g: 0.063
       mannitol_g: 0
@@ -240,7 +242,7 @@ updatedAt: "2026-12-25"
 
 1. Heat the oven to 165 °C with a rack in the middle and line a large baking sheet with baking paper.
 2. In a large bowl, whisk the oats, flour, raisins, sunflower seeds, walnuts, flaxseed, hemp seeds, cinnamon and baking powder until evenly mixed.
-3. In a small bowl, whisk the grated apple with the honey, oil and vanilla. Add this to the dry ingredients and fold until everything is well combined.
+3. In a small bowl, whisk the grated apple with the maple syrup, oil and vanilla. Add this to the dry ingredients and fold until everything is well combined.
 4. Scoop the dough into 8 even mounds of about 60 ml each on the sheet, leaving space between them; they keep their shape in the oven. Flatten each one with your palm to about 12 mm thick.
 5. Bake for 15 to 20 minutes, until the undersides are dry enough to lift a cookie gently and the tops are just starting to colour. Leave them to cool completely on the sheet, as they are crumbly while warm and firm up as they cool. They keep in a sealed container at room temperature for up to 4 days.
 6. The dough is dense, so press each mound down evenly before baking to help it cook through.

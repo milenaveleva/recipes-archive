@@ -31,13 +31,13 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: raw
-  - raw: 75 ml honey
+  - raw: 75 ml maple syrup
     quantity: 75
     unit: ml
-    item: honey
-    grams: 107.5
+    item: maple syrup
+    grams: 101.4
     milliliters: 75
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp ground flaxseed
@@ -68,73 +68,76 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 550
+    energyKcal: 126
+    energyKj: 528
     protein_g: 3.8
     fat_g: 6.7
     satFat_g: 1.3
-    carbs_g: 16
+    carbs_g: 14.3
     fiber_g: 1.6
-    sugar_g: 8.7
+    sugar_g: 6.4
     sodium_mg: 3
-    availableCarb_g: 14.4
+    availableCarb_g: 12.7
   glycemic:
-    gi: 59
-    gl: 8
-    giBand: medium
+    gi: 55
+    gl: 7
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: D
-    points: 14
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 11
-    nr: 27.2
-    lim: 16.2
+    nrf: 15.8
+    nr: 29.1
+    lim: 13.3
     penalties:
-      satFat: 4.9
-      freeSugar: 11.2
+      satFat: 5.1
+      freeSugar: 8.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 51
+        pct: 53
       - name: "rolled oats"
-        pct: 24
-      - name: "honey"
-        pct: 21
+        pct: 25
+      - name: "maple syrup"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 20
+    riboflavin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.342
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.484
     ratios:
       oligos: 0.484
-      fructose: 3.1
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.105
       gos_g: 0.041
-      excessFructose_g: 0.465
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -142,7 +145,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
@@ -156,6 +158,6 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Combine the oats, peanut butter, honey, flaxseed and vanilla in a bowl and work them together until completely even, using a sturdy spoon, a firm spatula or your hands; a stand mixer with the paddle makes this easiest. Then fold in the sprinkles.
+1. Combine the oats, peanut butter, syrup, flaxseed and vanilla in a bowl and work them together until completely even, using a sturdy spoon, a firm spatula or your hands; a stand mixer with the paddle makes this easiest. Then fold in the sprinkles.
 2. Roll the mixture into balls about 2.5 cm across; a small scoop helps. If it is too soft to shape, cover and chill it until firmer. Roll the finished balls in a few extra sprinkles if you like.
 3. Store in a sealed container in the fridge for up to a week, or freeze for up to a month.

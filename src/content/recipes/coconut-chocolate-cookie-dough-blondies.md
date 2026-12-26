@@ -25,12 +25,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 266 g honey
-    quantity: 266
+  - raw: 354 g light brown sugar, firmly packed
+    quantity: 354
     unit: g
-    item: honey
-    grams: 266
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 354
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp vanilla extract
@@ -85,75 +86,75 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 848
+    energyKcal: 225
+    energyKj: 943
     protein_g: 2
     fat_g: 12.2
     satFat_g: 4.1
-    carbs_g: 23.7
+    carbs_g: 28.9
     fiber_g: 1.4
-    sugar_g: 9.1
-    sodium_mg: 9
-    availableCarb_g: 22.3
+    sugar_g: 14.3
+    sodium_mg: 10
+    availableCarb_g: 27.5
   glycemic:
-    gi: 61
-    gl: 14
+    gi: 63
+    gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 29
   nutriScore:
     grade: E
-    points: 19
+    points: 21
     category: general
     version: "2023"
-    coverage: 0.8
+    coverage: 0.81
   inflammation:
-    score: 0.5
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 15.3
-    lim: 21.1
+    nrf: -11
+    nr: 13.6
+    lim: 24.5
     penalties:
-      satFat: 10.1
-      freeSugar: 10.8
+      satFat: 9.1
+      freeSugar: 15.3
       sodium: 0.2
-    coverage: 0.8
+    coverage: 0.81
     energySources:
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 26
+      - name: "light brown sugar"
+        pct: 24
       - name: "semisweet chocolate chunks"
-        pct: 21
-      - name: "brown rice flour"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 22
   processing:
-    minimallyProcessedPct: 78.9
-    ultraProcessedPct: 21.1
+    minimallyProcessedPct: 81
+    ultraProcessedPct: 19
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.429
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.096
     ratios:
       oligos: 0.096
-      fructose: 1.381
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.018
       gos_g: 0.01
-      excessFructose_g: 0.552
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -161,7 +162,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -181,7 +181,7 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 180 °C with a rack in the middle. Line a 23 cm square metal tin with baking paper, letting it hang over two sides, and grease the paper and tin.
 2. Heat the olive oil in a large microwave-safe bowl, covered loosely to stop it spattering, or melt it in a small pan on the hob and pour it into a bowl.
-3. Whisk in the honey and vanilla, then the eggs and the yolk, one at a time, until each is absorbed. Change to a large spatula and fold in the flour until only partly mixed, with some streaks of flour still showing. Add about three quarters of the chocolate and three quarters of the coconut and fold just until combined.
+3. Whisk in the brown sugar and vanilla, then the eggs and the yolk, one at a time, until each is absorbed. Change to a large spatula and fold in the flour until only partly mixed, with some streaks of flour still showing. Add about three quarters of the chocolate and three quarters of the coconut and fold just until combined.
 4. Spread the batter in the tin, then scatter the rest of the chocolate and coconut over the top. Bake for 25 to 35 minutes, until a toothpick pushed into the centre comes out with a few moist crumbs.
 5. Cool them in the tin set on a rack, then use the paper to lift them out and slice into 25 squares (5 rows by 5). Wrapped, they last 2 days at room temperature or a month in the freezer.
 6. To freeze, wrap each blondie in cling film and pack them into a zip-top bag with the air pressed out; they are good eaten straight from the freezer.

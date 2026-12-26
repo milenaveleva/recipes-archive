@@ -23,13 +23,13 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp honey
-    quantity: 1
+  - raw: 2 tsp sugar
+    quantity: 2
     unit: tsp
-    item: honey
-    grams: 6.3
-    milliliters: 4.92892
-    fdcId: 169640
+    item: sugar
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 30 g navel orange segments
@@ -59,19 +59,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 34
-    energyKj: 141
+    energyKcal: 50
+    energyKj: 209
     protein_g: 0.3
     fat_g: 0
     satFat_g: 0
-    carbs_g: 8.8
-    fiber_g: 0.8
-    sugar_g: 8
-    sodium_mg: 4
-    availableCarb_g: 8
+    carbs_g: 12.8
+    fiber_g: 0.7
+    sugar_g: 12
+    sodium_mg: 3
+    availableCarb_g: 12
   glycemic:
-    gi: 56
-    gl: 5
+    gi: 61
+    gl: 7
     giBand: medium
     glBand: low
     glBasis: portion
@@ -79,30 +79,30 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 4
+    points: 6
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 7
-    band: high
-    nrf: 54.2
-    nr: 85.5
-    lim: 31.3
+    score: 2
+    band: poor
+    nrf: 19.7
+    nr: 56.7
+    lim: 37
     penalties:
       satFat: 0.1
-      freeSugar: 30.8
-      sodium: 0.5
+      freeSugar: 36.7
+      sodium: 0.3
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 57
+      - name: "sugar"
+        pct: 71
       - name: "navel orange segments"
-        pct: 42
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -113,19 +113,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 1.013
+    load: 0.195
     ratios:
       oligos: 0.091
-      fructose: 0.967
+      fructose: 0.15
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.018
       gos_g: 0
-      excessFructose_g: 0.387
+      excessFructose_g: 0.06
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -136,6 +136,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -147,7 +148,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Put the basil and honey in the bottom of a tall glass and crush them together hard with a muddler, so the leaves release their oils.
+1. Put the basil and sugar in the bottom of a tall glass and crush them together hard with a muddler, so the leaves release their oils.
 2. Peel the orange, separate it into segments and pick out any seeds; drop two or three segments into the glass.
 3. Fill the glass with ice and top up with the sparkling water.
 4. Fresh basil is essential here; dried will not work.

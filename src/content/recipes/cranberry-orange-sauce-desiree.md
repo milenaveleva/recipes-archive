@@ -1,6 +1,6 @@
 ---
 title: Cranberry Orange Sauce
-description: Cranberries simmered in fresh orange juice with a cinnamon stick and vanilla until they burst into a loose, tart sauce, sweetened only lightly with honey.
+description: Cranberries simmered in fresh orange juice with a cinnamon stick and vanilla until they burst into a loose, tart sauce, sweetened only lightly with maple syrup.
 imageUrl: https://desireerd.com/wp-content/uploads/2017/12/CranberrySauce-3546.jpg
 imageAlt: Cranberry Orange Sauce
 source:
@@ -31,12 +31,13 @@ ingredients:
     fdcId: 169098
     matchConfidence: high
     cooking: boiled
-  - raw: 40 g honey
-    quantity: 40
-    unit: g
-    item: honey
+  - raw: 2 tbsp maple syrup
+    quantity: 2
+    unit: tbsp
+    item: maple syrup
     grams: 40
-    fdcId: 169640
+    milliliters: 29.5736
+    fdcId: 169661
     matchConfidence: high
     cooking: boiled
   - raw: ½ tsp vanilla extract
@@ -56,20 +57,20 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 35
-    energyKj: 144
+    energyKcal: 33
+    energyKj: 137
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 8.7
+    carbs_g: 8
     fiber_g: 0.9
-    sugar_g: 6.4
+    sugar_g: 5.5
     sodium_mg: 1
-    availableCarb_g: 7.8
+    availableCarb_g: 7.2
   glycemic:
-    gi: 57
+    gi: 54
     gl: 4
-    giBand: medium
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
@@ -81,27 +82,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 6
-    band: moderate
-    nrf: 42
-    nr: 73.5
-    lim: 31.5
+    score: 7
+    band: high
+    nrf: 50.9
+    nr: 78.9
+    lim: 27.9
     penalties:
       satFat: 0.1
-      freeSugar: 31.3
-      sodium: 0.1
+      freeSugar: 27.7
+      sodium: 0.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 35
       - name: "orange juice"
-        pct: 33
+        pct: 35
       - name: "cranberries"
-        pct: 30
+        pct: 32
+      - name: "maple syrup"
+        pct: 32
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -112,19 +113,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.804
+    load: 0.285
     ratios:
       oligos: 0.067
-      fructose: 0.771
+      fructose: 0.252
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.013
       gos_g: 0
-      excessFructose_g: 0.308
+      excessFructose_g: 0.101
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

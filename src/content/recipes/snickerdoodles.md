@@ -55,22 +55,22 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
+  - raw: 107 g light brown sugar
     group: Snickerdoodles
-    quantity: 80
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Snickerdoodles
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -92,14 +92,14 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1½ tbsp honey
+  - raw: 3 tbsp sugar
     group: Topping
-    quantity: 1.5
+    quantity: 3
     unit: tbsp
-    item: honey
-    grams: 28
-    milliliters: 22.1802
-    fdcId: 169640
+    item: sugar
+    grams: 41.4
+    milliliters: 44.3604
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 1/2 tbsp ground cinnamon
@@ -114,52 +114,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1040
+    energyKcal: 286
+    energyKj: 1197
     protein_g: 2.5
     fat_g: 12.5
     satFat_g: 1.9
-    carbs_g: 33.3
-    fiber_g: 1.4
-    sugar_g: 14.2
+    carbs_g: 42.2
+    fiber_g: 1.3
+    sugar_g: 23.1
     sodium_mg: 96
-    availableCarb_g: 31.9
+    availableCarb_g: 40.8
   glycemic:
-    gi: 64
-    gl: 20
+    gi: 65
+    gl: 27
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 81
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -1.1
-    nr: 15.8
-    lim: 16.8
+    nrf: -7.5
+    nr: 13.4
+    lim: 20.9
     penalties:
-      satFat: 3.8
-      freeSugar: 11.3
-      sodium: 1.7
+      satFat: 3.3
+      freeSugar: 16.1
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 40
+        pct: 35
       - name: "brown rice flour"
-        pct: 33
-      - name: "honey"
-        pct: 21
+        pct: 29
+      - name: "sugar"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,19 +172,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.257
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.065
     ratios:
       oligos: 0.065
-      fructose: 2.224
+      fructose: 0.001
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.003
       gos_g: 0.016
-      excessFructose_g: 0.89
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -192,7 +192,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -212,9 +211,9 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Whisk the flour, cream of tartar and baking soda together in a bowl.
-2. In a large bowl, beat the olive oil with the honey and honey on medium speed until well combined, scraping the bowl down now and then. Beat in the vanilla.
+2. In a large bowl, beat the olive oil with the brown sugar and sugar on medium speed until well combined, scraping the bowl down now and then. Beat in the vanilla.
 3. Add the eggs one at a time, beating each in fully, and keep beating until the mixture turns pale and starts to thicken. Add the dry ingredients in a few lots on low speed until you have an even dough. Cover and leave at cool room temperature for about 30 minutes to firm up.
-4. Set racks in the upper and lower thirds of the oven and heat it to 200°C (400°F). Line two baking sheets with parchment. Mix the topping honey and cinnamon in a small bowl.
-5. Shape the dough into balls of about 2 tablespoons each, roll them in the cinnamon honey until fully coated and set about six on each sheet, well apart. Do not flatten them.
+4. Set racks in the upper and lower thirds of the oven and heat it to 200°C (400°F). Line two baking sheets with parchment. Mix the topping sugar and cinnamon in a small bowl.
+5. Shape the dough into balls of about 2 tablespoons each, roll them in the cinnamon sugar until fully coated and set about six on each sheet, well apart. Do not flatten them.
 6. Bake for 8 to 10 minutes, swapping and turning the sheets halfway, until the tops have cracked and the edges are a shade darker but the middles still feel soft. Cool the sheets before baking the next batches. Kept airtight at room temperature, they last up to 4 days.
 7. Letting the dough rest for at least half an hour makes it much easier to roll into neat balls.

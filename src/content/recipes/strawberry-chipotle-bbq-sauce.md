@@ -61,12 +61,12 @@ ingredients:
     fdcId: 9000121
     matchConfidence: high
     cooking: boiled
-  - raw: 213 g honey
-    quantity: 213
+  - raw: 284 g light brown sugar
+    quantity: 284
     unit: g
-    item: honey
-    grams: 213
-    fdcId: 169640
+    item: light brown sugar
+    grams: 284
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 6 chipotle chillies in adobo sauce, chopped
@@ -116,73 +116,73 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 213
+    energyKcal: 65
+    energyKj: 273
     protein_g: 0.3
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 10.7
+    carbs_g: 14
     fiber_g: 0.4
-    sugar_g: 8.4
+    sugar_g: 11.8
     sodium_mg: 142
-    availableCarb_g: 10.2
+    availableCarb_g: 13.5
   glycemic:
-    gi: 59
-    gl: 6
+    gi: 62
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 6
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0.1
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 5.6
-    nr: 44.3
-    lim: 38.7
+    nrf: -6.3
+    nr: 34.1
+    lim: 40.4
     penalties:
-      satFat: 1
-      freeSugar: 25.6
-      sodium: 12.1
+      satFat: 0.8
+      freeSugar: 30.1
+      sodium: 9.5
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 40
+      - name: "light brown sugar"
+        pct: 53
       - name: "ketchup"
-        pct: 20
+        pct: 16
       - name: "garlic-infused olive oil"
-        pct: 11
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 69.5
-    ultraProcessedPct: 8.2
-    band: moderately-processed
+    minimallyProcessedPct: 76.2
+    ultraProcessedPct: 6.4
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.868
+    load: 2.046
     ratios:
       oligos: 1.685
-      fructose: 3.026
+      fructose: 0.723
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.324
       gos_g: 0.013
-      excessFructose_g: 0.454
+      excessFructose_g: 0.108
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -197,6 +197,7 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -210,6 +211,6 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the garlic-infused oil in a large saucepan over low-medium heat until it shimmers. Add the leek and spring onion greens and cook gently until soft.
-2. Add the strawberries, ketchup, honey, chipotles with their sauce, Worcestershire, mustard powder, garlic seasoning and pepper. Bring to the boil, then lower the heat and simmer for about 5 minutes, stirring now and then so the chipotles break up.
+2. Add the strawberries, ketchup, brown sugar, chipotles with their sauce, Worcestershire, mustard powder, garlic seasoning and pepper. Bring to the boil, then lower the heat and simmer for about 5 minutes, stirring now and then so the chipotles break up.
 3. Purée until smooth with a stick blender, or in a blender. It should be thick but still pourable; if it is too thin, simmer for another 5 minutes or so.
 4. Let it cool completely, then store in a sealed container in the fridge for up to 5 days.

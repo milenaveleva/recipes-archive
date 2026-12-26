@@ -43,12 +43,12 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: baked
-  - raw: 60 g honey
-    quantity: 60
+  - raw: 80 g sugar
+    quantity: 80
     unit: g
-    item: honey
-    grams: 60
-    fdcId: 169640
+    item: sugar
+    grams: 80
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 20 g cornstarch
@@ -80,27 +80,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 116
-    energyKj: 487
+    energyKcal: 132
+    energyKj: 554
     protein_g: 4.6
     fat_g: 4.6
     satFat_g: 2
-    carbs_g: 14.2
+    carbs_g: 18
     fiber_g: 0.6
-    sugar_g: 9
+    sugar_g: 12.8
     sodium_mg: 60
-    availableCarb_g: 13.6
+    availableCarb_g: 17.5
   glycemic:
-    gi: 58
-    gl: 8
+    gi: 62
+    gl: 11
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -111,21 +111,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.5
-    nr: 25
-    lim: 23.5
+    nrf: -4.7
+    nr: 21.7
+    lim: 26.4
     penalties:
-      satFat: 8.6
-      freeSugar: 12.6
-      sodium: 2.2
+      satFat: 7.6
+      freeSugar: 16.9
+      sodium: 2
     coverage: 1
     energySources:
+      - name: "sugar"
+        pct: 29
       - name: "dark chocolate"
-        pct: 26
+        pct: 23
       - name: "egg yolks"
-        pct: 21
-      - name: "honey"
-        pct: 20
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -133,24 +133,24 @@ nutrition:
     copper: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 59.7
-    ultraProcessedPct: 40.3
+    minimallyProcessedPct: 64.5
+    ultraProcessedPct: 35.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.667
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.134
     ratios:
       oligos: 0.122
-      fructose: 2.595
+      fructose: 0
       polyols: 0
       lactose: 0.023
     perServing:
       fructan_g: 0.023
       gos_g: 0.014
-      excessFructose_g: 0.389
+      excessFructose_g: 0
       lactose_g: 0.023
       sorbitol_g: 0
       mannitol_g: 0
@@ -158,7 +158,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -166,6 +165,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -181,7 +181,7 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 190°C (375°F) and grease 8 ramekins with olive oil.
 2. Chop the chocolate finely and put it in a bowl. Heat the milk in a saucepan until it boils.
-3. Meanwhile, beat the yolks and honey in a stand mixer with the whisk until pale, then mix in the cornstarch. Whisk about a third of the hot milk into the yolks to warm them, then whisk in the rest.
+3. Meanwhile, beat the yolks and sugar in a stand mixer with the whisk until pale, then mix in the cornstarch. Whisk about a third of the hot milk into the yolks to warm them, then whisk in the rest.
 4. Pour everything back into the pan and bring it to the boil, stirring, until it thickens into a pastry cream. Take it off the heat, stir in the chocolate until fully melted and let it cool to room temperature.
 5. Whip the egg whites to firm peaks and fold them gently into the cooled chocolate cream with a flexible spatula.
 6. Share the mixture between the ramekins and bake for 16 minutes. Serve at once, with a scoop of ice cream if you like.

@@ -59,20 +59,20 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 160 g honey
-    quantity: 160
+  - raw: 213 g light brown sugar
+    quantity: 213
     unit: g
-    item: honey
-    grams: 160
-    fdcId: 169640
+    item: light brown sugar
+    grams: 213
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -110,27 +110,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 665
+    energyKcal: 177
+    energyKj: 741
     protein_g: 2
     fat_g: 9.3
     satFat_g: 3.3
-    carbs_g: 19.6
+    carbs_g: 23.9
     fiber_g: 1.8
-    sugar_g: 11.8
-    sodium_mg: 46
-    availableCarb_g: 14.4
+    sugar_g: 16.1
+    sodium_mg: 47
+    availableCarb_g: 18.7
   glycemic:
-    gi: 63
-    gl: 9
+    gi: 65
+    gl: 12
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 62
   nutriScore:
     grade: E
-    points: 22
+    points: 24
     category: general
     version: "2023"
     coverage: 1
@@ -141,45 +141,45 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.6
-    nr: 23.8
-    lim: 26.3
+    nrf: -7.4
+    nr: 21.1
+    lim: 28.5
     penalties:
-      satFat: 10.3
-      freeSugar: 14.8
-      sodium: 1.3
+      satFat: 9.2
+      freeSugar: 18.1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "dark chocolate chips"
-        pct: 30
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 23
       - name: "brown rice flour"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 18
-    copper: 13
+    copper: 12
   processing:
-    minimallyProcessedPct: 69.9
-    ultraProcessedPct: 30.1
-    band: highly-processed
+    minimallyProcessedPct: 73
+    ultraProcessedPct: 27
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.124
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.022
     ratios:
       oligos: 0.022
-      fructose: 1.114
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0.006
-      excessFructose_g: 0.445
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -187,7 +187,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

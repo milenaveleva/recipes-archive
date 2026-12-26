@@ -26,12 +26,12 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 200 g honey
-    quantity: 200
+  - raw: 267 g light brown sugar
+    quantity: 267
     unit: g
-    item: honey
-    grams: 200
-    fdcId: 169640
+    item: light brown sugar
+    grams: 267
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 240 ml fresh orange juice
@@ -71,76 +71,76 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 93
-    energyKj: 390
+    energyKcal: 129
+    energyKj: 541
     protein_g: 0.6
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 24.4
-    fiber_g: 2
-    sugar_g: 20.2
-    sodium_mg: 2
-    availableCarb_g: 22.4
+    carbs_g: 32.7
+    fiber_g: 1.9
+    sugar_g: 28.5
+    sodium_mg: 3
+    availableCarb_g: 30.8
   glycemic:
-    gi: 60
-    gl: 14
+    gi: 63
+    gl: 20
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 17
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v6
     aromaticAdjustment: -0.02
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 14.2
-    nr: 47.6
-    lim: 33.3
+    nrf: -3.2
+    nr: 33.8
+    lim: 37
     penalties:
       satFat: 0.1
-      freeSugar: 33.1
+      freeSugar: 36.8
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 54
+      - name: "light brown sugar"
+        pct: 67
       - name: "cranberries"
-        pct: 19
+        pct: 13
       - name: "tangerines"
-        pct: 17
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 24
+    vitC: 23
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 6.93
+    load: 1.164
     ratios:
       oligos: 0.155
-      fructose: 6.853
+      fructose: 1.086
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.031
       gos_g: 0
-      excessFructose_g: 1.028
+      excessFructose_g: 0.163
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -151,6 +151,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -165,7 +166,7 @@ updatedAt: "2026-12-25"
 
 ## Method
 
-1. In a non-reactive saucepan, combine 240 ml of the water with the honey and orange juice, then add the tangerine slices.
+1. In a non-reactive saucepan, combine 240 ml of the water with the brown sugar and orange juice, then add the tangerine slices.
 2. Bring it to the boil over medium-high heat, lower the heat, set the lid ajar and let it bubble gently for about an hour, until the peel is tender.
 3. Pour in the rest of the water, add the cranberries and ginger and simmer for roughly 10 minutes more, until the berries burst.
 4. Let the sauce cool before serving. It keeps in a sealed container in the fridge for up to 4 days; let it come back to room temperature before it goes to the table.

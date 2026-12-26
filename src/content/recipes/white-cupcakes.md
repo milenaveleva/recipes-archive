@@ -94,12 +94,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 223 g honey
-    quantity: 223
+  - raw: 297 g sugar
+    quantity: 297
     unit: g
-    item: honey
-    grams: 223
-    fdcId: 169640
+    item: sugar
+    grams: 297
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp vanilla extract
@@ -113,75 +113,75 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 564
+    energyKcal: 154
+    energyKj: 646
     protein_g: 1.8
     fat_g: 6
     satFat_g: 0.9
-    carbs_g: 19.1
+    carbs_g: 23.8
     fiber_g: 0.5
-    sugar_g: 8.3
-    sodium_mg: 75
-    availableCarb_g: 18.6
+    sugar_g: 13
+    sodium_mg: 74
+    availableCarb_g: 23.3
   glycemic:
-    gi: 63
-    gl: 12
+    gi: 65
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 8
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -1.3
-    nr: 15.8
-    lim: 17.1
+    nrf: -7.6
+    nr: 13.4
+    lim: 21
     penalties:
-      satFat: 3.3
-      freeSugar: 11.4
-      sodium: 2.4
+      satFat: 2.9
+      freeSugar: 16
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 31
+      - name: "sugar"
+        pct: 31
       - name: "brown rice flour"
-        pct: 29
-      - name: "honey"
-        pct: 21
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 20
   processing:
-    minimallyProcessedPct: 95.6
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 3.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.254
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.091
     ratios:
       oligos: 0.088
-      fructose: 1.208
+      fructose: 0.002
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.013
       gos_g: 0.014
-      excessFructose_g: 0.483
+      excessFructose_g: 0.001
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
@@ -189,7 +189,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -214,7 +213,7 @@ createdAt: "2026-12-25"
 1. Set a rack in the centre of the oven and heat it to 180°C. Put paper cases in two 12-hole muffin tins.
 2. Stir the lemon juice into the milk and leave it for about 5 minutes until it thickens slightly, then whisk in the egg whites and the whole egg until evenly mixed.
 3. In another bowl, whisk the flour, cornstarch, baking powder and baking soda so they are well blended and lump-free.
-4. With an electric mixer on medium-high (or a stand mixer with the paddle), beat the olive oil for about 3 minutes until completely smooth, scraping the bowl down now and then. Add the honey a little at a time and keep beating for about 4 minutes until light and airy, then mix in the vanilla.
+4. With an electric mixer on medium-high (or a stand mixer with the paddle), beat the olive oil for about 3 minutes until completely smooth, scraping the bowl down now and then. Add the sugar a little at a time and keep beating for about 4 minutes until light and airy, then mix in the vanilla.
 5. Add the dry mix and the milk mixture to the creamed olive oil in three alternating additions, beating after each until smooth.
 6. Share the batter between the paper cases and bake for 15 to 20 minutes, turning the tins halfway, until the tops bounce back under a light touch and a skewer comes out with just a few moist crumbs.
 7. Leave the tins on a wire rack for 5 minutes, then lift the cupcakes out and let them cool standing up.

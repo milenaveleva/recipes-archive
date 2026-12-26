@@ -1,5 +1,5 @@
 ---
-title: Spiced Honey Cookies
+title: Spiced Molasses Cookies
 description: Soft, crackle-topped cookies warmly spiced with cinnamon, nutmeg and ginger.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/molasses_cookies.2e16d0ba.fill-720x400.jpg
 imageAlt: Spiced Honey Cookies
@@ -25,12 +25,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 220 g honey
+  - raw: 220 g white sugar
     quantity: 220
     unit: g
-    item: honey
+    item: white sugar
     grams: 220
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -40,12 +40,12 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
+  - raw: 80 g molasses
     quantity: 80
     unit: g
-    item: honey
+    item: molasses
     grams: 80
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: baked
   - raw: 300 g brown rice flour
@@ -94,76 +94,76 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 460
-    protein_g: 1
+    energyKcal: 116
+    energyKj: 484
+    protein_g: 0.9
     fat_g: 5
     satFat_g: 0.7
-    carbs_g: 16.5
+    carbs_g: 17.6
     fiber_g: 0.5
-    sugar_g: 8.2
+    sugar_g: 9.3
     sodium_mg: 28
-    availableCarb_g: 16
+    availableCarb_g: 17.1
   glycemic:
-    gi: 63
-    gl: 10
+    gi: 65
+    gl: 11
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 88
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v6
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: -4.4
-    nr: 15.1
-    lim: 19.4
+    nrf: -3.6
+    nr: 16.8
+    lim: 20.4
     penalties:
-      satFat: 3.4
-      freeSugar: 14.9
+      satFat: 3.2
+      freeSugar: 16.1
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 34
       - name: "brown rice flour"
-        pct: 33
-      - name: "honey"
-        pct: 28
+        pct: 32
+      - name: "white sugar"
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 19
+    manganese: 20
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.312
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.073
     ratios:
       oligos: 0.028
-      fructose: 1.298
+      fructose: 0.059
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0.007
-      excessFructose_g: 0.519
+      excessFructose_g: 0.023
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -191,7 +191,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the oil, both measures of honey and the egg together in a large bowl until smooth.
+1. Whisk the oil, the white sugar, the molasses and the egg together in a large bowl until smooth.
 2. Add the flour, baking powder and spices and stir until it comes together as a dough. Cover and chill for at least an hour, until firm.
 3. Heat the oven to 180 °C and line a large baking tray with baking paper.
 4. Roll the dough into 30 walnut-sized balls and space them about 5 cm apart on the tray; leave them unflattened, as they spread in the oven.

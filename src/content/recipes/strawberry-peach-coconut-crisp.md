@@ -46,14 +46,14 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: baked
-  - raw: 1 tbsp honey
+  - raw: 2 tbsp sugar
     group: Fruit Filling
-    quantity: 1
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 6 1/4 tbsp olive oil
@@ -66,13 +66,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 120 g honey
+  - raw: 160 g light brown sugar
     group: Crisp Topping
-    quantity: 120
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 96 g brown rice flour
@@ -115,59 +115,59 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1231
-    protein_g: 3.2
+    energyKcal: 333
+    energyKj: 1392
+    protein_g: 3.1
     fat_g: 13.6
     satFat_g: 3.2
-    carbs_g: 43.7
+    carbs_g: 52.6
     fiber_g: 4.1
-    sugar_g: 22.4
-    sodium_mg: 4
-    availableCarb_g: 39.4
+    sugar_g: 31.4
+    sodium_mg: 5
+    availableCarb_g: 48.4
   glycemic:
-    gi: 58
-    gl: 23
+    gi: 60
+    gl: 29
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 49
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v6
   balance:
-    score: 4
-    band: low
-    nrf: 27.1
-    nr: 42.4
-    lim: 15.3
+    score: 2
+    band: poor
+    nrf: 18.3
+    nr: 37.3
+    lim: 19
     penalties:
-      satFat: 5.4
-      freeSugar: 9.8
+      satFat: 4.8
+      freeSugar: 14.1
       sodium: 0.1
     coverage: 0.99
     energySources:
       - name: "olive oil"
-        pct: 32
-      - name: "honey"
-        pct: 18
+        pct: 28
+      - name: "light brown sugar"
+        pct: 23
       - name: "brown rice flour"
-        pct: 15
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 61
     manganese: 45
     vitE: 15
-    copper: 14
+    copper: 13
     magnesium: 11
   processing:
     minimallyProcessedPct: 100
@@ -175,19 +175,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 10.161
+    load: 4.153
     ratios:
       oligos: 0.846
-      fructose: 9.42
+      fructose: 3.413
       polyols: 0.318
       lactose: 0
     perServing:
       fructan_g: 0.161
       gos_g: 0.037
-      excessFructose_g: 1.413
+      excessFructose_g: 0.512
       lactose_g: 0
       sorbitol_g: 0.09
       mannitol_g: 0.037
@@ -195,7 +195,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -216,8 +215,8 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Put a rack in the centre of the oven and heat it to 190°C (375°F). Grease a 24 cm (9 1/2 inch) deep ceramic or glass pie dish.
-2. Combine the peaches and strawberries in a large bowl, sprinkle over the cornstarch and honey and fold until evenly coated. Leave to stand while you make the topping.
-3. For the topping, mix the olive oil and honey in a bowl, then add the flour, oats and cinnamon and rub together with your fingers until it forms damp crumbs. Fold in the coconut flakes and squeeze the mixture into small clumps.
+2. Combine the peaches and strawberries in a large bowl, sprinkle over the cornstarch and sugar and fold until evenly coated. Leave to stand while you make the topping.
+3. For the topping, mix the olive oil and brown sugar in a bowl, then add the flour, oats and cinnamon and rub together with your fingers until it forms damp crumbs. Fold in the coconut flakes and squeeze the mixture into small clumps.
 4. Scrape the fruit into the dish and scatter the topping evenly over it. Bake for 30 to 35 minutes, until the fruit bubbles at the edges and the topping is golden.
 5. Let it settle for 5 minutes before serving warm or at room temperature. It is best on the day; covered loosely with foil it keeps overnight, though the topping softens a little.
 6. Unsweetened shredded coconut works if you cannot find broad flakes; the crunch is just a little finer. Avoid sweetened coconut here.

@@ -30,12 +30,13 @@ ingredients:
     fdcId: 9000117
     matchConfidence: medium
     cooking: raw
-  - raw: 105 g honey
-    quantity: 105
-    unit: g
-    item: honey
-    grams: 105
-    fdcId: 169640
+  - raw: 80 ml maple syrup
+    quantity: 80
+    unit: ml
+    item: maple syrup
+    grams: 108.2
+    milliliters: 80
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 40 g quick oats
@@ -73,27 +74,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 678
-    energyKj: 2838
-    protein_g: 28
+    energyKcal: 669
+    energyKj: 2799
+    protein_g: 27.9
     fat_g: 43.2
     satFat_g: 8.5
-    carbs_g: 57.1
-    fiber_g: 10.6
-    sugar_g: 27.7
-    sodium_mg: 205
-    availableCarb_g: 42.5
+    carbs_g: 53.6
+    fiber_g: 10.5
+    sugar_g: 22.5
+    sodium_mg: 207
+    availableCarb_g: 39.1
   glycemic:
-    gi: 43
-    gl: 18
+    gi: 39
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 61
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -104,56 +105,56 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.4
-    nr: 31
-    lim: 15.6
+    nrf: 17.6
+    nr: 31.9
+    lim: 14.3
     penalties:
       satFat: 6.3
-      freeSugar: 8
+      freeSugar: 6.6
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 63
-      - name: "honey"
-        pct: 12
-      - name: "pea protein powder"
-        pct: 8
+        pct: 64
+      - name: "maple syrup"
+        pct: 11
+      - name: "dark chocolate chips"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 163
-    thiamin: 84
-    manganese: 69
-    phosphorus: 52
+    manganese: 103
+    thiamin: 86
+    riboflavin: 57
+    phosphorus: 51
     iron: 43
-    zinc: 38
-    riboflavin: 32
-    magnesium: 32
+    zinc: 41
+    magnesium: 34
     niacin: 29
-    calcium: 27
+    calcium: 29
     folate: 20
     pantothenicAcid: 13
-    potassium: 11
+    potassium: 12
   processing:
-    minimallyProcessedPct: 83.4
-    ultraProcessedPct: 16.6
+    minimallyProcessedPct: 83.2
+    ultraProcessedPct: 16.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 11.443
+    load: 4.648
     ratios:
       oligos: 4.624
-      fructose: 9.131
+      fructose: 0.049
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.608
       gos_g: 0.78
-      excessFructose_g: 1.37
+      excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -161,7 +162,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -182,7 +182,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Line a 10 × 20 cm loaf tin with a strip of baking paper that overhangs the long sides.
-2. Stir together the dry ingredients in a bowl. Work in the tahini, honey, peppermint extract and chocolate chips with a fork, then finish by hand until the dough holds together evenly.
+2. Stir together the dry ingredients in a bowl. Work in the tahini, maple syrup, peppermint extract and chocolate chips with a fork, then finish by hand until the dough holds together evenly.
 3. Press the dough firmly and flat into the tin and freeze for at least an hour.
 4. Lift the slab out by the paper and cut it into 4 large bars.
 5. Stored frozen in a sealed bag they keep for about 3 months; give a bar 5–30 minutes at room temperature so the tahini softens before eating.

@@ -50,20 +50,20 @@ ingredients:
     fdcId: 84006159
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
-    quantity: 80
+  - raw: 107 g light brown sugar
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 74 g honey
-    quantity: 74
+  - raw: 99 g sugar
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -111,78 +111,78 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 984
-    protein_g: 2.9
+    energyKcal: 259
+    energyKj: 1084
+    protein_g: 2.8
     fat_g: 12.8
     satFat_g: 3.1
-    carbs_g: 29.9
+    carbs_g: 35.5
     fiber_g: 2.2
-    sugar_g: 12.3
+    sugar_g: 17.8
     sodium_mg: 103
-    availableCarb_g: 27.8
+    availableCarb_g: 33.4
   glycemic:
-    gi: 60
-    gl: 17
+    gi: 62
+    gl: 21
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 65
   nutriScore:
     grade: D
-    points: 13
+    points: 15
     category: general
     version: "2023"
-    coverage: 0.91
+    coverage: 0.92
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 2.4
-    nr: 20.1
-    lim: 17.7
+    nrf: -2.7
+    nr: 18
+    lim: 20.7
     penalties:
-      satFat: 6.7
-      freeSugar: 9.1
-      sodium: 1.9
-    coverage: 0.91
+      satFat: 6.1
+      freeSugar: 12.9
+      sodium: 1.7
+    coverage: 0.92
     energySources:
       - name: "canola oil"
-        pct: 31
+        pct: 28
       - name: "brown rice flour"
-        pct: 20
-      - name: "honey"
-        pct: 14
+        pct: 18
+      - name: "light brown sugar"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 31
-    copper: 15
+    manganese: 30
+    copper: 14
     vitE: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 87.7
-    ultraProcessedPct: 12.3
+    minimallyProcessedPct: 88.9
+    ultraProcessedPct: 11.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.056
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.499
     ratios:
       oligos: 0.499
-      fructose: 3.806
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.097
       gos_g: 0.012
-      excessFructose_g: 0.571
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -190,7 +190,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

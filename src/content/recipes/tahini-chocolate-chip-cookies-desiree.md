@@ -1,6 +1,6 @@
 ---
 title: Tahini Chocolate Chip Cookies
-description: Soft tahini cookies sweetened with honey and studded with dark chocolate, made with just a little flour.
+description: Soft tahini cookies sweetened with maple syrup and studded with dark chocolate, made with just a little flour and finished with flaky salt.
 imageUrl: https://desireerd.com/wp-content/uploads/2024/08/Tahini-Choco-Chip-Cookies-2880.jpg
 imageAlt: Tahini Chocolate Chip Cookies
 source:
@@ -23,12 +23,13 @@ ingredients:
     fdcId: 169410
     matchConfidence: medium
     cooking: baked
-  - raw: 105 g honey
-    quantity: 105
-    unit: g
-    item: honey
-    grams: 105
-    fdcId: 169640
+  - raw: 80 ml maple syrup
+    quantity: 80
+    unit: ml
+    item: maple syrup
+    grams: 108.2
+    milliliters: 80
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -59,27 +60,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 144
-    energyKj: 602
+    energyKcal: 142
+    energyKj: 593
     protein_g: 3.1
     fat_g: 8.9
     satFat_g: 2.3
-    carbs_g: 14.4
+    carbs_g: 13.7
     fiber_g: 2
-    sugar_g: 6.2
+    sugar_g: 5.1
     sodium_mg: 11
-    availableCarb_g: 12.4
+    availableCarb_g: 11.6
   glycemic:
-    gi: 53
-    gl: 7
+    gi: 50
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 80
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -88,48 +89,49 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.4
-    nr: 24.2
-    lim: 16.8
+    nrf: 9.6
+    nr: 25
+    lim: 15.4
     penalties:
-      satFat: 7.9
-      freeSugar: 8.5
-      sodium: 0.3
+      satFat: 8.1
+      freeSugar: 7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 53
+        pct: 54
       - name: "dark chocolate (70–85 %)"
         pct: 23
-      - name: "honey"
+      - name: "brown rice flour"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 36
-    manganese: 21
+    manganese: 29
     thiamin: 14
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 76.9
-    ultraProcessedPct: 23.1
+    minimallyProcessedPct: 76.6
+    ultraProcessedPct: 23.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.424
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.798
     ratios:
       oligos: 0.794
-      fructose: 2.027
+      fructose: 0.009
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.102
       gos_g: 0.136
-      excessFructose_g: 0.304
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -137,7 +139,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -153,7 +154,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 175 °C and line a baking tray with baking paper.
-2. Whisk the tahini, honey and vanilla together in a bowl until smooth.
+2. Whisk the tahini, maple syrup and vanilla together in a bowl until smooth.
 3. Stir in the flour just until no dry patches remain, then fold through the chocolate.
 4. Drop level tablespoons of dough onto the tray, press each one down to about 1 cm thick.
 5. Bake for 9–12 minutes, taking them out while the tops are only just dry and the edges are starting to colour; they firm up as they cool.

@@ -1,6 +1,6 @@
 ---
 title: Cacao Peanut Butter Smoothie Bowl
-description: A thick blended bowl of banana, peanut butter and raw cacao, sweetened with a touch of honey.
+description: A thick blended bowl of banana, peanut butter and raw cacao, sweetened with a touch of maple syrup.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Smoothie_bowl.2e16d0ba.fill-720x400.jpg
 imageAlt: Cacao Peanut Butter Smoothie Bowl
 source:
@@ -33,13 +33,13 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 1 tsp maple syrup
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: maple syrup
+    grams: 6.7
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 25 g peanut butter
@@ -70,19 +70,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1381
+    energyKcal: 326
+    energyKj: 1363
     protein_g: 8.4
     fat_g: 15.6
     satFat_g: 3.2
-    carbs_g: 45.2
+    carbs_g: 43.8
     fiber_g: 5
-    sugar_g: 25
+    sugar_g: 23.2
     sodium_mg: 49
-    availableCarb_g: 40.2
+    availableCarb_g: 38.8
   glycemic:
-    gi: 57
-    gl: 23
+    gi: 56
+    gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
@@ -101,17 +101,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
-    nr: 32.1
-    lim: 9
+    nrf: 24.8
+    nr: 32.8
+    lim: 8
     penalties:
-      satFat: 4.8
-      freeSugar: 3.5
-      sodium: 0.6
+      satFat: 4.9
+      freeSugar: 2.5
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 45
+        pct: 46
       - name: "banana"
         pct: 27
       - name: "oat milk"
@@ -119,39 +119,39 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 44
+    manganese: 52
     copper: 36
     vitB6: 29
     niacin: 27
-    magnesium: 21
+    magnesium: 22
     vitE: 19
+    riboflavin: 17
     pantothenicAcid: 14
     phosphorus: 13
     potassium: 12
+    thiamin: 11
     folate: 11
+    zinc: 11
     vitC: 10
-    thiamin: 10
-    riboflavin: 10
-    zinc: 10
   processing:
-    minimallyProcessedPct: 83.5
-    ultraProcessedPct: 16.5
+    minimallyProcessedPct: 83.3
+    ultraProcessedPct: 16.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.891
+    load: 2.663
     ratios:
       oligos: 2.663
-      fructose: 2.457
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.55
       gos_g: 0.081
-      excessFructose_g: 0.368
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -159,7 +159,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

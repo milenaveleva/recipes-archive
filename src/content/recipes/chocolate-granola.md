@@ -41,14 +41,15 @@ ingredients:
     matchConfidence: medium
     cooking: baked
     proxyOk: true
-  - raw: 120 ml honey
+  - raw: 120 ml brown rice syrup
     quantity: 120
     unit: ml
-    item: honey
-    grams: 171.9
+    item: brown rice syrup
+    grams: 167.4
     milliliters: 120
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169660
+    matchConfidence: medium
+    proxyOk: true
     cooking: baked
   - raw: 21 g Dutch-process cocoa powder
     quantity: 21
@@ -78,56 +79,56 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 521
-    protein_g: 2.6
+    energyKcal: 125
+    energyKj: 523
+    protein_g: 3.1
     fat_g: 5.8
     satFat_g: 1
-    carbs_g: 17.1
+    carbs_g: 16
     fiber_g: 2
-    sugar_g: 7.3
-    sodium_mg: 1
-    availableCarb_g: 15.1
+    sugar_g: 6.2
+    sodium_mg: 4
+    availableCarb_g: 14
   glycemic:
-    gi: 59
-    gl: 9
+    gi: 60
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 53
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v6
   balance:
-    score: 2
-    band: poor
-    nrf: 16.8
-    nr: 32.3
-    lim: 15.5
+    score: 3
+    band: low
+    nrf: 21.1
+    nr: 34.9
+    lim: 13.8
     penalties:
       satFat: 4.1
-      freeSugar: 11.3
-      sodium: 0
+      freeSugar: 9.6
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 38
-      - name: "honey"
+      - name: "brown rice syrup"
         pct: 21
       - name: "safflower oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 13
+    copper: 14
     vitE: 11
   processing:
     minimallyProcessedPct: 100
@@ -135,19 +136,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.136
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.324
     ratios:
       oligos: 0.324
-      fructose: 2.974
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.056
       gos_g: 0.041
-      excessFructose_g: 0.446
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -155,7 +156,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -173,7 +173,7 @@ createdAt: "2026-12-25"
 
 1. Set a shelf in the centre of the oven and heat it to 150°C.
 2. Combine the oats, almonds and cacao nibs in a large bowl.
-3. In a saucepan, whisk the honey, cocoa and oil together and bring them to a simmer, whisking often, until smooth. Pour this over the oat mixture, fold thoroughly with a large spatula so everything is coated, then stir in the vanilla.
+3. In a saucepan, whisk the syrup, cocoa and oil together and bring them to a simmer, whisking often, until smooth. Pour this over the oat mixture, fold thoroughly with a large spatula so everything is coated, then stir in the vanilla.
 4. Spread the granola evenly on a rimmed baking tray and bake for 30–35 minutes, tossing it once, until it is starting to feel dry.
 5. Let it cool on the tray on a rack. It keeps for up to a month in an airtight jar; eat it with oat milk, over yoghurt or straight from the jar.
 6. Cacao nibs are not always stocked in shops, so you may need to order them ahead.

@@ -41,12 +41,13 @@ ingredients:
     fdcId: 2003594
     matchConfidence: medium
     cooking: boiled
-  - raw: 28 g honey
-    quantity: 28
-    unit: g
-    item: honey
-    grams: 28
-    fdcId: 169640
+  - raw: 2 tbsp sugar
+    quantity: 2
+    unit: tbsp
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 1 g orange zest (optional)
@@ -97,24 +98,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 28
-    energyKj: 118
-    protein_g: 0.2
+    energyKcal: 29
+    energyKj: 123
+    protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 7.1
-    fiber_g: 0.5
-    sugar_g: 4.7
+    carbs_g: 7.4
+    fiber_g: 0.4
+    sugar_g: 5
     sodium_mg: 1
-    availableCarb_g: 6.6
+    availableCarb_g: 6.9
   glycemic:
-    gi: 54
+    gi: 56
     gl: 4
-    giBand: low
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 38
   nutriScore:
     grade: C
     points: 3
@@ -128,19 +129,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.6
-    nr: 20.2
-    lim: 12.6
+    nrf: 5
+    nr: 18.9
+    lim: 13.9
     penalties:
       satFat: 0.2
-      freeSugar: 12.3
+      freeSugar: 13.7
       sodium: 0.1
     coverage: 0.61
     energySources:
       - name: "dried cranberries"
-        pct: 55
-      - name: "honey"
-        pct: 19
+        pct: 53
+      - name: "sugar"
+        pct: 23
       - name: "blueberries"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,16 +155,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.239
+    load: 0.012
     ratios:
       oligos: 0.003
-      fructose: 0.238
+      fructose: 0.011
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.095
+      excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -171,7 +172,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -192,7 +192,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the cranberries, blueberries, cranberry juice, honey, orange zest and cinnamon in a small pan and bring to the boil.
+1. Put the cranberries, blueberries, cranberry juice, sugar, orange zest and cinnamon in a small pan and bring to the boil.
 2. Lower the heat, cover and simmer for about 10 minutes, until the blueberries start to burst.
 3. Stir the rice flour and water into a smooth paste, then trickle it into the pan while stirring and keep stirring for about 1½ minutes until the sauce thickens. Stir in the lime juice.
 4. Let it cool in a covered container, then refrigerate until needed.

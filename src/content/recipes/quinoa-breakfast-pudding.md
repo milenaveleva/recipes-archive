@@ -58,13 +58,13 @@ ingredients:
     fdcId: 91006087
     matchConfidence: high
     cooking: raw
-  - raw: 2 tsp honey
+  - raw: 2 tsp maple syrup
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: maple syrup
+    grams: 13.3
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 18 g passion fruit pulp (from 1 passion fruit)
@@ -78,19 +78,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 631
+    energyKcal: 147
+    energyKj: 614
     protein_g: 4
     fat_g: 4.5
     satFat_g: 0.5
-    carbs_g: 25.2
-    fiber_g: 2.9
-    sugar_g: 10.8
+    carbs_g: 23.8
+    fiber_g: 2.8
+    sugar_g: 9
     sodium_mg: 38
-    availableCarb_g: 22.3
+    availableCarb_g: 21
   glycemic:
-    gi: 61
-    gl: 13
+    gi: 59
+    gl: 12
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -109,12 +109,12 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 38
-    lim: 10.4
+    nrf: 31.3
+    nr: 39.6
+    lim: 8.3
     penalties:
       satFat: 1.6
-      freeSugar: 7.7
+      freeSugar: 5.5
       sodium: 1.1
     coverage: 1
     energySources:
@@ -122,37 +122,38 @@ nutrition:
         pct: 30
       - name: "oat milk"
         pct: 29
-      - name: "honey"
-        pct: 14
+      - name: "maple syrup"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 23
+    manganese: 32
     copper: 22
+    magnesium: 13
     vitE: 12
-    magnesium: 12
+    riboflavin: 12
     thiamin: 11
     phosphorus: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 71.4
-    ultraProcessedPct: 28.6
+    minimallyProcessedPct: 70.6
+    ultraProcessedPct: 29.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.828
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.656
     ratios:
       oligos: 0.615
-      fructose: 2.439
+      fructose: 0
       polyols: 0.081
       lactose: 0
     perServing:
       fructan_g: 0.099
       gos_g: 0.084
-      excessFructose_g: 0.366
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.012
@@ -185,7 +186,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Stir the quinoa flakes, oat milk, ground linseed, sunflower seeds, almond flour and honey together in a bowl until evenly mixed.
+1. Stir the quinoa flakes, oat milk, ground linseed, sunflower seeds, almond flour and maple syrup together in a bowl until evenly mixed.
 2. Cover and leave in the fridge overnight.
 3. Spoon into two bowls in the morning and top with the passion fruit pulp.
 4. Raspberries, strawberries, blueberries or kiwi fruit work as the topping too.

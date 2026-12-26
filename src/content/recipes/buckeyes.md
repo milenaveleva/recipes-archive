@@ -42,12 +42,13 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: 152 g honey
-    quantity: 152
+  - raw: 203 g powdered sugar, sifted
+    quantity: 203
     unit: g
-    item: honey
-    grams: 152
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 203
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 225 g semisweet chocolate, finely chopped
@@ -61,73 +62,73 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 605
+    energyKcal: 158
+    energyKj: 660
     protein_g: 2.7
     fat_g: 10.4
     satFat_g: 2.6
-    carbs_g: 12.9
+    carbs_g: 16
     fiber_g: 1
-    sugar_g: 6.1
+    sugar_g: 9
     sodium_mg: 3
-    availableCarb_g: 12
+    availableCarb_g: 15.1
   glycemic:
-    gi: 57
-    gl: 7
+    gi: 60
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 42
+    measuredGiPct: 0
   nutriScore:
     grade: E
-    points: 20
+    points: 21
     category: general
     version: "2023"
-    coverage: 0.68
+    coverage: 0.7
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 1.6
-    nr: 20.8
-    lim: 19.2
+    nrf: -3.8
+    nr: 18.9
+    lim: 22.6
     penalties:
-      satFat: 8.9
-      freeSugar: 10.2
+      satFat: 8.2
+      freeSugar: 14.4
       sodium: 0.1
-    coverage: 0.68
+    coverage: 0.7
     energySources:
       - name: "creamy peanut butter"
-        pct: 43
+        pct: 39
       - name: "semisweet chocolate"
-        pct: 30
-      - name: "extra virgin olive oil"
-        pct: 15
+        pct: 27
+      - name: "powdered sugar"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 70.5
-    ultraProcessedPct: 29.5
+    minimallyProcessedPct: 72.9
+    ultraProcessedPct: 27.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.227
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.246
     ratios:
       oligos: 0.246
-      fructose: 2.104
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.064
       gos_g: 0.01
-      excessFructose_g: 0.316
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -135,7 +136,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -149,7 +149,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Line a rimmed baking tray with baking paper and clear a space in the freezer big enough for it.
-2. With an electric mixer, beat the peanut butter, butter and vanilla in a large bowl until completely smooth, then add the honey gradually and beat until it comes together.
+2. With an electric mixer, beat the peanut butter, butter and vanilla in a large bowl until completely smooth, then add the powdered sugar gradually and beat until it comes together.
 3. Shape the mixture into balls about 2.5 cm across, set them on the tray and freeze for about 30 minutes, until firm enough to keep their shape when picked up.
 4. Melt the chocolate in a bowl over simmering water or in the microwave, stir it smooth and pour it into a small, deep bowl.
 5. Spear each ball halfway with a toothpick, dip it about halfway into the chocolate, let the excess drip off and set it back on the tray. Chill until the chocolate is hard, then smooth over the toothpick holes with a damp fingertip.

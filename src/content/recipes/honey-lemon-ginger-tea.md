@@ -53,61 +53,63 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp honey
-    quantity: 0.5
+  - raw: 1 tsp sugar
+    quantity: 1
     unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 23
-    energyKj: 98
+    energyKcal: 32
+    energyKj: 133
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
-    carbs_g: 6.5
+    carbs_g: 8.6
     fiber_g: 0.1
-    sugar_g: 5.8
+    sugar_g: 7.9
     sodium_mg: 8
-    availableCarb_g: 6.4
+    availableCarb_g: 8.5
   glycemic:
-    gi: 54
-    gl: 3
-    giBand: low
+    gi: 58
+    gl: 5
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.3
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 3
-    nr: 54.1
-    lim: 51
+    nrf: -11.2
+    nr: 39.3
+    lim: 50.5
     penalties:
       satFat: 0.1
-      freeSugar: 49.5
-      sodium: 1.4
+      freeSugar: 49.3
+      sodium: 1
     coverage: 1
     energySources:
+      - name: "sugar"
+        pct: 56
       - name: "honey"
-        pct: 85
+        pct: 33
       - name: "lemon juice"
-        pct: 15
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -116,19 +118,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.913
+    load: 0.51
     ratios:
       oligos: 0.027
-      fructose: 0.899
+      fructose: 0.497
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0
-      excessFructose_g: 0.36
+      excessFructose_g: 0.199
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -138,6 +140,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -151,5 +154,5 @@ createdAt: "2026-12-25"
 
 1. Put the water and ginger in a non-reactive saucepan, bring to a gentle simmer over medium heat and let it bubble for 3 minutes.
 2. Take it off the heat and pour it through a strainer into a large mug.
-3. Stir in the lemon juice, honey and honey until they dissolve, and drink while hot.
+3. Stir in the lemon juice, honey and sugar until they dissolve, and drink while hot.
 4. A sharp rasp grater makes short work of fibrous fresh ginger.

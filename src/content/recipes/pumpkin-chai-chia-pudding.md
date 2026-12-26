@@ -1,6 +1,6 @@
 ---
 title: Pumpkin Chai Chia Pudding
-description: Chia seeds set overnight in almond milk whisked with pumpkin, honey and warm chai spices, topped with chopped pecans and a drizzle of coconut cream.
+description: Chia seeds set overnight in almond milk whisked with pumpkin, maple syrup and warm chai spices, topped with chopped pecans and a drizzle of coconut cream.
 imageUrl: https://desireerd.com/wp-content/uploads/2015/11/pumpkin-chai-chia-pudding.jpg
 imageAlt: Pumpkin Chai Chia Pudding
 source:
@@ -32,12 +32,13 @@ ingredients:
     fdcId: 86000422
     matchConfidence: medium
     cooking: raw
-  - raw: 40 g honey
-    quantity: 40
-    unit: g
-    item: honey
+  - raw: 2 tbsp maple syrup
+    quantity: 2
+    unit: tbsp
+    item: maple syrup
     grams: 40
-    fdcId: 169640
+    milliliters: 29.5736
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp vanilla extract
@@ -116,24 +117,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1226
-    protein_g: 5.3
+    energyKcal: 284
+    energyKj: 1189
+    protein_g: 5.2
     fat_g: 17.4
     satFat_g: 5.7
-    carbs_g: 35
+    carbs_g: 31.9
     fiber_g: 8.4
-    sugar_g: 25.4
-    sodium_mg: 75
-    availableCarb_g: 26.6
+    sugar_g: 21
+    sodium_mg: 77
+    availableCarb_g: 23.6
   glycemic:
-    gi: 59
-    gl: 15
-    giBand: medium
+    gi: 54
+    gl: 13
+    giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 58
   nutriScore:
     grade: C
     points: 3
@@ -141,58 +142,59 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 2
-    band: poor
-    nrf: 17.8
-    nr: 39.8
-    lim: 22.1
+    score: 3
+    band: low
+    nrf: 22.2
+    nr: 41.9
+    lim: 19.7
     penalties:
-      satFat: 9.7
-      freeSugar: 11.2
-      sodium: 1.1
+      satFat: 10
+      freeSugar: 8.5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 28
-      - name: "honey"
-        pct: 21
+        pct: 29
+      - name: "maple syrup"
+        pct: 18
       - name: "coconut cream"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 65
-    copper: 55
+    manganese: 89
+    copper: 54
+    riboflavin: 22
     vitA: 20
-    magnesium: 19
+    magnesium: 20
+    zinc: 17
     phosphorus: 16
-    zinc: 14
     iron: 13
+    calcium: 12
     niacin: 11
-    calcium: 10
   processing:
-    minimallyProcessedPct: 84.2
-    ultraProcessedPct: 5.1
+    minimallyProcessedPct: 83.7
+    ultraProcessedPct: 5.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 11.735
+    load: 4.815
     ratios:
       oligos: 2.024
-      fructose: 6.923
+      fructose: 0.003
       polyols: 3.8
       lactose: 0
     perServing:
       fructan_g: 0.342
       gos_g: 0.208
-      excessFructose_g: 1.038
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.76
@@ -223,7 +225,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the almond milk, pumpkin, honey, vanilla and spices together in a bowl until smooth.
+1. Whisk the almond milk, pumpkin, maple syrup, vanilla and spices together in a bowl until smooth.
 2. Stir in the chia seeds, wait a minute, then stir again to break up any clumps.
 3. Divide between two small jars or bowls and refrigerate for at least 2 hours, or overnight.
 4. Stir before serving, scatter over the pecans, drizzle with coconut cream and dust with a little more cinnamon.

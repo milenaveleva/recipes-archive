@@ -61,12 +61,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 223 g honey
-    quantity: 223
+  - raw: 297 g sugar
+    quantity: 297
     unit: g
-    item: honey
-    grams: 223
-    fdcId: 169640
+    item: sugar
+    grams: 297
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 1/2 tsp vanilla extract
@@ -98,78 +98,78 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 204
-    energyKj: 855
-    protein_g: 4.2
+    energyKcal: 231
+    energyKj: 965
+    protein_g: 4.1
     fat_g: 11.6
     satFat_g: 1.6
-    carbs_g: 22.4
-    fiber_g: 1.4
-    sugar_g: 10.9
+    carbs_g: 28.7
+    fiber_g: 1.3
+    sugar_g: 17.2
     sodium_mg: 61
-    availableCarb_g: 21
+    availableCarb_g: 27.3
   glycemic:
-    gi: 62
-    gl: 13
+    gi: 64
+    gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 12
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.3
     band: neutral
     method: fii v6
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 13.1
-    nr: 28.2
-    lim: 15.1
+    nrf: 5.8
+    nr: 24.7
+    lim: 18.8
     penalties:
-      satFat: 3.9
-      freeSugar: 10
-      sodium: 1.3
+      satFat: 3.4
+      freeSugar: 14.3
+      sodium: 1.1
     coverage: 1
     energySources:
+      - name: "sugar"
+        pct: 28
       - name: "olive oil"
-        pct: 25
-      - name: "almond flour"
-        pct: 24
-      - name: "brown rice flour"
         pct: 22
+      - name: "almond flour"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 29
+    manganese: 28
     vitE: 21
-    copper: 14
+    copper: 13
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 98
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 1.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.412
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.25
     ratios:
       oligos: 0.25
-      fructose: 4.287
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.053
       gos_g: 0.022
-      excessFructose_g: 0.643
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -177,7 +177,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -202,7 +201,7 @@ createdAt: "2026-12-26"
 
 1. Set a shelf in the centre of the oven and heat it to 165°C (325°F). Grease a 2.4-litre ring tin well.
 2. In a medium bowl, whisk the flour, almond flour, baking powder and xanthan gum together and set aside.
-3. In a large bowl, beat the olive oil and honey with an electric mixer on medium-high for several minutes, scraping down the sides once or twice, until thick and pale. Beat in the vanilla.
+3. In a large bowl, beat the olive oil and sugar with an electric mixer on medium-high for several minutes, scraping down the sides once or twice, until thick and pale. Beat in the vanilla.
 4. Add the eggs one by one, beating until each is fully absorbed before adding the next; the mixture should look creamy.
 5. Add the dry mixture in three parts, alternating with the oat milk in two, starting and ending with the flour. Beat only until smooth, then scrape into the tin and level the top.
 6. Bake for 45 to 50 minutes, until golden, springy when pressed and a skewer in the middle comes out with only a few moist crumbs. Cool in the tin on a rack for 15 minutes, then turn out and let it cool completely.

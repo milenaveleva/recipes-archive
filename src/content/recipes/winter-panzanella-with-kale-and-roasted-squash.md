@@ -141,36 +141,36 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp maple syrup
     group: Dressing
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: maple syrup
+    grams: 20
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 501
-    energyKj: 2096
+    energyKcal: 498
+    energyKj: 2083
     protein_g: 7.1
     fat_g: 36.3
     satFat_g: 5.1
-    carbs_g: 41.1
+    carbs_g: 40.1
     fiber_g: 6.8
-    sugar_g: 16.3
+    sugar_g: 15
     sodium_mg: 333
-    availableCarb_g: 34.4
+    availableCarb_g: 33.4
   glycemic:
-    gi: 51
-    gl: 18
+    gi: 50
+    gl: 17
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 43
   nutriScore:
     grade: B
     points: 2
@@ -178,19 +178,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.16
   balance:
-    score: 4
-    band: low
-    nrf: 31.4
-    nr: 41.7
-    lim: 10.3
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 42
+    lim: 9.8
     penalties:
       satFat: 5.1
-      freeSugar: 2.3
+      freeSugar: 1.8
       sodium: 2.9
     coverage: 1
     energySources:
@@ -204,43 +204,43 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 146
-    manganese: 62
+    manganese: 68
     vitC: 51
     vitE: 44
-    vitB6: 29
+    vitB6: 28
     copper: 27
-    riboflavin: 21
+    riboflavin: 26
     vitA: 19
     thiamin: 18
     folate: 17
     selenium: 17
     niacin: 16
     pantothenicAcid: 16
+    magnesium: 15
     potassium: 15
-    magnesium: 14
-    calcium: 13
+    calcium: 14
     iron: 13
     phosphorus: 11
-    zinc: 10
+    zinc: 11
   processing:
-    minimallyProcessedPct: 84.9
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 84.8
+    ultraProcessedPct: 15.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.604
+    load: 8.771
     ratios:
       oligos: 4.746
-      fructose: 5.424
+      fructose: 3.59
       polyols: 2.806
       lactose: 0.003
     perServing:
       fructan_g: 0.884
       gos_g: 0.11
-      excessFructose_g: 0.814
+      excessFructose_g: 0.538
       lactose_g: 0.003
       sorbitol_g: 0.031
       mannitol_g: 1.091
@@ -248,7 +248,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -1,6 +1,6 @@
 ---
 title: Dark Chocolate Mousse
-description: A rich, airy mousse of melted dark chocolate folded into whisked eggs and honey, lightened with whipped plant-based cream and chilled in glasses.
+description: A rich, airy mousse of melted dark chocolate folded into whisked eggs and caster sugar, lightened with whipped plant-based cream and chilled in glasses.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Chocolate_Mousse.2e16d0ba.fill-720x400.png
 imageAlt: Dark Chocolate Mousse
 source:
@@ -32,12 +32,12 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: raw
-  - raw: 55 g honey
+  - raw: 55 g caster sugar
     quantity: 55
     unit: g
-    item: honey
+    item: caster sugar
     grams: 55
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp cocoa powder, unsweetened
@@ -61,24 +61,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 442
-    energyKj: 1850
-    protein_g: 8.9
+    energyKcal: 451
+    energyKj: 1887
+    protein_g: 8.8
     fat_g: 31.2
     satFat_g: 14
-    carbs_g: 32.1
+    carbs_g: 33.7
     fiber_g: 5.7
-    sugar_g: 20.4
-    sodium_mg: 59
-    availableCarb_g: 26.4
+    sugar_g: 22.1
+    sodium_mg: 58
+    availableCarb_g: 28
   glycemic:
-    gi: 48
-    gl: 13
+    gi: 50
+    gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 62
   nutriScore:
     grade: D
     points: 16
@@ -90,19 +90,19 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 8.9
-    nr: 34.1
-    lim: 25.2
+    nrf: 7.9
+    nr: 33.3
+    lim: 25.4
     penalties:
-      satFat: 15.8
-      freeSugar: 8.8
+      satFat: 15.5
+      freeSugar: 9.4
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 68
+        pct: 66
       - name: "plant-based whipping cream"
         pct: 17
       - name: "eggs"
@@ -110,13 +110,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 111
+    copper: 110
     manganese: 48
-    iron: 38
+    iron: 37
     magnesium: 31
     vitE: 21
-    selenium: 21
     zinc: 20
+    selenium: 20
     phosphorus: 19
     vitB12: 15
     pantothenicAcid: 13
@@ -124,24 +124,24 @@ nutrition:
     riboflavin: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 15.2
-    ultraProcessedPct: 84.8
+    minimallyProcessedPct: 16.8
+    ultraProcessedPct: 83.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 3.698
+    load: 1.053
     ratios:
       oligos: 1.053
-      fructose: 3.172
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.041
       gos_g: 0.17
-      excessFructose_g: 0.476
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -149,8 +149,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables
@@ -165,7 +165,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Set a heatproof bowl over a pan of barely simmering water, without letting it touch the water, and stir the chocolate in it until melted. Lift the bowl off and let the chocolate cool a little.
-2. Whisk the eggs and honey with an electric mixer for about 5 minutes, until pale, thick and roughly doubled.
+2. Whisk the eggs and caster sugar with an electric mixer for about 5 minutes, until pale, thick and roughly doubled.
 3. Fold the cocoa and the melted chocolate into the egg mixture.
 4. In another bowl, whip the cream just until it holds soft peaks.
 5. Fold the cream gently into the chocolate with a large metal spoon, keeping in as much air as possible.

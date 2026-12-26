@@ -15,13 +15,14 @@ course: Condiment
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp light brown sugar, firmly packed
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 27.5
+    milliliters: 29.5736
+    fdcId: 81003004
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp smoked paprika
@@ -72,53 +73,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 12
-    energyKj: 52
+    energyKcal: 17
+    energyKj: 69
     protein_g: 0.3
     fat_g: 0.3
     satFat_g: 0
-    carbs_g: 2.6
+    carbs_g: 3.6
     fiber_g: 0.7
-    sugar_g: 1.4
-    sodium_mg: 7
-    availableCarb_g: 2
+    sugar_g: 2.4
+    sodium_mg: 8
+    availableCarb_g: 2.9
   glycemic:
-    gi: 59
-    gl: 1
+    gi: 63
+    gl: 2
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 11
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.07
   balance:
-    score: 9
-    band: excellent
-    nrf: 108.6
-    nr: 133.9
-    lim: 25.2
+    score: 8
+    band: high
+    nrf: 69.3
+    nr: 100
+    lim: 30.7
     penalties:
-      satFat: 1.8
-      freeSugar: 20.8
-      sodium: 2.6
+      satFat: 1.4
+      freeSugar: 27.3
+      sodium: 2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 38
+      - name: "light brown sugar"
+        pct: 54
       - name: "ground cumin"
-        pct: 18
+        pct: 14
       - name: "smoked paprika"
-        pct: 13
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -130,16 +131,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.327
+    load: 0.123
     ratios:
       oligos: 0.038
-      fructose: 0.281
+      fructose: 0.077
       polyols: 0.027
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0.002
-      excessFructose_g: 0.112
+      excessFructose_g: 0.031
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0
@@ -147,7 +148,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -167,7 +167,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Put everything in a small bowl and rub it between your fingertips to break up any clumps of honey, then stir until the colour is even.
+1. Put everything in a small bowl and rub it between your fingertips to break up any clumps of sugar, then stir until the colour is even.
 2. To use, rub it firmly all over fish fillets or thick vegetable slices with your hands before cooking.
 3. Use it straight away, or keep it in a sealed jar for up to a week.
 4. The rub is only as good as the spices in it: buy small amounts you will finish within about 6 months and keep them sealed, away from light and heat.

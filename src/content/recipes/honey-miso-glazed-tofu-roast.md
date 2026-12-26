@@ -1,5 +1,5 @@
 ---
-title: Honey Miso Glazed Tofu Roast
+title: Maple Miso Glazed Tofu Roast
 description: Two blocks of extra-firm tofu cut accordion-style, soaked in a sweet miso and soy glaze and roasted with repeated basting until crisp at the edges.
 imageUrl: https://desireerd.com/wp-content/uploads/2024/11/Glazed-Tofu-3539.jpg
 imageAlt: Honey Miso Glazed Tofu Roast
@@ -23,13 +23,13 @@ ingredients:
     fdcId: 172475
     matchConfidence: high
     cooking: baked
-  - raw: ⅓ cup honey
-    quantity: 0.333
-    unit: cup
-    item: honey
-    grams: 112.9
-    milliliters: 78.783804
-    fdcId: 169640
+  - raw: 80 ml maple syrup
+    quantity: 80
+    unit: ml
+    item: maple syrup
+    grams: 108.2
+    milliliters: 80
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp white miso
@@ -70,88 +70,88 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1779
-    protein_g: 36.3
-    fat_g: 21.3
+    energyKcal: 410
+    energyKj: 1714
+    protein_g: 36.2
+    fat_g: 21.4
     satFat_g: 3
-    carbs_g: 31.4
-    fiber_g: 5.2
-    sugar_g: 26.2
-    sodium_mg: 589
-    availableCarb_g: 26.2
+    carbs_g: 26.3
+    fiber_g: 5.1
+    sugar_g: 19.4
+    sodium_mg: 591
+    availableCarb_g: 21.2
   glycemic:
-    gi: 40
-    gl: 10
+    gi: 35
+    gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v6
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.7
-    nr: 66.2
-    lim: 20.5
+    score: 7
+    band: high
+    nrf: 51.5
+    nr: 69.4
+    lim: 17.9
     penalties:
-      satFat: 3.5
-      freeSugar: 10.9
-      sodium: 6
+      satFat: 3.7
+      freeSugar: 8
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 68
-      - name: "honey"
-        pct: 20
+        pct: 70
+      - name: "maple syrup"
+        pct: 17
       - name: "avocado oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 110
-    calcium: 106
-    copper: 90
+    manganese: 143
+    calcium: 108
+    copper: 89
     selenium: 65
-    iron: 32
+    riboflavin: 45
+    zinc: 35
     phosphorus: 32
-    zinc: 32
-    magnesium: 30
-    thiamin: 28
-    riboflavin: 19
+    iron: 31
+    magnesium: 31
+    thiamin: 29
     folate: 16
-    vitB6: 13
+    vitB6: 12
+    potassium: 12
     vitE: 11
-    potassium: 11
   processing:
-    minimallyProcessedPct: 27.4
+    minimallyProcessedPct: 24.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 13.974
+    load: 4.208
     ratios:
       oligos: 1.516
-      fructose: 13.216
+      fructose: 3.45
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.107
       gos_g: 0.348
-      excessFructose_g: 1.982
+      excessFructose_g: 0.518
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -159,7 +159,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -175,7 +174,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut each tofu block in half through its thickness to make four thinner slabs. Lay a chopstick along each side of a slab and cut across it every 5 mm; the chopsticks stop the knife before it goes all the way through.
-2. In a small bowl, whisk the miso with the oil until smooth, then whisk in the honey, soy sauce and vinegar.
+2. In a small bowl, whisk the miso with the oil until smooth, then whisk in the maple syrup, soy sauce and vinegar.
 3. Arrange the tofu in a 23 cm square dish and pour the glaze over, easing the cuts open with your fingers so it runs inside. Leave to marinate for at least 2 hours, ideally overnight.
 4. Heat the oven to 220 °C. Move the tofu to a lined baking tray and roast for 20 minutes, spoon the glaze back over and into the cuts, roast 20 minutes more, then baste once more and roast a final 10–20 minutes until browned and crisp at the edges.
 5. Garlic-infused olive oil in place of the avocado oil adds a garlicky note.

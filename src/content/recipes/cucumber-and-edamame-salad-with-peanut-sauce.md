@@ -105,14 +105,14 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     group: Peanut sauce
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 10 g fresh ginger, peeled
@@ -138,27 +138,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2169
+    energyKcal: 512
+    energyKj: 2143
     protein_g: 25.7
     fat_g: 35.1
     satFat_g: 6.5
-    carbs_g: 35.5
+    carbs_g: 33.5
     fiber_g: 9.2
-    sugar_g: 19.2
+    sugar_g: 16.5
     sodium_mg: 437
-    availableCarb_g: 26.3
+    availableCarb_g: 24.3
   glycemic:
-    gi: 36
-    gl: 10
+    gi: 33
+    gl: 8
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 28
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -170,17 +170,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 47.2
-    lim: 13.4
+    nrf: 35.5
+    nr: 48
+    lim: 12.5
     penalties:
-      satFat: 6.3
-      freeSugar: 3.4
+      satFat: 6.4
+      freeSugar: 2.4
       sodium: 3.7
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 55
+        pct: 56
       - name: "shelled edamame"
         pct: 19
       - name: "salted roasted peanuts"
@@ -188,42 +188,43 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 85
+    manganese: 98
     folate: 61
     copper: 61
     vitK: 57
     niacin: 56
-    magnesium: 42
+    magnesium: 43
     vitE: 39
-    riboflavin: 30
+    riboflavin: 39
     phosphorus: 29
     vitC: 28
     vitB6: 27
+    zinc: 27
     pantothenicAcid: 26
-    zinc: 26
+    thiamin: 21
     potassium: 21
-    thiamin: 20
     iron: 19
     choline: 17
+    calcium: 10
   processing:
-    minimallyProcessedPct: 85.3
+    minimallyProcessedPct: 85.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 7.269
+    load: 3.722
     ratios:
       oligos: 2.563
-      fructose: 5.517
+      fructose: 1.849
       polyols: 0.471
       lactose: 0
     perServing:
       fructan_g: 0.428
       gos_g: 0.337
-      excessFructose_g: 0.828
+      excessFructose_g: 0.277
       lactose_g: 0
       sorbitol_g: 0.019
       mannitol_g: 0.075
@@ -250,7 +251,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Boil the edamame in a small pan of water for about 5 minutes, then drain and cool them under cold running water.
-2. For the sauce, blend or whisk the peanut butter, soy sauce, lime juice, honey, finely grated ginger and water until smooth, adding a splash more water if it is too thick to pour.
+2. For the sauce, blend or whisk the peanut butter, soy sauce, lime juice, maple syrup, finely grated ginger and water until smooth, adding a splash more water if it is too thick to pour.
 3. Put the cucumber, cabbage and edamame in a salad bowl with the vinegar, add half the peanut sauce and toss thoroughly.
 4. Add as much of the remaining sauce as you like, then scatter over the peanuts and coriander and serve.
 5. Half the bowl makes a light lunch for one.

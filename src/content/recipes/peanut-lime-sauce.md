@@ -77,13 +77,13 @@ ingredients:
     fdcId: 170006
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp light brown sugar
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: light brown sugar
+    grams: 25.1
+    milliliters: 29.5736
+    fdcId: 81003004
     matchConfidence: high
     cooking: raw
   - raw: 12 g fresh ginger, peeled and minced
@@ -97,24 +97,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1260
+    energyKcal: 306
+    energyKj: 1282
     protein_g: 5
     fat_g: 29
     satFat_g: 4.6
-    carbs_g: 7.6
+    carbs_g: 8.7
     fiber_g: 1
-    sugar_g: 4
-    sodium_mg: 497
-    availableCarb_g: 6.6
+    sugar_g: 5.2
+    sodium_mg: 498
+    availableCarb_g: 7.7
   glycemic:
-    gi: 41
-    gl: 3
+    gi: 46
+    gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 30
+    measuredGiPct: 0
   nutriScore:
     grade: D
     points: 17
@@ -129,17 +129,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.4
-    nr: 19.5
-    lim: 16.1
+    nrf: 2.6
+    nr: 19.2
+    lim: 16.6
     penalties:
-      satFat: 7.6
-      freeSugar: 1.4
-      sodium: 7.2
+      satFat: 7.5
+      freeSugar: 2.1
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 40
+        pct: 39
       - name: "smooth peanut butter"
         pct: 33
       - name: "toasted sesame oil"
@@ -150,26 +150,25 @@ nutrition:
     vitE: 24
     manganese: 20
     niacin: 15
-    copper: 10
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 97.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.448
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.874
     ratios:
       oligos: 0.745
-      fructose: 1.075
+      fructose: 0.258
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.176
       gos_g: 0.031
-      excessFructose_g: 0.161
+      excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -181,6 +180,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -35,14 +35,14 @@ ingredients:
     fdcId: 175043
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp honey
+  - raw: 1 tsp sugar
     group: Pizza Dough
-    quantity: 0.5
+    quantity: 1
     unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 420 ml warm water
@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 841
-    energyKj: 3520
+    energyKcal: 843
+    energyKj: 3529
     protein_g: 31.5
     fat_g: 31
     satFat_g: 11.8
-    carbs_g: 114.1
+    carbs_g: 114.6
     fiber_g: 7.5
-    sugar_g: 7.3
+    sugar_g: 7.8
     sodium_mg: 585
-    availableCarb_g: 106.2
+    availableCarb_g: 106.7
   glycemic:
     gi: 61
     gl: 65
@@ -139,17 +139,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.3
-    nr: 40.8
-    lim: 10.4
+    nrf: 30.1
+    nr: 40.6
+    lim: 10.5
     penalties:
       satFat: 7
-      freeSugar: 0.3
+      freeSugar: 0.5
       sodium: 3
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 55
+        pct: 54
       - name: "low-moisture mozzarella"
         pct: 30
       - name: "extra virgin olive oil"
@@ -178,7 +178,7 @@ nutrition:
     vitK: 18
     potassium: 18
   processing:
-    minimallyProcessedPct: 67.5
+    minimallyProcessedPct: 67.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -186,16 +186,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.683
+    load: 1.549
     ratios:
       oligos: 0.986
-      fructose: 0.375
+      fructose: 0.107
       polyols: 0.067
       lactose: 0.952
     perServing:
       fructan_g: 0.138
       gos_g: 0.09
-      excessFructose_g: 0.056
+      excessFructose_g: 0.016
       lactose_g: 0.952
       sorbitol_g: 0.013
       mannitol_g: 0
@@ -203,7 +203,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -220,8 +219,8 @@ updatedAt: "2026-12-25"
 
 ## Method
 
-1. By hand: whisk the flour, yeast and honey together in a large bowl. Add the warm water and 2 tablespoons of the oil and stir with a sturdy wooden spoon until it turns into a wet dough, then beat it hard until it looks like a soft, damp batter with a little stretch.
-2. With a stand mixer: combine the flour, yeast and honey in the bowl on low with the paddle or hook. Pour in the warm water and 2 tablespoons of oil, mix on low-medium until a wet dough forms, then beat on medium-high until soft, moist and slightly elastic.
+1. By hand: whisk the flour, yeast and sugar together in a large bowl. Add the warm water and 2 tablespoons of the oil and stir with a sturdy wooden spoon until it turns into a wet dough, then beat it hard until it looks like a soft, damp batter with a little stretch.
+2. With a stand mixer: combine the flour, yeast and sugar in the bowl on low with the paddle or hook. Pour in the warm water and 2 tablespoons of oil, mix on low-medium until a wet dough forms, then beat on medium-high until soft, moist and slightly elastic.
 3. Oil a bowl or container lightly, scrape the dough into it and turn it to coat. Cover and refrigerate for 24 hours.
 4. Cut two sheets of parchment about 35 cm across and keep them ready.
 5. Tip the cold dough onto a floured surface and split it in two with a bench scraper. Knead each half, flouring it all over, until it forms a very smooth, soft, springy ball. Cover the balls and leave them for at least 3 hours to relax and warm to room temperature. Meanwhile cook the pepper slices in a little oil until tender and set out the sauce and cheese so they lose their chill.

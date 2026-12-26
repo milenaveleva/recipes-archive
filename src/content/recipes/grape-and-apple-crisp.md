@@ -46,13 +46,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 120 g honey
+  - raw: 160 g light brown sugar
     group: Crisp Topping
-    quantity: 120
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 82 g brown rice flour
@@ -85,24 +85,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 489
+    energyKcal: 133
+    energyKj: 557
     protein_g: 1.1
     fat_g: 4.2
     satFat_g: 0.6
-    carbs_g: 20.2
+    carbs_g: 23.9
     fiber_g: 1.3
-    sugar_g: 12.4
-    sodium_mg: 1
-    availableCarb_g: 18.8
+    sugar_g: 16.1
+    sodium_mg: 2
+    availableCarb_g: 22.6
   glycemic:
-    gi: 60
-    gl: 11
+    gi: 62
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 48
   nutriScore:
     grade: C
     points: 7
@@ -110,31 +110,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 5.2
-    nr: 18.4
-    lim: 13.2
+    nrf: -1.3
+    nr: 15.9
+    lim: 17.2
     penalties:
-      satFat: 2.6
-      freeSugar: 10.5
+      satFat: 2.3
+      freeSugar: 14.9
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
+      - name: "light brown sugar"
         pct: 29
-      - name: "honey"
-        pct: 19
+      - name: "extra virgin olive oil"
+        pct: 25
       - name: "seedless red grapes"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 11
+    manganese: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -144,16 +144,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.479
+    load: 6.884
     ratios:
       oligos: 0.129
-      fructose: 9.039
+      fructose: 6.444
       polyols: 0.375
       lactose: 0
     perServing:
       fructan_g: 0.021
       gos_g: 0.014
-      excessFructose_g: 1.356
+      excessFructose_g: 0.967
       lactose_g: 0
       sorbitol_g: 0.075
       mannitol_g: 0
@@ -161,7 +161,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -182,6 +181,6 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 190°C (375°F) and grease a 23 cm pie dish.
 2. Put the grapes and apple in the dish and toss them together.
-3. Topping: heat the olive oil gently in a medium bowl in the microwave, or in a small pan on the stove and then pour it into a bowl. Whisk in the honey, then the flour, oats and cinnamon until evenly mixed.
+3. Topping: heat the olive oil gently in a medium bowl in the microwave, or in a small pan on the stove and then pour it into a bowl. Whisk in the brown sugar, then the flour, oats and cinnamon until evenly mixed.
 4. Squeeze the topping into clumps with your hands and scatter them over the fruit.
 5. Bake for 40 to 45 minutes, until the fruit is bubbling and the top is golden. Let it stand 5 minutes before serving warm or at room temperature. It is best on the day; loosely covered with foil it keeps overnight at room temperature, though the topping softens a little.

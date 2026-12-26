@@ -93,14 +93,14 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     group: Dressing
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 20 g piece fresh ginger, grated
@@ -115,24 +115,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 422
-    energyKj: 1767
+    energyKcal: 416
+    energyKj: 1741
     protein_g: 19.8
     fat_g: 24.6
     satFat_g: 3.2
-    carbs_g: 38.5
+    carbs_g: 36.5
     fiber_g: 10.3
-    sugar_g: 13.2
-    sodium_mg: 408
-    availableCarb_g: 28.2
+    sugar_g: 10.5
+    sodium_mg: 409
+    availableCarb_g: 26.2
   glycemic:
-    gi: 43
-    gl: 12
+    gi: 40
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: -1
@@ -147,17 +147,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62
-    nr: 74.3
-    lim: 12.3
+    nrf: 64.4
+    nr: 75.7
+    lim: 11.2
     penalties:
-      satFat: 3.8
-      freeSugar: 4.3
-      sodium: 4.2
+      satFat: 3.9
+      freeSugar: 3.1
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "toasted sesame oil"
-        pct: 28
+        pct: 29
       - name: "shelled edamame"
         pct: 23
       - name: "quinoa"
@@ -166,21 +166,21 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 306
-    manganese: 122
+    manganese: 134
     vitC: 83
     folate: 65
     copper: 65
-    riboflavin: 48
+    riboflavin: 57
     magnesium: 46
     phosphorus: 35
     thiamin: 33
-    zinc: 28
+    zinc: 29
     vitA: 26
-    iron: 26
     vitB6: 25
+    iron: 25
     potassium: 23
     niacin: 19
-    calcium: 18
+    calcium: 19
     pantothenicAcid: 17
     vitE: 16
     choline: 12
@@ -190,19 +190,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 6.517
+    load: 2.949
     ratios:
       oligos: 2.031
-      fructose: 5.01
+      fructose: 1.342
       polyols: 0.488
       lactose: 0.007
     perServing:
       fructan_g: 0.167
       gos_g: 0.431
-      excessFructose_g: 0.751
+      excessFructose_g: 0.201
       lactose_g: 0.007
       sorbitol_g: 0.078
       mannitol_g: 0.02
@@ -238,6 +238,6 @@ createdAt: "2026-12-22"
 
 1. Boil the edamame in a small pan of water for 4–5 minutes until tender, then drain.
 2. Put the quinoa in the same pan with 240 ml water, bring to the boil, then lower the heat, set the lid ajar and simmer for 12–15 minutes until the water is absorbed. Leave to cool.
-3. Meanwhile shake the lime juice, sesame oil, soy sauce, honey and ginger together in a jar.
+3. Meanwhile shake the lime juice, sesame oil, soy sauce, maple syrup and ginger together in a jar.
 4. Combine the kale, coriander, hemp hearts, edamame and quinoa in a large bowl, pour over half the dressing and toss well, then add as much of the rest as you like.
 5. Roasted spiced pumpkin seeds make a good crunchy topping.

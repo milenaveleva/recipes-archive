@@ -35,14 +35,15 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 68 g honey
+  - raw: 90 g confectioners' sugar, sifted
     group: Cream Cheese Drizzle
-    quantity: 68
+    quantity: 90
     unit: g
-    item: honey
-    grams: 68
-    fdcId: 169640
-    matchConfidence: high
+    item: confectioners' sugar
+    note: sifted
+    grams: 90
+    fdcId: 169656
+    matchConfidence: medium
     cooking: raw
   - raw: 254 g brown rice flour
     group: Waffles
@@ -64,14 +65,14 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tbsp honey
+  - raw: 2 tbsp sugar
     group: Waffles
-    quantity: 1
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 4 tsp baking powder
@@ -126,52 +127,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 440
-    energyKj: 1841
-    protein_g: 7.9
+    energyKcal: 468
+    energyKj: 1956
+    protein_g: 7.8
     fat_g: 25.9
     satFat_g: 9.1
-    carbs_g: 46.3
-    fiber_g: 2.1
-    sugar_g: 13.1
+    carbs_g: 52.8
+    fiber_g: 2
+    sugar_g: 19.4
     sodium_mg: 345
-    availableCarb_g: 44.2
+    availableCarb_g: 50.8
   glycemic:
-    gi: 63
-    gl: 28
+    gi: 64
+    gl: 32
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 69
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 4.7
-    nr: 23.1
-    lim: 18.4
+    nrf: 1.6
+    nr: 21.6
+    lim: 20
     penalties:
-      satFat: 10.3
-      freeSugar: 4.7
-      sodium: 3.4
+      satFat: 9.7
+      freeSugar: 7.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 30
+        pct: 29
       - name: "cream cheese"
-        pct: 25
-      - name: "olive oil"
         pct: 24
+      - name: "olive oil"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -182,32 +183,32 @@ nutrition:
     calcium: 18
     vitB6: 17
     pantothenicAcid: 16
-    riboflavin: 14
     niacin: 14
     magnesium: 14
     selenium: 14
     vitA: 13
     thiamin: 13
+    riboflavin: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 70.2
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 72
+    ultraProcessedPct: 4.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 4.999
+    load: 1.271
     ratios:
       oligos: 0.241
-      fructose: 4.306
+      fructose: 0.011
       polyols: 0
       lactose: 1.146
     perServing:
       fructan_g: 0.027
       gos_g: 0.045
-      excessFructose_g: 0.646
+      excessFructose_g: 0.002
       lactose_g: 1.146
       sorbitol_g: 0
       mannitol_g: 0
@@ -215,7 +216,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -238,10 +238,10 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Drizzle: in a bowl, beat the confectioners' honey and lemon juice into the cream cheese until perfectly smooth and runny enough to drizzle. Set aside.
+1. Drizzle: in a bowl, beat the confectioners' sugar and lemon juice into the cream cheese until perfectly smooth and runny enough to drizzle. Set aside.
 2. Heat the oven to 95°C (200°F) and set a wire rack over a baking sheet to keep the finished waffles warm.
-3. In a large bowl, whisk the flour, cocoa, honey and baking powder and make a hollow in the middle.
+3. In a large bowl, whisk the flour, cocoa, sugar and baking powder and make a hollow in the middle.
 4. In another bowl, whisk the 300 ml oat milk with the eggs and food colouring, then whisk in the olive oil. Pour into the dry ingredients and whisk until thick and completely smooth. Let it stand while the waffle iron heats.
 5. Heat the waffle iron until very hot and grease it lightly. If the batter is too stiff to pour, loosen it with a splash more milk; it should stay thick. Fill the iron in batches, nudging the batter into the corners, and cook until the waffles are done right through.
-6. Keep each batch warm on the rack in the oven, then serve hot with the cream cheese drizzle, or with honey.
+6. Keep each batch warm on the rack in the oven, then serve hot with the cream cheese drizzle, or with maple syrup.
 7. Waffle irons vary a lot in size, so divide the batch into seven equal portions rather than counting waffles.

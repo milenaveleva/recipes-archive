@@ -80,13 +80,13 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 3 tsp honey
+  - raw: 3 tsp sugar
     quantity: 3
     unit: tsp
-    item: honey
-    grams: 21.2
+    item: sugar
+    grams: 13.8
     milliliters: 14.78676
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 4 tbsp fish sauce
@@ -109,16 +109,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 35
-    energyKj: 146
+    energyKcal: 33
+    energyKj: 138
     protein_g: 1.6
     fat_g: 0.2
     satFat_g: 0.1
-    carbs_g: 7.8
-    fiber_g: 0.6
-    sugar_g: 5.8
-    sodium_mg: 1411
-    availableCarb_g: 7.3
+    carbs_g: 7.2
+    fiber_g: 0.5
+    sugar_g: 5.2
+    sodium_mg: 1410
+    availableCarb_g: 6.7
   glycemic:
     gi: 46
     gl: 3
@@ -126,7 +126,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 35
   nutriScore:
     grade: C
     points: 9
@@ -140,42 +140,42 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -101
-    nr: 97.1
-    lim: 198.1
+    nrf: -103.6
+    nr: 101.8
+    lim: 205.4
     penalties:
-      satFat: 0.8
-      freeSugar: 21.5
-      sodium: 175.8
+      satFat: 0.9
+      freeSugar: 19
+      sodium: 185.5
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 31
       - name: "tomato paste"
-        pct: 29
+        pct: 31
+      - name: "sugar"
+        pct: 27
       - name: "vegetable stock"
-        pct: 22
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 36.3
+    minimallyProcessedPct: 32.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.952
+    load: 1.326
     ratios:
       oligos: 1.282
-      fructose: 1.311
+      fructose: 0.088
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.244
       gos_g: 0.013
-      excessFructose_g: 0.197
+      excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -183,8 +183,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -198,7 +198,7 @@ createdAt: "2026-12-22"
 
 1. Put the galangal, lemongrass, chillies, tomato paste, coriander and lime leaves in a pot, pour in the stock and bring to the boil. Lower the heat and simmer uncovered for 20 minutes.
 2. Pour the broth through a fine sieve, discard the aromatics and return the liquid to the pot.
-3. Bring it back to a simmer and season with the honey, fish sauce and lime juice, adjusting to taste.
+3. Bring it back to a simmer and season with the sugar, fish sauce and lime juice, adjusting to taste.
 4. To make it a meal, add tofu or prawns, warm rice noodles, blanched broccoli, bok choy and carrot ribbons to each bowl.
 5. Top with bean sprouts, fresh coriander and extra chilli, with lime wedges on the side.
 6. Spare lemongrass, galangal and lime leaves freeze well.

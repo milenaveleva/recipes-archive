@@ -24,21 +24,22 @@ ingredients:
     fdcId: 170182
     matchConfidence: medium
     cooking: baked
-  - raw: 60 ml honey
+  - raw: 60 ml light corn syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: light corn syrup
+    grams: 83.7
     milliliters: 60
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: baked
-  - raw: 27 g honey
-    quantity: 27
+  - raw: 36 g sugar
+    quantity: 36
     unit: g
-    item: honey
-    grams: 27
-    fdcId: 169640
+    item: sugar
+    grams: 36
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp ground cinnamon
@@ -61,27 +62,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 216
-    energyKj: 906
-    protein_g: 2.4
+    energyKcal: 223
+    energyKj: 934
+    protein_g: 2.3
     fat_g: 18
     satFat_g: 1.5
-    carbs_g: 15.3
+    carbs_g: 16.2
     fiber_g: 2.5
-    sugar_g: 12.6
-    sodium_mg: 1
-    availableCarb_g: 12.8
+    sugar_g: 13.5
+    sodium_mg: 8
+    availableCarb_g: 13.7
   glycemic:
-    gi: 57
-    gl: 7
+    gi: 60
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 14
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -93,45 +94,47 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.4
-    nr: 14.7
-    lim: 14.3
+    nrf: 0.6
+    nr: 15.4
+    lim: 14.8
     penalties:
-      satFat: 3.6
-      freeSugar: 10.7
-      sodium: 0
+      satFat: 3.5
+      freeSugar: 11.2
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "pecan halves"
-        pct: 80
-      - name: "honey"
-        pct: 20
+        pct: 77
+      - name: "light corn syrup"
+        pct: 14
+      - name: "sugar"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 52
     copper: 34
     thiamin: 12
-    zinc: 11
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.197
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.613
     ratios:
       oligos: 0.61
-      fructose: 4.892
+      fructose: 0.005
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.151
       gos_g: 0.032
-      excessFructose_g: 0.734
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -143,6 +146,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -159,6 +163,6 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 165°C (325°F) with a shelf in the middle, and grease a rimmed baking tray.
-2. Using a silicone spatula, turn the nuts with the honey, honey and spices in a bowl until every piece is coated. Tip them onto the tray and spread them out so they are not touching.
-3. Bake for 20 to 25 minutes, stirring once halfway, until the honey has melted into a glaze and the nuts are golden. Watch them closely near the end: they are ready when they smell toasty, and they scorch quickly.
+2. Using a silicone spatula, turn the nuts with the syrup, sugar and spices in a bowl until every piece is coated. Tip them onto the tray and spread them out so they are not touching.
+3. Bake for 20 to 25 minutes, stirring once halfway, until the sugar has melted into a glaze and the nuts are golden. Watch them closely near the end: they are ready when they smell toasty, and they scorch quickly.
 4. Leave the tray on a rack until the nuts are completely cool, then store them airtight at room temperature for up to a month.

@@ -58,12 +58,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 78 g honey
+  - raw: 78 g brown sugar
     quantity: 78
     unit: g
-    item: honey
+    item: brown sugar
     grams: 78
-    fdcId: 169640
+    fdcId: 168833
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -147,19 +147,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1500
+    energyKcal: 363
+    energyKj: 1521
     protein_g: 4.4
     fat_g: 22.3
     satFat_g: 3.5
-    carbs_g: 37.5
+    carbs_g: 38.5
     fiber_g: 2.8
-    sugar_g: 14.5
-    sodium_mg: 114
-    availableCarb_g: 34.7
+    sugar_g: 15.5
+    sodium_mg: 116
+    availableCarb_g: 35.7
   glycemic:
-    gi: 61
-    gl: 21
+    gi: 62
+    gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
@@ -178,17 +178,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.7
-    nr: 20.3
-    lim: 9.6
+    nrf: 10.1
+    nr: 20.2
+    lim: 10
     penalties:
       satFat: 4.9
-      freeSugar: 3.3
+      freeSugar: 3.8
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 27
       - name: "macadamia nuts"
         pct: 24
       - name: "brown rice flour"
@@ -212,19 +212,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 4.048
+    load: 1.799
     ratios:
       oligos: 0.53
-      fructose: 3.783
+      fructose: 1.534
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.107
       gos_g: 0.037
-      excessFructose_g: 0.567
+      excessFructose_g: 0.23
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -258,7 +258,7 @@ createdAt: "2026-12-22"
 
 1. The night before, stir the dried banana, cranberries and raisins with the orange juice in a glass or ceramic bowl, cover and leave to soak.
 2. Heat the oven to 160 °C and grease and double-line a deep 20 cm round cake tin.
-3. Beat the olive oil and honey with electric beaters until well blended, then add the eggs one at a time, beating after each.
+3. Beat the olive oil and brown sugar with electric beaters until well blended, then add the eggs one at a time, beating after each.
 4. Stir in the soaked fruit with any liquid, the pineapple, macadamias, cinnamon, nutmeg and vanilla.
 5. Sift the rice flour with the baking powder and fold it in with the oat milk until just combined.
 6. Spread the mixture in the tin, smooth the top and bake for about 1¾ hours, until a skewer pushed into the centre comes out clean.

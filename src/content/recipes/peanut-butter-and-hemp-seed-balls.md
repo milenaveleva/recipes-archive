@@ -23,12 +23,13 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: raw
-  - raw: 40 g honey
-    quantity: 40
-    unit: g
-    item: honey
+  - raw: 2 tbsp pure maple syrup
+    quantity: 2
+    unit: tbsp
+    item: pure maple syrup
     grams: 40
-    fdcId: 169640
+    milliliters: 29.5736
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp vanilla extract
@@ -75,48 +76,48 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 127
-    energyKj: 533
+    energyKcal: 126
+    energyKj: 527
     protein_g: 4.5
     fat_g: 9.5
     satFat_g: 2
-    carbs_g: 8.4
+    carbs_g: 7.9
     fiber_g: 1.7
-    sugar_g: 4.6
+    sugar_g: 3.9
     sodium_mg: 4
-    availableCarb_g: 6.7
+    availableCarb_g: 6.2
   glycemic:
-    gi: 49
+    gi: 45
     gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 50
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
     score: 3
     band: low
-    nrf: 24.2
-    nr: 37.4
-    lim: 13.2
+    nrf: 25.9
+    nr: 38.1
+    lim: 12.2
     penalties:
-      satFat: 7.8
-      freeSugar: 5.2
+      satFat: 7.9
+      freeSugar: 4.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 50
+        pct: 51
       - name: "hulled hemp seeds"
         pct: 18
       - name: "dark chocolate"
@@ -124,30 +125,30 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 30
+    manganese: 34
     copper: 21
     magnesium: 15
     niacin: 12
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 88.3
-    ultraProcessedPct: 11.7
+    minimallyProcessedPct: 88.1
+    ultraProcessedPct: 11.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.486
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.618
     ratios:
       oligos: 0.601
-      fructose: 1.184
+      fructose: 0.031
       polyols: 0
       lactose: 0.003
     perServing:
       fructan_g: 0.118
       gos_g: 0.063
-      excessFructose_g: 0.178
+      excessFructose_g: 0.005
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
@@ -155,7 +156,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)

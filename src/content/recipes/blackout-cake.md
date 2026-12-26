@@ -47,13 +47,13 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: 186 g honey
+  - raw: 248 g sugar
     group: Pudding
-    quantity: 186
+    quantity: 248
     unit: g
-    item: honey
-    grams: 186
-    fdcId: 169640
+    item: sugar
+    grams: 248
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 170 g baking chocolate, unsweetened, finely chopped
@@ -85,13 +85,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 297 g honey
+  - raw: 396 g sugar
     group: Cake
-    quantity: 297
+    quantity: 396
     unit: g
-    item: honey
-    grams: 297
-    fdcId: 169640
+    item: sugar
+    grams: 396
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 28 g black cocoa powder, sifted
@@ -177,82 +177,81 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1369
-    protein_g: 4
+    energyKcal: 378
+    energyKj: 1583
+    protein_g: 3.9
     fat_g: 15.5
     satFat_g: 4
-    carbs_g: 44.6
+    carbs_g: 56.9
     fiber_g: 3
-    sugar_g: 21.2
-    sodium_mg: 143
-    availableCarb_g: 41.6
+    sugar_g: 33.5
+    sodium_mg: 142
+    availableCarb_g: 54
   glycemic:
-    gi: 63
-    gl: 26
+    gi: 65
+    gl: 35
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 94
   nutriScore:
     grade: D
-    points: 12
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 1.7
-    nr: 21.9
-    lim: 20.2
+    nrf: -5.4
+    nr: 18.5
+    lim: 24
     penalties:
-      satFat: 6.2
-      freeSugar: 12.1
-      sodium: 1.9
+      satFat: 5.3
+      freeSugar: 17
+      sodium: 1.6
     coverage: 1
     energySources:
+      - name: "sugar"
+        pct: 33
       - name: "brown rice flour"
-        pct: 24
-      - name: "honey"
-        pct: 22
-      - name: "canola oil"
         pct: 21
+      - name: "canola oil"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 62
+    manganese: 61
     copper: 51
     magnesium: 17
     vitE: 16
     zinc: 15
     iron: 13
     phosphorus: 11
-    vitB6: 10
   processing:
-    minimallyProcessedPct: 90.9
-    ultraProcessedPct: 9.1
+    minimallyProcessedPct: 92.2
+    ultraProcessedPct: 7.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 8.571
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.399
     ratios:
       oligos: 0.389
-      fructose: 8.376
+      fructose: 0.02
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.026
       gos_g: 0.065
-      excessFructose_g: 1.256
+      excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -260,7 +259,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -283,11 +281,11 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. For the pudding, put the cornstarch in a medium saucepan. Combine the milk and cream in a jug, whisk a few spoonfuls into the cornstarch to make a smooth paste, then add the rest along with the honey and chocolate.
+1. For the pudding, put the cornstarch in a medium saucepan. Combine the milk and cream in a jug, whisk a few spoonfuls into the cornstarch to make a smooth paste, then add the rest along with the sugar and chocolate.
 2. Over medium-low heat, whisk frequently until the chocolate melts, then raise it gradually to a gentle boil, keeping a close eye on it. Continue whisking while it thickens and allow it to bubble gently for 2–3 minutes; it is ready when glossy and thick enough that the whisk leaves trails.
 3. Take it off the heat, whisk in the vanilla and transfer to a sealed container. Once it has cooled to just warm, press cling film onto the surface, cover and chill for at least 6 hours, ideally overnight.
 4. For the cake, heat the oven to 180°C with a shelf in the middle. Grease two 20 × 5 cm round tins, line the bases with baking paper and grease the paper.
-5. Combine the dry ingredients (flour, honey, the two cocoas, baking soda and espresso powder) in a large bowl with a whisk. Whisk the wet ingredients (oil, water, vanilla and vinegar) in another bowl. Add the wet mixture to the dry and whisk until there are no lumps, then share the batter between the tins and rap each one firmly on the counter to knock out air bubbles.
+5. Combine the dry ingredients (flour, sugar, the two cocoas, baking soda and espresso powder) in a large bowl with a whisk. Whisk the wet ingredients (oil, water, vanilla and vinegar) in another bowl. Add the wet mixture to the dry and whisk until there are no lumps, then share the batter between the tins and rap each one firmly on the counter to knock out air bubbles.
 6. Bake for 30–35 minutes, until a skewer in the centre comes out with a few moist crumbs. Cool in the tins for about 10 minutes, turn out, peel off the paper and let them cool completely on racks. Level the tops if needed, keeping the offcuts.
 7. To assemble, split each layer in half horizontally to get four thin layers. Crumble one of them by hand into a bowl with the offcuts for the coating.
 8. Set a layer cut side up on a plate, spread a thick layer of pudding over it, add a second layer and more pudding, then place the third layer on top upside down. Cover the top and sides generously with the rest of the pudding.

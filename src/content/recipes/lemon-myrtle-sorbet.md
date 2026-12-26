@@ -1,6 +1,6 @@
 ---
 title: Lemon Myrtle Sorbet
-description: A sharp, icy sorbet of fresh lemon and lime juice and zest, sweetened with honey and scented with ground lemon myrtle.
+description: A sharp, icy sorbet of fresh lemon and lime juice and zest, sweetened with caster sugar and scented with ground lemon myrtle.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/AdobeStock_202124957.2e16d0ba.fill-720x400.jpg
 imageAlt: Lemon Myrtle Sorbet
 source:
@@ -26,12 +26,12 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 450 g honey
+  - raw: 450 g caster sugar
     quantity: 450
     unit: g
-    item: honey
+    item: caster sugar
     grams: 450
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: raw
   - raw: 400 ml lemon juice
@@ -83,50 +83,50 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 149
-    energyKj: 623
-    protein_g: 0.3
+    energyKcal: 192
+    energyKj: 804
+    protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 40.9
-    fiber_g: 0.3
-    sugar_g: 38.3
-    sodium_mg: 2
-    availableCarb_g: 40.6
+    carbs_g: 48.9
+    fiber_g: 0.2
+    sugar_g: 46.3
+    sodium_mg: 1
+    availableCarb_g: 48.6
   glycemic:
-    gi: 57
-    gl: 23
+    gi: 61
+    gl: 30
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 11
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -31.7
-    nr: 19.7
-    lim: 51.4
+    nrf: -34.3
+    nr: 13.8
+    lim: 48.1
     penalties:
-      satFat: 0.1
-      freeSugar: 51.2
-      sodium: 0.1
+      satFat: 0
+      freeSugar: 48.1
+      sodium: 0
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 92
+      - name: "caster sugar"
+        pct: 94
       - name: "lemon juice"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -137,19 +137,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 6.007
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.168
     ratios:
       oligos: 0.098
-      fructose: 5.958
+      fructose: 0.119
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.02
       gos_g: 0
-      excessFructose_g: 2.383
+      excessFructose_g: 0.048
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -157,7 +157,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
@@ -171,11 +170,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Stir the water and honey together in a saucepan over a medium heat until evenly blended, then leave to cool completely.
+1. Stir the water and caster sugar together in a saucepan over a medium heat until evenly blended, then leave to cool completely.
 2. Mix in the lemon and lime juice, both zests and the lemon myrtle.
 3. Pour into a shallow freezer container and freeze for 1½ hours. Break up the ice crystals with a fork, whisk or electric beaters, then return to the freezer.
 4. Repeat the breaking-up every hour for about 4 hours, stopping once the sorbet is firm but still easy to scoop.
-5. The honey syrup can be made a day ahead and kept in the fridge.
+5. The caster sugar syrup can be made a day ahead and kept in the fridge.
 6. An ice-cream machine does the job faster: churn the mixture following its instructions.
 7. Kaffir lime leaves or a little dried lavender work if you cannot get lemon myrtle.
 8. It keeps in an airtight container in the freezer for up to a month.

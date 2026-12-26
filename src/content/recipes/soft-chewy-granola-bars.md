@@ -91,12 +91,12 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: baked
-  - raw: 50 g honey
-    quantity: 50
+  - raw: 66 g sugar
+    quantity: 66
     unit: g
-    item: honey
-    grams: 50
-    fdcId: 169640
+    item: sugar
+    grams: 66
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 5 tbsp canola oil
@@ -108,22 +108,22 @@ ingredients:
     fdcId: 84006159
     matchConfidence: high
     cooking: baked
-  - raw: 60 ml honey
+  - raw: 60 ml maple syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: maple syrup
+    grams: 81.2
     milliliters: 60
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp rice malt syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: rice malt syrup
+    grams: 41.5
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169660
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp water
@@ -146,16 +146,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 959
-    protein_g: 4.1
+    energyKcal: 233
+    energyKj: 974
+    protein_g: 4.3
     fat_g: 12.8
     satFat_g: 2
-    carbs_g: 26.9
+    carbs_g: 27.1
     fiber_g: 2.9
-    sugar_g: 16
-    sodium_mg: 3
-    availableCarb_g: 24
+    sugar_g: 15.9
+    sodium_mg: 4
+    availableCarb_g: 24.2
   glycemic:
     gi: 58
     gl: 14
@@ -163,7 +163,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 72
   nutriScore:
     grade: D
     points: 14
@@ -177,12 +177,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.6
-    nr: 25.9
-    lim: 12.3
+    nrf: 14.1
+    nr: 26.1
+    lim: 12.1
     penalties:
-      satFat: 4.3
-      freeSugar: 8
+      satFat: 4.2
+      freeSugar: 7.8
       sodium: 0.1
     coverage: 1
     energySources:
@@ -190,34 +190,35 @@ nutrition:
         pct: 17
       - name: "canola oil"
         pct: 17
-      - name: "honey"
-        pct: 15
+      - name: "smooth peanut butter"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 35
+    manganese: 41
     copper: 23
     vitE: 20
-    magnesium: 10
+    magnesium: 11
+    riboflavin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 5.599
+    load: 1.741
     ratios:
       oligos: 0.605
-      fructose: 5.297
+      fructose: 1.439
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.128
       gos_g: 0.049
-      excessFructose_g: 0.795
+      excessFructose_g: 0.216
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -247,7 +248,7 @@ createdAt: "2026-12-26"
 
 1. Heat the oven to 180°C (350°F) with a rack in the middle. Line a 20 cm (8 inch) square tin with foil or baking paper and grease it lightly.
 2. Combine the oats, cranberries, raisins, pecans, almond flour, coconut, sunflower seeds and cinnamon in a stand mixer with the paddle on low, or toss them together in a large bowl.
-3. In a small bowl, whisk the wet ingredients (peanut butter, both syrups, oil, honey, water and vanilla) until smooth. Add it to the dry mix and work until everything is evenly coated; by hand, use a wooden spoon and a spatula and some muscle.
+3. In a small bowl, whisk the wet ingredients (peanut butter, both syrups, oil, sugar, water and vanilla) until smooth. Add it to the dry mix and work until everything is evenly coated; by hand, use a wooden spoon and a spatula and some muscle.
 4. Press the mixture into the tin and smooth the top with a small offset spatula.
 5. Bake for about 30 minutes, until a skewer in the centre comes out clean. Cool completely in the tin on a rack, then lift it out by the lining and cut into 16 squares.
 6. Keep the bars airtight at room temperature for up to 3 days, or wrap them one by one, bag them and freeze for up to a month; they thaw in minutes.

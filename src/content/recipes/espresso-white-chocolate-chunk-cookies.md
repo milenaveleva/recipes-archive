@@ -42,20 +42,20 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 160 g honey
-    quantity: 160
+  - raw: 213 g light brown sugar
+    quantity: 213
     unit: g
-    item: honey
-    grams: 160
-    fdcId: 169640
+    item: light brown sugar
+    grams: 213
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 74 g honey
-    quantity: 74
+  - raw: 99 g sugar
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp finely ground espresso coffee
@@ -104,52 +104,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 666
+    energyKcal: 173
+    energyKj: 724
     protein_g: 2
     fat_g: 9.6
     satFat_g: 2.2
-    carbs_g: 17.4
+    carbs_g: 20.6
     fiber_g: 0.8
-    sugar_g: 9.2
-    sodium_mg: 45
-    availableCarb_g: 16.6
+    sugar_g: 12.5
+    sodium_mg: 46
+    availableCarb_g: 19.9
   glycemic:
-    gi: 63
-    gl: 11
+    gi: 65
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 50
   nutriScore:
     grade: E
-    points: 20
+    points: 23
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -2
-    nr: 17.4
-    lim: 19.4
+    nrf: -5.8
+    nr: 15.8
+    lim: 21.6
     penalties:
-      satFat: 6.9
-      freeSugar: 11.3
-      sodium: 1.2
+      satFat: 6.3
+      freeSugar: 14.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 24
       - name: "brown rice flour"
-        pct: 22
+        pct: 20
       - name: "white chocolate"
-        pct: 21
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,24 +157,24 @@ nutrition:
     copper: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 78.6
-    ultraProcessedPct: 21.4
+    minimallyProcessedPct: 80.3
+    ultraProcessedPct: 19.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.318
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.139
     ratios:
       oligos: 0.139
-      fructose: 2.249
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.03
       gos_g: 0.011
-      excessFructose_g: 0.337
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -182,7 +182,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

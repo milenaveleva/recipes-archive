@@ -42,12 +42,13 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: baked
-  - raw: 215 g honey
-    quantity: 215
-    unit: g
-    item: honey
-    grams: 215
-    fdcId: 169640
+  - raw: 160 ml maple syrup
+    quantity: 160
+    unit: ml
+    item: maple syrup
+    grams: 216.4
+    milliliters: 160
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -103,82 +104,83 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1201
+    energyKcal: 283
+    energyKj: 1182
     protein_g: 9.1
     fat_g: 18.5
     satFat_g: 4.3
-    carbs_g: 26
+    carbs_g: 24.4
     fiber_g: 3.2
-    sugar_g: 14.8
-    sodium_mg: 44
-    availableCarb_g: 21.8
+    sugar_g: 12.5
+    sodium_mg: 45
+    availableCarb_g: 20.2
   glycemic:
-    gi: 57
-    gl: 12
-    giBand: medium
+    gi: 54
+    gl: 11
+    giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 66
   nutriScore:
     grade: D
-    points: 17
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 15.3
-    nr: 31.6
-    lim: 16.4
+    nrf: 17.6
+    nr: 32.6
+    lim: 15
     penalties:
-      satFat: 7.4
-      freeSugar: 8.3
+      satFat: 7.6
+      freeSugar: 6.8
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 54
+        pct: 55
       - name: "rolled oats"
         pct: 14
-      - name: "honey"
-        pct: 11
+      - name: "maple syrup"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 34
+    manganese: 48
+    magnesium: 24
     niacin: 23
-    magnesium: 23
     copper: 23
     vitE: 17
+    riboflavin: 16
     phosphorus: 14
-    zinc: 11
+    zinc: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 89.1
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 88.9
+    ultraProcessedPct: 11.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 4.313
+    load: 1.142
     ratios:
       oligos: 1.125
-      fructose: 3.749
+      fructose: 0.029
       polyols: 0
       lactose: 0.003
     perServing:
       fructan_g: 0.237
       gos_g: 0.101
-      excessFructose_g: 0.562
+      excessFructose_g: 0.004
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
@@ -186,7 +188,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -208,7 +209,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 180 °C and line a baking tray with baking paper.
 2. Whisk the warm water and ground flaxseed together in a large bowl and leave for 5 minutes to thicken.
-3. Beat in the peanut butter, honey and vanilla until smooth, then add the oats, hemp seeds and baking powder and mix until evenly combined.
+3. Beat in the peanut butter, maple syrup and vanilla until smooth, then add the oats, hemp seeds and baking powder and mix until evenly combined.
 4. Fold through the chocolate chips and candy-coated chocolates.
 5. With damp hands, shape portions of about 60 ml into firm discs roughly 6 cm across and set them on the tray; they barely spread, so one tray will hold them all.
 6. Bake for 13–16 minutes, until the tops look dry and golden. Set the tray on a rack and leave the cookies alone until completely cool, as they only firm up then; any cracks can be pressed together while they are still warm.

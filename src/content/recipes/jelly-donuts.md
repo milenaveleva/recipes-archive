@@ -41,13 +41,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: fried
-  - raw: 112 g honey, divided
-    quantity: 112
+  - raw: 149 g sugar, divided
+    quantity: 149
     unit: g
-    item: honey
+    item: sugar
     note: divided
-    grams: 112
-    fdcId: 169640
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp instant yeast
@@ -127,19 +127,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 108
-    energyKj: 453
+    energyKcal: 120
+    energyKj: 502
     protein_g: 1.7
     fat_g: 3.8
     satFat_g: 0.4
-    carbs_g: 17.7
+    carbs_g: 20.5
     fiber_g: 1
-    sugar_g: 5
+    sugar_g: 7.8
     sodium_mg: 42
-    availableCarb_g: 16.7
+    availableCarb_g: 19.5
   glycemic:
-    gi: 64
-    gl: 11
+    gi: 65
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -147,32 +147,32 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 5
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v6
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 13
-    nr: 25
-    lim: 12
+    nrf: 6.7
+    nr: 22.3
+    lim: 15.6
     penalties:
-      satFat: 1.9
-      freeSugar: 8.5
-      sodium: 1.7
+      satFat: 1.7
+      freeSugar: 12.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 51
+        pct: 46
+      - name: "sugar"
+        pct: 24
       - name: "canola oil"
-        pct: 25
-      - name: "honey"
-        pct: 16
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -184,19 +184,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.834
+    load: 0.107
     ratios:
       oligos: 0.056
-      fructose: 0.805
+      fructose: 0.079
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.004
       gos_g: 0.013
-      excessFructose_g: 0.322
+      excessFructose_g: 0.032
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -204,7 +204,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -225,10 +224,10 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Whisk the egg with 1 tbsp oil in a jug and set aside.
-2. In a stand mixer with the paddle, briefly mix the flour, 50 g of the honey, the yeast, baking powder, xanthan gum, cinnamon and nutmeg on low.
+2. In a stand mixer with the paddle, briefly mix the flour, 50 g of the sugar, the yeast, baking powder, xanthan gum, cinnamon and nutmeg on low.
 3. Add the warm water and the egg mixture and mix on medium until a dough forms and comes away from the sides of the bowl. Keep mixing for a minute or two more, until it is soft, smooth and no longer sticky.
 4. Turn the dough in an oiled bowl to coat it, cover with cling film and a towel and leave somewhere warm for about an hour, until puffy and soft.
 5. Line a baking sheet with baking paper. Roll the dough out on a floured surface to about 6 mm thick and stamp out about 40 rounds with a 5.5 cm cutter. Put a scant teaspoon of jam on half of them, dampen the edges with water, lay the remaining rounds on top and pinch the edges firmly closed. Set them on the sheet, cover and leave somewhere warm while the oil heats.
-6. Heat at least 7.5 cm of oil in a deep heavy pot, or a deep-fryer, to 180°C (350°F). Have ready a tray lined with kitchen paper, a rack set over a second tray and the remaining honey in a shallow bowl.
+6. Heat at least 7.5 cm of oil in a deep heavy pot, or a deep-fryer, to 180°C (350°F). Have ready a tray lined with kitchen paper, a rack set over a second tray and the remaining sugar in a shallow bowl.
 7. Lower a few doughnuts at a time into the oil with a spatula, leaving them room, and fry for about a minute a side until golden, keeping the oil between 165°C and 180°C.
-8. Lift them out with a slotted spoon, blot for a moment on the paper, then roll straight away in the honey and set on the rack. They are best eaten warm, within the hour.
+8. Lift them out with a slotted spoon, blot for a moment on the paper, then roll straight away in the sugar and set on the rack. They are best eaten warm, within the hour.

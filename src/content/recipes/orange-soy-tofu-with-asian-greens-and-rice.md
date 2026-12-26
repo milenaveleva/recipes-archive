@@ -43,13 +43,13 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: fried
-  - raw: 2 tsp honey
+  - raw: 2 tsp sugar
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: sugar
+    grams: 9.2
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: fried
   - raw: 10 g fresh ginger, minced (optional)
@@ -115,19 +115,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 589
-    energyKj: 2466
+    energyKcal: 586
+    energyKj: 2451
     protein_g: 25.7
     fat_g: 21
     satFat_g: 3.1
-    carbs_g: 79.4
+    carbs_g: 78.2
     fiber_g: 6.6
-    sugar_g: 12.4
+    sugar_g: 11.2
     sodium_mg: 274
-    availableCarb_g: 72.8
+    availableCarb_g: 71.6
   glycemic:
     gi: 66
-    gl: 48
+    gl: 47
     giBand: medium
     glBand: high
     glBasis: meal
@@ -147,19 +147,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 51.5
-    lim: 7.8
+    nrf: 44.3
+    nr: 51.7
+    lim: 7.5
     penalties:
-      satFat: 2.6
-      freeSugar: 3.2
+      satFat: 2.7
+      freeSugar: 2.8
       sodium: 2
     coverage: 1
     energySources:
       - name: "brown rice"
         pct: 49
       - name: "firm tofu"
-        pct: 24
+        pct: 25
       - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,26 +182,26 @@ nutrition:
     vitA: 20
     potassium: 16
     vitE: 14
-    riboflavin: 13
+    riboflavin: 12
   processing:
-    minimallyProcessedPct: 74.9
+    minimallyProcessedPct: 74.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 4.391
+    load: 1.96
     ratios:
       oligos: 1.312
-      fructose: 3.591
+      fructose: 1.152
       polyols: 0.143
       lactose: 0
     perServing:
       fructan_g: 0.114
       gos_g: 0.265
-      excessFructose_g: 0.539
+      excessFructose_g: 0.173
       lactose_g: 0
       sorbitol_g: 0.029
       mannitol_g: 0
@@ -213,6 +213,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -226,7 +227,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Stir the orange juice, soy sauce, honey and ginger together in a lidded container, add the tofu and turn to coat. Marinate in the fridge for 2–12 hours.
+1. Stir the orange juice, soy sauce, sugar and ginger together in a lidded container, add the tofu and turn to coat. Marinate in the fridge for 2–12 hours.
 2. Cook the rice in plenty of boiling water until tender, then drain and keep covered.
 3. Lift the tofu out of the marinade with a slotted spoon, keeping the liquid.
 4. Heat the oil in a wok or frying pan over a high heat and fry the tofu, turning, until golden all over.

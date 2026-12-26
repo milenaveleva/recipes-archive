@@ -1,6 +1,6 @@
 ---
 title: Peanut Butter Oat Bars
-description: No-bake bars of toasted oats, puffed rice, quinoa flakes, almonds, seeds and dried fruit bound with warm peanut butter and honey.
+description: No-bake bars of toasted oats, puffed rice, quinoa flakes, almonds, seeds and dried fruit bound with warm peanut butter and maple syrup.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Peanut_Butter_Energy_Bars_Website.2e16d0ba.fill-720x400.png
 imageAlt: Peanut Butter Oat Bars
 source:
@@ -23,12 +23,12 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: raw
-  - raw: 175 g honey
+  - raw: 175 g maple syrup
     quantity: 175
     unit: g
-    item: honey
+    item: maple syrup
     grams: 175
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 95 g rolled oats
@@ -109,59 +109,60 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 959
+    energyKcal: 223
+    energyKj: 932
     protein_g: 6.3
     fat_g: 11.4
     satFat_g: 2.1
-    carbs_g: 29.1
+    carbs_g: 26.9
     fiber_g: 3.3
-    sugar_g: 16.3
-    sodium_mg: 3
-    availableCarb_g: 25.8
+    sugar_g: 13.1
+    sodium_mg: 4
+    availableCarb_g: 23.6
   glycemic:
-    gi: 57
-    gl: 15
-    giBand: medium
+    gi: 54
+    gl: 13
+    giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 76
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v6
   balance:
-    score: 2
-    band: poor
-    nrf: 18.2
-    nr: 33.3
-    lim: 15.1
+    score: 3
+    band: low
+    nrf: 22.3
+    nr: 35
+    lim: 12.7
     penalties:
-      satFat: 4.5
-      freeSugar: 10.6
+      satFat: 4.6
+      freeSugar: 8
       sodium: 0.1
     coverage: 0.99
     energySources:
       - name: "natural peanut butter"
-        pct: 34
-      - name: "honey"
-        pct: 19
-      - name: "almonds"
+        pct: 35
+      - name: "maple syrup"
+        pct: 17
+      - name: "rolled oats"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 25
+    manganese: 42
     vitE: 22
+    riboflavin: 22
     copper: 21
-    magnesium: 15
+    magnesium: 16
     niacin: 13
   processing:
     minimallyProcessedPct: 100
@@ -169,19 +170,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.504
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.879
     ratios:
       oligos: 0.867
-      fructose: 5.046
+      fructose: 0
       polyols: 0.024
       lactose: 0
     perServing:
       fructan_g: 0.184
       gos_g: 0.066
-      excessFructose_g: 0.757
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0.004
@@ -217,7 +218,7 @@ createdAt: "2026-12-22"
 
 1. Line a 20 cm square tin with baking paper.
 2. Lightly toast the oats, almonds and coconut flakes in a dry pan, stirring, until just golden; let them cool.
-3. Warm the peanut butter and honey together in a small pan over a low heat, stirring until smooth.
+3. Warm the peanut butter and maple syrup together in a small pan over a low heat, stirring until smooth.
 4. Mix all the dry ingredients in a large bowl, pour over the peanut butter mixture and stir until everything is coated.
 5. Tip into the tin and press down firmly with damp hands into a flat, compact layer.
 6. Chill for at least an hour, then lift out and cut into 12 bars.

@@ -42,12 +42,12 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 160 g honey
-    quantity: 160
+  - raw: 213 g light brown sugar
+    quantity: 213
     unit: g
-    item: honey
-    grams: 160
-    fdcId: 169640
+    item: light brown sugar
+    grams: 213
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -86,75 +86,75 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 471
+    energyKcal: 126
+    energyKj: 529
     protein_g: 1.1
     fat_g: 5.4
     satFat_g: 1.5
-    carbs_g: 15.6
+    carbs_g: 18.8
     fiber_g: 0.4
-    sugar_g: 9.1
+    sugar_g: 12.3
     sodium_mg: 15
-    availableCarb_g: 15.2
+    availableCarb_g: 18.3
   glycemic:
-    gi: 63
-    gl: 10
+    gi: 65
+    gl: 12
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 30
   nutriScore:
     grade: E
-    points: 20
+    points: 22
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -8
-    nr: 13.4
-    lim: 21.3
+    nrf: -12.3
+    nr: 11.7
+    lim: 24.1
     penalties:
-      satFat: 6.6
-      freeSugar: 14.2
-      sodium: 0.6
+      satFat: 5.9
+      freeSugar: 17.6
+      sodium: 0.5
     coverage: 1
     energySources:
+      - name: "light brown sugar"
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 25
       - name: "brown rice flour"
-        pct: 24
-      - name: "white chocolate chips"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 15
+    manganese: 14
   processing:
-    minimallyProcessedPct: 78
-    ultraProcessedPct: 22
+    minimallyProcessedPct: 80.4
+    ultraProcessedPct: 19.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.839
+    load: 0.017
     ratios:
       oligos: 0.017
-      fructose: 0.83
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.005
-      excessFructose_g: 0.332
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -162,7 +162,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
@@ -182,7 +181,7 @@ createdAt: "2026-12-25"
 1. Heat the oven to 180°C. Line a 20 cm square tin with foil or baking paper and grease it lightly.
 2. Heat the olive oil in a small pan over low to medium heat or in the microwave. Pour it into a large bowl and let it cool until just warm.
 3. In a small bowl, whisk the flour and baking powder together.
-4. Whisk the honey and vanilla into the olive oil, then beat in the egg. Fold in the dry mix until only a few streaks of flour remain, then fold in the white chocolate and cranberries until just combined. Spread the batter in the tin and smooth the top with an offset spatula.
+4. Whisk the brown sugar and vanilla into the olive oil, then beat in the egg. Fold in the dry mix until only a few streaks of flour remain, then fold in the white chocolate and cranberries until just combined. Spread the batter in the tin and smooth the top with an offset spatula.
 5. Bake for 20 to 25 minutes, until lightly golden and slightly risen, the edges are just pulling away from the tin and a toothpick from the centre comes out with a few moist crumbs. Cool in the tin on a rack for 10 minutes, lift out by the lining and cool completely on the rack.
 6. Peel off the lining and cut into a 5 by 5 grid. Store in an airtight container at room temperature for up to 3 days, with baking paper between the layers.
 7. Choose a white chocolate whose only fat is cocoa butter; versions made with vegetable oils taste flat and set waxy.

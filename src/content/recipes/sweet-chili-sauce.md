@@ -16,12 +16,12 @@ course: Condiment
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 5 tbsp water
@@ -63,69 +63,69 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 29
-    energyKj: 122
+    energyKcal: 49
+    energyKj: 204
     protein_g: 0
     fat_g: 0
     satFat_g: 0
-    carbs_g: 7.8
+    carbs_g: 12.5
     fiber_g: 0
-    sugar_g: 7.7
+    sugar_g: 12.4
     sodium_mg: 14
-    availableCarb_g: 7.8
+    availableCarb_g: 12.5
   glycemic:
-    gi: 61
-    gl: 5
+    gi: 65
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: E
-    points: 19
+    points: 20
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1
-    band: mildly-pro-inflammatory
+    score: 1.1
+    band: pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -47.9
-    nr: 6.9
-    lim: 54.9
+    nrf: -49.1
+    nr: 3
+    lim: 52.1
     penalties:
       satFat: 0
-      freeSugar: 52.7
-      sodium: 2.1
+      freeSugar: 50.9
+      sodium: 1.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 97
+      - name: "sugar"
+        pct: 98
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.209
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.001
     ratios:
       oligos: 0.001
-      fructose: 1.208
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.483
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -148,6 +148,6 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Stir the honey and water together in a small saucepan, then mix in the sambal oelek.
-2. Bring to the boil over medium-high heat and let it bubble until the honey has completely dissolved. Take it off the heat, whisk in the rice vinegar and lime juice and leave to cool.
+1. Stir the sugar and water together in a small saucepan, then mix in the sambal oelek.
+2. Bring to the boil over medium-high heat and let it bubble until the sugar has completely dissolved. Take it off the heat, whisk in the rice vinegar and lime juice and leave to cool.
 3. Use straight away or keep in a sealed jar in the fridge for up to 2 weeks.

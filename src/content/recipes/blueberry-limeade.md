@@ -24,12 +24,12 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.7
     cooking: raw
-  - raw: 49 g honey
-    quantity: 49
+  - raw: 65 g sugar
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 960 ml water
@@ -69,52 +69,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 39
-    energyKj: 164
+    energyKcal: 56
+    energyKj: 236
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 10.7
+    carbs_g: 14.8
     fiber_g: 0.5
-    sugar_g: 8.8
+    sugar_g: 12.9
     sodium_mg: 5
-    availableCarb_g: 10.2
+    availableCarb_g: 14.3
   glycemic:
-    gi: 54
-    gl: 5
-    giBand: low
+    gi: 59
+    gl: 8
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 3
+    points: 6
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 3
-    nr: 39.1
-    lim: 36.1
+    nrf: -13.3
+    nr: 26.4
+    lim: 39.7
     penalties:
       satFat: 0.1
-      freeSugar: 35.4
-      sodium: 0.6
+      freeSugar: 39.3
+      sodium: 0.4
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 63
+      - name: "sugar"
+        pct: 74
       - name: "blueberries"
-        pct: 27
+        pct: 19
       - name: "lime juice"
-        pct: 10
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -123,19 +123,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.122
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.062
     ratios:
       oligos: 0.032
-      fructose: 1.105
+      fructose: 0.046
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.006
       gos_g: 0
-      excessFructose_g: 0.442
+      excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -143,9 +143,9 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -157,6 +157,6 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Put the blueberries and honey in a non-reactive bowl and crush them thoroughly with a potato masher. Wait 5 minutes, then mash again.
+1. Put the blueberries and sugar in a non-reactive bowl and crush them thoroughly with a potato masher. Wait 5 minutes, then mash again.
 2. Set a fine sieve over a large jug, tip in the fruit and press hard on the pulp to squeeze out all the juice; discard what is left in the sieve.
 3. Whisk in the water and lime juice, taste and add a little more sweetener if needed. Pour over ice and garnish with lime slices if you like.

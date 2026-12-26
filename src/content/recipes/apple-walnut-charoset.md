@@ -68,13 +68,13 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp honey
-    quantity: 0.5
+  - raw: 1 tsp light brown sugar
+    quantity: 1
     unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
+    item: light brown sugar
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 81003004
     matchConfidence: high
     cooking: raw
   - raw: 1/2 tsp ground cinnamon
@@ -106,16 +106,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 88
-    energyKj: 368
+    energyKcal: 89
+    energyKj: 370
     protein_g: 1.4
     fat_g: 4.3
     satFat_g: 0.4
-    carbs_g: 12.2
+    carbs_g: 12.3
     fiber_g: 1.5
-    sugar_g: 9
+    sugar_g: 9.1
     sodium_mg: 4
-    availableCarb_g: 10.6
+    availableCarb_g: 10.7
   glycemic:
     gi: 45
     gl: 5
@@ -123,7 +123,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: -1
@@ -137,21 +137,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.5
-    nr: 25
-    lim: 6.4
+    nrf: 18.1
+    nr: 24.8
+    lim: 6.7
     penalties:
       satFat: 2.3
-      freeSugar: 3.9
+      freeSugar: 4.2
       sodium: 0.2
     coverage: 0.97
     energySources:
       - name: "walnuts"
         pct: 50
       - name: "raisins"
-        pct: 24
+        pct: 23
       - name: "jicama"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,16 +166,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.17
+    load: 5.081
     ratios:
       oligos: 0.175
-      fructose: 4.933
+      fructose: 4.843
       polyols: 0.15
       lactose: 0
     perServing:
       fructan_g: 0.032
       gos_g: 0.013
-      excessFructose_g: 0.74
+      excessFructose_g: 0.726
       lactose_g: 0
       sorbitol_g: 0.03
       mannitol_g: 0

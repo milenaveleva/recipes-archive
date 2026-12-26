@@ -26,13 +26,13 @@ ingredients:
     fdcId: 170187
     matchConfidence: medium
     cooking: baked
-  - raw: 38 g honey
+  - raw: 50 g sugar
     group: Baklava
-    quantity: 38
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp lemon zest
@@ -86,13 +86,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 186 g honey
+  - raw: 248 g sugar
     group: Syrup
-    quantity: 186
+    quantity: 248
     unit: g
-    item: honey
-    grams: 186
-    fdcId: 169640
+    item: sugar
+    grams: 248
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 300 ml water
@@ -128,76 +128,76 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 126
-    energyKj: 528
+    energyKcal: 138
+    energyKj: 578
     protein_g: 2
     fat_g: 8.1
     satFat_g: 0.9
-    carbs_g: 12.4
-    fiber_g: 0.8
-    sugar_g: 6.7
+    carbs_g: 15.3
+    fiber_g: 0.7
+    sugar_g: 9.5
     sodium_mg: 50
-    availableCarb_g: 11.7
+    availableCarb_g: 14.5
   glycemic:
-    gi: 57
-    gl: 7
+    gi: 60
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 64
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 20
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -1.8
-    nr: 13.5
-    lim: 15.3
+    nrf: -6
+    nr: 12.1
+    lim: 18.1
     penalties:
-      satFat: 3.5
-      freeSugar: 10.2
-      sodium: 1.7
+      satFat: 3.2
+      freeSugar: 13.4
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 42
+        pct: 38
+      - name: "sugar"
+        pct: 21
       - name: "sheets filo dough"
-        pct: 20
-      - name: "honey"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 16
     copper: 15
+    manganese: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.828
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.89
     ratios:
       oligos: 0.288
-      fructose: 2.684
+      fructose: 0.747
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.056
       gos_g: 0.03
-      excessFructose_g: 0.403
+      excessFructose_g: 0.112
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -230,11 +230,11 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Set a shelf in the middle of the oven and heat it to 165°C (325°F). Spray a 33 x 23 cm baking tin generously with oil.
-2. Combine the chopped nuts with the honey, zest and both spices until evenly blended.
+2. Combine the chopped nuts with the sugar, zest and both spices until evenly blended.
 3. Unroll the filo onto a sheet of parchment and keep it under a damp cloth so it doesn't dry out. Have the olive oil and a pastry brush ready.
 4. Lay 2 filo sheets in the tin, trimming them or simply bunching the long ends to fit, and brush the top with oil. Repeat twice more, so you have 6 sheets, oiling every second sheet. Spread half the walnut mixture evenly over them.
 5. Build 6 more sheets on top the same way, two at a time with oil between, and scatter on the rest of the walnuts. Finish with the last 6 sheets, again in pairs, and brush the top layer with oil.
 6. With a very sharp serrated knife, cut slowly all the way through to the bottom in a grid of 8 by 5 squares, keeping the layers neat.
 7. Bake for 40 to 50 minutes, turning the tin round halfway, until deep golden. Leave it to cool on a rack.
-8. Meanwhile, stir the honey, water, honey and lemon juice in a small pan, bring to a simmer over medium heat and cook for several minutes until slightly syrupy. Pour the honey slowly and evenly over the cooled baklava and leave it to soak for at least 4 hours. Keep it loosely covered with foil at room temperature for up to 3 days.
+8. Meanwhile, stir the sugar, water, honey and lemon juice in a small pan, bring to a simmer over medium heat and cook for several minutes until slightly syrupy. Pour the syrup slowly and evenly over the cooled baklava and leave it to soak for at least 4 hours. Keep it loosely covered with foil at room temperature for up to 3 days.
 9. Pour the syrup over the baklava once it is cool, not hot: cool pastry with warm syrup stays crisp, where hot pastry turns soggy.

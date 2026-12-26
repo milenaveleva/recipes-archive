@@ -41,13 +41,14 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp maple syrup, optional
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: maple syrup
+    note: optional
+    grams: 20
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp almond butter
@@ -109,19 +110,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1709
-    protein_g: 9.4
+    energyKcal: 396
+    energyKj: 1657
+    protein_g: 9.3
     fat_g: 15.7
     satFat_g: 1.5
-    carbs_g: 60.7
+    carbs_g: 56.7
     fiber_g: 6.3
-    sugar_g: 30.8
-    sodium_mg: 67
-    availableCarb_g: 54.4
+    sugar_g: 25.5
+    sodium_mg: 69
+    availableCarb_g: 50.4
   glycemic:
-    gi: 59
-    gl: 32
+    gi: 57
+    gl: 28
     giBand: medium
     glBand: high
     glBasis: portion
@@ -134,58 +135,60 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v6
   balance:
     score: 4
     band: low
-    nrf: 27.5
-    nr: 38.6
-    lim: 11.1
+    nrf: 31.6
+    nr: 40.4
+    lim: 8.8
     penalties:
       satFat: 1.9
-      freeSugar: 8.5
-      sodium: 0.7
+      freeSugar: 6.1
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 25
+        pct: 26
       - name: "almond butter"
-        pct: 24
-      - name: "honey"
-        pct: 16
+        pct: 25
+      - name: "oat milk"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 39
+    manganese: 63
+    riboflavin: 35
     copper: 35
     vitE: 32
     vitA: 26
-    magnesium: 25
-    riboflavin: 16
-    iron: 14
+    magnesium: 26
+    iron: 13
     phosphorus: 12
-    potassium: 10
+    potassium: 11
+    zinc: 11
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 86.7
-    ultraProcessedPct: 13.3
+    minimallyProcessedPct: 86.2
+    ultraProcessedPct: 13.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 11.03
+    load: 3.695
     ratios:
       oligos: 1.775
-      fructose: 9.862
+      fructose: 2.527
       polyols: 0.281
       lactose: 0
     perServing:
       fructan_g: 0.333
       gos_g: 0.157
-      excessFructose_g: 1.479
+      excessFructose_g: 0.379
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.056
@@ -217,7 +220,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the oat milk, almond butter, honey, vanilla, cinnamon and allspice together in a bowl.
+1. Whisk the oat milk, almond butter, maple syrup, vanilla, cinnamon and allspice together in a bowl.
 2. Stir in the oats, grated carrot, raisins and walnuts.
 3. Spoon into a jar, close it and refrigerate overnight. Eat it cold, or warm it gently in a pan or the microwave.
 4. The jar keeps in the fridge for up to 5 days. Pecans or sunflower seeds can replace the walnuts.

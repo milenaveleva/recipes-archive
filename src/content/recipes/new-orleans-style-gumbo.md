@@ -244,14 +244,14 @@ ingredients:
     fdcId: 173469
     matchConfidence: medium
     cooking: boiled
-  - raw: ½ tsp honey
+  - raw: 1 tsp sugar
     group: Gumbo
-    quantity: 0.5
+    quantity: 1
     unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 2 bay leaves
@@ -295,16 +295,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 213
-    energyKj: 893
+    energyKcal: 215
+    energyKj: 899
     protein_g: 6.8
     fat_g: 10.5
     satFat_g: 1.6
-    carbs_g: 27.9
+    carbs_g: 28.2
     fiber_g: 8
-    sugar_g: 7.7
+    sugar_g: 8
     sodium_mg: 668
-    availableCarb_g: 19.7
+    availableCarb_g: 20.1
   glycemic:
     gi: 37
     gl: 7
@@ -312,7 +312,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 45
   nutriScore:
     grade: B
     points: 1
@@ -327,13 +327,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.5
-    nr: 92.5
-    lim: 18.1
+    nrf: 73.6
+    nr: 91.9
+    lim: 18.3
     penalties:
       satFat: 3.6
-      freeSugar: 0.8
-      sodium: 13.6
+      freeSugar: 1.1
+      sodium: 13.5
     coverage: 0.95
     energySources:
       - name: "garlic-infused olive oil"
@@ -364,7 +364,7 @@ nutrition:
     phosphorus: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 80.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -372,16 +372,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.739
+    load: 9.649
     ratios:
       oligos: 7.769
-      fructose: 3.673
+      fructose: 3.495
       polyols: 0.267
       lactose: 0
     perServing:
       fructan_g: 1.491
       gos_g: 0.125
-      excessFructose_g: 0.551
+      excessFructose_g: 0.524
       lactose_g: 0
       sorbitol_g: 0.023
       mannitol_g: 0.083
@@ -419,5 +419,5 @@ createdAt: "2026-12-26"
 3. As soon as the roux is dark enough, whisk in the tomato paste and miso, then add the chives, green pepper, leek and spring onion greens and celery. Cook for about 4 minutes, stirring often, until the vegetables soften.
 4. Meanwhile, mix the smoked paprika, basil, oregano, thyme, black and white pepper and cayenne in a small bowl.
 5. Stir the jackfruit, mushrooms and okra into the pot, then add the spice mix and stir until everything is coated.
-6. Pour in the stock and tomatoes, add the vinegar, honey and bay leaves and gently stir in the butter beans. Cover, turn the heat down to a bare simmer and cook for at least an hour, stirring from time to time and adding more stock if you prefer a looser gumbo.
+6. Pour in the stock and tomatoes, add the vinegar, sugar and bay leaves and gently stir in the butter beans. Cover, turn the heat down to a bare simmer and cook for at least an hour, stirring from time to time and adding more stock if you prefer a looser gumbo.
 7. Fish out the bay leaves, taste and adjust the seasoning, and add hot sauce if you like, or put it on the table. Serve over rice, scattered with parsley. Leftovers keep for 3 days in a sealed container in the fridge.

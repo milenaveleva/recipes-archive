@@ -44,12 +44,12 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: baked
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 75 g strawberry jam
@@ -72,77 +72,77 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 576
+    energyKcal: 153
+    energyKj: 639
     protein_g: 3.4
     fat_g: 8.7
     satFat_g: 2.4
-    carbs_g: 13.4
+    carbs_g: 17
     fiber_g: 1.4
-    sugar_g: 9.9
-    sodium_mg: 5
-    availableCarb_g: 12
+    sugar_g: 13.5
+    sodium_mg: 4
+    availableCarb_g: 15.6
   glycemic:
-    gi: 58
-    gl: 7
+    gi: 61
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 70
   nutriScore:
     grade: E
-    points: 22
+    points: 24
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 5.3
-    nr: 26.3
-    lim: 21.1
+    nrf: -0.2
+    nr: 23.5
+    lim: 23.7
     penalties:
-      satFat: 8.5
-      freeSugar: 12.4
+      satFat: 7.7
+      freeSugar: 15.9
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "smooth natural peanut butter"
-        pct: 56
+        pct: 50
+      - name: "sugar"
+        pct: 24
       - name: "mini dark chocolate chips"
-        pct: 18
-      - name: "honey"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 16
     manganese: 14
-    niacin: 11
+    niacin: 10
   processing:
-    minimallyProcessedPct: 75.2
-    ultraProcessedPct: 17.6
+    minimallyProcessedPct: 77.6
+    ultraProcessedPct: 15.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.628
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.347
     ratios:
       oligos: 0.347
-      fructose: 2.455
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.087
       gos_g: 0.017
-      excessFructose_g: 0.368
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -150,8 +150,8 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -166,7 +166,7 @@ createdAt: "2026-12-26"
 
 1. Set a shelf in the middle of the oven and heat it to 180°C (350°F). Line two baking sheets with parchment.
 2. Stir the ground flaxseed into the water in a small bowl and leave it for 5 minutes, until it turns slightly gel-like.
-3. Put the peanut butter, honey and flax gel in a bowl and beat with an electric mixer on high, or hard with a wooden spoon, until fully blended, scraping the bowl down once or twice. For chocolate chip cookies, beat the chips into the dough now.
+3. Put the peanut butter, sugar and flax gel in a bowl and beat with an electric mixer on high, or hard with a wooden spoon, until fully blended, scraping the bowl down once or twice. For chocolate chip cookies, beat the chips into the dough now.
 4. Scoop the dough into walnut-sized mounds, spaced well apart on the sheets. For plain or chocolate chip cookies, flatten each one gently with a fork in a criss-cross pattern so they are evenly thin, then bake for 10 to 15 minutes, until the surface looks dry, the bottoms are golden and the centres still give slightly when touched.
 5. For jam cookies, press a hole about 12 mm wide halfway into each mound with the end of a wooden spoon handle. Bake for 10 to 12 minutes, until they barely start to colour, press the hollows open again, spoon about ½ teaspoon of jam into each and bake 2 to 5 minutes more.
 6. The cookies are very fragile when hot: leave them on the sheets on a rack until completely cool, when they firm up. Keep them airtight at cool room temperature for up to 4 days.

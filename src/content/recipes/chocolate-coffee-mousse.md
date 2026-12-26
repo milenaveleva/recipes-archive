@@ -41,14 +41,14 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: raw
-  - raw: 1½ tbsp honey, divided
-    quantity: 1.5
+  - raw: 3 tbsp sugar, divided
+    quantity: 3
     unit: tbsp
-    item: honey
+    item: sugar
     note: divided
-    grams: 28
-    milliliters: 22.1802
-    fdcId: 169640
+    grams: 41.4
+    milliliters: 44.3604
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 4 egg whites
@@ -69,27 +69,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 688
+    energyKcal: 171
+    energyKj: 714
     protein_g: 3.6
     fat_g: 11.3
     satFat_g: 5.6
-    carbs_g: 12.1
+    carbs_g: 13.6
     fiber_g: 2.3
-    sugar_g: 7.3
+    sugar_g: 8.8
     sodium_mg: 27
-    availableCarb_g: 9.7
+    availableCarb_g: 11.3
   glycemic:
-    gi: 46
-    gl: 5
+    gi: 49
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -100,21 +100,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.3
-    nr: 33.7
-    lim: 26.4
+    nrf: 5.2
+    nr: 32.4
+    lim: 27.2
     penalties:
-      satFat: 17.2
-      freeSugar: 8.5
+      satFat: 16.5
+      freeSugar: 10
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "dark chocolate (about 60 % cocoa)"
-        pct: 77
+        pct: 74
       - name: "plant-based whipping cream"
         pct: 9
-      - name: "egg yolks"
-        pct: 6
+      - name: "sugar"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -124,24 +124,24 @@ nutrition:
     magnesium: 12
     selenium: 10
   processing:
-    minimallyProcessedPct: 13.4
-    ultraProcessedPct: 86.6
+    minimallyProcessedPct: 16.6
+    ultraProcessedPct: 83.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.919
+    load: 0.218
     ratios:
       oligos: 0.214
-      fructose: 0.807
+      fructose: 0
       polyols: 0
       lactose: 0.01
     perServing:
       fructan_g: 0.008
       gos_g: 0.034
-      excessFructose_g: 0.121
+      excessFructose_g: 0
       lactose_g: 0.01
       sorbitol_g: 0
       mannitol_g: 0
@@ -149,9 +149,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -164,8 +164,8 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Put the chocolate and coffee in a small saucepan over the lowest heat and whisk gently until about three-quarters of the chocolate has melted. Take it off the heat and let the warmth finish the job, then whisk smooth and leave until just warm.
-2. In a medium bowl, whisk the yolks with 2 tbsp of the honey, then whisk in the chocolate until evenly combined.
+2. In a medium bowl, whisk the yolks with 2 tbsp of the sugar, then whisk in the chocolate until evenly combined.
 3. Beat the egg whites with an electric mixer to firm peaks. Fold a quarter of them into the chocolate to loosen it, then gently fold in the rest until no white streaks remain.
 4. Spoon into 12 small dishes and chill for at least an hour, or overnight.
-5. Just before serving, whip the cream with the last 1 tbsp honey to soft peaks and top each mousse with a spoonful.
+5. Just before serving, whip the cream with the last 1 tbsp sugar to soft peaks and top each mousse with a spoonful.
 6. The eggs here are not cooked, so pasteurised eggs are a sensible choice if you are serving young children, older people or anyone pregnant.

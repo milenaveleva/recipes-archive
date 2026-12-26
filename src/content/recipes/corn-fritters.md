@@ -48,13 +48,13 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: fried
-  - raw: ½ tsp honey
-    quantity: 0.5
+  - raw: 1 tsp sugar
+    quantity: 1
     unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 169655
     matchConfidence: high
     cooking: fried
   - raw: black pepper, to taste
@@ -93,21 +93,21 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1202
+    energyKcal: 289
+    energyKj: 1208
     protein_g: 4.5
     fat_g: 15.5
     satFat_g: 1.5
-    carbs_g: 34.3
+    carbs_g: 34.7
     fiber_g: 2.3
-    sugar_g: 5
+    sugar_g: 5.3
     sodium_mg: 149
-    availableCarb_g: 32
+    availableCarb_g: 32.4
   glycemic:
     gi: 61
-    gl: 19
+    gl: 20
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 59
@@ -125,13 +125,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.9
-    nr: 22.1
-    lim: 5.2
+    nrf: 16.5
+    nr: 22
+    lim: 5.5
     penalties:
       satFat: 2.6
-      freeSugar: 0.3
-      sodium: 2.3
+      freeSugar: 0.6
+      sodium: 2.2
     coverage: 0.64
     energySources:
       - name: "canola oil"
@@ -139,7 +139,7 @@ nutrition:
       - name: "fine cornmeal"
         pct: 21
       - name: "brown rice flour"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,16 +155,16 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 1.089
+    load: 0.91
     ratios:
       oligos: 0.207
-      fructose: 0.179
+      fructose: 0
       polyols: 0.801
       lactose: 0.01
     perServing:
       fructan_g: 0.021
       gos_g: 0.036
-      excessFructose_g: 0.027
+      excessFructose_g: 0
       lactose_g: 0.01
       sorbitol_g: 0.16
       mannitol_g: 0
@@ -172,7 +172,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -199,7 +198,7 @@ createdAt: "2026-12-25"
 
 1. Put a rimmed baking sheet on the middle rack of the oven and heat the oven to 95 °C to keep the fritters warm.
 2. Pour canola oil into a deep saucepan to a depth of 7.5 cm, clip on a deep-fry thermometer and heat it over medium heat to about 185 °C while you mix the batter.
-3. In a large bowl, whisk the cornmeal, flour, baking powder, honey and plenty of pepper, then make a hollow in the centre.
+3. In a large bowl, whisk the cornmeal, flour, baking powder, sugar and plenty of pepper, then make a hollow in the centre.
 4. Whisk the milk and egg together in another bowl and pour them into the hollow. Whisk until only a few streaks of flour remain, then add the corn kernels and keep mixing until the batter is evenly combined.
 5. Spread a few layers of kitchen paper on the counter near the stove.
 6. When the oil is hot, drop in 3-tbsp scoops of batter a few at a time, without letting them touch, and keep the oil between 183 and 187 °C.

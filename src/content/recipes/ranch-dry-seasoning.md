@@ -70,13 +70,13 @@ ingredients:
     fdcId: 170075
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp honey
+  - raw: ½ tsp sugar
     quantity: 0.5
     unit: tsp
-    item: honey
-    grams: 1.6
+    item: sugar
+    grams: 2.3
     milliliters: 2.46446
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp dried tarragon
@@ -135,7 +135,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 10
+    measuredGiPct: 16
   nutriScore:
     grade: B
     points: 1
@@ -143,25 +143,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
     score: 7
     band: high
-    nrf: 56.6
-    nr: 79.4
-    lim: 22.8
+    nrf: 52.9
+    nr: 76.5
+    lim: 23.7
     penalties:
-      satFat: 7
-      freeSugar: 2.3
-      sodium: 13.5
+      satFat: 6.7
+      freeSugar: 4
+      sodium: 13
     coverage: 0.99
     energySources:
       - name: "buttermilk powder"
-        pct: 82
+        pct: 79
+      - name: "sugar"
+        pct: 8
       - name: "dried dill weed"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -173,16 +175,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.355
+    load: 0.347
     ratios:
       oligos: 0.009
-      fructose: 0.016
+      fructose: 0.001
       polyols: 0
       lactose: 0.342
     perServing:
       fructan_g: 0.002
       gos_g: 0
-      excessFructose_g: 0.002
+      excessFructose_g: 0
       lactose_g: 0.342
       sorbitol_g: 0
       mannitol_g: 0
@@ -190,7 +192,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -198,6 +199,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

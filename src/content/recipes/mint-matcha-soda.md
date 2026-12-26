@@ -1,6 +1,6 @@
 ---
 title: Mint Matcha Soda
-description: Sparkling water poured over muddled mint and ice, then stirred with a quick honey, matcha and vanilla syrup.
+description: Sparkling water poured over muddled mint and ice, then stirred with a quick maple syrup, matcha and vanilla syrup.
 imageUrl: https://desireerd.com/wp-content/uploads/2023/06/Matcha-Soda-5.jpg
 imageAlt: Mint Matcha Soda
 source:
@@ -14,13 +14,13 @@ course: Drink
 lists:
   - Desiree Nielsen
 ingredients:
-  - raw: 1 tsp honey
+  - raw: 1 tsp maple syrup
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: maple syrup
+    grams: 6.7
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp matcha powder
@@ -67,20 +67,20 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 30
-    energyKj: 127
-    protein_g: 0.4
+    energyKcal: 26
+    energyKj: 110
+    protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 6.6
+    carbs_g: 5.2
     fiber_g: 0.5
-    sugar_g: 6.1
+    sugar_g: 4.3
     sodium_mg: 8
-    availableCarb_g: 6.1
+    availableCarb_g: 4.8
   glycemic:
-    gi: 61
-    gl: 4
-    giBand: medium
+    gi: 54
+    gl: 2
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
@@ -92,27 +92,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.1
+    band: neutral
     method: fii v6
   balance:
-    score: 2
-    band: poor
-    nrf: 13.5
-    nr: 53.2
-    lim: 39.6
+    score: 5
+    band: moderate
+    nrf: 32
+    nr: 64.5
+    lim: 32.5
     penalties:
-      satFat: 0.1
-      freeSugar: 38.4
-      sodium: 1.1
+      satFat: 0.2
+      freeSugar: 30.9
+      sodium: 1.3
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 71
+      - name: "maple syrup"
+        pct: 66
       - name: "vanilla extract"
-        pct: 20
+        pct: 23
       - name: "matcha powder"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -123,19 +123,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.935
+    load: 0.028
     ratios:
       oligos: 0.028
-      fructose: 0.921
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.004
       gos_g: 0.001
-      excessFructose_g: 0.368
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -143,7 +143,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
@@ -157,6 +156,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the matcha, vanilla and honey together in a small bowl until no lumps remain.
+1. Whisk the matcha, vanilla and maple syrup together in a small bowl until no lumps remain.
 2. Bruise the mint leaves in the bottom of a tall glass, add the ice, pour in the soda water and stir in the matcha syrup.
-3. For a crowd, whisk 2 tbsp matcha with 60 ml honey and 2 tbsp vanilla; stir 1½ tsp of this into each glass of soda over mint and ice (enough for about 12 drinks).
+3. For a crowd, whisk 2 tbsp matcha with 60 ml maple syrup and 2 tbsp vanilla; stir 1½ tsp of this into each glass of soda over mint and ice (enough for about 12 drinks).

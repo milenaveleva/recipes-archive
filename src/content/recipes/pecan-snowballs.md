@@ -25,12 +25,13 @@ ingredients:
     fdcId: 170182
     matchConfidence: medium
     cooking: baked
-  - raw: 135 g honey
-    quantity: 135
+  - raw: 180 g powdered sugar, sifted, divided
+    quantity: 180
     unit: g
-    item: honey
-    grams: 135
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted, divided
+    grams: 180
+    fdcId: 169656
     matchConfidence: high
     eatenFraction: 0.8
     cooking: raw
@@ -62,27 +63,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 95
-    energyKj: 397
+    energyKcal: 101
+    energyKj: 424
     protein_g: 0.8
     fat_g: 6.4
     satFat_g: 0.8
-    carbs_g: 9.2
+    carbs_g: 10.8
     fiber_g: 0.5
-    sugar_g: 2.6
+    sugar_g: 4
     sodium_mg: 1
-    availableCarb_g: 8.7
+    availableCarb_g: 10.2
   glycemic:
-    gi: 64
-    gl: 6
+    gi: 65
+    gl: 7
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 60
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -93,20 +94,20 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.9
-    nr: 14.4
-    lim: 9.6
+    nrf: 1.5
+    nr: 13.4
+    lim: 11.8
     penalties:
-      satFat: 4.4
-      freeSugar: 5.2
+      satFat: 4.1
+      freeSugar: 7.7
       sodium: 0
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 44
+        pct: 41
       - name: "brown rice flour"
-        pct: 31
-      - name: "pecan halves"
+        pct: 29
+      - name: "powdered sugar"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -121,16 +122,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.423
+    load: 0.068
     ratios:
       oligos: 0.068
-      fructose: 0.389
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.013
       gos_g: 0.008
-      excessFructose_g: 0.156
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -154,9 +155,9 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Put the pecans and 45 g of the honey in a food processor and pulse to break up the nuts, then process until finely ground. With the motor running, pour in the olive oil and process until smooth, then pulse in the vanilla.
+1. Put the pecans and 45 g of the powdered sugar in a food processor and pulse to break up the nuts, then process until finely ground. With the motor running, pour in the olive oil and process until smooth, then pulse in the vanilla.
 2. Add the flour and pulse until combined, scraping down once or twice, then process until the dough starts to clump into a ball. Shape it into a flat disc, wrap it and chill for at least 2 hours, until firm enough to roll. It can stay in the fridge overnight or in the freezer for a month; thaw frozen dough overnight in the fridge.
 3. Heat the oven to 180°C (350°F) and line two half-sheet baking trays with baking paper.
 4. With lightly floured hands, roll the dough into 2.5 cm balls and set them about 5 cm apart on the trays. Press them down just enough that they will not roll.
 5. Bake for 15 to 20 minutes, until lightly golden at the edges and underneath. They are very delicate while hot, so handle them gently.
-6. Let them rest on the trays for 5 minutes, then, while they are still warm, dust them through a sieve with roughly half the honey that is left. Put the rest of the honey in a small bowl and, once the cookies are cold, roll each one in it to coat. Store in an airtight tin, no more than two layers deep with baking paper between, for up to 2 weeks.
+6. Let them rest on the trays for 5 minutes, then, while they are still warm, dust them through a sieve with roughly half the sugar that is left. Put the rest of the sugar in a small bowl and, once the cookies are cold, roll each one in it to coat. Store in an airtight tin, no more than two layers deep with baking paper between, for up to 2 weeks.

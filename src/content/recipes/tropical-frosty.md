@@ -50,14 +50,15 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp simple syrup
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: simple syrup
+    grams: 20.6
     milliliters: 14.7868
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: raw
   - raw: 5 g toasted coconut flakes
     quantity: 5
@@ -70,23 +71,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 96
-    energyKj: 401
+    energyKj: 400
     protein_g: 0.9
     fat_g: 4.7
     satFat_g: 4
-    carbs_g: 14.7
+    carbs_g: 14.1
     fiber_g: 2.1
-    sugar_g: 11.5
-    sodium_mg: 8
-    availableCarb_g: 12.5
+    sugar_g: 11
+    sodium_mg: 13
+    availableCarb_g: 12
   glycemic:
-    gi: 58
+    gi: 59
     gl: 7
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: E
     points: 13
@@ -94,24 +95,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 15.3
-    nr: 51.5
-    lim: 36.2
+    nrf: 18.2
+    nr: 53.6
+    lim: 35.4
     penalties:
-      satFat: 21
-      freeSugar: 14.8
-      sodium: 0.4
+      satFat: 21.1
+      freeSugar: 13.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
         pct: 33
-      - name: "honey"
+      - name: "simple syrup"
         pct: 22
       - name: "fresh pineapple"
         pct: 20
@@ -122,24 +123,24 @@ nutrition:
     manganese: 24
     copper: 12
   processing:
-    minimallyProcessedPct: 66.7
+    minimallyProcessedPct: 66.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.531
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.086
     ratios:
       oligos: 0.179
-      fructose: 3.442
+      fructose: 0.997
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.043
       gos_g: 0.008
-      excessFructose_g: 0.516
+      excessFructose_g: 0.15
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -147,8 +148,8 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -162,5 +163,5 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Pour the coconut milk into a blender and add the pineapple and passion fruit pulp. Pulse a few times to break them up.
-2. Add the ice and blend on high until thick and frosty. Taste and blend in the honey if you want it sweeter.
+2. Add the ice and blend on high until thick and frosty. Taste and blend in the syrup if you want it sweeter.
 3. Pour into glasses, sprinkle with toasted coconut and serve with straws.

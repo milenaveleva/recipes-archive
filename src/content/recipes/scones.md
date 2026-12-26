@@ -53,12 +53,12 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 49 g honey
-    quantity: 49
+  - raw: 65 g sugar
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp baking powder
@@ -81,19 +81,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 970
-    protein_g: 3.1
+    energyKcal: 245
+    energyKj: 1023
+    protein_g: 3
     fat_g: 9.7
     satFat_g: 1.4
-    carbs_g: 34.9
+    carbs_g: 37.9
     fiber_g: 2
-    sugar_g: 5.7
+    sugar_g: 8.7
     sodium_mg: 145
-    availableCarb_g: 32.9
+    availableCarb_g: 36
   glycemic:
     gi: 65
-    gl: 21
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
@@ -106,27 +106,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 13.3
-    nr: 23.3
-    lim: 10
+    nrf: 9.9
+    nr: 21.9
+    lim: 12
     penalties:
-      satFat: 2.9
-      freeSugar: 4.3
-      sodium: 2.7
+      satFat: 2.8
+      freeSugar: 6.6
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 54
+        pct: 51
       - name: "olive oil"
-        pct: 29
-      - name: "honey"
-        pct: 8
+        pct: 27
+      - name: "sugar"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -140,24 +140,24 @@ nutrition:
     calcium: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 97.1
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 97.2
+    ultraProcessedPct: 2.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.246
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.253
     ratios:
       oligos: 0.253
-      fructose: 2.119
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.031
       gos_g: 0.044
-      excessFructose_g: 0.318
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -165,7 +165,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -189,7 +188,7 @@ createdAt: "2026-12-26"
 
 1. Set a shelf in the middle of the oven and heat it to 200°C (400°F). Line a large baking sheet with parchment and give it a light coat of oil spray.
 2. In a small bowl, whisk the flaxseed into the water and leave it for about 5 minutes to thicken, then whisk in the oat milk.
-3. In a larger bowl, whisk the flour, honey and baking powder together. Drizzle in the olive oil and rub it through with your fingertips until the mixture looks like damp, uneven crumbs.
+3. In a larger bowl, whisk the flour, sugar and baking powder together. Drizzle in the olive oil and rub it through with your fingertips until the mixture looks like damp, uneven crumbs.
 4. Pour in the flax and milk mixture and stir with a wooden spoon only until a soft dough comes together. Pat it gently into a round about 20 cm across on the lined sheet.
 5. Cut the round into 8 wedges and pull them apart so they sit evenly spaced on the sheet.
 6. Bake for 12 to 17 minutes, until the tops and bottoms take on a little colour and the middles are cooked through. Cool briefly on a rack and serve warm or at room temperature, on the day they are made.

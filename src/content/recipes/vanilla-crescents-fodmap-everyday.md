@@ -54,13 +54,14 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: 51 g honey
+  - raw: 68 g icing sugar, sifted
     group: Cookie
-    quantity: 51
+    quantity: 68
     unit: g
-    item: honey
-    grams: 51
-    fdcId: 169640
+    item: icing sugar
+    note: sifted
+    grams: 68
+    fdcId: 83170062
     matchConfidence: high
     cooking: baked
   - raw: 2 egg yolks
@@ -71,22 +72,23 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: baked
-  - raw: 38 g honey
+  - raw: 50 g granulated sugar
     group: Topping
-    quantity: 38
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: granulated sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
-  - raw: 17.3 g honey
+  - raw: 23 g icing sugar, sifted
     group: Topping
-    quantity: 17.3
+    quantity: 23
     unit: g
-    item: honey
-    grams: 17.3
-    fdcId: 169640
+    item: icing sugar
+    note: sifted
+    grams: 23
+    fdcId: 83170062
     matchConfidence: high
     cooking: raw
   - raw: ½ vanilla bean
@@ -100,52 +102,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 748
+    energyKcal: 191
+    energyKj: 797
     protein_g: 2.5
     fat_g: 12
     satFat_g: 1.6
-    carbs_g: 16.4
+    carbs_g: 19
     fiber_g: 1.1
-    sugar_g: 4.6
-    sodium_mg: 2
-    availableCarb_g: 15.3
+    sugar_g: 7.3
+    sodium_mg: 3
+    availableCarb_g: 17.9
   glycemic:
-    gi: 63
-    gl: 10
+    gi: 64
+    gl: 12
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 72
   nutriScore:
     grade: D
-    points: 12
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 23.7
-    lim: 9.4
+    nrf: 10.6
+    nr: 22.2
+    lim: 11.6
     penalties:
-      satFat: 4.5
-      freeSugar: 4.9
+      satFat: 4.2
+      freeSugar: 7.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 40
+        pct: 38
       - name: "brown rice flour"
-        pct: 28
+        pct: 26
       - name: "almond flour"
-        pct: 20
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -158,19 +160,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 1.923
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.167
     ratios:
       oligos: 0.167
-      fructose: 1.839
+      fructose: 0
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.034
       gos_g: 0.015
-      excessFructose_g: 0.276
+      excessFructose_g: 0
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
@@ -197,10 +199,10 @@ createdAt: "2026-12-26"
 ## Method
 
 1. For the dough, whisk the rice flour and almond flour together in a bowl.
-2. In a stand mixer with the paddle, beat the olive oil with the vanilla extract and honey on medium-high for about 3 minutes, scraping the bowl once or twice, then beat in the egg yolks.
+2. In a stand mixer with the paddle, beat the olive oil with the vanilla extract and icing sugar on medium-high for about 3 minutes, scraping the bowl once or twice, then beat in the egg yolks.
 3. Switch the mixer off, add about a third of the flour mixture, then run it on low while you add the rest, mixing only until combined. Gather the dough onto cling film, press it into a flat disc, wrap it and chill for at least 1 hour, until firm enough to shape. It keeps overnight in the fridge (soften slightly before shaping) or for a month in the freezer, thawed overnight in the fridge.
-4. For the topping, put both sugars in a small food processor. Split the half vanilla bean lengthwise, scrape the seeds in and pulse a few times to spread them through the honey. Tip into a shallow bowl.
+4. For the topping, put both sugars in a small food processor. Split the half vanilla bean lengthwise, scrape the seeds in and pulse a few times to spread them through the sugar. Tip into a shallow bowl.
 5. Heat the oven to 180°C (350°F) and line two baking trays with baking paper.
 6. Roll the dough into ropes about 12 mm thick and cut them into 6 cm lengths. Roll the ends between your fingers to taper them, set them on the trays about 5 cm apart and curve each into a crescent.
-7. Bake for 10 to 12 minutes, until pale gold at the edges and underneath. Slide the paper onto racks and leave for a minute or two, then, while still warm, roll each crescent gently in the vanilla honey and return it to the rack to cool. Keep in an airtight tin for up to 2 weeks.
+7. Bake for 10 to 12 minutes, until pale gold at the edges and underneath. Slide the paper onto racks and leave for a minute or two, then, while still warm, roll each crescent gently in the vanilla sugar and return it to the rack to cool. Keep in an airtight tin for up to 2 weeks.
 8. For a different finish, skip the vanilla sugar and dip the tips of the cooled crescents in melted dark chocolate, then leave them on baking paper to set.

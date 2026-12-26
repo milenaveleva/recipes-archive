@@ -1,6 +1,6 @@
 ---
 title: Pumpkin Spice Latte
-description: An espresso stirred with pumpkin purée, honey and warm spices and topped up with hot oat milk.
+description: An espresso stirred with pumpkin purée, maple syrup and warm spices and topped up with hot oat milk.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/AdobeStock_295828150.2e16d0ba.fill-720x400.jpg
 imageAlt: Pumpkin Spice Latte
 source:
@@ -16,13 +16,13 @@ course: Drink
 lists:
   - Monash FODMAP
 ingredients:
-  - raw: 1 tsp honey
+  - raw: 1 tsp pure maple syrup
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: pure maple syrup
+    grams: 6.7
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp canned pumpkin purée
@@ -92,76 +92,76 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 147
-    energyKj: 616
+    energyKcal: 143
+    energyKj: 599
     protein_g: 2.8
     fat_g: 3.2
     satFat_g: 0.6
-    carbs_g: 27.8
+    carbs_g: 26.4
     fiber_g: 0.9
-    sugar_g: 15.3
+    sugar_g: 13.5
     sodium_mg: 92
-    availableCarb_g: 26.9
+    availableCarb_g: 25.5
   glycemic:
-    gi: 67
-    gl: 17
+    gi: 66
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: D
-    points: 7
+    grade: C
+    points: 6
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v6
     aromaticAdjustment: -0.08
   balance:
     score: 2
     band: poor
-    nrf: 12.2
-    nr: 25.1
-    lim: 12.9
+    nrf: 15.6
+    nr: 26.3
+    lim: 10.8
     penalties:
       satFat: 2.2
-      freeSugar: 8
-      sodium: 2.7
+      freeSugar: 5.7
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 77
-      - name: "honey"
-        pct: 15
+        pct: 79
+      - name: "pure maple syrup"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 43
+    manganese: 52
     niacin: 12
     copper: 12
   processing:
-    minimallyProcessedPct: 21.8
-    ultraProcessedPct: 77.1
+    minimallyProcessedPct: 19.5
+    ultraProcessedPct: 79.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.056
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.815
     ratios:
       oligos: 0.686
-      fructose: 2.475
+      fructose: 0.018
       polyols: 0.238
       lactose: 0
     perServing:
       fructan_g: 0.109
       gos_g: 0.086
-      excessFructose_g: 0.371
+      excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.048
@@ -169,7 +169,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -191,6 +190,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Stir the honey, pumpkin, espresso and spices together in a mug until smooth.
+1. Stir the maple syrup, pumpkin, espresso and spices together in a mug until smooth.
 2. Heat the oat milk on the stove or with a steam wand until hot and frothy, pour it into the mug, stir and drink straight away.
 3. A ready-made pumpkin pie spice blend can stand in for the four separate spices.

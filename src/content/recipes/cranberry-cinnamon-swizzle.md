@@ -43,13 +43,13 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: ½ tsp honey
-    quantity: 0.5
+  - raw: 1 tsp sugar
+    quantity: 1
     unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 5 g fresh cranberries
@@ -62,52 +62,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 17
-    energyKj: 71
+    energyKcal: 25
+    energyKj: 106
     protein_g: 0
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 4.4
+    carbs_g: 6.4
     fiber_g: 0.3
-    sugar_g: 3.3
+    sugar_g: 5.3
     sodium_mg: 91
-    availableCarb_g: 4.1
+    availableCarb_g: 6.2
   glycemic:
-    gi: 47
-    gl: 2
+    gi: 55
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: beverage
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -0.1
+    score: 0.3
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -34.7
-    nr: 24.9
-    lim: 59.6
+    nrf: -40.1
+    nr: 16
+    lim: 56
     penalties:
       satFat: 0
-      freeSugar: 36.1
-      sodium: 23.4
+      freeSugar: 40.3
+      sodium: 15.7
     coverage: 0.9
     energySources:
-      - name: "honey"
-        pct: 56
+      - name: "sugar"
+        pct: 70
       - name: "cranberry juice"
-        pct: 28
+        pct: 19
       - name: "fresh cranberries"
-        pct: 14
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -119,16 +119,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.403
+    load: 0
     ratios:
       oligos: 0
-      fructose: 0.403
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.161
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -136,7 +136,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

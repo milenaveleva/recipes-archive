@@ -16,12 +16,12 @@ course: Dessert
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 186 g honey
-    quantity: 186
+  - raw: 248 g sugar
+    quantity: 248
     unit: g
-    item: honey
-    grams: 186
-    fdcId: 169640
+    item: sugar
+    grams: 248
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 70 g brown rice flour
@@ -80,78 +80,78 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 740
-    protein_g: 4.3
+    energyKcal: 226
+    energyKj: 946
+    protein_g: 4.2
     fat_g: 4.8
     satFat_g: 1.1
-    carbs_g: 30.8
+    carbs_g: 42.7
     fiber_g: 0.5
-    sugar_g: 21.2
-    sodium_mg: 53
-    availableCarb_g: 30.3
+    sugar_g: 33
+    sodium_mg: 52
+    availableCarb_g: 42.2
   glycemic:
-    gi: 62
-    gl: 19
+    gi: 64
+    gl: 27
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 6
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 20.6
-    lim: 26.4
+    nrf: -15.6
+    nr: 15.5
+    lim: 31.1
     penalties:
-      satFat: 3.2
-      freeSugar: 21.9
-      sodium: 1.3
+      satFat: 2.5
+      freeSugar: 27.6
+      sodium: 1
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 40
+      - name: "sugar"
+        pct: 53
       - name: "eggs"
-        pct: 20
+        pct: 16
       - name: "brown rice flour"
-        pct: 18
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 19
+    manganese: 18
     selenium: 14
     choline: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 88.4
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 91
+    ultraProcessedPct: 9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 8.198
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.186
     ratios:
       oligos: 0.145
-      fructose: 8.126
+      fructose: 0.081
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.021
       gos_g: 0.02
-      excessFructose_g: 1.219
+      excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -159,7 +159,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -182,7 +181,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 180°C (350°F) with a shelf in the middle. Grease a 20 cm square glass or ceramic baking dish and stand it in a roasting tin.
-2. Whisk the honey and flour together in a small bowl.
+2. Whisk the sugar and flour together in a small bowl.
 3. In a large bowl, beat the egg yolks, lemon juice, olive oil and zest with an electric mixer until combined; it will be very runny.
 4. Beat in the flour mixture and the oat milk alternately, on low speed, until you have a thin batter.
 5. In a clean bowl, whisk the egg whites to soft peaks. Whisk a quarter of them gently into the batter, then fold in the rest with a large spatula and pour into the dish.

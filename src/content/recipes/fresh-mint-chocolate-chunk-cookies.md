@@ -33,20 +33,21 @@ ingredients:
     fdcId: 175040
     matchConfidence: medium
     cooking: baked
-  - raw: 120 g honey
-    quantity: 120
+  - raw: 160 g light brown sugar, firmly packed
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 20 g fresh peppermint leaves, very finely minced
@@ -94,75 +95,75 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 913
+    energyKcal: 239
+    energyKj: 999
     protein_g: 2.3
     fat_g: 12.1
     satFat_g: 3
-    carbs_g: 28.3
-    fiber_g: 1.4
-    sugar_g: 8.1
+    carbs_g: 33.2
+    fiber_g: 1.3
+    sugar_g: 12.9
     sodium_mg: 61
-    availableCarb_g: 27
+    availableCarb_g: 31.8
   glycemic:
-    gi: 61
-    gl: 16
+    gi: 62
+    gl: 20
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 53
   nutriScore:
     grade: D
-    points: 16
+    points: 18
     category: general
     version: "2023"
-    coverage: 0.72
+    coverage: 0.73
   inflammation:
-    score: 0.5
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -2
-    nr: 16.4
-    lim: 18.4
+    nrf: -7.3
+    nr: 14.8
+    lim: 22.1
     penalties:
-      satFat: 7
-      freeSugar: 10.2
-      sodium: 1.2
-    coverage: 0.72
+      satFat: 6.4
+      freeSugar: 14.6
+      sodium: 1.1
+    coverage: 0.73
     energySources:
       - name: "semisweet chocolate chunks"
-        pct: 31
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 26
       - name: "brown rice flour"
-        pct: 24
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 25
   processing:
-    minimallyProcessedPct: 69.2
-    ultraProcessedPct: 30.8
-    band: highly-processed
+    minimallyProcessedPct: 71.8
+    ultraProcessedPct: 28.2
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.271
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.034
     ratios:
       oligos: 0.034
-      fructose: 1.254
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0.009
-      excessFructose_g: 0.502
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -170,7 +171,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Swiss Food Composition Database (FSVO)
@@ -189,7 +189,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Whisk the flour and baking soda together in a bowl and set it aside.
-2. Put both sugars and the minced mint in a mixing bowl and beat them on medium speed for about 2 minutes, with the paddle of a stand mixer or a hand mixer; the gritty honey bruises the leaves and brings out their flavour.
+2. Put both sugars and the minced mint in a mixing bowl and beat them on medium speed for about 2 minutes, with the paddle of a stand mixer or a hand mixer; the gritty sugar bruises the leaves and brings out their flavour.
 3. Add the olive oil and beat on medium-high for about 3 minutes, until creamy, scraping the bowl now and then. Mix in the vanilla, then the eggs one by one, letting each disappear before the next.
 4. Beat in the flour mixture until only a few dry streaks remain, then add the chocolate and mix just until it is spread through. Cover and refrigerate the dough for at least 4 hours, ideally overnight.
 5. Heat the oven to 190°C with shelves in the upper and lower thirds, and line two baking trays with baking paper.

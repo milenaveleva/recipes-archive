@@ -36,21 +36,21 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.1
     cooking: boiled
-  - raw: 106 g honey
-    quantity: 106
+  - raw: 141 g light brown sugar
+    quantity: 141
     unit: g
-    item: honey
-    grams: 106
-    fdcId: 169640
+    item: light brown sugar
+    grams: 141
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
-  - raw: 75 ml honey
+  - raw: 75 ml molasses
     quantity: 75
     unit: ml
-    item: honey
-    grams: 107.5
+    item: molasses
+    grams: 106.8
     milliliters: 75
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp ground cinnamon
@@ -82,49 +82,51 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 37
-    energyKj: 155
-    protein_g: 0.1
+    energyKcal: 49
+    energyKj: 204
+    protein_g: 0
     fat_g: 0
     satFat_g: 0
-    carbs_g: 10
+    carbs_g: 12.5
     fiber_g: 0.1
-    sugar_g: 9.8
-    sodium_mg: 1
-    availableCarb_g: 9.9
+    sugar_g: 12.2
+    sodium_mg: 3
+    availableCarb_g: 12.4
   glycemic:
-    gi: 61
-    gl: 6
+    gi: 65
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1.1
-    band: pro-inflammatory
+    score: 0.7
+    band: mildly-pro-inflammatory
     method: fii v6
     aromaticAdjustment: -0.03
   balance:
     score: 1
     band: poor
-    nrf: -48
-    nr: 4.7
-    lim: 52.6
+    nrf: -32.1
+    nr: 18.2
+    lim: 50.3
     penalties:
-      satFat: 0.1
-      freeSugar: 52.5
-      sodium: 0.1
+      satFat: 0
+      freeSugar: 50
+      sodium: 0.3
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 97
+      - name: "light brown sugar"
+        pct: 63
+      - name: "molasses"
+        pct: 35
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -133,19 +135,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.541
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.131
     ratios:
       oligos: 0
-      fructose: 1.541
+      fructose: 0.131
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.616
+      excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -172,8 +174,8 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Put the water, ginger chunks, honey, molasses and the three spices in a small saucepan and stir well.
+1. Put the water, ginger chunks, brown sugar, molasses and the three spices in a small saucepan and stir well.
 2. Heat over medium, stirring occasionally, until it boils, then turn it down and let it simmer for 5 minutes.
 3. Take the pan off the heat and leave it to steep for half an hour.
-4. Pour it through a fine sieve and throw away the ginger and spice sediment. Stored airtight in the fridge, the honey lasts about 2 weeks.
-5. Spoon it over ice cream or porridge, or stir it into coffee; for a gingerbread latte, add it to espresso, top with steamed milk and finish with whipped cream and an extra drizzle of honey.
+4. Pour it through a fine sieve and throw away the ginger and spice sediment. Stored airtight in the fridge, the syrup lasts about 2 weeks.
+5. Spoon it over ice cream or porridge, or stir it into coffee; for a gingerbread latte, add it to espresso, top with steamed milk and finish with whipped cream and an extra drizzle of syrup.

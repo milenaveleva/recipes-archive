@@ -24,12 +24,13 @@ ingredients:
     fdcId: 170581
     matchConfidence: medium
     cooking: raw
-  - raw: 68 g honey
-    quantity: 68
+  - raw: 90 g powdered sugar, sifted
+    quantity: 90
     unit: g
-    item: honey
-    grams: 68
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 90
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 6 tbsp Dutch-process cocoa powder, sifted
@@ -62,57 +63,57 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 556
+    energyKcal: 142
+    energyKj: 594
     protein_g: 2.5
     fat_g: 11.5
     satFat_g: 1.1
-    carbs_g: 6.7
+    carbs_g: 8.8
     fiber_g: 1.9
-    sugar_g: 4.2
+    sugar_g: 6.2
     sodium_mg: 1
-    availableCarb_g: 4.9
+    availableCarb_g: 7
   glycemic:
-    gi: 51
-    gl: 2
-    giBand: low
+    gi: 58
+    gl: 4
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 11
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v6
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.3
-    nr: 35.6
-    lim: 9.4
+    nrf: 21.6
+    nr: 33.2
+    lim: 11.6
     penalties:
-      satFat: 4.1
-      freeSugar: 5.3
+      satFat: 3.8
+      freeSugar: 7.8
       sodium: 0
     coverage: 1
     energySources:
       - name: "hazelnuts"
-        pct: 66
+        pct: 62
       - name: "hazelnut oil"
-        pct: 17
-      - name: "honey"
-        pct: 10
+        pct: 16
+      - name: "powdered sugar"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 41
-    copper: 36
+    copper: 35
     vitE: 18
   processing:
     minimallyProcessedPct: 100
@@ -120,19 +121,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.671
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.402
     ratios:
       oligos: 0.402
-      fructose: 1.47
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.103
       gos_g: 0.018
-      excessFructose_g: 0.221
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -157,5 +158,5 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Put the hazelnuts in a food processor with the metal blade. Pulse to break them up, then let the machine run, stopping to scrape down the sides, until they are ground as finely as possible.
-2. Add the honey, cocoa, oil and vanilla and process again until very smooth. Blend in a little more oil if you want a looser spread.
+2. Add the powdered sugar, cocoa, oil and vanilla and process again until very smooth. Blend in a little more oil if you want a looser spread.
 3. Pack into an airtight jar. It keeps for a couple of months in the fridge, where it firms up a lot; it can also live at room temperature, though the nuts stay fresher when chilled.

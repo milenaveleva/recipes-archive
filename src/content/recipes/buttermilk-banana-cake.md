@@ -70,12 +70,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 202 g honey
-    quantity: 202
+  - raw: 269 g sugar
+    quantity: 269
     unit: g
-    item: honey
-    grams: 202
-    fdcId: 169640
+    item: sugar
+    grams: 269
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -114,75 +114,75 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 554
+    energyKcal: 150
+    energyKj: 628
     protein_g: 1.7
     fat_g: 5.9
     satFat_g: 0.9
-    carbs_g: 19.5
+    carbs_g: 23.7
     fiber_g: 1
-    sugar_g: 9
+    sugar_g: 13.2
     sodium_mg: 71
-    availableCarb_g: 18.4
+    availableCarb_g: 22.7
   glycemic:
-    gi: 61
-    gl: 11
+    gi: 63
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 3.1
-    nr: 19.1
-    lim: 16
+    nrf: -3.3
+    nr: 16.5
+    lim: 19.8
     penalties:
-      satFat: 3.2
-      freeSugar: 10.4
-      sodium: 2.3
+      satFat: 2.8
+      freeSugar: 14.9
+      sodium: 2
     coverage: 1
     energySources:
-      - name: "brown rice flour"
+      - name: "sugar"
         pct: 29
+      - name: "brown rice flour"
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 24
-      - name: "honey"
-        pct: 19
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 25
   processing:
-    minimallyProcessedPct: 98.9
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 99.1
+    ultraProcessedPct: 0.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.084
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.342
     ratios:
       oligos: 0.341
-      fructose: 2.914
+      fructose: 0.002
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.066
       gos_g: 0.012
-      excessFructose_g: 0.437
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -214,7 +214,7 @@ createdAt: "2026-12-25"
 
 1. Put a shelf in the middle of the oven and heat it to 180°C (350°F). Grease two 20 cm round cake tins, at least 5 cm deep, line the bases with circles of baking paper and grease the paper.
 2. Stir the lemon juice into the milk and leave it about 5 minutes to thicken. While it sits, whisk the flour, baking powder and baking soda together in a medium bowl.
-3. In a large bowl, beat the olive oil on medium-high with an electric mixer until creamy, roughly 2 minutes. Pour in the honey gradually and beat for about 3 minutes more, scraping down the sides once or twice, until the mixture is light and fluffy; then beat in the vanilla.
+3. In a large bowl, beat the olive oil on medium-high with an electric mixer until creamy, roughly 2 minutes. Pour in the sugar gradually and beat for about 3 minutes more, scraping down the sides once or twice, until the mixture is light and fluffy; then beat in the vanilla.
 4. Add the eggs one by one, scraping down and letting each one blend in fully before the next.
 5. Stir the mashed banana into the soured milk. Add the flour mixture to the olive oil in four parts, alternating with the banana mixture and the pecans, starting and finishing with flour, and beat just until smooth. Share the batter between the tins.
 6. Bake for 30 to 35 minutes, until the edges are starting to pull away and a toothpick comes out with a few moist crumbs. Leave the tins on a rack for 10 minutes, then turn the cakes out, peel off the paper and let them cool completely on the rack.

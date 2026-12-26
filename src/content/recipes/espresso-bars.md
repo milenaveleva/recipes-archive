@@ -51,20 +51,20 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 120 g honey
-    quantity: 120
+  - raw: 160 g light brown sugar
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1/2 tsp vanilla extract
@@ -94,30 +94,30 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 490
+    energyKcal: 137
+    energyKj: 573
     protein_g: 1.4
     fat_g: 6.7
     satFat_g: 1.3
-    carbs_g: 14.1
+    carbs_g: 18.8
     fiber_g: 0.3
-    sugar_g: 7.7
+    sugar_g: 12.3
     sodium_mg: 21
-    availableCarb_g: 13.8
+    availableCarb_g: 18.4
   glycemic:
-    gi: 61
-    gl: 8
+    gi: 63
+    gl: 12
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 52
   nutriScore:
-    grade: D
-    points: 16
+    grade: E
+    points: 20
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 0.91
   inflammation:
     score: 0.5
     band: mildly-pro-inflammatory
@@ -125,42 +125,42 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.3
-    nr: 16.5
-    lim: 20.7
+    nrf: -11.3
+    nr: 13.8
+    lim: 25.1
     penalties:
-      satFat: 5.5
-      freeSugar: 14.4
-      sodium: 0.8
-    coverage: 0.9
+      satFat: 4.7
+      freeSugar: 19.7
+      sodium: 0.7
+    coverage: 0.91
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
-      - name: "honey"
-        pct: 24
-      - name: "brown rice flour"
-        pct: 15
+        pct: 33
+      - name: "light brown sugar"
+        pct: 18
+      - name: "sugar"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 85.3
-    ultraProcessedPct: 14.7
+    minimallyProcessedPct: 87.4
+    ultraProcessedPct: 12.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.227
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.045
     ratios:
       oligos: 0.045
-      fructose: 1.204
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.006
       gos_g: 0.005
-      excessFructose_g: 0.482
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -168,7 +168,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

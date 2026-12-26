@@ -118,35 +118,35 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 869
+    energyKcal: 206
+    energyKj: 862
     protein_g: 5
     fat_g: 14.8
     satFat_g: 4.7
-    carbs_g: 17
+    carbs_g: 16.5
     fiber_g: 3.4
-    sugar_g: 8.6
-    sodium_mg: 26
-    availableCarb_g: 12.6
+    sugar_g: 8
+    sodium_mg: 27
+    availableCarb_g: 12.1
   glycemic:
-    gi: 54
-    gl: 7
+    gi: 53
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 70
   nutriScore:
     grade: D
     points: 13
@@ -158,27 +158,27 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 2
-    band: poor
-    nrf: 19.8
-    nr: 37.1
-    lim: 17.3
+    score: 3
+    band: low
+    nrf: 20.8
+    nr: 37.6
+    lim: 16.8
     penalties:
-      satFat: 11.4
-      freeSugar: 5.4
+      satFat: 11.5
+      freeSugar: 4.8
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "shredded coconut"
         pct: 16
       - name: "almond flour"
-        pct: 15
+        pct: 16
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 35
+    manganese: 39
     copper: 26
     magnesium: 21
     vitE: 13
@@ -189,19 +189,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.604
+    load: 1.145
     ratios:
       oligos: 1.123
-      fructose: 0.957
+      fructose: 0.04
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.206
       gos_g: 0.099
-      excessFructose_g: 0.144
+      excessFructose_g: 0.006
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
@@ -209,7 +209,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -235,7 +234,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 190 °C and line a large baking tray with baking paper.
 2. In a large bowl, whisk the oats, coconut, almond flour, hemp seeds, pumpkin seeds, flaxseed, cinnamon and baking powder, then stir through the chocolate chips and chopped ginger.
-3. In a smaller bowl, beat the mashed banana with the olive oil and honey, then pour it into the dry mix and stir until there are no dry pockets.
+3. In a smaller bowl, beat the mashed banana with the olive oil and maple syrup, then pour it into the dry mix and stir until there are no dry pockets.
 4. With damp hands, take scoops of about 60 ml of the mixture and pat each into a round about 5 cm wide. They hold their shape in the oven, so they can sit close together on one tray; rinse your hands whenever the mixture starts to cling.
 5. Bake for 17–19 minutes, until the bases are golden and the tops are colouring. Leave them on the tray for 5 minutes, then cool fully on a rack.
 6. Store airtight at room temperature for up to 3 days, or freeze for up to a month; a frozen cookie thaws in 10–15 minutes.

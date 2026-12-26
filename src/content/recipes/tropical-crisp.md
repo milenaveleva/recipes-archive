@@ -16,13 +16,13 @@ course: Dessert
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 120 g honey
+  - raw: 160 g light brown sugar
     group: Topping
-    quantity: 120
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 65 g rolled oats
@@ -114,13 +114,13 @@ ingredients:
     fdcId: 169124
     matchConfidence: high
     cooking: baked
-  - raw: 41 g honey
+  - raw: 54 g light brown sugar
     group: Filling
-    quantity: 41
+    quantity: 54
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: light brown sugar
+    grams: 54
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp brown rice flour
@@ -155,58 +155,58 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 876
+    energyKcal: 238
+    energyKj: 996
     protein_g: 2.1
     fat_g: 8.9
     satFat_g: 2.3
-    carbs_g: 33.5
+    carbs_g: 40.1
     fiber_g: 2.8
-    sugar_g: 19.8
-    sodium_mg: 5
-    availableCarb_g: 30.6
+    sugar_g: 26.4
+    sodium_mg: 6
+    availableCarb_g: 37.3
   glycemic:
-    gi: 58
-    gl: 18
+    gi: 61
+    gl: 23
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 42
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v6
   balance:
-    score: 3
-    band: low
-    nrf: 20.4
-    nr: 36.6
-    lim: 16.3
+    score: 2
+    band: poor
+    nrf: 12
+    nr: 32
+    lim: 20
     penalties:
-      satFat: 5.5
-      freeSugar: 10.7
+      satFat: 4.8
+      freeSugar: 15
       sodium: 0.1
     coverage: 0.99
     energySources:
-      - name: "olive oil"
+      - name: "light brown sugar"
         pct: 29
-      - name: "honey"
-        pct: 19
+      - name: "olive oil"
+        pct: 25
       - name: "ripe bananas"
-        pct: 13
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 32
     manganese: 27
-    copper: 16
+    copper: 15
     vitB6: 11
     magnesium: 10
   processing:
@@ -215,19 +215,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.603
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.01
     ratios:
       oligos: 0.707
-      fructose: 5.25
+      fructose: 0.608
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.136
       gos_g: 0.022
-      excessFructose_g: 0.787
+      excessFructose_g: 0.091
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -257,6 +257,6 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Put a shelf in the middle of the oven and heat it to 190°C (375°F). Grease a 24 cm deep pie dish or other ovenproof dish and stand it on a rimmed baking sheet lined with baking paper to catch any juices.
-2. For the topping, stir the honey, oats, flour, cocoa and cinnamon together in a bowl. Stir in the olive oil, then fold in the coconut flakes. Press it into clumps with your fingers; you want rough nuggets rather than loose crumbs. The topping can be frozen in a bag for up to a month and thawed while the oven heats.
-3. For the filling, gently toss the bananas, papaya, pineapple, honey, flour, lime juice and zest together, then tip into the dish and scatter the topping evenly over the top.
+2. For the topping, stir the brown sugar, oats, flour, cocoa and cinnamon together in a bowl. Stir in the olive oil, then fold in the coconut flakes. Press it into clumps with your fingers; you want rough nuggets rather than loose crumbs. The topping can be frozen in a bag for up to a month and thawed while the oven heats.
+3. For the filling, gently toss the bananas, papaya, pineapple, brown sugar, flour, lime juice and zest together, then tip into the dish and scatter the topping evenly over the top.
 4. Bake for 35 to 45 minutes, until the topping is crisp and the fruit bubbles at the edges; the cocoa makes the topping dark, so go by the bubbling rather than the colour. Rest for 10 minutes before serving, warm or at room temperature. It is crunchiest on the day it is baked.

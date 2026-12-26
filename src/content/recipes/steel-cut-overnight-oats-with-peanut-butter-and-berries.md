@@ -60,12 +60,13 @@ ingredients:
     fdcId: 2262075
     matchConfidence: high
     cooking: raw
-  - raw: 40 g honey
-    quantity: 40
-    unit: g
-    item: honey
+  - raw: 2 tbsp maple syrup
+    quantity: 2
+    unit: tbsp
+    item: maple syrup
     grams: 40
-    fdcId: 169640
+    milliliters: 29.5736
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp vanilla extract
@@ -97,24 +98,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1922
-    protein_g: 13.8
+    energyKcal: 454
+    energyKj: 1898
+    protein_g: 13.7
     fat_g: 18.2
     satFat_g: 2.6
-    carbs_g: 63.6
+    carbs_g: 61.5
     fiber_g: 11.1
-    sugar_g: 18.4
-    sodium_mg: 104
-    availableCarb_g: 52.5
+    sugar_g: 15.5
+    sodium_mg: 105
+    availableCarb_g: 50.5
   glycemic:
-    gi: 52
-    gl: 27
+    gi: 50
+    gl: 25
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: 0
@@ -122,63 +123,64 @@ nutrition:
     version: "2023"
     coverage: 0.83
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
     score: 5
     band: moderate
-    nrf: 34.9
-    nr: 45
-    lim: 10.1
+    nrf: 37.2
+    nr: 45.9
+    lim: 8.7
     penalties:
       satFat: 3.4
-      freeSugar: 5.8
+      freeSugar: 4.3
       sodium: 1
     coverage: 0.83
     energySources:
       - name: "steel-cut oats"
-        pct: 44
+        pct: 45
       - name: "natural peanut butter"
         pct: 28
-      - name: "honey"
-        pct: 9
+      - name: "ground flaxseed"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 121
-    copper: 52
+    manganese: 137
+    copper: 51
     vitC: 49
     selenium: 48
-    magnesium: 35
+    magnesium: 36
     phosphorus: 28
-    niacin: 25
-    zinc: 24
+    zinc: 25
+    niacin: 24
+    thiamin: 20
     vitE: 19
-    thiamin: 19
+    riboflavin: 19
     iron: 19
     folate: 14
     vitB6: 13
     potassium: 11
   processing:
-    minimallyProcessedPct: 95.7
-    ultraProcessedPct: 4.3
+    minimallyProcessedPct: 95.6
+    ultraProcessedPct: 4.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 7.913
+    load: 3.3
     ratios:
       oligos: 2.095
-      fructose: 6.865
+      fructose: 2.252
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.393
       gos_g: 0.236
-      excessFructose_g: 1.03
+      excessFructose_g: 0.338
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -186,7 +188,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -205,7 +206,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put the almond milk, water and oats in a medium saucepan over high heat and take it off the heat the moment it boils.
-2. Whisk in the peanut butter, flaxseed, honey, vanilla and cinnamon.
+2. Whisk in the peanut butter, flaxseed, maple syrup, vanilla and cinnamon.
 3. Divide between three 500 ml jars and top each with the strawberries.
 4. Close the jars and refrigerate overnight. Eat them cold, or warm a jar's contents gently with a splash of water, loosening with a little more almond milk if needed.
 5. The jars keep in the fridge for up to 5 days.

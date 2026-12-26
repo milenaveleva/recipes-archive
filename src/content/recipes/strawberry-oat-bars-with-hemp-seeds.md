@@ -62,13 +62,14 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 105 g honey
+  - raw: 80 ml maple syrup
     group: Base and crumble
-    quantity: 105
-    unit: g
-    item: honey
-    grams: 105
-    fdcId: 169640
+    quantity: 80
+    unit: ml
+    item: maple syrup
+    grams: 108.2
+    milliliters: 80
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -91,13 +92,14 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: baked
-  - raw: 25 g honey
+  - raw: 2 tbsp sugar
     group: Strawberry filling
-    quantity: 25
-    unit: g
-    item: honey
-    grams: 25
-    fdcId: 169640
+    quantity: 2
+    unit: tbsp
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 16 g arrowroot flour
@@ -121,18 +123,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1444
-    protein_g: 7.3
+    energyKcal: 344
+    energyKj: 1441
+    protein_g: 7.2
     fat_g: 18.3
     satFat_g: 2.4
-    carbs_g: 41.7
+    carbs_g: 41
     fiber_g: 5.3
-    sugar_g: 15.9
-    sodium_mg: 23
-    availableCarb_g: 36.4
+    sugar_g: 14.4
+    sodium_mg: 24
+    availableCarb_g: 35.7
   glycemic:
-    gi: 59
+    gi: 58
     gl: 21
     giBand: medium
     glBand: high
@@ -146,18 +148,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
     score: 4
     band: low
-    nrf: 29.1
-    nr: 39.7
-    lim: 10.6
+    nrf: 30.4
+    nr: 40.2
+    lim: 9.8
     penalties:
-      satFat: 3.4
-      freeSugar: 6.9
+      satFat: 3.5
+      freeSugar: 6
       sodium: 0.3
     coverage: 1
     energySources:
@@ -170,13 +172,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 84
+    manganese: 99
     vitC: 39
-    copper: 34
+    copper: 33
     magnesium: 26
     phosphorus: 22
     thiamin: 19
-    zinc: 17
+    zinc: 19
+    riboflavin: 17
     vitE: 15
     iron: 13
     niacin: 12
@@ -187,19 +190,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 8.044
+    load: 3.047
     ratios:
       oligos: 1.531
-      fructose: 7.276
+      fructose: 2.278
       polyols: 0
       lactose: 0.006
     perServing:
       fructan_g: 0.277
       gos_g: 0.183
-      excessFructose_g: 1.091
+      excessFructose_g: 0.342
       lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
@@ -207,10 +210,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -224,9 +227,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 175 °C and line a 20 cm square baking tin with baking paper.
-2. In a large bowl, stir the oats, flour, hemp seeds, baking powder, olive oil, honey and vanilla together until evenly moistened. Set aside about 250 ml of this mixture for the topping.
+2. In a large bowl, stir the oats, flour, hemp seeds, baking powder, olive oil, maple syrup and vanilla together until evenly moistened. Set aside about 250 ml of this mixture for the topping.
 3. With damp hands, press the rest firmly and evenly into the tin so it holds together as a base.
-4. In the same bowl, mix the strawberries with the honey, lemon juice and arrowroot, crushing some of the berries as you go so they release their juice.
+4. In the same bowl, mix the strawberries with the sugar, lemon juice and arrowroot, crushing some of the berries as you go so they release their juice.
 5. Spread the strawberry mixture over the base and scatter the reserved oat mixture over the top.
 6. Bake for 38–45 minutes, until the fruit is bubbling and jammy and the topping is golden.
 7. Leave to cool completely in the tin on a rack, then lift out and cut into 9 squares.

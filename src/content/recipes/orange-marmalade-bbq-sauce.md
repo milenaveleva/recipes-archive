@@ -35,23 +35,23 @@ ingredients:
     fdcId: 173469
     matchConfidence: medium
     cooking: boiled
-  - raw: 40 ml honey
+  - raw: 40 ml maple syrup
     group: BBQ Sauce
     quantity: 40
     unit: ml
-    item: honey
-    grams: 57.3
+    item: maple syrup
+    grams: 54.1
     milliliters: 40
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: boiled
-  - raw: 13.5 g honey
+  - raw: 18 g light brown sugar
     group: BBQ Sauce
-    quantity: 13.5
+    quantity: 18
     unit: g
-    item: honey
-    grams: 13.5
-    fdcId: 169640
+    item: light brown sugar
+    grams: 18
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 1 1/4 tsp Worcestershire sauce
@@ -158,26 +158,26 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 74
-    energyKj: 311
+    energyKj: 310
     protein_g: 0.6
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 18.1
-    fiber_g: 0.5
-    sugar_g: 13
+    carbs_g: 17.9
+    fiber_g: 0.4
+    sugar_g: 12.5
     sodium_mg: 199
-    availableCarb_g: 17.7
+    availableCarb_g: 17.4
   glycemic:
-    gi: 59
+    gi: 58
     gl: 10
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 13
   nutriScore:
     grade: D
-    points: 17
+    points: 16
     category: general
     version: "2023"
     coverage: 0.74
@@ -188,42 +188,42 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -39.5
-    nr: 19.1
-    lim: 58.6
+    nrf: -37.4
+    nr: 19.7
+    lim: 57.1
     penalties:
       satFat: 0.1
-      freeSugar: 47
-      sodium: 11.6
+      freeSugar: 45.4
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "orange marmalade"
         pct: 71
-      - name: "honey"
-        pct: 18
+      - name: "maple syrup"
+        pct: 12
       - name: "canned tomato sauce"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 19.7
+    minimallyProcessedPct: 19.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.095
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.564
     ratios:
       oligos: 0.245
-      fructose: 1.972
+      fructose: 0.441
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.048
       gos_g: 0.005
-      excessFructose_g: 0.296
+      excessFructose_g: 0.066
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -241,6 +241,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -253,7 +254,7 @@ updatedAt: "2026-12-26"
 
 ## Method
 
-1. For the BBQ base, whisk the tomato sauce, cider vinegar, honey, honey, Worcestershire sauce, chipotle, mustard, cumin, celery seed, smoked paprika, pepper and cayenne together in a small saucepan.
+1. For the BBQ base, whisk the tomato sauce, cider vinegar, maple syrup, brown sugar, Worcestershire sauce, chipotle, mustard, cumin, celery seed, smoked paprika, pepper and cayenne together in a small saucepan.
 2. Bring to a gentle simmer over medium heat and cook for about 15 minutes, whisking now and then, until it has thickened a little. Taste, add more chipotle or cayenne if you want more heat, then let it cool.
 3. Stir the cooled BBQ base, marmalade and soy sauce together in a bowl until smooth and evenly combined.
 4. Use straight away as a glaze or dipping sauce, or keep it in a sealed jar in the fridge for up to a week.

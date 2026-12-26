@@ -15,12 +15,12 @@ course: Dessert
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 120 g honey
-    quantity: 120
+  - raw: 160 g light brown sugar
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 109 g brown rice flour
@@ -59,56 +59,56 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1048
-    protein_g: 2.3
+    energyKcal: 283
+    energyKj: 1184
+    protein_g: 2.2
     fat_g: 14.6
     satFat_g: 2.1
-    carbs_g: 29.8
-    fiber_g: 1.6
-    sugar_g: 12.4
-    sodium_mg: 2
-    availableCarb_g: 28.3
+    carbs_g: 37.3
+    fiber_g: 1.5
+    sugar_g: 19.9
+    sodium_mg: 3
+    availableCarb_g: 35.8
   glycemic:
-    gi: 62
-    gl: 18
+    gi: 64
+    gl: 23
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 45
   nutriScore:
-    grade: D
-    points: 16
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 1.3
-    nr: 15.3
-    lim: 14
+    nrf: -4.4
+    nr: 13.3
+    lim: 17.7
     penalties:
-      satFat: 4.1
-      freeSugar: 9.8
+      satFat: 3.6
+      freeSugar: 14
       sodium: 0
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 48
+        pct: 42
+      - name: "light brown sugar"
+        pct: 28
       - name: "brown rice flour"
-        pct: 20
-      - name: "honey"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 25
+    manganese: 24
     vitE: 15
   processing:
     minimallyProcessedPct: 100
@@ -116,19 +116,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.306
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.232
     ratios:
       oligos: 0.232
-      fructose: 5.19
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.032
       gos_g: 0.037
-      excessFructose_g: 0.779
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -136,7 +136,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -155,7 +154,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Whisk the honey, flour, oats and cinnamon together in a bowl.
+1. Whisk the brown sugar, flour, oats and cinnamon together in a bowl.
 2. Pour in the olive oil and stir until every bit is moistened and the mixture forms clumps.
 3. Use it straight away over fruit for a crisp, or keep it frozen in a sealed bag for a month and use it straight from the freezer.
 4. For a nutty version, fold in 50 g chopped almonds, walnuts or pecans; for a coconut one, 20 g unsweetened coconut flakes. Extra cinnamon, cardamom or ground ginger also work well.

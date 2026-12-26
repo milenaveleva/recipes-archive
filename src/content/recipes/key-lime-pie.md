@@ -85,28 +85,28 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 1 tbsp powdered sugar
     group: Filling & Topping
     quantity: 1
-    unit: tsp
-    item: honey
-    grams: 5.9
-    milliliters: 4.92892
-    fdcId: 169640
+    unit: tbsp
+    item: powdered sugar
+    grams: 6.3
+    milliliters: 14.7868
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 993
+    energyKcal: 238
+    energyKj: 996
     protein_g: 3.1
     fat_g: 9.1
     satFat_g: 1.5
-    carbs_g: 39.3
+    carbs_g: 39.4
     fiber_g: 1.6
-    sugar_g: 28.3
+    sugar_g: 28.4
     sodium_mg: 122
-    availableCarb_g: 37.7
+    availableCarb_g: 37.8
   glycemic:
     gi: 58
     gl: 22
@@ -114,7 +114,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 94
   nutriScore:
     grade: D
     points: 14
@@ -128,17 +128,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10
+    nrf: -10.1
     nr: 18.9
-    lim: 28.9
+    lim: 29
     penalties:
       satFat: 3.3
-      freeSugar: 23.4
+      freeSugar: 23.5
       sodium: 2.2
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 43
+        pct: 42
       - name: "honey graham crackers"
         pct: 25
       - name: "olive oil"
@@ -151,23 +151,23 @@ nutrition:
     copper: 11
   processing:
     minimallyProcessedPct: 64.9
-    ultraProcessedPct: 9.7
+    ultraProcessedPct: 9.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.976
+    load: 11.806
     ratios:
       oligos: 0.686
-      fructose: 11.631
+      fructose: 11.461
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.077
       gos_g: 0.094
-      excessFructose_g: 1.745
+      excessFructose_g: 1.719
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0

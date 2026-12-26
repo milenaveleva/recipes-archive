@@ -43,13 +43,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 1½ tbsp honey
-    quantity: 1.5
+  - raw: 3 tbsp sugar
+    quantity: 3
     unit: tbsp
-    item: honey
-    grams: 28
-    milliliters: 22.1802
-    fdcId: 169640
+    item: sugar
+    grams: 41.4
+    milliliters: 44.3604
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp caraway seeds
@@ -118,19 +118,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 687
+    energyKcal: 172
+    energyKj: 719
     protein_g: 2.2
     fat_g: 5
     satFat_g: 0.7
-    carbs_g: 29.4
+    carbs_g: 31.2
     fiber_g: 1.6
-    sugar_g: 7.9
+    sugar_g: 9.7
     sodium_mg: 116
-    availableCarb_g: 27.8
+    availableCarb_g: 29.6
   glycemic:
-    gi: 62
-    gl: 17
+    gi: 63
+    gl: 19
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -138,32 +138,32 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 13.4
-    nr: 21.5
-    lim: 8.1
+    nrf: 10.6
+    nr: 20.5
+    lim: 9.9
     penalties:
-      satFat: 2.2
-      freeSugar: 2.8
-      sodium: 3.1
+      satFat: 2.1
+      freeSugar: 4.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 54
+        pct: 52
       - name: "olive oil"
-        pct: 22
+        pct: 21
       - name: "raisins"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,24 +171,24 @@ nutrition:
     phosphorus: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 98.3
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.368
+    load: 2.399
     ratios:
       oligos: 0.179
-      fructose: 3.278
+      fructose: 2.309
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.018
       gos_g: 0.026
-      excessFructose_g: 0.492
+      excessFructose_g: 0.346
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -196,7 +196,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -217,7 +216,7 @@ createdAt: "2026-12-26"
 
 1. Heat the oven to 190°C (375°F) with a shelf in the middle and line a rimmed baking sheet with parchment.
 2. Stir the lemon juice into the almond milk and leave it for 5 minutes to thicken slightly.
-3. In a mixing bowl, whisk the flour, honey, caraway, baking powder and baking soda, then toss in the raisins.
+3. In a mixing bowl, whisk the flour, sugar, caraway, baking powder and baking soda, then toss in the raisins.
 4. Whisk the warm water and egg replacer together in a small cup. Add it to the dry ingredients with the soured milk and the olive oil and stir until you have a dough with no dry patches.
 5. Turn the dough out onto the sheet and, with damp hands, pat it into a round about 15 to 17 cm across and 2.5 cm thick. Cut a deep cross over the top with a serrated knife, right out to the edges.
 6. Bake for 30 to 35 minutes, until lightly browned and hollow-sounding when tapped underneath. Leave on the sheet for 5 minutes, then cool on a rack. Serve warm or at room temperature, ideally the day it is baked.

@@ -35,14 +35,14 @@ ingredients:
     fdcId: 173469
     matchConfidence: high
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 2 tbsp sugar
     group: Dressing
-    quantity: 1
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp Dijon mustard
@@ -115,24 +115,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 73
-    energyKj: 304
+    energyKcal: 75
+    energyKj: 314
     protein_g: 0.8
     fat_g: 6.1
     satFat_g: 0.6
-    carbs_g: 4.1
+    carbs_g: 4.7
     fiber_g: 1
-    sugar_g: 2.7
+    sugar_g: 3.3
     sodium_mg: 21
-    availableCarb_g: 3.1
+    availableCarb_g: 3.7
   glycemic:
-    gi: 43
-    gl: 1
+    gi: 47
+    gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 63
   nutriScore:
     grade: B
     points: 1
@@ -140,27 +140,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v6
   balance:
     score: 7
     band: high
-    nrf: 51.6
-    nr: 58.9
-    lim: 7.3
+    nrf: 48.2
+    nr: 56.9
+    lim: 8.7
     penalties:
-      satFat: 4
-      freeSugar: 2.1
+      satFat: 3.8
+      freeSugar: 3.7
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 70
+        pct: 68
+      - name: "sugar"
+        pct: 7
       - name: "plain whole-milk yogurt"
         pct: 6
-      - name: "carrots"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -173,19 +173,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.944
+    load: 0.617
     ratios:
       oligos: 0.13
-      fructose: 0.629
+      fructose: 0.302
       polyols: 0.159
       lactose: 0.182
     perServing:
       fructan_g: 0.023
       gos_g: 0.003
-      excessFructose_g: 0.094
+      excessFructose_g: 0.045
       lactose_g: 0.182
       sorbitol_g: 0.014
       mannitol_g: 0.018

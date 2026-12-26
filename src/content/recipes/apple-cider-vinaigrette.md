@@ -42,13 +42,13 @@ ingredients:
     fdcId: 173469
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 1 tsp sugar
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: sugar
+    grams: 4.6
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -77,17 +77,17 @@ nutrition:
     satFat_g: 0.8
     carbs_g: 0.3
     fiber_g: 0
-    sugar_g: 0.3
+    sugar_g: 0.2
     sodium_mg: 0
-    availableCarb_g: 0.3
+    availableCarb_g: 0.2
   glycemic:
-    gi: 56
+    gi: 58
     gl: 0
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 87
   nutriScore:
     grade: D
     points: 15
@@ -102,12 +102,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.3
+    nrf: 3.5
     nr: 11.8
-    lim: 8.5
+    lim: 8.4
     penalties:
       satFat: 7.6
-      freeSugar: 0.9
+      freeSugar: 0.7
       sodium: 0
     coverage: 1
     energySources:
@@ -126,16 +126,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.054
+    load: 0.016
     ratios:
       oligos: 0
-      fructose: 0.054
+      fructose: 0.016
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.022
+      excessFructose_g: 0.006
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -143,10 +143,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

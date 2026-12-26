@@ -31,14 +31,15 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: raw
-  - raw: 75 ml honey
+  - raw: 75 ml brown rice syrup
     quantity: 75
     unit: ml
-    item: honey
-    grams: 107.5
+    item: brown rice syrup
+    grams: 104.6
     milliliters: 75
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169660
+    matchConfidence: medium
+    proxyOk: true
     cooking: raw
   - raw: 4 tsp Dutch-process cocoa powder
     quantity: 4
@@ -79,24 +80,24 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 629
-    protein_g: 4
+    energyKcal: 151
+    energyKj: 631
+    protein_g: 4.5
     fat_g: 7.9
     satFat_g: 2.2
-    carbs_g: 18
+    carbs_g: 16.8
     fiber_g: 1.8
-    sugar_g: 10
-    sodium_mg: 3
-    availableCarb_g: 16.1
+    sugar_g: 8.8
+    sodium_mg: 6
+    availableCarb_g: 15
   glycemic:
-    gi: 59
-    gl: 10
+    gi: 61
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 33
   nutriScore:
     grade: D
     points: 16
@@ -104,53 +105,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v6
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.4
-    nr: 27.2
-    lim: 18.8
+    nrf: 12.1
+    nr: 29.4
+    lim: 17.3
     penalties:
-      satFat: 7.2
-      freeSugar: 11.6
-      sodium: 0.1
+      satFat: 7.1
+      freeSugar: 10
+      sodium: 0.2
     coverage: 0.89
     energySources:
       - name: "smooth peanut butter"
         pct: 45
       - name: "rolled oats"
         pct: 21
-      - name: "honey"
+      - name: "brown rice syrup"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 13
+    copper: 15
+    niacin: 14
     manganese: 12
-    niacin: 10
-    magnesium: 10
+    magnesium: 11
   processing:
     minimallyProcessedPct: 85.5
     ultraProcessedPct: 14.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.332
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.46
     ratios:
       oligos: 0.454
-      fructose: 3.1
+      fructose: 0
       polyols: 0
       lactose: 0.011
     perServing:
       fructan_g: 0.099
       gos_g: 0.037
-      excessFructose_g: 0.465
+      excessFructose_g: 0
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
@@ -158,7 +159,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -173,7 +173,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Put the oats, peanut butter, honey, cocoa, espresso powder and vanilla in a bowl and work them together thoroughly until evenly mixed; a stand mixer with the paddle does this best, but a sturdy spoon or clean hands work too.
+1. Put the oats, peanut butter, rice syrup, cocoa, espresso powder and vanilla in a bowl and work them together thoroughly until evenly mixed; a stand mixer with the paddle does this best, but a sturdy spoon or clean hands work too.
 2. Fold in the crushed espresso beans.
 3. Roll into 24 small balls about 2.5 cm across, using a small scoop if you have one. If the mixture is too soft to shape, cover and chill it for a while first.
 4. Keep in a sealed box in the fridge for up to a week, or freeze for a month.

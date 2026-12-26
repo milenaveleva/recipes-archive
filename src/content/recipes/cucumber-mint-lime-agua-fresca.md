@@ -34,14 +34,15 @@ ingredients:
     fdcId: 173475
     matchConfidence: medium
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp simple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: simple syrup
+    grams: 41.3
     milliliters: 29.5736
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: raw
   - raw: 120 ml lime juice
     quantity: 120
@@ -65,15 +66,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 48
-    energyKj: 201
+    energyKj: 199
     protein_g: 0.5
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 13.2
+    carbs_g: 12.3
     fiber_g: 0.2
-    sugar_g: 10.2
-    sodium_mg: 6
-    availableCarb_g: 12.9
+    sugar_g: 9.4
+    sodium_mg: 13
+    availableCarb_g: 12.1
   glycemic:
     gi: 46
     gl: 6
@@ -81,33 +82,33 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 65
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 9.3
-    nr: 52.4
-    lim: 43.1
+    nrf: 17.8
+    nr: 58.6
+    lim: 40.9
     penalties:
       satFat: 0.3
-      freeSugar: 42.3
-      sodium: 0.5
+      freeSugar: 39.4
+      sodium: 1.2
     coverage: 1
     energySources:
-      - name: "honey"
+      - name: "simple syrup"
         pct: 67
       - name: "cucumbers"
-        pct: 16
+        pct: 17
       - name: "lime juice"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -120,19 +121,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.412
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.745
     ratios:
       oligos: 0.064
-      fructose: 4.099
+      fructose: 0.432
       polyols: 0.281
       lactose: 0
     perServing:
       fructan_g: 0.013
       gos_g: 0
-      excessFructose_g: 0.615
+      excessFructose_g: 0.065
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.056
@@ -140,10 +141,10 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -156,5 +157,5 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Extract the cucumber juice, either with a juicer or by grating the cucumbers on the coarse side of a box grater and pressing the pulp through a sieve into a blender.
-2. Add the mint, lime juice and honey and blend on high for about 30 seconds until combined.
+2. Add the mint, lime juice and syrup and blend on high for about 30 seconds until combined.
 3. Pour into four glasses over ice and top each one up with sparkling water.

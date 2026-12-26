@@ -26,13 +26,14 @@ ingredients:
     fdcId: 170581
     matchConfidence: medium
     cooking: baked
-  - raw: 56 g honey
+  - raw: 75 g powdered sugar, sifted
     group: Chocolate Hazelnut Spread
-    quantity: 56
+    quantity: 75
     unit: g
-    item: honey
-    grams: 56
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 75
+    fdcId: 169656
     matchConfidence: high
     cooking: baked
   - raw: 5 tbsp Dutch-process cocoa powder, sifted
@@ -76,13 +77,14 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
+  - raw: 107 g light brown sugar, packed
     group: Brownies
-    quantity: 80
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    note: packed
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -115,52 +117,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 349
+    energyKcal: 92
+    energyKj: 384
     protein_g: 1.5
     fat_g: 6.1
     satFat_g: 0.7
-    carbs_g: 6.5
+    carbs_g: 8.4
     fiber_g: 0.8
-    sugar_g: 3.4
+    sugar_g: 5.3
     sodium_mg: 5
-    availableCarb_g: 5.7
+    availableCarb_g: 7.6
   glycemic:
-    gi: 61
-    gl: 3
+    gi: 63
+    gl: 5
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 27
   nutriScore:
     grade: D
-    points: 12
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.3
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 15.7
-    nr: 27.7
-    lim: 11.9
+    nrf: 10
+    nr: 25
+    lim: 15
     penalties:
-      satFat: 4.3
-      freeSugar: 7.4
+      satFat: 3.9
+      freeSugar: 10.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "hazelnuts"
-        pct: 39
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 16
-      - name: "honey"
         pct: 14
+      - name: "light brown sugar"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -172,19 +174,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.384
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.154
     ratios:
       oligos: 0.154
-      fructose: 1.307
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.038
       gos_g: 0.008
-      excessFructose_g: 0.196
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -211,9 +213,9 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. For the spread, grind the hazelnuts in a food processor, scraping down now and then, until as fine as possible. Add the honey, cocoa, oil and vanilla and process until smooth and thick; you need about 332 g.
+1. For the spread, grind the hazelnuts in a food processor, scraping down now and then, until as fine as possible. Add the powdered sugar, cocoa, oil and vanilla and process until smooth and thick; you need about 332 g.
 2. Heat the oven to 180°C (350°F) with a rack in the centre. Grease a 23 cm square tin and line the base and two sides with parchment, leaving an overhang.
-3. Beat the olive oil and honey with an electric mixer until well blended and creamy. Beat in the vanilla, then the eggs one at a time.
+3. Beat the olive oil and brown sugar with an electric mixer until well blended and creamy. Beat in the vanilla, then the eggs one at a time.
 4. Beat in about 266 g of the spread until smooth, scraping the bowl well. Add the flour on low speed until a few streaks remain, then finish folding with a spatula.
 5. Spread the batter in the tin. Dot the remaining spread over the top in small spoonfuls and swirl it through with a skewer or the tip of a knife.
 6. Bake for 12 to 20 minutes, checking from 12; they dry out quickly and are ready when a cocktail stick comes out with moist crumbs.

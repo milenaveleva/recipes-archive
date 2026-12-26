@@ -94,13 +94,13 @@ ingredients:
     fdcId: 170148
     matchConfidence: high
     cooking: fried
-  - raw: 1½ tsp honey
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+  - raw: 1 tbsp sugar
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp baking powder
@@ -123,24 +123,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 94
-    energyKj: 394
+    energyKcal: 96
+    energyKj: 404
     protein_g: 2.6
     fat_g: 5
     satFat_g: 0.6
-    carbs_g: 10.6
+    carbs_g: 11.2
     fiber_g: 1.5
-    sugar_g: 1.1
+    sugar_g: 1.6
     sodium_mg: 98
-    availableCarb_g: 9.1
+    availableCarb_g: 9.6
   glycemic:
-    gi: 59
-    gl: 5
+    gi: 60
+    gl: 6
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 2
@@ -154,13 +154,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.3
-    nr: 34.4
-    lim: 9.1
+    nrf: 23.5
+    nr: 33.6
+    lim: 10
     penalties:
-      satFat: 3
-      freeSugar: 1.6
-      sodium: 4.5
+      satFat: 2.9
+      freeSugar: 2.7
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -182,16 +182,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.499
+    load: 0.351
     ratios:
       oligos: 0.342
-      fructose: 0.313
+      fructose: 0.017
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.052
       gos_g: 0.05
-      excessFructose_g: 0.047
+      excessFructose_g: 0.003
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
@@ -199,7 +199,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -226,7 +225,7 @@ createdAt: "2026-12-25"
 
 1. Pour the almond milk into a jug, stir in the lemon juice and leave it for 5 minutes so it thickens slightly.
 2. In the meantime, whisk the egg with the oil in a fairly large bowl, then whisk in the soured almond milk.
-3. Put the oats, flour, the three kinds of seeds, honey, baking powder and baking soda into a food processor or blender and pulse briefly, just enough to break up the oats without grinding them to a powder.
+3. Put the oats, flour, the three kinds of seeds, sugar, baking powder and baking soda into a food processor or blender and pulse briefly, just enough to break up the oats without grinding them to a powder.
 4. Tip the dry mixture into the bowl of wet ingredients and stir gently, stopping as soon as no dry pockets remain.
 5. Heat a griddle or non-stick pan over medium heat and grease it lightly. Ladle in about 60 ml of batter per pancake and cook for 1 to 2 minutes, until bubbles dot the surface and the underside is golden; flip and give the second side about a minute.
-6. Serve hot, with fresh fruit or a drizzle of honey.
+6. Serve hot, with fresh fruit or a drizzle of maple syrup.

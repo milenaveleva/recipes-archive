@@ -42,12 +42,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 160 g honey
-    quantity: 160
+  - raw: 213 g light brown sugar
+    quantity: 213
     unit: g
-    item: honey
-    grams: 160
-    fdcId: 169640
+    item: light brown sugar
+    grams: 213
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -95,76 +95,76 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 538
-    protein_g: 1.5
+    energyKcal: 142
+    energyKj: 596
+    protein_g: 1.4
     fat_g: 7.7
     satFat_g: 2.1
-    carbs_g: 14
+    carbs_g: 17.2
     fiber_g: 1.1
-    sugar_g: 6.7
+    sugar_g: 9.9
     sodium_mg: 12
-    availableCarb_g: 13
+    availableCarb_g: 16.1
   glycemic:
-    gi: 60
-    gl: 8
+    gi: 63
+    gl: 10
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 47
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 22
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 0.9
-    nr: 19.7
-    lim: 18.8
+    nrf: -3.9
+    nr: 17.6
+    lim: 21.4
     penalties:
-      satFat: 8.1
-      freeSugar: 10.3
+      satFat: 7.3
+      freeSugar: 13.7
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "dark chocolate (60–70 % cacao)"
-        pct: 26
-      - name: "extra virgin olive oil"
         pct: 24
-      - name: "brown rice flour"
-        pct: 21
+      - name: "light brown sugar"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 21
     copper: 16
   processing:
-    minimallyProcessedPct: 74
-    ultraProcessedPct: 26
+    minimallyProcessedPct: 76.5
+    ultraProcessedPct: 23.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.86
+    load: 0.059
     ratios:
       oligos: 0.059
-      fructose: 0.83
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.01
       gos_g: 0.007
-      excessFructose_g: 0.332
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -197,7 +197,7 @@ createdAt: "2026-12-25"
 
 1. Set a shelf in the middle of the oven and heat it to 180°C. Line a 20 cm square tin with foil or baking paper and grease it.
 2. Combine the dry ingredients (flour and baking powder) in a small bowl using a whisk.
-3. Heat the olive oil in a pan or in a large microwave-safe bowl, move it to a mixing bowl if needed, and let it cool until just warm. Whisk in the honey and vanilla, then the egg.
+3. Heat the olive oil in a pan or in a large microwave-safe bowl, move it to a mixing bowl if needed, and let it cool until just warm. Whisk in the brown sugar and vanilla, then the egg.
 4. Fold in the flour mixture until a few streaks remain, then add the chocolate and nuts and fold only until mixed. Spread the batter in the tin and level the top.
 5. Bake for 20–25 minutes, until puffed and light golden, the edges are pulling away from the tin and a toothpick from the centre carries a few moist crumbs.
 6. Cool in the tin on a rack for 10 minutes, lift out by the lining and let cool completely. Peel off the lining and cut into a 5 by 5 grid. Keep the bars airtight at room temperature for 3 days, or wrap them one by one and freeze for a month.

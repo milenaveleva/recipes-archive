@@ -32,13 +32,13 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: raw
-  - raw: 60 ml honey
+  - raw: 60 ml maple syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: maple syrup
+    grams: 81.2
     milliliters: 60
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp honey
@@ -104,24 +104,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 857
-    protein_g: 4.8
+    energyKcal: 201
+    energyKj: 839
+    protein_g: 4.7
     fat_g: 10.9
     satFat_g: 2.9
-    carbs_g: 25.9
+    carbs_g: 24.5
     fiber_g: 2.5
-    sugar_g: 14.2
-    sodium_mg: 4
-    availableCarb_g: 23.4
+    sugar_g: 12.4
+    sodium_mg: 5
+    availableCarb_g: 22
   glycemic:
-    gi: 58
-    gl: 14
+    gi: 56
+    gl: 12
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 68
   nutriScore:
     grade: D
     points: 16
@@ -133,49 +133,50 @@ nutrition:
     band: neutral
     method: fii v6
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8
-    nr: 24.7
-    lim: 16.7
+    nrf: 10.5
+    nr: 25.6
+    lim: 15.1
     penalties:
-      satFat: 7.2
-      freeSugar: 9.4
+      satFat: 7.3
+      freeSugar: 7.7
       sodium: 0.1
     coverage: 0.91
     energySources:
       - name: "natural peanut butter"
-        pct: 33
-      - name: "honey"
-        pct: 16
+        pct: 34
       - name: "rolled oats"
-        pct: 15
+        pct: 16
+      - name: "mini semisweet chocolate chips"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 20
-    copper: 15
+    manganese: 29
+    copper: 14
     magnesium: 12
+    riboflavin: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 9.7
+    minimallyProcessedPct: 90.1
+    ultraProcessedPct: 9.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 5.001
+    load: 2.521
     ratios:
       oligos: 0.652
-      fructose: 4.675
+      fructose: 2.195
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.136
       gos_g: 0.056
-      excessFructose_g: 0.701
+      excessFructose_g: 0.329
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -201,6 +202,6 @@ createdAt: "2026-12-26"
 ## Method
 
 1. To toast the oats, spread them on a rimmed baking sheet and bake at 180°C (350°F) for 7 to 8 minutes, just until they smell toasty and barely colour. Let them cool completely.
-2. Put the oats, peanut butter, honey, honey, coconut, cranberries, raisins, pecans and pumpkin seeds in a bowl and work them together thoroughly with a sturdy spoon, a firm spatula or your hands. A stand mixer with the paddle does this best. When everything is evenly combined, fold in the chocolate chips.
+2. Put the oats, peanut butter, maple syrup, honey, coconut, cranberries, raisins, pecans and pumpkin seeds in a bowl and work them together thoroughly with a sturdy spoon, a firm spatula or your hands. A stand mixer with the paddle does this best. When everything is evenly combined, fold in the chocolate chips.
 3. Roll into small balls about 2.5 cm across; a small scoop speeds this up. If the mixture is too soft to hold its shape, chill it, covered, until firm enough to roll.
 4. Keep the balls in an airtight box in the fridge for up to a week, or freeze them for up to a month.

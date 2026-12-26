@@ -24,14 +24,15 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp simple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: simple syrup
+    grams: 41.3
     milliliters: 29.5736
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: raw
   - raw: 30 ml water
     quantity: 30
@@ -59,24 +60,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 76
-    energyKj: 318
+    energyKcal: 75
+    energyKj: 314
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 20.5
+    carbs_g: 18.9
     fiber_g: 0.1
-    sugar_g: 19.3
-    sodium_mg: 6
-    availableCarb_g: 20.4
+    sugar_g: 17.7
+    sodium_mg: 21
+    availableCarb_g: 18.8
   glycemic:
-    gi: 57
-    gl: 12
+    gi: 58
+    gl: 11
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: E
     points: 13
@@ -84,22 +85,22 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -24
-    nr: 27.2
-    lim: 51.2
+    nrf: -13.6
+    nr: 34.9
+    lim: 48.5
     penalties:
       satFat: 0.1
-      freeSugar: 50.8
-      sodium: 0.3
+      freeSugar: 47.2
+      sodium: 1.2
     coverage: 1
     energySources:
-      - name: "honey"
+      - name: "simple syrup"
         pct: 85
       - name: "lemon juice"
         pct: 9
@@ -115,19 +116,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 7.74
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.462
     ratios:
       oligos: 0.346
-      fructose: 7.567
+      fructose: 0.232
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.062
       gos_g: 0.007
-      excessFructose_g: 1.135
+      excessFructose_g: 0.035
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -135,8 +136,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -148,6 +149,6 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Put the lemon juice, honey, water and beet juice into a cocktail shaker, fill it with ice and shake vigorously.
+1. Put the lemon juice, syrup, water and beet juice into a cocktail shaker, fill it with ice and shake vigorously.
 2. Strain into two short tumblers and serve.
 3. A batch of simple syrup in the fridge means cold drinks are always quick to sweeten.

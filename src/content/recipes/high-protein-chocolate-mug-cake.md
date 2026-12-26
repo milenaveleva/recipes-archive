@@ -43,13 +43,13 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: microwaved
-  - raw: 1½ tsp honey
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+  - raw: 1 tbsp sugar
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     cooking: microwaved
   - raw: 1/2 tsp baking powder
@@ -82,52 +82,52 @@ ingredients:
     cooking: microwaved
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1486
-    protein_g: 20.4
+    energyKcal: 380
+    energyKj: 1589
+    protein_g: 20.3
     fat_g: 20.2
     satFat_g: 4.9
-    carbs_g: 29.8
-    fiber_g: 5.5
-    sugar_g: 9.4
+    carbs_g: 35.8
+    fiber_g: 5.4
+    sugar_g: 15.4
     sodium_mg: 266
-    availableCarb_g: 24.3
+    availableCarb_g: 30.4
   glycemic:
-    gi: 45
-    gl: 11
+    gi: 50
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 32
+    measuredGiPct: 46
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 10
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 0.86
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v6
   balance:
-    score: 5
-    band: moderate
-    nrf: 35.9
-    nr: 51.2
-    lim: 15.3
+    score: 4
+    band: low
+    nrf: 29.7
+    nr: 47.7
+    lim: 18
     penalties:
-      satFat: 6.9
-      freeSugar: 5.1
-      sodium: 3.3
-    coverage: 0.85
+      satFat: 6.5
+      freeSugar: 8.5
+      sodium: 3
+    coverage: 0.86
     energySources:
       - name: "almond flour"
-        pct: 36
+        pct: 34
       - name: "semisweet chocolate chips"
-        pct: 28
+        pct: 26
       - name: "whey protein powder"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -135,30 +135,30 @@ nutrition:
     vitE: 38
     magnesium: 33
     phosphorus: 32
-    manganese: 32
+    manganese: 31
     calcium: 24
     iron: 16
     riboflavin: 14
     zinc: 11
   processing:
-    minimallyProcessedPct: 69.1
-    ultraProcessedPct: 30.9
-    band: highly-processed
+    minimallyProcessedPct: 71.1
+    ultraProcessedPct: 28.9
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.67
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.737
     ratios:
       oligos: 0.64
-      fructose: 3.252
+      fructose: 0
       polyols: 0
       lactose: 0.195
     perServing:
       fructan_g: 0.15
       gos_g: 0.042
-      excessFructose_g: 0.488
+      excessFructose_g: 0
       lactose_g: 0.195
       sorbitol_g: 0
       mannitol_g: 0
@@ -166,11 +166,11 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -184,6 +184,6 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Check that your mug is safe for the microwave, then stir the almond flour, protein powder, cocoa, honey and baking powder together in it with a fork.
+1. Check that your mug is safe for the microwave, then stir the almond flour, protein powder, cocoa, sugar and baking powder together in it with a fork.
 2. Mix in the almond milk and half of the chocolate chips, then scatter the rest over the top.
 3. Microwave on high, checking after 30 seconds and then every 10 seconds, for 60 to 90 seconds in all, until the cake has risen to the rim and feels spongy; the middle can stay a little fudgy. Eat warm.

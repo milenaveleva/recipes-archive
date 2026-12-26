@@ -68,14 +68,14 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: raw
-  - raw: 3 tbsp honey
+  - raw: 7 tbsp sugar
     group: Panna Cotta
-    quantity: 3
+    quantity: 7
     unit: tbsp
-    item: honey
-    grams: 66
-    milliliters: 44.3604
-    fdcId: 169640
+    item: sugar
+    grams: 96.6
+    milliliters: 103.5076
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp vanilla extract
@@ -97,13 +97,13 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: boiled
-  - raw: 49 g honey
+  - raw: 65 g sugar
     group: Strawberry Sauce
-    quantity: 49
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 15 ml lemon juice
@@ -118,78 +118,78 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 780
+    energyKcal: 232
+    energyKj: 972
     protein_g: 3.2
     fat_g: 8.3
     satFat_g: 0.9
-    carbs_g: 26.6
+    carbs_g: 37.7
     fiber_g: 1
-    sugar_g: 21.6
-    sodium_mg: 39
-    availableCarb_g: 25.6
+    sugar_g: 32.8
+    sodium_mg: 38
+    availableCarb_g: 36.8
   glycemic:
-    gi: 58
-    gl: 15
+    gi: 62
+    gl: 23
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v6
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 17.7
-    nr: 38.3
-    lim: 20.6
+    nrf: 4.2
+    nr: 30.2
+    lim: 26.1
     penalties:
-      satFat: 2.5
-      freeSugar: 17.1
-      sodium: 0.9
+      satFat: 2
+      freeSugar: 23.3
+      sodium: 0.7
     coverage: 1
     energySources:
+      - name: "sugar"
+        pct: 45
       - name: "plant-based cooking cream"
-        pct: 41
-      - name: "honey"
-        pct: 31
+        pct: 33
       - name: "oat milk"
-        pct: 17
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 25
     vitE: 20
-    manganese: 17
-    copper: 12
+    manganese: 16
+    copper: 11
   processing:
-    minimallyProcessedPct: 42.1
-    ultraProcessedPct: 57.9
+    minimallyProcessedPct: 53.6
+    ultraProcessedPct: 46.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 8.703
+    load: 2.072
     ratios:
       oligos: 1.23
-      fructose: 8.088
+      fructose: 1.457
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.069
       gos_g: 0.193
-      excessFructose_g: 1.213
+      excessFructose_g: 0.219
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -197,7 +197,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -206,6 +205,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -220,7 +220,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Set out 6 small glasses or ramekins. Whisk the lemon juice into the milk and leave it for 5 minutes to curdle and thicken slightly. At the same time, scatter the gelatin over the tablespoon of water and let it swell for 5 minutes.
-2. Warm the cream with the honey in a small saucepan, whisking, just until the honey has dissolved; it should be warm, never simmering. Take it off the heat and whisk in the softened gelatin until it melts, then the soured milk and vanilla.
+2. Warm the cream with the sugar in a small saucepan, whisking, just until the sugar has dissolved; it should be warm, never simmering. Take it off the heat and whisk in the softened gelatin until it melts, then the soured milk and vanilla.
 3. Strain the mixture through a fine sieve into a jug, pour it into the glasses and chill for at least 4 hours, or overnight. It is at its best within a day.
-4. Strawberry sauce (optional): combine the honey, lemon juice and frozen berries in a saucepan over low heat and stir frequently while the fruit thaws. Simmer for a few minutes, until it turns a little thick and syrupy.
+4. Strawberry sauce (optional): combine the sugar, lemon juice and frozen berries in a saucepan over low heat and stir frequently while the fruit thaws. Simmer for a few minutes, until it turns a little thick and syrupy.
 5. Let the sauce cool, purée it in a blender or with a stick blender, and press it through a sieve, discarding the seeds. Spoon it over the set panna cotta just before serving.

@@ -16,14 +16,15 @@ course: Dessert
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 1½ tbsp honey
+  - raw: 3 tbsp light brown sugar, firmly packed
     group: Topping - Optional
-    quantity: 1.5
+    quantity: 3
     unit: tbsp
-    item: honey
-    grams: 28
-    milliliters: 22.1802
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 41.3
+    milliliters: 44.3604
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 18 g brown rice flour
@@ -86,13 +87,14 @@ ingredients:
     fdcId: 84006159
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
+  - raw: 107 g light brown sugar, firmly packed
     group: Muffins
-    quantity: 80
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, at room temperature
@@ -184,52 +186,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 947
+    energyKcal: 247
+    energyKj: 1034
     protein_g: 2.8
     fat_g: 9.1
     satFat_g: 1
-    carbs_g: 34.6
+    carbs_g: 39.4
     fiber_g: 1.7
-    sugar_g: 9.8
-    sodium_mg: 150
-    availableCarb_g: 32.8
+    sugar_g: 14.7
+    sodium_mg: 151
+    availableCarb_g: 37.6
   glycemic:
-    gi: 65
-    gl: 21
+    gi: 66
+    gl: 25
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 62
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 7.5
-    nr: 19.2
-    lim: 11.7
+    nrf: 2.8
+    nr: 17.4
+    lim: 14.7
     penalties:
-      satFat: 2.3
-      freeSugar: 6.6
-      sodium: 2.9
+      satFat: 2.1
+      freeSugar: 9.9
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 47
+        pct: 43
       - name: "canola oil"
-        pct: 24
-      - name: "honey"
-        pct: 12
+        pct: 22
+      - name: "light brown sugar"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -239,24 +241,24 @@ nutrition:
     phosphorus: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 96
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 96.3
+    ultraProcessedPct: 3.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 7.559
+    load: 4.445
     ratios:
       oligos: 0.128
-      fructose: 7.172
+      fructose: 4.058
       polyols: 0.323
       lactose: 0
     perServing:
       fructan_g: 0.011
       gos_g: 0.027
-      excessFructose_g: 1.076
+      excessFructose_g: 0.609
       lactose_g: 0
       sorbitol_g: 0.065
       mannitol_g: 0
@@ -264,7 +266,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -289,7 +290,7 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 180 °C with a shelf in the middle. Spray the cups and the top surface of a 12-hole muffin tin with nonstick spray.
 2. If you are making the topping, mash all its ingredients together in a small bowl into a dark, cinnamon-scented paste and set it aside.
-3. In a medium bowl, combine the milk with the lemon juice and let it stand 5 minutes, until it curdles and thickens. Add the egg, the honey, the oil and the vanilla and whisk to a smooth mixture.
+3. In a medium bowl, combine the milk with the lemon juice and let it stand 5 minutes, until it curdles and thickens. Add the egg, the brown sugar, the oil and the vanilla and whisk to a smooth mixture.
 4. In another bowl, whisk the flour with the baking powder, baking soda, cinnamon, cloves and nutmeg. Make a hollow in the middle, pour in the wet mixture and stir just until a few streaks of flour remain, then fold in the apple.
 5. Share the batter between the muffin cups and dot the topping over them, if using. Bake for 15–20 minutes, until a toothpick comes out with only a crumb or two attached.
 6. Let them cool in the tin on a rack for at least 5 minutes before turning them out. Serve warm or at room temperature; they keep in an airtight box for 3 days, or frozen in a sealed bag for a month.

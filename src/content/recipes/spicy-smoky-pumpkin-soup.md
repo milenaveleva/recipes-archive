@@ -105,14 +105,14 @@ ingredients:
     fdcId: 86000422
     matchConfidence: medium
     cooking: boiled
-  - raw: 1½ tsp honey
+  - raw: 1 tbsp light brown sugar
     group: Soup
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+    quantity: 1
+    unit: tbsp
+    item: light brown sugar
+    grams: 12.6
+    milliliters: 14.7868
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 180 ml plant-based cream
@@ -145,16 +145,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 199
-    energyKj: 834
+    energyKcal: 203
+    energyKj: 849
     protein_g: 2.6
     fat_g: 11.8
     satFat_g: 1.6
-    carbs_g: 22.2
+    carbs_g: 23
     fiber_g: 1.1
-    sugar_g: 18.7
+    sugar_g: 19.5
     sodium_mg: 345
-    availableCarb_g: 21
+    availableCarb_g: 21.8
   glycemic:
     gi: 61
     gl: 13
@@ -162,7 +162,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 6
+    measuredGiPct: 0
   nutriScore:
     grade: C
     points: 4
@@ -170,26 +170,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v6
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 38.3
-    nr: 51.5
-    lim: 13.1
+    nrf: 36.9
+    nr: 50.6
+    lim: 13.7
     penalties:
-      satFat: 4.1
-      freeSugar: 1.5
-      sodium: 7.5
+      satFat: 4
+      freeSugar: 2.3
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "canned pumpkin purée"
-        pct: 37
+        pct: 36
       - name: "plant-based cream"
-        pct: 23
+        pct: 22
       - name: "olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -201,24 +201,24 @@ nutrition:
     copper: 13
     manganese: 12
   processing:
-    minimallyProcessedPct: 37.7
-    ultraProcessedPct: 22.9
+    minimallyProcessedPct: 38.8
+    ultraProcessedPct: 22.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.629
+    load: 11.087
     ratios:
       oligos: 3.979
-      fructose: 0.81
+      fructose: 0.268
       polyols: 8.829
       lactose: 0
     perServing:
       fructan_g: 0.633
       gos_g: 0.18
-      excessFructose_g: 0.121
+      excessFructose_g: 0.04
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 1.765
@@ -226,7 +226,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -249,6 +248,6 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Warm the olive oil and garlic oil together in a medium pot over low to medium heat. Add the spring onion greens and cook for a few minutes, stirring often, until soft. Stir in the smoked paprika, cinnamon, nutmeg and cayenne and cook for 15 seconds more.
-2. Pour in the stock, then whisk in the pumpkin and honey. Let it bubble gently for around 10 minutes, giving it a whisk every so often.
+2. Pour in the stock, then whisk in the pumpkin and brown sugar. Let it bubble gently for around 10 minutes, giving it a whisk every so often.
 3. Let it cool a little, stir in the cream and blend until completely smooth, in a blender or with a stick blender in the pot (watch for hot splashes). Season with pepper, reheat if needed and loosen with a little more stock or cream if you like it thinner.
 4. Ladle into bowls and scatter toasted pumpkin seeds on top. The soup keeps in a sealed container in the fridge for up to 4 days.

@@ -40,12 +40,12 @@ ingredients:
     fdcId: 170006
     matchConfidence: medium
     cooking: raw
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 1 small serrano chile, seeded and quartered
@@ -68,50 +68,50 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 45
-    energyKj: 188
+    energyKcal: 65
+    energyKj: 270
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 11.9
+    carbs_g: 16.7
     fiber_g: 1.2
-    sugar_g: 9.2
+    sugar_g: 13.9
     sodium_mg: 3
-    availableCarb_g: 10.7
+    availableCarb_g: 15.4
   glycemic:
-    gi: 59
-    gl: 6
+    gi: 63
+    gl: 10
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -0.9
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 14.6
-    nr: 49.6
-    lim: 35
+    nrf: -5.3
+    nr: 33.7
+    lim: 39
     penalties:
       satFat: 0.1
-      freeSugar: 34.6
-      sodium: 0.3
+      freeSugar: 38.7
+      sodium: 0.2
     coverage: 0.99
     energySources:
-      - name: "honey"
-        pct: 63
+      - name: "sugar"
+        pct: 74
       - name: "fresh cranberries"
-        pct: 29
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -122,19 +122,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.732
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.743
     ratios:
       oligos: 0.655
-      fructose: 3.403
+      fructose: 0.174
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.124
       gos_g: 0.007
-      excessFructose_g: 0.511
+      excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -142,9 +142,9 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -156,5 +156,5 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Put the cranberries, cilantro, spring onion greens, honey and chile in a food processor with the metal blade and pulse until everything is chopped fine and evenly. Transfer to a bowl and stir in the lime juice.
+1. Put the cranberries, cilantro, spring onion greens, sugar and chile in a food processor with the metal blade and pulse until everything is chopped fine and evenly. Transfer to a bowl and stir in the lime juice.
 2. Leave for an hour so the flavours come together. Taste once more and adjust before serving. It keeps in a sealed container in the fridge for up to 3 days.

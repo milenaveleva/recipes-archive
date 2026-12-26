@@ -67,12 +67,13 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: 7 g honey
-    quantity: 7
-    unit: g
-    item: honey
-    grams: 7
-    fdcId: 169640
+  - raw: 1 tsp maple syrup
+    quantity: 1
+    unit: tsp
+    item: maple syrup
+    grams: 6.7
+    milliliters: 4.92892
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 60 g plain coconut yogurt
@@ -96,24 +97,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 390
-    energyKj: 1633
+    energyKcal: 386
+    energyKj: 1617
     protein_g: 15.2
     fat_g: 22.2
     satFat_g: 5.7
-    carbs_g: 35.8
+    carbs_g: 34.5
     fiber_g: 5.5
-    sugar_g: 8.5
-    sodium_mg: 113
-    availableCarb_g: 30.3
+    sugar_g: 6.8
+    sodium_mg: 114
+    availableCarb_g: 29
   glycemic:
-    gi: 48
-    gl: 15
+    gi: 47
+    gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 71
   nutriScore:
     grade: B
     points: 1
@@ -127,53 +128,55 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 45.5
-    lim: 11.5
+    nrf: 35.4
+    nr: 46.2
+    lim: 10.8
     penalties:
-      satFat: 7.3
-      freeSugar: 2.9
+      satFat: 7.4
+      freeSugar: 2.1
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
         pct: 43
       - name: "rolled oats"
-        pct: 26
+        pct: 27
       - name: "plain coconut yogurt"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 112
+    manganese: 120
     copper: 80
     magnesium: 70
     phosphorus: 44
-    thiamin: 32
-    zinc: 31
+    thiamin: 33
+    zinc: 32
     iron: 26
-    niacin: 21
+    niacin: 20
+    riboflavin: 15
     potassium: 14
     vitB6: 11
+    calcium: 10
   processing:
-    minimallyProcessedPct: 83.1
-    ultraProcessedPct: 16.9
+    minimallyProcessedPct: 82.9
+    ultraProcessedPct: 17.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.05
+    load: 2.738
     ratios:
       oligos: 2.44
-      fructose: 2.642
+      fructose: 0.22
       polyols: 0.001
       lactose: 0.375
     perServing:
       fructan_g: 0.353
       gos_g: 0.377
-      excessFructose_g: 0.396
+      excessFructose_g: 0.033
       lactose_g: 0.375
       sorbitol_g: 0
       mannitol_g: 0
@@ -181,7 +184,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Fineli Finnish food composition database Release 20 (THL)
@@ -199,6 +201,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Combine the oats, hemp seeds, cocoa and instant coffee in a jar of about 500 ml.
-2. Add the almond milk, honey and vanilla, stir, close the jar and chill for 4–8 hours.
+2. Add the almond milk, maple syrup and vanilla, stir, close the jar and chill for 4–8 hours.
 3. Spoon the coconut yoghurt over the top and finish with a light dusting of cocoa.
 4. Kept closed in the fridge, the jar lasts up to 4 days.

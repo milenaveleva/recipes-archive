@@ -16,13 +16,13 @@ course: Dessert
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 53 g honey
+  - raw: 71 g light brown sugar
     group: Streusel
-    quantity: 53
+    quantity: 71
     unit: g
-    item: honey
-    grams: 53
-    fdcId: 169640
+    item: light brown sugar
+    grams: 71
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
@@ -112,13 +112,13 @@ ingredients:
     fdcId: 168450
     matchConfidence: medium
     cooking: baked
-  - raw: 112 g honey
+  - raw: 149 g sugar
     group: Muffins
-    quantity: 112
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 8 tbsp extra virgin olive oil
@@ -163,80 +163,80 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1078
-    protein_g: 3
+    energyKcal: 287
+    energyKj: 1201
+    protein_g: 2.9
     fat_g: 14
     satFat_g: 2.2
-    carbs_g: 31.8
+    carbs_g: 38.7
     fiber_g: 1.7
-    sugar_g: 12.2
+    sugar_g: 19.2
     sodium_mg: 84
-    availableCarb_g: 30
+    availableCarb_g: 37
   glycemic:
-    gi: 63
-    gl: 19
+    gi: 65
+    gl: 24
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 83
   nutriScore:
-    grade: C
-    points: 8
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 13.1
-    nr: 27.5
-    lim: 14.4
+    nrf: 6.7
+    nr: 24.4
+    lim: 17.7
     penalties:
-      satFat: 4.2
-      freeSugar: 8.8
-      sodium: 1.4
+      satFat: 3.8
+      freeSugar: 12.7
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 38
       - name: "brown rice flour"
-        pct: 32
-      - name: "honey"
-        pct: 16
+        pct: 29
+      - name: "sugar"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 45
+    manganese: 44
     vitA: 19
     vitE: 16
     phosphorus: 14
-    vitB6: 11
+    vitB6: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 96.7
+    minimallyProcessedPct: 97
     ultraProcessedPct: 0.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.838
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.08
     ratios:
       oligos: 0.225
-      fructose: 4.759
+      fructose: 0.002
       polyols: 0.966
       lactose: 0
     perServing:
       fructan_g: 0.031
       gos_g: 0.021
-      excessFructose_g: 0.714
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.193
@@ -244,7 +244,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -264,8 +263,8 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 180°C with a rack in the middle and grease 12 muffin cups.
-2. Streusel: using your fingers, combine the flour, honey, cinnamon, pumpkin spice and softened olive oil in a small bowl until it forms crumbs. Put it aside.
+2. Streusel: using your fingers, combine the flour, brown sugar, cinnamon, pumpkin spice and softened olive oil in a small bowl until it forms crumbs. Put it aside.
 3. Muffins: in a large bowl, whisk the flour, baking powder, cinnamon and pumpkin spice, and make a hollow in the middle.
-4. In a smaller bowl, whisk the pumpkin, honey, olive oil, almond milk, eggs and vanilla until smooth. Pour into the dry ingredients and whisk just until combined. Divide the batter between the cups (an ice-cream scoop keeps them even) and sprinkle the streusel over the tops.
+4. In a smaller bowl, whisk the pumpkin, sugar, olive oil, almond milk, eggs and vanilla until smooth. Pour into the dry ingredients and whisk just until combined. Divide the batter between the cups (an ice-cream scoop keeps them even) and sprinkle the streusel over the tops.
 5. Bake for 20 to 25 minutes, until a toothpick pushed into the centre comes out clean. Leave in the tin for 5 minutes, then turn out. Serve warm, or cool and keep airtight at room temperature for up to 3 days; they also freeze well in a zip-top bag for up to a month.
 6. Muffins overbake quickly, so take them out as soon as a toothpick comes out clean and let them cool on a rack.

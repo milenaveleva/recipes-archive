@@ -1,6 +1,6 @@
 ---
 title: Chocolate Peanut Butter Energy Balls
-description: No-bake bites of oats, peanut butter, chopped peanuts and dark chocolate held together with honey.
+description: No-bake bites of oats, peanut butter, chopped peanuts and dark chocolate held together with rice malt syrup.
 imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/06/chocolate-peanut-butter-energy-balls-closeup-black-background-copy.jpg
 imageAlt: Chocolate Peanut Butter Energy Balls
 source:
@@ -31,13 +31,13 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: raw
-  - raw: 75 ml honey
+  - raw: 75 ml rice malt syrup
     quantity: 75
     unit: ml
-    item: honey
-    grams: 107.5
+    item: rice malt syrup
+    grams: 105.2
     milliliters: 75
-    fdcId: 169640
+    fdcId: 169660
     matchConfidence: high
     cooking: raw
   - raw: 37 g roasted peanuts, chopped
@@ -60,24 +60,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 214
-    energyKj: 896
-    protein_g: 5.9
+    energyKcal: 215
+    energyKj: 899
+    protein_g: 6.5
     fat_g: 12.5
     satFat_g: 3.5
-    carbs_g: 22.6
-    fiber_g: 2.8
-    sugar_g: 12.2
-    sodium_mg: 5
-    availableCarb_g: 19.8
+    carbs_g: 21.3
+    fiber_g: 2.7
+    sugar_g: 10.9
+    sodium_mg: 8
+    availableCarb_g: 18.5
   glycemic:
-    gi: 57
+    gi: 58
     gl: 11
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 45
   nutriScore:
     grade: D
     points: 17
@@ -85,55 +85,55 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 11.1
-    nr: 29.1
-    lim: 18
+    nrf: 14.2
+    nr: 31
+    lim: 16.8
     penalties:
       satFat: 8.1
-      freeSugar: 9.8
-      sodium: 0.1
+      freeSugar: 8.5
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "smooth natural peanut butter"
         pct: 38
       - name: "dark chocolate (55-65% cacao)"
-        pct: 20
+        pct: 19
       - name: "rolled oats"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 25
+    copper: 27
+    niacin: 20
     manganese: 19
-    niacin: 14
-    magnesium: 14
+    magnesium: 16
     vitE: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 80.4
-    ultraProcessedPct: 19.6
+    minimallyProcessedPct: 80.5
+    ultraProcessedPct: 19.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.031
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.622
     ratios:
       oligos: 0.622
-      fructose: 3.719
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.14
       gos_g: 0.047
-      excessFructose_g: 0.558
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -154,6 +154,6 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Put everything in a bowl and work it together thoroughly with a sturdy spoon, a spatula or your hands; the honey makes it very sticky, so a stand mixer with the paddle attachment makes this much easier.
+1. Put everything in a bowl and work it together thoroughly with a sturdy spoon, a spatula or your hands; the rice malt syrup makes it very sticky, so a stand mixer with the paddle attachment makes this much easier.
 2. Press and roll the mixture firmly between your palms into balls 2.5 to 3 cm across. They can be eaten straight away, kept airtight at room temperature for up to 4 days, or frozen for up to a month.
 3. A small cookie scoop keeps the balls an even size.

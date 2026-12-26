@@ -25,12 +25,12 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 49 g honey
-    quantity: 49
+  - raw: 65 g sugar
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 570 g ripe cantaloupe, in chunks
@@ -54,49 +54,49 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 43
-    energyKj: 182
+    energyKcal: 56
+    energyKj: 236
     protein_g: 0.6
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 11
+    carbs_g: 14.1
     fiber_g: 0.5
-    sugar_g: 10.3
+    sugar_g: 13.4
     sodium_mg: 6
-    availableCarb_g: 10.5
+    availableCarb_g: 13.6
   glycemic:
-    gi: 62
-    gl: 7
+    gi: 64
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 60
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
-    coverage: 0.11
+    coverage: 0.13
   inflammation:
-    score: -0.1
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 78.4
-    nr: 102.3
-    lim: 24
+    nrf: 49
+    nr: 78.4
+    lim: 29.4
     penalties:
       satFat: 0
-      freeSugar: 23.3
-      sodium: 0.6
-    coverage: 0.11
+      freeSugar: 29
+      sodium: 0.5
+    coverage: 0.13
     energySources:
-      - name: "ripe cantaloupe"
+      - name: "sugar"
         pct: 56
-      - name: "honey"
+      - name: "ripe cantaloupe"
         pct: 43
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -108,19 +108,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 4.04
+    load: 1.921
     ratios:
       oligos: 0.687
-      fructose: 3.697
+      fructose: 1.577
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.137
       gos_g: 0
-      excessFructose_g: 0.554
+      excessFructose_g: 0.237
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -128,9 +128,9 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -142,8 +142,8 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Heat the water and honey in a small pan over high heat, swirling, until it comes to a simmer and the honey has dissolved. Take it off the heat straight away and let it cool for a few minutes.
-2. Blend the melon, lime juice and honey until completely smooth.
+1. Heat the water and sugar in a small pan over high heat, swirling, until it comes to a simmer and the sugar has dissolved. Take it off the heat straight away and let it cool for a few minutes.
+2. Blend the melon, lime juice and syrup until completely smooth.
 3. Pour into ice-lolly moulds, push in the sticks and freeze overnight.
 4. To unmould, run the outside of the moulds briefly under warm water, and serve at once. They keep frozen for up to 4 days.
 5. Only a sweet, fully ripe melon gives these enough flavour.

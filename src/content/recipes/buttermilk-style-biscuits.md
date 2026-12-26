@@ -52,13 +52,13 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp honey
-    quantity: 1
+  - raw: 2 tsp sugar
+    quantity: 2
     unit: tsp
-    item: honey
-    grams: 6.3
-    milliliters: 4.92892
-    fdcId: 169640
+    item: sugar
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp baking soda
@@ -89,16 +89,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 658
+    energyKcal: 158
+    energyKj: 663
     protein_g: 2.7
     fat_g: 7.3
     satFat_g: 1.2
-    carbs_g: 21
+    carbs_g: 21.3
     fiber_g: 1
-    sugar_g: 0.9
+    sugar_g: 1.1
     sodium_mg: 118
-    availableCarb_g: 20
+    availableCarb_g: 20.3
   glycemic:
     gi: 66
     gl: 13
@@ -120,13 +120,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 22.7
-    lim: 7.5
+    nrf: 14.7
+    nr: 22.5
+    lim: 7.8
     penalties:
-      satFat: 3.8
-      freeSugar: 0.5
-      sodium: 3.3
+      satFat: 3.7
+      freeSugar: 0.8
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -142,24 +142,24 @@ nutrition:
     phosphorus: 14
     vitB6: 10
   processing:
-    minimallyProcessedPct: 96.5
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 3.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.204
+    load: 0.106
     ratios:
       oligos: 0.102
-      fructose: 0.153
+      fructose: 0.007
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.009
       gos_g: 0.022
-      excessFructose_g: 0.023
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -167,7 +167,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -191,7 +190,7 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 230°C and line a large baking sheet with baking paper.
 2. Stir the lemon juice into the milk and let it stand for 5 minutes until it thickens slightly.
-3. In a large bowl, whisk the flour, baking powder, honey and baking soda. Cut in the cold olive oil with a pastry blender until the pieces vary from rice-grain to pea size. Add the soured milk and the eggs and stir just until the dough is evenly damp and clumps together.
+3. In a large bowl, whisk the flour, baking powder, sugar and baking soda. Cut in the cold olive oil with a pastry blender until the pieces vary from rice-grain to pea size. Add the soured milk and the eggs and stir just until the dough is evenly damp and clumps together.
 4. Turn it out onto lightly floured baking paper and gather it gently with floured hands. Pat or roll it to about 1 cm thick, fold it in half, then in half again, using a bench scraper to help; it will be a little messy. Pat the folded dough out to 2.5 cm thick.
 5. Stamp out rounds with a 5 cm cutter, dipping it in flour so it does not stick, and press the scraps together to cut a few more. Space them out on the sheet.
 6. Bake for 12–17 minutes, until the bottoms are lightly browned. Rest on the sheet for 5 minutes and eat warm or at room temperature, ideally the same day.

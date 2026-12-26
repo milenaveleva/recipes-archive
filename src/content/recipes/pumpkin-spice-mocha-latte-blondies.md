@@ -42,12 +42,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 160 g honey
-    quantity: 160
+  - raw: 213 g light brown sugar
+    quantity: 213
     unit: g
-    item: honey
-    grams: 160
-    fdcId: 169640
+    item: light brown sugar
+    grams: 213
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 81 g canned pumpkin purée
@@ -103,75 +103,75 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 476
+    energyKcal: 128
+    energyKj: 534
     protein_g: 1.2
     fat_g: 5.2
     satFat_g: 1.2
-    carbs_g: 16.9
+    carbs_g: 20
     fiber_g: 0.7
-    sugar_g: 6
+    sugar_g: 9.2
     sodium_mg: 30
-    availableCarb_g: 16.2
+    availableCarb_g: 19.4
   glycemic:
-    gi: 62
-    gl: 10
+    gi: 64
+    gl: 12
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 38
   nutriScore:
     grade: D
-    points: 15
+    points: 17
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 0.85
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 0.2
-    nr: 17.5
-    lim: 17.4
+    nrf: -5.8
+    nr: 15.4
+    lim: 21.2
     penalties:
-      satFat: 5.3
-      freeSugar: 11
-      sodium: 1.1
-    coverage: 0.84
+      satFat: 4.7
+      freeSugar: 15.5
+      sodium: 1
+    coverage: 0.85
     energySources:
       - name: "brown rice flour"
-        pct: 31
-      - name: "olive oil"
+        pct: 28
+      - name: "light brown sugar"
         pct: 26
-      - name: "mini semisweet chocolate chips"
-        pct: 19
+      - name: "olive oil"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 18
   processing:
-    minimallyProcessedPct: 77.7
-    ultraProcessedPct: 19.3
+    minimallyProcessedPct: 80.1
+    ultraProcessedPct: 17.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.66
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.446
     ratios:
       oligos: 0.085
-      fructose: 2.214
+      fructose: 0
       polyols: 0.404
       lactose: 0
     perServing:
       fructan_g: 0.011
       gos_g: 0.008
-      excessFructose_g: 0.332
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.081
@@ -179,7 +179,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
@@ -199,7 +198,7 @@ createdAt: "2026-12-26"
 
 1. Heat the oven to 180°C (350°F) with a shelf in the middle. Grease a 23 cm square tin, lay in a strip of parchment that covers the base and hangs over two sides, and grease the paper too.
 2. Whisk the flour and baking soda together in a small bowl.
-3. Pour the olive oil into a heatproof mixing bowl and whisk in the honey, pumpkin, pumpkin spice and espresso powder until smooth. Whisk in the egg and vanilla.
+3. Pour the olive oil into a heatproof mixing bowl and whisk in the brown sugar, pumpkin, pumpkin spice and espresso powder until smooth. Whisk in the egg and vanilla.
 4. Fold in the flour mixture until a few dry streaks are left, then add the chocolate chips and fold until evenly mixed. Spread the batter in the tin.
 5. Bake for 30 to 35 minutes, until a toothpick in the centre comes out with a few moist crumbs and the edges are just leaving the sides of the tin. Cool on a rack.
 6. Lift the slab out by the paper, peel it away and cut into a 5 by 5 grid. They are best on the day of baking and the next, and keep wrapped airtight for up to 3 days.

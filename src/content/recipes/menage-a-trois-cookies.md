@@ -60,12 +60,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -110,75 +110,75 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 723
+    energyKcal: 181
+    energyKj: 756
     protein_g: 2.1
     fat_g: 10.8
     satFat_g: 4.7
-    carbs_g: 19.8
+    carbs_g: 21.7
     fiber_g: 1.3
-    sugar_g: 7.4
-    sodium_mg: 17
-    availableCarb_g: 18.4
+    sugar_g: 9.2
+    sodium_mg: 16
+    availableCarb_g: 20.3
   glycemic:
-    gi: 58
-    gl: 11
+    gi: 59
+    gl: 12
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 29
   nutriScore:
     grade: E
-    points: 20
+    points: 21
     category: general
     version: "2023"
-    coverage: 0.54
+    coverage: 0.55
   inflammation:
-    score: 1
-    band: mildly-pro-inflammatory
+    score: 1.1
+    band: pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -11.7
-    nr: 18
-    lim: 29.7
+    nrf: -14.7
+    nr: 17.1
+    lim: 31.8
     penalties:
-      satFat: 13.5
-      freeSugar: 15.8
+      satFat: 12.9
+      freeSugar: 18.5
       sodium: 0.4
-    coverage: 0.54
+    coverage: 0.55
     energySources:
       - name: "semisweet chocolate chunks"
-        pct: 31
+        pct: 30
       - name: "semisweet chocolate"
-        pct: 16
-      - name: "milk chocolate chunks"
-        pct: 12
+        pct: 15
+      - name: "sugar"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 10
   processing:
-    minimallyProcessedPct: 29.4
-    ultraProcessedPct: 70.6
+    minimallyProcessedPct: 32.5
+    ultraProcessedPct: 67.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.486
+    load: 0.003
     ratios:
       oligos: 0.003
-      fructose: 0.484
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.001
-      excessFructose_g: 0.194
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -186,7 +186,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -206,7 +205,7 @@ createdAt: "2026-12-26"
 1. Heat the oven to 180°C (350°F) and line two baking trays with baking paper.
 2. Whisk the flour and baking powder together in a small bowl.
 3. Melt the semisweet and unsweetened chocolate with the olive oil over barely simmering water or in the microwave, stirring now and then until smooth. Let it cool until just warm.
-4. Whisk the honey, eggs and vanilla in a stand mixer on high speed for 2 to 5 minutes, until pale and thick. Fold in the warm chocolate by hand, stopping while a few streaks remain, then fold in the flour mixture just until it disappears.
+4. Whisk the sugar, eggs and vanilla in a stand mixer on high speed for 2 to 5 minutes, until pale and thick. Fold in the warm chocolate by hand, stopping while a few streaks remain, then fold in the flour mixture just until it disappears.
 5. Mix the three kinds of chocolate chunks in a bowl and set roughly a quarter of them aside. Fold the rest into the batter. Drop tablespoons of batter onto the trays about 5 cm apart, then press one chunk of each colour from the reserved pile onto every cookie.
 6. Bake for about 10 minutes, until the tops look dry but the centres are still soft; the edges will be a little firmer. They set as they cool, so do not leave them in longer. Cool completely on the trays without moving them, as they are fragile while warm. Store flat, in single layers between sheets of baking paper, for up to 2 days.
 7. Keep the melted chocolate at 55 % cocoa or below: a darker chocolate makes the batter dry and the cookies crumbly. The chunks folded in can be any chocolate you like.

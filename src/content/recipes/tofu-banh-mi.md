@@ -66,14 +66,14 @@ ingredients:
     fdcId: 81017016
     matchConfidence: high
     cooking: raw
-  - raw: 1½ tsp honey
+  - raw: 1 tbsp sugar
     group: Quick Pickles
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     eatenFraction: 0.5
     cooking: raw
@@ -204,14 +204,14 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp honey
+  - raw: 1 tsp sugar
     group: Sauce
-    quantity: 0.5
+    quantity: 1
     unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 15 cm piece whole-wheat baguette
@@ -245,27 +245,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 419
-    energyKj: 1752
+    energyKcal: 429
+    energyKj: 1796
     protein_g: 26
     fat_g: 20.5
     satFat_g: 3.4
-    carbs_g: 38
+    carbs_g: 40.6
     fiber_g: 6.3
-    sugar_g: 11.1
+    sugar_g: 13.6
     sodium_mg: 947
-    availableCarb_g: 31.7
+    availableCarb_g: 34.3
   glycemic:
-    gi: 50
-    gl: 16
+    gi: 52
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 78
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -277,19 +277,19 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.4
-    nr: 67.2
-    lim: 15.8
+    nrf: 48.9
+    nr: 65.5
+    lim: 16.6
     penalties:
-      satFat: 4
-      freeSugar: 1.9
-      sodium: 9.8
+      satFat: 3.9
+      freeSugar: 3.1
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "firm tofu"
         pct: 34
       - name: "piece whole-wheat baguette"
-        pct: 23
+        pct: 22
       - name: "avocado oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -316,7 +316,7 @@ nutrition:
     vitB12: 14
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 40.4
+    minimallyProcessedPct: 41.8
     ultraProcessedPct: 1.4
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -324,16 +324,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.571
+    load: 3.437
     ratios:
       oligos: 2.088
-      fructose: 2.65
+      fructose: 1.301
       polyols: 0.356
       lactose: 1.043
     perServing:
       fructan_g: 0.295
       gos_g: 0.257
-      excessFructose_g: 0.398
+      excessFructose_g: 0.195
       lactose_g: 1.043
       sorbitol_g: 0.03
       mannitol_g: 0.113
@@ -362,7 +362,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Start the pickles: put the daikon, cucumber and carrot in a small jar or tub with the water, rice vinegar and honey, stir well, cover and leave at room temperature while you cook. Any extra keeps in the fridge for about a week.
+1. Start the pickles: put the daikon, cucumber and carrot in a small jar or tub with the water, rice vinegar and sugar, stir well, cover and leave at room temperature while you cook. Any extra keeps in the fridge for about a week.
 2. Wrap the tofu in a clean, dry cloth or kitchen paper and press gently to squeeze out the water. Cut it into strips about 7.5 cm long.
 3. Mix the ginger, sesame oil and soy sauce for the tofu in a bowl and fold the strips through until coated.
 4. Heat the avocado oil in a frying pan over medium heat until it shimmers. Add the asafoetida and let it sizzle for about 30 seconds until fragrant, then lay in the tofu in a single flat layer without crowding. Fry about 5 minutes a side, turning each strip once, until crisp and golden.

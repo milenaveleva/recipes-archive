@@ -67,13 +67,13 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: fried
-  - raw: 1½ tsp honey
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+  - raw: 1 tbsp sugar
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     cooking: fried
   - raw: ½ tsp baking powder
@@ -96,19 +96,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1090
+    energyKcal: 267
+    energyKj: 1116
     protein_g: 6.4
     fat_g: 11
     satFat_g: 1.4
-    carbs_g: 35.4
+    carbs_g: 36.9
     fiber_g: 3
-    sugar_g: 4.6
+    sugar_g: 6.1
     sodium_mg: 243
-    availableCarb_g: 32.4
+    availableCarb_g: 33.9
   glycemic:
     gi: 62
-    gl: 20
+    gl: 21
     giBand: medium
     glBand: high
     glBasis: portion
@@ -121,23 +121,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 19.1
-    nr: 27.4
-    lim: 8.3
+    nrf: 17.5
+    nr: 26.7
+    lim: 9.2
     penalties:
-      satFat: 2.7
-      freeSugar: 1.6
-      sodium: 4.1
+      satFat: 2.6
+      freeSugar: 2.7
+      sodium: 4
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 36
+        pct: 35
       - name: "canola oil"
         pct: 24
       - name: "brown rice flour"
@@ -150,24 +150,24 @@ nutrition:
     magnesium: 13
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 89.5
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 89.8
+    ultraProcessedPct: 10.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.215
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.76
     ratios:
       oligos: 0.746
-      fructose: 0.842
+      fructose: 0.028
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.115
       gos_g: 0.109
-      excessFructose_g: 0.126
+      excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -175,7 +175,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -201,7 +200,7 @@ createdAt: "2026-12-25"
 
 1. Stir the lemon juice into the milk and leave it for 5 minutes so it thickens slightly.
 2. In a roomy bowl, beat the egg with the oil, then whisk in the soured milk.
-3. Put the flour, oats, honey, baking powder and baking soda into a blender or food processor and pulse a few times so the oats break up into a coarse meal, not a fine powder. Tip this over the wet mixture and whisk gently only until no dry patches remain.
+3. Put the flour, oats, sugar, baking powder and baking soda into a blender or food processor and pulse a few times so the oats break up into a coarse meal, not a fine powder. Tip this over the wet mixture and whisk gently only until no dry patches remain.
 4. Heat a griddle or non-stick frying pan over medium heat and grease it lightly; it is ready when a drop of water skitters across it. Pour in about 60 ml of batter per pancake and cook for 1–2 minutes, until a few bubbles break on top and the underside is golden.
 5. Turn the pancakes and give them about another minute until the second side is golden. Serve hot, with roasted strawberries or fresh fruit.
 6. Quick-cooking oats need no blending: just whisk the dry ingredients together and add them to the wet mix.

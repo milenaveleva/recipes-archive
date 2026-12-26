@@ -43,14 +43,15 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp rice syrup
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: rice syrup
+    grams: 20.6
     milliliters: 14.7868
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169660
+    matchConfidence: medium
+    proxyOk: true
     cooking: fried
   - raw: 15 ml lemon juice
     quantity: 15
@@ -80,24 +81,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 83
-    energyKj: 349
-    protein_g: 0.8
+    energyKcal: 84
+    energyKj: 350
+    protein_g: 1
     fat_g: 3.6
     satFat_g: 0.5
-    carbs_g: 13.4
+    carbs_g: 12.9
     fiber_g: 2.2
-    sugar_g: 9.5
-    sodium_mg: 53
-    availableCarb_g: 11.2
+    sugar_g: 9
+    sodium_mg: 54
+    availableCarb_g: 10.7
   glycemic:
-    gi: 50
-    gl: 6
+    gi: 51
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -1
@@ -112,12 +113,12 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 92.2
-    nr: 111.9
-    lim: 19.8
+    nrf: 94.6
+    nr: 113.3
+    lim: 18.7
     penalties:
       satFat: 3
-      freeSugar: 14.1
+      freeSugar: 12.9
       sodium: 2.8
     coverage: 1
     energySources:
@@ -126,7 +127,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 36
       - name: "honey"
-        pct: 26
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -138,19 +139,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.683
+    load: 2.461
     ratios:
       oligos: 0.922
-      fructose: 2.464
+      fructose: 1.241
       polyols: 0.758
       lactose: 0
     perServing:
       fructan_g: 0.178
       gos_g: 0.006
-      excessFructose_g: 0.37
+      excessFructose_g: 0.186
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.152
@@ -176,6 +177,6 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Pick a wide frying pan with room for all the carrots, pour in a few centimetres of water and bring it to a simmer over medium heat. Cook the carrots for a few minutes, just until a sharp knife goes in easily, then drain.
-2. Dry the pan, set it back over low heat and add the olive oil and honey, stirring until the olive oil has melted.
+2. Dry the pan, set it back over low heat and add the olive oil, honey and rice syrup, stirring until the olive oil has melted.
 3. Add the lemon juice and the carrots and toss to coat. Turn the heat up slightly and cook, turning the carrots now and then, until they are crisp-tender and charred here and there.
 4. Season with pepper, toss once more and serve at once, scattered with parsley if you like.

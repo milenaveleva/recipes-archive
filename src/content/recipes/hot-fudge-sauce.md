@@ -25,22 +25,23 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
-  - raw: 60 ml honey
+  - raw: 60 ml light corn syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: light corn syrup
+    grams: 83.7
     milliliters: 60
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: boiled
   - raw: 170 g semisweet chocolate, finely chopped
     quantity: 170
@@ -98,30 +99,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 790
+    energyKcal: 208
+    energyKj: 871
     protein_g: 2.3
     fat_g: 11.5
     satFat_g: 4.4
-    carbs_g: 21.7
-    fiber_g: 2.1
-    sugar_g: 12.4
-    sodium_mg: 8
-    availableCarb_g: 19.6
+    carbs_g: 26
+    fiber_g: 2
+    sugar_g: 16.7
+    sodium_mg: 11
+    availableCarb_g: 23.9
   glycemic:
-    gi: 58
-    gl: 11
+    gi: 61
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 69
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 19
     category: general
     version: "2023"
-    coverage: 0.79
+    coverage: 0.8
   inflammation:
     score: 0.7
     band: mildly-pro-inflammatory
@@ -129,47 +130,47 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.2
-    nr: 24.8
-    lim: 28
+    nrf: -7.5
+    nr: 22.9
+    lim: 30.4
     penalties:
-      satFat: 11.7
-      freeSugar: 16.1
+      satFat: 10.6
+      freeSugar: 19.6
       sodium: 0.2
-    coverage: 0.79
+    coverage: 0.8
     energySources:
       - name: "semisweet chocolate"
-        pct: 27
-      - name: "honey"
         pct: 24
+      - name: "sugar"
+        pct: 23
       - name: "baking chocolate"
-        pct: 24
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 34
-    manganese: 17
+    copper: 33
+    manganese: 16
     iron: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 61.1
-    ultraProcessedPct: 38.9
+    minimallyProcessedPct: 64.7
+    ultraProcessedPct: 35.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.24
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.317
     ratios:
       oligos: 0.317
-      fructose: 5.082
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.012
       gos_g: 0.051
-      excessFructose_g: 0.762
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -177,10 +178,10 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -193,8 +194,8 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Whisk the cream, honey and corn honey together in a medium heavy saucepan.
-2. Set it over medium heat and stir now and then until the honey has dissolved and the mixture boils. Let it simmer for 1 minute, then take the pan off the heat.
+1. Whisk the cream, sugar and corn syrup together in a medium heavy saucepan.
+2. Set it over medium heat and stir now and then until the sugar has dissolved and the mixture boils. Let it simmer for 1 minute, then take the pan off the heat.
 3. Add both chocolates and the olive oil and leave them for a minute, then whisk gently so the heat of the pan melts them. Keep whisking until smooth.
 4. Add the cocoa in three goes, whisking each in fully, then whisk in the vanilla and espresso powder. Finish with a brisk whisk until completely smooth and glossy.
 5. Use it warm, or chill it in a sealed container for up to 4 weeks. Rewarm gently on the hob over very low heat or in the microwave at half power.

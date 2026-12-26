@@ -25,13 +25,13 @@ ingredients:
     fdcId: 82011214
     matchConfidence: medium
     cooking: raw
-  - raw: 2 tbsp honey
-    quantity: 2
+  - raw: 5 tbsp sugar
+    quantity: 5
     unit: tbsp
-    item: honey
-    grams: 47
-    milliliters: 29.5736
-    fdcId: 169640
+    item: sugar
+    grams: 69
+    milliliters: 73.934
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 1/2 tsp vanilla extract
@@ -45,73 +45,73 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 106
-    energyKj: 444
+    energyKcal: 119
+    energyKj: 496
     protein_g: 2
     fat_g: 8.8
     satFat_g: 1
-    carbs_g: 5.1
+    carbs_g: 8.1
     fiber_g: 0
-    sugar_g: 4.8
+    sugar_g: 7.9
     sodium_mg: 15
-    availableCarb_g: 5.1
+    availableCarb_g: 8.1
   glycemic:
-    gi: 48
-    gl: 2
-    giBand: low
+    gi: 57
+    gl: 5
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v6
   balance:
-    score: 3
-    band: low
-    nrf: 21.4
-    nr: 33.9
-    lim: 12.6
+    score: 2
+    band: poor
+    nrf: 13.8
+    nr: 30.2
+    lim: 16.4
     penalties:
-      satFat: 4.7
-      freeSugar: 7.3
+      satFat: 4.2
+      freeSugar: 11.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
-        pct: 86
-      - name: "honey"
-        pct: 13
+        pct: 77
+      - name: "sugar"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 21
   processing:
-    minimallyProcessedPct: 14
-    ultraProcessedPct: 86
+    minimallyProcessedPct: 23
+    ultraProcessedPct: 77
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 2.258
+    load: 1.263
     ratios:
       oligos: 1.263
-      fructose: 1.626
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.049
       gos_g: 0.204
-      excessFructose_g: 0.244
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -119,8 +119,8 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -132,6 +132,6 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Put the cream, honey and vanilla in a cold bowl and whisk with an electric mixer on medium-high speed until the cream just holds soft peaks that curl over at the tip when you lift the beaters.
+1. Put the cream, sugar and vanilla in a cold bowl and whisk with an electric mixer on medium-high speed until the cream just holds soft peaks that curl over at the tip when you lift the beaters.
 2. For a firmer cream that pipes well, keep whisking a little longer, watching closely as it stiffens fast. Use it straight away.
 3. Icing sugar, with its pinch of cornstarch, helps whipped cream hold its shape for longer; plain sugar gives the cleanest flavour.

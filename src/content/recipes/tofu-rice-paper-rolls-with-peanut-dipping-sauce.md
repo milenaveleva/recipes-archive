@@ -133,14 +133,14 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp maple syrup
     group: Dipping sauce
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: maple syrup
+    grams: 20
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sesame oil
@@ -166,16 +166,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 563
-    energyKj: 2357
+    energyKcal: 560
+    energyKj: 2344
     protein_g: 18.9
     fat_g: 31.2
     satFat_g: 5.5
-    carbs_g: 58.2
+    carbs_g: 57.2
     fiber_g: 4.8
-    sugar_g: 11.3
-    sodium_mg: 407
-    availableCarb_g: 53.4
+    sugar_g: 9.9
+    sodium_mg: 408
+    availableCarb_g: 52.4
   glycemic:
     gi: 51
     gl: 27
@@ -183,7 +183,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 48
   nutriScore:
     grade: B
     points: 2
@@ -197,13 +197,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.8
-    nr: 37.3
-    lim: 9.5
+    nrf: 28.5
+    nr: 37.7
+    lim: 9.1
     penalties:
       satFat: 4.9
-      freeSugar: 1.5
-      sodium: 3.1
+      freeSugar: 1.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -215,11 +215,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 59
+    manganese: 65
     copper: 41
     vitA: 31
+    calcium: 31
     niacin: 30
-    calcium: 30
     vitK: 26
     magnesium: 25
     vitE: 22
@@ -227,32 +227,32 @@ nutrition:
     phosphorus: 20
     zinc: 20
     selenium: 19
+    riboflavin: 18
     vitB6: 18
     thiamin: 15
     folate: 15
     iron: 15
-    riboflavin: 14
     pantothenicAcid: 14
-    potassium: 11
+    potassium: 12
   processing:
     minimallyProcessedPct: 86.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.339
+    load: 1.972
     ratios:
       oligos: 1.626
-      fructose: 2.017
+      fructose: 0.183
       polyols: 0.509
       lactose: 0
     perServing:
       fructan_g: 0.319
       gos_g: 0.131
-      excessFructose_g: 0.303
+      excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 0.085
@@ -260,7 +260,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -284,5 +283,5 @@ createdAt: "2026-12-22"
 2. Cut the tofu into small batons and toss them in the cornflour. Fry in the 2 tbsp sesame oil over a medium heat for about 5 minutes, turning, until golden all over.
 3. Dip a rice paper wrapper in cold water until soft and lay it flat on a board.
 4. Place a little vermicelli in the lower third, top with carrot, cucumber, cabbage, coriander and a few tofu batons, fold the bottom over the filling, tuck in the sides and roll up firmly. Repeat to make 8 rolls.
-5. Dipping sauce: whisk the peanut butter, vinegar, soy sauce, honey and 1 tbsp sesame oil, then whisk in water a spoonful at a time until smooth and pourable.
+5. Dipping sauce: whisk the peanut butter, vinegar, soy sauce, maple syrup and 1 tbsp sesame oil, then whisk in water a spoonful at a time until smooth and pourable.
 6. Serve two rolls per person with the sauce for dipping.

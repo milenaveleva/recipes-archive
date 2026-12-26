@@ -75,14 +75,14 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 1 tsp maple syrup
     group: Dressing
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: maple syrup
+    grams: 6.7
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -135,24 +135,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1112
+    energyKcal: 265
+    energyKj: 1108
     protein_g: 15
     fat_g: 18.7
     satFat_g: 4.5
-    carbs_g: 13.7
+    carbs_g: 13.3
     fiber_g: 4
-    sugar_g: 3.4
-    sodium_mg: 427
-    availableCarb_g: 9.7
+    sugar_g: 3
+    sodium_mg: 428
+    availableCarb_g: 9.4
   glycemic:
-    gi: 24
+    gi: 23
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 15
+    measuredGiPct: 12
   nutriScore:
     grade: B
     points: 2
@@ -160,19 +160,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.13
   balance:
     score: 7
     band: high
-    nrf: 57.8
-    nr: 74.9
-    lim: 17
+    nrf: 58.5
+    nr: 75.2
+    lim: 16.8
     penalties:
       satFat: 8.5
-      freeSugar: 1.5
+      freeSugar: 1.2
       sodium: 7
     coverage: 0.92
     energySources:
@@ -186,15 +186,15 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 170
-    manganese: 89
+    manganese: 91
     thiamin: 56
     vitC: 49
     magnesium: 43
     copper: 42
     phosphorus: 30
     zinc: 23
+    riboflavin: 21
     folate: 21
-    riboflavin: 20
     niacin: 16
     iron: 16
     vitA: 14
@@ -203,24 +203,24 @@ nutrition:
     potassium: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 55.2
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 55
+    ultraProcessedPct: 16.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.181
+    load: 3.874
     ratios:
       oligos: 3.512
-      fructose: 1.123
+      fructose: 0.509
       polyols: 0.207
       lactose: 0.009
     perServing:
       fructan_g: 0.515
       gos_g: 0.286
-      excessFructose_g: 0.168
+      excessFructose_g: 0.076
       lactose_g: 0.009
       sorbitol_g: 0.041
       mannitol_g: 0
@@ -228,7 +228,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -250,7 +249,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the lemon juice, hemp seeds, nutritional yeast, water, mustard, garlic powder, honey and a good grind of pepper for 1–2 minutes until creamy. Adjust the pepper.
+1. Blend the lemon juice, hemp seeds, nutritional yeast, water, mustard, garlic powder, maple syrup and a good grind of pepper for 1–2 minutes until creamy. Adjust the pepper.
 2. Put the kale in a large bowl with a spoonful of the dressing and squeeze and rub it with your hands until the leaves darken, soften and shrink to roughly half their volume.
 3. Warm the olive oil in a non-stick frying pan over a medium heat and fry the tofu cubes for 3–4 minutes, turning once or twice, until golden and hot.
 4. Toss the kale with the rest of the dressing, scatter the tofu and vegan parmesan on top and serve.

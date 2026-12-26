@@ -24,12 +24,12 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: fried
-  - raw: 38 g honey
-    quantity: 38
+  - raw: 50 g sugar
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: fried
   - raw: 4 tsp baking powder
@@ -87,19 +87,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 953
+    energyKcal: 238
+    energyKj: 994
     protein_g: 3.8
     fat_g: 7.3
     satFat_g: 1.2
-    carbs_g: 37.9
+    carbs_g: 40.2
     fiber_g: 1.5
-    sugar_g: 6
+    sugar_g: 8.3
     sodium_mg: 252
-    availableCarb_g: 36.4
+    availableCarb_g: 38.8
   glycemic:
     gi: 66
-    gl: 24
+    gl: 26
     giBand: medium
     glBand: high
     glBasis: portion
@@ -107,36 +107,36 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 13.9
-    nr: 24.7
-    lim: 10.9
+    nrf: 11.2
+    nr: 23.6
+    lim: 12.4
     penalties:
-      satFat: 2.6
-      freeSugar: 3.4
-      sodium: 4.8
+      satFat: 2.5
+      freeSugar: 5.3
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 58
+        pct: 56
       - name: "extra virgin olive oil"
-        pct: 20
-      - name: "oat milk"
+        pct: 19
+      - name: "sugar"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 67
+    manganese: 66
     phosphorus: 30
     vitB6: 15
     calcium: 14
@@ -146,24 +146,24 @@ nutrition:
     pantothenicAcid: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 89.5
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 90
+    ultraProcessedPct: 10
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.772
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.256
     ratios:
       oligos: 0.256
-      fructose: 1.643
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.029
       gos_g: 0.047
-      excessFructose_g: 0.247
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -171,7 +171,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -193,8 +192,8 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. In a large bowl, whisk the flour, honey, baking powder and baking soda until evenly combined, then make a hollow in the middle.
+1. In a large bowl, whisk the flour, sugar, baking powder and baking soda until evenly combined, then make a hollow in the middle.
 2. In another bowl, whisk the milk, olive oil, egg and vanilla together.
 3. Pour the liquid into the hollow and whisk just until the batter is mostly smooth; a few small lumps are fine, so do not overmix.
 4. Heat a griddle or heavy non-stick pan over medium heat and grease it lightly; it is ready when a drop of water skitters across the surface. Pour in 60 ml of batter per pancake (an ice-cream scoop helps) and cook for 1 to 2 minutes, until bubbles start to show on top and the underside is golden brown.
-5. Turn the pancakes and cook for about another minute, until the second side is golden too. Serve hot, with honey and fresh fruit if you like.
+5. Turn the pancakes and cook for about another minute, until the second side is golden too. Serve hot, with maple syrup and fresh fruit if you like.

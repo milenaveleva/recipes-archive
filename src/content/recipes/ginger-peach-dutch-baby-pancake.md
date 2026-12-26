@@ -34,13 +34,13 @@ ingredients:
     fdcId: 84006571
     matchConfidence: high
     cooking: fried
-  - raw: 1½ tsp honey
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+  - raw: 1 tbsp light brown sugar
+    quantity: 1
+    unit: tbsp
+    item: light brown sugar
+    grams: 12.6
+    milliliters: 14.7868
+    fdcId: 81003004
     matchConfidence: high
     cooking: fried
   - raw: 1/4 tsp ground ginger
@@ -79,24 +79,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 722
+    energyKcal: 178
+    energyKj: 743
     protein_g: 4.8
     fat_g: 8.3
     satFat_g: 1.6
-    carbs_g: 20.3
+    carbs_g: 21.5
     fiber_g: 1
-    sugar_g: 4.4
+    sugar_g: 5.6
     sodium_mg: 47
-    availableCarb_g: 19.3
+    availableCarb_g: 20.5
   glycemic:
-    gi: 65
+    gi: 66
     gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 2
@@ -111,21 +111,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 24.3
-    lim: 8.2
+    nrf: 14.3
+    nr: 23.6
+    lim: 9.3
     penalties:
-      satFat: 4.8
-      freeSugar: 2.2
+      satFat: 4.6
+      freeSugar: 3.5
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 37
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
       - name: "eggs"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -135,24 +135,24 @@ nutrition:
     choline: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 92.1
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 92.3
+    ultraProcessedPct: 7.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.342
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.59
     ratios:
       oligos: 0.434
-      fructose: 0.937
+      fructose: 0.124
       polyols: 0.188
       lactose: 0
     perServing:
       fructan_g: 0.077
       gos_g: 0.021
-      excessFructose_g: 0.141
+      excessFructose_g: 0.019
       lactose_g: 0
       sorbitol_g: 0.053
       mannitol_g: 0.022
@@ -160,7 +160,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -185,7 +184,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Move an oven rack to the upper third and heat the oven to 230°C (450°F).
-2. Heat the olive oil over medium heat in an ovenproof frying pan of 25 to 30 cm. Add the peach slices, honey and ginger and cook, stirring frequently, for about 5 minutes until the fruit softens and starts to caramelise.
+2. Heat the olive oil over medium heat in an ovenproof frying pan of 25 to 30 cm. Add the peach slices, brown sugar and ginger and cook, stirring frequently, for about 5 minutes until the fruit softens and starts to caramelise.
 3. Meanwhile, beat the eggs thoroughly in a bowl, then whisk in the milk and flour until smooth.
 4. Pour the batter straight over the hot peaches and slide the pan into the oven.
 5. Lower the temperature to 220°C (425°F) and bake for 12 to 15 minutes, until the pancake has risen high and turned golden. Cut it into four and serve at once, before it sinks.

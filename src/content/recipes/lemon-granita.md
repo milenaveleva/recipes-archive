@@ -26,12 +26,12 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 240 ml fresh lemon juice
@@ -56,50 +56,50 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 64
-    energyKj: 267
-    protein_g: 0.2
+    energyKcal: 103
+    energyKj: 431
+    protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 17.6
-    fiber_g: 0.2
-    sugar_g: 16.1
-    sodium_mg: 3
-    availableCarb_g: 17.4
+    carbs_g: 27
+    fiber_g: 0.1
+    sugar_g: 25.5
+    sodium_mg: 2
+    availableCarb_g: 26.8
   glycemic:
-    gi: 56
-    gl: 10
+    gi: 61
+    gl: 16
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -21.7
-    nr: 29
-    lim: 50.7
+    nrf: -32.7
+    nr: 16.9
+    lim: 49.6
     penalties:
       satFat: 0.1
-      freeSugar: 50.4
-      sodium: 0.2
+      freeSugar: 49.5
+      sodium: 0.1
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 89
+      - name: "sugar"
+        pct: 93
       - name: "fresh lemon juice"
-        pct: 11
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -110,19 +110,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.532
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.115
     ratios:
       oligos: 0.057
-      fructose: 2.504
+      fructose: 0.087
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.011
       gos_g: 0
-      excessFructose_g: 1.001
+      excessFructose_g: 0.035
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -130,9 +130,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -144,7 +144,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Put half the water and all the honey in a medium pan, stir to moisten the honey and warm over medium heat until it simmers and the honey dissolves, swirling the pan once or twice. Take off the heat and cool to room temperature.
+1. Put half the water and all the sugar in a medium pan, stir to moisten the sugar and warm over medium heat until it simmers and the sugar dissolves, swirling the pan once or twice. Take off the heat and cool to room temperature.
 2. Stir in the rest of the water, the lemon juice and the zest and pour into a 20 or 23 cm metal tin.
 3. Freeze for about 45 minutes, until ice forms around the edges, then drag the frozen edges into the slushy middle with a fork. Freeze for 30 minutes more and rake again.
 4. Keep raking every 30 minutes until it is completely frozen into light, separate crystals. Serve straight away in chilled glasses, or freeze airtight for up to a day and rake again before serving, topped with a few pomegranate seeds or raspberries if you like.

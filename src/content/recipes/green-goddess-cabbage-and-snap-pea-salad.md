@@ -62,14 +62,14 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 1 tsp maple syrup
     group: Dressing
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: maple syrup
+    grams: 6.7
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -112,24 +112,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 321
+    energyKcal: 76
+    energyKj: 319
     protein_g: 3.7
     fat_g: 4.2
     satFat_g: 0.8
-    carbs_g: 7.6
+    carbs_g: 7.4
     fiber_g: 2.5
-    sugar_g: 3.2
+    sugar_g: 2.9
     sodium_mg: 21
-    availableCarb_g: 5
+    availableCarb_g: 4.9
   glycemic:
-    gi: 23
+    gi: 20
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 15
+    measuredGiPct: 12
   nutriScore:
     grade: A
     points: -1
@@ -137,19 +137,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: excellent
-    nrf: 90.3
-    nr: 98.5
-    lim: 8.2
+    nrf: 91.6
+    nr: 99.3
+    lim: 7.7
     penalties:
       satFat: 4.9
-      freeSugar: 2.2
+      freeSugar: 1.6
       sodium: 1.2
     coverage: 1
     energySources:
@@ -167,26 +167,26 @@ nutrition:
     copper: 19
     thiamin: 14
     folate: 13
-    manganese: 12
+    manganese: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.93
+    load: 1.777
     ratios:
       oligos: 1.376
-      fructose: 0.637
+      fructose: 0.33
       polyols: 0.228
       lactose: 0.245
     perServing:
       fructan_g: 0.235
       gos_g: 0.085
-      excessFructose_g: 0.096
+      excessFructose_g: 0.049
       lactose_g: 0.245
       sorbitol_g: 0.046
       mannitol_g: 0
@@ -216,6 +216,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the tahini, yogurt, dill, chives, lemon juice, honey and pepper for about a minute until smooth and pale green. Thin with a spoonful or two of water if it is too stiff to pour.
+1. Blend the tahini, yogurt, dill, chives, lemon juice, maple syrup and pepper for about a minute until smooth and pale green. Thin with a spoonful or two of water if it is too stiff to pour.
 2. Combine the cabbage, snap peas and spring onion greens in a large bowl, add the dressing and toss until every shred is coated.
 3. Served as a main with a protein such as tofu or chickpeas on the side, the bowl feeds about 4.

@@ -1,6 +1,6 @@
 ---
 title: Sweet and Spicy Tempeh Lettuce Wraps
-description: Crumbled tempeh browned with red pepper and coated in a sticky gochujang, soy and honey glaze, spooned into crisp lettuce cups.
+description: Crumbled tempeh browned with red pepper and coated in a sticky gochujang, soy and maple syrup glaze, spooned into crisp lettuce cups.
 imageUrl: https://desireerd.com/wp-content/uploads/2025/08/Tempeh-Lettuce-Cups-9767.jpg
 imageAlt: Sweet and Spicy Tempeh Lettuce Wraps
 source:
@@ -60,13 +60,13 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: fried
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp apple cider vinegar
@@ -96,24 +96,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1652
+    energyKcal: 382
+    energyKj: 1600
     protein_g: 24.4
     fat_g: 17
     satFat_g: 2.2
-    carbs_g: 42.7
+    carbs_g: 38.7
     fiber_g: 9.9
-    sugar_g: 25.5
-    sodium_mg: 993
-    availableCarb_g: 32.2
+    sugar_g: 20.2
+    sodium_mg: 994
+    availableCarb_g: 28.2
   glycemic:
-    gi: 43
-    gl: 14
+    gi: 38
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 48
   nutriScore:
     grade: B
     points: 1
@@ -121,67 +121,67 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
     score: 7
     band: high
-    nrf: 52.5
-    nr: 76.1
-    lim: 23.6
+    nrf: 57.6
+    nr: 79.2
+    lim: 21.6
     penalties:
-      satFat: 2.8
-      freeSugar: 9.9
-      sodium: 10.9
+      satFat: 2.9
+      freeSugar: 7.4
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 51
-      - name: "honey"
-        pct: 16
+        pct: 53
       - name: "avocado oil"
-        pct: 15
+        pct: 16
+      - name: "maple syrup"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 102
     vitC: 83
-    manganese: 78
-    copper: 77
+    copper: 76
+    riboflavin: 61
     vitK: 57
-    riboflavin: 43
     vitE: 39
-    magnesium: 28
+    magnesium: 29
     phosphorus: 28
     vitB6: 27
     niacin: 24
     iron: 22
     folate: 19
+    zinc: 18
     vitA: 17
     potassium: 17
-    zinc: 16
-    pantothenicAcid: 13
-    thiamin: 12
-    calcium: 11
+    thiamin: 13
+    pantothenicAcid: 12
+    calcium: 12
   processing:
-    minimallyProcessedPct: 37
+    minimallyProcessedPct: 34.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 8.274
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.125
     ratios:
       oligos: 0.874
-      fructose: 7.731
+      fructose: 0.396
       polyols: 0.106
       lactose: 0
     perServing:
       fructan_g: 0.156
       gos_g: 0.072
-      excessFructose_g: 1.16
+      excessFructose_g: 0.059
       lactose_g: 0
       sorbitol_g: 0.021
       mannitol_g: 0
@@ -209,7 +209,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Stir the gochujang, soy sauce, honey and vinegar together in a small bowl.
+1. Stir the gochujang, soy sauce, maple syrup and vinegar together in a small bowl.
 2. Heat the oil in a non-stick frying pan over a medium-high heat. Spread the tempeh out in one layer and leave it untouched for about 3 minutes to brown underneath.
 3. Lower the heat to medium, turn the tempeh, add the red pepper and cook for another 3–6 minutes, stirring now and then, until the pepper is soft and the tempeh is browned in places.
 4. Take the pan off the heat, pour in the sauce and stir for about 30 seconds until the tempeh is glossy and the sauce has clung to it.

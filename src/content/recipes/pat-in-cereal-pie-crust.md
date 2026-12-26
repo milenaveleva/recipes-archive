@@ -41,63 +41,64 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp light brown sugar, packed
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: light brown sugar
+    note: packed
+    grams: 27.5
+    milliliters: 29.5736
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 71
-    energyKj: 296
+    energyKcal: 75
+    energyKj: 313
     protein_g: 0.6
     fat_g: 4.9
     satFat_g: 0.6
-    carbs_g: 6.7
+    carbs_g: 7.6
     fiber_g: 0.5
-    sugar_g: 1.6
+    sugar_g: 2.6
     sodium_mg: 43
-    availableCarb_g: 6.2
+    availableCarb_g: 7.2
   glycemic:
-    gi: 59
+    gi: 60
     gl: 4
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 3.5
-    nr: 14.1
-    lim: 10.6
+    nrf: 0.7
+    nr: 13.3
+    lim: 12.6
     penalties:
-      satFat: 4.3
-      freeSugar: 3.7
-      sodium: 2.6
-    coverage: 0.3
+      satFat: 4.1
+      freeSugar: 6.1
+      sodium: 2.5
+    coverage: 0.32
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 40
       - name: "corn flakes"
-        pct: 31
+        pct: 29
       - name: "toasted pecan halves"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -109,16 +110,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.23
+    load: 0.052
     ratios:
       oligos: 0.052
-      fructose: 0.204
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.013
       gos_g: 0.003
-      excessFructose_g: 0.082
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -129,6 +130,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -142,7 +144,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 180°C (350°F) and spray the inside of a 23 cm pie dish, ideally ovenproof glass, with oil.
-2. Grind the corn flakes and pecans in a food processor with the metal blade until they form a fine, even crumb. Add the olive oil and honey and pulse a few times, just until the crumbs are moist enough to clump.
+2. Grind the corn flakes and pecans in a food processor with the metal blade until they form a fine, even crumb. Add the olive oil, brown sugar and pulse a few times, just until the crumbs are moist enough to clump.
 3. Press the crumbs firmly and evenly over the base and up the sides of the dish.
 4. Bake for 6 to 10 minutes, until set, dry to the touch and lightly coloured: use the shorter time if the crust will be baked again with its filling, the longer one for a fully baked shell. Cool on a wire rack before filling.
 5. Without a food processor, crush the cereal and nuts in a strong zip-top bag with a rolling pin, then mix in the rest in a bowl.

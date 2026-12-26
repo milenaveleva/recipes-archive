@@ -171,4 +171,4 @@ createdAt: "2026-12-26"
 2. For the ganache, warm the 1 1/2 tsp of cream until steaming, pour it over the chopped chocolate and stir until smooth and runny.
 3. In a tall glass, whisk the cooled coffee with the melted ganache and the tablespoon of cream until evenly blended.
 4. Drop in the coffee ice cubes, scatter the chocolate shavings over the top and drink straight away.
-5. If you like it sweeter, stir in a little honey while the coffee is still warm so it dissolves.
+5. If you like it sweeter, stir in a little simple syrup while the coffee is still warm so it dissolves.

@@ -50,12 +50,12 @@ ingredients:
     fdcId: 168450
     matchConfidence: medium
     cooking: baked
-  - raw: 200 g honey
-    quantity: 200
+  - raw: 267 g light brown sugar
+    quantity: 267
     unit: g
-    item: honey
-    grams: 200
-    fdcId: 169640
+    item: light brown sugar
+    grams: 267
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 180 ml canola oil
@@ -122,82 +122,81 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 244
-    energyKj: 1022
+    energyKcal: 271
+    energyKj: 1136
     protein_g: 3.2
     fat_g: 12.4
     satFat_g: 1.3
-    carbs_g: 31.3
+    carbs_g: 37.5
     fiber_g: 1.8
-    sugar_g: 14.8
+    sugar_g: 21
     sodium_mg: 145
-    availableCarb_g: 29.5
+    availableCarb_g: 35.7
   glycemic:
-    gi: 64
-    gl: 19
+    gi: 65
+    gl: 23
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 43
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v6
     aromaticAdjustment: -0.04
   balance:
     score: 2
     band: poor
-    nrf: 15.1
-    nr: 31.7
-    lim: 16.6
+    nrf: 8.8
+    nr: 28.4
+    lim: 19.5
     penalties:
-      satFat: 2.7
-      freeSugar: 11.3
-      sodium: 2.6
+      satFat: 2.4
+      freeSugar: 14.8
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 39
+        pct: 35
       - name: "brown rice flour"
-        pct: 27
-      - name: "honey"
-        pct: 16
+        pct: 25
+      - name: "light brown sugar"
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 38
+    manganese: 37
     vitA: 25
     vitE: 17
     phosphorus: 12
     vitK: 10
     pantothenicAcid: 10
-    copper: 10
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 91.3
+    ultraProcessedPct: 5.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 5.721
+    load: 1.396
     ratios:
       oligos: 0.25
-      fructose: 4.334
+      fructose: 0.009
       polyols: 1.262
       lactose: 0
     perServing:
       fructan_g: 0.037
       gos_g: 0.019
-      excessFructose_g: 0.65
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.252
@@ -228,7 +227,7 @@ createdAt: "2026-12-26"
 
 1. Put a shelf in the middle of the oven and heat it to 180°C (350°F). Grease a 23 cm square tin and line it with a strip of baking paper that hangs over two opposite sides.
 2. In a large bowl, whisk the flour, baking powder and baking soda together, then make a hollow in the middle.
-3. In another bowl, whisk the pumpkin, honey, oil, eggs, fresh ginger with its juice, cinnamon, ground ginger and vanilla until smooth.
+3. In another bowl, whisk the pumpkin, brown sugar, oil, eggs, fresh ginger with its juice, cinnamon, ground ginger and vanilla until smooth.
 4. Pour the pumpkin mixture into the dry ingredients and whisk only until a few streaks of flour remain, then fold in the crystallised ginger. The batter is thick; scrape it into the tin and smooth the top.
 5. Bake for 40 to 50 minutes, until a toothpick in the centre comes out clean. Cool in the tin on a rack for about 15 minutes, then lift it out by the paper and let it cool completely on the rack.
 6. Peel off the paper and cut into 16 squares. Wrapped in foil, it keeps at room temperature for up to 4 days.

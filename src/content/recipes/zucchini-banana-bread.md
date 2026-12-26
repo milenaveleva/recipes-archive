@@ -42,12 +42,13 @@ ingredients:
     fdcId: 175040
     matchConfidence: medium
     cooking: baked
-  - raw: 80 g honey
-    quantity: 80
+  - raw: 107 g light brown sugar, packed
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    note: packed
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 75 ml canola oil
@@ -105,52 +106,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 749
-    protein_g: 2.3
+    energyKcal: 196
+    energyKj: 822
+    protein_g: 2.2
     fat_g: 8.2
     satFat_g: 0.8
-    carbs_g: 25.1
+    carbs_g: 29.1
     fiber_g: 1.3
-    sugar_g: 8.1
+    sugar_g: 12.1
     sodium_mg: 133
-    availableCarb_g: 23.8
+    availableCarb_g: 27.8
   glycemic:
-    gi: 63
-    gl: 15
+    gi: 64
+    gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 60
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 8.2
-    nr: 21
-    lim: 12.8
+    nrf: 3.2
+    nr: 19
+    lim: 15.8
     penalties:
-      satFat: 2.3
-      freeSugar: 7.3
-      sodium: 3.2
+      satFat: 2.1
+      freeSugar: 10.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 40
-      - name: "canola oil"
         pct: 36
-      - name: "honey"
-        pct: 14
+      - name: "canola oil"
+        pct: 33
+      - name: "light brown sugar"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -163,19 +164,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.087
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.373
     ratios:
       oligos: 0.284
-      fructose: 2.945
+      fructose: 0.177
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.048
       gos_g: 0.014
-      excessFructose_g: 0.442
+      excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -183,7 +184,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -204,7 +204,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 180°C (350°F). Line a 23 x 12 cm loaf tin with a strip of parchment that hangs over the two short ends, then spray the tin and paper with oil.
-2. Whisk the flour, baking powder and baking soda in a large bowl. In a second bowl, whisk the egg, oil and honey, then stir in the banana, zucchini, cinnamon and vanilla.
+2. Whisk the flour, baking powder and baking soda in a large bowl. In a second bowl, whisk the egg, oil and sugar, then stir in the banana, zucchini, cinnamon and vanilla.
 3. Tip the wet mixture onto the dry and fold together gently with a large spatula, stopping as soon as no dry flour shows.
 4. Scrape the batter into the tin and bake for 45 to 55 minutes, until the top is golden and gently domed, the sides are just leaving the tin and a skewer pushed into the middle comes out clean. A few cracks on top are normal.
 5. Cool in the tin on a rack for 15 minutes, run a thin spatula around the sides and lift the loaf out by the paper to cool completely. It slices most neatly the next day and keeps, well wrapped, for about 3 days at room temperature.

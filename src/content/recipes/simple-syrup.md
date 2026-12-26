@@ -25,37 +25,37 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 38
-    energyKj: 158
+    energyKcal: 64
+    energyKj: 267
     protein_g: 0
     fat_g: 0
     satFat_g: 0
-    carbs_g: 10.2
+    carbs_g: 16.5
     fiber_g: 0
-    sugar_g: 10.2
+    sugar_g: 16.5
     sodium_mg: 1
-    availableCarb_g: 10.2
+    availableCarb_g: 16.5
   glycemic:
-    gi: 61
-    gl: 6
+    gi: 65
+    gl: 11
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -66,16 +66,16 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -51.4
-    nr: 2.7
-    lim: 54.1
+    nrf: -51.1
+    nr: 0.5
+    lim: 51.6
     penalties:
       satFat: 0
-      freeSugar: 54
-      sodium: 0.1
+      freeSugar: 51.6
+      sodium: 0
     coverage: 1
     energySources:
-      - name: "honey"
+      - name: "sugar"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -85,19 +85,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.611
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0
     ratios:
       oligos: 0
-      fructose: 1.611
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.644
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -105,7 +105,7 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -117,7 +117,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Stir the water and honey together in a small saucepan and bring to a gentle simmer over medium heat.
+1. Stir the water and sugar together in a small saucepan and bring to a gentle simmer over medium heat.
 2. Let it bubble softly for about 5 minutes, swirling the pan now and then, until fully dissolved and clear.
 3. Leave it to cool for about 30 minutes, then pour it into a sealed bottle and keep it in the fridge. It lasts almost indefinitely; if it ever crystallises, warm it gently until smooth again.
 4. Ginger syrup: simmer 170 g peeled, chopped fresh ginger with the syrup, let it cool in the pan, then strain. Mixed with sparkling water it makes a quick homemade ginger ale.

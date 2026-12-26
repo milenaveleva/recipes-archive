@@ -59,12 +59,12 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: baked
-  - raw: 135 g honey
+  - raw: 135 g caster sugar
     quantity: 135
     unit: g
-    item: honey
+    item: caster sugar
     grams: 135
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, lightly beaten
@@ -111,27 +111,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 678
-    protein_g: 3.5
+    energyKcal: 173
+    energyKj: 723
+    protein_g: 3.4
     fat_g: 8.2
     satFat_g: 2.4
-    carbs_g: 20.7
+    carbs_g: 22.7
     fiber_g: 1.9
-    sugar_g: 11.5
+    sugar_g: 13.5
     sodium_mg: 24
-    availableCarb_g: 17.5
+    availableCarb_g: 19.5
   glycemic:
-    gi: 61
-    gl: 11
+    gi: 63
+    gl: 12
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 36
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -142,45 +142,45 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.9
-    nr: 25.5
-    lim: 21.6
+    nrf: 1
+    nr: 23.5
+    lim: 22.6
     penalties:
-      satFat: 7.3
-      freeSugar: 13.7
+      satFat: 6.8
+      freeSugar: 15.2
       sodium: 0.6
     coverage: 1
     energySources:
+      - name: "caster sugar"
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 25
-      - name: "honey"
-        pct: 21
+        pct: 23
       - name: "brown rice flour"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 15
-    manganese: 15
+    copper: 14
+    manganese: 14
   processing:
-    minimallyProcessedPct: 88.3
-    ultraProcessedPct: 11.7
+    minimallyProcessedPct: 89
+    ultraProcessedPct: 11
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.027
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.207
     ratios:
       oligos: 0.123
-      fructose: 3.892
+      fructose: 0
       polyols: 0
       lactose: 0.146
     perServing:
       fructan_g: 0.018
       gos_g: 0.019
-      excessFructose_g: 0.584
+      excessFructose_g: 0
       lactose_g: 0.146
       sorbitol_g: 0
       mannitol_g: 0
@@ -188,12 +188,12 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -214,7 +214,7 @@ createdAt: "2026-12-22"
 1. Heat the oven to 180 °C and line a 20 × 30 cm slice tin with baking paper.
 2. Grind the oats to a fine flour in a food processor and tip into a large bowl.
 3. Sift in the rice flour, baking powder and cocoa, then stir in the xanthan gum.
-4. Make a hollow in the middle and add the eggs, honey, vanilla, oil and yoghurt. Mix only until no streaks of flour remain.
+4. Make a hollow in the middle and add the eggs, caster sugar, vanilla, oil and yoghurt. Mix only until no streaks of flour remain.
 5. Fold the chocolate chips through with a spatula; if the batter is too stiff to pour, loosen it with a splash of oat milk.
 6. Spread into the tin and bake for 20–25 minutes, until a skewer pushed into the middle comes out with a few moist crumbs.
 7. Leave to cool completely in the tin before lifting out and cutting into 12 pieces. Dust with a little cocoa if you like.

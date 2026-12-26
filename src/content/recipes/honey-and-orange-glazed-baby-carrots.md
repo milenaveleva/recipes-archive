@@ -1,6 +1,6 @@
 ---
-title: Honey and Orange Glazed Baby Carrots
-description: Whole baby carrots simmered in orange juice, zest and honey until tender and coated in a sticky glaze.
+title: Maple Orange Glazed Baby Carrots
+description: Whole baby carrots simmered in orange juice, zest and maple syrup until tender and coated in a sticky glaze.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Maple_and_orange_glazed_carrots.2e16d0ba.fill-720x400.jpg
 imageAlt: Honey and Orange Glazed Baby Carrots
 source:
@@ -34,12 +34,12 @@ ingredients:
     fdcId: 168568
     matchConfidence: high
     cooking: boiled
-  - raw: 109 g honey
+  - raw: 109 g pure maple syrup
     quantity: 109
     unit: g
-    item: honey
+    item: pure maple syrup
     grams: 109
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: boiled
   - raw: 125 ml orange juice
@@ -90,57 +90,59 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 913
+    energyKcal: 206
+    energyKj: 863
     protein_g: 1.1
     fat_g: 10.9
     satFat_g: 1.5
-    carbs_g: 31.6
+    carbs_g: 27.4
     fiber_g: 2.3
-    sugar_g: 28.3
-    sodium_mg: 164
-    availableCarb_g: 29.3
+    sugar_g: 22.4
+    sodium_mg: 166
+    availableCarb_g: 25.2
   glycemic:
-    gi: 56
-    gl: 16
-    giBand: medium
+    gi: 50
+    gl: 13
+    giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 8
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v6
     aromaticAdjustment: -0.04
   balance:
-    score: 2
-    band: poor
-    nrf: 17.8
-    nr: 47.5
-    lim: 29.7
+    score: 3
+    band: low
+    nrf: 26.1
+    nr: 51.8
+    lim: 25.7
     penalties:
-      satFat: 3.4
-      freeSugar: 23
-      sodium: 3.3
+      satFat: 3.6
+      freeSugar: 18.7
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
-      - name: "honey"
-        pct: 38
+        pct: 43
+      - name: "pure maple syrup"
+        pct: 34
       - name: "baby carrots"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 44
+    manganese: 41
+    riboflavin: 30
     vitK: 28
     vitC: 21
     vitE: 10
@@ -151,19 +153,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 12.139
+    load: 2.711
     ratios:
       oligos: 0.713
-      fructose: 10.309
+      fructose: 0.88
       polyols: 1.474
       lactose: 0
     perServing:
       fructan_g: 0.138
       gos_g: 0.004
-      excessFructose_g: 1.546
+      excessFructose_g: 0.132
       lactose_g: 0
       sorbitol_g: 0.055
       mannitol_g: 0.534
@@ -191,7 +193,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Warm the olive oil in a large sauté pan with a tight lid over a high heat.
-2. Add the carrots, honey, orange juice, zest, mustard if using and pepper, stir to coat and bring to the boil.
+2. Add the carrots, maple syrup, orange juice, zest, mustard if using and pepper, stir to coat and bring to the boil.
 3. Cover, lower the heat and cook for about 4 minutes, then uncover and keep cooking for around 15 minutes, shaking the pan now and then, until the carrots are tender and glazed. Put the lid back on for a while if the liquid runs low before they are done.
 4. Serve hot, scattered with the parsley.
 5. Bigger carrots may need a splash of water and longer cooking; full-size carrots can be cut into 1 cm sticks about 8 cm long.

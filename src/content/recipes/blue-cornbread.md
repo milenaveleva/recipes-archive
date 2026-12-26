@@ -32,13 +32,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp sugar
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 5 tsp baking powder
@@ -79,24 +79,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 572
+    energyKcal: 140
+    energyKj: 585
     protein_g: 2.5
     fat_g: 7
     satFat_g: 1.1
-    carbs_g: 16.6
+    carbs_g: 17.3
     fiber_g: 1.1
-    sugar_g: 1.7
+    sugar_g: 2.5
     sodium_mg: 129
-    availableCarb_g: 15.4
+    availableCarb_g: 16.2
   glycemic:
-    gi: 60
-    gl: 9
+    gi: 61
+    gl: 10
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 61
   nutriScore:
     grade: C
     points: 7
@@ -110,14 +110,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.4
-    nr: 27.1
-    lim: 9.7
+    nrf: 15.9
+    nr: 26.5
+    lim: 10.6
     penalties:
-      satFat: 4.1
-      freeSugar: 1.5
-      sodium: 4.1
-    coverage: 0.81
+      satFat: 4
+      freeSugar: 2.6
+      sodium: 4
+    coverage: 0.82
     energySources:
       - name: "extra virgin olive oil"
         pct: 35
@@ -131,24 +131,24 @@ nutrition:
     manganese: 20
     phosphorus: 18
   processing:
-    minimallyProcessedPct: 95
-    ultraProcessedPct: 5
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 4.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.198
+    load: 0.089
     ratios:
       oligos: 0.089
-      fructose: 0.153
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.011
       gos_g: 0.015
-      excessFructose_g: 0.061
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -156,7 +156,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -179,7 +178,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 180°C with a shelf in the centre and grease a 23 cm square metal tin; line it with baking paper too if you like.
-2. In a large bowl, whisk the cornmeal, flour, honey and baking powder, then make a small hollow in the middle.
+2. In a large bowl, whisk the cornmeal, flour, sugar and baking powder, then make a small hollow in the middle.
 3. Beat the milk, olive oil and eggs together, pour them into the hollow and whisk only until combined. Scrape the batter into the tin.
 4. Bake for 25–30 minutes, until a skewer in the centre comes out clean. Cool in the tin on a rack and serve at room temperature or still slightly warm.
 5. Wrapped, it keeps 2 days at room temperature. Squares also freeze for a month in zip-top bags; thaw at room temperature and warm through in a small oven if you like.

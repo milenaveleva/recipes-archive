@@ -1,6 +1,6 @@
 ---
 title: Glazed Tofu Steaks
-description: Thick slabs of firm tofu soaked briefly in hot salted water, seared until crisp and finished in a sticky soy, honey and tomato glaze.
+description: Thick slabs of firm tofu soaked briefly in hot salted water, seared until crisp and finished in a sticky soy, brown sugar and tomato glaze.
 imageUrl: https://desireerd.com/wp-content/uploads/2023/11/TofuSteaks_6679-e1699305347988.jpg
 imageAlt: Glazed Tofu Steaks
 source:
@@ -56,13 +56,14 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: fried
-  - raw: 27 g honey
+  - raw: 2 tbsp brown sugar
     group: Glaze
-    quantity: 27
-    unit: g
-    item: honey
-    grams: 27
-    fdcId: 169640
+    quantity: 2
+    unit: tbsp
+    item: brown sugar
+    grams: 27.5
+    milliliters: 29.5736
+    fdcId: 168833
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp apple cider vinegar
@@ -97,24 +98,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1409
+    energyKcal: 342
+    energyKj: 1433
     protein_g: 30.8
     fat_g: 21.6
     satFat_g: 2.9
-    carbs_g: 11.8
+    carbs_g: 13
     fiber_g: 4.2
-    sugar_g: 8.2
-    sodium_mg: 863
-    availableCarb_g: 7.7
+    sugar_g: 9.3
+    sodium_mg: 865
+    availableCarb_g: 8.9
   glycemic:
-    gi: 36
+    gi: 39
     gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -2
@@ -128,21 +129,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.6
-    nr: 75.4
-    lim: 18.9
+    nrf: 55.1
+    nr: 74.4
+    lim: 19.2
     penalties:
-      satFat: 4.4
-      freeSugar: 3.4
-      sodium: 11.1
+      satFat: 4.3
+      freeSugar: 4
+      sodium: 11
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 73
+        pct: 71
       - name: "avocado oil"
-        pct: 18
-      - name: "honey"
-        pct: 6
+        pct: 17
+      - name: "brown sugar"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -161,24 +162,24 @@ nutrition:
     vitB6: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 24
+    minimallyProcessedPct: 25.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 3.111
+    load: 1.436
     ratios:
       oligos: 1.398
-      fructose: 2.412
+      fructose: 0.077
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.115
       gos_g: 0.303
-      excessFructose_g: 0.362
+      excessFructose_g: 0.011
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -205,7 +206,7 @@ createdAt: "2026-12-22"
 1. Bring the water to the boil in a small pan and stir in the salt until it dissolves.
 2. Cut each tofu block horizontally through the middle to make two thinner slabs (cut them into triangles too if you like) and lay them in a shallow heatproof dish.
 3. Pour the hot brine over the tofu and leave it for 10 minutes, turning the pieces halfway if they are not fully covered.
-4. In the meantime, whisk the soy sauce, honey, vinegar and tomato paste together in a small bowl.
+4. In the meantime, whisk the soy sauce, brown sugar, vinegar and tomato paste together in a small bowl.
 5. Lift the tofu out of the brine and dry it well with a clean tea towel or kitchen paper.
 6. Heat the oil in a non-stick frying pan or griddle over a medium-high heat and fry the tofu for 3–5 minutes a side, lowering the heat if the oil starts to smoke, until both sides are golden and crisp.
 7. Turn off the heat, pour the glaze into the pan and turn the tofu in it as it bubbles and thickens into a coating.

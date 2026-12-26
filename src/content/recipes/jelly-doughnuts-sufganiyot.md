@@ -54,14 +54,14 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tbsp honey
+  - raw: 2 tbsp sugar
     group: Doughnuts
-    quantity: 1
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp instant yeast
@@ -128,13 +128,13 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.05
     cooking: fried
-  - raw: 74 g honey
+  - raw: 99 g sugar
     group: Topping & Filling
-    quantity: 74
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 1/2 tsp ground cinnamon
@@ -158,27 +158,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 152
-    energyKj: 635
+    energyKcal: 165
+    energyKj: 689
     protein_g: 2
     fat_g: 5.8
     satFat_g: 0.6
-    carbs_g: 23.5
+    carbs_g: 26.6
     fiber_g: 0.8
-    sugar_g: 11.5
+    sugar_g: 14.6
     sodium_mg: 17
-    availableCarb_g: 22.7
+    availableCarb_g: 25.8
   glycemic:
-    gi: 63
-    gl: 14
+    gi: 64
+    gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 65
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -189,45 +189,45 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.3
-    nr: 15.9
-    lim: 17.2
+    nrf: -5.2
+    nr: 14.5
+    lim: 19.7
     penalties:
-      satFat: 2.1
-      freeSugar: 14.7
-      sodium: 0.5
+      satFat: 1.9
+      freeSugar: 17.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 28
-      - name: "brown rice flour"
         pct: 26
-      - name: "strawberry jam"
+      - name: "brown rice flour"
         pct: 24
+      - name: "strawberry jam"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 21
+    manganese: 20
     thiamin: 10
   processing:
-    minimallyProcessedPct: 73.7
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 75.8
+    ultraProcessedPct: 2.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.782
+    load: 0.058
     ratios:
       oligos: 0.058
-      fructose: 0.754
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.006
       gos_g: 0.011
-      excessFructose_g: 0.301
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -235,7 +235,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -259,11 +258,11 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Line a large baking tray with baking paper. Whisk the eggs, 2 tablespoons of oil and the vanilla together in a jug.
-2. Put the dry ingredients (flour, honey, yeast, xanthan gum and the spices, nutmeg and cinnamon) in the bowl of a stand mixer and, with the paddle attached, combine them briefly at low speed.
+2. Put the dry ingredients (flour, sugar, yeast, xanthan gum and the spices, nutmeg and cinnamon) in the bowl of a stand mixer and, with the paddle attached, combine them briefly at low speed.
 3. Pour in the warm milk and the egg mixture and beat on medium until a dough forms and comes away from the bowl. Scrape down and beat for another 1 to 2 minutes, until the dough is soft, not at all sticky and holds together.
 4. Dust the worktop and rolling pin with flour and roll the dough out just under 12 mm thick. Cut about 16 rounds with a 5.5 cm cutter, set them on the tray, cover with cling film and leave somewhere warm and draught-free for an hour, until puffy.
-5. Heat at least 7.5 cm of oil in a deep, heavy pan (or a deep-fryer) to 180°C. Set out one tray lined with kitchen paper and another with a wire rack, and mix the 99 g honey with the cinnamon in a bowl next to the rack.
+5. Heat at least 7.5 cm of oil in a deep, heavy pan (or a deep-fryer) to 180°C. Set out one tray lined with kitchen paper and another with a wire rack, and mix the 99 g sugar with the cinnamon in a bowl next to the rack.
 6. Lower the doughnuts into the oil with a spatula, a few at a time with room around each. Fry for about 1 minute a side, until golden, keeping the oil between 165°C and 180°C. Lift them out and drain them very briefly on the paper.
-7. Roll each doughnut in the cinnamon honey while still hot.
+7. Roll each doughnut in the cinnamon sugar while still hot.
 8. Fit a piping bag with a 6 mm round or filling tip and fill it with jam. When the doughnuts are cool enough to hold, push the tip into the side of each one and pipe in 1 to 2 teaspoons of jam, until it starts to swell. Set them on the rack and serve as soon as possible.
 9. This dough is fussy: follow the method closely, including the type of flour, for the best result.

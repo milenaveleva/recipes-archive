@@ -45,13 +45,13 @@ ingredients:
     fdcId: 173418
     matchConfidence: high
     cooking: baked
-  - raw: 112 g honey
+  - raw: 149 g sugar
     group: Cheesecake
-    quantity: 112
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 269 g canned pumpkin purée
@@ -136,53 +136,53 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1225
+    energyKcal: 306
+    energyKj: 1279
     protein_g: 7.1
     fat_g: 20.9
     satFat_g: 11.7
-    carbs_g: 19.5
+    carbs_g: 22.7
     fiber_g: 0.7
-    sugar_g: 13.8
-    sodium_mg: 214
-    availableCarb_g: 18.8
+    sugar_g: 17
+    sodium_mg: 213
+    availableCarb_g: 22
   glycemic:
-    gi: 54
-    gl: 10
-    giBand: low
-    glBand: low
+    gi: 57
+    gl: 12
+    giBand: medium
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 38
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v6
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: -3.2
-    nr: 23.4
-    lim: 26.6
+    nrf: -5.2
+    nr: 22.3
+    lim: 27.5
     penalties:
-      satFat: 19.9
-      freeSugar: 3.5
-      sodium: 3.2
+      satFat: 19.1
+      freeSugar: 5.4
+      sodium: 3
     coverage: 0.76
     energySources:
       - name: "cream cheese"
-        pct: 60
+        pct: 57
       - name: "gingersnap cookies"
-        pct: 16
-      - name: "eggs"
-        pct: 7
+        pct: 15
+      - name: "sugar"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -190,24 +190,24 @@ nutrition:
     selenium: 16
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 32.9
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 35.8
+    ultraProcessedPct: 1.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 5.199
+    load: 3.046
     ratios:
       oligos: 0.543
-      fructose: 2.155
+      fructose: 0.003
       polyols: 1.862
       lactose: 1.821
     perServing:
       fructan_g: 0.088
       gos_g: 0.047
-      excessFructose_g: 0.323
+      excessFructose_g: 0
       lactose_g: 1.821
       sorbitol_g: 0
       mannitol_g: 0.372
@@ -215,7 +215,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -239,7 +238,7 @@ createdAt: "2026-12-26"
 1. Heat the oven to 190°C (375°F) with a shelf in the centre. Grease a 23 cm springform tin and wrap the outside in two layers of extra-wide foil, bringing it right up to the rim.
 2. Grind the cookies to fine crumbs in a food processor, or crush them in a strong freezer bag with a rolling pin. Stir in the olive oil until the crumbs are evenly moist, then press them firmly into an even layer over the base of the tin.
 3. Bake the crust for 10 to 12 minutes, until it is light golden and has dried out a little. Set it on a rack and lower the oven to 165°C (325°F).
-4. For the filling, beat one quarter of the cream cheese on low speed with an electric mixer until smooth and creamy. Add the honey, pumpkin, spices and vanilla and mix only briefly. Pour in the eggs a little at a time, mixing just until each addition disappears; the mixture may look very runny, which is fine.
+4. For the filling, beat one quarter of the cream cheese on low speed with an electric mixer until smooth and creamy. Add the sugar, pumpkin, spices and vanilla and mix only briefly. Pour in the eggs a little at a time, mixing just until each addition disappears; the mixture may look very runny, which is fine.
 5. Add the rest of the cream cheese and beat for 30 seconds to a minute, just until combined; if it resists, fold it in by hand with a large balloon whisk. Avoid overmixing. Gently whisk in the sour cream and pour the filling over the crust.
 6. Stand the wrapped tin in a large roasting tin and pour in very hot tap water to come about 2.5 cm up its sides. Bake for 60 to 65 minutes, until the edges are set and the centre still wobbles slightly. Switch off the oven and leave the cheesecake inside for 15 minutes more.
 7. Take it out, run the tip of a small knife dipped in warm water around the top 1 cm of the edge so the cake does not crack as it shrinks, and remove the water bath and foil. Chill overnight, or for up to 2 days.

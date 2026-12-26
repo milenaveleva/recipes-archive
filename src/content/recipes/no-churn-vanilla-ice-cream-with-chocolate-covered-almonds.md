@@ -25,12 +25,12 @@ ingredients:
     fdcId: 82011214
     matchConfidence: medium
     cooking: raw
-  - raw: 74 g honey
-    quantity: 74
+  - raw: 99 g caster sugar
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: caster sugar
+    grams: 99
+    fdcId: 92009002
     matchConfidence: high
     cooking: raw
   - raw: 1 vanilla pod, split
@@ -52,77 +52,77 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 617
+    energyKcal: 165
+    energyKj: 689
     protein_g: 3.5
     fat_g: 11.5
     satFat_g: 1.1
-    carbs_g: 9
+    carbs_g: 12.8
     fiber_g: 1.1
-    sugar_g: 7.2
+    sugar_g: 11.1
     sodium_mg: 12
-    availableCarb_g: 7.9
+    availableCarb_g: 11.7
   glycemic:
-    gi: 48
-    gl: 4
-    giBand: low
+    gi: 57
+    gl: 7
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v6
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 30.3
-    nr: 42.8
-    lim: 12.4
+    nrf: 22.3
+    nr: 38.1
+    lim: 15.8
     penalties:
-      satFat: 3.8
-      freeSugar: 8.2
-      sodium: 0.4
+      satFat: 3.4
+      freeSugar: 12
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
-        pct: 49
+        pct: 44
       - name: "dark chocolate-covered almonds"
-        pct: 35
-      - name: "honey"
-        pct: 15
+        pct: 32
+      - name: "caster sugar"
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 32
     copper: 16
-    manganese: 13
+    manganese: 12
   processing:
-    minimallyProcessedPct: 50.6
-    ultraProcessedPct: 49.4
+    minimallyProcessedPct: 55.7
+    ultraProcessedPct: 44.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 3.174
+    load: 1.226
     ratios:
       oligos: 1.226
-      fructose: 2.56
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.093
       gos_g: 0.174
-      excessFructose_g: 0.384
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -130,8 +130,8 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -144,7 +144,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Pour the cold cream into a large bowl with the honey and scrape in the seeds from the vanilla pod.
+1. Pour the cold cream into a large bowl with the sugar and scrape in the seeds from the vanilla pod.
 2. Whip with an electric mixer until soft peaks form, taking care not to overdo it, then finish by hand with a balloon whisk just until the peaks hold firm.
 3. Fold in the chopped chocolate almonds, scrape into a lidded freezer box and freeze until solid, ideally overnight.
 4. Let it soften for a few minutes at room temperature, or about 10 minutes in the fridge, before scooping.

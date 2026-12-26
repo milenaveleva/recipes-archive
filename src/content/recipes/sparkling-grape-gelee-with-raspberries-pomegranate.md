@@ -24,12 +24,12 @@ ingredients:
     fdcId: 168197
     matchConfidence: medium
     cooking: boiled
-  - raw: 98 g honey
-    quantity: 98
+  - raw: 131 g sugar
+    quantity: 131
     unit: g
-    item: honey
-    grams: 98
-    fdcId: 169640
+    item: sugar
+    grams: 131
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 5 ml lemon juice
@@ -68,57 +68,57 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 606
-    protein_g: 2.8
+    energyKcal: 180
+    energyKj: 752
+    protein_g: 2.7
     fat_g: 0.4
     satFat_g: 0
-    carbs_g: 34.7
+    carbs_g: 43.1
     fiber_g: 2.4
-    sugar_g: 30.1
+    sugar_g: 38.5
     sodium_mg: 17
-    availableCarb_g: 32.3
+    availableCarb_g: 40.7
   glycemic:
-    gi: 60
-    gl: 19
+    gi: 62
+    gl: 25
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 42
+    measuredGiPct: 54
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 7.5
-    nr: 46.6
-    lim: 39.1
+    nrf: -3.8
+    nr: 37.1
+    lim: 40.9
     penalties:
-      satFat: 0.2
-      freeSugar: 38.5
-      sodium: 0.5
+      satFat: 0.1
+      freeSugar: 40.3
+      sodium: 0.4
     coverage: 1
     energySources:
+      - name: "sugar"
+        pct: 47
       - name: "sparkling white grape juice"
-        pct: 46
-      - name: "honey"
-        pct: 34
+        pct: 37
       - name: "fresh raspberries"
-        pct: 10
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 38
-    manganese: 12
+    manganese: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -128,16 +128,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.177
+    load: 26.525
     ratios:
       oligos: 0.014
-      fructose: 31.15
+      fructose: 25.499
       polyols: 1.019
       lactose: 0
     perServing:
       fructan_g: 0.003
       gos_g: 0
-      excessFructose_g: 4.673
+      excessFructose_g: 3.825
       lactose_g: 0
       sorbitol_g: 0.379
       mannitol_g: 0.028
@@ -145,11 +145,11 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -163,8 +163,8 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Lightly grease a 1-litre jelly mould, or set out six clear glasses of about 120–180 ml each. For glasses, 1 tablespoon plus 1 teaspoon of gelatin is enough; a mould you plan to turn out needs the full amount.
-2. Pour roughly half the grape juice into a non-reactive saucepan and gently whisk in the honey and lemon juice. Scatter the gelatin evenly over the surface and leave it for 5 minutes to swell.
-3. Warm the pan over medium heat, whisking now and then, until the honey and gelatin have fully dissolved. Take it off the heat, pour it into a large jug and gently stir in the remaining juice. Let the foam settle and skim off what is left.
+2. Pour roughly half the grape juice into a non-reactive saucepan and gently whisk in the sugar and lemon juice. Scatter the gelatin evenly over the surface and leave it for 5 minutes to swell.
+3. Warm the pan over medium heat, whisking now and then, until the sugar and gelatin have fully dissolved. Take it off the heat, pour it into a large jug and gently stir in the remaining juice. Let the foam settle and skim off what is left.
 4. Chill the jug for 20 minutes, then check every 10–20 minutes until the liquid has begun to thicken but still pours. If it sets too far, microwave it for about 10 seconds to loosen it.
 5. Pour a shallow layer into the mould or glasses, scatter in some raspberries and pomegranate seeds, then add more jelly and fruit in turns until the jelly is used up. Any leftover fruit can go on the side.
 6. Refrigerate overnight. To turn out a mould, dip it right up to the rim in warm water for about 5 seconds, check that the edges have loosened, put a plate on top and invert; dip again if it sticks. Serve cold, with extra berries if you like.

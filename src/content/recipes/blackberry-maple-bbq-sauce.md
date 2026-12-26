@@ -43,21 +43,22 @@ ingredients:
     fdcId: 9000121
     matchConfidence: high
     cooking: boiled
-  - raw: 80 g honey
-    quantity: 80
+  - raw: 107 g light brown sugar, firmly packed
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
-  - raw: 120 ml honey
+  - raw: 120 ml pure maple syrup
     quantity: 120
     unit: ml
-    item: honey
-    grams: 171.9
+    item: pure maple syrup
+    grams: 162.3
     milliliters: 120
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp Worcestershire sauce
@@ -107,24 +108,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 43
-    energyKj: 180
+    energyKcal: 46
+    energyKj: 192
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 10.6
+    carbs_g: 10.8
     fiber_g: 0.4
-    sugar_g: 9.2
-    sodium_mg: 100
-    availableCarb_g: 10
+    sugar_g: 9.1
+    sodium_mg: 101
+    availableCarb_g: 10.3
   glycemic:
-    gi: 60
+    gi: 59
     gl: 6
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 41
   nutriScore:
     grade: D
     points: 14
@@ -139,42 +140,44 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -20.4
-    nr: 27.7
-    lim: 48.1
+    nrf: -17.5
+    nr: 27.3
+    lim: 44.7
     penalties:
       satFat: 0.1
-      freeSugar: 37.9
-      sodium: 10.1
+      freeSugar: 35.1
+      sodium: 9.5
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 68
+      - name: "light brown sugar"
+        pct: 35
+      - name: "pure maple syrup"
+        pct: 35
       - name: "ketchup"
-        pct: 20
-      - name: "fresh blackberries"
-        pct: 5
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 11
   processing:
-    minimallyProcessedPct: 78
+    minimallyProcessedPct: 79.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 4.657
+    load: 1.305
     ratios:
       oligos: 0.148
-      fructose: 3.412
+      fructose: 0.06
       polyols: 1.171
       lactose: 0
     perServing:
       fructan_g: 0.027
       gos_g: 0.003
-      excessFructose_g: 0.512
+      excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0.234
       mannitol_g: 0
@@ -189,6 +192,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -203,5 +207,5 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Blend the blackberries with the water until liquid, then press the purée through a fine sieve into a bowl, squeezing out as much as you can. Throw away the seeds.
-2. Transfer the purée to a saucepan. Add the ketchup and Worcestershire sauce, the sweeteners (honey and honey) and the dry seasonings (mustard powder, paprika, cayenne and pepper), and whisk until no lumps remain.
+2. Transfer the purée to a saucepan. Add the ketchup and Worcestershire sauce, the sweeteners (maple syrup and brown sugar) and the dry seasonings (mustard powder, paprika, cayenne and pepper), and whisk until no lumps remain.
 3. Bring to a simmer over medium-low heat and cook for 5 minutes, whisking often. Let it cool. Use straight away or refrigerate in a sealed jar for up to a week, whisking before use.

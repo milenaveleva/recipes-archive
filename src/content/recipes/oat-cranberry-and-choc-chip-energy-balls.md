@@ -1,6 +1,6 @@
 ---
 title: Oat, Cranberry and Choc Chip Energy Balls
-description: Chewy no-bake balls of blitzed oats, dried cranberries, peanut butter and honey with puffed quinoa and mini chocolate chips.
+description: Chewy no-bake balls of blitzed oats, dried cranberries, peanut butter and maple syrup with puffed quinoa and mini chocolate chips.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Low_FODMAP_Oat_Cranberry__Choc_Chi.2e16d0ba.fill-720x400.jpg
 imageAlt: Oat, Cranberry and Choc Chip Energy Balls
 source:
@@ -39,13 +39,13 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: raw
-  - raw: 3 tbsp honey
+  - raw: 3 tbsp maple syrup
     quantity: 3
     unit: tbsp
-    item: honey
-    grams: 63.6
+    item: maple syrup
+    grams: 60
     milliliters: 44.3604
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 15 g puffed quinoa
@@ -66,75 +66,75 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 479
+    energyKcal: 111
+    energyKj: 466
     protein_g: 2.5
     fat_g: 4.3
     satFat_g: 1.2
-    carbs_g: 18.4
+    carbs_g: 17.4
     fiber_g: 1.7
-    sugar_g: 10
-    sodium_mg: 1
-    availableCarb_g: 15.9
+    sugar_g: 8.7
+    sodium_mg: 2
+    availableCarb_g: 14.9
   glycemic:
-    gi: 59
-    gl: 9
+    gi: 57
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 49
   nutriScore:
     grade: D
-    points: 16
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 10.9
-    nr: 26.1
-    lim: 15.2
+    nrf: 14.1
+    nr: 27.3
+    lim: 13.2
     penalties:
-      satFat: 5.3
-      freeSugar: 9.8
+      satFat: 5.5
+      freeSugar: 7.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 28
+        pct: 29
       - name: "rolled oats"
-        pct: 22
+        pct: 23
       - name: "dried cranberries"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 10
+    manganese: 16
   processing:
-    minimallyProcessedPct: 88.9
-    ultraProcessedPct: 11.1
+    minimallyProcessedPct: 88.6
+    ultraProcessedPct: 11.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 1.976
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.282
     ratios:
       oligos: 0.282
-      fructose: 1.835
+      fructose: 0.001
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.058
       gos_g: 0.026
-      excessFructose_g: 0.275
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -142,7 +142,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
@@ -161,7 +160,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Process the oats in a food processor until they are as fine as flour.
-2. Add the cranberries, peanut butter and honey and keep processing until the mixture clumps into a dough.
+2. Add the cranberries, peanut butter and maple syrup and keep processing until the mixture clumps into a dough.
 3. Add the puffed quinoa and chocolate chips and pulse a few times to spread them through.
 4. Scoop out spoonfuls and roll into 12 neat balls. Store them in an airtight container in the fridge.
 5. For a nut-free batch, blend 64 g sunflower seeds to a paste and use that with the same method.

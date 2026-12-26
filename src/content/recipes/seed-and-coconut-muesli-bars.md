@@ -1,6 +1,6 @@
 ---
 title: Seed and Coconut Muesli Bars
-description: No-bake bars of toasted oats, coconut and four kinds of seeds held together with honey and olive oil, set in the freezer.
+description: No-bake bars of toasted oats, coconut and four kinds of seeds held together with rice malt syrup and olive oil, set in the freezer.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Muesli_Bar_Website.2e16d0ba.fill-720x400.png
 imageAlt: Seed and Coconut Muesli Bars
 source:
@@ -82,34 +82,34 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 170 g honey
+  - raw: 170 g rice malt syrup
     quantity: 170
     unit: g
-    item: honey
+    item: rice malt syrup
     grams: 170
-    fdcId: 169640
+    fdcId: 169660
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 917
-    protein_g: 4.5
+    energyKcal: 221
+    energyKj: 924
+    protein_g: 5.2
     fat_g: 16.2
     satFat_g: 4.2
-    carbs_g: 17
-    fiber_g: 3
-    sugar_g: 9.9
-    sodium_mg: 5
-    availableCarb_g: 14
+    carbs_g: 15.7
+    fiber_g: 2.9
+    sugar_g: 8.6
+    sodium_mg: 8
+    availableCarb_g: 12.8
   glycemic:
-    gi: 59
+    gi: 62
     gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 31
   nutriScore:
     grade: D
     points: 18
@@ -117,53 +117,53 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 12.6
-    nr: 30.7
-    lim: 18.1
+    nrf: 15.6
+    nr: 32.5
+    lim: 16.9
     penalties:
       satFat: 9.5
-      freeSugar: 8.5
-      sodium: 0.1
+      freeSugar: 7.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 25
-      - name: "honey"
+      - name: "rice malt syrup"
         pct: 16
       - name: "rolled oats"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 24
+    copper: 26
     manganese: 21
     vitE: 19
-    magnesium: 17
+    magnesium: 19
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.368
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.885
     ratios:
       oligos: 0.882
-      fructose: 3.927
+      fructose: 0.006
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.148
       gos_g: 0.117
-      excessFructose_g: 0.589
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -171,7 +171,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -190,9 +189,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Warm the olive oil, honey and cinnamon together in a small saucepan, stirring until blended.
+1. Warm the olive oil, rice malt syrup and cinnamon together in a small saucepan, stirring until blended.
 2. Toast the oats, all the seeds and the coconut in a large dry non-stick frying pan over a low heat for 5–10 minutes, stirring often, until lightly golden.
-3. Tip the toasted mixture into the warm honey and stir until every bit is coated.
+3. Tip the toasted mixture into the warm rice malt syrup and stir until every bit is coated.
 4. Press firmly into a slice tin lined with baking paper and freeze for about 20 minutes, until set.
 5. Cut into 15 bars. Wrap them individually in strips of baking paper and keep them in the freezer.
 6. Pulse the mixture in a food processor before pressing it into the tin for a smoother bar.

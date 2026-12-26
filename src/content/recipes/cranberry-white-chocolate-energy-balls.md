@@ -31,13 +31,13 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: raw
-  - raw: 75 ml honey
+  - raw: 75 ml maple syrup
     quantity: 75
     unit: ml
-    item: honey
-    grams: 107.5
+    item: maple syrup
+    grams: 101.4
     milliliters: 75
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 53 g dried cranberries, coarsely chopped
@@ -69,27 +69,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 802
+    energyKcal: 186
+    energyKj: 780
     protein_g: 4.3
     fat_g: 9.5
     satFat_g: 3.1
-    carbs_g: 24.8
+    carbs_g: 23.1
     fiber_g: 1.7
-    sugar_g: 16.5
-    sodium_mg: 11
-    availableCarb_g: 23.1
+    sugar_g: 14.3
+    sodium_mg: 12
+    availableCarb_g: 21.4
   glycemic:
-    gi: 60
-    gl: 14
+    gi: 58
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 50
   nutriScore:
     grade: E
-    points: 22
+    points: 20
     category: general
     version: "2023"
     coverage: 1
@@ -100,45 +100,46 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.8
-    nr: 21.2
-    lim: 22
+    nrf: 2.1
+    nr: 22.3
+    lim: 20.2
     penalties:
-      satFat: 8.2
-      freeSugar: 13.6
-      sodium: 0.2
+      satFat: 8.4
+      freeSugar: 11.5
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 35
+        pct: 36
       - name: "white chocolate"
-        pct: 27
+        pct: 28
       - name: "rolled oats"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 12
+    manganese: 22
+    riboflavin: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 73.1
-    ultraProcessedPct: 26.9
+    minimallyProcessedPct: 72.3
+    ultraProcessedPct: 27.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.324
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.449
     ratios:
       oligos: 0.449
-      fructose: 3.1
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.098
       gos_g: 0.036
-      excessFructose_g: 0.465
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -146,7 +147,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
@@ -160,7 +160,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Put the oats in a bowl with the peanut butter, honey and vanilla, then the cranberries and white chocolate, and mix it all together well using your hands, a firm spatula or a strong spoon. A stand mixer fitted with the paddle does the job quickly and evenly.
+1. Put the oats in a bowl with the peanut butter, syrup and vanilla, then the cranberries and white chocolate, and mix it all together well using your hands, a firm spatula or a strong spoon. A stand mixer fitted with the paddle does the job quickly and evenly.
 2. Shape the mixture into bite-size balls about 2.5 cm across; a small scoop helps. If it is too soft to hold its shape, cover and chill it until firm enough to roll.
 3. Keep the balls in an airtight container in the fridge for up to a week, or freeze them for up to a month.
 4. Check that the white chocolate lists cocoa butter as its only fat for the best flavour and texture.

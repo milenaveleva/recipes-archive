@@ -54,13 +54,14 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: 13 g honey
+  - raw: 1 tbsp sugar
     group: Ice cream
-    quantity: 13
-    unit: g
-    item: honey
-    grams: 13
-    fdcId: 169640
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 5 ml lemon juice
@@ -95,18 +96,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1246
-    protein_g: 3.5
+    energyKcal: 301
+    energyKj: 1260
+    protein_g: 3.4
     fat_g: 20.9
     satFat_g: 14.6
-    carbs_g: 25.4
+    carbs_g: 26.2
     fiber_g: 5.8
-    sugar_g: 14.6
-    sodium_mg: 7
-    availableCarb_g: 19.6
+    sugar_g: 15.4
+    sodium_mg: 6
+    availableCarb_g: 20.3
   glycemic:
-    gi: 44
+    gi: 46
     gl: 9
     giBand: low
     glBand: low
@@ -126,17 +127,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.2
-    nr: 31.7
-    lim: 30.5
+    nrf: 0.6
+    nr: 31.3
+    lim: 30.7
     penalties:
-      satFat: 24.6
-      freeSugar: 5.8
+      satFat: 24.3
+      freeSugar: 6.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "dark chocolate chips"
-        pct: 43
+        pct: 42
       - name: "coconut cream"
         pct: 33
       - name: "ripe banana"
@@ -151,24 +152,24 @@ nutrition:
     vitC: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 57.3
-    ultraProcessedPct: 42.7
+    minimallyProcessedPct: 57.8
+    ultraProcessedPct: 42.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 2.738
+    load: 1.613
     ratios:
       oligos: 0.852
-      fructose: 2.155
+      fructose: 1.03
       polyols: 0.157
       lactose: 0
     perServing:
       fructan_g: 0.187
       gos_g: 0.018
-      excessFructose_g: 0.323
+      excessFructose_g: 0.155
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.031
@@ -176,10 +177,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -191,7 +192,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the banana, raspberries, coconut cream, vanilla, honey and lemon juice in a high-speed blender, starting slowly and building up the speed, using the tamper if needed, until smooth.
+1. Blend the banana, raspberries, coconut cream, vanilla, sugar and lemon juice in a high-speed blender, starting slowly and building up the speed, using the tamper if needed, until smooth.
 2. Spoon the mixture into ice-lolly moulds, tap them on the counter to settle it, push in the sticks and freeze for at least 6 hours.
 3. Set a heatproof bowl over a small pan with a few centimetres of barely simmering water. Melt the chocolate with the oil in it, stirring, then take it off the heat and let it cool for 2–3 minutes.
 4. Unmould the bars and spoon, drizzle or dip the chocolate over them.

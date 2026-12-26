@@ -1,6 +1,6 @@
 ---
 title: Raspberry, Rose and Cardamom Banana Ice Cream
-description: Frozen bananas and raspberries whipped into a soft-serve with rose water, cardamom and a little honey.
+description: Frozen bananas and raspberries whipped into a soft-serve with rose water, cardamom and a little maple syrup.
 imageUrl: https://desireerd.com/wp-content/uploads/2018/08/Alyssa-Dawson-Photography-43-e1532987543152.jpg
 imageAlt: Raspberry, Rose and Cardamom Banana Ice Cream
 source:
@@ -43,13 +43,13 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp maple syrup
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: maple syrup
+    grams: 20
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: ⅛ tsp ground cardamom
@@ -63,19 +63,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 153
-    energyKj: 639
+    energyKcal: 150
+    energyKj: 626
     protein_g: 1.9
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 39
+    carbs_g: 38
     fiber_g: 5.6
-    sugar_g: 22.2
+    sugar_g: 20.9
     sodium_mg: 2
-    availableCarb_g: 33.4
+    availableCarb_g: 32.4
   glycemic:
-    gi: 51
-    gl: 17
+    gi: 49
+    gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
@@ -88,56 +88,57 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.1
-    nr: 49.3
-    lim: 12.1
+    nrf: 40.1
+    nr: 50.7
+    lim: 10.6
     penalties:
       satFat: 0.5
-      freeSugar: 11.6
+      freeSugar: 10
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 79
+        pct: 80
       - name: "frozen raspberries"
         pct: 11
-      - name: "honey"
-        pct: 11
+      - name: "maple syrup"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitB6: 31
-    manganese: 26
+    manganese: 32
+    vitB6: 30
     vitC: 22
     copper: 15
+    riboflavin: 13
+    potassium: 12
     pantothenicAcid: 11
-    potassium: 11
-    magnesium: 10
+    magnesium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.155
+    load: 2.877
     ratios:
       oligos: 2.288
-      fructose: 2.855
+      fructose: 1.021
       polyols: 0.156
       lactose: 0
     perServing:
       fructan_g: 0.458
       gos_g: 0
-      excessFructose_g: 0.428
+      excessFructose_g: 0.153
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.031
@@ -145,7 +146,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
@@ -159,8 +159,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the frozen banana, raspberries, rose water, honey and cardamom in a food processor.
-2. Process, scraping down as needed, until the mixture is as smooth and creamy as soft-serve. Taste and add a little more rose water or honey if you like.
+1. Put the frozen banana, raspberries, rose water, maple syrup and cardamom in a food processor.
+2. Process, scraping down as needed, until the mixture is as smooth and creamy as soft-serve. Taste and add a little more rose water or maple syrup if you like.
 3. Eat straight away, or pack into a lidded tub and freeze until firmer.
 4. Keeps in the freezer for 1–2 weeks.
 5. Good scattered with cacao nibs and fresh raspberries.

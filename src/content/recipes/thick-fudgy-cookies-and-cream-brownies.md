@@ -51,13 +51,13 @@ ingredients:
     fdcId: 84006159
     matchConfidence: high
     cooking: baked
-  - raw: 223 g honey, divided
-    quantity: 223
+  - raw: 297 g sugar, divided
+    quantity: 297
     unit: g
-    item: honey
+    item: sugar
     note: divided
-    grams: 223
-    fdcId: 169640
+    grams: 297
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -104,52 +104,52 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1150
-    protein_g: 3.1
+    energyKcal: 304
+    energyKj: 1273
+    protein_g: 3
     fat_g: 17
     satFat_g: 3.9
-    carbs_g: 30.2
-    fiber_g: 1.8
-    sugar_g: 13.3
+    carbs_g: 37.2
+    fiber_g: 1.7
+    sugar_g: 20.4
     sodium_mg: 70
-    availableCarb_g: 28.4
+    availableCarb_g: 35.5
   glycemic:
-    gi: 61
-    gl: 17
+    gi: 63
+    gl: 22
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 67
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 21
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 0.87
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -2.8
-    nr: 16.5
-    lim: 19.3
+    nrf: -8
+    nr: 14.7
+    lim: 22.7
     penalties:
-      satFat: 7.1
-      freeSugar: 11.1
-      sodium: 1.1
-    coverage: 0.69
+      satFat: 6.4
+      freeSugar: 15.3
+      sodium: 1
+    coverage: 0.71
     energySources:
+      - name: "sugar"
+        pct: 24
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 23
       - name: "chocolate sandwich cookies"
-        pct: 17
-      - name: "honey"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,24 +157,24 @@ nutrition:
     copper: 14
     vitE: 12
   processing:
-    minimallyProcessedPct: 85.3
-    ultraProcessedPct: 14.7
+    minimallyProcessedPct: 86.7
+    ultraProcessedPct: 13.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 4.953
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.26
     ratios:
       oligos: 0.259
-      fructose: 4.822
+      fructose: 0
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.043
       gos_g: 0.035
-      excessFructose_g: 0.723
+      excessFructose_g: 0
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
@@ -206,8 +206,8 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 180°C with a shelf in the middle. Line a 20 cm square metal tin with baking paper overhanging two sides, and grease it lightly.
 2. Whisk the flour and cocoa together in a large bowl.
-3. Put the olive oil, oil and 99 g of the honey into a medium saucepan and warm over low to medium heat, whisking now and then, until the olive oil has melted. Whisk well off the heat and let it cool to just warm.
-4. In a large bowl, whisk the rest of the honey with the eggs, yolk and vanilla until thick and creamy.
+3. Put the olive oil, oil and 99 g of the sugar into a medium saucepan and warm over low to medium heat, whisking now and then, until the olive oil has melted. Whisk well off the heat and let it cool to just warm.
+4. In a large bowl, whisk the rest of the sugar with the eggs, yolk and vanilla until thick and creamy.
 5. Pour the warm olive oil mixture into the eggs in a thin stream, whisking constantly. Tip in the dry ingredients, whisk briefly, then switch to a spatula and fold until only a few streaks of flour remain.
 6. Fold in the chocolate chips and about half the cookie pieces without overmixing. Spread the batter in the tin, smooth the top and press the rest of the cookie pieces into the surface.
 7. Bake for 25 to 30 minutes, until a skewer in the centre comes out with moist crumbs; the edges will be firmer. Do not overbake. Cool completely on a rack for 2 to 4 hours.

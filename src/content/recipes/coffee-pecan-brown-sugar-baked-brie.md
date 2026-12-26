@@ -25,12 +25,12 @@ ingredients:
     fdcId: 171890
     matchConfidence: medium
     cooking: boiled
-  - raw: 56 g honey
-    quantity: 56
+  - raw: 75 g sugar
+    quantity: 75
     unit: g
-    item: honey
-    grams: 56
-    fdcId: 169640
+    item: sugar
+    grams: 75
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp vanilla extract
@@ -42,12 +42,12 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: boiled
-  - raw: 120 g honey
-    quantity: 120
+  - raw: 160 g light brown sugar
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 125 g pecan halves, lightly toasted
@@ -69,76 +69,75 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 579
-    protein_g: 4.4
+    energyKcal: 156
+    energyKj: 651
+    protein_g: 4.3
     fat_g: 10.1
     satFat_g: 4.2
-    carbs_g: 8.8
-    fiber_g: 0.6
-    sugar_g: 6.9
-    sodium_mg: 113
-    availableCarb_g: 8.3
+    carbs_g: 12.8
+    fiber_g: 0.5
+    sugar_g: 10.9
+    sodium_mg: 114
+    availableCarb_g: 12.3
   glycemic:
-    gi: 48
-    gl: 4
-    giBand: low
+    gi: 57
+    gl: 7
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 28
   nutriScore:
     grade: E
-    points: 20
+    points: 23
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -6.7
-    nr: 21.6
-    lim: 28.3
+    nrf: -11.4
+    nr: 19
+    lim: 30.3
     penalties:
-      satFat: 15.2
-      freeSugar: 9.5
-      sodium: 3.6
+      satFat: 13.5
+      freeSugar: 13.6
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "wheel of brie"
-        pct: 54
+        pct: 48
       - name: "pecan halves"
-        pct: 28
-      - name: "honey"
+        pct: 25
+      - name: "light brown sugar"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 12
-    riboflavin: 10
+    manganese: 11
   processing:
-    minimallyProcessedPct: 46.4
+    minimallyProcessedPct: 52.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.838
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.14
     ratios:
       oligos: 0.14
-      fructose: 2.768
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.035
       gos_g: 0.007
-      excessFructose_g: 0.415
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -149,6 +148,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -162,7 +162,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 180°C (350°F) and line a rimmed baking sheet with foil.
-2. Whisk the coffee, honey, vanilla and honey together in a saucepan, bring to a simmer over medium heat and let it bubble for 10 to 15 minutes, until syrupy. Stir in the pecans and set aside; it thickens further as it cools.
+2. Whisk the coffee, sugar, vanilla and brown sugar together in a saucepan, bring to a simmer over medium heat and let it bubble for 10 to 15 minutes, until syrupy. Stir in the pecans and set aside; it thickens further as it cools.
 3. Put the brie on the baking sheet and, with a small sharp knife, score a circle in the top rind about 2.5 cm in from the edge.
 4. Bake for 12 to 15 minutes, until the cheese gives a little when pressed but has not melted. Move it to a rimmed serving plate and lift away the scored disc of rind with the tip of the knife to expose the soft centre.
 5. Spoon the warm pecan topping over the top, letting it run down the sides, and serve at once with crackers or sliced baguette.

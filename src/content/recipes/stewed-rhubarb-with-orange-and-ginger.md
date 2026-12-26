@@ -1,6 +1,6 @@
 ---
 title: Stewed Rhubarb with Orange and Ginger
-description: Rhubarb gently simmered with orange juice, shredded fresh ginger and honey until soft.
+description: Rhubarb gently simmered with orange juice, shredded fresh ginger and brown sugar until soft.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/stewed_rhubarb.2e16d0ba.fill-720x400.jpg
 imageAlt: Stewed Rhubarb with Orange and Ginger
 source:
@@ -43,34 +43,34 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
-  - raw: 55 g honey
+  - raw: 55 g brown sugar
     quantity: 55
     unit: g
-    item: honey
+    item: brown sugar
     grams: 55
-    fdcId: 169640
+    fdcId: 168833
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 54
-    energyKj: 226
+    energyKcal: 61
+    energyKj: 255
     protein_g: 0.8
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 13.4
+    carbs_g: 14.8
     fiber_g: 1.3
-    sugar_g: 10.2
-    sodium_mg: 4
-    availableCarb_g: 12.1
+    sugar_g: 11.6
+    sodium_mg: 6
+    availableCarb_g: 13.5
   glycemic:
-    gi: 52
-    gl: 6
+    gi: 55
+    gl: 7
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -2
@@ -78,28 +78,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.11
   balance:
-    score: 5
-    band: moderate
-    nrf: 34.7
-    nr: 70.3
-    lim: 35.6
+    score: 4
+    band: low
+    nrf: 27.5
+    nr: 63.6
+    lim: 36.2
     penalties:
       satFat: 0.4
-      freeSugar: 34.9
-      sodium: 0.3
+      freeSugar: 35.4
+      sodium: 0.4
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 52
+      - name: "brown sugar"
+        pct: 57
       - name: "rhubarb"
-        pct: 26
+        pct: 23
       - name: "orange juice"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -111,19 +111,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.47
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.281
     ratios:
       oligos: 0.095
-      fructose: 1.423
+      fructose: 0.233
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.019
       gos_g: 0
-      excessFructose_g: 0.569
+      excessFructose_g: 0.093
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -132,6 +132,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -147,7 +148,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the rhubarb, orange juice, ginger and honey in a large saucepan over a medium heat.
+1. Put the rhubarb, orange juice, ginger and brown sugar in a large saucepan over a medium heat.
 2. Cover and bring to a simmer, then cook for 5–8 minutes, stirring now and then, until the rhubarb is just soft.
 3. Serve warm or chilled, on porridge or on its own.
 4. A star anise and a cinnamon stick in the pan give it a wintery flavour.

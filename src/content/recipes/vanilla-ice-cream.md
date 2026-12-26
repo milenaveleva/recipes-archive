@@ -35,20 +35,21 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
-  - raw: 50 g honey
+  - raw: 50 g glucose syrup
     quantity: 50
     unit: g
-    item: honey
+    item: glucose syrup
     grams: 50
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: boiled
-  - raw: 113 g honey
-    quantity: 113
+  - raw: 150 g sugar
+    quantity: 150
     unit: g
-    item: honey
-    grams: 113
-    fdcId: 169640
+    item: sugar
+    grams: 150
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 1 vanilla bean
@@ -86,27 +87,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 763
+    energyKcal: 212
+    energyKj: 888
     protein_g: 3.4
     fat_g: 8.9
     satFat_g: 1.7
-    carbs_g: 23.4
-    fiber_g: 0.1
-    sugar_g: 19.4
-    sodium_mg: 35
-    availableCarb_g: 23.3
+    carbs_g: 30.1
+    fiber_g: 0
+    sugar_g: 26.1
+    sodium_mg: 39
+    availableCarb_g: 30.1
   glycemic:
-    gi: 60
-    gl: 14
+    gi: 63
+    gl: 19
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 5
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -117,21 +118,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2
-    nr: 21.9
-    lim: 23.9
+    nrf: -7.8
+    nr: 19.2
+    lim: 27
     penalties:
-      satFat: 4.7
-      freeSugar: 18.4
+      satFat: 4.1
+      freeSugar: 22.2
       sodium: 0.8
     coverage: 1
     energySources:
-      - name: "honey"
+      - name: "sugar"
         pct: 34
       - name: "plant-based cream"
-        pct: 31
+        pct: 27
       - name: "egg yolks"
-        pct: 19
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -139,24 +140,24 @@ nutrition:
     choline: 13
     selenium: 11
   processing:
-    minimallyProcessedPct: 55.4
-    ultraProcessedPct: 44.6
+    minimallyProcessedPct: 61.6
+    ultraProcessedPct: 38.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 7.52
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.936
     ratios:
       oligos: 0.932
-      fructose: 7.05
+      fructose: 0
       polyols: 0
       lactose: 0.007
     perServing:
       fructan_g: 0.055
       gos_g: 0.146
-      excessFructose_g: 1.057
+      excessFructose_g: 0
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
@@ -164,7 +165,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -172,6 +172,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -186,7 +187,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Half-fill a large bowl with iced water and keep it in the fridge until needed.
-2. Put the cream, milk, glucose honey and honey in a heavy saucepan over medium-high heat and bring to a full rolling boil, whisking now and then so the bottom does not catch. Take it off the heat.
+2. Put the cream, milk, glucose syrup and sugar in a heavy saucepan over medium-high heat and bring to a full rolling boil, whisking now and then so the bottom does not catch. Take it off the heat.
 3. Split the vanilla bean lengthwise, scrape out the seeds and add seeds and pod to the hot mixture. Leave it to infuse for 30 minutes, then lift out the pod.
 4. Mix the cornstarch with the cold milk until smooth. Bring the vanilla mixture back to the boil, whisk in the cornstarch paste and let it bubble for 1 minute, then take it off the heat.
 5. Beat the yolks in a bowl and whisk in about 120 ml of the hot mixture to warm them, then pour them back into the pan, whisking. Cook over medium-low heat, stirring and scraping the bottom constantly with a spatula, until the custard thickens or reaches 82°C (180°F).

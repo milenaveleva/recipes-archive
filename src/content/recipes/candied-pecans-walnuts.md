@@ -24,38 +24,39 @@ ingredients:
     fdcId: 170182
     matchConfidence: medium
     cooking: baked
-  - raw: 60 ml honey
+  - raw: 60 ml light corn syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: light corn syrup
+    grams: 83.7
     milliliters: 60
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: baked
-  - raw: 27 g honey
-    quantity: 27
+  - raw: 36 g sugar
+    quantity: 36
     unit: g
-    item: honey
-    grams: 27
-    fdcId: 169640
+    item: sugar
+    grams: 36
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 301
+    energyKcal: 74
+    energyKj: 310
     protein_g: 0.8
     fat_g: 6
     satFat_g: 0.5
-    carbs_g: 5
+    carbs_g: 5.3
     fiber_g: 0.8
-    sugar_g: 4.2
-    sodium_mg: 0
-    availableCarb_g: 4.2
+    sugar_g: 4.5
+    sodium_mg: 3
+    availableCarb_g: 4.5
   glycemic:
-    gi: 57
-    gl: 2
+    gi: 60
+    gl: 3
     giBand: medium
     glBand: low
     glBasis: portion
@@ -63,7 +64,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 15
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -74,19 +75,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0
-    nr: 14.3
-    lim: 14.3
+    nrf: 0.2
+    nr: 15.1
+    lim: 14.9
     penalties:
-      satFat: 3.6
-      freeSugar: 10.8
-      sodium: 0
+      satFat: 3.5
+      freeSugar: 11.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "pecan halves"
-        pct: 80
-      - name: "honey"
-        pct: 20
+        pct: 78
+      - name: "light corn syrup"
+        pct: 14
+      - name: "sugar"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -98,19 +101,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.731
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.203
     ratios:
       oligos: 0.203
-      fructose: 1.629
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.05
       gos_g: 0.011
-      excessFructose_g: 0.244
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -120,6 +123,8 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -133,7 +138,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Set a shelf in the centre of the oven and heat it to 165°C. Lightly grease a rimmed baking tray.
-2. Toss the nuts with the honey and honey in a bowl, using a spatula, until every piece is coated. Spread them out on the tray in a single layer with a little space between them.
+2. Toss the nuts with the syrup and sugar in a bowl, using a spatula, until every piece is coated. Spread them out on the tray in a single layer with a little space between them.
 3. Bake for 20–25 minutes, giving them one stir halfway, until the coating has melted and the nuts look glazed and golden.
 4. Set the tray on a rack and let the nuts cool completely. Kept airtight at room temperature, they last up to a month.
 5. Nuts are rich in oil and turn rancid quickly, so buy only as many as you will use soon.

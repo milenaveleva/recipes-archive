@@ -37,13 +37,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
+  - raw: 107 g light brown sugar
     group: Filling
-    quantity: 80
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 28 g cornstarch
@@ -125,78 +125,78 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 312
-    energyKj: 1304
+    energyKcal: 324
+    energyKj: 1356
     protein_g: 4.4
     fat_g: 27.3
     satFat_g: 4.7
-    carbs_g: 14.6
+    carbs_g: 17.5
     fiber_g: 0.9
-    sugar_g: 7.2
-    sodium_mg: 19
-    availableCarb_g: 13.7
+    sugar_g: 10.1
+    sodium_mg: 20
+    availableCarb_g: 16.6
   glycemic:
-    gi: 59
-    gl: 8
+    gi: 61
+    gl: 10
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 17
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 7.2
-    nr: 18.3
-    lim: 11
+    nrf: 5
+    nr: 17.5
+    lim: 12.5
     penalties:
-      satFat: 7.6
-      freeSugar: 3.1
+      satFat: 7.3
+      freeSugar: 4.9
       sodium: 0.3
     coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
-        pct: 49
+        pct: 47
       - name: "smooth peanut butter"
-        pct: 18
-      - name: "honey"
-        pct: 6
+        pct: 17
+      - name: "light brown sugar"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 27
     manganese: 12
-    copper: 11
     niacin: 10
+    copper: 10
   processing:
-    minimallyProcessedPct: 86.9
-    ultraProcessedPct: 13.1
+    minimallyProcessedPct: 87.4
+    ultraProcessedPct: 12.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.22
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.484
     ratios:
       oligos: 0.482
-      fructose: 1.977
+      fructose: 0
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.097
       gos_g: 0.039
-      excessFructose_g: 0.297
+      excessFructose_g: 0
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
@@ -213,6 +213,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -231,7 +232,7 @@ updatedAt: "2026-12-25"
 1. Heat the oven to 180 °C with a rack in the middle and grease a 23 cm pie dish.
 2. Grind the cookies in a food processor to fine crumbs, then pour in the olive oil and pulse until evenly damp. Tip into the dish and press firmly over the base and up the sides; the flat base of a measuring cup helps.
 3. Bake for 8 minutes, until the crust feels dry and lightly toasted, and leave it on a rack while you make the filling.
-4. Whisk the honey and cornstarch together in a medium saucepan. Pour in the milk gradually, whisking until smooth, then whisk in the egg yolks. Cook over medium heat, whisking all the time, for 6 to 8 minutes, until it bubbles and is thick enough to hold the marks of the whisk.
+4. Whisk the brown sugar and cornstarch together in a medium saucepan. Pour in the milk gradually, whisking until smooth, then whisk in the egg yolks. Cook over medium heat, whisking all the time, for 6 to 8 minutes, until it bubbles and is thick enough to hold the marks of the whisk.
 5. Take the pan off the heat and whisk in the peanut butter and vanilla until smooth. Spread the hot filling straight into the crust (it can still be slightly warm) and smooth the top.
 6. For the ganache, melt the chocolate with the cream in the microwave or over simmering water, stirring until glossy. Pour it over the filling and tilt the dish so it spreads to cover the top completely, helping it along with a small palette knife if needed.
 7. Scatter the peanuts around the edge and refrigerate for at least 2 hours, or overnight. Just before serving, then cut the cold pie into wedges with a thin, sharp knife.

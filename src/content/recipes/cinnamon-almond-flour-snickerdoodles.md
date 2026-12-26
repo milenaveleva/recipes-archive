@@ -1,6 +1,6 @@
 ---
 title: Cinnamon Almond Flour Snickerdoodles
-description: Soft, cinnamon-scented almond flour cookies, glazed with a little honey and dusted with more cinnamon before baking.
+description: Soft, cinnamon-scented almond flour cookies, dusted with cinnamon sugar before baking.
 imageUrl: https://desireerd.com/wp-content/uploads/2024/11/Snickerdoodles-3786.jpg
 imageAlt: Cinnamon Almond Flour Snickerdoodles
 source:
@@ -24,12 +24,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 105 g honey
-    quantity: 105
-    unit: g
-    item: honey
-    grams: 105
-    fdcId: 169640
+  - raw: 80 ml maple syrup
+    quantity: 80
+    unit: ml
+    item: maple syrup
+    grams: 108.2
+    milliliters: 80
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 1½ tsp vanilla extract
@@ -75,35 +76,36 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 37 g honey, for glazing
-    quantity: 37
-    unit: g
-    item: honey
-    note: for glazing
-    grams: 37
-    fdcId: 169640
+  - raw: 3 tbsp sugar, for rolling
+    quantity: 3
+    unit: tbsp
+    item: sugar
+    note: for rolling
+    grams: 41.4
+    milliliters: 44.3604
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1043
+    energyKcal: 250
+    energyKj: 1046
     protein_g: 5.3
     fat_g: 19.2
     satFat_g: 1.9
-    carbs_g: 16.4
+    carbs_g: 16.1
     fiber_g: 2.6
-    sugar_g: 10.7
-    sodium_mg: 10
-    availableCarb_g: 13.8
+    sugar_g: 9.9
+    sodium_mg: 11
+    availableCarb_g: 13.5
   glycemic:
-    gi: 53
+    gi: 51
     gl: 7
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: D
     points: 13
@@ -117,12 +119,12 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.1
-    nr: 38.9
-    lim: 11.8
+    nrf: 28
+    nr: 39.1
+    lim: 11.1
     penalties:
       satFat: 3.8
-      freeSugar: 7.8
+      freeSugar: 7.1
       sodium: 0.2
     coverage: 1
     energySources:
@@ -130,35 +132,35 @@ nutrition:
         pct: 57
       - name: "extra virgin olive oil"
         pct: 24
-      - name: "honey"
-        pct: 14
+      - name: "maple syrup"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 46
+    manganese: 34
     copper: 26
-    manganese: 23
+    riboflavin: 22
     magnesium: 16
-    riboflavin: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.396
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.599
     ratios:
       oligos: 0.598
-      fructose: 4.096
+      fructose: 0.002
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.149
       gos_g: 0.03
-      excessFructose_g: 0.614
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -166,7 +168,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
@@ -186,9 +187,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 175 °C and line a rimmed baking tray with baking paper. Put 1 tsp of the cinnamon in a saucer.
-2. Beat the olive oil, 105 g honey and vanilla together in a mixing bowl.
+2. Beat the olive oil, 80 ml maple syrup and vanilla together in a mixing bowl.
 3. Add the almond flour, arrowroot, the remaining 1 tsp cinnamon and baking powder and beat until a soft dough comes together.
-4. Roll 2 tbsp portions of dough into balls, set them on the tray and press each down to about 1 cm thick. Brush the tops thinly with the glazing honey and dust them with the reserved cinnamon.
+4. Roll 2 tbsp portions of dough into balls, set them on the tray and press each down to about 1 cm thick. Mix the 3 tbsp sugar with the reserved cinnamon and dust the tops with it.
 5. Bake for 14–16 minutes, until the bases are golden and the tops feel dry but still very soft. Let them cool completely on the tray.
 6. Leave them uncovered for the first day so they stay soft rather than soggy, then cover loosely.
 7. Tablespoon-sized balls make about 24 smaller cookies; bake those for 8–9 minutes.

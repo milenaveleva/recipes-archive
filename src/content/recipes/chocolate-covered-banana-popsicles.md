@@ -36,15 +36,16 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp light corn syrup
     group: Banana Pops
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: light corn syrup
+    grams: 41.3
     milliliters: 29.5736
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: raw
   - raw: 1 tsp vanilla extract
     group: Banana Pops
@@ -79,23 +80,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 104
-    energyKj: 435
+    energyKj: 434
     protein_g: 0.9
     fat_g: 6.2
     satFat_g: 3.6
-    carbs_g: 13.5
+    carbs_g: 13.2
     fiber_g: 1
-    sugar_g: 6.3
-    sodium_mg: 3
-    availableCarb_g: 12.5
+    sugar_g: 6.1
+    sodium_mg: 5
+    availableCarb_g: 12.2
   glycemic:
-    gi: 53
+    gi: 54
     gl: 7
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 63
   nutriScore:
     grade: C
     points: 8
@@ -109,13 +110,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.6
-    nr: 21.9
-    lim: 25.5
+    nrf: -2.2
+    nr: 22.8
+    lim: 25
     penalties:
       satFat: 17.5
-      freeSugar: 7.8
-      sodium: 0.1
+      freeSugar: 7.3
+      sodium: 0.2
     coverage: 0.9
     energySources:
       - name: "semisweet chocolate"
@@ -127,24 +128,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 42.3
+    minimallyProcessedPct: 42.2
     ultraProcessedPct: 32.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.48
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.515
     ratios:
       oligos: 0.515
-      fructose: 1.223
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.107
       gos_g: 0.005
-      excessFructose_g: 0.183
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -152,8 +153,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -167,7 +168,7 @@ updatedAt: "2026-12-25"
 
 ## Method
 
-1. Peel the bananas and blend them with the coconut milk, corn honey and vanilla until completely smooth.
+1. Peel the bananas and blend them with the coconut milk, corn syrup and vanilla until completely smooth.
 2. Pour into small ice-pop moulds, push in the sticks and freeze overnight. To unmould, run warm water over the outside of the moulds. Undipped pops keep in the freezer for up to 4 days.
 3. Just before serving, make the shell: melt the chocolate and olive oil together at half power in the microwave (or over simmering water), taking it off the heat when mostly melted and stirring until smooth. A tall, narrow cup makes dipping easier.
 4. Dip each frozen pop partway into the shell, lift it out and hold it upright for a moment; the coating hardens almost immediately. Serve at once.

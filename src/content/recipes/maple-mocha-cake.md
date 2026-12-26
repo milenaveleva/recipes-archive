@@ -42,13 +42,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 480 ml honey
+  - raw: 480 ml pure maple syrup
     quantity: 480
     unit: ml
-    item: honey
-    grams: 687.8
+    item: pure maple syrup
+    grams: 649.2
     milliliters: 480
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -89,79 +89,80 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1220
-    protein_g: 3.5
+    energyKcal: 275
+    energyKj: 1149
+    protein_g: 3.4
     fat_g: 15.2
-    satFat_g: 5.7
-    carbs_g: 37.4
-    fiber_g: 2.9
-    sugar_g: 23.7
-    sodium_mg: 169
-    availableCarb_g: 34.5
+    satFat_g: 5.8
+    carbs_g: 31.9
+    fiber_g: 2.8
+    sugar_g: 16.5
+    sodium_mg: 171
+    availableCarb_g: 29.1
   glycemic:
-    gi: 62
-    gl: 21
+    gi: 58
+    gl: 17
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
-    grade: E
-    points: 20
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -7
-    nr: 21.5
-    lim: 28.5
+    nrf: -1.1
+    nr: 23.9
+    lim: 25.1
     penalties:
-      satFat: 9.9
-      freeSugar: 16.1
-      sodium: 2.5
+      satFat: 10.5
+      freeSugar: 11.9
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "baking chocolate"
-        pct: 31
-      - name: "honey"
-        pct: 30
+        pct: 33
+      - name: "pure maple syrup"
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 56
-    manganese: 48
+    manganese: 81
+    copper: 55
+    riboflavin: 31
+    zinc: 19
     iron: 16
-    zinc: 16
-    magnesium: 15
+    magnesium: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.74
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.042
     ratios:
       oligos: 0.042
-      fructose: 3.718
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.003
       gos_g: 0.01
-      excessFructose_g: 1.487
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -169,7 +170,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -188,7 +188,7 @@ createdAt: "2026-12-25"
 1. Heat the oven to 180°C with a shelf in the centre. Choose two 23 cm round tins or one 33 × 23 cm tin and grease the bases. Line rounds with circles of baking paper; line the rectangular tin with a sheet that hangs over the two short ends, or simply flour it if you plan to serve the cake from the tin.
 2. Melt the chocolate and olive oil together in a large bowl in the microwave (or over a pan of simmering water), whisk until smooth and leave to cool until lukewarm.
 3. Whisk the flour together in another large bowl.
-4. Beat the honey, eggs and vanilla into the cooled chocolate. Dissolve the baking soda in the warm coffee and whisk that in as well.
+4. Beat the maple syrup, eggs and vanilla into the cooled chocolate. Dissolve the baking soda in the warm coffee and whisk that in as well.
 5. Add the chocolate mixture to the flour and whisk thoroughly, checking for hidden pockets of dry flour; the batter will be thin. Pour it into the tin or tins.
 6. Bake for about 30 minutes, a little longer for the single large tin, until a skewer just comes out clean. Cool the tins on racks. If you are turning the cakes out, do it while they are barely warm and support them on cake boards, as they are fragile; then let them cool completely before frosting or serving.
 7. Wrapped well, the cake keeps at room temperature for up to 4 days; the fridge tends to dry it out.

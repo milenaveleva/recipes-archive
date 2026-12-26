@@ -99,15 +99,15 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp honey
+  - raw: ½ tsp cane sugar
     group: Sauce
     quantity: 0.5
     unit: tsp
-    item: honey
-    grams: 3.5
+    item: cane sugar
+    grams: 2.1
     milliliters: 2.46446
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169655
+    matchConfidence: medium
     cooking: raw
   - raw: 450 g broccoli florets
     group: To serve
@@ -150,15 +150,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 556
-    energyKj: 2328
+    energyKj: 2325
     protein_g: 27.8
     fat_g: 20.1
     satFat_g: 2.8
-    carbs_g: 73.8
+    carbs_g: 73.6
     fiber_g: 10.9
-    sugar_g: 4.5
+    sugar_g: 4.3
     sodium_mg: 359
-    availableCarb_g: 62.9
+    availableCarb_g: 62.7
   glycemic:
     gi: 66
     gl: 41
@@ -181,12 +181,12 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.2
-    nr: 79.8
-    lim: 5.6
+    nrf: 74.3
+    nr: 79.9
+    lim: 5.5
     penalties:
       satFat: 2.5
-      freeSugar: 0.3
+      freeSugar: 0.2
       sodium: 2.8
     coverage: 0.98
     energySources:
@@ -226,16 +226,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.291
+    load: 7.989
     ratios:
       oligos: 2.868
-      fructose: 4.181
+      fructose: 3.878
       polyols: 2.677
       lactose: 0
     perServing:
       fructan_g: 0.23
       gos_g: 0.423
-      excessFructose_g: 0.627
+      excessFructose_g: 0.582
       lactose_g: 0
       sorbitol_g: 0.535
       mannitol_g: 0
@@ -267,6 +267,6 @@ createdAt: "2026-12-22"
 2. Pat the tofu dry, cut it into 1 cm slices, then cut each slice corner to corner both ways into four triangles.
 3. Toss the tofu with the oil and pepper in a bowl and spread it on one tray. Toss the broccoli with the second tablespoon of oil and spread it on the other.
 4. Roast both for 30–35 minutes, turning halfway, until the tofu is browned and crisp; put the tofu on the shelf nearest the heat. Cook the rice in the meantime.
-5. Whisk the black bean sauce, broth, lemon juice, soy sauce, sesame oil, ginger and honey in the bowl you used for the tofu.
+5. Whisk the black bean sauce, broth, lemon juice, soy sauce, sesame oil, ginger and cane sugar in the bowl you used for the tofu.
 6. Return the hot tofu to the bowl and toss it in the sauce. Serve over the rice with the broccoli and a scattering of spring onion.
 7. Doubling the sauce is worthwhile: toss the tofu in half and pass the rest at the table.

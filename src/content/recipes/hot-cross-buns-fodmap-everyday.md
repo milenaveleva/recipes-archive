@@ -67,13 +67,13 @@ ingredients:
     fdcId: 172023
     matchConfidence: high
     cooking: baked
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp sugar
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp instant yeast
@@ -157,12 +157,12 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: baked
-  - raw: 68 g honey
-    quantity: 68
+  - raw: 90 g powdered sugar
+    quantity: 90
     unit: g
-    item: honey
-    grams: 68
-    fdcId: 169640
+    item: powdered sugar
+    grams: 90
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 60 ml fresh orange juice
@@ -176,52 +176,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1392
+    energyKcal: 349
+    energyKj: 1459
     protein_g: 3.5
     fat_g: 16.3
     satFat_g: 2.6
-    carbs_g: 43.3
+    carbs_g: 47.1
     fiber_g: 2
-    sugar_g: 8.5
+    sugar_g: 12.1
     sodium_mg: 32
-    availableCarb_g: 41.3
+    availableCarb_g: 45.1
   glycemic:
-    gi: 61
-    gl: 25
+    gi: 62
+    gl: 28
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 37
+    measuredGiPct: 26
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 8
-    nr: 16.2
-    lim: 8.1
+    nrf: 5.4
+    nr: 15.3
+    lim: 9.9
     penalties:
-      satFat: 3.9
-      freeSugar: 3.8
+      satFat: 3.7
+      freeSugar: 5.8
       sodium: 0.4
-    coverage: 0.96
+    coverage: 0.97
     energySources:
       - name: "olive oil"
-        pct: 37
+        pct: 36
       - name: "cornstarch"
-        pct: 25
-      - name: "brown rice flour"
-        pct: 7
+        pct: 24
+      - name: "powdered sugar"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -230,24 +230,24 @@ nutrition:
     thiamin: 14
     selenium: 12
   processing:
-    minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 96.7
+    ultraProcessedPct: 3.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.137
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.67
     ratios:
       oligos: 0.472
-      fructose: 2.9
+      fructose: 0.395
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.11
       gos_g: 0.03
-      excessFructose_g: 0.435
+      excessFructose_g: 0.059
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
@@ -278,9 +278,9 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Put the currants to soak in the warm water for 10 minutes while you make the dough.
-2. In a stand mixer with the paddle, mix the cornstarch, tapioca starch, brown rice flour, millet flour, honey, yeast, xanthan gum and cardamom on low until evenly blended. Add the milk, eggs, vanilla and orange zest and beat on high for 3 minutes; the dough turns pale and glossy and this beating is what makes the buns light.
+2. In a stand mixer with the paddle, mix the cornstarch, tapioca starch, brown rice flour, millet flour, sugar, yeast, xanthan gum and cardamom on low until evenly blended. Add the milk, eggs, vanilla and orange zest and beat on high for 3 minutes; the dough turns pale and glossy and this beating is what makes the buns light.
 3. Turn the mixer to low and pour in the olive oil in a slow stream. Drain the currants, add them, then beat on high for another 3 minutes until the dough is shiny and sticky.
 4. Scrape the dough into an oiled bowl, cover and leave at room temperature for about 2 hours, until doubled.
 5. Spray ring moulds set on a lined baking sheet, or a 23 × 33 cm tin, well with cooking spray. With wet hands, take orange-sized portions of dough (about 80 ml each) and pass them lightly from hand to hand to form rough balls, then set them in the moulds or tin. Spray the tops, cover with cling film and refrigerate overnight to finish proving.
 6. Next morning heat the oven to 165°C (325°F). Beat the egg yolk with 1 tbsp water and brush it over the buns. Bake for 20 to 25 minutes, turning the tin halfway, until the tops are light golden. Leave them to cool completely in the tin before unmoulding.
-7. For the glaze, whisk the honey with enough of the orange juice to make a thick, smooth, shiny icing; add water a teaspoon at a time if it is too stiff. Pipe or spoon a cross onto each bun and let it set before serving.
+7. For the glaze, whisk the powdered sugar with enough of the orange juice to make a thick, smooth, shiny icing; add water a teaspoon at a time if it is too stiff. Pipe or spoon a cross onto each bun and let it set before serving.

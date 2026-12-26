@@ -65,14 +65,14 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 1 tsp maple syrup
     group: For Tempeh
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: maple syrup
+    grams: 6.7
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp dried oregano
@@ -232,19 +232,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 582
-    energyKj: 2434
+    energyKcal: 580
+    energyKj: 2425
     protein_g: 27.4
     fat_g: 33.8
     satFat_g: 4.4
-    carbs_g: 51.6
+    carbs_g: 50.9
     fiber_g: 13.2
-    sugar_g: 7.8
+    sugar_g: 6.9
     sodium_mg: 136
-    availableCarb_g: 38.3
+    availableCarb_g: 37.7
   glycemic:
-    gi: 42
-    gl: 16
+    gi: 41
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
@@ -257,24 +257,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.08
   balance:
     score: 7
     band: high
-    nrf: 52.1
-    nr: 58
-    lim: 5.9
+    nrf: 52.7
+    nr: 58.3
+    lim: 5.6
     penalties:
       satFat: 3.8
-      freeSugar: 1.1
+      freeSugar: 0.8
       sodium: 1
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 30
+        pct: 31
       - name: "garlic-infused olive oil"
         pct: 21
       - name: "corn tortilla chips"
@@ -282,43 +282,43 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 109
+    manganese: 113
     copper: 90
     vitK: 85
     magnesium: 48
     thiamin: 44
+    riboflavin: 43
     vitE: 40
-    riboflavin: 40
     phosphorus: 40
     vitC: 39
     vitA: 36
     niacin: 34
-    iron: 34
+    iron: 33
     vitB6: 31
     folate: 26
-    zinc: 25
+    zinc: 26
     potassium: 21
     pantothenicAcid: 19
     calcium: 18
   processing:
-    minimallyProcessedPct: 48.8
-    ultraProcessedPct: 20.5
+    minimallyProcessedPct: 48.6
+    ultraProcessedPct: 20.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.875
+    load: 1.854
     ratios:
       oligos: 1.374
-      fructose: 1.997
+      fructose: 0.769
       polyols: 0.191
       lactose: 0
     perServing:
       fructan_g: 0.191
       gos_g: 0.165
-      excessFructose_g: 0.3
+      excessFructose_g: 0.115
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0.05
@@ -353,7 +353,7 @@ createdAt: "2026-12-25"
 2. Heat the oven to 190°C (375°F) and line a half-sheet pan with parchment.
 3. Pour about 2.5 cm of water into a medium pan fitted with a steamer basket and bring it to the boil. Meanwhile unwrap the tempeh and cut it into 2.5 cm cubes.
 4. Put the tempeh in the steamer, cover and steam for 15 minutes; this softens it and takes away its chewiness, so do not skip it. The tempeh can be steamed a couple of days ahead and chilled, then brought back to room temperature.
-5. As it steams, make the marinade in a medium bowl: stir together the liquids (lime juice, soy sauce and honey) with the spices and herbs (cumin, oregano, smoked paprika, cayenne and red pepper flakes).
+5. As it steams, make the marinade in a medium bowl: stir together the liquids (lime juice, soy sauce and maple syrup) with the spices and herbs (cumin, oregano, smoked paprika, cayenne and red pepper flakes).
 6. Toss the steamed tempeh with the oil in a small bowl, spread it out on the pan with space between the pieces and bake for about 15 minutes, turning once, until golden. Tip the hot tempeh straight into the marinade and toss until coated.
 7. While it bakes, whisk the dressing oil with the lime juice and season with pepper.
 8. Share the arugula, carrot, cabbage, coriander and rice between two bowls. Top with the warm tempeh, the chips, pumpkin seeds, nutritional yeast and jalapeño, spoon over the dressing and eat straight away while the tempeh is still crisp.

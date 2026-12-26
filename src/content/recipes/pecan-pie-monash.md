@@ -1,6 +1,6 @@
 ---
 title: Pecan Pie
-description: A crisp rice-flour pastry case filled with a deep, sticky honey and egg custard and a thick layer of pecans.
+description: A crisp rice-flour pastry case filled with a deep, sticky brown sugar, rice malt syrup, maple syrup and egg custard and a thick layer of pecans.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Celebrate_Thanksgiving_-__Low_FODM.2e16d0ba.fill-720x400.png
 imageAlt: Pecan Pie
 source:
@@ -75,31 +75,31 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 150 g honey
+  - raw: 150 g brown sugar
     group: Filling
     quantity: 150
     unit: g
-    item: honey
+    item: brown sugar
     grams: 150
-    fdcId: 169640
+    fdcId: 168833
     matchConfidence: high
     cooking: baked
-  - raw: 190 g honey
+  - raw: 190 g rice malt syrup
     group: Filling
     quantity: 190
     unit: g
-    item: honey
+    item: rice malt syrup
     grams: 190
-    fdcId: 169640
+    fdcId: 169660
     matchConfidence: high
     cooking: baked
-  - raw: 40 g honey
+  - raw: 40 g maple syrup
     group: Filling
     quantity: 40
     unit: g
-    item: honey
+    item: maple syrup
     grams: 40
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs, lightly beaten
@@ -143,24 +143,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 625
-    energyKj: 2615
-    protein_g: 9
+    energyKcal: 640
+    energyKj: 2679
+    protein_g: 10.3
     fat_g: 42.3
     satFat_g: 5.2
-    carbs_g: 59.3
-    fiber_g: 3.9
-    sugar_g: 40.8
-    sodium_mg: 54
-    availableCarb_g: 55.4
+    carbs_g: 58.9
+    fiber_g: 3.8
+    sugar_g: 39.9
+    sodium_mg: 66
+    availableCarb_g: 55
   glycemic:
-    gi: 61
+    gi: 62
     gl: 34
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 65
   nutriScore:
     grade: D
     points: 14
@@ -174,56 +174,57 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.3
-    nr: 16.7
-    lim: 17
+    nrf: 1.7
+    nr: 18.2
+    lim: 16.4
     penalties:
-      satFat: 4.2
-      freeSugar: 12.5
-      sodium: 0.4
+      satFat: 4.1
+      freeSugar: 11.9
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "pecans"
-        pct: 33
-      - name: "honey"
-        pct: 23
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 19
+      - name: "rice malt syrup"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 95
-    copper: 52
+    manganese: 102
+    copper: 57
     vitE: 28
+    riboflavin: 26
+    selenium: 25
+    vitB6: 22
     zinc: 22
     thiamin: 21
-    selenium: 20
+    niacin: 21
+    phosphorus: 21
+    magnesium: 20
     pantothenicAcid: 19
-    phosphorus: 17
-    riboflavin: 16
     choline: 16
-    magnesium: 16
-    vitB6: 15
-    iron: 11
+    iron: 12
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 5.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 17.084
+    load: 1.298
     ratios:
       oligos: 1.298
-      fructose: 16.435
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.202
       gos_g: 0.135
-      excessFructose_g: 2.465
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -254,6 +255,6 @@ createdAt: "2026-12-22"
 4. Knead the dough on a surface dusted with extra rice flour until smooth and shiny, wrap it and chill (overnight is fine).
 5. Roll the pastry out between two sheets of baking paper to about 5 mm thick, lay it in an oiled loose-bottomed fluted pie tin, press it in and trim the edges.
 6. Prick the base all over with a fork, line with paper and baking beans or rice and blind-bake for 15 minutes. Remove the paper and beans and lower the oven to 175 °C.
-7. Filling: warm the 3 tbsp olive oil and all the honey together in a saucepan over a low-medium heat, stirring until smooth. Let it cool a little, then whisk in the eggs and vanilla.
+7. Filling: warm the 3 tbsp olive oil and the brown sugar, rice malt syrup and maple syrup together in a saucepan over a low-medium heat, stirring until smooth. Let it cool a little, then whisk in the eggs and vanilla.
 8. Spread the pecans over the pastry, pour the filling over them and bake on a tray for about 35 minutes, until the filling is browned and set. Cover loosely with foil if the top darkens too quickly.
 9. Cool before slicing and serve with the cream.

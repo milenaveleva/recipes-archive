@@ -25,12 +25,12 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 65 g Dutch-processed cocoa powder, sifted
@@ -62,80 +62,80 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 909
-    protein_g: 3.3
+    energyKcal: 256
+    energyKj: 1073
+    protein_g: 3.2
     fat_g: 10.8
     satFat_g: 6.3
-    carbs_g: 28.6
+    carbs_g: 38
     fiber_g: 4.3
-    sugar_g: 20.5
+    sugar_g: 29.9
     sodium_mg: 9
-    availableCarb_g: 24.3
+    availableCarb_g: 33.7
   glycemic:
-    gi: 55
-    gl: 13
-    giBand: low
-    glBand: medium
+    gi: 60
+    gl: 20
+    giBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 0.2
-    nr: 33.5
-    lim: 33.3
+    nrf: -7.6
+    nr: 28
+    lim: 35.6
     penalties:
-      satFat: 14.4
-      freeSugar: 18.8
+      satFat: 12.2
+      freeSugar: 23.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "dark chocolate (at least 60 %)"
-        pct: 58
-      - name: "honey"
-        pct: 26
+        pct: 50
+      - name: "sugar"
+        pct: 37
       - name: "Dutch-processed cocoa powder"
-        pct: 15
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 78
+    copper: 77
     manganese: 32
     magnesium: 22
     iron: 19
-    zinc: 12
+    zinc: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 41.5
-    ultraProcessedPct: 58.5
+    minimallyProcessedPct: 50.5
+    ultraProcessedPct: 49.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.417
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0
     ratios:
       oligos: 0
-      fructose: 2.417
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.967
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -143,9 +143,9 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -157,7 +157,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. In a medium heavy-based, non-reactive saucepan, whisk the water, honey, cocoa and chocolate together.
+1. In a medium heavy-based, non-reactive saucepan, whisk the water, sugar, cocoa and chocolate together.
 2. Heat over medium heat until it boils, then lower the heat and let it bubble gently for 1 minute, whisking now and then so nothing catches on the bottom.
 3. Take the pan off the heat, pour the mixture through a fine sieve and whisk in the vanilla. Let it cool to nearly room temperature, stirring from time to time, then cover and chill for at least 6 hours or overnight.
 4. Churn in an ice-cream maker as its instructions describe, then pack into a sealed container and freeze. It is at its best within 4 days.

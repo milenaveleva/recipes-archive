@@ -64,14 +64,14 @@ ingredients:
     fdcId: 173469
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp honey
+  - raw: 1 1/2 tsp sugar
     group: Pie Crust
-    quantity: 0.5
+    quantity: 1.5
     unit: tsp
-    item: honey
-    grams: 4.7
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 6.9
+    milliliters: 7.39338
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1/4 tsp xanthan gum
@@ -85,13 +85,13 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: 49 g honey
+  - raw: 65 g sugar
     group: Pudding Pie Filling
-    quantity: 49
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 21 g cocoa powder, sifted
@@ -154,14 +154,14 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp honey
+  - raw: 1 tsp sugar
     group: Topping
-    quantity: 0.5
+    quantity: 1
     unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 10 g dark chocolate shavings
@@ -175,27 +175,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1195
+    energyKcal: 296
+    energyKj: 1238
     protein_g: 4.3
     fat_g: 19.8
     satFat_g: 3.6
-    carbs_g: 24.2
+    carbs_g: 26.7
     fiber_g: 1.5
-    sugar_g: 5.2
+    sugar_g: 7.7
     sodium_mg: 24
-    availableCarb_g: 22.7
+    availableCarb_g: 25.2
   glycemic:
-    gi: 59
-    gl: 13
+    gi: 61
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 72
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 0.93
@@ -206,21 +206,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.6
-    nr: 25.3
-    lim: 9.7
+    nrf: 13.2
+    nr: 24.3
+    lim: 11.1
     penalties:
-      satFat: 6.3
-      freeSugar: 3.1
-      sodium: 0.4
+      satFat: 6.1
+      freeSugar: 4.7
+      sodium: 0.3
     coverage: 0.93
     energySources:
       - name: "plant-based cooking cream"
-        pct: 32
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "brown rice flour"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -229,24 +229,24 @@ nutrition:
     copper: 21
     magnesium: 11
   processing:
-    minimallyProcessedPct: 54.5
-    ultraProcessedPct: 45.5
+    minimallyProcessedPct: 56.1
+    ultraProcessedPct: 43.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 2.296
+    load: 1.315
     ratios:
       oligos: 1.314
-      fructose: 1.639
+      fructose: 0.001
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.053
       gos_g: 0.214
-      excessFructose_g: 0.246
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -254,7 +254,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
@@ -274,10 +273,10 @@ updatedAt: "2026-12-25"
 
 ## Method
 
-1. For the crust, beat the egg with the cold water and vinegar and keep it cold. Mix the flour, honey and xanthan gum, then cut in the olive oil until the lumps range from rice-grain to hazelnut size. Stir in the egg mixture just until the dough holds together when pinched, pat it into a disc and chill briefly if soft.
+1. For the crust, beat the egg with the cold water and vinegar and keep it cold. Mix the flour, sugar and xanthan gum, then cut in the olive oil until the lumps range from rice-grain to hazelnut size. Stir in the egg mixture just until the dough holds together when pinched, pat it into a disc and chill briefly if soft.
 2. Heat the oven to 190 °C. Roll the dough on floured baking paper to a round about 3 mm thick, ease it into a 23 cm pie dish, trim and crimp the edge. Line with foil, fill with baking beans and bake for 8 to 10 minutes, then remove the foil and beans and bake 10 to 15 minutes more until golden. Let it cool.
-3. For the filling, whisk the honey, cocoa and cornstarch in a medium saucepan (one with rounded edges is easiest to whisk). Whisk in about 120 ml of the half-and-half until the cocoa is fully blended, which takes some persistence, then add the rest.
+3. For the filling, whisk the sugar, cocoa and cornstarch in a medium saucepan (one with rounded edges is easiest to whisk). Whisk in about 120 ml of the half-and-half until the cocoa is fully blended, which takes some persistence, then add the rest.
 4. Cook over low to medium heat, whisking often, for 3 to 5 minutes, until it thickens and the whisk leaves trails. Add the chocolate and whisk until it melts and the pudding is thick, then take it off the heat.
 5. Whisk in the vanilla, pour the pudding into the crust and level it. Leave it at room temperature for about an hour, then refrigerate for at least 4 hours.
-6. Just before serving, whip the cream with the honey to soft peaks, spoon it over the pie and scatter with chocolate shavings.
+6. Just before serving, whip the cream with the sugar to soft peaks, spoon it over the pie and scatter with chocolate shavings.
 7. The pudding sets best with chocolate of about 55 to 60 % cacao.

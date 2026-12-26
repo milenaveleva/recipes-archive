@@ -1,6 +1,6 @@
 ---
 title: Stovetop Rice Pudding
-description: Creamy rice slowly simmered in oat milk with a spoonful of honey, served warm or cold with cinnamon and berries.
+description: Creamy rice slowly simmered in oat milk with a spoonful of sugar, served warm or cold with cinnamon and berries.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/rice_pudding.2e16d0ba.fill-720x400.jpg
 imageAlt: Stovetop Rice Pudding
 source:
@@ -34,13 +34,13 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp sugar
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: sugar
+    grams: 13.8
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: ½ tsp ground cinnamon, to serve
@@ -64,19 +64,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 984
-    protein_g: 4.2
+    energyKcal: 232
+    energyKj: 973
+    protein_g: 4.1
     fat_g: 3.5
     satFat_g: 0.6
-    carbs_g: 47.3
+    carbs_g: 46.4
     fiber_g: 1.6
-    sugar_g: 16.3
-    sodium_mg: 91
-    availableCarb_g: 45.7
+    sugar_g: 15.4
+    sodium_mg: 90
+    availableCarb_g: 44.8
   glycemic:
     gi: 68
-    gl: 31
+    gl: 30
     giBand: medium
     glBand: high
     glBasis: portion
@@ -89,54 +89,54 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 13.3
-    nr: 19.8
-    lim: 6.5
+    nrf: 14.1
+    nr: 19.9
+    lim: 5.8
     penalties:
       satFat: 1.2
-      freeSugar: 3.7
+      freeSugar: 3
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 48
+        pct: 49
       - name: "brown rice"
-        pct: 38
-      - name: "honey"
-        pct: 7
+        pct: 39
+      - name: "sugar"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 62
+    manganese: 61
     copper: 18
     thiamin: 16
     magnesium: 12
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 51.7
-    ultraProcessedPct: 48.3
+    minimallyProcessedPct: 51.2
+    ultraProcessedPct: 48.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.303
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.711
     ratios:
       oligos: 0.635
-      fructose: 1.985
+      fructose: 0.152
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.092
       gos_g: 0.098
-      excessFructose_g: 0.298
+      excessFructose_g: 0.023
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -144,7 +144,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -168,7 +167,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oat milk in a medium-large saucepan until it is almost boiling.
-2. Turn the heat down, add the rice and honey and let it simmer gently.
+2. Turn the heat down, add the rice and sugar and let it simmer gently.
 3. Stir often, scraping the base so nothing catches, for about 40–45 minutes, until the rice is very soft and the pudding as thick as you like it. Add a splash more milk if it gets too thick, or cook a little longer if it is runny.
 4. Spoon into bowls and serve warm, or chill it, topped with cinnamon and blueberries.
 5. A cinnamon stick or a strip of orange or lemon zest simmered with the rice adds flavour; remove it before serving.

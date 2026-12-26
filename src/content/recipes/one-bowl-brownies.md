@@ -25,12 +25,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -69,27 +69,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 112
-    energyKj: 469
-    protein_g: 1.7
+    energyKcal: 132
+    energyKj: 551
+    protein_g: 1.6
     fat_g: 6.6
     satFat_g: 1.3
-    carbs_g: 12.5
+    carbs_g: 17.2
     fiber_g: 0.8
-    sugar_g: 7.7
-    sodium_mg: 11
-    availableCarb_g: 11.7
+    sugar_g: 12.4
+    sodium_mg: 10
+    availableCarb_g: 16.4
   glycemic:
-    gi: 62
-    gl: 7
+    gi: 65
+    gl: 11
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 97
   nutriScore:
-    grade: D
-    points: 16
+    grade: E
+    points: 20
     category: general
     version: "2023"
     coverage: 1
@@ -100,21 +100,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.7
-    nr: 20.6
-    lim: 19.9
+    nrf: -6.9
+    nr: 17.1
+    lim: 24
     penalties:
-      satFat: 5.8
-      freeSugar: 13.7
-      sodium: 0.4
+      satFat: 4.9
+      freeSugar: 18.8
+      sodium: 0.3
     coverage: 1
     energySources:
+      - name: "sugar"
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 42
-      - name: "honey"
-        pct: 25
+        pct: 35
       - name: "brown rice flour"
-        pct: 15
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -126,19 +126,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.213
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.01
     ratios:
       oligos: 0.01
-      fructose: 1.208
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.003
-      excessFructose_g: 0.483
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -146,7 +146,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
@@ -165,7 +164,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 180°C (350°F) with a rack in the middle. Line a 20 cm square metal tin with parchment overhanging two sides and grease the paper and tin.
-2. Put the olive oil in a large bowl and whisk in the honey and vanilla, then the eggs one at a time until each is fully mixed in.
+2. Put the olive oil in a large bowl and whisk in the sugar and vanilla, then the eggs one at a time until each is fully mixed in.
 3. Whisk in the cocoa, then change to a spatula and fold in the flour until no dry patches remain.
 4. Spread in the tin and bake for 12 to 18 minutes, until a cocktail stick comes out with a few moist crumbs; don't wait for it to come out clean.
 5. Cool on a rack, lift out by the paper and cut into 16 squares. They are best fresh but keep, well wrapped, for 2 days.

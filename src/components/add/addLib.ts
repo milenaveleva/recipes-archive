@@ -392,7 +392,7 @@ export function validateRows(
  */
 export function normalizeRows(
   rows: IngredientRow[],
-  form: Pick<FormState, 'title' | 'course' | 'servings' | 'instructions'>,
+  form: Pick<FormState, 'title' | 'course' | 'servings' | 'instructions'> & Partial<Pick<FormState, 'lists' | 'sourceName' | 'sourceUrl'>>,
 ): { rows: IngredientRow[]; instructions: string; course: string; changes: string[] } {
   // A count row's weight is the engine's portion guess, so only a mass/volume weight is passed on.
   const measured = (r: IngredientRow) => {
@@ -410,7 +410,11 @@ export function normalizeRows(
   }));
   const steps = splitLines(form.instructions);
   const { value, changes } = normalizeRecipe(
-    { title: form.title, course: form.course, servings: clampServings(form.servings), ingredients: lines, steps },
+    {
+      title: form.title, course: form.course, servings: clampServings(form.servings), ingredients: lines, steps,
+      lists: (form.lists ?? '').split(',').map((l) => l.trim()).filter(Boolean),
+      source: { name: form.sourceName || undefined, url: form.sourceUrl || undefined },
+    },
     FOOD_BY_ID,
   );
   const same = (a: NormalizableLine, b: NormalizableLine) =>

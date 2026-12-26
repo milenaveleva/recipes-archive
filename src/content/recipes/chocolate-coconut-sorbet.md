@@ -26,12 +26,12 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 170 g vegan dark chocolate (about 60 % cacao), finely chopped
@@ -71,27 +71,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 912
-    protein_g: 2.2
+    energyKcal: 248
+    energyKj: 1036
+    protein_g: 2.1
     fat_g: 14.1
     satFat_g: 9.7
-    carbs_g: 22.2
+    carbs_g: 29.3
     fiber_g: 2.5
-    sugar_g: 17.2
-    sodium_mg: 8
-    availableCarb_g: 19.6
+    sugar_g: 24.3
+    sodium_mg: 7
+    availableCarb_g: 26.7
   glycemic:
-    gi: 53
-    gl: 10
-    giBand: low
-    glBand: low
+    gi: 58
+    gl: 16
+    giBand: medium
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 20
     category: general
     version: "2023"
     coverage: 1
@@ -102,47 +102,47 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -13.1
-    nr: 24.5
-    lim: 37.6
+    nrf: -17.6
+    nr: 21.3
+    lim: 38.9
     penalties:
-      satFat: 22.2
-      freeSugar: 15.2
-      sodium: 0.2
+      satFat: 19.6
+      freeSugar: 19.1
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "vegan dark chocolate (about 60 % cacao)"
-        pct: 58
-      - name: "honey"
-        pct: 20
+        pct: 51
+      - name: "sugar"
+        pct: 29
       - name: "reduced-fat coconut milk"
-        pct: 18
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 48
-    manganese: 27
+    manganese: 26
     iron: 18
     magnesium: 14
   processing:
-    minimallyProcessedPct: 23.6
-    ultraProcessedPct: 58.3
+    minimallyProcessedPct: 32.8
+    ultraProcessedPct: 51.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 4.928
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.168
     ratios:
       oligos: 0.168
-      fructose: 4.844
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.042
       gos_g: 0.009
-      excessFructose_g: 0.727
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -150,7 +150,7 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -163,7 +163,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Heat the water and honey in a saucepan over medium heat, whisking, until the honey has dissolved and the honey is very hot. Take the pan off the heat, add the chocolate and leave it for 5 minutes to melt.
+1. Heat the water and sugar in a saucepan over medium heat, whisking, until the sugar has dissolved and the syrup is very hot. Take the pan off the heat, add the chocolate and leave it for 5 minutes to melt.
 2. Whisk until smooth, then whisk in the coconut milk and vanilla. Pour into a lidded container and let it cool.
 3. Chill for at least 6 hours or overnight. Whisk thoroughly to bring it back together, then churn in an ice-cream maker following the machine's instructions.
 4. Pack into an airtight container and freeze; it is best eaten within 4 days. Scatter a few toasted coconut flakes over each serving if you like.

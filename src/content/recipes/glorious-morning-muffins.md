@@ -50,21 +50,22 @@ ingredients:
     fdcId: 84006159
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
-    quantity: 80
+  - raw: 107 g light brown sugar, firmly packed
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 60 ml honey
+  - raw: 60 ml maple syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: maple syrup
+    grams: 81.2
     milliliters: 60
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -148,24 +149,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1226
+    energyKcal: 303
+    energyKj: 1269
     protein_g: 3.7
     fat_g: 15.8
     satFat_g: 3.1
-    carbs_g: 37
+    carbs_g: 39
     fiber_g: 2.8
-    sugar_g: 19.5
-    sodium_mg: 124
-    availableCarb_g: 34.2
+    sugar_g: 21.1
+    sodium_mg: 125
+    availableCarb_g: 36.2
   glycemic:
     gi: 60
-    gl: 20
+    gl: 22
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 64
   nutriScore:
     grade: D
     points: 13
@@ -173,54 +174,55 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 6.1
-    nr: 21
-    lim: 14.9
+    nrf: 5
+    nr: 20.4
+    lim: 15.4
     penalties:
-      satFat: 5.3
-      freeSugar: 7.8
+      satFat: 5.1
+      freeSugar: 8.5
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 29
+        pct: 28
       - name: "brown rice flour"
         pct: 15
-      - name: "honey"
-        pct: 14
+      - name: "light brown sugar"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 42
+    manganese: 50
     copper: 17
     vitE: 14
+    riboflavin: 13
     vitB6: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 7.254
+    load: 2.467
     ratios:
       oligos: 0.694
-      fructose: 6.834
+      fructose: 2.048
       polyols: 0.073
       lactose: 0
     perServing:
       fructan_g: 0.14
       gos_g: 0.023
-      excessFructose_g: 1.025
+      excessFructose_g: 0.307
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0.013
@@ -251,7 +253,7 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 180°C with a shelf in the centre and grease a 12-hole muffin tin, including the top surface around the holes.
 2. In a large bowl, whisk together the rice flour, buckwheat flour and baking soda.
-3. In a second bowl, whisk the oil with the honey and honey until smooth, then beat in the eggs one at a time. Stir in the banana, pecans, carrot, pineapple, raisins, coconut, cinnamon and vanilla.
+3. In a second bowl, whisk the oil with the brown sugar and maple syrup until smooth, then beat in the eggs one at a time. Stir in the banana, pecans, carrot, pineapple, raisins, coconut, cinnamon and vanilla.
 4. Pour the wet mixture onto the dry and stir gently, finishing with a spatula, just until no dry flour is visible.
 5. Share the batter evenly among the holes (an ice-cream scoop is handy) and bake for 25 to 30 minutes, until a skewer comes out clean and the tops bounce back when pressed.
 6. Leave them in the tin for 5 minutes, then turn them out onto a rack. Eat warm, or cool completely and keep airtight at room temperature for up to 3 days.

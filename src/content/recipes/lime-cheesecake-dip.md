@@ -40,13 +40,13 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
-  - raw: 30 g honey
+  - raw: 40 g sugar
     group: Lime Curd
-    quantity: 30
+    quantity: 40
     unit: g
-    item: honey
-    grams: 30
-    fdcId: 169640
+    item: sugar
+    grams: 40
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 30 ml fresh lime juice
@@ -82,75 +82,75 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 607
+    energyKcal: 153
+    energyKj: 640
     protein_g: 3.4
     fat_g: 12.5
     satFat_g: 6.1
-    carbs_g: 5.2
+    carbs_g: 7.1
     fiber_g: 0.1
-    sugar_g: 4.3
+    sugar_g: 6.2
     sodium_mg: 98
-    availableCarb_g: 5.1
+    availableCarb_g: 7
   glycemic:
-    gi: 38
-    gl: 2
+    gi: 48
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 72
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -7.3
-    nr: 21.2
-    lim: 28.4
+    nrf: -9.5
+    nr: 19.9
+    lim: 29.4
     penalties:
-      satFat: 21.1
-      freeSugar: 4.3
-      sodium: 2.9
+      satFat: 20
+      freeSugar: 6.6
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 67
+        pct: 64
       - name: "olive oil"
         pct: 15
-      - name: "honey"
-        pct: 8
+      - name: "sugar"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 10
   processing:
-    minimallyProcessedPct: 30.3
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 33.9
+    ultraProcessedPct: 2.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.851
+    load: 1.058
     ratios:
       oligos: 0.079
-      fructose: 1.304
+      fructose: 0.006
       polyols: 0
       lactose: 1.016
     perServing:
       fructan_g: 0.003
       gos_g: 0.02
-      excessFructose_g: 0.196
+      excessFructose_g: 0.001
       lactose_g: 1.016
       sorbitol_g: 0
       mannitol_g: 0
@@ -158,7 +158,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -177,7 +176,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Make the curd: whisk the egg, honey and lime juice in a small heavy pan, add the olive oil and cook over low heat, whisking constantly, until it thickens to 82°C without boiling. Stir in the zest, cool and chill until cold.
+1. Make the curd: whisk the egg, sugar and lime juice in a small heavy pan, add the olive oil and cook over low heat, whisking constantly, until it thickens to 82°C without boiling. Stir in the zest, cool and chill until cold.
 2. Beat the cream cheese, sour cream and about two-thirds of the curd together until smooth and spoon it into a serving bowl.
 3. Drop the remaining curd on top in small spoonfuls and drag a table knife through it to marble, stopping before it blends in. Serve at once, or chill for an hour, which improves it.
 4. Serve with skewers of fruit such as strawberries, pineapple, star fruit, grapes and blueberries, or with crisp biscuits or pretzels.

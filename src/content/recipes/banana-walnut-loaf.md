@@ -42,20 +42,21 @@ ingredients:
     fdcId: 84006159
     matchConfidence: high
     cooking: baked
-  - raw: 38 g honey
-    quantity: 38
+  - raw: 50 g sugar
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 41 g honey
-    quantity: 41
+  - raw: 54 g light brown sugar, packed
+    quantity: 54
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: light brown sugar
+    note: packed
+    grams: 54
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -95,52 +96,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 837
+    energyKcal: 212
+    energyKj: 886
     protein_g: 3.3
     fat_g: 11
     satFat_g: 1.1
-    carbs_g: 23.1
+    carbs_g: 25.8
     fiber_g: 1.7
-    sugar_g: 7.5
-    sodium_mg: 101
-    availableCarb_g: 21.4
+    sugar_g: 10.3
+    sodium_mg: 102
+    availableCarb_g: 24.2
   glycemic:
-    gi: 61
-    gl: 13
+    gi: 62
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 82
   nutriScore:
-    grade: C
-    points: 8
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v6
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 10.3
-    nr: 20
-    lim: 9.7
+    nrf: 7
+    nr: 18.8
+    lim: 11.8
     penalties:
-      satFat: 2.9
-      freeSugar: 4.6
-      sodium: 2.2
+      satFat: 2.7
+      freeSugar: 7
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 29
+        pct: 27
       - name: "toasted walnuts"
-        pct: 25
+        pct: 24
       - name: "canola oil"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -153,19 +154,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.214
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.522
     ratios:
       oligos: 0.522
-      fructose: 1.952
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.1
       gos_g: 0.02
-      excessFructose_g: 0.293
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

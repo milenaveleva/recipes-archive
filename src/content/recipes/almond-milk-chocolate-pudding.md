@@ -24,12 +24,12 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: boiled
-  - raw: 49 g honey
-    quantity: 49
+  - raw: 65 g sugar
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp cornstarch
@@ -80,24 +80,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 402
+    energyKcal: 109
+    energyKj: 455
     protein_g: 1.8
     fat_g: 5
     satFat_g: 2.7
-    carbs_g: 12.1
+    carbs_g: 15.1
     fiber_g: 2
-    sugar_g: 6.8
+    sugar_g: 9.9
     sodium_mg: 50
-    availableCarb_g: 10
+    availableCarb_g: 13.1
   glycemic:
-    gi: 57
-    gl: 6
+    gi: 60
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 64
   nutriScore:
     grade: C
     points: 6
@@ -105,51 +105,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 8.2
-    nr: 37.6
-    lim: 29.4
+    nrf: 1.3
+    nr: 32.8
+    lim: 31.6
     penalties:
-      satFat: 14.2
-      freeSugar: 12.9
-      sodium: 2.2
+      satFat: 12.5
+      freeSugar: 17.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "dark chocolate (55–60 % cocoa)"
-        pct: 42
-      - name: "honey"
-        pct: 19
+        pct: 37
+      - name: "sugar"
+        pct: 29
       - name: "cocoa powder"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 18
     iron: 10
   processing:
-    minimallyProcessedPct: 43.3
-    ultraProcessedPct: 56.7
+    minimallyProcessedPct: 50
+    ultraProcessedPct: 50
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.174
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.11
     ratios:
       oligos: 0.11
-      fructose: 2.119
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.022
       gos_g: 0.011
-      excessFructose_g: 0.318
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -157,12 +157,12 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -176,7 +176,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Set out 8 small ramekins, glasses or cups for the pudding.
-2. In a medium saucepan, whisk the cocoa, honey and cornstarch until no lumps remain. Pour in roughly half the almond milk, whisking until smooth, then add the rest.
+2. In a medium saucepan, whisk the cocoa, sugar and cornstarch until no lumps remain. Pour in roughly half the almond milk, whisking until smooth, then add the rest.
 3. Heat over low to medium heat, whisking often, until it reaches a simmer (3 to 5 minutes), and let it bubble gently for a minute until it has thickened enough to hold faint whisk trails.
 4. Add the chopped chocolate and keep whisking for about a minute more, until it has melted in and the pudding is thick, glossy and clearly holds the marks of the whisk.
 5. Take the pan off the heat, whisk in the vanilla and pour the pudding into the cups at once.

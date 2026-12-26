@@ -26,13 +26,13 @@ ingredients:
     fdcId: 169928
     matchConfidence: high
     cooking: baked
-  - raw: 38 g honey
+  - raw: 50 g sugar
     group: Peach Filling
-    quantity: 38
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp brown rice flour
@@ -75,13 +75,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 120 g honey
+  - raw: 160 g light brown sugar
     group: Crisp Topping
-    quantity: 120
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 96 g brown rice flour
@@ -124,53 +124,53 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 340
-    energyKj: 1424
-    protein_g: 4.4
+    energyKcal: 383
+    energyKj: 1600
+    protein_g: 4.3
     fat_g: 14.6
     satFat_g: 1.9
-    carbs_g: 53.3
+    carbs_g: 63.1
     fiber_g: 4.8
-    sugar_g: 33.3
-    sodium_mg: 2
-    availableCarb_g: 47.9
+    sugar_g: 43.1
+    sodium_mg: 3
+    availableCarb_g: 57.7
   glycemic:
-    gi: 63
-    gl: 30
+    gi: 64
+    gl: 37
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 38
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.3
     band: neutral
     method: fii v6
     aromaticAdjustment: -0.01
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 15.2
-    nr: 27.5
-    lim: 12.4
+    nrf: 8.1
+    nr: 24.3
+    lim: 16.2
     penalties:
-      satFat: 2.8
-      freeSugar: 9.5
+      satFat: 2.5
+      freeSugar: 13.6
       sodium: 0
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 27
+        pct: 24
       - name: "ripe yellow peaches"
-        pct: 23
-      - name: "honey"
-        pct: 18
+        pct: 20
+      - name: "light brown sugar"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -182,26 +182,25 @@ nutrition:
     magnesium: 12
     vitK: 10
     pantothenicAcid: 10
-    vitB6: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 10.952
+    load: 5.041
     ratios:
       oligos: 3.976
-      fructose: 6.845
+      fructose: 0.012
       polyols: 2.119
       lactose: 0
     perServing:
       fructan_g: 0.786
       gos_g: 0.039
-      excessFructose_g: 1.027
+      excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0.6
       mannitol_g: 0.247
@@ -231,7 +230,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Set a shelf in the centre of the oven and heat it to 190°C (375°F). Grease a 20 cm square ceramic or glass baking dish.
-2. For the filling, toss the peaches in a bowl with the honey, flour, lemon juice and ginger and leave them to stand while you make the topping.
-3. For the topping, whisk the olive oil and honey together in a bowl, then stir in the flour, oats, pecans and cinnamon until evenly mixed. Squeeze the mixture with your hands so it forms clumps.
+2. For the filling, toss the peaches in a bowl with the sugar, flour, lemon juice and ginger and leave them to stand while you make the topping.
+3. For the topping, whisk the olive oil and brown sugar together in a bowl, then stir in the flour, oats, pecans and cinnamon until evenly mixed. Squeeze the mixture with your hands so it forms clumps.
 4. Tip the peaches into the dish and scatter the topping evenly over them. Set the dish on a baking tray to catch any drips and bake for 30 to 35 minutes, until the fruit bubbles and the topping is golden brown.
 5. Rest for 5 minutes before serving warm or at room temperature. It is best on the day it is made; covered loosely with foil it keeps overnight at room temperature, though the topping softens a little.

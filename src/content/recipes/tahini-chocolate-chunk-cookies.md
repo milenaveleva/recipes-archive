@@ -52,20 +52,20 @@ ingredients:
     fdcId: 169410
     matchConfidence: medium
     cooking: baked
-  - raw: 74 g honey
-    quantity: 74
+  - raw: 99 g sugar
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
-    quantity: 80
+  - raw: 107 g light brown sugar
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, at room temperature
@@ -104,27 +104,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 730
-    protein_g: 2.5
+    energyKcal: 188
+    energyKj: 788
+    protein_g: 2.4
     fat_g: 10.8
     satFat_g: 3.5
-    carbs_g: 17.8
+    carbs_g: 21.1
     fiber_g: 1.7
-    sugar_g: 9.6
+    sugar_g: 12.9
     sodium_mg: 49
-    availableCarb_g: 16.1
+    availableCarb_g: 19.4
   glycemic:
-    gi: 61
-    gl: 10
+    gi: 63
+    gl: 12
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 46
   nutriScore:
     grade: E
-    points: 23
+    points: 24
     category: general
     version: "2023"
     coverage: 1
@@ -135,45 +135,45 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.4
-    nr: 19.9
-    lim: 22.3
+    nrf: -5.9
+    nr: 18.3
+    lim: 24.1
     penalties:
-      satFat: 10.2
-      freeSugar: 10.9
-      sodium: 1.2
-    coverage: 0.67
+      satFat: 9.4
+      freeSugar: 13.6
+      sodium: 1.1
+    coverage: 0.69
     energySources:
       - name: "bittersweet chocolate (60–70 % cocoa)"
-        pct: 39
+        pct: 36
       - name: "olive oil"
-        pct: 17
+        pct: 16
       - name: "tahini"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 27
     manganese: 21
   processing:
-    minimallyProcessedPct: 61.3
-    ultraProcessedPct: 38.7
+    minimallyProcessedPct: 64.1
+    ultraProcessedPct: 35.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.399
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.335
     ratios:
       oligos: 0.315
-      fructose: 2.223
+      fructose: 0.003
       polyols: 0
       lactose: 0.037
     perServing:
       fructan_g: 0.039
       gos_g: 0.055
-      excessFructose_g: 0.334
+      excessFructose_g: 0
       lactose_g: 0.037
       sorbitol_g: 0
       mannitol_g: 0
@@ -181,7 +181,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

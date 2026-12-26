@@ -1,6 +1,6 @@
 ---
 title: Buckwheat Porridge with Spiced Pears
-description: Creamy buckwheat groats simmered in almond milk with cinnamon and almond butter, topped with pears softened in a honey, cardamom and nutmeg glaze.
+description: Creamy buckwheat groats simmered in almond milk with cinnamon and almond butter, topped with pears softened in a maple syrup, cardamom and nutmeg glaze.
 imageUrl: https://desireerd.com/wp-content/uploads/2026/02/Buckwheat-Porridge-6822.jpg
 imageAlt: Buckwheat Porridge with Spiced Pears
 source:
@@ -76,13 +76,14 @@ ingredients:
     fdcId: 169118
     matchConfidence: high
     cooking: fried
-  - raw: 40 g honey
+  - raw: 2 tbsp maple syrup
     group: Spiced pears
-    quantity: 40
-    unit: g
-    item: honey
+    quantity: 2
+    unit: tbsp
+    item: maple syrup
     grams: 40
-    fdcId: 169640
+    milliliters: 29.5736
+    fdcId: 169661
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp extra virgin olive oil
@@ -127,24 +128,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1878
-    protein_g: 12
+    energyKcal: 444
+    energyKj: 1859
+    protein_g: 11.9
     fat_g: 10.3
     satFat_g: 1.3
-    carbs_g: 85.6
+    carbs_g: 84
     fiber_g: 12.5
-    sugar_g: 21
+    sugar_g: 18.9
     sodium_mg: 107
-    availableCarb_g: 71.3
+    availableCarb_g: 69.8
   glycemic:
-    gi: 55
-    gl: 39
+    gi: 54
+    gl: 38
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 24
+    measuredGiPct: 23
   nutriScore:
     grade: A
     points: 0
@@ -152,19 +153,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
     score: 5
     band: moderate
-    nrf: 33
-    nr: 39
-    lim: 6.1
+    nrf: 34.5
+    nr: 39.7
+    lim: 5.2
     penalties:
       satFat: 1.4
-      freeSugar: 3.7
-      sodium: 1
+      freeSugar: 2.7
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "buckwheat groats"
@@ -176,40 +177,41 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 86
     copper: 74
-    manganese: 74
     magnesium: 51
+    riboflavin: 35
     niacin: 29
-    riboflavin: 26
     phosphorus: 26
+    zinc: 23
     vitE: 22
-    pantothenicAcid: 22
-    zinc: 22
-    vitB6: 19
+    pantothenicAcid: 21
+    vitB6: 18
     thiamin: 16
     iron: 16
     selenium: 13
     folate: 11
     choline: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 95.6
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 4.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.941
+    load: 28.481
     ratios:
       oligos: 0.843
-      fructose: 26.128
+      fructose: 22.668
       polyols: 5.391
       lactose: 0
     perServing:
       fructan_g: 0.218
       gos_g: 0.035
-      excessFructose_g: 3.919
+      excessFructose_g: 3.4
       lactose_g: 0
       sorbitol_g: 2.077
       mannitol_g: 0.079
@@ -217,7 +219,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -239,5 +240,5 @@ createdAt: "2026-12-22"
 
 1. Slice the pears and measure out everything for them first, since they cook alongside the porridge.
 2. Put the buckwheat, almond milk and water in a medium saucepan and bring to the boil over medium heat. Turn the heat down a little and simmer for 15–20 minutes, stirring now and then, until the groats are soft and most of the liquid is taken up; add a splash more milk or water if it gets too thick.
-3. Meanwhile, put the pears, olive oil and honey in a non-stick frying pan over medium heat, cover and cook for 3 minutes. Uncover, add the cinnamon, cardamom and nutmeg and simmer for 2–5 minutes until the pears are tender and the juices have thickened.
+3. Meanwhile, put the pears, olive oil and maple syrup in a non-stick frying pan over medium heat, cover and cook for 3 minutes. Uncover, add the cinnamon, cardamom and nutmeg and simmer for 2–5 minutes until the pears are tender and the juices have thickened.
 4. Stir the cinnamon and almond butter into the porridge, divide between bowls and spoon the pears on top.

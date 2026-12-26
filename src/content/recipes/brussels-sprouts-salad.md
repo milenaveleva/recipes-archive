@@ -97,14 +97,14 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.6
     cooking: raw
-  - raw: 2 tsp honey
+  - raw: 2 tsp maple syrup
     group: Dressing
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: maple syrup
+    grams: 13.3
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     eatenFraction: 0.6
     cooking: raw
@@ -128,24 +128,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 572
+    energyKcal: 136
+    energyKj: 570
     protein_g: 4.5
     fat_g: 10.5
     satFat_g: 1.5
-    carbs_g: 8.6
+    carbs_g: 8.4
     fiber_g: 3.4
-    sugar_g: 4.1
+    sugar_g: 3.8
     sodium_mg: 64
-    availableCarb_g: 5.2
+    availableCarb_g: 5
   glycemic:
-    gi: 34
+    gi: 32
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 17
+    measuredGiPct: 14
   nutriScore:
     grade: A
     points: -1
@@ -153,19 +153,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.5
     band: anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 81.5
-    nr: 90.5
-    lim: 9
+    nrf: 82.3
+    nr: 91
+    lim: 8.7
     penalties:
       satFat: 5.5
-      freeSugar: 1.5
+      freeSugar: 1.1
       sodium: 2
     coverage: 1
     energySources:
@@ -182,29 +182,29 @@ nutrition:
     vitC: 44
     vitE: 22
     copper: 16
-    manganese: 15
+    manganese: 16
     folate: 14
+    riboflavin: 13
     vitA: 12
-    riboflavin: 12
   processing:
-    minimallyProcessedPct: 55.9
+    minimallyProcessedPct: 55.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.101
+    load: 1.735
     ratios:
       oligos: 0.57
-      fructose: 1.59
+      fructose: 1.225
       polyols: 0.224
       lactose: 0.004
     perServing:
       fructan_g: 0.113
       gos_g: 0.022
-      excessFructose_g: 0.239
+      excessFructose_g: 0.184
       lactose_g: 0.004
       sorbitol_g: 0.045
       mannitol_g: 0
@@ -236,6 +236,6 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Put the shredded sprouts and romaine, the almonds, pomegranate seeds and parsley into a serving bowl and toss them together.
-2. In a jar with a tight lid, shake the oil, lemon juice, mustard and honey until emulsified, then season with pepper.
+2. In a jar with a tight lid, shake the oil, lemon juice, mustard and maple syrup until emulsified, then season with pepper.
 3. Pour on enough dressing to coat every shred lightly and toss well; any extra keeps in the jar. You can serve it straight away, but it gets better after standing for an hour.
 4. Finish with a few shavings of Parmesan if you like.

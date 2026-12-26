@@ -1,6 +1,6 @@
 ---
 title: Strawberry Granita
-description: Ripe strawberries blended with honey and water, then frozen and scraped with a fork into fine, icy flakes.
+description: Ripe strawberries blended with cane sugar and water, then frozen and scraped with a fork into fine, icy flakes.
 imageUrl: https://desireerd.com/wp-content/uploads/2024/05/Strawberry-Granita-Hero1.jpg
 imageAlt: Strawberry Granita
 source:
@@ -23,14 +23,15 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: raw
-  - raw: 50 g honey
+  - raw: 50 g cane sugar
     quantity: 50
     unit: g
-    item: honey
+    item: cane sugar
     grams: 50
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169655
+    matchConfidence: medium
     cooking: raw
+    prep: blended
   - raw: 180 ml water
     quantity: 180
     unit: ml
@@ -43,50 +44,50 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 49
-    energyKj: 206
+    energyKcal: 56
+    energyKj: 235
     protein_g: 0.5
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 12.6
+    carbs_g: 14.1
     fiber_g: 1.5
-    sugar_g: 10.5
+    sugar_g: 12
     sodium_mg: 1
-    availableCarb_g: 11.1
+    availableCarb_g: 12.6
   glycemic:
-    gi: 53
-    gl: 6
-    giBand: low
+    gi: 57
+    gl: 7
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 9
-    band: excellent
-    nrf: 103.4
-    nr: 131.4
-    lim: 28
+    score: 8
+    band: high
+    nrf: 84.6
+    nr: 114.4
+    lim: 29.7
     penalties:
       satFat: 0.1
-      freeSugar: 27.7
+      freeSugar: 29.6
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 51
+      - name: "cane sugar"
+        pct: 57
       - name: "strawberries"
-        pct: 49
+        pct: 43
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -98,19 +99,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 1.925
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.844
     ratios:
       oligos: 0
-      fructose: 1.925
+      fructose: 0.844
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.77
+      excessFructose_g: 0.337
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -118,8 +119,8 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -131,7 +132,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the strawberries, honey and water on high for 30–45 seconds, until completely liquid. Taste and add a little more honey if the berries are not very sweet.
+1. Blend the strawberries, cane sugar and water on high for 30–45 seconds, until completely liquid. Taste and add a little more cane sugar if the berries are not very sweet.
 2. Pour into a shallow 20–23 cm metal or glass dish and freeze for 1 hour.
 3. Drag a fork through the mixture to break up the ice crystals forming around the edges and on top.
 4. Keep freezing and scraping every hour until the whole dish has turned into loose, fluffy ice flakes, 4–6 hours in all. Spoon into a lidded container.

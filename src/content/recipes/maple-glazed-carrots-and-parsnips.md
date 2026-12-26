@@ -41,13 +41,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp maple syrup
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: maple syrup
+    grams: 20
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: boiled
   - raw: 60 ml water
@@ -69,19 +69,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 64
-    energyKj: 267
+    energyKcal: 62
+    energyKj: 258
     protein_g: 1
     fat_g: 1.9
     satFat_g: 0.2
-    carbs_g: 11.9
+    carbs_g: 11.2
     fiber_g: 2.6
-    sugar_g: 6.8
+    sugar_g: 5.9
     sodium_mg: 31
-    availableCarb_g: 9
+    availableCarb_g: 8.3
   glycemic:
-    gi: 51
-    gl: 5
+    gi: 49
+    gl: 4
     giBand: low
     glBand: low
     glBasis: portion
@@ -94,28 +94,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.01
   balance:
-    score: 8
-    band: high
-    nrf: 85.6
-    nr: 98.7
-    lim: 13.1
+    score: 9
+    band: excellent
+    nrf: 91.9
+    nr: 102.6
+    lim: 10.7
     penalties:
-      satFat: 1.9
-      freeSugar: 9.1
-      sodium: 2.1
+      satFat: 2
+      freeSugar: 6.5
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "parsnips"
-        pct: 35
+        pct: 37
       - name: "carrots"
-        pct: 24
+        pct: 25
       - name: "olive oil"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -127,19 +127,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.079
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.15
     ratios:
       oligos: 0.962
-      fructose: 1.223
+      fructose: 0
       polyols: 0.375
       lactose: 0
     perServing:
       fructan_g: 0.185
       gos_g: 0.008
-      excessFructose_g: 0.183
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.075
@@ -147,7 +147,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -167,5 +166,5 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Scrub the carrots and parsnips, dry them and cut off the tops. Halve thin ones lengthwise and quarter thicker ones so the pieces are a similar size, then cut them into 5 cm lengths.
-2. Spread them in a single layer in a large frying pan and add the olive oil, honey and water. Cover and bring to a simmer over medium heat.
-3. Cook for about 10 minutes, uncovering now and then to shake the pan, until the vegetables are just tender, the water has cooked away and the honey has glazed them with browned patches. Grind over some pepper and serve hot.
+2. Spread them in a single layer in a large frying pan and add the olive oil, maple syrup and water. Cover and bring to a simmer over medium heat.
+3. Cook for about 10 minutes, uncovering now and then to shake the pan, until the vegetables are just tender, the water has cooked away and the syrup has glazed them with browned patches. Grind over some pepper and serve hot.

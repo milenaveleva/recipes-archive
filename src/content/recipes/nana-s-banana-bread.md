@@ -61,12 +61,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 223 g honey
-    quantity: 223
+  - raw: 297 g sugar
+    quantity: 297
     unit: g
-    item: honey
-    grams: 223
-    fdcId: 169640
+    item: sugar
+    grams: 297
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -97,19 +97,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1153
-    protein_g: 4
+    energyKcal: 309
+    energyKj: 1294
+    protein_g: 3.9
     fat_g: 11.9
     satFat_g: 1.7
-    carbs_g: 40.7
+    carbs_g: 48.8
     fiber_g: 2.1
-    sugar_g: 16.4
+    sugar_g: 24.5
     sodium_mg: 149
-    availableCarb_g: 38.6
+    availableCarb_g: 46.7
   glycemic:
-    gi: 62
-    gl: 24
+    gi: 64
+    gl: 30
     giBand: medium
     glBand: high
     glBasis: portion
@@ -117,37 +117,37 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 11
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 3
-    nr: 17.8
-    lim: 14.8
+    nrf: -2.8
+    nr: 15.6
+    lim: 18.5
     penalties:
-      satFat: 3
-      freeSugar: 9.5
-      sodium: 2.4
+      satFat: 2.7
+      freeSugar: 13.7
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 35
+        pct: 31
+      - name: "sugar"
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 20
-      - name: "honey"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 58
-    copper: 21
+    manganese: 57
+    copper: 20
     vitB6: 18
     niacin: 11
     magnesium: 11
@@ -155,24 +155,24 @@ nutrition:
     pantothenicAcid: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 99.3
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 99.4
+    ultraProcessedPct: 0.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.808
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.591
     ratios:
       oligos: 0.59
-      fructose: 5.513
+      fructose: 0.001
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.108
       gos_g: 0.027
-      excessFructose_g: 0.827
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -208,7 +208,7 @@ createdAt: "2026-12-25"
 1. Set a shelf in the centre of the oven and heat it to 180 °C. Spray a 23 × 12 cm loaf tin, line the base with parchment that overhangs the two short ends, and spray the paper too.
 2. Mix the lemon juice into the milk in a small bowl and leave it for 5 minutes to thicken.
 3. In another bowl, combine the dry ingredients (flour and baking soda) with a whisk.
-4. In a large bowl, beat the olive oil on high speed until soft, then add the honey and beat for about 2 minutes, scraping down the sides, until well combined; it will still look slightly grainy. Add the eggs one at a time, beating each in fully, then briefly mix in the mashed bananas.
+4. In a large bowl, beat the olive oil on high speed until soft, then add the sugar and beat for about 2 minutes, scraping down the sides, until well combined; it will still look slightly grainy. Add the eggs one at a time, beating each in fully, then briefly mix in the mashed bananas.
 5. Beat in the dry ingredients and the soured milk on low speed until just a few streaks of flour remain, then add the walnuts and mix only until combined.
 6. Spread the batter in the tin and smooth the top. Bake for 40 minutes, then lower the oven to 165 °C and bake for 20–30 minutes more, until a toothpick in the centre comes out clean, the top is risen, deep golden and possibly cracked, and the sides are just leaving the tin.
 7. Cool in the tin on a rack for 10 minutes, then lift the loaf out by the parchment, peel the paper away and let it cool completely. It slices best after resting overnight; wrapped well it keeps about 3 days at room temperature, a little longer chilled, or a month frozen.

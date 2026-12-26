@@ -35,13 +35,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 60 g honey
+  - raw: 80 g sugar
     group: Cookies
-    quantity: 60
+    quantity: 80
     unit: g
-    item: honey
-    grams: 60
-    fdcId: 169640
+    item: sugar
+    grams: 80
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp almond extract
@@ -95,75 +95,75 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 101
-    energyKj: 421
+    energyKcal: 107
+    energyKj: 448
     protein_g: 1.2
     fat_g: 5.7
     satFat_g: 1.1
-    carbs_g: 12.1
+    carbs_g: 13.6
     fiber_g: 0.6
-    sugar_g: 2.5
-    sodium_mg: 5
-    availableCarb_g: 11.5
+    sugar_g: 4
+    sodium_mg: 4
+    availableCarb_g: 13
   glycemic:
-    gi: 63
-    gl: 7
+    gi: 64
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 88
   nutriScore:
     grade: D
-    points: 12
+    points: 14
     category: general
     version: "2023"
     coverage: 0.88
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 6
-    nr: 17.2
-    lim: 11.2
+    nrf: 2.3
+    nr: 16
+    lim: 13.7
     penalties:
-      satFat: 5.4
-      freeSugar: 5.6
+      satFat: 5.1
+      freeSugar: 8.5
       sodium: 0.2
     coverage: 0.88
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
-      - name: "brown rice flour"
         pct: 35
-      - name: "semisweet chocolate"
-        pct: 13
+      - name: "brown rice flour"
+        pct: 33
+      - name: "sugar"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 17
   processing:
-    minimallyProcessedPct: 87
-    ultraProcessedPct: 13
+    minimallyProcessedPct: 87.8
+    ultraProcessedPct: 12.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.403
+    load: 0.028
     ratios:
       oligos: 0.028
-      fructose: 0.389
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.002
       gos_g: 0.006
-      excessFructose_g: 0.156
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -171,7 +171,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Fineli Finnish food composition database Release 20 (THL)
@@ -189,7 +188,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Beat the olive oil with an electric mixer, adding the honey gradually, for about 3 minutes until well blended and pale, scraping the bowl once or twice. Beat in the almond extract, then the egg.
+1. Beat the olive oil with an electric mixer, adding the sugar gradually, for about 3 minutes until well blended and pale, scraping the bowl once or twice. Beat in the almond extract, then the egg.
 2. With the mixer off, add about a third of the flour, then run it on low speed and add the rest gradually, mixing only until the dough comes together. Wrap it tightly and chill for at least 2 hours, or overnight, until firm enough to shape. It also freezes, well wrapped, for a month.
 3. Heat the oven to 180°C (350°F) and line a large baking sheet with parchment.
 4. Roll pieces of dough between your palms into ovals about 3 cm long. Pull one end out slightly to make a pointed nose and pinch gently just behind it for the eye area. Push two almond slices in behind the eyes as ears. Set the mice on the sheet about 3 cm apart.

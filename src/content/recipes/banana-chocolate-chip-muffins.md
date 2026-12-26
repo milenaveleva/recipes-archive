@@ -26,12 +26,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 98 g honey
-    quantity: 98
+  - raw: 131 g sugar
+    quantity: 131
     unit: g
-    item: honey
-    grams: 98
-    fdcId: 169640
+    item: sugar
+    grams: 131
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -88,52 +88,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1033
+    energyKcal: 264
+    energyKj: 1106
     protein_g: 3.2
     fat_g: 12.2
     satFat_g: 2.9
-    carbs_g: 34.4
+    carbs_g: 38.6
     fiber_g: 2
-    sugar_g: 9.9
-    sodium_mg: 120
-    availableCarb_g: 32.4
+    sugar_g: 14
+    sodium_mg: 119
+    availableCarb_g: 36.6
   glycemic:
-    gi: 60
-    gl: 19
+    gi: 61
+    gl: 22
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 81
   nutriScore:
     grade: D
-    points: 11
+    points: 13
     category: general
     version: "2023"
     coverage: 0.85
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 3.8
-    nr: 19
-    lim: 15.2
+    nrf: -0.3
+    nr: 17.6
+    lim: 17.9
     penalties:
-      satFat: 6
-      freeSugar: 7.1
-      sodium: 2.1
+      satFat: 5.6
+      freeSugar: 10.4
+      sodium: 2
     coverage: 0.85
     energySources:
       - name: "brown rice flour"
-        pct: 27
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 24
       - name: "semisweet chocolate chips"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -141,24 +141,24 @@ nutrition:
     vitB6: 13
     magnesium: 10
   processing:
-    minimallyProcessedPct: 77.6
-    ultraProcessedPct: 22.4
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 21
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.061
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.471
     ratios:
       oligos: 0.471
-      fructose: 2.826
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.086
       gos_g: 0.013
-      excessFructose_g: 0.424
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -166,7 +166,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -185,7 +184,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Set a shelf in the middle of the oven and heat it to 180°C (350°F). Spray 12 muffin cups with oil or line them with paper cases.
-2. With an electric mixer, cream the olive oil and honey in a large bowl until pale and fluffy, scraping the bowl down once or twice. Beat in the vanilla, then the eggs one at a time, letting each blend in before adding the next. Beat in the banana; a slightly curdled look is fine.
+2. With an electric mixer, cream the olive oil and sugar in a large bowl until pale and fluffy, scraping the bowl down once or twice. Beat in the vanilla, then the eggs one at a time, letting each blend in before adding the next. Beat in the banana; a slightly curdled look is fine.
 3. Sprinkle the flour and baking soda over the top and beat until just a few dry streaks are left. Add roughly three quarters of the chocolate chips and mix until the batter is even.
 4. Share the batter between the cups and scatter the rest of the chips over the tops. Bake for 25 to 35 minutes, until risen and golden and a toothpick comes out with a few moist crumbs.
 5. Leave the tin on a rack for 5 minutes, then lift the muffins out. Eat them warm, keep them airtight at room temperature for up to 3 days, or freeze them in sealed bags for up to a month.

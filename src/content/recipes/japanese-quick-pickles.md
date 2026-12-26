@@ -56,14 +56,14 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: 1½ tsp honey
+  - raw: 1 tbsp caster sugar
     group: Pickling Liquor
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+    quantity: 1
+    unit: tbsp
+    item: caster sugar
+    grams: 12.6
+    milliliters: 14.7868
+    fdcId: 92009002
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp sea salt, for the pickling liquid
@@ -118,52 +118,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 24
-    energyKj: 102
+    energyKcal: 28
+    energyKj: 117
     protein_g: 0.4
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 5.1
+    carbs_g: 5.9
     fiber_g: 0.6
-    sugar_g: 2.4
+    sugar_g: 3.2
     sodium_mg: 391
-    availableCarb_g: 4.5
+    availableCarb_g: 5.3
   glycemic:
-    gi: 29
-    gl: 1
+    gi: 36
+    gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 29
+    measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -12.8
-    nr: 68.6
-    lim: 81.4
+    nrf: -17.3
+    nr: 59.4
+    lim: 76.7
     penalties:
       satFat: 0.4
-      freeSugar: 11.3
-      sodium: 69.7
+      freeSugar: 15.6
+      sodium: 60.7
     coverage: 1
     energySources:
       - name: "rice vinegar"
-        pct: 38
-      - name: "honey"
-        pct: 20
+        pct: 33
+      - name: "caster sugar"
+        pct: 30
       - name: "cucumber"
-        pct: 15
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -172,19 +172,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 1.016
+    load: 0.474
     ratios:
       oligos: 0.036
-      fructose: 0.729
+      fructose: 0.187
       polyols: 0.27
       lactose: 0
     perServing:
       fructan_g: 0.002
       gos_g: 0.006
-      excessFructose_g: 0.109
+      excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0.02
       mannitol_g: 0.034
@@ -192,7 +192,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -214,6 +213,6 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Warm a non-stick saucepan over medium-low heat and toast the coriander and cumin seeds for 1 to 2 minutes, until fragrant, watching that they do not scorch.
-2. Pour in the water, lime juice, honey and the pickling salt and stir as it comes to a simmer, until the honey and salt have dissolved into a pickling liquid. Take off the heat and let it cool.
+2. Pour in the water, lime juice, sugar and the pickling salt and stir as it comes to a simmer, until the sugar and salt have dissolved into a pickling liquid. Take off the heat and let it cool.
 3. Add the sliced vegetables and the vinegar and leave to pickle for 10 to 30 minutes; taste along the way and stop when you like the flavour.
 4. Pack into a clean, sterilised jar; the pickles keep in the fridge for up to a month.

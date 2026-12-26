@@ -55,13 +55,13 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Brownies
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -92,14 +92,14 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tbsp honey
+  - raw: 2 tbsp sugar
     group: PB & J Cream Cheese Swirl
-    quantity: 1
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp brown rice flour
@@ -133,76 +133,76 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 649
-    protein_g: 2.9
+    energyKcal: 170
+    energyKj: 709
+    protein_g: 2.8
     fat_g: 10.6
     satFat_g: 3.9
-    carbs_g: 12.9
-    fiber_g: 1
-    sugar_g: 7.5
+    carbs_g: 16.4
+    fiber_g: 0.9
+    sugar_g: 11
     sodium_mg: 43
-    availableCarb_g: 12
+    availableCarb_g: 15.5
   glycemic:
-    gi: 60
-    gl: 7
+    gi: 63
+    gl: 10
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 79
   nutriScore:
     grade: E
-    points: 22
+    points: 23
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -0.5
-    nr: 21.9
-    lim: 22.4
+    nrf: -4.8
+    nr: 19.8
+    lim: 24.6
     penalties:
-      satFat: 12.5
-      freeSugar: 8.6
-      sodium: 1.2
+      satFat: 11.5
+      freeSugar: 12
+      sodium: 1.1
     coverage: 1
     energySources:
+      - name: "sugar"
+        pct: 21
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 18
       - name: "cream cheese"
-        pct: 20
-      - name: "chocolate"
-        pct: 14
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 17
     copper: 16
+    manganese: 16
   processing:
-    minimallyProcessedPct: 75.5
+    minimallyProcessedPct: 77.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.533
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.369
     ratios:
       oligos: 0.097
-      fructose: 2.324
+      fructose: 0
       polyols: 0
       lactose: 0.321
     perServing:
       fructan_g: 0.023
       gos_g: 0.006
-      excessFructose_g: 0.349
+      excessFructose_g: 0
       lactose_g: 0.321
       sorbitol_g: 0
       mannitol_g: 0
@@ -210,7 +210,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -230,7 +229,7 @@ createdAt: "2026-12-25"
 1. Heat the oven to 165 °C with a shelf in the middle. Spray a 20 cm square tin, line it with a strip of parchment that hangs over two sides, and spray the paper.
 2. Melt the chocolate with the olive oil over a pan of simmering water or in the microwave.
 3. Whisk the flour and baking powder together in a small bowl.
-4. Whisk the honey into the melted chocolate until smooth, add the vanilla, then beat in the eggs one at a time. Fold in the dry ingredients just until combined. Pour all but about 120 ml of the batter into the tin and spread it evenly.
-5. For the swirl, beat the peanut butter, honey and flour together firmly with a wooden spoon, then gently work in the cream cheese until smooth.
+4. Whisk the sugar into the melted chocolate until smooth, add the vanilla, then beat in the eggs one at a time. Fold in the dry ingredients just until combined. Pour all but about 120 ml of the batter into the tin and spread it evenly.
+5. For the swirl, beat the peanut butter, sugar and flour together firmly with a wooden spoon, then gently work in the cream cheese until smooth.
 6. Spoon the peanut butter mixture and the reserved batter over the top in alternating dollops, then dot the jam in between. Run a knife through the layers a few times to marble them, without overdoing it.
 7. Bake for 30–35 minutes, until slightly puffed and pulling away at the edges, with a few moist crumbs on a toothpick from the centre. Cool on a rack, chill briefly and cut into a 5 × 5 grid. Keep refrigerated in an airtight box for up to 4 days.

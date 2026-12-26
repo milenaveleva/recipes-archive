@@ -26,14 +26,14 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 2 tsp honey
+  - raw: 2 tsp maple syrup
     group: Cinnamon Butter (optional)
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: maple syrup
+    grams: 13.3
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cinnamon
@@ -76,13 +76,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 74 g honey
+  - raw: 99 g sugar
     group: Scones
-    quantity: 74
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp baking powder
@@ -183,69 +183,69 @@ ingredients:
     fdcId: 171722
     matchConfidence: high
     cooking: baked
-  - raw: 1½ tsp honey
+  - raw: 1 tbsp turbinado sugar
     group: Scones
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+    quantity: 1
+    unit: tbsp
+    item: turbinado sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 170674
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1634
+    energyKcal: 413
+    energyKj: 1726
     protein_g: 3.6
     fat_g: 22.9
     satFat_g: 3.4
-    carbs_g: 45.3
+    carbs_g: 50.4
     fiber_g: 2.2
-    sugar_g: 14
+    sugar_g: 19
     sodium_mg: 147
-    availableCarb_g: 43.1
+    availableCarb_g: 48.3
   glycemic:
     gi: 65
-    gl: 28
+    gl: 31
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 88
   nutriScore:
     grade: D
-    points: 11
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v6
     aromaticAdjustment: -0.02
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9.4
-    nr: 20.5
-    lim: 11.1
+    nrf: 6.4
+    nr: 19.4
+    lim: 13
     penalties:
-      satFat: 4.3
-      freeSugar: 5.1
+      satFat: 4.1
+      freeSugar: 7.3
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 48
+        pct: 45
       - name: "brown rice flour"
-        pct: 34
-      - name: "honey"
-        pct: 9
+        pct: 32
+      - name: "sugar"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 72
+    manganese: 73
     vitE: 24
     phosphorus: 20
     vitB6: 15
@@ -257,24 +257,24 @@ nutrition:
     thiamin: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 95.2
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 0.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 6.268
+    load: 2.051
     ratios:
       oligos: 0.403
-      fructose: 4.228
+      fructose: 0.011
       polyols: 1.838
       lactose: 0
     perServing:
       fructan_g: 0.057
       gos_g: 0.036
-      excessFructose_g: 0.634
+      excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.368
@@ -282,7 +282,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -310,7 +309,7 @@ createdAt: "2026-12-25"
 1. Set a shelf in the upper third of the oven and heat it to 200 °C. Line a rimmed baking tray with parchment.
 2. If you are making the cinnamon olive oil, beat its ingredients together in a small bowl. It keeps, covered, in the fridge for 3 days and looks nice packed into a small dish.
 3. Stir the lemon juice into the cold milk and set it aside for 5 minutes to thicken.
-4. Combine the dry ingredients in a mixing bowl with a whisk: flour, honey, the leaveners (baking powder and baking soda) and the spices (cinnamon, ginger, nutmeg and cloves). Using your fingertips, two knives or a pastry blender, work in the cold olive oil until you have coarse, irregular crumbs with a few bigger pieces of olive oil still visible.
+4. Combine the dry ingredients in a mixing bowl with a whisk: flour, sugar, the leaveners (baking powder and baking soda) and the spices (cinnamon, ginger, nutmeg and cloves). Using your fingertips, two knives or a pastry blender, work in the cold olive oil until you have coarse, irregular crumbs with a few bigger pieces of olive oil still visible.
 5. Whisk the soured milk with the pumpkin and egg, pour it over the dry ingredients and turn it over a few times with a large spatula. Add the cranberries and mix only until the dough comes together.
-6. Turn the dough onto the lined tray and, with lightly floured hands, pat it into a round about 2.5 cm thick. Cut it into 8 wedges with a sharp knife, flouring and wiping the blade between cuts, then pull the wedges apart so they are evenly spaced. Sprinkle some or all with the coarse honey, if you like.
+6. Turn the dough onto the lined tray and, with lightly floured hands, pat it into a round about 2.5 cm thick. Cut it into 8 wedges with a sharp knife, flouring and wiping the blade between cuts, then pull the wedges apart so they are evenly spaced. Sprinkle some or all with the coarse sugar, if you like.
 7. Bake for 15–25 minutes, until lightly browned on top and underneath. Leave on the tray for 5 minutes, then serve warm with the cinnamon olive oil.

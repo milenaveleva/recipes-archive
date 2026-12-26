@@ -24,14 +24,15 @@ ingredients:
     fdcId: 171831
     matchConfidence: medium
     cooking: raw
-  - raw: 30 ml honey
+  - raw: 30 ml simple syrup
     quantity: 30
     unit: ml
-    item: honey
-    grams: 43
+    item: simple syrup
+    grams: 41.8
     milliliters: 30
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: raw
   - raw: 60 ml cucumber juice
     quantity: 60
@@ -69,24 +70,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 149
-    energyKj: 623
+    energyKcal: 147
+    energyKj: 614
     protein_g: 0.9
     fat_g: 0.2
     satFat_g: 0.1
-    carbs_g: 39.7
-    fiber_g: 0.4
-    sugar_g: 37
-    sodium_mg: 25
-    availableCarb_g: 39.3
+    carbs_g: 36.2
+    fiber_g: 0.3
+    sugar_g: 33.8
+    sodium_mg: 55
+    availableCarb_g: 36
   glycemic:
-    gi: 57
-    gl: 22
+    gi: 58
+    gl: 21
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: E
     points: 16
@@ -94,22 +95,22 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -31.6
-    nr: 18.7
-    lim: 50.3
+    nrf: -21
+    nr: 26.5
+    lim: 47.5
     penalties:
       satFat: 0.2
-      freeSugar: 49.4
-      sodium: 0.7
+      freeSugar: 45.7
+      sodium: 1.6
     coverage: 1
     energySources:
-      - name: "honey"
+      - name: "simple syrup"
         pct: 88
       - name: "cucumber juice"
         pct: 5
@@ -125,19 +126,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.698
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.119
     ratios:
       oligos: 0.067
-      fructose: 5.614
+      fructose: 0.035
       polyols: 0.05
       lactose: 0
     perServing:
       fructan_g: 0.013
       gos_g: 0
-      excessFructose_g: 2.246
+      excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.01
@@ -145,10 +146,10 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -162,6 +163,6 @@ updatedAt: "2026-12-25"
 ## Method
 
 1. Put the wasabi paste, about the size of a pea, in the bottom of a cocktail shaker.
-2. Pour in the honey and stir until the wasabi has dissolved completely into it.
+2. Pour in the syrup and stir until the wasabi has dissolved completely into it.
 3. Strain into a chilled cocktail glass, hang a slice of cucumber or lime on the rim and drink straight away.
 4. A stemmed glass straight from the freezer keeps the drink cold longer and shows off its pale green colour.

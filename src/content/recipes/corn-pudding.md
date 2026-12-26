@@ -70,13 +70,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 1½ tsp honey
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+  - raw: 1 tbsp sugar
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp baking powder
@@ -90,24 +90,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 588
+    energyKcal: 143
+    energyKj: 598
     protein_g: 3.8
     fat_g: 10.8
     satFat_g: 1.7
-    carbs_g: 8.4
+    carbs_g: 9
     fiber_g: 0.7
-    sugar_g: 3.2
+    sugar_g: 3.8
     sodium_mg: 69
-    availableCarb_g: 7.7
+    availableCarb_g: 8.3
   glycemic:
-    gi: 51
+    gi: 53
     gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: C
     points: 4
@@ -115,23 +115,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
     score: 3
     band: low
-    nrf: 23.9
-    nr: 33.3
-    lim: 9.3
+    nrf: 22.6
+    nr: 32.7
+    lim: 10
     penalties:
-      satFat: 6.1
-      freeSugar: 1.1
+      satFat: 6
+      freeSugar: 1.9
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 34
+        pct: 33
       - name: "plant-based cooking cream"
         pct: 26
       - name: "fresh sweet corn"
@@ -142,24 +142,24 @@ nutrition:
     vitE: 15
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 74
-    ultraProcessedPct: 26
+    minimallyProcessedPct: 74.5
+    ultraProcessedPct: 25.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.446
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.127
     ratios:
       oligos: 0.756
-      fructose: 0.376
+      fructose: 0.051
       polyols: 0.691
       lactose: 0
     perServing:
       fructan_g: 0.058
       gos_g: 0.095
-      excessFructose_g: 0.056
+      excessFructose_g: 0.008
       lactose_g: 0
       sorbitol_g: 0.138
       mannitol_g: 0
@@ -167,7 +167,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -185,6 +184,6 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 180 °C with a rack in the centre and grease a 2-litre baking dish.
 2. Heat the olive oil in a large frying pan over low to medium heat, add the oil, corn and spring onion greens and cook for a few minutes, until the greens soften. Take the pan off the heat and let it cool until just warm.
-3. Whisk the eggs into the cream in a large bowl until broken up. Add the dry ingredients (flour, honey and baking powder) and whisk well, then stir in the corn along with its juices.
+3. Whisk the eggs into the cream in a large bowl until broken up. Add the dry ingredients (flour, sugar and baking powder) and whisk well, then stir in the corn along with its juices.
 4. Pour the mixture into the dish and bake for 30 to 40 minutes, until the edges are turning golden and the centre is just set, with a slight wobble. Let it stand for 5 minutes before serving.
 5. Leftovers keep covered in the fridge overnight and can be reheated in the microwave, though the texture is best on the day.

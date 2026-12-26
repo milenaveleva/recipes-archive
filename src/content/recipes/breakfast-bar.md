@@ -24,12 +24,12 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: baked
-  - raw: 74 g honey
-    quantity: 74
+  - raw: 99 g sugar
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 42 g raisins
@@ -113,19 +113,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 561
+    energyKcal: 147
+    energyKj: 616
     protein_g: 4.3
     fat_g: 4.3
     satFat_g: 0.7
-    carbs_g: 21
+    carbs_g: 24.2
     fiber_g: 2.2
-    sugar_g: 8.2
+    sugar_g: 11.3
     sodium_mg: 67
-    availableCarb_g: 18.8
+    availableCarb_g: 22
   glycemic:
-    gi: 57
-    gl: 11
+    gi: 59
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -133,56 +133,56 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 4
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v6
   balance:
-    score: 3
-    band: low
-    nrf: 21.6
-    nr: 33.9
-    lim: 12.3
+    score: 2
+    band: poor
+    nrf: 15.2
+    nr: 30.7
+    lim: 15.5
     penalties:
-      satFat: 2.6
-      freeSugar: 7.6
-      sodium: 2.2
+      satFat: 2.3
+      freeSugar: 11.2
+      sodium: 2
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 47
-      - name: "honey"
-        pct: 14
+        pct: 43
+      - name: "sugar"
+        pct: 22
       - name: "walnuts"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 98.8
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 98.9
+    ultraProcessedPct: 1.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 3.419
+    load: 1.285
     ratios:
       oligos: 0.603
-      fructose: 3.117
+      fructose: 0.983
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.098
       gos_g: 0.074
-      excessFructose_g: 0.468
+      excessFructose_g: 0.148
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
@@ -214,7 +214,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Combine the oats, honey, raisins, walnuts, hemp seeds, baking powder and cinnamon in a medium bowl and toss until evenly distributed.
+1. Combine the oats, sugar, raisins, walnuts, hemp seeds, baking powder and cinnamon in a medium bowl and toss until evenly distributed.
 2. In a second bowl, beat the eggs with the almond milk, banana and vanilla. Tip this over the oat mixture, stir thoroughly and leave it to stand for 30 minutes so the oats soften.
 3. While it rests, set a shelf in the middle of the oven and heat it to 180°C (350°F). Line a 20 cm square tin with baking paper that hangs over two sides, and grease the paper lightly.
 4. Spread the mixture evenly in the tin and bake for 30 to 35 minutes, until lightly golden and a skewer pushed into the middle comes out clean.

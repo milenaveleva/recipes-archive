@@ -71,13 +71,13 @@ ingredients:
     fdcId: 168576
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp honey
+  - raw: 0.5 tsp sugar
     quantity: 0.5
     unit: tsp
-    item: honey
-    grams: 1.6
+    item: sugar
+    grams: 2.3
     milliliters: 2.46446
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -89,24 +89,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 16
-    energyKj: 68
+    energyKcal: 17
+    energyKj: 70
     protein_g: 0.4
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 3.9
+    carbs_g: 4
     fiber_g: 1
-    sugar_g: 2.4
+    sugar_g: 2.6
     sodium_mg: 2
-    availableCarb_g: 2.9
+    availableCarb_g: 3
   glycemic:
-    gi: 39
+    gi: 40
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -4
@@ -121,17 +121,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 172.2
-    nr: 175.5
-    lim: 3.3
+    nrf: 168.5
+    nr: 173.1
+    lim: 4.6
     penalties:
       satFat: 0.4
-      freeSugar: 2.4
+      freeSugar: 3.8
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "fresh strawberries"
-        pct: 84
+        pct: 81
+      - name: "sugar"
+        pct: 7
       - name: "spring onion greens"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,16 +149,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.664
+    load: 1.595
     ratios:
       oligos: 0.367
-      fructose: 1.48
+      fructose: 1.41
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.069
       gos_g: 0.004
-      excessFructose_g: 0.222
+      excessFructose_g: 0.212
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -164,10 +166,10 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -181,5 +183,5 @@ updatedAt: "2026-12-25"
 
 ## Method
 
-1. In a non-reactive bowl, combine the strawberries, coriander, spring onion greens, lime juice and zest, jalapeño and honey. Taste, then season with pepper.
+1. In a non-reactive bowl, combine the strawberries, coriander, spring onion greens, lime juice and zest, jalapeño and sugar. Taste, then season with pepper.
 2. It can be served right away but tastes better after resting for half an hour. It will keep overnight covered in the fridge, though the colour and freshness fade a little.

@@ -25,12 +25,12 @@ ingredients:
     fdcId: 167758
     matchConfidence: high
     cooking: boiled
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g caster sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: caster sugar
+    grams: 149
+    fdcId: 92009002
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp orange zest, finely grated
@@ -63,52 +63,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 54
-    energyKj: 228
+    energyKcal: 86
+    energyKj: 361
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 14.2
-    fiber_g: 0.7
-    sugar_g: 12.8
+    carbs_g: 21.3
+    fiber_g: 0.6
+    sugar_g: 19.9
     sodium_mg: 4
-    availableCarb_g: 13.5
+    availableCarb_g: 20.6
   glycemic:
-    gi: 57
-    gl: 8
+    gi: 62
+    gl: 13
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 5
   nutriScore:
-    grade: D
-    points: 8
+    grade: E
+    points: 13
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -8.5
-    nr: 37.5
-    lim: 46
+    nrf: -22.8
+    nr: 22.6
+    lim: 45.5
     penalties:
-      satFat: 0.2
-      freeSugar: 45.5
-      sodium: 0.4
+      satFat: 0.1
+      freeSugar: 45.2
+      sodium: 0.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 78
+      - name: "caster sugar"
+        pct: 86
       - name: "rhubarb"
-        pct: 13
+        pct: 8
       - name: "orange juice"
-        pct: 9
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -117,19 +117,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 1.946
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.129
     ratios:
       oligos: 0.046
-      fructose: 1.923
+      fructose: 0.106
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.009
       gos_g: 0
-      excessFructose_g: 0.769
+      excessFructose_g: 0.042
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -153,6 +153,6 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Put the rhubarb, honey, orange zest and juice in a saucepan with 2 tablespoons of water. Bring to the boil, then lower the heat and simmer uncovered for 10 to 15 minutes, until the rhubarb has completely collapsed.
-2. Pour through a sieve into a jug, pressing hard on the pulp to get all the honey out, and let it cool.
-3. Spoon a little honey into each glass and top up with chilled sparkling water.
+1. Put the rhubarb, sugar, orange zest and juice in a saucepan with 2 tablespoons of water. Bring to the boil, then lower the heat and simmer uncovered for 10 to 15 minutes, until the rhubarb has completely collapsed.
+2. Pour through a sieve into a jug, pressing hard on the pulp to get all the syrup out, and let it cool.
+3. Spoon a little syrup into each glass and top up with chilled sparkling water.

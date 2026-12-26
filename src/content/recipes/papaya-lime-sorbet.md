@@ -24,12 +24,12 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     prep: blended
-  - raw: 74 g honey
-    quantity: 74
+  - raw: 99 g sugar
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 60 ml water
@@ -53,27 +53,27 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 78
-    energyKj: 328
+    energyKcal: 98
+    energyKj: 411
     protein_g: 0.6
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 20.4
+    carbs_g: 25.2
     fiber_g: 2
-    sugar_g: 16.6
-    sodium_mg: 10
-    availableCarb_g: 18.4
+    sugar_g: 21.3
+    sodium_mg: 9
+    availableCarb_g: 23.2
   glycemic:
-    gi: 58
-    gl: 11
+    gi: 61
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 41
+    measuredGiPct: 53
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -82,21 +82,21 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 9
-    band: excellent
-    nrf: 112.9
-    nr: 139.3
-    lim: 26.4
+    score: 8
+    band: high
+    nrf: 80.4
+    nr: 111.2
+    lim: 30.8
     penalties:
-      satFat: 0.6
-      freeSugar: 25.3
-      sodium: 0.5
+      satFat: 0.5
+      freeSugar: 29.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "ripe papaya flesh"
-        pct: 62
-      - name: "honey"
-        pct: 36
+        pct: 50
+      - name: "sugar"
+        pct: 49
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -108,19 +108,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.264
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.121
     ratios:
       oligos: 0.12
-      fructose: 3.204
+      fructose: 0.004
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.024
       gos_g: 0
-      excessFructose_g: 0.481
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -128,9 +128,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -142,6 +142,6 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Scoop the papaya into a blender, add the honey, water and lime juice and blend until completely smooth.
+1. Scoop the papaya into a blender, add the sugar, water and lime juice and blend until completely smooth.
 2. Pour into a container and chill for at least 6 hours, or overnight, so the base is very cold.
 3. Churn in an ice-cream maker following its instructions, then pack into an airtight container and freeze until firm. It is best eaten within 4 days.

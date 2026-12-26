@@ -62,13 +62,13 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: 2 tsp honey
+  - raw: 2 tsp maple syrup
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: maple syrup
+    grams: 13.3
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: pinch of ground cinnamon
@@ -82,19 +82,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1358
-    protein_g: 5.7
+    energyKcal: 316
+    energyKj: 1324
+    protein_g: 5.6
     fat_g: 5.7
     satFat_g: 2
-    carbs_g: 65.2
+    carbs_g: 62.5
     fiber_g: 5.8
-    sugar_g: 36.5
-    sodium_mg: 101
-    availableCarb_g: 59.4
+    sugar_g: 32.9
+    sodium_mg: 102
+    availableCarb_g: 56.7
   glycemic:
-    gi: 60
-    gl: 35
+    gi: 59
+    gl: 33
     giBand: medium
     glBand: high
     glBasis: portion
@@ -107,61 +107,60 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v6
   balance:
-    score: 2
-    band: poor
-    nrf: 17.5
-    nr: 31.2
-    lim: 13.7
+    score: 3
+    band: low
+    nrf: 20.7
+    nr: 32.5
+    lim: 11.9
     penalties:
-      satFat: 3
-      freeSugar: 9.4
+      satFat: 3.1
+      freeSugar: 7.4
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 37
+        pct: 38
       - name: "ripe banana"
-        pct: 32
+        pct: 33
       - name: "cocoa powder"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 66
-    manganese: 50
+    manganese: 66
     vitB6: 28
-    magnesium: 23
+    magnesium: 24
+    riboflavin: 23
     potassium: 15
+    thiamin: 14
     phosphorus: 14
-    thiamin: 13
+    zinc: 12
     vitC: 11
-    riboflavin: 11
     pantothenicAcid: 11
-    zinc: 11
-    iron: 10
   processing:
-    minimallyProcessedPct: 62.6
-    ultraProcessedPct: 37.4
+    minimallyProcessedPct: 61.6
+    ultraProcessedPct: 38.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 6.192
+    load: 2.624
     ratios:
       oligos: 2.623
-      fructose: 4.88
+      fructose: 0.001
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.499
       gos_g: 0.088
-      excessFructose_g: 0.732
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -169,7 +168,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -191,4 +189,4 @@ createdAt: "2026-12-22"
 ## Method
 
 1. The day before, freeze 90 ml of the oat milk in an ice-cube tray.
-2. Blend the banana, the oat milk cubes and liquid milk, cocoa, vanilla, honey and cinnamon for 30–60 seconds until thick and smooth. Serve right away.
+2. Blend the banana, the oat milk cubes and liquid milk, cocoa, vanilla, maple syrup and cinnamon for 30–60 seconds until thick and smooth. Serve right away.

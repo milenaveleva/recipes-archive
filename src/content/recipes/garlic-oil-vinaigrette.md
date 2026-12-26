@@ -1,6 +1,6 @@
 ---
 title: Garlic Oil Vinaigrette
-description: A quick jar dressing of garlic-infused olive oil, cider vinegar and a touch of Dijon and honey.
+description: A quick jar dressing of garlic-infused olive oil, cider vinegar and a touch of Dijon and cane sugar.
 imageUrl: https://desireerd.com/wp-content/uploads/2023/01/garlicdressing-8.jpg
 imageAlt: Garlic Oil Vinaigrette
 source:
@@ -41,29 +41,29 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp honey
+  - raw: ½ tsp cane sugar
     quantity: 0.5
     unit: tsp
-    item: honey
-    grams: 3.5
+    item: cane sugar
+    grams: 2.1
     milliliters: 2.46446
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169655
+    matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 125
-    energyKj: 521
+    energyKcal: 124
+    energyKj: 518
     protein_g: 0
     fat_g: 13.6
     satFat_g: 1.9
-    carbs_g: 0.8
+    carbs_g: 0.6
     fiber_g: 0
-    sugar_g: 0.8
+    sugar_g: 0.6
     sodium_mg: 15
-    availableCarb_g: 0.8
+    availableCarb_g: 0.6
   glycemic:
-    gi: 61
+    gi: 65
     gl: 0
     giBand: medium
     glBand: low
@@ -83,12 +83,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.3
+    nrf: 2.6
     nr: 11.5
-    lim: 9.2
+    lim: 8.9
     penalties:
-      satFat: 7.5
-      freeSugar: 1.2
+      satFat: 7.6
+      freeSugar: 0.8
       sodium: 0.5
     coverage: 1
     energySources:
@@ -107,16 +107,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.151
+    load: 0.038
     ratios:
       oligos: 0
-      fructose: 0.151
+      fructose: 0.037
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.06
+      excessFructose_g: 0.015
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -124,9 +124,9 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

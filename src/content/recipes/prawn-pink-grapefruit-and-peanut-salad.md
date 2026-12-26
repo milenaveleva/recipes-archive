@@ -84,13 +84,13 @@ ingredients:
     fdcId: 172430
     matchConfidence: high
     cooking: raw
-  - raw: 2 tsp honey
+  - raw: 2 tsp caster sugar
     quantity: 2
     unit: tsp
-    item: honey
+    item: caster sugar
     grams: 8.4
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: raw
   - raw: 80 ml lime juice
@@ -113,24 +113,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1149
+    energyKcal: 277
+    energyKj: 1157
     protein_g: 18.5
     fat_g: 16.2
     satFat_g: 8.4
-    carbs_g: 18.7
+    carbs_g: 19.1
     fiber_g: 5.1
-    sugar_g: 8.3
-    sodium_mg: 832
-    availableCarb_g: 13.5
+    sugar_g: 8.7
+    sodium_mg: 831
+    availableCarb_g: 13.9
   glycemic:
-    gi: 20
+    gi: 21
     gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 13
+    measuredGiPct: 0
   nutriScore:
     grade: C
     points: 4
@@ -144,13 +144,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.7
-    nr: 71.1
-    lim: 32.3
+    nrf: 38.1
+    nr: 70.5
+    lim: 32.4
     penalties:
-      satFat: 15.4
-      freeSugar: 3.8
-      sodium: 13.2
+      satFat: 15.2
+      freeSugar: 4.1
+      sodium: 13.1
     coverage: 1
     energySources:
       - name: "roasted peanuts"
@@ -158,13 +158,13 @@ nutrition:
       - name: "shredded coconut"
         pct: 30
       - name: "peeled prawns"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 42
-    manganese: 39
     vitC: 38
+    manganese: 38
     vitK: 33
     magnesium: 25
     iron: 24
@@ -184,19 +184,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.497
+    load: 1.77
     ratios:
       oligos: 0.994
-      fructose: 1.552
+      fructose: 0.825
       polyols: 0.448
       lactose: 0
     perServing:
       fructan_g: 0.233
       gos_g: 0.031
-      excessFructose_g: 0.233
+      excessFructose_g: 0.124
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0.088
@@ -208,6 +208,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
@@ -225,5 +226,5 @@ createdAt: "2026-12-22"
 
 1. Drop the prawns into a pan of simmering water for 2–3 minutes, until pink and just firm, then drain and let them cool.
 2. Put the prawns, grapefruit, chilli, mint, coriander, cucumber, coconut and peanuts in a large bowl.
-3. Stir the honey into the lime juice and fish sauce until dissolved.
+3. Stir the caster sugar into the lime juice and fish sauce until dissolved.
 4. Pour the dressing over the salad, toss gently, pile onto a platter and serve straight away.

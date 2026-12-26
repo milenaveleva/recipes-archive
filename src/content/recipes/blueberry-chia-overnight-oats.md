@@ -32,13 +32,13 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp chia seeds
@@ -77,24 +77,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 364
-    energyKj: 1522
+    energyKcal: 356
+    energyKj: 1488
     protein_g: 8.8
     fat_g: 12
-    satFat_g: 5.2
-    carbs_g: 61
+    satFat_g: 5.3
+    carbs_g: 58.3
     fiber_g: 9.6
-    sugar_g: 21.4
-    sodium_mg: 179
-    availableCarb_g: 51.4
+    sugar_g: 17.9
+    sodium_mg: 180
+    availableCarb_g: 48.7
   glycemic:
-    gi: 52
-    gl: 27
+    gi: 50
+    gl: 24
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 3
@@ -102,56 +102,57 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 38.6
-    lim: 15.7
+    nrf: 25.8
+    nr: 40
+    lim: 14.1
     penalties:
-      satFat: 7.2
-      freeSugar: 6.4
-      sodium: 2.1
+      satFat: 7.4
+      freeSugar: 4.5
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 42
+        pct: 43
       - name: "plain coconut yogurt"
         pct: 16
-      - name: "honey"
-        pct: 12
+      - name: "frozen blueberries"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 41
+    manganese: 58
     magnesium: 26
     copper: 24
     iron: 19
-    calcium: 15
+    riboflavin: 17
+    calcium: 16
     vitE: 13
     vitK: 12
   processing:
-    minimallyProcessedPct: 74.9
-    ultraProcessedPct: 25.1
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 25.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 6.328
+    load: 1.993
     ratios:
       oligos: 1.538
-      fructose: 5.318
+      fructose: 0.428
       polyols: 0
       lactose: 0.482
     perServing:
       fructan_g: 0.241
       gos_g: 0.221
-      excessFructose_g: 0.798
+      excessFructose_g: 0.064
       lactose_g: 0.482
       sorbitol_g: 0
       mannitol_g: 0
@@ -159,7 +160,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -182,7 +182,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. The evening before, stir the almond milk, oats, chia seeds, honey and cinnamon together in a bowl.
+1. The evening before, stir the almond milk, oats, chia seeds, maple syrup and cinnamon together in a bowl.
 2. Share the mixture between three jars or bowls, scatter the blueberries over the top, cover and refrigerate overnight or for at least 5–6 hours.
 3. Spoon the yogurt on top just before eating.
 4. Loosen the oats with a splash more milk or water in the morning if they have set too thick.

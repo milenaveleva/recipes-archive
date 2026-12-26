@@ -41,13 +41,13 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 1½ tsp honey
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+  - raw: 1 tbsp sugar
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
@@ -88,24 +88,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1567
+    energyKcal: 379
+    energyKj: 1584
     protein_g: 8
     fat_g: 11.5
     satFat_g: 2.1
-    carbs_g: 61.7
+    carbs_g: 62.7
     fiber_g: 3.9
-    sugar_g: 4.9
+    sugar_g: 5.9
     sodium_mg: 237
-    availableCarb_g: 57.7
+    availableCarb_g: 58.7
   glycemic:
     gi: 64
-    gl: 37
+    gl: 38
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 67
   nutriScore:
     grade: C
     points: 3
@@ -119,12 +119,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 20
-    nr: 26.2
-    lim: 6.2
+    nrf: 19.2
+    nr: 25.9
+    lim: 6.7
     penalties:
-      satFat: 2.8
-      freeSugar: 0.7
+      satFat: 2.7
+      freeSugar: 1.2
       sodium: 2.7
     coverage: 1
     energySources:
@@ -152,24 +152,24 @@ nutrition:
     riboflavin: 12
     iron: 12
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 9.7
+    minimallyProcessedPct: 90.4
+    ultraProcessedPct: 9.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.706
+    load: 0.328
     ratios:
       oligos: 0.328
-      fructose: 0.542
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.039
       gos_g: 0.059
-      excessFructose_g: 0.081
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -177,7 +177,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -200,9 +199,9 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the waffle iron as its instructions say. To hold finished waffles warm, also heat the oven to 95°C (200°F).
-2. In a large bowl, whisk the flour, cornmeal, baking powder and honey together, then hollow out the centre.
+2. In a large bowl, whisk the flour, cornmeal, baking powder and sugar together, then hollow out the centre.
 3. Heat the olive oil in a large bowl in the microwave, or in a small pan on the hob and pour it into a bowl. Whisk in the milk and then the eggs and vanilla until smooth.
 4. Tip the liquid into the dry mix and whisk gently until no dry patches remain; the batter will be thick.
-5. Spray the iron lightly with oil, usually just once. Ladle in enough batter to cover the plates without spilling over, close the lid and cook for about 4 minutes, until crisp and golden on both sides. Keep each batch warm on the oven rack while you cook the rest, and serve hot with fruit and a drizzle of honey.
+5. Spray the iron lightly with oil, usually just once. Ladle in enough batter to cover the plates without spilling over, close the lid and cook for about 4 minutes, until crisp and golden on both sides. Keep each batch warm on the oven rack while you cook the rest, and serve hot with fruit and a drizzle of maple syrup.
 6. A waffle iron with deep wells gives the crispest waffles.
 7. Serve fruit alongside rather than cooking it into the batter, which makes the waffles soggy and prone to sticking. Leftover waffles freeze well and reheat in the toaster.

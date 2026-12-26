@@ -15,12 +15,12 @@ course: Condiment
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 41 g honey
-    quantity: 41
+  - raw: 54 g dark brown sugar
+    quantity: 54
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: dark brown sugar
+    grams: 54
+    fdcId: 168833
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp smoked paprika
@@ -107,53 +107,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 7
-    energyKj: 29
+    energyKcal: 9
+    energyKj: 39
     protein_g: 0.2
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 1.5
+    carbs_g: 2.1
     fiber_g: 0.3
-    sugar_g: 1
+    sugar_g: 1.5
     sodium_mg: 11
-    availableCarb_g: 1.2
+    availableCarb_g: 1.7
   glycemic:
-    gi: 60
+    gi: 63
     gl: 1
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 85
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.02
   balance:
-    score: 8
+    score: 7
     band: high
-    nrf: 81.5
-    nr: 116.8
-    lim: 35.3
+    nrf: 52
+    nr: 90.2
+    lim: 38.2
     penalties:
-      satFat: 1.7
-      freeSugar: 26.8
-      sodium: 6.7
+      satFat: 1.3
+      freeSugar: 31.6
+      sodium: 5.3
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 50
-      - name: "ground ancho chilli powder"
-        pct: 16
+      - name: "dark brown sugar"
+        pct: 62
       - name: "smoked paprika"
-        pct: 15
+        pct: 12
+      - name: "ground ancho chilli powder"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -165,16 +165,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.217
+    load: 0.073
     ratios:
       oligos: 0.052
-      fructose: 0.175
+      fructose: 0.027
       polyols: 0.017
       lactose: 0
     perServing:
       fructan_g: 0.009
       gos_g: 0.001
-      excessFructose_g: 0.07
+      excessFructose_g: 0.011
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
@@ -202,5 +202,5 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Put every ingredient in a small bowl and mix thoroughly, breaking up any lumps of honey with your fingertips.
+1. Put every ingredient in a small bowl and mix thoroughly, breaking up any lumps of sugar with your fingertips.
 2. Spoon into a jar with a tight lid and keep somewhere cool and dark; the flavour is at its best within 6 months.

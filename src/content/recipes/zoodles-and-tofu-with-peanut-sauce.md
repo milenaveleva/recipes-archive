@@ -65,14 +65,14 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 2 tbsp light brown sugar
     group: Peanut Sauce
-    quantity: 1
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: light brown sugar
+    grams: 25.1
+    milliliters: 29.5736
+    fdcId: 81003004
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp garlic-infused olive oil
@@ -176,24 +176,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2018
+    energyKcal: 489
+    energyKj: 2046
     protein_g: 21.5
     fat_g: 39
     satFat_g: 6.6
-    carbs_g: 18.6
+    carbs_g: 20.2
     fiber_g: 4.6
-    sugar_g: 9.9
+    sugar_g: 11.4
     sodium_mg: 691
-    availableCarb_g: 13.8
+    availableCarb_g: 15.4
   glycemic:
-    gi: 30
-    gl: 4
+    gi: 32
+    gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 29
+    measuredGiPct: 9
   nutriScore:
     grade: C
     points: 3
@@ -201,20 +201,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.11
   balance:
     score: 5
     band: moderate
-    nrf: 38.1
-    nr: 52.2
-    lim: 14.1
+    nrf: 36.9
+    nr: 51.5
+    lim: 14.6
     penalties:
-      satFat: 6.8
-      freeSugar: 1.1
-      sodium: 6.2
+      satFat: 6.7
+      freeSugar: 1.7
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
@@ -222,7 +222,7 @@ nutrition:
       - name: "firm tofu"
         pct: 20
       - name: "toasted sesame oil"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -246,7 +246,7 @@ nutrition:
     vitK: 14
     potassium: 13
   processing:
-    minimallyProcessedPct: 77.9
+    minimallyProcessedPct: 78.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -254,16 +254,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.39
+    load: 2.845
     ratios:
       oligos: 2.299
-      fructose: 1.942
+      fructose: 0.853
       polyols: 0.239
       lactose: 0
     perServing:
       fructan_g: 0.441
       gos_g: 0.17
-      excessFructose_g: 0.291
+      excessFructose_g: 0.128
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0.04

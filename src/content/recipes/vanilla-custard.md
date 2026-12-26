@@ -23,12 +23,12 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: boiled
-  - raw: 40 g honey
+  - raw: 40 g caster sugar
     quantity: 40
     unit: g
-    item: honey
+    item: caster sugar
     grams: 40
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: boiled
   - raw: 300 ml plant-based cooking cream
@@ -70,27 +70,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 720
+    energyKcal: 178
+    energyKj: 746
     protein_g: 4.6
     fat_g: 12.2
     satFat_g: 2.5
-    carbs_g: 10.8
+    carbs_g: 12
     fiber_g: 0
-    sugar_g: 7.7
+    sugar_g: 8.9
     sodium_mg: 33
-    availableCarb_g: 10.8
+    availableCarb_g: 12
   glycemic:
-    gi: 53
-    gl: 6
-    giBand: low
+    gi: 57
+    gl: 7
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 22
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.2
-    nr: 30.7
-    lim: 14.5
+    nrf: 14.1
+    nr: 29.4
+    lim: 15.3
     penalties:
-      satFat: 7.3
-      freeSugar: 6.4
+      satFat: 7
+      freeSugar: 7.5
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 44
+        pct: 43
       - name: "egg yolks"
-        pct: 32
-      - name: "honey"
-        pct: 12
+        pct: 31
+      - name: "caster sugar"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -126,24 +126,24 @@ nutrition:
     vitA: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 47
-    ultraProcessedPct: 53
+    minimallyProcessedPct: 48.9
+    ultraProcessedPct: 51.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 2.885
+    load: 1.15
     ratios:
       oligos: 1.144
-      fructose: 2.307
+      fructose: 0
       polyols: 0
       lactose: 0.012
     perServing:
       fructan_g: 0.056
       gos_g: 0.182
-      excessFructose_g: 0.346
+      excessFructose_g: 0
       lactose_g: 0.012
       sorbitol_g: 0
       mannitol_g: 0
@@ -151,7 +151,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -173,7 +172,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Warm the oat milk, vanilla and 200 ml of the cream in a saucepan over a low heat until it is almost boiling.
-2. Meanwhile, whisk the egg yolks, honey and cornflour in a large jug or bowl until pale and creamy.
+2. Meanwhile, whisk the egg yolks, caster sugar and cornflour in a large jug or bowl until pale and creamy.
 3. Pour the hot liquid onto the yolks in a slow, steady stream, whisking all the time.
 4. Return the mixture to the pan and whisk constantly over a medium heat until it thickens and just begins to bubble.
 5. Take it off the heat at once, whisk in the remaining 100 ml of cream and keep whisking for a minute so it is perfectly smooth. Serve warm.

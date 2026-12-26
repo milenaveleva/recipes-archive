@@ -72,15 +72,15 @@ ingredients:
     fdcId: 173469
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 1 tsp cane sugar
     group: Dressing
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: cane sugar
+    grams: 4.2
     milliliters: 4.92892
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169655
+    matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
     group: Dressing
@@ -92,24 +92,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 65
-    energyKj: 272
+    energyKcal: 64
+    energyKj: 269
     protein_g: 3
     fat_g: 2.9
     satFat_g: 0.5
-    carbs_g: 7.6
+    carbs_g: 7.4
     fiber_g: 2.8
-    sugar_g: 4.2
+    sugar_g: 4
     sodium_mg: 75
-    availableCarb_g: 4.9
+    availableCarb_g: 4.7
   glycemic:
-    gi: 30
+    gi: 29
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 51
   nutriScore:
     grade: A
     points: -5
@@ -124,13 +124,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 139.3
-    nr: 150.3
-    lim: 11
+    nrf: 141.3
+    nr: 151.7
+    lim: 10.4
     penalties:
       satFat: 3.7
-      freeSugar: 2.2
-      sodium: 5
+      freeSugar: 1.6
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "sunflower seeds"
@@ -138,7 +138,7 @@ nutrition:
       - name: "cabbage"
         pct: 20
       - name: "carrots"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -155,19 +155,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.896
+    load: 0.72
     ratios:
       oligos: 0.481
-      fructose: 0.315
+      fructose: 0.008
       polyols: 0.209
       lactose: 0.261
     perServing:
       fructan_g: 0.097
       gos_g: 0.011
-      excessFructose_g: 0.047
+      excessFructose_g: 0.001
       lactose_g: 0.261
       sorbitol_g: 0.029
       mannitol_g: 0.055
@@ -175,11 +175,11 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -192,6 +192,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the yoghurt, mustard, vinegar, honey and a few grinds of pepper together in a large bowl, then taste and add more mustard if you like.
+1. Whisk the yoghurt, mustard, vinegar, cane sugar and a few grinds of pepper together in a large bowl, then taste and add more mustard if you like.
 2. Add the cabbage, carrot and sunflower seeds and toss until everything is evenly coated in the dressing.
 3. Covered in the fridge, the slaw stays crisp for 3–4 days.

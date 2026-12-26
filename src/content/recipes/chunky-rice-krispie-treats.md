@@ -40,13 +40,13 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: boiled
-  - raw: 75 ml honey
+  - raw: 75 ml maple syrup
     quantity: 75
     unit: ml
-    item: honey
-    grams: 107.5
+    item: maple syrup
+    grams: 101.4
     milliliters: 75
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp extra virgin olive oil
@@ -87,27 +87,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 920
+    energyKcal: 216
+    energyKj: 904
     protein_g: 4.9
     fat_g: 13.5
     satFat_g: 3.2
-    carbs_g: 24
+    carbs_g: 22.7
     fiber_g: 2.1
-    sugar_g: 10.5
+    sugar_g: 8.8
     sodium_mg: 6
-    availableCarb_g: 21.9
+    availableCarb_g: 20.6
   glycemic:
-    gi: 56
-    gl: 12
-    giBand: medium
+    gi: 55
+    gl: 11
+    giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 39
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 0.77
@@ -118,17 +118,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.3
-    nr: 23.2
-    lim: 13.9
+    nrf: 11.8
+    nr: 23.9
+    lim: 12.1
     penalties:
-      satFat: 7.3
-      freeSugar: 6.5
+      satFat: 7.4
+      freeSugar: 4.6
       sodium: 0.1
     coverage: 0.66
     energySources:
       - name: "natural creamy peanut butter"
-        pct: 34
+        pct: 35
       - name: "semisweet chocolate (50–60 %)"
         pct: 23
       - name: "roasted peanuts"
@@ -136,30 +136,30 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 14
+    manganese: 21
     niacin: 13
     copper: 13
     vitE: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 22.9
+    minimallyProcessedPct: 76.6
+    ultraProcessedPct: 23.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 3.953
+    load: 1.629
     ratios:
       oligos: 0.38
-      fructose: 3.763
+      fructose: 1.439
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.091
       gos_g: 0.018
-      excessFructose_g: 0.565
+      excessFructose_g: 0.216
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -184,7 +184,7 @@ createdAt: "2026-12-25"
 
 1. Line a 20 cm square tin with baking paper and grease the paper and the sides of the tin.
 2. Combine the cereal and raisins in a large heatproof bowl.
-3. In a small heavy-based saucepan, stir together the peanut butter, honey and olive oil. Warm over low to medium heat until it starts to bubble, then let it simmer for about a minute, stirring now and then and watching that it does not catch.
+3. In a small heavy-based saucepan, stir together the peanut butter, maple syrup and olive oil. Warm over low to medium heat until it starts to bubble, then let it simmer for about a minute, stirring now and then and watching that it does not catch.
 4. Pour the hot mixture over the cereal straight away, add the vanilla and fold with a heatproof spatula until every piece is coated.
 5. Press the mixture into the tin and level the surface; a small offset spatula works well, wiped clean afterwards.
 6. Spread the melted chocolate over the top in an even layer and scatter the peanuts over it while it is still wet. Chill for about 30 minutes, until the chocolate has just set.

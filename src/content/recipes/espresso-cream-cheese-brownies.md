@@ -55,13 +55,13 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 186 g honey
+  - raw: 248 g sugar
     group: Brownie
-    quantity: 186
+    quantity: 248
     unit: g
-    item: honey
-    grams: 186
-    fdcId: 169640
+    item: sugar
+    grams: 248
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -101,13 +101,13 @@ ingredients:
     fdcId: 173418
     matchConfidence: high
     cooking: baked
-  - raw: 38 g honey
+  - raw: 50 g sugar
     group: Cream Cheese Swirl
-    quantity: 38
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 0.5 tsp instant espresso powder
@@ -141,76 +141,76 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 142
-    energyKj: 594
+    energyKcal: 161
+    energyKj: 673
     protein_g: 2.2
     fat_g: 9.4
     satFat_g: 3.9
-    carbs_g: 12.7
-    fiber_g: 1
-    sugar_g: 7.8
+    carbs_g: 17.2
+    fiber_g: 0.9
+    sugar_g: 12.3
     sodium_mg: 42
-    availableCarb_g: 11.7
+    availableCarb_g: 16.3
   glycemic:
-    gi: 60
-    gl: 7
+    gi: 63
+    gl: 10
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 93
   nutriScore:
     grade: E
-    points: 22
+    points: 25
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -4
-    nr: 21.4
-    lim: 25.4
+    nrf: -9.5
+    nr: 18.6
+    lim: 28.1
     penalties:
-      satFat: 13.7
-      freeSugar: 10.4
-      sodium: 1.3
+      satFat: 12.1
+      freeSugar: 14.8
+      sodium: 1.1
     coverage: 1
     energySources:
+      - name: "sugar"
+        pct: 29
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 19
       - name: "cream cheese"
-        pct: 22
-      - name: "baking chocolate"
-        pct: 21
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 19
+    copper: 18
     manganese: 16
   processing:
-    minimallyProcessedPct: 77.8
+    minimallyProcessedPct: 80.4
     ultraProcessedPct: 0.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.267
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.327
     ratios:
       oligos: 0.013
-      fructose: 3.1
+      fructose: 0
       polyols: 0
       lactose: 0.321
     perServing:
       fructan_g: 0.001
       gos_g: 0.003
-      excessFructose_g: 0.465
+      excessFructose_g: 0
       lactose_g: 0.321
       sorbitol_g: 0
       mannitol_g: 0
@@ -218,7 +218,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -238,8 +237,8 @@ createdAt: "2026-12-25"
 1. Heat the oven to 165°C (325°F) with a rack in the middle. Grease a 20 cm (8-inch) square tin, lay a strip of baking paper across it so it hangs over two sides, and grease the paper as well.
 2. Brownie: melt the chocolate and olive oil together, either in a bowl set over simmering water or in short bursts in the microwave.
 3. In a small bowl, whisk the flour and baking powder so they are evenly blended.
-4. Whisk the honey into the warm chocolate until smooth, then the espresso powder and vanilla. Beat in the eggs one by one, whisking each in thoroughly, and finally fold in the flour mixture until no dry streaks remain.
+4. Whisk the sugar into the warm chocolate until smooth, then the espresso powder and vanilla. Beat in the eggs one by one, whisking each in thoroughly, and finally fold in the flour mixture until no dry streaks remain.
 5. Set aside roughly 120 ml of the batter and spread the rest evenly over the base of the tin with a small spatula.
-6. Cream cheese swirl: stir the cream cheese, honey and flour together gently with a wooden spoon. Dissolve the espresso powder in the vanilla and mix it into the cream cheese until evenly coloured.
+6. Cream cheese swirl: stir the cream cheese, sugar and flour together gently with a wooden spoon. Dissolve the espresso powder in the vanilla and mix it into the cream cheese until evenly coloured.
 7. Drop spoonfuls of the cream cheese mixture and of the reserved brownie batter alternately over the batter in the tin, then drag a knife through them a few times to marble them. Stop while the swirls are still bold.
 8. Bake for 30 to 35 minutes, until slightly risen and pulling away from the sides; a skewer pushed into the centre should come out with a few moist crumbs. Cool on a rack, chill briefly so the slab cuts cleanly, then cut into a 5 by 5 grid of 25 bars. They keep up to 4 days in a sealed container in the fridge.

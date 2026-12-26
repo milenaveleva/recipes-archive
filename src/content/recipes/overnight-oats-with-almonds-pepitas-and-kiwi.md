@@ -93,28 +93,28 @@ ingredients:
     fdcId: 81013025
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp honey (optional)
+  - raw: 1 tsp maple syrup (optional)
     quantity: 1
     unit: tsp
-    item: honey
+    item: maple syrup
     note: optional
-    grams: 7.1
+    grams: 6.7
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1618
+    energyKcal: 385
+    energyKj: 1609
     protein_g: 12.7
     fat_g: 13.6
     satFat_g: 2.3
-    carbs_g: 59.5
+    carbs_g: 58.8
     fiber_g: 9.7
-    sugar_g: 17.6
-    sodium_mg: 36
-    availableCarb_g: 49.9
+    sugar_g: 16.7
+    sodium_mg: 37
+    availableCarb_g: 49.2
   glycemic:
     gi: 58
     gl: 29
@@ -122,7 +122,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 67
   nutriScore:
     grade: B
     points: 1
@@ -130,18 +130,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v6
   balance:
     score: 7
     band: high
-    nrf: 59
-    nr: 64
-    lim: 4.9
+    nrf: 59.9
+    nr: 64.4
+    lim: 4.5
     penalties:
       satFat: 3
-      freeSugar: 1.5
+      freeSugar: 1.1
       sodium: 0.4
     coverage: 1
     energySources:
@@ -155,37 +155,37 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 78
-    manganese: 61
+    manganese: 65
     copper: 42
     magnesium: 39
     vitK: 29
     vitE: 26
     iron: 21
     phosphorus: 19
+    riboflavin: 15
+    zinc: 14
     potassium: 13
-    zinc: 13
-    riboflavin: 12
     pantothenicAcid: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 92.7
-    ultraProcessedPct: 7.3
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 7.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.669
+    load: 2.743
     ratios:
       oligos: 1.834
-      fructose: 2.456
+      fructose: 1.227
       polyols: 0.001
       lactose: 0.591
     perServing:
       fructan_g: 0.29
       gos_g: 0.26
-      excessFructose_g: 0.368
+      excessFructose_g: 0.184
       lactose_g: 0.591
       sorbitol_g: 0
       mannitol_g: 0
@@ -220,7 +220,7 @@ createdAt: "2026-12-22"
 1. Pulse the oats and almonds in a food processor a few times, just until the oats are broken into smaller flakes and the almonds are roughly chopped.
 2. Tip them into a bowl or a lidded jar and stir in the pumpkin seeds, cinnamon and cranberries.
 3. Add the oat milk and water, stir, cover and leave in the fridge overnight to soften.
-4. In the morning, spoon into two bowls, stir in a little extra oat milk if it is too thick, and top with the yoghurt, kiwi and a drizzle of honey if you like.
+4. In the morning, spoon into two bowls, stir in a little extra oat milk if it is too thick, and top with the yoghurt, kiwi and a drizzle of maple syrup if you like.
 5. For one serving, halve every quantity.
 6. No food processor? Use quick oats and flaked almonds and skip the pulsing.
 7. Kept covered in the fridge, the soaked oats last up to 4 days, so a double batch covers most of the week.

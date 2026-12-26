@@ -24,13 +24,13 @@ ingredients:
     fdcId: 91007026
     matchConfidence: high
     cooking: fried
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp sugar
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: fried
   - raw: 2 tsp baking powder
@@ -99,27 +99,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 85
-    energyKj: 355
+    energyKcal: 88
+    energyKj: 368
     protein_g: 2.9
     fat_g: 3.4
     satFat_g: 0.4
-    carbs_g: 11.4
+    carbs_g: 12.2
     fiber_g: 1.7
-    sugar_g: 2
+    sugar_g: 2.8
     sodium_mg: 60
-    availableCarb_g: 9.8
+    availableCarb_g: 10.5
   glycemic:
-    gi: 56
-    gl: 5
+    gi: 57
+    gl: 6
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -128,47 +128,47 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.6
-    nr: 47.5
-    lim: 7.9
+    nrf: 36.4
+    nr: 45.8
+    lim: 9.4
     penalties:
-      satFat: 2.6
-      freeSugar: 2.3
-      sodium: 3.1
+      satFat: 2.5
+      freeSugar: 3.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "quinoa flour"
-        pct: 56
+        pct: 54
       - name: "sunflower oil"
         pct: 19
       - name: "eggs"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 14
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.3
-    ultraProcessedPct: 8.7
+    minimallyProcessedPct: 91.6
+    ultraProcessedPct: 8.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.567
+    load: 0.182
     ratios:
       oligos: 0.137
-      fructose: 0.409
+      fructose: 0.001
       polyols: 0.089
       lactose: 0
     perServing:
       fructan_g: 0.027
       gos_g: 0.014
-      excessFructose_g: 0.061
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0.013
@@ -176,7 +176,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -199,9 +198,9 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Whisk the quinoa flour, honey, baking powder and cinnamon together in a large bowl and make a well in the middle.
+1. Whisk the quinoa flour, sugar, baking powder and cinnamon together in a large bowl and make a well in the middle.
 2. In a small bowl, whisk the oat milk, eggs, oil and vanilla until well blended. Pour into the well and whisk just until combined; a few small lumps are fine.
 3. Heat a griddle or heavy non-stick frying pan and brush it lightly with oil. When a few drops of water skitter across the surface, pour in about 60 ml of batter per pancake.
-4. Cook over medium heat for 1 to 2 minutes, until bubbles start to show on top and the underside is golden. Turn and cook for about a minute more, until the second side is golden too. Serve hot, with honey or fruit if you like.
+4. Cook over medium heat for 1 to 2 minutes, until bubbles start to show on top and the underside is golden. Turn and cook for about a minute more, until the second side is golden too. Serve hot, with maple syrup or fruit if you like.
 5. Quinoa flour packs down in the bag, so if you measure by volume, stir it up first, spoon it into the cup and level it off; weighing is easier.
 6. If the quinoa flavour is too strong for you, use half quinoa flour and half brown rice flour. The batter will be thicker and may need a splash more milk, and the pancakes come out taller and fluffier.

@@ -33,12 +33,12 @@ ingredients:
     fdcId: 91006087
     matchConfidence: high
     cooking: baked
-  - raw: 83 g honey
-    quantity: 83
+  - raw: 111 g sugar
+    quantity: 111
     unit: g
-    item: honey
-    grams: 83
-    fdcId: 169640
+    item: sugar
+    grams: 111
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 18 g brown rice flour
@@ -67,76 +67,75 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 118
-    energyKj: 494
-    protein_g: 2.7
+    energyKcal: 133
+    energyKj: 556
+    protein_g: 2.6
     fat_g: 8.7
     satFat_g: 1
-    carbs_g: 8.4
+    carbs_g: 11.9
     fiber_g: 0.9
-    sugar_g: 6.1
+    sugar_g: 9.6
     sodium_mg: 13
-    availableCarb_g: 7.5
+    availableCarb_g: 11
   glycemic:
-    gi: 56
-    gl: 4
+    gi: 62
+    gl: 7
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 94
   nutriScore:
     grade: D
-    points: 13
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.2
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 17.7
-    nr: 31.8
-    lim: 14.2
+    nrf: 10.1
+    nr: 28
+    lim: 17.9
     penalties:
-      satFat: 4.1
-      freeSugar: 9.6
-      sodium: 0.5
+      satFat: 3.6
+      freeSugar: 13.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 37
+        pct: 33
       - name: "extra virgin olive oil"
-        pct: 34
-      - name: "honey"
-        pct: 18
+        pct: 30
+      - name: "sugar"
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 18
-    copper: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.492
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.196
     ratios:
       oligos: 0.193
-      fructose: 2.393
+      fructose: 0
       polyols: 0
       lactose: 0.005
     perServing:
       fructan_g: 0.047
       gos_g: 0.01
-      excessFructose_g: 0.359
+      excessFructose_g: 0
       lactose_g: 0.005
       sorbitol_g: 0
       mannitol_g: 0
@@ -144,7 +143,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
@@ -165,7 +163,7 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 190°C (375°F) with a rack in the centre. Grease 24 mini-muffin cups well, including the rims, then dust them with a little extra flour, turning the tin to coat every cup, and knock out the excess. Small paper cases also work.
 2. Cook the olive oil in a small pan over low to medium heat until it turns a deep golden brown and smells of toasted nuts, watching that the solids on the bottom do not burn. Let it cool for a few minutes.
-3. In a bowl, whisk the almond flour, honey and flour together. Stir and fold in the egg whites until smooth, then fold in the browned olive oil.
+3. In a bowl, whisk the almond flour, sugar and flour together. Stir and fold in the egg whites until smooth, then fold in the browned olive oil.
 4. Using two teaspoons, fill each cup about halfway and press a few almond slices on top. Bake for 10 to 15 minutes, until golden, especially around the edges.
 5. Turn the cakes out onto a rack straight away, set them right side up and let them cool for about 10 minutes. Eat them warm or at room temperature; they keep for 3 days in a single layer in an airtight container somewhere cool.
 6. Instead of almonds, each cake can carry a raspberry, a couple of blueberries or two or three thin slices of plum or peach.

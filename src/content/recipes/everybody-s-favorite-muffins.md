@@ -51,12 +51,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 101 g honey
-    quantity: 101
+  - raw: 135 g sugar
+    quantity: 135
     unit: g
-    item: honey
-    grams: 101
-    fdcId: 169640
+    item: sugar
+    grams: 135
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 1/2 tsp vanilla extract
@@ -85,21 +85,21 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 760
+    energyKcal: 200
+    energyKj: 835
     protein_g: 3.5
     fat_g: 6.9
     satFat_g: 1.2
-    carbs_g: 27.3
+    carbs_g: 31.6
     fiber_g: 1.1
-    sugar_g: 7.2
+    sugar_g: 11.5
     sodium_mg: 163
-    availableCarb_g: 26.1
+    availableCarb_g: 30.5
   glycemic:
-    gi: 64
-    gl: 17
+    gi: 65
+    gl: 20
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
@@ -110,27 +110,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9.3
-    nr: 23.9
-    lim: 14.7
+    nrf: 3.9
+    nr: 21.5
+    lim: 17.7
     penalties:
-      satFat: 3.2
-      freeSugar: 7.6
-      sodium: 3.9
+      satFat: 2.9
+      freeSugar: 11.3
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 49
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 25
-      - name: "honey"
-        pct: 14
+        pct: 22
+      - name: "sugar"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -138,24 +138,24 @@ nutrition:
     phosphorus: 18
     vitB6: 10
   processing:
-    minimallyProcessedPct: 95.3
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 95.8
+    ultraProcessedPct: 4.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.058
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.274
     ratios:
       oligos: 0.257
-      fructose: 2.912
+      fructose: 0
       polyols: 0
       lactose: 0.034
     perServing:
       fructan_g: 0.008
       gos_g: 0.069
-      excessFructose_g: 0.437
+      excessFructose_g: 0
       lactose_g: 0.034
       sorbitol_g: 0
       mannitol_g: 0
@@ -163,7 +163,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -181,7 +180,7 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 200 °C (400 °F) with a rack in the middle. Spray a 12-hole muffin tin or line it with paper cases.
 2. Using a small bowl, whisk together the dry ingredients: flour, baking soda and baking powder.
-3. In a mixing bowl, beat the olive oil with an electric mixer on high for about 2 minutes until soft. Add the honey gradually and keep beating until pale and fluffy, scraping the bowl once or twice. Beat in the vanilla, then the eggs one after the other, until the mixture is smooth.
+3. In a mixing bowl, beat the olive oil with an electric mixer on high for about 2 minutes until soft. Add the sugar gradually and keep beating until pale and fluffy, scraping the bowl once or twice. Beat in the vanilla, then the eggs one after the other, until the mixture is smooth.
 4. Add the flour mixture and the sour cream in three alternating additions, starting and finishing with the flour, and beat only until smooth.
 5. Spoon the batter into the cups so each is about three-quarters full, and bake for 14–17 minutes, until domed and lightly golden and a skewer comes out with a few moist crumbs.
 6. Cool in the tin for 5 minutes, then lift the muffins out onto a rack. Eat them warm or at room temperature within a day, or freeze them in a sealed bag for up to a month.

@@ -77,12 +77,12 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: baked
-  - raw: 124 g honey
-    quantity: 124
+  - raw: 165 g light brown sugar
+    quantity: 165
     unit: g
-    item: honey
-    grams: 124
-    fdcId: 169640
+    item: light brown sugar
+    grams: 165
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 60 ml oat milk, unsweetened
@@ -105,24 +105,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 963
+    energyKcal: 247
+    energyKj: 1033
     protein_g: 2.7
     fat_g: 9.7
     satFat_g: 1.2
-    carbs_g: 34.4
+    carbs_g: 38.2
     fiber_g: 1.7
-    sugar_g: 15.2
+    sugar_g: 19.1
     sodium_mg: 35
-    availableCarb_g: 32.7
+    availableCarb_g: 36.5
   glycemic:
-    gi: 62
-    gl: 20
+    gi: 63
+    gl: 23
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 39
   nutriScore:
     grade: D
     points: 13
@@ -130,51 +130,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -0.5
-    nr: 15.7
-    lim: 16.2
+    nrf: -3.7
+    nr: 14.5
+    lim: 18.2
     penalties:
-      satFat: 2.7
-      freeSugar: 12.9
-      sodium: 0.7
+      satFat: 2.5
+      freeSugar: 15.1
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 21
-      - name: "strawberry jam"
-        pct: 21
-      - name: "olive oil"
         pct: 20
+      - name: "strawberry jam"
+        pct: 20
+      - name: "olive oil"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 32
     copper: 15
   processing:
-    minimallyProcessedPct: 78.1
+    minimallyProcessedPct: 79.6
     ultraProcessedPct: 0.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.815
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.266
     ratios:
       oligos: 0.266
-      fructose: 2.682
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.043
       gos_g: 0.036
-      excessFructose_g: 0.402
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -208,7 +208,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 180°C (350°F) with a shelf in the middle. Line a 20 cm square tin with parchment, leaving the paper hanging over two sides as handles, and grease the paper and tin lightly.
-2. In a large bowl, stir the flour, baking powder, baking soda and cinnamon together. Drizzle in the olive oil and toss with a fork, then add the walnuts, oats and honey.
+2. In a large bowl, stir the flour, baking powder, baking soda and cinnamon together. Drizzle in the olive oil and toss with a fork, then add the walnuts, oats and brown sugar.
 3. Rub everything between your fingertips until it looks evenly crumbly, or do this step in a stand mixer.
 4. Stir in the oat milk gently until all of it is moistened; a handful should hold together when you squeeze it.
 5. Press half of the mixture firmly and evenly over the bottom of the tin. Spread the jam over it right to the edges, scatter the rest of the crumble on top and press it down well.

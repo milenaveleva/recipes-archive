@@ -46,12 +46,13 @@ ingredients:
     fdcId: 168588
     matchConfidence: medium
     cooking: raw
-  - raw: 60 g honey
-    quantity: 60
-    unit: g
-    item: honey
+  - raw: 3 tbsp maple syrup
+    quantity: 3
+    unit: tbsp
+    item: maple syrup
     grams: 60
-    fdcId: 169640
+    milliliters: 44.3604
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp vanilla extract
@@ -74,79 +75,79 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 575
+    energyKcal: 136
+    energyKj: 568
     protein_g: 4.5
     fat_g: 10.2
     satFat_g: 1
-    carbs_g: 9.1
-    fiber_g: 2.5
-    sugar_g: 4.1
+    carbs_g: 8.5
+    fiber_g: 2.4
+    sugar_g: 3.3
     sodium_mg: 2
-    availableCarb_g: 6.6
+    availableCarb_g: 6
   glycemic:
-    gi: 45
-    gl: 3
+    gi: 40
+    gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.1
-    nr: 54.4
-    lim: 8.3
+    score: 7
+    band: high
+    nrf: 48.3
+    nr: 55.4
+    lim: 7.2
     penalties:
       satFat: 3.5
-      freeSugar: 4.8
+      freeSugar: 3.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "almond butter"
         pct: 51
       - name: "almond flour"
-        pct: 28
-      - name: "honey"
-        pct: 9
+        pct: 29
+      - name: "rolled oats"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 29
     copper: 25
-    manganese: 19
-    magnesium: 14
-    riboflavin: 12
+    manganese: 24
+    riboflavin: 16
+    magnesium: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.63
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.492
     ratios:
       oligos: 0.492
-      fructose: 1.384
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.118
       gos_g: 0.03
-      excessFructose_g: 0.208
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -154,7 +155,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

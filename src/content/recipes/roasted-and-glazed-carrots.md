@@ -34,30 +34,30 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp honey
-    quantity: 1
+  - raw: 2 tsp sugar
+    quantity: 2
     unit: tsp
-    item: honey
-    grams: 6.3
-    milliliters: 4.92892
-    fdcId: 169640
+    item: sugar
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 71
-    energyKj: 299
+    energyKcal: 74
+    energyKj: 308
     protein_g: 1.1
     fat_g: 2.8
     satFat_g: 0.4
-    carbs_g: 11.5
+    carbs_g: 12
     fiber_g: 3.2
-    sugar_g: 6
+    sugar_g: 6.5
     sodium_mg: 79
-    availableCarb_g: 8.4
+    availableCarb_g: 8.9
   glycemic:
-    gi: 41
-    gl: 3
+    gi: 42
+    gl: 4
     giBand: low
     glBand: low
     glBasis: portion
@@ -70,25 +70,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
     score: 10
     band: excellent
-    nrf: 150.1
-    nr: 159.4
-    lim: 9.3
+    nrf: 147.2
+    nr: 157.6
+    lim: 10.4
     penalties:
-      satFat: 2.7
-      freeSugar: 1.8
-      sodium: 4.8
+      satFat: 2.6
+      freeSugar: 3.1
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "medium carrots"
-        pct: 65
+        pct: 63
       - name: "extra virgin olive oil"
         pct: 31
+      - name: "sugar"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -103,16 +105,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.098
+    load: 1.944
     ratios:
       oligos: 1.375
-      fructose: 0.272
+      fructose: 0
       polyols: 1.138
       lactose: 0
     perServing:
       fructan_g: 0.265
       gos_g: 0.01
-      excessFructose_g: 0.041
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.228
@@ -120,9 +122,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -136,6 +138,6 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 200°C (400°F) with racks in the upper and lower thirds, and get out two rimmed baking sheets.
-2. Halve any especially thick carrots lengthwise. Toss all the carrots in a bowl with the olive oil and honey until glossy, then spread them out in single layers over the two sheets.
+2. Halve any especially thick carrots lengthwise. Toss all the carrots in a bowl with the olive oil and sugar until glossy, then spread them out in single layers over the two sheets.
 3. Roast for about 20 minutes, then shake the pans and swap their positions, turning them front to back as well. Roast another 15 to 20 minutes, until tender with a bit of bite and blistered here and there.
 4. Serve hot, warm or at room temperature; they are at their best straight from the oven.

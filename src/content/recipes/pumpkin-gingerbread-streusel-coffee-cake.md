@@ -16,22 +16,22 @@ course: Dessert
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 41 g honey
+  - raw: 54 g light brown sugar
     group: Brown Sugar Spiced Streusel
-    quantity: 41
+    quantity: 54
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: light brown sugar
+    grams: 54
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 38 g honey
+  - raw: 50 g sugar
     group: Brown Sugar Spiced Streusel
-    quantity: 38
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 36 g brown rice flour
@@ -142,32 +142,32 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 106 g honey
+  - raw: 141 g light brown sugar
     group: Pumpkin Gingerbread Coffee Cake
-    quantity: 106
+    quantity: 141
     unit: g
-    item: honey
-    grams: 106
-    fdcId: 169640
+    item: light brown sugar
+    grams: 141
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 98 g honey
+  - raw: 131 g sugar
     group: Pumpkin Gingerbread Coffee Cake
-    quantity: 98
+    quantity: 131
     unit: g
-    item: honey
-    grams: 98
-    fdcId: 169640
+    item: sugar
+    grams: 131
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 60 ml honey
+  - raw: 60 ml molasses
     group: Pumpkin Gingerbread Coffee Cake
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: molasses
+    grams: 85.5
     milliliters: 60
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cinnamon
@@ -230,27 +230,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1162
+    energyKcal: 320
+    energyKj: 1338
     protein_g: 3.1
     fat_g: 11
     satFat_g: 1.5
-    carbs_g: 44.9
-    fiber_g: 1.9
-    sugar_g: 25.5
-    sodium_mg: 110
-    availableCarb_g: 43
+    carbs_g: 54.4
+    fiber_g: 1.8
+    sugar_g: 35.1
+    sodium_mg: 113
+    availableCarb_g: 52.6
   glycemic:
-    gi: 63
-    gl: 27
+    gi: 65
+    gl: 34
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 56
   nutriScore:
     grade: D
-    points: 14
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -262,49 +262,50 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0
-    nr: 20.1
-    lim: 20
+    nrf: -3.9
+    nr: 19.5
+    lim: 23.4
     penalties:
-      satFat: 2.7
-      freeSugar: 15.6
-      sodium: 1.7
+      satFat: 2.4
+      freeSugar: 19.6
+      sodium: 1.5
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 29
       - name: "brown rice flour"
-        pct: 29
-      - name: "olive oil"
-        pct: 18
+        pct: 25
+      - name: "light brown sugar"
+        pct: 17
+      - name: "sugar"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 57
-    copper: 15
+    manganese: 60
+    copper: 18
     phosphorus: 14
+    vitB6: 12
+    magnesium: 12
     vitA: 11
     pantothenicAcid: 10
-    vitB6: 10
   processing:
-    minimallyProcessedPct: 94.2
+    minimallyProcessedPct: 94.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 11.331
+    load: 2.565
     ratios:
       oligos: 0.492
-      fructose: 9.127
+      fructose: 0.361
       polyols: 1.958
       lactose: 0
     perServing:
       fructan_g: 0.088
       gos_g: 0.03
-      excessFructose_g: 1.369
+      excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.392

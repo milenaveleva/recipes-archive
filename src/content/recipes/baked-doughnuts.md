@@ -25,13 +25,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 112 g honey
+  - raw: 149 g sugar
     group: Doughnuts
-    quantity: 112
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp cornstarch
@@ -123,13 +123,14 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: 152 g honey
+  - raw: 202 g powdered sugar, sifted
     group: Milk & Honey Glaze
-    quantity: 152
+    quantity: 202
     unit: g
-    item: honey
-    grams: 152
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 202
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 75 ml oat milk, unsweetened, hot
@@ -175,80 +176,80 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 267
-    energyKj: 1118
-    protein_g: 3.9
+    energyKcal: 314
+    energyKj: 1314
+    protein_g: 3.8
     fat_g: 7.9
     satFat_g: 1
-    carbs_g: 47
+    carbs_g: 58.1
     fiber_g: 1.3
-    sugar_g: 22.9
-    sodium_mg: 137
-    availableCarb_g: 45.6
+    sugar_g: 33.7
+    sodium_mg: 136
+    availableCarb_g: 56.8
   glycemic:
-    gi: 63
-    gl: 29
+    gi: 65
+    gl: 37
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 67
   nutriScore:
     grade: D
-    points: 11
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -3.2
-    nr: 17.7
-    lim: 20.9
+    nrf: -10
+    nr: 14.7
+    lim: 24.6
     penalties:
-      satFat: 1.9
-      freeSugar: 16.8
-      sodium: 2.2
+      satFat: 1.6
+      freeSugar: 21.2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 37
-      - name: "honey"
-        pct: 31
-      - name: "canola oil"
-        pct: 16
+        pct: 32
+      - name: "powdered sugar"
+        pct: 21
+      - name: "sugar"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 51
+    manganese: 50
     phosphorus: 16
     vitB6: 12
     copper: 11
     vitE: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 95.6
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 96.2
+    ultraProcessedPct: 3.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 9.612
+    load: 2
     ratios:
       oligos: 0.297
-      fructose: 9.446
+      fructose: 1.834
       polyols: 0
       lactose: 0.036
     perServing:
       fructan_g: 0.014
       gos_g: 0.076
-      excessFructose_g: 1.417
+      excessFructose_g: 0.275
       lactose_g: 0.036
       sorbitol_g: 0
       mannitol_g: 0
@@ -280,8 +281,8 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Set a shelf in the middle of the oven and heat it to 180°C (350°F). Spray two 6-hole doughnut pans with oil.
-2. For the glaze, whisk the honey, hot milk, honey, olive oil and vanilla in a shallow bowl wide enough for a doughnut until completely smooth. Whisk it again just before using.
-3. Combine the dry ingredients in a large bowl: flour, cornstarch and xanthan gum, honey, the leaveners (baking soda and baking powder) and nutmeg. Whisk until uniform.
+2. For the glaze, whisk the icing sugar, hot milk, honey, olive oil and vanilla in a shallow bowl wide enough for a doughnut until completely smooth. Whisk it again just before using.
+3. Combine the dry ingredients in a large bowl: flour, cornstarch and xanthan gum, sugar, the leaveners (baking soda and baking powder) and nutmeg. Whisk until uniform.
 4. In another bowl, whisk the sour cream, oil, eggs and vanilla until smooth. Pour over the dry ingredients and whisk only until combined, finishing with a spatula if it becomes stiff (or use a stand mixer with the paddle).
 5. Transfer the batter to a piping bag with a 12 mm plain nozzle and pipe it evenly into the 12 wells.
 6. Bake for 10 to 12 minutes, until a toothpick in the centre comes out with a few moist crumbs. Rest the pans on a rack for a minute, then turn the doughnuts out onto the rack.

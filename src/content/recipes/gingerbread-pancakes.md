@@ -70,13 +70,13 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: fried
-  - raw: 60 ml honey
+  - raw: 60 ml molasses
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: molasses
+    grams: 85.5
     milliliters: 60
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: fried
   - raw: 1 egg
@@ -106,24 +106,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 480
+    energyKcal: 114
+    energyKj: 475
     protein_g: 1.8
     fat_g: 3.4
     satFat_g: 0.4
-    carbs_g: 20
+    carbs_g: 19.4
     fiber_g: 0.8
-    sugar_g: 6.7
-    sodium_mg: 72
-    availableCarb_g: 19.2
+    sugar_g: 6.1
+    sodium_mg: 74
+    availableCarb_g: 18.6
   glycemic:
-    gi: 65
+    gi: 66
     gl: 12
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 70
   nutriScore:
     grade: C
     points: 5
@@ -131,51 +131,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
     method: fii v6
     aromaticAdjustment: -0.02
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 5.2
-    nr: 20
-    lim: 14.9
+    nrf: 13.9
+    nr: 28
+    lim: 14.1
     penalties:
       satFat: 1.9
-      freeSugar: 10.3
-      sodium: 2.7
+      freeSugar: 9.4
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 48
-      - name: "honey"
-        pct: 19
+        pct: 49
+      - name: "molasses"
+        pct: 18
       - name: "canola oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 31
+    manganese: 36
   processing:
-    minimallyProcessedPct: 92.1
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 92
+    ultraProcessedPct: 8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.977
+    load: 0.202
     ratios:
       oligos: 0.09
-      fructose: 0.932
+      fructose: 0.157
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.009
       gos_g: 0.018
-      excessFructose_g: 0.373
+      excessFructose_g: 0.063
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -211,4 +211,4 @@ createdAt: "2026-12-25"
 2. In another bowl, whisk the milk with the molasses, egg, oil and vanilla.
 3. Pour the liquid into the hollow and whisk everything into a smooth batter.
 4. Heat a griddle or non-stick frying pan over medium heat with a light film of oil; it is ready when a drop of water skitters across it. Pour in about 3 tablespoons of batter per pancake.
-5. Cook for about a minute, until small bubbles break on top and the underside is golden, then turn and cook roughly another minute until the second side is browned. Serve straight from the pan with honey.
+5. Cook for about a minute, until small bubbles break on top and the underside is golden, then turn and cook roughly another minute until the second side is browned. Serve straight from the pan with maple syrup.

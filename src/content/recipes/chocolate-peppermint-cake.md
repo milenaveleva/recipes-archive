@@ -97,13 +97,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 297 g honey
+  - raw: 396 g sugar
     group: Cake
-    quantity: 297
+    quantity: 396
     unit: g
-    item: honey
-    grams: 297
-    fdcId: 169640
+    item: sugar
+    grams: 396
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp peppermint extract
@@ -155,15 +155,16 @@ ingredients:
     fdcId: 93000498
     matchConfidence: high
     cooking: raw
-  - raw: 1½ tbsp honey
+  - raw: 1 1/2 tbsp light corn syrup
     group: Peppermint Ganache Glaze
     quantity: 1.5
     unit: tbsp
-    item: honey
-    grams: 31.8
+    item: light corn syrup
+    grams: 30.9
     milliliters: 22.1802
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: raw
   - raw: 1 tsp peppermint extract
     group: Peppermint Ganache Glaze
@@ -188,77 +189,78 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 973
-    protein_g: 2.8
+    energyKcal: 264
+    energyKj: 1104
+    protein_g: 2.7
     fat_g: 12.1
     satFat_g: 2.6
-    carbs_g: 30.4
+    carbs_g: 37.9
     fiber_g: 1.6
-    sugar_g: 14
-    sodium_mg: 59
-    availableCarb_g: 28.8
+    sugar_g: 21.4
+    sodium_mg: 60
+    availableCarb_g: 36.3
   glycemic:
-    gi: 62
-    gl: 18
+    gi: 64
+    gl: 23
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 90
   nutriScore:
     grade: D
-    points: 11
+    points: 14
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 0.94
   inflammation:
-    score: 0.4
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -0.1
-    nr: 19
-    lim: 19
+    nrf: -6.2
+    nr: 16.5
+    lim: 22.7
     penalties:
-      satFat: 5.5
-      freeSugar: 12.4
-      sodium: 1.1
-    coverage: 0.93
+      satFat: 4.8
+      freeSugar: 16.9
+      sodium: 1
+    coverage: 0.94
     energySources:
+      - name: "sugar"
+        pct: 29
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 28
       - name: "brown rice flour"
-        pct: 23
-      - name: "honey"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 32
     copper: 19
     vitE: 11
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 86.2
-    ultraProcessedPct: 13.8
+    minimallyProcessedPct: 87.8
+    ultraProcessedPct: 12.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.759
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.135
     ratios:
       oligos: 0.133
-      fructose: 5.692
+      fructose: 0.004
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.007
       gos_g: 0.025
-      excessFructose_g: 0.854
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -266,7 +268,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -292,9 +293,9 @@ updatedAt: "2026-12-25"
 
 1. Heat the oven to 180 °C with a rack in the middle. Grease a 2.4 litre Bundt tin very thoroughly, brushing the spray into every groove, then dust it all over with cocoa and tap out the excess. Careful preparation is what lets the cake come out cleanly.
 2. Whisk the hot coffee and cocoa together and leave to cool. Stir the lemon juice into the milk and let it stand for 5 minutes to thicken. In another bowl, whisk the flour, baking powder and baking soda.
-3. In a stand mixer with the paddle, beat the olive oil on medium-high for about 2 minutes until creamy. Add the honey gradually and keep beating for about 3 minutes until very pale and fluffy, then beat in the peppermint and vanilla extracts. (A hand mixer works too but needs longer; the batter is heavy.)
+3. In a stand mixer with the paddle, beat the olive oil on medium-high for about 2 minutes until creamy. Add the sugar gradually and keep beating for about 3 minutes until very pale and fluffy, then beat in the peppermint and vanilla extracts. (A hand mixer works too but needs longer; the batter is heavy.)
 4. Beat in the eggs one at a time. Whisk the cocoa mixture into the soured milk. Add the flour mixture in three parts, alternating with the cocoa mixture in two, starting and finishing with flour, and beat just until smooth; the batter is fairly thick.
 5. Spread it in the tin and bake for 40 to 50 minutes, until a skewer comes out with a few moist crumbs. Cool in the tin on a rack for 10 minutes, turn it upside down onto the rack and leave the tin over it for 10 minutes more, then lift it off and let the cake cool completely.
-6. For the glaze, bring the cream to the boil in a saucepan, take it off the heat and scatter in the chocolate. Cover for 2 minutes, then whisk gently until smooth and stir in the corn honey and peppermint extract. Let it thicken slightly: it should pour, but neither be hot and runny nor too cool to flow.
+6. For the glaze, bring the cream to the boil in a saucepan, take it off the heat and scatter in the chocolate. Cover for 2 minutes, then whisk gently until smooth and stir in the corn syrup and peppermint extract. Let it thicken slightly: it should pour, but neither be hot and runny nor too cool to flow.
 7. Pour the glaze along the top of the cake so it runs down both the inner and outer sides, and scatter the crushed candy over it. Let it set at room temperature or briefly in the fridge.
 8. Store it at room temperature under a cake dome for as long as 3 days, then move it to the fridge for another 2, covering any cut faces with cling film. Let it return to room temperature before you serve it.

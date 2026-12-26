@@ -59,20 +59,20 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 49 g honey
-    quantity: 49
+  - raw: 65 g sugar
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 41 g honey
-    quantity: 41
+  - raw: 54 g light brown sugar
+    quantity: 54
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: light brown sugar
+    grams: 54
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp lime zest, finely grated
@@ -148,52 +148,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 598
+    energyKcal: 153
+    energyKj: 642
     protein_g: 2.1
     fat_g: 6.7
     satFat_g: 1.8
-    carbs_g: 19.7
+    carbs_g: 22.2
     fiber_g: 1.9
-    sugar_g: 10.2
+    sugar_g: 12.7
     sodium_mg: 26
-    availableCarb_g: 17.8
+    availableCarb_g: 20.2
   glycemic:
-    gi: 63
-    gl: 11
+    gi: 64
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 55
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 15.9
-    nr: 29.1
-    lim: 13.2
+    nrf: 11.5
+    nr: 27
+    lim: 15.5
     penalties:
-      satFat: 6.4
-      freeSugar: 6
-      sodium: 0.8
+      satFat: 6
+      freeSugar: 8.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 28
+        pct: 26
       - name: "rolled oats"
-        pct: 15
-      - name: "brown rice flour"
         pct: 14
+      - name: "brown rice flour"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -204,19 +204,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 1.88
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.228
     ratios:
       oligos: 0.205
-      fructose: 1.777
+      fructose: 0.047
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.036
       gos_g: 0.023
-      excessFructose_g: 0.267
+      excessFructose_g: 0.007
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0

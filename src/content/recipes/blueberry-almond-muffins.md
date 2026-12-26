@@ -59,12 +59,12 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 100 g honey
+  - raw: 100 g caster sugar
     quantity: 100
     unit: g
-    item: honey
+    item: caster sugar
     grams: 100
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -104,24 +104,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1158
-    protein_g: 3.3
+    energyKcal: 285
+    energyKj: 1192
+    protein_g: 3.2
     fat_g: 17.1
     satFat_g: 1.7
-    carbs_g: 29.7
+    carbs_g: 31.1
     fiber_g: 2.1
-    sugar_g: 8
+    sugar_g: 9.5
     sodium_mg: 44
-    availableCarb_g: 27.6
+    availableCarb_g: 29
   glycemic:
-    gi: 63
-    gl: 17
+    gi: 64
+    gl: 19
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 69
   nutriScore:
     grade: C
     points: 8
@@ -133,23 +133,23 @@ nutrition:
     band: neutral
     method: fii v6
   balance:
-    score: 3
-    band: low
-    nrf: 21.7
-    nr: 30.5
-    lim: 8.8
+    score: 2
+    band: poor
+    nrf: 19.9
+    nr: 29.5
+    lim: 9.6
     penalties:
       satFat: 3.1
-      freeSugar: 4.9
+      freeSugar: 5.9
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 42
+        pct: 41
       - name: "brown rice flour"
-        pct: 33
-      - name: "almond flour"
-        pct: 11
+        pct: 32
+      - name: "caster sugar"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -166,19 +166,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.059
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.28
     ratios:
       oligos: 0.257
-      fructose: 2.93
+      fructose: 0.047
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.043
       gos_g: 0.034
-      excessFructose_g: 0.44
+      excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -186,7 +186,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -214,7 +213,7 @@ createdAt: "2026-12-22"
 1. Heat the oven to 180 °C and set paper cases in a 12-hole muffin tin.
 2. Stir the chia seeds into the boiling water and leave for 10–15 minutes until they set into a thick gel.
 3. Combine the rice flour, almond flour and baking powder in a large bowl.
-4. Add the honey, vanilla, oil, almond milk and chia gel and stir only until no dry flour remains; splash in a little more almond milk if the batter is very stiff.
+4. Add the caster sugar, vanilla, oil, almond milk and chia gel and stir only until no dry flour remains; splash in a little more almond milk if the batter is very stiff.
 5. Gently fold in the blueberries.
 6. Spoon the batter into the cases until each is about two-thirds full and scatter a pinch of almond flour over each one.
 7. Bake for 25–30 minutes, until golden and a skewer pushed into the centre comes out clean. Cool on a rack.

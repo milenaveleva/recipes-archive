@@ -40,12 +40,12 @@ ingredients:
     fdcId: 9000149
     matchConfidence: medium
     cooking: baked
-  - raw: 200 g honey
-    quantity: 200
+  - raw: 267 g light brown sugar
+    quantity: 267
     unit: g
-    item: honey
-    grams: 200
-    fdcId: 169640
+    item: light brown sugar
+    grams: 267
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1/2 tsp baking soda
@@ -111,79 +111,79 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1586
+    energyKcal: 415
+    energyKj: 1737
     protein_g: 3.7
     fat_g: 18.1
     satFat_g: 2.4
-    carbs_g: 53.4
-    fiber_g: 3
-    sugar_g: 24.4
-    sodium_mg: 60
-    availableCarb_g: 50.4
+    carbs_g: 61.7
+    fiber_g: 2.9
+    sugar_g: 32.8
+    sodium_mg: 61
+    availableCarb_g: 58.8
   glycemic:
-    gi: 61
-    gl: 31
+    gi: 63
+    gl: 37
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 36
   nutriScore:
     grade: D
-    points: 12
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 1.9
-    nr: 17.6
-    lim: 15.7
+    nrf: -2.4
+    nr: 15.9
+    lim: 18.4
     penalties:
-      satFat: 3.2
-      freeSugar: 11.8
-      sodium: 0.7
-    coverage: 0.96
+      satFat: 2.9
+      freeSugar: 14.8
+      sodium: 0.6
+    coverage: 0.97
     energySources:
       - name: "olive oil"
-        pct: 31
+        pct: 29
+      - name: "light brown sugar"
+        pct: 21
       - name: "brown rice flour"
-        pct: 15
-      - name: "rolled oats"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 39
+    manganese: 38
     vitE: 16
     copper: 16
     magnesium: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 87.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 6.439
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.672
     ratios:
       oligos: 0.388
-      fructose: 6.245
+      fructose: 0.478
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.062
       gos_g: 0.055
-      excessFructose_g: 0.937
+      excessFructose_g: 0.072
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -217,7 +217,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 190°C (375°F). Line a 23 cm square tin with foil, oil it, then lay in parchment cut to leave a 2.5 cm overhang on every side so the bars lift out cleanly.
-2. In a large bowl, toss the oats, rice flour, tapioca starch, honey, baking soda, walnuts and cinnamon together. Add the olive oil and work it in with your hands or a wooden spoon until the mix clumps together.
+2. In a large bowl, toss the oats, rice flour, tapioca starch, brown sugar, baking soda, walnuts and cinnamon together. Add the olive oil and work it in with your hands or a wooden spoon until the mix clumps together.
 3. Press two thirds of the crumble firmly and evenly over the base of the tin, right into the corners. Spread the jam on top, keeping 1 cm clear around the edges, and scatter the berries over. Sprinkle on the remaining crumble, letting some fruit peek through.
 4. Bake for 40 to 45 minutes, swapping shelves halfway, until golden and the fruit is bubbling. Cool completely in the tin, then chill for at least 2 hours before lifting out and cutting into 12 bars.
 5. Make a double batch of the crumble and keep it frozen: tossed fruit with a little tapioca starch, sugar and lemon juice, topped with crumble, makes a quick baked crisp.

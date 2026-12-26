@@ -1,6 +1,6 @@
 ---
 title: Almond Flour Shortbread
-description: Tender almond and brown rice flour shortbread sweetened with honey, shaped as soft drop cookies or rolled and cut.
+description: Tender almond and brown rice flour shortbread sweetened with maple syrup, shaped as soft drop cookies or rolled and cut.
 imageUrl: https://desireerd.com/wp-content/uploads/2020/11/Almond-shortbread-1-of-1-e1605995525548.jpg
 imageAlt: Almond Flour Shortbread
 source:
@@ -40,37 +40,38 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
-    quantity: 80
-    unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+  - raw: 60 ml maple syrup
+    quantity: 60
+    unit: ml
+    item: maple syrup
+    grams: 81.2
+    milliliters: 60
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 123
-    energyKj: 515
+    energyKcal: 122
+    energyKj: 510
     protein_g: 2.5
     fat_g: 9.9
     satFat_g: 1.1
-    carbs_g: 7.1
+    carbs_g: 6.7
     fiber_g: 1.1
-    sugar_g: 3.1
+    sugar_g: 2.4
     sodium_mg: 1
-    availableCarb_g: 6
+    availableCarb_g: 5.5
   glycemic:
-    gi: 55
+    gi: 52
     gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -81,26 +82,26 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
-    nr: 36.1
-    lim: 8.8
+    nrf: 29
+    nr: 36.8
+    lim: 7.8
     penalties:
-      satFat: 4.3
-      freeSugar: 4.4
-      sodium: 0
+      satFat: 4.4
+      freeSugar: 3.4
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "almond flour"
         pct: 50
       - name: "extra virgin olive oil"
-        pct: 32
+        pct: 33
       - name: "brown rice flour"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 22
-    manganese: 14
+    manganese: 18
     copper: 12
   processing:
     minimallyProcessedPct: 100
@@ -108,19 +109,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.277
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.247
     ratios:
       oligos: 0.247
-      fructose: 1.153
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.06
       gos_g: 0.014
-      excessFructose_g: 0.173
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -128,7 +129,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -144,7 +144,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Beat the olive oil and honey in a bowl for 1–2 minutes with an electric whisk or a wooden spoon.
+1. Beat the olive oil and maple syrup in a bowl for 1–2 minutes with an electric whisk or a wooden spoon.
 2. Add the rice flour and almond flour and mix slowly until a loose dough forms, then bring it together into a ball with your hands.
 3. Wrap the dough in baking paper and chill it for at least an hour, or overnight.
 4. Heat the oven to 175 °C and line a large baking tray with baking paper.

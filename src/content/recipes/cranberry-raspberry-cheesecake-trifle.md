@@ -25,14 +25,14 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 223 g honey, divided
+  - raw: 297 g superfine sugar, divided
     group: Angel Food Cake
-    quantity: 223
+    quantity: 297
     unit: g
-    item: honey
+    item: superfine sugar
     note: divided
-    grams: 223
-    fdcId: 169640
+    grams: 297
+    fdcId: 92009002
     matchConfidence: high
     cooking: baked
   - raw: 360 ml egg whites (about 10 large eggs), at room temperature
@@ -104,13 +104,13 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 334 g honey
+  - raw: 445 g sugar
     group: Cranberry Raspberry Filling
-    quantity: 334
+    quantity: 445
     unit: g
-    item: honey
-    grams: 334
-    fdcId: 169640
+    item: sugar
+    grams: 445
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 1 cinnamon stick (7.5 cm)
@@ -150,13 +150,13 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: raw
-  - raw: 74 g honey
+  - raw: 99 g sugar
     group: Cheesecake Filling
-    quantity: 74
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp ground cinnamon
@@ -181,79 +181,79 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1049
-    protein_g: 5.2
+    energyKcal: 308
+    energyKj: 1289
+    protein_g: 5.1
     fat_g: 12.1
     satFat_g: 5.9
-    carbs_g: 32.3
+    carbs_g: 45.7
     fiber_g: 1.9
-    sugar_g: 24.7
-    sodium_mg: 119
-    availableCarb_g: 30.4
+    sugar_g: 38.1
+    sodium_mg: 118
+    availableCarb_g: 43.8
   glycemic:
-    gi: 58
-    gl: 18
+    gi: 62
+    gl: 27
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 66
   nutriScore:
     grade: D
-    points: 12
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -8.1
-    nr: 23.1
-    lim: 31.1
+    nrf: -15.8
+    nr: 18.3
+    lim: 34
     penalties:
-      satFat: 11.8
-      freeSugar: 17.2
-      sodium: 2.1
+      satFat: 9.6
+      freeSugar: 22.7
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "cream cheese"
-        pct: 39
-      - name: "honey"
         pct: 32
-      - name: "plant-based cooking cream"
-        pct: 11
+      - name: "sugar"
+        pct: 28
+      - name: "superfine sugar"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 18
+    manganese: 17
     vitE: 12
-    riboflavin: 12
+    riboflavin: 11
     vitA: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 50.1
-    ultraProcessedPct: 10.6
+    minimallyProcessedPct: 59.4
+    ultraProcessedPct: 8.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 10.154
+    load: 1.39
     ratios:
       oligos: 0.384
-      fructose: 9.405
+      fructose: 0.308
       polyols: 0.047
       lactose: 1.02
     perServing:
       fructan_g: 0.015
       gos_g: 0.063
-      excessFructose_g: 1.411
+      excessFructose_g: 0.046
       lactose_g: 1.02
       sorbitol_g: 0
       mannitol_g: 0.009
@@ -261,7 +261,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -281,11 +280,11 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Angel food cake: heat the oven to 180°C and have ready an ungreased 25 cm two-piece tube pan. Whisk the flour with half the superfine honey (149 g); set aside.
-2. In a clean, grease-free bowl, whisk the egg whites on medium-high until foamy, add the cream of tartar and keep whisking to soft peaks. Rain in the rest of the honey and whisk to firm peaks, then beat in both extracts.
+1. Angel food cake: heat the oven to 180°C and have ready an ungreased 25 cm two-piece tube pan. Whisk the flour with half the superfine sugar (149 g); set aside.
+2. In a clean, grease-free bowl, whisk the egg whites on medium-high until foamy, add the cream of tartar and keep whisking to soft peaks. Rain in the rest of the sugar and whisk to firm peaks, then beat in both extracts.
 3. Fold the dry mixture into the meringue with a large balloon whisk in three additions, working gently so the batter keeps its air. Spoon it into the pan and level the top. Bake for 30 to 40 minutes, until a skewer comes out clean, then turn the pan upside down at once and let the cake cool completely hanging upside down (over the neck of a bottle if the pan has no feet). Loosen the outer and inner edges with a thin knife, unmould, and cut into 5 cm cubes.
-4. Compote: in a large non-reactive pot, stir together the cranberries, raspberries, water, honey, cinnamon stick and orange zest. Cover, bring to the boil over medium heat, then lower the heat and simmer for about 20 minutes, until most cranberries have burst and the mixture has thickened but still pours; it sets much more as it cools. Fish out the cinnamon stick and zest. The compote keeps for 2 days in the fridge; bring it back to room temperature and stir it loose before using.
-5. Cream filling: just before assembling, beat the cream cheese, cream, honey, cinnamon and cloves in a large bowl (a stand mixer with the whisk helps with this volume), starting slow and building to high, until thick and spoonable. Stop before it turns lumpy.
+4. Compote: in a large non-reactive pot, stir together the cranberries, raspberries, water, sugar, cinnamon stick and orange zest. Cover, bring to the boil over medium heat, then lower the heat and simmer for about 20 minutes, until most cranberries have burst and the mixture has thickened but still pours; it sets much more as it cools. Fish out the cinnamon stick and zest. The compote keeps for 2 days in the fridge; bring it back to room temperature and stir it loose before using.
+5. Cream filling: just before assembling, beat the cream cheese, cream, sugar, cinnamon and cloves in a large bowl (a stand mixer with the whisk helps with this volume), starting slow and building to high, until thick and spoonable. Stop before it turns lumpy.
 6. Assemble in a 3.3 litre trifle bowl: a layer of cake cubes, then enough compote to cover them, then a generous layer of cream filling. Repeat until everything is used, finishing with compote and a few decorative spoonfuls of cream on top. It is ready now but better after at least 4 hours in the fridge. Any spare compote can be served like cranberry sauce.
 7. To make ahead, finish with the compote layer and hold back some cream filling. Cover and chill for up to 8 hours, then stir the reserved filling smooth and spoon it on top just before serving. Scoop deep so every portion gets all the layers.
 8. Trifle bowls vary in size; a slightly small one filled to the brim looks best, and any extra can go into a few individual glasses.

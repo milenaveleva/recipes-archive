@@ -140,14 +140,14 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 1 tsp sugar
     group: Dipping sauce
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: sugar
+    grams: 4.6
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: pinch of red chilli flakes
@@ -162,24 +162,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 255
-    energyKj: 1067
-    protein_g: 16.9
+    energyKcal: 254
+    energyKj: 1063
+    protein_g: 16.8
     fat_g: 12.5
     satFat_g: 1.8
-    carbs_g: 23.6
+    carbs_g: 23.3
     fiber_g: 4
-    sugar_g: 3.7
+    sugar_g: 3.4
     sodium_mg: 269
-    availableCarb_g: 19.6
+    availableCarb_g: 19.3
   glycemic:
     gi: 39
-    gl: 8
+    gl: 7
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 8
+    measuredGiPct: 6
   nutriScore:
     grade: A
     points: -6
@@ -187,23 +187,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
     score: 7
     band: high
-    nrf: 64.4
-    nr: 73.8
-    lim: 9.4
+    nrf: 64.9
+    nr: 74.1
+    lim: 9.2
     penalties:
       satFat: 3.5
-      freeSugar: 1.3
+      freeSugar: 1
       sodium: 4.6
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 49
+        pct: 50
       - name: "rice paper wrappers"
         pct: 24
       - name: "extra virgin olive oil"
@@ -214,7 +214,7 @@ nutrition:
     vitK: 99
     manganese: 62
     calcium: 52
-    copper: 44
+    copper: 43
     selenium: 28
     vitC: 26
     iron: 20
@@ -226,24 +226,24 @@ nutrition:
     folate: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 49.8
+    minimallyProcessedPct: 49.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.395
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.922
     ratios:
       oligos: 0.708
-      fructose: 0.896
+      fructose: 0.282
       polyols: 0.146
       lactose: 0
     perServing:
       fructan_g: 0.052
       gos_g: 0.157
-      excessFructose_g: 0.134
+      excessFructose_g: 0.042
       lactose_g: 0
       sorbitol_g: 0.021
       mannitol_g: 0.038
@@ -251,7 +251,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -277,6 +276,6 @@ createdAt: "2026-12-22"
 1. Rub the kale ribbons with the olive oil and lime juice in a bowl until they wilt slightly.
 2. Lay the tofu sticks on a plate, drizzle with the sesame oil and turn them so they are evenly coated.
 3. Set out the cucumber, mint and coriander in separate piles so everything is within reach.
-4. Stir the lime juice, water, rice vinegar, soy sauce, honey and chilli together and divide the sauce between four small dipping bowls.
+4. Stir the lime juice, water, rice vinegar, soy sauce, sugar and chilli together and divide the sauce between four small dipping bowls.
 5. Fill a wide shallow dish with just-boiled water. Dip one wrapper at a time for about a minute until pliable, lift it out, let it drip and lay it on a board.
 6. Arrange some of each filling in a line across the middle, fold the sides in, then roll it up from the bottom into a snug parcel. Repeat with the rest and serve with the sauce.

@@ -1,6 +1,6 @@
 ---
-title: Honey Tahini Dressing
-description: A creamy, garlic-free tahini dressing loosened with lemon juice and water, with a little honey and a pinch of chilli.
+title: Maple Tahini Dressing
+description: A creamy, garlic-free tahini dressing loosened with lemon juice and water, with a little maple syrup and a pinch of chilli.
 imageUrl: https://desireerd.com/wp-content/uploads/2022/10/Tahini-Dressing.jpg
 imageAlt: Honey Tahini Dressing
 source:
@@ -41,12 +41,13 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 30 g honey
-    quantity: 30
-    unit: g
-    item: honey
+  - raw: 1½ tbsp maple syrup
+    quantity: 1.5
+    unit: tbsp
+    item: maple syrup
     grams: 30
-    fdcId: 169640
+    milliliters: 22.1802
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
@@ -69,27 +70,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 169
-    energyKj: 708
+    energyKcal: 166
+    energyKj: 694
     protein_g: 3.6
     fat_g: 13
     satFat_g: 1.8
-    carbs_g: 12.2
+    carbs_g: 11.1
     fiber_g: 1.9
-    sugar_g: 6.6
-    sodium_mg: 15
-    availableCarb_g: 10.3
+    sugar_g: 4.9
+    sodium_mg: 16
+    availableCarb_g: 9.2
   glycemic:
-    gi: 44
-    gl: 5
+    gi: 38
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 55
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -100,27 +101,28 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10
-    nr: 23.4
-    lim: 13.4
+    nrf: 12.7
+    nr: 24.4
+    lim: 11.7
     penalties:
-      satFat: 5.4
-      freeSugar: 7.6
+      satFat: 5.5
+      freeSugar: 5.8
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 67
+        pct: 69
       - name: "extra virgin olive oil"
         pct: 18
-      - name: "honey"
-        pct: 13
+      - name: "maple syrup"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 37
+    copper: 36
     thiamin: 22
-    manganese: 13
+    manganese: 22
+    riboflavin: 15
     phosphorus: 12
   processing:
     minimallyProcessedPct: 100
@@ -128,19 +130,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 3.293
+    load: 1.247
     ratios:
       oligos: 1.197
-      fructose: 2.694
+      fructose: 0.099
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.157
       gos_g: 0.2
-      excessFructose_g: 0.404
+      excessFructose_g: 0.015
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -148,7 +150,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
@@ -162,6 +163,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the tahini, water, lemon juice, honey, olive oil and chilli flakes with a stick blender in a wide jar, or whisk them in a small bowl, until smooth.
+1. Blend the tahini, water, lemon juice, maple syrup, olive oil and chilli flakes with a stick blender in a wide jar, or whisk them in a small bowl, until smooth.
 2. Keep it in a jar in the fridge until needed.
 3. It thickens as it chills; whisk in a splash of water or lemon juice to loosen it again.

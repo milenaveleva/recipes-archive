@@ -25,14 +25,14 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
-  - raw: 2 tsp honey
+  - raw: 2 tsp sugar
     group: Rice
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: sugar
+    grams: 9.2
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 60 ml rice vinegar
@@ -65,15 +65,15 @@ ingredients:
     fdcId: 9000181
     matchConfidence: high
     cooking: raw
-  - raw: 2 tsp honey, for the marinade
+  - raw: 2 tsp maple syrup, for the marinade
     group: Salmon
     quantity: 2
     unit: tsp
-    item: honey
+    item: maple syrup
     note: for the marinade
-    grams: 14.1
+    grams: 13.3
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 300 g sashimi-grade salmon, cut into 2 cm cubes
@@ -128,24 +128,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 517
-    energyKj: 2165
+    energyKcal: 514
+    energyKj: 2149
     protein_g: 24.1
     fat_g: 13.9
     satFat_g: 3.2
-    carbs_g: 74.5
+    carbs_g: 73.2
     fiber_g: 4.3
-    sugar_g: 8.7
+    sugar_g: 7.2
     sodium_mg: 597
-    availableCarb_g: 70.1
+    availableCarb_g: 68.9
   glycemic:
     gi: 65
-    gl: 46
+    gl: 45
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: 0
@@ -157,25 +157,25 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.7
-    nr: 36.1
-    lim: 10.4
+    nrf: 26.5
+    nr: 36.4
+    lim: 9.9
     penalties:
       satFat: 3.1
-      freeSugar: 2.2
-      sodium: 5
+      freeSugar: 1.7
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "brown rice"
         pct: 57
       - name: "sashimi-grade salmon"
-        pct: 29
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 144
+    manganese: 148
     magnesium: 39
     copper: 32
     vitB6: 30
@@ -186,28 +186,29 @@ nutrition:
     phosphorus: 21
     vitC: 20
     zinc: 20
-    iron: 16
     vitK: 15
+    iron: 15
     potassium: 15
+    riboflavin: 11
   processing:
     minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.284
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.845
     ratios:
       oligos: 0.509
-      fructose: 2.76
+      fructose: 0.321
       polyols: 0.269
       lactose: 0
     perServing:
       fructan_g: 0.058
       gos_g: 0.093
-      excessFructose_g: 0.414
+      excessFructose_g: 0.048
       lactose_g: 0
       sorbitol_g: 0.044
       mannitol_g: 0.064
@@ -215,7 +216,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -236,7 +236,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the rice following the packet instructions. Stir the first measure of honey into half of the rice vinegar, then mix it through the rice once it has cooled a little and leave it to cool completely.
-2. Whisk the soy sauce, wasabi, the second measure of honey and the remaining vinegar in a large bowl. Add the salmon, turn it gently to coat, cover and chill for at least 15 minutes.
+1. Cook the rice following the packet instructions. Stir the first measure of sugar into half of the rice vinegar, then mix it through the rice once it has cooled a little and leave it to cool completely.
+2. Whisk the soy sauce, wasabi, the second measure of maple syrup and the remaining vinegar in a large bowl. Add the salmon, turn it gently to coat, cover and chill for at least 15 minutes.
 3. Share the rice between four bowls, spoon the salmon and its marinade on top, arrange the radish, cucumber and cabbage alongside and sprinkle with sesame seeds.
 4. Shelled edamame, grated carrot, spring onion greens or cubes of firm tofu all make good extra toppings.

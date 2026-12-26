@@ -45,14 +45,14 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
-  - raw: 1½ tsp honey
+  - raw: 1 1/2 tsp maple syrup
     group: Vinaigrette
     quantity: 1.5
     unit: tsp
-    item: honey
-    grams: 10.6
+    item: maple syrup
+    grams: 10
     milliliters: 7.39338
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -95,23 +95,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 76
-    energyKj: 319
+    energyKj: 316
     protein_g: 0.9
     fat_g: 5.4
     satFat_g: 0.7
-    carbs_g: 6.7
+    carbs_g: 6.5
     fiber_g: 2
-    sugar_g: 4.2
+    sugar_g: 3.9
     sodium_mg: 66
-    availableCarb_g: 4.7
+    availableCarb_g: 4.4
   glycemic:
-    gi: 53
+    gi: 51
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 54
   nutriScore:
     grade: A
     points: -2
@@ -119,19 +119,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 79.9
-    nr: 91.4
-    lim: 11.5
+    nrf: 81.8
+    nr: 92.6
+    lim: 10.8
     penalties:
-      satFat: 4.9
-      freeSugar: 2.9
+      satFat: 5
+      freeSugar: 2
       sodium: 3.8
     coverage: 1
     energySources:
@@ -147,6 +147,7 @@ nutrition:
     vitK: 62
     vitA: 26
     vitC: 17
+    manganese: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -156,16 +157,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.637
+    load: 5.179
     ratios:
       oligos: 0.285
-      fructose: 5.158
+      fructose: 4.7
       polyols: 0.336
       lactose: 0
     perServing:
       fructan_g: 0.053
       gos_g: 0.005
-      excessFructose_g: 0.774
+      excessFructose_g: 0.705
       lactose_g: 0
       sorbitol_g: 0.089
       mannitol_g: 0.045
@@ -173,7 +174,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -196,7 +196,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Whisk or shake the oil, vinegar, mustard and honey together, season with pepper and set aside.
+1. Whisk or shake the oil, vinegar, mustard and maple syrup together, season with pepper and set aside.
 2. Wash the kale thoroughly, strip out any tough stems and dry it well. Chop it very finely, most easily by pulsing in a food processor with the metal blade, and tip it into a large bowl.
 3. Fit the processor with the grating disc and shred the carrots and apple. Add them to the kale and toss with tongs until evenly mixed.
 4. Dress lightly with the vinaigrette (there will be some left over) and serve. Dressed, it keeps in the fridge for 2 days; if you expect leftovers, dress only what you will eat.

@@ -1,6 +1,6 @@
 ---
 title: Quinoa Porridge with Blueberry Compote
-description: Quinoa simmered in almond milk until soft, partly blended for a creamy texture and sweetened with honey and vanilla, topped with a warm blueberry compote.
+description: Quinoa simmered in almond milk until soft, partly blended for a creamy texture and sweetened with maple syrup and vanilla, topped with a warm blueberry compote.
 imageUrl: https://desireerd.com/wp-content/uploads/2024/01/QuiniaPorridge-7698-Edit-e1705951382726.jpg
 imageAlt: Quinoa Porridge with Blueberry Compote
 source:
@@ -35,13 +35,14 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
-  - raw: 40 g honey
+  - raw: 2 tbsp maple syrup
     group: Porridge
-    quantity: 40
-    unit: g
-    item: honey
+    quantity: 2
+    unit: tbsp
+    item: maple syrup
     grams: 40
-    fdcId: 169640
+    milliliters: 29.5736
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp vanilla extract
@@ -74,13 +75,14 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 20 g honey
+  - raw: 1 tbsp maple syrup
     group: Blueberry compote
-    quantity: 20
-    unit: g
-    item: honey
+    quantity: 1
+    unit: tbsp
+    item: maple syrup
     grams: 20
-    fdcId: 169640
+    milliliters: 14.7868
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp vanilla extract
@@ -105,90 +107,90 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1709
+    energyKcal: 402
+    energyKj: 1681
     protein_g: 12.6
     fat_g: 7.6
     satFat_g: 0.8
-    carbs_g: 76.2
+    carbs_g: 73.9
     fiber_g: 7.4
-    sugar_g: 22.8
-    sodium_mg: 194
-    availableCarb_g: 68.7
+    sugar_g: 19.5
+    sodium_mg: 195
+    availableCarb_g: 66.5
   glycemic:
-    gi: 53
-    gl: 36
+    gi: 52
+    gl: 34
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 4
-    band: low
-    nrf: 30.1
-    nr: 39.1
-    lim: 9.1
+    score: 5
+    band: moderate
+    nrf: 32.6
+    nr: 40.2
+    lim: 7.6
     penalties:
       satFat: 1
-      freeSugar: 6
+      freeSugar: 4.5
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 70
-      - name: "honey"
-        pct: 11
+        pct: 71
       - name: "almond milk"
+        pct: 10
+      - name: "maple syrup"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 84
+    manganese: 103
     copper: 60
     magnesium: 41
+    riboflavin: 36
     phosphorus: 30
     folate: 27
-    zinc: 25
+    zinc: 27
     vitE: 24
-    vitB6: 24
-    riboflavin: 22
+    vitB6: 23
+    thiamin: 22
     iron: 22
-    thiamin: 21
+    potassium: 13
     selenium: 13
     choline: 12
-    potassium: 12
     pantothenicAcid: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 90.2
-    ultraProcessedPct: 9.8
+    minimallyProcessedPct: 90.1
+    ultraProcessedPct: 9.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 6.513
+    load: 1.743
     ratios:
       oligos: 1.442
-      fructose: 5.532
+      fructose: 0.342
       polyols: 0.26
       lactose: 0
     perServing:
       fructan_g: 0.168
       gos_g: 0.264
-      excessFructose_g: 0.83
+      excessFructose_g: 0.051
       lactose_g: 0
       sorbitol_g: 0.029
       mannitol_g: 0.075
@@ -219,7 +221,7 @@ createdAt: "2026-12-22"
 
 1. Bring the almond milk to the boil in a medium saucepan over medium heat. Stir in the quinoa, turn the heat to medium-low and partly cover.
 2. Simmer for about 15 minutes, stirring from time to time, until the quinoa is tender; keep the heat moderate, as it boils over easily.
-3. For the compote, put the blueberries and water in a small pan over medium heat once the quinoa is simmering, and cook for about 10 minutes, pressing some of the berries as they soften. Off the heat, stir in the honey, vanilla and lemon juice.
-4. Take the quinoa off the heat, stir in the honey and vanilla, then blend a third to a half of it with a stick blender so the rest is held in a creamy base.
+3. For the compote, put the blueberries and water in a small pan over medium heat once the quinoa is simmering, and cook for about 10 minutes, pressing some of the berries as they soften. Off the heat, stir in the maple syrup, vanilla and lemon juice.
+4. Take the quinoa off the heat, stir in the maple syrup and vanilla, then blend a third to a half of it with a stick blender so the rest is held in a creamy base.
 5. Spoon into bowls and top with the warm compote.
 6. To reheat a portion, warm it in a small pan over medium heat with a splash of water or almond milk, stirring, for about 5 minutes.

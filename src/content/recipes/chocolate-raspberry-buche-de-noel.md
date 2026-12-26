@@ -55,14 +55,14 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 112 g honey, divided
+  - raw: 149 g sugar, divided
     group: Sponge cake
-    quantity: 112
+    quantity: 149
     unit: g
-    item: honey
+    item: sugar
     note: divided
-    grams: 112
-    fdcId: 169640
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1½ tsp baking powder
@@ -158,24 +158,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1645
+    energyKcal: 403
+    energyKj: 1686
     protein_g: 6
     fat_g: 29.3
     satFat_g: 9.9
-    carbs_g: 27.1
+    carbs_g: 29.4
     fiber_g: 4.4
-    sugar_g: 12.9
+    sugar_g: 15.3
     sodium_mg: 56
-    availableCarb_g: 22.7
+    availableCarb_g: 25.1
   glycemic:
-    gi: 51
-    gl: 12
+    gi: 53
+    gl: 13
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: D
     points: 14
@@ -189,17 +189,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.7
-    nr: 31
-    lim: 19.2
+    nrf: 10.2
+    nr: 30.2
+    lim: 19.9
     penalties:
-      satFat: 12.6
-      freeSugar: 6
+      satFat: 12.3
+      freeSugar: 7
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "dark chocolate (about 66 %)"
-        pct: 50
+        pct: 49
       - name: "plant-based cooking cream"
         pct: 17
       - name: "canola oil"
@@ -216,24 +216,24 @@ nutrition:
     zinc: 15
     selenium: 10
   processing:
-    minimallyProcessedPct: 32.2
-    ultraProcessedPct: 67.8
+    minimallyProcessedPct: 33.9
+    ultraProcessedPct: 66.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.367
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.104
     ratios:
       oligos: 0.971
-      fructose: 1.846
+      fructose: 0.231
       polyols: 0.035
       lactose: 0
     perServing:
       fructan_g: 0.038
       gos_g: 0.159
-      excessFructose_g: 0.277
+      excessFructose_g: 0.035
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.007
@@ -241,7 +241,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -261,8 +260,8 @@ createdAt: "2026-12-25"
 
 1. At least a day ahead, make the filling: heat the 720 ml cream in a saucepan over medium heat until it boils, take it off the heat and scatter in the 340 g chopped chocolate. Cover and leave for 5 minutes, then stir slowly until smooth; if some pieces stay solid, set the pan over the lowest heat and stir until they melt. Let it cool, then chill it in a sealed container overnight or for up to 3 days.
 2. For the sponge, heat the oven to 180 °C with a rack in the centre. Line a 46 × 33 cm rimmed baking sheet with baking paper, grease the paper and dust it lightly with flour, knocking off the excess.
-3. Keep back about 1 tbsp of the honey. Whisk the rest with the flour and baking powder in a small bowl. In another bowl whisk the egg yolks, oil, water and vanilla, then whisk in the dry mixture until the batter is smooth.
-4. In a clean, grease-free mixer bowl with the whisk attachment, beat the egg whites with the cream of tartar on medium-low for about a minute until frothy. Turn the speed up and beat to soft peaks, adding the reserved honey; stop while the peaks are still soft. Fold a big spoonful of the whites into the yolk batter to loosen it, then fold in the rest. Spread the batter evenly over the sheet with an offset spatula and tap the tray on the counter to knock out large bubbles.
+3. Keep back about 1 tbsp of the sugar. Whisk the rest with the flour and baking powder in a small bowl. In another bowl whisk the egg yolks, oil, water and vanilla, then whisk in the dry mixture until the batter is smooth.
+4. In a clean, grease-free mixer bowl with the whisk attachment, beat the egg whites with the cream of tartar on medium-low for about a minute until frothy. Turn the speed up and beat to soft peaks, adding the reserved sugar; stop while the peaks are still soft. Fold a big spoonful of the whites into the yolk batter to loosen it, then fold in the rest. Spread the batter evenly over the sheet with an offset spatula and tap the tray on the counter to knock out large bubbles.
 5. Bake for 12 to 15 minutes, until lightly golden and springy in the middle; overbaking makes the sponge crack when rolled. Meanwhile wet a clean linen tea towel. Lay the towel over the hot sponge, put a rack on top and flip everything over, lift off the tray and peel away the paper. After a few minutes, while the sponge is still a little warm, roll it up from one long side, using the towel to guide it but keeping the towel outside the roll. Leave it seam down on the rack until cold; well wrapped, it keeps at room temperature for about a day.
 6. For the dark ganache, bring the 360 ml cream to the boil, take it off the heat and add the 455 g chopped chocolate. Cover for 5 minutes, then stir gently until smooth, warming it briefly over very low heat if needed. Whisk in the olive oil. Let it cool until it is as thick as frosting; stirring it over a bowl of iced water speeds this up.
 7. Get everything ready, including a flat platter long enough for the log and a branch. Beat the chilled filling with an electric mixer just until it holds enough body to spread; it turns grainy if beaten too long.

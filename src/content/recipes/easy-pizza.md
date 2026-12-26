@@ -65,14 +65,14 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: ½ tsp honey
+  - raw: 1/8 tsp sugar
     group: Pizza Dough
-    quantity: 0.5
+    quantity: 0.125
     unit: tsp
-    item: honey
-    grams: 0.4
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 0.6
+    milliliters: 0.616115
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 360 ml warm water
@@ -138,7 +138,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 609
-    energyKj: 2547
+    energyKj: 2548
     protein_g: 22.5
     fat_g: 21
     satFat_g: 7.9
@@ -215,16 +215,16 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.193
+    load: 1.176
     ratios:
       oligos: 0.758
-      fructose: 0.174
+      fructose: 0.14
       polyols: 0.067
       lactose: 0.63
     perServing:
       fructan_g: 0.105
       gos_g: 0.079
-      excessFructose_g: 0.026
+      excessFructose_g: 0.021
       lactose_g: 0.63
       sorbitol_g: 0.013
       mannitol_g: 0
@@ -232,7 +232,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -250,7 +249,7 @@ updatedAt: "2026-12-25"
 ## Method
 
 1. Oil two heavy rimmed half-sheet pans generously, lay a piece of parchment cut to size over the oil in each, and dust the parchment lightly with flour.
-2. By hand: in a large bowl, whisk the flour, yeast, baking powder, xanthan gum and honey until evenly mixed. Add the warm water, vinegar and 2 teaspoons of the oil, stir with a strong wooden spoon into a wet dough, then beat hard until it is a soft, rather wet batter with a bit of stretch.
+2. By hand: in a large bowl, whisk the flour, yeast, baking powder, xanthan gum and sugar until evenly mixed. Add the warm water, vinegar and 2 teaspoons of the oil, stir with a strong wooden spoon into a wet dough, then beat hard until it is a soft, rather wet batter with a bit of stretch.
 3. With a stand mixer: blend the same dry ingredients on low with the paddle, add the water, vinegar and 2 teaspoons of oil, mix on low-medium until it comes together, then beat on medium-high until soft, wet and slightly elastic.
 4. Split the dough in two and scrape each half into the middle of a lined pan as a rounded heap. With oiled hands, smooth each heap into a squat ball. Press plastic wrap directly onto the dough and leave it somewhere warm and draught-free for 1 hour to rise.
 5. While it rises, cook the pepper slices in a little oil until soft and let the sauce come to room temperature.

@@ -51,21 +51,21 @@ ingredients:
     fdcId: 167758
     matchConfidence: high
     cooking: boiled
-  - raw: 80 g honey
-    quantity: 80
+  - raw: 107 g light brown sugar
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp molasses
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: molasses
+    grams: 42.1
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp apple cider vinegar
@@ -122,24 +122,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 91
-    energyKj: 381
+    energyKcal: 103
+    energyKj: 431
     protein_g: 0.7
     fat_g: 2.3
     satFat_g: 0.3
-    carbs_g: 18
-    fiber_g: 1.1
-    sugar_g: 14.9
-    sodium_mg: 186
-    availableCarb_g: 17
+    carbs_g: 20.6
+    fiber_g: 1
+    sugar_g: 17.6
+    sodium_mg: 187
+    availableCarb_g: 19.6
   glycemic:
-    gi: 58
-    gl: 10
+    gi: 61
+    gl: 12
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 0
   nutriScore:
     grade: C
     points: 9
@@ -147,50 +147,50 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -12.7
-    nr: 28
-    lim: 40.7
+    nrf: -13
+    nr: 28.2
+    lim: 41.2
     penalties:
-      satFat: 1.7
-      freeSugar: 30.2
-      sodium: 8.9
+      satFat: 1.5
+      freeSugar: 31.8
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "barbecue sauce"
-        pct: 39
-      - name: "honey"
+        pct: 35
+      - name: "light brown sugar"
         pct: 29
       - name: "garlic-infused olive oil"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 10
   processing:
-    minimallyProcessedPct: 60.6
-    ultraProcessedPct: 39.4
+    minimallyProcessedPct: 65.1
+    ultraProcessedPct: 34.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 4.672
+    load: 1.84
     ratios:
       oligos: 1.239
-      fructose: 4.049
+      fructose: 1.198
       polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.235
       gos_g: 0.013
-      excessFructose_g: 0.607
+      excessFructose_g: 0.18
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -221,7 +221,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Warm the oil in a large saucepan over medium heat, tilting the pan to coat the base. Cook the leek greens for 2 minutes or so, until soft but not coloured.
-2. Stir in the barbecue sauce, rhubarb, honey, molasses, vinegar, celery seeds, cumin, paprika and chipotle (up to 1 teaspoon for more heat), plus a few turns of pepper.
+2. Stir in the barbecue sauce, rhubarb, brown sugar, molasses, vinegar, celery seeds, cumin, paprika and chipotle (up to 1 teaspoon for more heat), plus a few turns of pepper.
 3. Cover, lower the heat and simmer for about 10 minutes, until the rhubarb has collapsed into the sauce. Taste and adjust the spices.
 4. Brush it on grilled fish, tofu or vegetables, or keep it in a jar in the fridge.
 5. For a larger, milder batch, add a second bottle of barbecue sauce with the same amount of rhubarb and spices; the result is just as good.

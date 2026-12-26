@@ -48,24 +48,25 @@ ingredients:
     fdcId: 170182
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp light corn syrup
     group: Candied Pecans
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: light corn syrup
+    grams: 20.6
     milliliters: 14.7868
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: baked
-  - raw: 1 tsp honey
+  - raw: 2 tsp sugar
     group: Candied Pecans
-    quantity: 1
+    quantity: 2
     unit: tsp
-    item: honey
-    grams: 6.3
-    milliliters: 4.92892
-    fdcId: 169640
+    item: sugar
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra-virgin olive oil
@@ -100,27 +101,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 87
-    energyKj: 363
-    protein_g: 1
+    energyKcal: 89
+    energyKj: 371
+    protein_g: 0.9
     fat_g: 6.9
     satFat_g: 0.8
-    carbs_g: 6.5
+    carbs_g: 6.7
     fiber_g: 1
-    sugar_g: 5.4
-    sodium_mg: 14
-    availableCarb_g: 5.4
+    sugar_g: 5.7
+    sodium_mg: 16
+    availableCarb_g: 5.7
   glycemic:
-    gi: 59
+    gi: 61
     gl: 3
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 54
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -131,17 +132,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
-    nr: 46
-    lim: 11.7
+    nrf: 33.6
+    nr: 45.8
+    lim: 12.2
     penalties:
-      satFat: 4.5
-      freeSugar: 6.5
-      sodium: 0.7
+      satFat: 4.4
+      freeSugar: 7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "pecan halves"
-        pct: 38
+        pct: 37
       - name: "extra-virgin olive oil"
         pct: 34
       - name: "grapefruit"
@@ -158,19 +159,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.611
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.568
     ratios:
       oligos: 0.476
-      fructose: 1.373
+      fructose: 0.183
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.096
       gos_g: 0.011
-      excessFructose_g: 0.206
+      excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -183,6 +184,8 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -195,7 +198,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Candied pecans (make ahead): heat the oven to 165°C (325°F) and grease a rimmed baking sheet. Fold the pecans with the honey and honey until coated, spread them out with space between them and bake for 20 to 25 minutes, stirring once, until glazed and golden. Let them cool completely.
+1. Candied pecans (make ahead): heat the oven to 165°C (325°F) and grease a rimmed baking sheet. Fold the pecans with the corn syrup and sugar until coated, spread them out with space between them and bake for 20 to 25 minutes, stirring once, until glazed and golden. Let them cool completely.
 2. Vinaigrette: shake the olive oil, vinegar and mustard together in a lidded jar.
 3. Trim both ends off the grapefruit and stand it on a board. Cut the peel and white pith away in strips from top to bottom, following the curve of the fruit.
 4. Hold the fruit over a salad bowl and cut along each side of the membranes so the segments drop into the bowl with their juice.

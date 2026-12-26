@@ -43,13 +43,13 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp honey
+  - raw: ¼ tsp caster sugar
     quantity: 0.25
     unit: tsp
-    item: honey
-    grams: 1.8
+    item: caster sugar
+    grams: 1
     milliliters: 1.23223
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: raw
   - raw: 4 tbsp extra virgin olive oil
@@ -78,15 +78,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 298
-    energyKj: 1246
+    energyKj: 1245
     protein_g: 7
     fat_g: 15.4
     satFat_g: 2.3
-    carbs_g: 36.4
+    carbs_g: 36.3
     fiber_g: 6.2
-    sugar_g: 4
+    sugar_g: 3.9
     sodium_mg: 338
-    availableCarb_g: 30.2
+    availableCarb_g: 30.1
   glycemic:
     gi: 56
     gl: 17
@@ -109,12 +109,12 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30
-    nr: 39
+    nrf: 30.1
+    nr: 39.1
     lim: 9
     penalties:
       satFat: 3.8
-      freeSugar: 0.3
+      freeSugar: 0.2
       sodium: 4.9
     coverage: 1
     energySources:
@@ -133,7 +133,7 @@ nutrition:
     magnesium: 14
     iron: 11
   processing:
-    minimallyProcessedPct: 48.1
+    minimallyProcessedPct: 48
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -141,16 +141,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.62
+    load: 1.501
     ratios:
       oligos: 1.025
-      fructose: 1.108
+      fructose: 0.952
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.179
       gos_g: 0.125
-      excessFructose_g: 0.166
+      excessFructose_g: 0.143
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -158,10 +158,10 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -175,6 +175,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the tomato, basil, vinegar, honey and 1 tbsp of the oil in a bowl and season with pepper.
+1. Mix the tomato, basil, vinegar, caster sugar and 1 tbsp of the oil in a bowl and season with pepper.
 2. Heat the grill to medium-high, lay the bread on a baking tray and toast for 1–2 minutes a side until golden.
 3. Put the toast on plates, drizzle with the remaining oil, spoon the tomato mixture over and serve.

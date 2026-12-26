@@ -23,12 +23,12 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 54 g honey
+  - raw: 54 g raw sugar
     quantity: 54
     unit: g
-    item: honey
+    item: raw sugar
     grams: 54
-    fdcId: 169640
+    fdcId: 170674
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -94,34 +94,34 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: baked
-  - raw: 72 g honey
+  - raw: 72 g pure maple syrup
     quantity: 72
     unit: g
-    item: honey
+    item: pure maple syrup
     grams: 72
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1285
-    protein_g: 10.7
+    energyKcal: 309
+    energyKj: 1295
+    protein_g: 10.6
     fat_g: 11.3
     satFat_g: 1.9
-    carbs_g: 42
-    fiber_g: 3.7
-    sugar_g: 21.2
-    sodium_mg: 259
-    availableCarb_g: 38.3
+    carbs_g: 41.8
+    fiber_g: 3.6
+    sugar_g: 20.4
+    sodium_mg: 260
+    availableCarb_g: 38.1
   glycemic:
-    gi: 63
+    gi: 62
     gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 79
   nutriScore:
     grade: C
     points: 3
@@ -135,59 +135,59 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.4
+    nrf: 25
     nr: 40.7
-    lim: 16.3
+    lim: 15.6
     penalties:
-      satFat: 3.2
-      freeSugar: 9.4
-      sodium: 3.7
+      satFat: 3.1
+      freeSugar: 8.8
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-wheat bread"
         pct: 34
       - name: "plant-based cooking cream"
         pct: 22
-      - name: "honey"
-        pct: 16
+      - name: "eggs"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 57
+    manganese: 67
     selenium: 34
     vitE: 28
-    copper: 24
-    vitC: 19
+    riboflavin: 24
+    copper: 23
+    vitC: 18
     thiamin: 18
-    riboflavin: 16
     pantothenicAcid: 15
     phosphorus: 15
+    zinc: 14
     niacin: 13
     choline: 13
-    zinc: 13
-    magnesium: 12
+    magnesium: 13
     vitB6: 11
     iron: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 34.4
-    ultraProcessedPct: 65.6
+    minimallyProcessedPct: 34.9
+    ultraProcessedPct: 65.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 10.539
+    load: 5.09
     ratios:
       oligos: 1.712
-      fructose: 9.681
+      fructose: 4.232
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.167
       gos_g: 0.252
-      excessFructose_g: 1.452
+      excessFructose_g: 0.635
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
@@ -195,7 +195,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -218,10 +217,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Lightly oil a baking dish about 17 × 28 cm and 5 cm deep.
-2. Whisk the eggs, 54 g honey, vanilla, cinnamon, oat milk and cream together in a bowl.
+2. Whisk the eggs, 54 g raw sugar, vanilla, cinnamon, oat milk and cream together in a bowl.
 3. Lay half the bread over the base of the dish, pour over half the custard and scatter with half the berries. Repeat with the remaining bread, custard and berries.
 4. Leave the dish at room temperature for about 30 minutes so the bread drinks up the custard. Heat the oven to 180 °C.
-5. Drizzle the remaining honey over the top and bake for 30–35 minutes, until set and golden.
+5. Drizzle the remaining maple syrup over the top and bake for 30–35 minutes, until set and golden.
 6. Let it settle for 15 minutes before cutting into portions; it is also good at room temperature or cold.
 7. Raspberries or cooked rhubarb can join or take over from the strawberries.
 8. Baked in 8 ramekins it makes individual puddings; start checking them a little earlier.

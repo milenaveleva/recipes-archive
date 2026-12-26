@@ -46,14 +46,14 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
-  - raw: 1½ tsp honey
+  - raw: 1 1/2 tsp maple syrup
     group: Vinaigrette
     quantity: 1.5
     unit: tsp
-    item: honey
-    grams: 10.6
+    item: maple syrup
+    grams: 10
     milliliters: 7.39338
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -124,27 +124,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 242
-    energyKj: 1013
+    energyKcal: 241
+    energyKj: 1010
     protein_g: 8
     fat_g: 18.2
     satFat_g: 5.4
-    carbs_g: 14.1
+    carbs_g: 13.8
     fiber_g: 3.4
-    sugar_g: 4.8
+    sugar_g: 4.5
     sodium_mg: 571
-    availableCarb_g: 10.7
+    availableCarb_g: 10.4
   glycemic:
-    gi: 44
-    gl: 5
+    gi: 43
+    gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 10
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -156,13 +156,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.6
-    nr: 42
-    lim: 22.4
+    nrf: 20
+    nr: 42.2
+    lim: 22.2
     penalties:
       satFat: 11.2
-      freeSugar: 0.9
-      sodium: 10.2
+      freeSugar: 0.6
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "feta"
@@ -170,13 +170,13 @@ nutrition:
       - name: "pecan halves"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 70
-    manganese: 37
-    riboflavin: 28
+    manganese: 39
+    riboflavin: 29
     copper: 22
     vitB12: 20
     vitC: 18
@@ -192,24 +192,24 @@ nutrition:
     magnesium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 68.6
+    minimallyProcessedPct: 68.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.975
+    load: 0.534
     ratios:
       oligos: 0.365
-      fructose: 0.586
+      fructose: 0.127
       polyols: 0.202
       lactose: 0.008
     perServing:
       fructan_g: 0.066
       gos_g: 0.04
-      excessFructose_g: 0.088
+      excessFructose_g: 0.019
       lactose_g: 0.008
       sorbitol_g: 0.05
       mannitol_g: 0.03
@@ -244,7 +244,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Cook the quinoa in plenty of boiling water until tender; drain.
-2. For the dressing, whisk or shake the oil, vinegar, mustard and honey together in a bowl or jar. Season with pepper and set aside.
+2. For the dressing, whisk or shake the oil, vinegar, mustard and maple syrup together in a bowl or jar. Season with pepper and set aside.
 3. Make sure the cooked quinoa has cooled completely.
 4. Wash the kale, strip out any tough ribs and pat the leaves dry. Chop them very finely, ideally by pulsing in a food processor until they look like fine confetti. Put them in a large bowl with the quinoa.
 5. Drop the green beans into a pot of boiling water for just a few minutes, until bright green and crisp-tender. Drain, cool them quickly under very cold water, drain again, pat dry and add to the bowl.

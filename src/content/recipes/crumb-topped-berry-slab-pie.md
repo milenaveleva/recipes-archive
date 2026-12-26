@@ -54,13 +54,13 @@ ingredients:
     fdcId: 171711
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Fruit Filling
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 32 g cornstarch
@@ -93,13 +93,14 @@ ingredients:
     fdcId: 171413
     matchConfidence: medium
     cooking: baked
-  - raw: 80 g honey
+  - raw: 107 g light brown sugar, packed
     group: Crumb Topping
-    quantity: 80
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    note: packed
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 54 g brown rice flour
@@ -132,56 +133,56 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 668
-    protein_g: 1.8
+    energyKcal: 175
+    energyKj: 732
+    protein_g: 1.7
     fat_g: 8.4
     satFat_g: 2.8
-    carbs_g: 20.7
+    carbs_g: 24.3
     fiber_g: 1.8
-    sugar_g: 8.1
+    sugar_g: 11.7
     sodium_mg: 50
-    availableCarb_g: 18.9
+    availableCarb_g: 22.5
   glycemic:
-    gi: 57
-    gl: 11
+    gi: 59
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 45
   nutriScore:
-    grade: C
-    points: 8
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 1.7
-    nr: 19
-    lim: 17.3
+    nrf: -2.8
+    nr: 17.2
+    lim: 20
     penalties:
-      satFat: 8.6
-      freeSugar: 7.4
-      sodium: 1.4
-    coverage: 0.66
+      satFat: 7.9
+      freeSugar: 10.8
+      sodium: 1.2
+    coverage: 0.67
     energySources:
       - name: "shortcrust pastry dough"
-        pct: 62
-      - name: "honey"
+        pct: 57
+      - name: "sugar"
         pct: 14
-      - name: "extra virgin olive oil"
+      - name: "light brown sugar"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 12
+    manganese: 11
     vitC: 10
   processing:
     minimallyProcessedPct: 100
@@ -189,19 +190,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.398
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.922
     ratios:
       oligos: 0.457
-      fructose: 3.143
+      fructose: 0.667
       polyols: 0.027
       lactose: 0
     perServing:
       fructan_g: 0.08
       gos_g: 0.057
-      excessFructose_g: 0.471
+      excessFructose_g: 0.1
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.005
@@ -234,7 +235,7 @@ createdAt: "2026-12-25"
 1. Have the pastry dough ready. Set a shelf in the middle of the oven, heat it to 190°C (375°F) and spray a 38 x 25 x 2.5 cm rimmed baking tray.
 2. Roll the dough into a rough rectangle on a lightly floured surface or between two sheets of baking paper and lay it in the tray; several pieces are fine, and gaps can be patched by pressing dough in with floured fingers. Chill for 15 minutes.
 3. Line the pastry with foil, fill with baking weights and bake for 12 minutes, until it is starting to set and the edges are pale golden.
-4. While it bakes, toss all the berries in a bowl with the honey, cornstarch and lemon juice. Leave for 5 to 10 minutes until juicy, then fold everything together again.
-5. Meanwhile make the crumble: heat the olive oil in a bowl in the microwave or in a small pan, whisk in the honey, then the flour, oats and cinnamon. Squeeze the mixture with your hands into clumps.
+4. While it bakes, toss all the berries in a bowl with the sugar, cornstarch and lemon juice. Leave for 5 to 10 minutes until juicy, then fold everything together again.
+5. Meanwhile make the crumble: heat the olive oil in a bowl in the microwave or in a small pan, whisk in the brown sugar, then the flour, oats and cinnamon. Squeeze the mixture with your hands into clumps.
 6. Spread the fruit and all its juice over the part-baked crust and scatter the crumble evenly on top.
 7. Bake for 35 to 40 minutes, until the crust edges and crumble are golden and the filling bubbles. Cool on a rack for about 10 minutes and serve warm or at room temperature. It is best on the day, but keeps overnight at room temperature loosely covered with foil.

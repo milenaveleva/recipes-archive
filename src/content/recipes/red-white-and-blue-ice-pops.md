@@ -24,15 +24,15 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: raw
-  - raw: 1 tbsp honey, divided
-    quantity: 1
+  - raw: 2 tbsp plus 2 tsp sugar, divided
+    quantity: 2
     unit: tbsp
-    item: honey
+    item: plus 2 tsp sugar
     note: divided
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
-    matchConfidence: high
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
+    matchConfidence: medium
     cooking: raw
   - raw: 20 ml lemon juice, divided
     quantity: 20
@@ -74,24 +74,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 60
-    energyKj: 251
+    energyKcal: 68
+    energyKj: 286
     protein_g: 0.7
     fat_g: 2.8
     satFat_g: 2.3
-    carbs_g: 9.5
+    carbs_g: 11.5
     fiber_g: 1.3
-    sugar_g: 7.2
+    sugar_g: 9.2
     sodium_mg: 2
-    availableCarb_g: 8.2
+    availableCarb_g: 10.2
   glycemic:
-    gi: 50
-    gl: 4
+    gi: 54
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: B
     points: 2
@@ -99,51 +99,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 5
-    band: moderate
-    nrf: 38.1
-    nr: 66.4
-    lim: 28.3
+    score: 4
+    band: low
+    nrf: 27.4
+    nr: 58.2
+    lim: 30.8
     penalties:
-      satFat: 19.3
-      freeSugar: 8.9
-      sodium: 0.2
+      satFat: 16.9
+      freeSugar: 13.7
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 40
+        pct: 35
+      - name: "plus 2 tsp sugar"
+        pct: 26
       - name: "blueberries"
-        pct: 27
-      - name: "honey"
-        pct: 16
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 23
     manganese: 13
   processing:
-    minimallyProcessedPct: 60.1
+    minimallyProcessedPct: 64.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.845
+    load: 0.437
     ratios:
       oligos: 0.09
-      fructose: 0.801
+      fructose: 0.392
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.022
       gos_g: 0.004
-      excessFructose_g: 0.32
+      excessFructose_g: 0.157
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -151,10 +151,10 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -166,7 +166,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Blend the strawberries with 1 tablespoon of the honey and 10 ml of the lemon juice until completely smooth. Push the purée through a fine sieve with a spatula, discard the seeds and pour it into 6 ice pop moulds. Freeze for about 30 minutes, until just set.
-2. Whisk the coconut milk with the vanilla and 2 teaspoons of the honey, pour it over the set strawberry layer and freeze for another 30 minutes.
-3. Blend the blueberries with the last tablespoon of honey and remaining lemon juice, sieve the purée and pour it on top. Push in the sticks and freeze for at least 6 hours, or overnight.
+1. Blend the strawberries with 1 tablespoon of the sugar and 10 ml of the lemon juice until completely smooth. Push the purée through a fine sieve with a spatula, discard the seeds and pour it into 6 ice pop moulds. Freeze for about 30 minutes, until just set.
+2. Whisk the coconut milk with the vanilla and 2 teaspoons of the sugar, pour it over the set strawberry layer and freeze for another 30 minutes.
+3. Blend the blueberries with the last tablespoon of sugar and remaining lemon juice, sieve the purée and pour it on top. Push in the sticks and freeze for at least 6 hours, or overnight.
 4. To unmould, dip the moulds briefly in hot water and slide the pops out.

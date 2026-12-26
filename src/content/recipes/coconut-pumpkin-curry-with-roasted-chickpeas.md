@@ -220,13 +220,13 @@ ingredients:
     fdcId: 169698
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp honey
+  - raw: 1 tsp sugar
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: sugar
+    grams: 4.6
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 96 g brown rice, dry
@@ -240,19 +240,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1640
+    energyKcal: 391
+    energyKj: 1636
     protein_g: 7.9
     fat_g: 18.4
     satFat_g: 5.8
-    carbs_g: 54.1
+    carbs_g: 53.8
     fiber_g: 8.5
-    sugar_g: 14
+    sugar_g: 13.7
     sodium_mg: 351
-    availableCarb_g: 45.6
+    availableCarb_g: 45.3
   glycemic:
     gi: 54
-    gl: 25
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
@@ -272,17 +272,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.2
-    nr: 62.5
-    lim: 12.3
+    nrf: 50.4
+    nr: 62.6
+    lim: 12.2
     penalties:
       satFat: 7.4
-      freeSugar: 1
+      freeSugar: 0.9
       sodium: 3.9
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 22
+        pct: 23
       - name: "olive oil"
         pct: 15
       - name: "kabocha squash"
@@ -308,24 +308,24 @@ nutrition:
     zinc: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 86.5
+    minimallyProcessedPct: 86.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.71
+    load: 6.105
     ratios:
       oligos: 4.076
-      fructose: 0.875
+      fructose: 0.261
       polyols: 3.797
       lactose: 0
     perServing:
       fructan_g: 0.732
       gos_g: 0.198
-      excessFructose_g: 0.131
+      excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0.046
       mannitol_g: 1.473
@@ -363,7 +363,7 @@ createdAt: "2026-12-22"
 5. Fry the spice paste and spring onion greens in a large frying pan over a medium heat for 1–2 minutes, until fragrant.
 6. Add the coconut milk, stock, soy sauce, bay leaf and tomato paste and stir well, then add the pumpkin and carrots. Bring to a simmer, lower the heat, cover and cook for about 20 minutes, stirring now and then and adding a splash of water if it gets too thick.
 7. When the vegetables are soft, mix the cornflour with 2 tablespoons of warm water and stir it in to thicken the sauce.
-8. Take the pan off the heat, remove the bay leaf and stir in the lime zest and juice, the honey and the roasted eggplant. Add more chilli if you like it hotter.
+8. Take the pan off the heat, remove the bay leaf and stir in the lime zest and juice, the sugar and the roasted eggplant. Add more chilli if you like it hotter.
 9. Serve the curry over the rice, scattered with the roasted chickpeas and coriander.
 10. Leftovers freeze well.
 11. Check that the coconut milk, ginger paste and stock contain no added inulin, onion or garlic.

@@ -24,12 +24,12 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 43 g natural cocoa powder, sifted
@@ -114,52 +114,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 286
-    energyKj: 1196
+    energyKcal: 307
+    energyKj: 1283
     protein_g: 3.9
     fat_g: 15.3
     satFat_g: 4
-    carbs_g: 37.2
-    fiber_g: 2.4
-    sugar_g: 9.2
-    sodium_mg: 104
-    availableCarb_g: 34.8
+    carbs_g: 42.2
+    fiber_g: 2.3
+    sugar_g: 14.3
+    sodium_mg: 103
+    availableCarb_g: 39.9
   glycemic:
-    gi: 60
-    gl: 21
+    gi: 61
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 72
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 0.79
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 4.4
-    nr: 20.3
-    lim: 15.8
+    nrf: -0.1
+    nr: 18.7
+    lim: 18.8
     penalties:
-      satFat: 6.9
-      freeSugar: 7.3
-      sodium: 1.6
-    coverage: 0.78
+      satFat: 6.5
+      freeSugar: 10.9
+      sodium: 1.5
+    coverage: 0.79
     energySources:
       - name: "semisweet chocolate chips"
-        pct: 31
-      - name: "canola oil"
-        pct: 24
+        pct: 29
       - name: "brown rice flour"
-        pct: 23
+        pct: 22
+      - name: "canola oil"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -168,24 +168,24 @@ nutrition:
     magnesium: 14
     vitE: 11
   processing:
-    minimallyProcessedPct: 67.6
-    ultraProcessedPct: 32.4
+    minimallyProcessedPct: 69.8
+    ultraProcessedPct: 30.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.711
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.516
     ratios:
       oligos: 0.066
-      fructose: 3.437
+      fructose: 0
       polyols: 0
       lactose: 0.483
     perServing:
       fructan_g: 0.005
       gos_g: 0.015
-      excessFructose_g: 0.516
+      excessFructose_g: 0
       lactose_g: 0.483
       sorbitol_g: 0
       mannitol_g: 0
@@ -219,7 +219,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 190°C with a rack in the middle. Grease 15 standard muffin cups, tops included, or about 40 mini cups, or line them with paper cases.
-2. Combine the dry ingredients (flour, cocoa, honey, espresso powder and baking soda) in a large bowl with a whisk, then mix in about three quarters of the chocolate chips.
+2. Combine the dry ingredients (flour, cocoa, sugar, espresso powder and baking soda) in a large bowl with a whisk, then mix in about three quarters of the chocolate chips.
 3. In another bowl, whisk the yogurt, milk, oil, egg and vanilla until smooth. Pour over the dry mixture and stir just until no dry patches remain.
 4. Fill the cups about three quarters full and scatter the remaining chips over the tops.
 5. Bake standard muffins for 20 to 25 minutes and minis for 15 to 18 minutes, until a toothpick from the centre comes out with a few moist crumbs.

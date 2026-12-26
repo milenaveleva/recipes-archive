@@ -55,13 +55,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 297 g honey
+  - raw: 396 g sugar
     group: Apple Cake
-    quantity: 297
+    quantity: 396
     unit: g
-    item: honey
-    grams: 297
-    fdcId: 169640
+    item: sugar
+    grams: 396
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp ground cinnamon
@@ -143,13 +143,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: 120 g honey
+  - raw: 160 g light brown sugar
     group: Glaze
-    quantity: 120
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp water
@@ -185,80 +185,80 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1318
-    protein_g: 3.6
+    energyKcal: 359
+    energyKj: 1504
+    protein_g: 3.5
     fat_g: 17.1
     satFat_g: 2.4
-    carbs_g: 39.4
+    carbs_g: 50
     fiber_g: 2.1
-    sugar_g: 19.8
+    sugar_g: 30.4
     sodium_mg: 71
-    availableCarb_g: 37.2
+    availableCarb_g: 47.8
   glycemic:
-    gi: 62
-    gl: 23
+    gi: 64
+    gl: 31
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 82
   nutriScore:
     grade: D
-    points: 11
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 0.6
-    nr: 16.2
-    lim: 15.6
+    nrf: -5.7
+    nr: 13.9
+    lim: 19.6
     penalties:
-      satFat: 3.8
-      freeSugar: 10.9
-      sodium: 1
+      satFat: 3.3
+      freeSugar: 15.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 27
       - name: "brown rice flour"
-        pct: 25
-      - name: "honey"
-        pct: 20
+        pct: 22
+      - name: "sugar"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 54
-    copper: 16
+    copper: 15
     vitE: 14
     vitB6: 11
     phosphorus: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 98.3
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 1.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 11.584
+    load: 4.37
     ratios:
       oligos: 0.225
-      fructose: 11.212
+      fructose: 3.998
       polyols: 0.259
       lactose: 0
     perServing:
       fructan_g: 0.041
       gos_g: 0.026
-      excessFructose_g: 1.682
+      excessFructose_g: 0.6
       lactose_g: 0
       sorbitol_g: 0.052
       mannitol_g: 0
@@ -292,9 +292,9 @@ createdAt: "2026-12-25"
 1. Stir the lemon juice into the milk and leave it at room temperature for a few minutes to sour and thicken slightly.
 2. Set a shelf in the centre of the oven and heat it to 160°C (325°F). Grease a 2.5 to 2.8 litre Bundt tin thoroughly.
 3. In a small bowl, whisk the flour, baking powder and baking soda together.
-4. With an electric mixer, beat the olive oil and honey in a large bowl until light, scraping the sides now and then. Mix in the cinnamon and vanilla, then add the eggs one by one, beating each in until the mixture is smooth.
+4. With an electric mixer, beat the olive oil and sugar in a large bowl until light, scraping the sides now and then. Mix in the cinnamon and vanilla, then add the eggs one by one, beating each in until the mixture is smooth.
 5. Add the flour mixture and the soured milk in alternating additions, beating until the batter is thick and even. Fold through the apples and nuts, spoon into the tin and level the surface.
 6. Bake for about an hour, until a bamboo skewer pushed into the cake comes out clean, then set the tin on a rack.
-7. Toward the end of the bake, prepare the glaze. In a small pan over medium heat, combine the honey, olive oil, water, cinnamon and vanilla, whisking now and then until the olive oil melts and the honey dissolves. As soon as it comes to the boil, remove it from the heat.
+7. Toward the end of the bake, prepare the glaze. In a small pan over medium heat, combine the brown sugar, olive oil, water, cinnamon and vanilla, whisking now and then until the olive oil melts and the sugar dissolves. As soon as it comes to the boil, remove it from the heat.
 8. Prick the warm cake all over in its tin with a skewer and pour the glaze evenly over it. After 15 minutes, turn the cake out onto the rack and let it cool fully.
 9. Serve it straight away, or keep it at room temperature under a cake cover for up to 2 days.

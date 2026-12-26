@@ -42,13 +42,13 @@ ingredients:
     fdcId: 170170
     matchConfidence: medium
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp pure maple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: pure maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp pumpkin pie spice
@@ -79,24 +79,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 723
+    energyKcal: 171
+    energyKj: 714
     protein_g: 2.8
     fat_g: 14.8
     satFat_g: 4.9
-    carbs_g: 10.7
+    carbs_g: 10
     fiber_g: 3.2
-    sugar_g: 5.3
+    sugar_g: 4.4
     sodium_mg: 3
-    availableCarb_g: 7.5
+    availableCarb_g: 6.8
   glycemic:
-    gi: 53
-    gl: 4
+    gi: 49
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 80
   nutriScore:
     grade: D
     points: 12
@@ -110,25 +110,25 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.6
-    nr: 33.1
-    lim: 17.5
+    nrf: 17
+    nr: 33.7
+    lim: 16.7
     penalties:
-      satFat: 14.1
-      freeSugar: 3.4
+      satFat: 14.3
+      freeSugar: 2.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pecans"
-        pct: 50
+        pct: 51
       - name: "desiccated coconut"
-        pct: 25
-      - name: "pumpkin seeds"
+        pct: 26
+      - name: "kabocha squash"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 41
+    manganese: 45
     copper: 27
     magnesium: 10
   processing:
@@ -137,19 +137,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.81
+    load: 2.587
     ratios:
       oligos: 0.94
-      fructose: 1.226
+      fructose: 0.004
       polyols: 2.114
       lactose: 0
     perServing:
       fructan_g: 0.193
       gos_g: 0.057
-      excessFructose_g: 0.184
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.423
@@ -175,7 +175,7 @@ createdAt: "2026-12-22"
 
 1. Peel, seed and chop the pumpkin, steam it until soft, then purée until smooth and leave to cool.
 2. Chop the pecans finely in a food processor and set half of them aside on a plate.
-3. Add the pumpkin purée, coconut, honey, spice and pumpkin seeds to the pecans left in the processor and blend until evenly mixed.
+3. Add the pumpkin purée, coconut, maple syrup, spice and pumpkin seeds to the pecans left in the processor and blend until evenly mixed.
 4. Roll about 2 tablespoons of mixture at a time into balls, then roll each one in the reserved pecans.
 5. Press a couple of pumpkin seeds onto each ball, set them on a lined tray and chill for an hour. They keep in an airtight container in the fridge for up to a week.
 6. For Halloween, use the pumpkin seeds as eyes to turn the balls into little bugs.

@@ -32,14 +32,15 @@ ingredients:
     fdcId: 173944
     matchConfidence: high
     cooking: raw
-  - raw: 60 ml honey
+  - raw: 60 ml light corn syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: light corn syrup
+    grams: 83.7
     milliliters: 60
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: raw
   - raw: 15 ml lime juice
     quantity: 15
@@ -71,24 +72,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 337
+    energyKcal: 80
+    energyKj: 336
     protein_g: 0.7
     fat_g: 3.5
     satFat_g: 3
-    carbs_g: 13.3
+    carbs_g: 12.8
     fiber_g: 0.9
-    sugar_g: 9.9
-    sodium_mg: 3
-    availableCarb_g: 12.4
+    sugar_g: 9.4
+    sodium_mg: 8
+    availableCarb_g: 11.9
   glycemic:
-    gi: 54
+    gi: 55
     gl: 7
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 7
@@ -102,42 +103,42 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.1
-    nr: 23.5
-    lim: 33.6
+    nrf: -6.7
+    nr: 25.9
+    lim: 32.7
     penalties:
-      satFat: 18.8
-      freeSugar: 14.7
-      sodium: 0.1
+      satFat: 18.9
+      freeSugar: 13.4
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
         pct: 33
       - name: "ripe bananas"
         pct: 33
-      - name: "honey"
+      - name: "light corn syrup"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 67.4
+    minimallyProcessedPct: 67.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.788
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.615
     ratios:
       oligos: 0.615
-      fructose: 2.481
+      fructose: 0.001
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.128
       gos_g: 0.006
-      excessFructose_g: 0.372
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -145,8 +146,8 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -159,7 +160,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Blend the coconut milk, banana, corn honey, lime juice and vanilla until completely smooth. Taste, add a touch more lime or honey if you want, then transfer to a sealed container.
+1. Blend the coconut milk, banana, corn syrup, lime juice and vanilla until completely smooth. Taste, add a touch more lime or syrup if you want, then transfer to a sealed container.
 2. Chill for at least 6 hours or overnight, whisk well so nothing has separated, and churn in an ice-cream maker as its instructions describe.
 3. Pack into a freezer container and freeze. Serve within about 4 days, scattered with toasted coconut flakes if you like.
 4. A spoonful of hot fudge or caramel sauce over the top is very good.

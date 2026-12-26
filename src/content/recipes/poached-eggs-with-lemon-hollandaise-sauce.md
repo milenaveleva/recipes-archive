@@ -72,14 +72,14 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: boiled
-  - raw: ½ tsp honey
+  - raw: 1/8 tsp sugar
     group: Lemon Hollandaise Sauce
-    quantity: 0.5
+    quantity: 0.125
     unit: tsp
-    item: honey
-    grams: 0.4
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 0.6
+    milliliters: 0.616115
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -102,18 +102,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1596
+    energyKcal: 382
+    energyKj: 1598
     protein_g: 20
     fat_g: 25.4
     satFat_g: 6.4
-    carbs_g: 17.7
+    carbs_g: 17.8
     fiber_g: 2.5
-    sugar_g: 2.4
+    sugar_g: 2.6
     sodium_mg: 323
-    availableCarb_g: 15.2
+    availableCarb_g: 15.3
   glycemic:
-    gi: 48
+    gi: 49
     gl: 7
     giBand: low
     glBand: low
@@ -134,20 +134,20 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.3
+    nrf: 28.2
     nr: 41.3
-    lim: 13
+    lim: 13.1
     penalties:
       satFat: 8.4
-      freeSugar: 0.9
+      freeSugar: 1
       sodium: 3.7
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 37
-      - name: "olive oil"
-        pct: 24
       - name: "slices whole-wheat bread"
+        pct: 23
+      - name: "olive oil"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -180,16 +180,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.092
+    load: 3.023
     ratios:
       oligos: 0.544
-      fructose: 2.812
+      fructose: 2.743
       polyols: 0
       lactose: 0.015
     perServing:
       fructan_g: 0.095
       gos_g: 0.066
-      excessFructose_g: 0.422
+      excessFructose_g: 0.411
       lactose_g: 0.015
       sorbitol_g: 0
       mannitol_g: 0
@@ -197,11 +197,11 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -218,6 +218,6 @@ createdAt: "2026-12-26"
 1. Pour about 3 cm of water into a deep frying pan, add the vinegar and bring it to a rolling boil, then lower the heat until it barely simmers.
 2. Crack one egg into a small sieve to let the thin, runny white drain off, then tip it into a small bowl.
 3. Swirl the water with a spoon and slide the egg into the centre. Do the same with the rest. Cook each for about 2 minutes for a runny yolk or 4 minutes for a firmer one, then lift out with a slotted spoon onto kitchen paper.
-4. While the eggs poach, whisk the lemon juice, egg yolks, honey and a little pepper in a small microwave-safe bowl until smooth, then whisk in the olive oil in a slow stream.
+4. While the eggs poach, whisk the lemon juice, egg yolks, sugar and a little pepper in a small microwave-safe bowl until smooth, then whisk in the olive oil in a slow stream.
 5. Microwave the sauce for 15 seconds and whisk, then keep going in 10-second bursts, whisking each time and scraping in the set bits from the sides, until it has thickened; it usually takes four or five rounds.
 6. Set the eggs on the toast with the salad leaves alongside, spoon the hollandaise over and finish with a grind of pepper.

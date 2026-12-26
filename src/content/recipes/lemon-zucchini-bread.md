@@ -55,13 +55,13 @@ ingredients:
     fdcId: 169291
     matchConfidence: high
     cooking: baked
-  - raw: 112 g honey
+  - raw: 149 g sugar
     group: Lemon Zucchini Bread
-    quantity: 112
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 60 ml canola oil
@@ -105,13 +105,14 @@ ingredients:
     matchConfidence: medium
     cooking: baked
     proxyOk: true
-  - raw: 34 g honey
+  - raw: 45 g powdered sugar, sifted
     group: Glaze
-    quantity: 34
+    quantity: 45
     unit: g
-    item: honey
-    grams: 34
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 45
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 15 ml fresh lemon juice
@@ -126,51 +127,51 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 620
-    protein_g: 1.9
+    energyKcal: 174
+    energyKj: 727
+    protein_g: 1.8
     fat_g: 5.6
     satFat_g: 0.6
-    carbs_g: 23.8
-    fiber_g: 0.9
-    sugar_g: 10.5
+    carbs_g: 29.9
+    fiber_g: 0.8
+    sugar_g: 16.5
     sodium_mg: 68
-    availableCarb_g: 22.9
+    availableCarb_g: 29.1
   glycemic:
-    gi: 63
-    gl: 14
+    gi: 65
+    gl: 19
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 86
   nutriScore:
     grade: D
-    points: 11
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 2.4
-    nr: 20
-    lim: 17.6
+    nrf: -5.4
+    nr: 16.6
+    lim: 22
     penalties:
-      satFat: 2
-      freeSugar: 13.6
-      sodium: 2
+      satFat: 1.7
+      freeSugar: 18.6
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 40
+        pct: 34
+      - name: "sugar"
+        pct: 28
       - name: "canola oil"
-        pct: 29
-      - name: "honey"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -182,19 +183,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.503
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.294
     ratios:
       oligos: 0.116
-      fructose: 4.445
+      fructose: 0.236
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.016
       gos_g: 0.011
-      excessFructose_g: 0.667
+      excessFructose_g: 0.035
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -202,7 +203,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -223,7 +223,7 @@ createdAt: "2026-12-26"
 
 1. Heat the oven to 180°C (350°F) with a shelf in the middle. Grease a 20 × 10 cm loaf tin, line the base with baking paper overhanging both long sides, and grease the paper.
 2. Whisk the flour, baking soda and baking powder in a large bowl and make a hollow in the middle.
-3. In another bowl, whisk the zucchini, honey, oil, egg, lemon juice and zest together.
+3. In another bowl, whisk the zucchini, sugar, oil, egg, lemon juice and zest together.
 4. Pour the wet mixture into the dry and fold just until no dry flour remains, then scrape into the tin.
 5. Bake for 40 to 45 minutes, until light golden and a skewer comes out clean. Cool in the tin on a rack until just warm, lift out by the paper and leave to cool completely.
-6. Whisk the honey with the lemon juice and drizzle it over the cold loaf. It keeps airtight at room temperature for up to 3 days.
+6. Whisk the powdered sugar with the lemon juice and drizzle it over the cold loaf. It keeps airtight at room temperature for up to 3 days.

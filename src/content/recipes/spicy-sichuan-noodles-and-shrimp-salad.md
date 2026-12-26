@@ -96,14 +96,14 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: raw
-  - raw: ½ tbsp honey
+  - raw: 1 1/2 tbsp sugar
     group: Dressing
-    quantity: 0.5
+    quantity: 1.5
     unit: tbsp
-    item: honey
-    grams: 14.1
-    milliliters: 7.3934
-    fdcId: 169640
+    item: sugar
+    grams: 20.7
+    milliliters: 22.1802
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 480 g brown rice noodles, 3 mm wide
@@ -198,24 +198,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2257
+    energyKcal: 546
+    energyKj: 2283
     protein_g: 23.9
     fat_g: 17.1
     satFat_g: 2.8
-    carbs_g: 73.6
+    carbs_g: 75.1
     fiber_g: 4.6
-    sugar_g: 9.2
+    sugar_g: 10.7
     sodium_mg: 608
-    availableCarb_g: 69
+    availableCarb_g: 70.5
   glycemic:
     gi: 64
-    gl: 44
+    gl: 45
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: 0
@@ -230,13 +230,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30
-    nr: 39.4
-    lim: 9.4
+    nrf: 29.1
+    nr: 38.9
+    lim: 9.9
     penalties:
       satFat: 2.6
-      freeSugar: 1.9
-      sodium: 4.9
+      freeSugar: 2.5
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "brown rice noodles"
@@ -273,19 +273,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.988
+    load: 2.175
     ratios:
       oligos: 1.398
-      fructose: 1.817
+      fructose: 1.003
       polyols: 0.473
       lactose: 0
     perServing:
       fructan_g: 0.239
       gos_g: 0.073
-      excessFructose_g: 0.272
+      excessFructose_g: 0.151
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0.093
@@ -314,7 +314,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. For the dressing, warm the garlic-infused oil and sesame oil in a small pan over medium heat until hot but not bubbling. Take off the heat, stir in the chilli flakes and leave to infuse for at least 10 minutes. Whisk in the soy sauce, black vinegar, stock, rice vinegar, ginger and honey until the honey dissolves. The dressing keeps in a sealed jar in the fridge for a week.
+1. For the dressing, warm the garlic-infused oil and sesame oil in a small pan over medium heat until hot but not bubbling. Take off the heat, stir in the chilli flakes and leave to infuse for at least 10 minutes. Whisk in the soy sauce, black vinegar, stock, rice vinegar, ginger and sugar until the sugar dissolves. The dressing keeps in a sealed jar in the fridge for a week.
 2. Bring a large pot of water to the boil, stir in the noodles to separate them, then cover, take off the heat and leave for about 6 minutes, stirring often, until just tender. Drain, rinse under cold water and put them in a large bowl. Keep the pot.
 3. Meanwhile, toss the prawns in a non-metallic bowl with 2 tablespoons of the spring onion greens, the stock, rice vinegar and ginger, and leave for 10 minutes.
 4. Fill the pot with fresh water and bring it to the boil. Add the prawns, lower the heat and poach just until pink and opaque. Drain well.

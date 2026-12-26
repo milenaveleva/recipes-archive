@@ -25,14 +25,14 @@ ingredients:
     matchConfidence: high
     cooking: raw
     prep: blended
-  - raw: 6 tbsp honey, divided
+  - raw: 6 tbsp maple syrup, divided
     quantity: 6
     unit: tbsp
-    item: honey
+    item: maple syrup
     note: divided
-    grams: 127.1
+    grams: 120
     milliliters: 88.7208
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 2.5 ml lemon juice
@@ -73,27 +73,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1042
+    energyKcal: 230
+    energyKj: 964
     protein_g: 4.8
     fat_g: 7.3
     satFat_g: 2.4
-    carbs_g: 44.5
-    fiber_g: 3.8
-    sugar_g: 36.4
-    sodium_mg: 46
-    availableCarb_g: 40.7
+    carbs_g: 38.4
+    fiber_g: 3.7
+    sugar_g: 28.4
+    sodium_mg: 48
+    availableCarb_g: 34.7
   glycemic:
-    gi: 55
-    gl: 22
+    gi: 50
+    gl: 17
     giBand: low
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 86
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -102,48 +102,50 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v6
   balance:
-    score: 3
-    band: low
-    nrf: 25.5
-    nr: 54.9
-    lim: 29.3
+    score: 5
+    band: moderate
+    nrf: 36
+    nr: 60.8
+    lim: 24.8
     penalties:
-      satFat: 4.8
-      freeSugar: 23.7
-      sodium: 0.8
+      satFat: 5.2
+      freeSugar: 18.7
+      sodium: 0.9
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 39
+      - name: "maple syrup"
+        pct: 34
       - name: "granola"
-        pct: 29
+        pct: 31
       - name: "plain yogurt"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 76
-    manganese: 20
-    magnesium: 10
+    manganese: 57
+    riboflavin: 38
+    magnesium: 12
+    calcium: 11
   processing:
-    minimallyProcessedPct: 71.4
+    minimallyProcessedPct: 69.1
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 15.377
+    load: 4.383
     ratios:
       oligos: 0.121
-      fructose: 14.411
+      fructose: 3.417
       polyols: 0
       lactose: 1.81
     perServing:
       fructan_g: 0.019
       gos_g: 0.017
-      excessFructose_g: 2.162
+      excessFructose_g: 0.513
       lactose_g: 1.81
       sorbitol_g: 0
       mannitol_g: 0
@@ -168,6 +170,6 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Blend the strawberries with 4 tablespoons of the honey and the lemon juice until smooth. In a small bowl, gently stir the yogurt with the remaining 2 tablespoons of honey and the vanilla.
+1. Blend the strawberries with 4 tablespoons of the maple syrup and the lemon juice until smooth. In a small bowl, gently stir the yogurt with the remaining 2 tablespoons of syrup and the vanilla.
 2. Spoon a tablespoon or so of granola into each ice pop mould. Add spoonfuls of strawberry purée and yogurt in turn until the moulds are almost full; uneven swirls are part of the charm. Finish each with another tablespoon of granola and push in the sticks.
 3. Freeze overnight. To unmould, run warm water over the outside of the moulds for a few seconds and slide the pops out.

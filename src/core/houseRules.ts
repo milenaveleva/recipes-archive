@@ -10,7 +10,8 @@
  *     sour cream / crème fraîche, mayonnaise, any alcohol (wine vinegar, mirin, sake and
  *     rice vinegar are not), refined grains (white rice, white pasta and noodles, white
  *     flour, white bread and breadcrumbs; plain couscous, gnocchi, starches and corn products
- *     are allowed) and every sweetener but honey. Read from the ingredient item and the matched
+ *     are allowed) and every sweetener but honey (a low-FODMAP recipe, `isLowFodmapRecipe`, keeps
+ *     its sugars and low-FODMAP syrups as written). Read from the ingredient item and the matched
  *     food; a note can clear a line ("flour, whole-wheat") but never forbid one.
  *   - FORBIDDEN_WORDING [error]: "handful", "≈" conversion notes, substitution annotations
  *     ("in place of", "instead of", …), and "dried"/"uncooked" on a staple (the lists say "dry").
@@ -137,7 +138,7 @@ const PASTA_SHAPE =
   /\b(pasta|spaghetti(ni)?|penne|fusilli|linguine|tagliatelle|orecchiette|macaroni|lasagne|lasagna|farfalle|rigatoni|orzo|fettuccine|conchiglie|pappardelle|tortiglioni|paccheri|ditalini|bucatini|casarecce|gemelli|cavatappi|strozzapreti|trofie|tagliolini|capellini|vermicelli|ziti|mafaldine|lumache|pipe rigate|radiatori|maccheroni)\b/;
 const WHOLE = /\bwhole[- ]?(wheat|meal|grain|spelt)\b|\bwholemeal\b|\bwholegrain\b|\bwholewheat\b|\bbrown\b|\bwild\b|\bblack\b|\bred rice\b|\bspelt\b|\bbuckwheat\b|\bsoba\b|\brye\b|\blentil\b|\bchickpea\b|\bbean\b|\bpea\b|\bedamame\b|\bkonjac\b|\bshirataki\b|\bzucchini\b|\bcourgette\b|\bglass\b|\bcellophane\b|\bmung\b|\bsweet potato\b|\bkelp\b|\btofu\b|\bmillet\b|\bquinoa\b|\bteff\b|\bsorghum\b|\bamaranth\b|\boat\b|\bbarley\b|\bkamut\b|\bgluten[- ]free\b|\bcorn\b|\bmaize\b|\bpolenta\b|\bcornmeal\b/;
 const NOT_GRAIN_RICE =
-  /\brice (paper|vinegar|wine|flour|starch|milk|drink|cakes?|crackers?|syrup|bran|noodle soup)\b|\b(cauliflower|broccoli|puffed) rice\b|\briced\b|\brice[- ]based\b|\bpasta (cooking )?water\b|\bpasta sauce\b|\bspaghetti squash\b/g;
+  /\brice (paper|vinegar|wine|flour|starch|milk|drink|cakes?|crackers?|(malt )?syrup|bran|noodle soup)\b|\b(cauliflower|broccoli|puffed) rice\b|\briced\b|\brice[- ]based\b|\bpasta (cooking )?water\b|\bpasta sauce\b|\bspaghetti squash\b/g;
 const FLOUR_OK =
   /\b(whole[- ]?(wheat|meal|grain)|wholemeal|wholegrain|wholewheat|spelt|rye|buckwheat|chickpea|gram|besan|almond|coconut|oat|rice|corn|maize|potato|tapioca|cassava|arrowroot|chestnut|hazelnut|teff|quinoa|millet|sorghum|amaranth|barley|lentil|pea|banana|semolina|durum|cornflour|cornstarch|flaxseed|linseed|psyllium|soy|soya|tigernut|acorn|gluten[- ]free)\b/;
 const SWEETENER =
@@ -147,6 +148,52 @@ const SWEETENER_ALLOWED =
   /\b(pomegranate|date|grape|carob) molasses\b|\bsugar[- ]?snap\b|\bsnap peas?\b|\bno[- ]added[- ]sugars?\b|\bsugar[- ]free\b|\bno sugar\b|\bwithout sugar\b|\bunsweetened\b|\bsugar beets?\b|\bsugar ?(pumpkin|loaf)\b|\bsugarloaf\b|\bhoney[- ](syrup|caramel|glaze|water|sauce|drizzle)s?\b|\b(syrup|caramel|glaze)s? (made )?(of|from|with) honey\b/g;
 
 const strip = (text: string, re: RegExp) => text.replace(re, ' ');
+
+/**
+ * Sweeteners a low-FODMAP recipe keeps as written (`isLowFodmapRecipe`): every sugar (white,
+ * caster, brown, raw, icing), maple, golden, rice malt, brown rice, corn, glucose and simple
+ * syrup, molasses, treacle, glucose and dextrose. The source designed the dish low FODMAP with
+ * them; honey, their house swap, is high in excess fructose. Agave, fructose, high-fructose corn
+ * syrup and the polyol and intense sweeteners are not on the list: they still take the house rule.
+ */
+const LOW_FODMAP_SWEETENER =
+  /\b(?:(?:white|caster|castor|superfine|granulated|cane|brown|light brown|dark brown|raw|turbinado|demerara|muscovado|icing|powdered|confectioners'?|pure icing|coarse|pearl|sanding|vanilla|palm|coconut)\s+)*sugars?\b|\b(?:pure\s+)?(?:maple|golden|rice malt|brown rice|rice|light corn|corn|glucose|simple|sugar)\s+syrups?\b|\b(?:unsulph?ured\s+|blackstrap\s+)?molasses\b|\btreacle\b|\bdextrose\b|\bglucose\b/g;
+/** A sweetener the low-FODMAP rule does not keep, even in a low-FODMAP recipe. */
+const NOT_LOW_FODMAP_SWEETENER = /\b(agave|fructose|high[- ]fructose|hfcs|sorbitol|mannitol|xylitol|maltitol|isomalt|erythritol)\b/;
+
+/**
+ * The lists and source names of the archive's low-FODMAP imports: Monash FODMAP
+ * (scripts/monash), FODMAP Everyday (scripts/fodmapeveryday) and Desiree Nielsen RD, whose
+ * import is her "Low FODMAP Recipes" category (scripts/desireerd).
+ */
+export const LOW_FODMAP_LISTS = ['Monash FODMAP', 'FODMAP Everyday', 'Desiree Nielsen'];
+export const LOW_FODMAP_SOURCES = ['monashfodmap.com', 'FODMAP Everyday', 'desireerd.com'];
+
+/**
+ * A low-FODMAP recipe, which keeps its sugars as written (`LOW_FODMAP_SWEETENER`): one imported
+ * from a low-FODMAP source (`LOW_FODMAP_SOURCES` by `source.name`, or `LOW_FODMAP_LISTS`), one on
+ * any list named low FODMAP, and one whose title or source page names it low FODMAP
+ * ("…/vegan-low-fodmap-peanut-butter-cookies/").
+ */
+export function isLowFodmapRecipe(r: { title?: string | null; lists?: readonly string[] | null; source?: { name?: string | null; url?: string | null } | null }): boolean {
+  const lowWords = /\blow[- ]fodmaps?\b/i;
+  if (r.source?.name && LOW_FODMAP_SOURCES.includes(r.source.name)) return true;
+  if ((r.lists ?? []).some((l) => LOW_FODMAP_LISTS.includes(l) || lowWords.test(l))) return true;
+  if (r.title && lowWords.test(r.title)) return true;
+  return !!r.source?.url && /low-fodmaps?\b/i.test(r.source.url);
+}
+
+/** Whether a line's sweetener words are all ones a low-FODMAP recipe keeps. */
+function keptLowFodmapSweetener(t: string): boolean {
+  const rest = strip(strip(t, SWEETENER_ALLOWED), LOW_FODMAP_SWEETENER);
+  return !NOT_LOW_FODMAP_SWEETENER.test(t) && !SWEETENER.test(rest) && rest !== strip(t, SWEETENER_ALLOWED);
+}
+
+/** The recipe context a line's verdict can depend on. */
+export interface HouseContext {
+  /** The recipe is low FODMAP (`isLowFodmapRecipe`): its sugars stay as written. */
+  lowFodmap?: boolean;
+}
 
 /** A note's descriptive words, without its purpose clauses and amounts ("whole-wheat, for the base" → "whole-wheat"). */
 function noteWords(note: string | null | undefined): string {
@@ -162,23 +209,23 @@ function noteWords(note: string | null | undefined): string {
  * the chocolate cream" is honey); its note can only clear it, when it names the allowed form
  * ("flour, whole-wheat"), never forbid it. Purpose clauses in the note are not read.
  */
-export function forbiddenReason(itemText: string, food?: FoodRecord, note?: string | null): string | null {
+export function forbiddenReason(itemText: string, food?: FoodRecord, note?: string | null, ctx: HouseContext = {}): string | null {
   const t = ingredientCore(itemText);
-  const why = itemReason(t, food);
+  const why = itemReason(t, food, ctx);
   // An item that keeps a comma ("flour, whole-wheat" when the parser left a parenthetical as the
   // note) carries descriptive words after it: they are read as note words.
   const tail = /[,;](.*)$/.exec(fold(itemText).replace(/\([^)]*\)?/g, ' '))?.[1];
   const n = why ? noteWords([tail, note].filter(Boolean).join(', ')) : '';
-  return why && n && !itemReason(`${t} ${n}`, food) ? null : why;
+  return why && n && !itemReason(`${t} ${n}`, food, ctx) ? null : why;
 }
 
 /** forbiddenReason for a whole ingredient line as written ("200 g flour, whole-wheat"): its item and note read apart. */
-export function lineForbiddenReason(raw: string, food?: FoodRecord): string | null {
+export function lineForbiddenReason(raw: string, food?: FoodRecord, ctx: HouseContext = {}): string | null {
   const p = parseIngredientLine(raw);
-  return forbiddenReason(p.item || raw, food, p.note);
+  return forbiddenReason(p.item || raw, food, p.note, ctx);
 }
 
-function itemReason(t: string, food?: FoodRecord): string | null {
+function itemReason(t: string, food?: FoodRecord, ctx: HouseContext = {}): string | null {
   const d = fold(food?.description);
   const meat = meatWord(t);
   if (meat) return `meat ("${meat}")`;
@@ -217,6 +264,8 @@ function itemReason(t: string, food?: FoodRecord): string | null {
   const refined = refinedGrain(t, d);
   if (refined) return refined;
 
+  // A low-FODMAP recipe keeps its sugars as written.
+  if (ctx.lowFodmap && keptLowFodmapSweetener(t)) return null;
   const sweetText = strip(t, SWEETENER_ALLOWED);
   const sweet = SWEETENER.exec(sweetText);
   if (sweet) return `sweetener ("${sweet[1] ?? sweet[2]}"; honey is the only sweetener)`;
@@ -388,6 +437,7 @@ export function checkHouseRules(recipe: ValidatableRecipe, foodById: Map<number,
   const ings = recipe.ingredients ?? [];
   const label = (ing: ValidatableIngredient) => `"${ing.raw}"`;
   const course = normalizeCourse(recipe.course);
+  const lowFodmap = isLowFodmapRecipe(recipe);
   const steps = (recipe.body ?? '').split('\n').filter((l) => /^\d+\.\s/.test(l)).map((l) => l.replace(/^\d+\.\s+/, ''));
   const saltKept = saltLinesToKeep(
     ings.map((ing) => ({ raw: ing.raw, item: ing.item || ing.raw, fdcId: ing.fdcId, note: ing.note, group: ing.group })),
@@ -398,7 +448,7 @@ export function checkHouseRules(recipe: ValidatableRecipe, foodById: Map<number,
   ings.forEach((ing, idx) => {
     const item = ing.item || ing.raw;
     const food = ing.fdcId != null ? foodById.get(ing.fdcId) : undefined;
-    const why = forbiddenReason(item, food, ing.note);
+    const why = forbiddenReason(item, food, ing.note, { lowFodmap });
     if (why) out.push({ severity: 'error', code: 'FORBIDDEN_INGREDIENT', ingredientIndex: idx, message: `${label(ing)}: ${why}` });
     if (isKitchenKit(item)) out.push({ severity: 'error', code: 'KITCHEN_EQUIPMENT', ingredientIndex: idx, message: `${label(ing)}: kitchen kit, not an ingredient; drop the line` });
     if (!saltKept.has(idx) && isSaltLine({ raw: ing.raw, item, fdcId: ing.fdcId })) out.push({ severity: 'error', code: 'SALT', ingredientIndex: idx, message: `${label(ing)}: the house cooks without salt and the method uses none for a brine, drawing out water, a crust, a rim, a glaze, a pickle or a preservation; drop the line` });
@@ -633,6 +683,9 @@ export interface NormalizableLine {
 export interface NormalizableRecipe {
   title?: string;
   course?: string;
+  /** Curated lists and the source: a low-FODMAP recipe keeps its sugars (isLowFodmapRecipe). */
+  lists?: string[];
+  source?: { name?: string; url?: string } | null;
   servings?: number;
   ingredients: NormalizableLine[];
   /** Method steps, one per entry. */
@@ -1285,7 +1338,7 @@ export interface NormalizedLine extends NormalizableLine {
  */
 export function normalizeIngredient(
   line: NormalizableLine,
-  ctx: { course?: string; foodById?: Map<number, FoodRecord>; keepSalt?: boolean } = {},
+  ctx: { course?: string; foodById?: Map<number, FoodRecord>; keepSalt?: boolean; lowFodmap?: boolean } = {},
 ): NormalizeResult<NormalizedLine> {
   const c: LineContext = { course: normalizeCourse(ctx.course), foodById: ctx.foodById };
   const reasons: string[] = [];
@@ -1329,7 +1382,7 @@ export function normalizeIngredient(
   }
   const t = ingredientCore(p.item);
   const food = cur.fdcId != null ? c.foodById?.get(cur.fdcId) : undefined;
-  const why = forbiddenReason(p.item, food, p.note);
+  const why = forbiddenReason(p.item, food, p.note, { lowFodmap: ctx.lowFodmap });
   if (why) {
     const swapped = swapForbidden(p, t, why, c);
     if (swapped) {
@@ -1687,6 +1740,8 @@ export function normalizeRecipe(
   const swappedKinds = new Set<string>();
   const droppedWords: string[] = [];
   const swappedFat = new Set<NormalizableLine>();
+  // A low-FODMAP recipe keeps its sugars as written (isLowFodmapRecipe).
+  const lowFodmap = isLowFodmapRecipe(recipe);
 
   // Salt that does a job in the method (a brine, drawing out water, a crust, a rim) stays.
   const keepSalt = saltLinesToKeep(
@@ -1695,13 +1750,13 @@ export function normalizeRecipe(
     recipe.title,
   );
   for (const [i, line] of recipe.ingredients.entries()) {
-    const r = normalizeIngredient(line, { course: recipe.course, foodById, keepSalt: keepSalt.has(i) });
+    const r = normalizeIngredient(line, { course: recipe.course, foodById, keepSalt: keepSalt.has(i), lowFodmap });
     changes.push(...r.changes);
     const { extra, drop, step, ...value } = r.value;
     let fat = false;
     if (r.changes.length) {
       const p = parseIngredientLine(line.raw);
-      const why = forbiddenReason(p.item, line.fdcId != null ? foodById?.get(line.fdcId) : undefined, p.note);
+      const why = forbiddenReason(p.item, line.fdcId != null ? foodById?.get(line.fdcId) : undefined, p.note, { lowFodmap });
       const kind = why ? kindOf(why) : null;
       if (kind && !drop) swappedKinds.add(kind);
       if (kind === 'sweetener' && DUSTING.test(fold(line.raw))) swappedKinds.add('dusting');

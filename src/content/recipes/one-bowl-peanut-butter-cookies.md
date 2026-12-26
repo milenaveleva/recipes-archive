@@ -24,12 +24,12 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: baked
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, at room temperature
@@ -51,50 +51,50 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 597
+    energyKcal: 163
+    energyKj: 684
     protein_g: 4.4
     fat_g: 9.6
     satFat_g: 2
-    carbs_g: 12.2
+    carbs_g: 17.2
     fiber_g: 0.9
-    sugar_g: 10.1
+    sugar_g: 15.1
     sodium_mg: 30
-    availableCarb_g: 11.3
+    availableCarb_g: 16.3
   glycemic:
-    gi: 57
-    gl: 6
+    gi: 63
+    gl: 10
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 81
   nutriScore:
     grade: E
-    points: 20
+    points: 25
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 6.6
-    nr: 25.8
-    lim: 19.2
+    nrf: -0.7
+    nr: 22.2
+    lim: 22.9
     penalties:
-      satFat: 6.9
-      freeSugar: 11.4
-      sodium: 0.9
+      satFat: 6
+      freeSugar: 16.1
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "smooth natural peanut butter"
-        pct: 75
-      - name: "honey"
-        pct: 21
+        pct: 66
+      - name: "sugar"
+        pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -107,19 +107,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.652
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.431
     ratios:
       oligos: 0.431
-      fructose: 3.437
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.112
       gos_g: 0.017
-      excessFructose_g: 0.516
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -127,9 +127,9 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -143,7 +143,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 180°C (350°F) and line a baking sheet with parchment.
-2. Beat the peanut butter, honey, egg and baking soda together in a bowl with a strong wooden spoon until completely smooth.
+2. Beat the peanut butter, sugar, egg and baking soda together in a bowl with a strong wooden spoon until completely smooth.
 3. Roll into 15 balls the size of a golf ball and space them out on the sheet. Press a crisscross into each with the back of a fork.
 4. Bake for 10 to 12 minutes, until the bottoms are barely coloured and the centres still soft; they set as they cool, so take care not to overbake. Cool on the sheet on a rack.
 5. Keep in an airtight tin for up to 4 days.

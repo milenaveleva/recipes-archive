@@ -25,13 +25,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Loaf
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp baking powder
@@ -116,14 +116,15 @@ ingredients:
     matchConfidence: medium
     cooking: baked
     proxyOk: true
-  - raw: 68 g honey
+  - raw: 90 g confectioners’ sugar, sifted
     group: Glaze and topping
-    quantity: 68
+    quantity: 90
     unit: g
-    item: honey
-    grams: 68
-    fdcId: 169640
-    matchConfidence: high
+    item: confectioners’ sugar
+    note: sifted
+    grams: 90
+    fdcId: 169656
+    matchConfidence: medium
     cooking: raw
   - raw: 30 ml fresh lime juice
     group: Glaze and topping
@@ -159,78 +160,78 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1060
-    protein_g: 2.8
+    energyKcal: 291
+    energyKj: 1219
+    protein_g: 2.7
     fat_g: 14.7
     satFat_g: 5.5
-    carbs_g: 30.1
-    fiber_g: 1.7
-    sugar_g: 15.7
-    sodium_mg: 47
-    availableCarb_g: 28.4
+    carbs_g: 39.2
+    fiber_g: 1.6
+    sugar_g: 24.7
+    sodium_mg: 46
+    availableCarb_g: 37.6
   glycemic:
-    gi: 62
-    gl: 18
+    gi: 64
+    gl: 24
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 77
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 17.7
-    lim: 23.5
+    nrf: -11.5
+    nr: 15
+    lim: 26.5
     penalties:
-      satFat: 10.9
-      freeSugar: 11.8
-      sodium: 0.8
+      satFat: 9.5
+      freeSugar: 16.4
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
-      - name: "brown rice flour"
-        pct: 23
-      - name: "honey"
+        pct: 27
+      - name: "sugar"
         pct: 22
+      - name: "brown rice flour"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 37
-    copper: 12
+    manganese: 36
     vitE: 11
+    copper: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 95.3
+    minimallyProcessedPct: 95.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 6.391
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.233
     ratios:
       oligos: 0.221
-      fructose: 6.28
+      fructose: 0.023
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.045
       gos_g: 0.02
-      excessFructose_g: 0.942
+      excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -238,7 +239,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -257,7 +257,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 180 °C. Grease a 21.5 × 10.5 cm loaf tin, line it with a strip of baking paper that hangs over the two short ends, and grease the paper as well.
-2. Whisk the flour, honey and baking powder in a large bowl and make a hollow in the middle. In another bowl, whisk the coconut milk, olive oil, eggs, lime zest, lime juice and vanilla until well blended.
+2. Whisk the flour, sugar and baking powder in a large bowl and make a hollow in the middle. In another bowl, whisk the coconut milk, olive oil, eggs, lime zest, lime juice and vanilla until well blended.
 3. Pour the wet mixture into the dry and stir and fold until just a few streaks of flour remain. Fold in 38 g of the coconut and pour the batter into the tin.
 4. Bake for 30 minutes, then scatter the remaining 10 g coconut over the top and bake for another 25 to 30 minutes, until a skewer pushed into the centre comes out clean. Let the loaf sit in its tin on a rack until barely warm, lift it out by the paper and let it cool completely, standing upright.
-5. For the glaze, whisk the confectioners’ honey with the lime juice until smooth. Drizzle it over the cold loaf and, while it is still wet, sprinkle on the coconut and lime zest. Give it a few minutes to set before slicing with a serrated knife. It keeps in a sealed container at room temperature for 3 days.
+5. For the glaze, whisk the confectioners’ sugar with the lime juice until smooth. Drizzle it over the cold loaf and, while it is still wet, sprinkle on the coconut and lime zest. Give it a few minutes to set before slicing with a serrated knife. It keeps in a sealed container at room temperature for 3 days.

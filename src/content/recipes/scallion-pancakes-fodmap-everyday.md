@@ -66,14 +66,14 @@ ingredients:
     fdcId: 171186
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp honey
+  - raw: 1 tsp sugar
     group: Dipping Sauce
-    quantity: 0.5
+    quantity: 1
     unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 145 g brown rice flour
@@ -95,14 +95,14 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: fried
-  - raw: ½ tsp honey
+  - raw: 1 tsp sugar
     group: Scallion Pancakes
-    quantity: 0.5
+    quantity: 1
     unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 169655
     matchConfidence: high
     cooking: fried
   - raw: 1/4 tsp xanthan gum
@@ -169,24 +169,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1383
-    protein_g: 3.8
+    energyKcal: 335
+    energyKj: 1401
+    protein_g: 3.7
     fat_g: 17.7
     satFat_g: 1.6
-    carbs_g: 39.9
+    carbs_g: 41
     fiber_g: 2.2
-    sugar_g: 2.6
+    sugar_g: 3.6
     sodium_mg: 367
-    availableCarb_g: 37.7
+    availableCarb_g: 38.7
   glycemic:
     gi: 62
-    gl: 23
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 4
@@ -194,26 +194,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.07
   balance:
     score: 2
     band: poor
-    nrf: 12.7
-    nr: 20.9
-    lim: 8.2
+    nrf: 12
+    nr: 20.6
+    lim: 8.7
     penalties:
-      satFat: 2.5
-      freeSugar: 0.9
+      satFat: 2.4
+      freeSugar: 1.5
       sodium: 4.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 40
       - name: "vegetable oil"
-        pct: 39
+        pct: 38
       - name: "cornstarch"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -238,16 +238,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.993
+    load: 3.725
     ratios:
       oligos: 3.255
-      fructose: 1.476
+      fructose: 0.939
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.609
       gos_g: 0.071
-      excessFructose_g: 0.221
+      excessFructose_g: 0.141
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -277,8 +277,8 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 150°C (300°F) with a shelf in the middle and set a wire rack on a rimmed baking sheet, ready to keep the pancakes warm.
-2. For the sauce, stir the soy sauce, vinegar, ginger, garlic oil, sriracha and honey together in a small bowl until the honey dissolves.
-3. For the pancakes, whisk the flour, cornstarch, honey and xanthan gum in a large bowl. In a jug mix the soda water, soy sauce and sesame oil, pour it over the dry ingredients and whisk until smooth, then fold in the spring onion greens.
+2. For the sauce, stir the soy sauce, vinegar, ginger, garlic oil, sriracha and sugar together in a small bowl until the sugar dissolves.
+3. For the pancakes, whisk the flour, cornstarch, sugar and xanthan gum in a large bowl. In a jug mix the soda water, soy sauce and sesame oil, pour it over the dry ingredients and whisk until smooth, then fold in the spring onion greens.
 4. Heat about 1 tbsp of the vegetable oil in a non-stick frying pan over medium heat. Pour in a quarter of the batter, about 60 ml, and spread it into a round. Cook for about 2 minutes, until the base is set and well browned, then turn it and cook for another minute, pressing it firmly against the pan with a wide spatula.
 5. These pancakes are thick, so keep turning them from side to side a couple more times, moving them around the pan, until both sides are deep golden and crisp and the middle is cooked through.
 6. Move each pancake to the rack in the oven while you cook the rest with the remaining oil and batter, making 4 in total. Cut into wedges and serve hot with the dipping sauce.

@@ -32,12 +32,13 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 20 g honey
-    quantity: 20
-    unit: g
-    item: honey
+  - raw: 1 tbsp maple syrup
+    quantity: 1
+    unit: tbsp
+    item: maple syrup
     grams: 20
-    fdcId: 169640
+    milliliters: 14.7868
+    fdcId: 169661
     matchConfidence: high
     cooking: boiled
   - raw: ⅛ tsp ground cardamom
@@ -110,44 +111,44 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 701
-    energyKj: 2935
-    protein_g: 15.1
+    energyKcal: 693
+    energyKj: 2898
+    protein_g: 15
     fat_g: 49.9
     satFat_g: 17.1
-    carbs_g: 58.3
+    carbs_g: 55.2
     fiber_g: 7.8
-    sugar_g: 31.9
-    sodium_mg: 7
-    availableCarb_g: 50.5
+    sugar_g: 27.6
+    sodium_mg: 8
+    availableCarb_g: 47.4
   glycemic:
-    gi: 59
-    gl: 30
+    gi: 57
+    gl: 27
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 63
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 31.2
-    lim: 16.9
+    nrf: 16.1
+    nr: 31.9
+    lim: 15.9
     penalties:
-      satFat: 12.2
-      freeSugar: 4.7
-      sodium: 0
+      satFat: 12.3
+      freeSugar: 3.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "pecan halves"
@@ -159,22 +160,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 191
+    manganese: 215
     copper: 101
-    magnesium: 65
-    thiamin: 54
+    magnesium: 66
+    thiamin: 55
     phosphorus: 54
-    zinc: 45
+    zinc: 47
     vitA: 39
-    iron: 25
+    riboflavin: 30
+    iron: 24
     niacin: 21
     vitB6: 19
-    pantothenicAcid: 15
+    potassium: 16
     folate: 15
-    potassium: 15
-    riboflavin: 12
+    pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 91
+    minimallyProcessedPct: 90.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,16 +183,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.757
+    load: 9.837
     ratios:
       oligos: 4.008
-      fructose: 7.143
+      fructose: 0.223
       polyols: 7.6
       lactose: 0.021
     perServing:
       fructan_g: 0.673
       gos_g: 0.414
-      excessFructose_g: 1.071
+      excessFructose_g: 0.033
       lactose_g: 0.021
       sorbitol_g: 0
       mannitol_g: 1.52
@@ -220,7 +221,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Warm the pumpkin, water, honey and spices in a small saucepan over a medium heat, stirring, until steaming, then take it off the heat.
+1. Warm the pumpkin, water, maple syrup and spices in a small saucepan over a medium heat, stirring, until steaming, then take it off the heat.
 2. Stir in the coconut butter, oats and hemp seeds and keep stirring until the oats have softened and everything is hot.
 3. Top with the pecans and eat straight away.
 4. Coconut butter is puréed coconut flesh, not coconut oil; it melts into the oats and makes them creamy.

@@ -1,6 +1,6 @@
 ---
 title: Tahini Hot Chocolate
-description: A cup of warm almond milk whisked with cocoa, tahini, honey and a little vanilla and cinnamon.
+description: A cup of warm almond milk whisked with cocoa, tahini, maple syrup and a little vanilla and cinnamon.
 imageUrl: https://desireerd.com/wp-content/uploads/2024/02/TahiniHotChocolate-9395.jpg
 imageAlt: Tahini Hot Chocolate
 source:
@@ -51,13 +51,13 @@ ingredients:
     fdcId: 169410
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp maple syrup
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: maple syrup
+    grams: 20
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: ¼ tsp ground cinnamon
@@ -71,82 +71,82 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 219
-    energyKj: 916
-    protein_g: 4.9
+    energyKcal: 207
+    energyKj: 864
+    protein_g: 4.8
     fat_g: 11
     satFat_g: 1.9
-    carbs_g: 28
+    carbs_g: 23.9
     fiber_g: 3.6
-    sugar_g: 20
-    sodium_mg: 206
-    availableCarb_g: 24.3
+    sugar_g: 14.6
+    sodium_mg: 207
+    availableCarb_g: 20.3
   glycemic:
-    gi: 51
-    gl: 12
+    gi: 44
+    gl: 9
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 68
   nutriScore:
     grade: D
-    points: 9
+    points: 7
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v6
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 6.5
-    nr: 30.8
-    lim: 24.4
+    nrf: 13.1
+    nr: 33.8
+    lim: 20.7
     penalties:
-      satFat: 4.4
-      freeSugar: 15.9
-      sodium: 4.1
+      satFat: 4.7
+      freeSugar: 11.7
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 39
-      - name: "honey"
-        pct: 29
+        pct: 41
+      - name: "maple syrup"
+        pct: 25
       - name: "almond milk"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 57
-    manganese: 29
-    thiamin: 16
-    magnesium: 14
+    manganese: 54
+    riboflavin: 29
+    thiamin: 18
+    magnesium: 15
     phosphorus: 14
-    zinc: 12
-    riboflavin: 10
+    zinc: 14
     iron: 10
   processing:
-    minimallyProcessedPct: 81.8
-    ultraProcessedPct: 18.2
+    minimallyProcessedPct: 80.7
+    ultraProcessedPct: 19.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 7.953
+    load: 1.216
     ratios:
       oligos: 1.209
-      fructose: 7.348
+      fructose: 0.013
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.173
       gos_g: 0.19
-      excessFructose_g: 1.102
+      excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -154,7 +154,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -173,5 +172,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Warm the almond milk in a small saucepan over a medium heat until it just begins to steam, then take it off the heat.
-2. Add the cocoa, tahini, honey, vanilla and cinnamon and whisk hard until smooth and frothy, or blitz with a stick blender. Pour into a mug.
+2. Add the cocoa, tahini, maple syrup, vanilla and cinnamon and whisk hard until smooth and frothy, or blitz with a stick blender. Pour into a mug.
 3. Swap the cinnamon for ½ tsp rose water or ¼ tsp ground cardamom for a different flavour.

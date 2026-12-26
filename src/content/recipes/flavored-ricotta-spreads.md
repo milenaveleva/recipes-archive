@@ -199,14 +199,14 @@ ingredients:
     fdcId: 171711
     matchConfidence: high
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     group: Maple Blueberry
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 240 ml ricotta cheese
@@ -229,14 +229,14 @@ ingredients:
     fdcId: 167755
     matchConfidence: high
     cooking: raw
-  - raw: 1½ tsp honey
+  - raw: 1 tbsp sugar
     group: Sweet Raspberry
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
 nutrition:
@@ -246,19 +246,19 @@ nutrition:
     protein_g: 19.4
     fat_g: 27.3
     satFat_g: 16.4
-    carbs_g: 37.4
+    carbs_g: 37.1
     fiber_g: 1.2
-    sugar_g: 15.7
+    sugar_g: 14.9
     sodium_mg: 349
-    availableCarb_g: 36.2
+    availableCarb_g: 35.9
   glycemic:
-    gi: 34
+    gi: 33
     gl: 12
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 22
   nutriScore:
     grade: C
     points: 6
@@ -273,12 +273,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9
-    nr: 35.7
-    lim: 26.6
+    nrf: 9.5
+    nr: 35.8
+    lim: 26.3
     penalties:
       satFat: 17.6
-      freeSugar: 5.8
+      freeSugar: 5.5
       sodium: 3.3
     coverage: 0.98
     energySources:
@@ -286,13 +286,11 @@ nutrition:
         pct: 81
       - name: "orange marmalade"
         pct: 8
-      - name: "honey"
-        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 89
-    riboflavin: 60
+    riboflavin: 66
     calcium: 41
     vitA: 35
     phosphorus: 32
@@ -300,9 +298,10 @@ nutrition:
     pantothenicAcid: 24
     vitB6: 17
     vitK: 15
+    zinc: 14
+    manganese: 14
     magnesium: 13
     potassium: 13
-    zinc: 13
     vitC: 12
     copper: 10
   processing:
@@ -311,19 +310,19 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.661
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.856
     ratios:
       oligos: 0.04
-      fructose: 3.267
+      fructose: 0.28
       polyols: 0.034
       lactose: 0.679
     perServing:
       fructan_g: 0.008
       gos_g: 0
-      excessFructose_g: 0.49
+      excessFructose_g: 0.042
       lactose_g: 0.679
       sorbitol_g: 0
       mannitol_g: 0.007
@@ -342,6 +341,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

@@ -59,94 +59,94 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: baked
-  - raw: 49 g honey
-    quantity: 49
+  - raw: 65 g sugar
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 1½ tbsp honey
-    quantity: 1.5
+  - raw: 3 tbsp raw sugar
+    quantity: 3
     unit: tbsp
-    item: honey
-    grams: 28
-    milliliters: 22.1802
-    fdcId: 169640
+    item: raw sugar
+    grams: 41.4
+    milliliters: 44.3604
+    fdcId: 170674
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 403
+    energyKcal: 107
+    energyKj: 446
     protein_g: 1.8
     fat_g: 6.8
     satFat_g: 1.6
-    carbs_g: 8.2
+    carbs_g: 10.6
     fiber_g: 0.3
-    sugar_g: 4
+    sugar_g: 6.3
     sodium_mg: 9
-    availableCarb_g: 7.9
+    availableCarb_g: 10.3
   glycemic:
-    gi: 54
-    gl: 4
-    giBand: low
+    gi: 58
+    gl: 6
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 35
   nutriScore:
     grade: C
-    points: 7
+    points: 9
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 0.85
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v6
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9.7
-    nr: 27.2
-    lim: 17.6
+    nrf: 3.4
+    nr: 24.5
+    lim: 21.1
     penalties:
-      satFat: 8.5
-      freeSugar: 8.6
+      satFat: 7.7
+      freeSugar: 13
       sodium: 0.4
-    coverage: 0.84
+    coverage: 0.85
     energySources:
       - name: "plant-based cooking cream"
-        pct: 42
+        pct: 38
       - name: "semisweet chocolate"
-        pct: 31
-      - name: "egg yolks"
+        pct: 28
+      - name: "sugar"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 10
   processing:
-    minimallyProcessedPct: 26.5
-    ultraProcessedPct: 73.5
+    minimallyProcessedPct: 33.5
+    ultraProcessedPct: 66.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.762
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.563
     ratios:
       oligos: 0.561
-      fructose: 1.48
+      fructose: 0
       polyols: 0
       lactose: 0.003
     perServing:
       fructan_g: 0.022
       gos_g: 0.091
-      excessFructose_g: 0.222
+      excessFructose_g: 0
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
@@ -154,9 +154,9 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -173,8 +173,8 @@ updatedAt: "2026-12-25"
 
 1. Heat the oven to 150 °C with a rack in the middle and set your ramekins in a roasting pan.
 2. Bring the cream and half-and-half just to the boil in a saucepan over medium heat. Off the heat, add the chocolate and vanilla and whisk until the chocolate has melted and the mixture is smooth. Keep it warm.
-3. In a heatproof bowl, whisk the yolks with the 65 g of honey. Whisk in a splash of the hot chocolate cream to warm the yolks gently, then add the rest and whisk well.
+3. In a heatproof bowl, whisk the yolks with the 65 g of sugar. Whisk in a splash of the hot chocolate cream to warm the yolks gently, then add the rest and whisk well.
 4. Strain through a fine sieve into a jug and pour into the ramekins until each is about three-quarters full. Pour hot tap water into the roasting pan to reach halfway up the ramekins and move it very carefully into the oven.
 5. Bake for 25 to 35 minutes, until the custards are set at the edges but the centres still wobble a little. Lift them out of the water, let them cool slightly and refrigerate for at least 2 hours, covered if leaving overnight.
-6. To serve, sprinkle a thin, even layer of raw honey over each custard and melt it with a kitchen torch until it caramelises, or slide them under a very hot grill, watching closely. Serve right away, or chill again briefly if you prefer them cold.
+6. To serve, sprinkle a thin, even layer of raw sugar over each custard and melt it with a kitchen torch until it caramelises, or slide them under a very hot grill, watching closely. Serve right away, or chill again briefly if you prefer them cold.
 7. For a festive version, add a little freshly grated nutmeg to the custard with the vanilla.

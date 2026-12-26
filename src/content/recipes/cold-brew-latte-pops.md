@@ -34,12 +34,12 @@ ingredients:
     fdcId: 9000103
     matchConfidence: medium
     cooking: raw
-  - raw: 38 g honey
-    quantity: 38
+  - raw: 50 g caster sugar
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: caster sugar
+    grams: 50
+    fdcId: 92009002
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp chocolate-covered espresso beans, crushed, divided
@@ -54,73 +54,73 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 26
-    energyKj: 107
+    energyKcal: 34
+    energyKj: 142
     protein_g: 0.6
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 5.6
+    carbs_g: 7.4
     fiber_g: 0.1
-    sugar_g: 3.9
+    sugar_g: 5.7
     sodium_mg: 7
-    availableCarb_g: 5.5
+    availableCarb_g: 7.4
   glycemic:
-    gi: 55
-    gl: 3
-    giBand: low
+    gi: 59
+    gl: 4
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 20
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.31
+    coverage: 0.32
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: -54.5
-    nr: 26.4
-    lim: 80.9
+    nrf: -74.3
+    nr: 19.2
+    lim: 93.5
     penalties:
-      satFat: 0.6
-      freeSugar: 79
-      sodium: 1.2
-    coverage: 0.31
+      satFat: 0.5
+      freeSugar: 92.1
+      sodium: 0.9
+    coverage: 0.32
     energySources:
-      - name: "honey"
-        pct: 45
+      - name: "caster sugar"
+        pct: 59
       - name: "full-fat oat milk"
-        pct: 32
+        pct: 24
       - name: "strong brewed coffee"
-        pct: 20
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 68
-    ultraProcessedPct: 32
-    band: highly-processed
+    minimallyProcessedPct: 75.9
+    ultraProcessedPct: 24.1
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.569
+    load: 0.103
     ratios:
       oligos: 0.087
-      fructose: 0.493
+      fructose: 0
       polyols: 0.032
       lactose: 0
     perServing:
       fructan_g: 0.014
       gos_g: 0.008
-      excessFructose_g: 0.197
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.003
@@ -128,7 +128,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
@@ -148,7 +147,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. In a jug or bowl, whisk the coffee, oat milk and honey until the honey has dissolved.
+1. In a jug or bowl, whisk the coffee, oat milk and sugar until the sugar has dissolved.
 2. Drop a little of the crushed espresso beans into the bottom of each ice-lolly mould, pour in the coffee mixture and sprinkle the rest of the beans on top. Push in the sticks and freeze overnight.
 3. To release the pops, run warm water over the outside of the moulds for a few seconds.
 4. For creamier pops, use a little more oat milk and a little less coffee.

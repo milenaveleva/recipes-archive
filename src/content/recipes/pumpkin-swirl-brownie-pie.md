@@ -36,13 +36,13 @@ ingredients:
     fdcId: 93000498
     matchConfidence: high
     cooking: baked
-  - raw: 106 g honey
+  - raw: 141 g light brown sugar
     group: Brownie
-    quantity: 106
+    quantity: 141
     unit: g
-    item: honey
-    grams: 106
-    fdcId: 169640
+    item: light brown sugar
+    grams: 141
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -133,13 +133,13 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 38 g honey
+  - raw: 50 g sugar
     group: Pumpkin Filling
-    quantity: 38
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 36 g brown rice flour
@@ -193,52 +193,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 341
-    energyKj: 1426
+    energyKcal: 366
+    energyKj: 1533
     protein_g: 4.5
     fat_g: 20.1
     satFat_g: 5.6
-    carbs_g: 41.1
-    fiber_g: 2.3
-    sugar_g: 14.9
+    carbs_g: 47
+    fiber_g: 2.2
+    sugar_g: 20.8
     sodium_mg: 43
-    availableCarb_g: 38.9
+    availableCarb_g: 44.8
   glycemic:
-    gi: 59
-    gl: 23
+    gi: 61
+    gl: 27
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 25
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
-    coverage: 0.74
+    coverage: 0.75
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 7.6
-    nr: 24.1
-    lim: 16.5
+    nrf: 2.7
+    nr: 22.3
+    lim: 19.6
     penalties:
-      satFat: 8.2
-      freeSugar: 7.8
+      satFat: 7.6
+      freeSugar: 11.4
       sodium: 0.5
-    coverage: 0.74
+    coverage: 0.75
     energySources:
       - name: "semisweet chocolate"
-        pct: 39
+        pct: 37
       - name: "olive oil"
-        pct: 18
-      - name: "honey"
-        pct: 11
+        pct: 17
+      - name: "light brown sugar"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -249,24 +249,24 @@ nutrition:
     copper: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 45.5
-    ultraProcessedPct: 48.4
+    minimallyProcessedPct: 49.2
+    ultraProcessedPct: 45
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 7.1
+    load: 2.948
     ratios:
       oligos: 0.828
-      fructose: 4.153
+      fructose: 0.001
       polyols: 2.533
       lactose: 0
     perServing:
       fructan_g: 0.085
       gos_g: 0.083
-      excessFructose_g: 0.623
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.507
@@ -274,7 +274,6 @@ nutrition:
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -297,8 +296,8 @@ createdAt: "2026-12-26"
 
 1. Set a shelf in the centre of the oven and heat it to 180°C (350°F). Grease the base and sides of a 24 cm deep pie dish with oil spray.
 2. For the brownie batter, warm the olive oil and chocolate together in a large bowl, in the microwave in short bursts or over a pan of barely simmering water, stirring until the chocolate has melted and the mixture is smooth.
-3. Whisk in the honey, then the eggs and vanilla. Add the flour, cocoa and baking powder and whisk until you have a smooth batter.
+3. Whisk in the brown sugar, then the eggs and vanilla. Add the flour, cocoa and baking powder and whisk until you have a smooth batter.
 4. Spread roughly a quarter to a third of the batter over the base of the dish in an even layer about 1 cm thick and bake for 15 minutes, until just set.
-5. Meanwhile whisk the pumpkin, cream, egg, honey, flour and spices in a clean bowl until smooth.
+5. Meanwhile whisk the pumpkin, cream, egg, sugar, flour and spices in a clean bowl until smooth.
 6. Pour the pumpkin mixture over the baked base. Loosen the remaining brownie batter with the water, drop it over the pumpkin in large spoonfuls and drag an offset spatula through it a few times to make wide marbled swirls; don't overdo it.
 7. Bake for 30 to 35 minutes, until set, with a few moist crumbs on a skewer pushed into a brownie patch. Cool on a rack for at least 10 minutes and serve warm, perhaps with vanilla ice cream, or at room temperature. Covered, it keeps overnight at room temperature.

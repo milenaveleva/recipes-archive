@@ -41,13 +41,13 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 1½ tsp honey
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+  - raw: 1 tbsp sugar
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp caraway seeds
@@ -115,16 +115,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 213
-    energyKj: 892
+    energyKcal: 215
+    energyKj: 901
     protein_g: 5.4
     fat_g: 7.3
     satFat_g: 2
-    carbs_g: 32.9
+    carbs_g: 33.4
     fiber_g: 1.7
-    sugar_g: 5.2
+    sugar_g: 5.7
     sodium_mg: 141
-    availableCarb_g: 31.2
+    availableCarb_g: 31.7
   glycemic:
     gi: 64
     gl: 20
@@ -140,26 +140,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v6
   balance:
     score: 2
     band: poor
-    nrf: 15
-    nr: 27.1
-    lim: 12.2
+    nrf: 14.4
+    nr: 26.9
+    lim: 12.5
     penalties:
       satFat: 4.6
-      freeSugar: 4.7
-      sodium: 2.9
+      freeSugar: 5.1
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 52
       - name: "extra-virgin olive oil"
         pct: 14
-      - name: "honey"
+      - name: "cheddar cheese"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -173,7 +173,7 @@ nutrition:
     magnesium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 91.3
+    minimallyProcessedPct: 91.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,16 +181,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.324
+    load: 2.053
     ratios:
       oligos: 0.347
-      fructose: 2.147
+      fructose: 1.876
       polyols: 0
       lactose: 0.006
     perServing:
       fructan_g: 0.05
       gos_g: 0.038
-      excessFructose_g: 0.322
+      excessFructose_g: 0.281
       lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
@@ -216,7 +216,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 190°C with a shelf in the middle. Grease a 23 × 12 cm loaf tin, line the base with a strip of baking paper that hangs over both short ends, and grease the paper too.
-2. Whisk the flour, oats, baking powder, honey and caraway seeds in a large bowl.
+2. Whisk the flour, oats, baking powder, sugar and caraway seeds in a large bowl.
 3. Beat the eggs together with the olive oil and honey in another bowl. Using a large spatula, fold this into the dry ingredients, stopping while a few streaks of flour are still visible; then add the sparkling water and fold until smooth. Add the spring onion greens and half the cheddar, fold them through, transfer to the tin and smooth the surface.
 4. Bake for about 20 minutes, scatter the remaining cheese over the loaf and bake 20–30 minutes more, until risen, golden and a skewer pushed into the middle comes out clean.
 5. Let it stand in the tin on a rack for 10 minutes, then lift it out and cool completely. It cuts most neatly the next day; slice into 12. Wrapped, it keeps 3 days at room temperature and also freezes well.

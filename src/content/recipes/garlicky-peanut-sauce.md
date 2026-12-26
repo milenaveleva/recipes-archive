@@ -59,13 +59,13 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: raw
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp light brown sugar
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: light brown sugar
+    grams: 25.1
+    milliliters: 29.5736
+    fdcId: 81003004
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp garlic-infused olive oil
@@ -98,24 +98,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2182
+    energyKcal: 532
+    energyKj: 2225
     protein_g: 13.7
     fat_g: 46.4
     satFat_g: 8.1
-    carbs_g: 18.5
+    carbs_g: 20.9
     fiber_g: 2.9
-    sugar_g: 9.5
+    sugar_g: 11.8
     sodium_mg: 1005
-    availableCarb_g: 15.6
+    availableCarb_g: 18
   glycemic:
-    gi: 41
-    gl: 6
+    gi: 45
+    gl: 8
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 25
+    measuredGiPct: 0
   nutriScore:
     grade: E
     points: 23
@@ -130,17 +130,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.9
-    nr: 23.5
-    lim: 17.6
+    nrf: 4.9
+    nr: 23
+    lim: 18.2
     penalties:
-      satFat: 7.7
-      freeSugar: 1.5
-      sodium: 8.4
+      satFat: 7.6
+      freeSugar: 2.3
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "smooth natural peanut butter"
-        pct: 57
+        pct: 56
       - name: "toasted sesame oil"
         pct: 23
       - name: "garlic-infused olive oil"
@@ -153,31 +153,31 @@ nutrition:
     vitE: 40
     copper: 26
     magnesium: 25
-    vitB6: 17
     phosphorus: 17
+    vitB6: 16
     pantothenicAcid: 14
     folate: 14
     zinc: 14
     riboflavin: 13
   processing:
-    minimallyProcessedPct: 97
+    minimallyProcessedPct: 97.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.509
+    load: 1.631
     ratios:
       oligos: 1.592
-      fructose: 1.706
+      fructose: 0.072
       polyols: 0.006
       lactose: 0
     perServing:
       fructan_g: 0.397
       gos_g: 0.076
-      excessFructose_g: 0.256
+      excessFructose_g: 0.011
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0

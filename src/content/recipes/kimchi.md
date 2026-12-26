@@ -57,14 +57,14 @@ ingredients:
     fdcId: 84003983
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tbsp honey
+  - raw: 2 tbsp turbinado sugar
     group: Porridge
-    quantity: 1
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: turbinado sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 170674
     matchConfidence: high
     cooking: boiled
   - raw: 225 g daikon, peeled and cut into matchsticks
@@ -139,24 +139,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 5
-    energyKj: 22
+    energyKcal: 6
+    energyKj: 23
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
     carbs_g: 1.1
     fiber_g: 0.4
-    sugar_g: 0.5
+    sugar_g: 0.6
     sodium_mg: 91
-    availableCarb_g: 0.6
+    availableCarb_g: 0.7
   glycemic:
-    gi: 26
+    gi: 29
     gl: 0
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 16
+    measuredGiPct: 5
   nutriScore:
     grade: C
     points: 4
@@ -164,31 +164,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v6
   balance:
     score: 9
     band: excellent
-    nrf: 135.6
-    nr: 214.6
-    lim: 79
+    nrf: 132.1
+    nr: 209.7
+    lim: 77.5
     penalties:
-      satFat: 1.4
-      freeSugar: 2.6
-      sodium: 75
+      satFat: 1.3
+      freeSugar: 4.4
+      sodium: 71.8
     coverage: 0.94
     energySources:
       - name: "napa cabbage"
-        pct: 48
+        pct: 46
       - name: "Korean chilli flakes"
-        pct: 28
-      - name: "honey"
-        pct: 5
+        pct: 27
+      - name: "turbinado sugar"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 95.7
+    minimallyProcessedPct: 95.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -196,16 +196,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.193
+    load: 0.165
     ratios:
       oligos: 0.111
-      fructose: 0.08
+      fructose: 0.051
       polyols: 0.057
       lactose: 0
     perServing:
       fructan_g: 0.021
       gos_g: 0.002
-      excessFructose_g: 0.012
+      excessFructose_g: 0.008
       lactose_g: 0
       sorbitol_g: 0.01
       mannitol_g: 0.001
@@ -237,7 +237,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Layer the cabbage and salt in a large non-reactive bowl or tub, then toss well so the salt is evenly spread; the salt draws water out of the leaves. Leave for 30 minutes, then turn everything over thoroughly to redistribute the salt and the liquid it has drawn out. Repeat twice more, so the cabbage salts for 1 1/2 hours in all.
-2. Meanwhile, make the rice porridge: whisk the water and rice flour in a small pan and bring to a simmer over medium heat, whisking often. After about 5 minutes, when it starts to thicken, whisk in the honey and cook for a few minutes more, until thick and slightly glossy. Let it cool completely.
+2. Meanwhile, make the rice porridge: whisk the water and rice flour in a small pan and bring to a simmer over medium heat, whisking often. After about 5 minutes, when it starts to thicken, whisk in the sugar and cook for a few minutes more, until thick and slightly glossy. Let it cool completely.
 3. In a bowl big enough for everything, toss the daikon, carrot, chives and spring onion greens together. Stir in the gochugaru, fish sauce, ginger and the cold porridge to a thick paste.
 4. Drain the cabbage, in batches if needed, and throw away the liquid. Cover it with fresh water and drain again, three times in all, so it tastes only faintly salty.
 5. Add the cabbage to the paste and mix thoroughly, ideally with gloved hands, until every piece is coated.

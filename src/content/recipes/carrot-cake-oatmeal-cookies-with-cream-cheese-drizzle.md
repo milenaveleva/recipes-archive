@@ -46,22 +46,22 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
+  - raw: 107 g light brown sugar
     group: Cookies
-    quantity: 80
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 38 g honey
+  - raw: 50 g sugar
     group: Cookies
-    quantity: 38
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1½ tsp vanilla extract
@@ -151,13 +151,14 @@ ingredients:
     fdcId: 173418
     matchConfidence: high
     cooking: raw
-  - raw: 68 g honey
+  - raw: 90 g powdered sugar, sifted
     group: Cream Cheese Drizzle
-    quantity: 68
+    quantity: 90
     unit: g
-    item: honey
-    grams: 68
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 90
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp oat milk, unsweetened
@@ -183,75 +184,75 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 123
-    energyKj: 513
+    energyKcal: 139
+    energyKj: 582
     protein_g: 1.8
     fat_g: 5.4
     satFat_g: 1.9
-    carbs_g: 17.9
+    carbs_g: 21.8
     fiber_g: 1.4
-    sugar_g: 9.2
+    sugar_g: 13
     sodium_mg: 65
-    availableCarb_g: 16.5
+    availableCarb_g: 20.4
   glycemic:
-    gi: 60
-    gl: 10
+    gi: 62
+    gl: 13
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 58
   nutriScore:
-    grade: D
-    points: 16
+    grade: E
+    points: 20
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v6
   balance:
     score: 1
     band: poor
-    nrf: 2
-    nr: 22.6
-    lim: 20.5
+    nrf: -3.9
+    nr: 19.6
+    lim: 23.6
     penalties:
-      satFat: 7.9
-      freeSugar: 10.4
-      sodium: 2.3
+      satFat: 6.9
+      freeSugar: 14.6
+      sodium: 2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 19
       - name: "brown rice flour"
-        pct: 17
+        pct: 15
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 14
+      - name: "light brown sugar"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 16
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 96.8
     ultraProcessedPct: 0.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.842
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.16
     ratios:
       oligos: 0.266
-      fructose: 3.641
+      fructose: 0.96
       polyols: 0.046
       lactose: 0.043
     perServing:
       fructan_g: 0.047
       gos_g: 0.024
-      excessFructose_g: 0.546
+      excessFructose_g: 0.144
       lactose_g: 0.043
       sorbitol_g: 0
       mannitol_g: 0.009
@@ -289,5 +290,5 @@ createdAt: "2026-12-25"
 3. In a large bowl, whisk the olive oil with both sugars, the vanilla and the cinnamon, then beat in the egg. Stir in the carrots, oats, coconut, raisins and walnuts.
 4. Work in the flour mixture gradually until you have a stiff dough; a wooden spoon and a sturdy spatula make this easier.
 5. Scoop the dough into balls the size of a golf ball and set them 5 cm apart on the trays. Bake for 10 to 12 minutes, swapping the trays between shelves and turning them halfway, until just turning golden with firm edges and slightly soft middles. Let them cool on the trays set on racks.
-6. For the drizzle, beat the cream cheese, honey, milk and vanilla in a medium bowl, first with a wooden spoon and then a whisk, until smooth, thick and still pourable; add a drop more milk if needed.
+6. For the drizzle, beat the cream cheese, powdered sugar, milk and vanilla in a medium bowl, first with a wooden spoon and then a whisk, until smooth, thick and still pourable; add a drop more milk if needed.
 7. Drizzle the icing over the cooled cookies from a spoon or a paper piping cone and let it set for about 30 minutes. Store them in single layers between sheets of baking paper in a sealed container at room temperature for up to 3 days.

@@ -72,13 +72,13 @@ ingredients:
     fdcId: 172237
     matchConfidence: high
     cooking: boiled
-  - raw: 1½ tsp honey
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+  - raw: 1 tbsp sugar
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp black pepper
@@ -92,57 +92,57 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 13
-    energyKj: 55
+    energyKcal: 14
+    energyKj: 58
     protein_g: 0.5
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 2.7
+    carbs_g: 2.9
     fiber_g: 0.9
-    sugar_g: 0.8
+    sugar_g: 0.9
     sodium_mg: 27
-    availableCarb_g: 1.8
+    availableCarb_g: 1.9
   glycemic:
-    gi: 26
-    gl: 0
+    gi: 29
+    gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 11
+    measuredGiPct: 18
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 0.94
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v6
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: excellent
-    nrf: 140.8
-    nr: 155.9
-    lim: 15.2
+    nrf: 132
+    nr: 148.9
+    lim: 16.8
     penalties:
-      satFat: 1.1
-      freeSugar: 5.2
-      sodium: 8.9
+      satFat: 1
+      freeSugar: 7.3
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "canned tomato purée"
-        pct: 57
+        pct: 54
       - name: "dried chipotle chillies"
-        pct: 28
-      - name: "distilled white vinegar"
-        pct: 6
+        pct: 27
+      - name: "sugar"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 43.1
+    minimallyProcessedPct: 45.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -150,16 +150,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.294
+    load: 0.253
     ratios:
       oligos: 0.197
-      fructose: 0.165
+      fructose: 0.084
       polyols: 0.028
       lactose: 0
     perServing:
       fructan_g: 0.038
       gos_g: 0.002
-      excessFructose_g: 0.025
+      excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0
@@ -167,7 +167,6 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -186,7 +185,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Pull off any stems from the chillies. Put them in a heatproof bowl, pour over enough boiling water to cover, cover the bowl and leave for about 20 minutes until they are soft and pliable. Drain and discard the soaking water.
-2. Blend about half of the chillies with half of the tomato purée and all of the leek greens, spring onion greens, vinegar, honey and pepper until smooth.
+2. Blend about half of the chillies with half of the tomato purée and all of the leek greens, spring onion greens, vinegar, sugar and pepper until smooth.
 3. Pour the blend into a medium heavy pan with the rest of the tomato purée. Chop the remaining chillies roughly by hand and add them along with their seeds, skins and any juice.
 4. Stirring frequently, bring the pot up to a simmer on medium-high, then put the lid on and lower the heat so it bubbles gently for 45–60 minutes, with an occasional stir. It is ready once it has darkened a shade and thickened a bit; if it starts to dry out, loosen it with a little water.
 5. Let it cool completely, then pack into small airtight tubs (60 ml is a handy size). It keeps for a month in the fridge or 6 months in the freezer.

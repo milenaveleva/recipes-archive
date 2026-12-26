@@ -42,29 +42,29 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 160 g honey
-    quantity: 160
+  - raw: 213 g light brown sugar
+    quantity: 213
     unit: g
-    item: honey
-    grams: 160
-    fdcId: 169640
+    item: light brown sugar
+    grams: 213
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 74 g honey
-    quantity: 74
+  - raw: 99 g sugar
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 60 ml honey
+  - raw: 60 ml molasses
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: molasses
+    grams: 85.5
     milliliters: 60
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -130,27 +130,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1058
+    energyKcal: 273
+    energyKj: 1143
     protein_g: 3.3
     fat_g: 14.8
     satFat_g: 5.5
-    carbs_g: 29.3
+    carbs_g: 33.8
     fiber_g: 2.7
-    sugar_g: 13.1
-    sodium_mg: 60
-    availableCarb_g: 26.5
+    sugar_g: 17.7
+    sodium_mg: 62
+    availableCarb_g: 31.2
   glycemic:
-    gi: 63
-    gl: 17
+    gi: 65
+    gl: 20
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 53
   nutriScore:
     grade: E
-    points: 19
+    points: 21
     category: general
     version: "2023"
     coverage: 1
@@ -162,46 +162,46 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.9
-    nr: 23
-    lim: 22.2
+    nrf: -1.1
+    nr: 22.8
+    lim: 23.9
     penalties:
-      satFat: 10.8
-      freeSugar: 10.3
+      satFat: 10
+      freeSugar: 12.9
       sodium: 1
     coverage: 1
     energySources:
       - name: "dark chocolate (60–70% cocoa)"
-        pct: 33
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 25
-      - name: "brown rice flour"
         pct: 23
+      - name: "brown rice flour"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 31
+    manganese: 33
     iron: 16
-    magnesium: 12
+    magnesium: 14
   processing:
-    minimallyProcessedPct: 66.8
-    ultraProcessedPct: 33.2
+    minimallyProcessedPct: 69.3
+    ultraProcessedPct: 30.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.75
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.098
     ratios:
       oligos: 0.039
-      fructose: 1.731
+      fructose: 0.079
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0.011
-      excessFructose_g: 0.692
+      excessFructose_g: 0.031
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
