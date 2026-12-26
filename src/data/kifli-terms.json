@@ -382,6 +382,20 @@
    "citromlev"
   ]
  },
+ "167749": {
+  "any": [
+   "citrom"
+  ],
+  "not": [
+   "le ",
+   "citromle",
+   "ital",
+   "szorp",
+   "aroma",
+   "tea",
+   "fu"
+  ]
+ },
  "167750": {
   "any": [
    "fugekaktusz",
@@ -453,21 +467,6 @@
   "any": [
    "graviola",
    "soursop"
-  ]
- },
- "167762": {
-  "any": [
-   "eper"
-  ],
-  "not": [
-   "lekvar",
-   "joghurt",
-   "szorp",
-   "ital",
-   "szaritott",
-   "krem",
-   "ize",
-   "aroma"
   ]
  },
  "167763": {
@@ -2463,219 +2462,6 @@
    "torta",
    "csoki",
    "vadgesztenye"
-  ]
- },
- "168593": {
-  "any": [
-   "napraforgomag",
-   "napraforgo mag",
-   "napraforgobel"
-  ],
-  "not": [
-   "olaj",
-   "krem",
-   "liszt",
-   "csoki"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ]
- },
- "168594": {
-  "any": [
-   "napraforgomag",
-   "napraforgo mag",
-   "napraforgobel"
-  ],
-  "not": [
-   "olaj",
-   "krem",
-   "liszt",
-   "csoki"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ]
- },
- "168595": {
-  "any": [
-   "napraforgokrem",
-   "napraforgomagkrem",
-   "napraforgomag krem",
-   "napraforgovaj"
-  ]
- },
- "168596": {
-  "any": [
-   "mandula"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas",
-   "tej",
-   "orolt",
-   "daralt",
-   "szelet",
-   "reszelt",
-   "pehely",
-   "marcipan",
-   "aroma"
-  ]
- },
- "168597": {
-  "any": [
-   "kesu"
-  ],
-  "also": [
-   "krem",
-   "vaj",
-   "paszta"
-  ],
-  "not": [
-   "csoki",
-   "kakao"
-  ]
- },
- "168598": {
-  "any": [
-   "makadamia",
-   "macadamia"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "csoki",
-   "olaj",
-   "krem"
-  ]
- },
- "168599": {
-  "any": [
-   "vegyes dio",
-   "dio mix",
-   "diomix",
-   "magkeverek",
-   "mogyorokeverek",
-   "vegyes mag",
-   "diofele keverek",
-   "nut mix",
-   "dio keverek"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "csoki",
-   "mezes",
-   "wasabi",
-   "chili",
-   "aszalt",
-   "gyumolcs"
-  ]
- },
- "168600": {
-  "any": [
-   "vegyes dio",
-   "dio mix",
-   "diomix",
-   "magkeverek",
-   "mogyorokeverek",
-   "vegyes mag",
-   "diofele keverek",
-   "nut mix",
-   "dio keverek"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "csoki",
-   "mezes",
-   "wasabi",
-   "chili",
-   "aszalt",
-   "gyumolcs"
-  ]
- },
- "168601": {
-  "any": [
-   "tokmag"
-  ],
-  "not": [
-   "olaj",
-   "liszt",
-   "feherje",
-   "csoki",
-   "krem"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ]
- },
- "168602": {
-  "any": [
-   "mandula"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas",
-   "tej",
-   "orolt",
-   "daralt",
-   "szelet",
-   "reszelt",
-   "pehely",
-   "marcipan",
-   "aroma"
-  ]
- },
- "168603": {
-  "any": [
-   "mandulavaj",
-   "mandulakrem",
-   "mandula krem",
-   "mandulapaszta"
-  ],
-  "not": [
-   "csoki",
-   "kakao"
   ]
  },
  "168604": {
@@ -5214,293 +5000,6 @@
    "orlemeny"
   ]
  },
- "169415": {
-  "any": [
-   "tokmag"
-  ],
-  "not": [
-   "olaj",
-   "liszt",
-   "feherje",
-   "csoki",
-   "krem"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ]
- },
- "169416": {
-  "any": [
-   "szezammag",
-   "szezam mag",
-   "szezam "
-  ],
-  "not": [
-   "olaj",
-   "krem",
-   "fekete",
-   "keksz",
-   "szelet",
-   "rud"
-  ],
-  "also": [
-   "piritott",
-   "porkolt"
-  ]
- },
- "169417": {
-  "any": [
-   "napraforgomag",
-   "napraforgo mag",
-   "napraforgobel"
-  ],
-  "not": [
-   "olaj",
-   "krem",
-   "liszt",
-   "csoki"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ]
- },
- "169418": {
-  "any": [
-   "napraforgomag",
-   "napraforgo mag"
-  ],
-  "not": [
-   "olaj",
-   "natur",
-   "nyers",
-   "hamozatlan",
-   "csoki",
-   "kenyer",
-   "keksz",
-   "teljes"
-  ],
-  "also": [
-   "sos",
-   "sozott",
-   "piritott",
-   "porkolt"
-  ]
- },
- "169419": {
-  "any": [
-   "mandula"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas",
-   "tej",
-   "orolt",
-   "daralt",
-   "szelet",
-   "reszelt",
-   "pehely",
-   "marcipan",
-   "aroma"
-  ]
- },
- "169421": {
-  "any": [
-   "kesudio",
-   "kesu dio"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "chili",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas"
-  ]
- },
- "169422": {
-  "any": [
-   "kesudio",
-   "kesu dio"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "chili",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas"
-  ]
- },
- "169423": {
-  "any": [
-   "vegyes dio",
-   "dio mix",
-   "diomix",
-   "magkeverek",
-   "mogyorokeverek",
-   "vegyes mag",
-   "diofele keverek",
-   "nut mix",
-   "dio keverek"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "csoki",
-   "mezes",
-   "wasabi",
-   "chili",
-   "aszalt",
-   "gyumolcs"
-  ]
- },
- "169424": {
-  "any": [
-   "pekandio",
-   "pekan dio",
-   "pekan"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "csoki",
-   "mezes",
-   "karamell",
-   "pite"
-  ]
- },
- "169425": {
-  "any": [
-   "pekandio",
-   "pekan dio",
-   "pekan"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "csoki",
-   "mezes",
-   "karamell",
-   "pite"
-  ]
- },
- "169426": {
-  "any": [
-   "pisztacia"
-  ],
-  "not": [
-   "krem",
-   "csoki",
-   "fagylalt",
-   "nyers",
-   "natur",
-   "olaj",
-   "sotlan"
-  ],
-  "also": [
-   "sos",
-   "sozott",
-   "porkolt",
-   "piritott"
-  ]
- },
- "169427": {
-  "any": [
-   "vegyes dio",
-   "dio mix",
-   "diomix",
-   "magkeverek",
-   "mogyorokeverek",
-   "vegyes mag",
-   "diofele keverek",
-   "nut mix",
-   "dio keverek"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "csoki",
-   "mezes",
-   "wasabi",
-   "chili",
-   "aszalt",
-   "gyumolcs"
-  ]
- },
- "169428": {
-  "any": [
-   "vegyes dio",
-   "dio mix",
-   "diomix",
-   "magkeverek",
-   "mogyorokeverek",
-   "vegyes mag",
-   "diofele keverek",
-   "nut mix",
-   "dio keverek"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "csoki",
-   "mezes",
-   "wasabi",
-   "chili",
-   "aszalt",
-   "gyumolcs"
-  ]
- },
  "169593": {
   "any": [
    "kakaopor",
@@ -6354,13 +5853,6 @@
    "tsukemono",
    "savanyu kaposzta",
    "savanyukaposzta"
-  ]
- },
- "169891": {
-  "any": [
-   "mustarlevel",
-   "mustar level",
-   "mizuna"
   ]
  },
  "169892": {
@@ -9024,29 +8516,12 @@
    "lecso"
   ]
  },
- "170458": {
-  "any": [
-   "paradicsomle",
-   "paradicsom le ",
-   "paradicsomital",
-   "paradicsom ital",
-   "tomato juice"
-  ]
- },
  "170459": {
   "any": [
    "paradicsompure",
    "paradicsom pure",
    "suritett paradicsom",
    "paradicsomsuritmeny"
-  ]
- },
- "170460": {
-  "any": [
-   "paradicsompure",
-   "paradicsom pure",
-   "passata",
-   "szitalt paradicsom"
   ]
  },
  "170462": {
@@ -9342,19 +8817,6 @@
    "mirelit"
   ]
  },
- "170527": {
-  "any": [
-   "tokpure",
-   "sutotok pure",
-   "tok pure",
-   "pumpkin"
-  ],
-  "not": [
-   "mag",
-   "olaj",
-   "leves"
-  ]
- },
  "170545": {
   "any": [
    "paradicsomle",
@@ -9367,14 +8829,6 @@
    "hamozott",
    "darabolt",
    "ketchup"
-  ]
- },
- "170546": {
-  "any": [
-   "paradicsompure",
-   "paradicsom pure",
-   "passata",
-   "szitalt paradicsom"
   ]
  },
  "170552": {
@@ -9811,20 +9265,6 @@
    "pesto"
   ]
  },
- "170594": {
-  "any": [
-   "diobel",
-   "dio bel"
-  ],
-  "not": [
-   "krem",
-   "olaj",
-   "liszt",
-   "csoki",
-   "mezes",
-   "pekan"
-  ]
- },
  "170595": {
   "any": []
  },
@@ -10099,13 +9539,6 @@
   ],
   "not": [
    "vegan"
-  ]
- },
- "170893": {
-  "any": [
-   "folyekony tojas",
-   "pasztorizalt tojas",
-   "tojasle"
   ]
  },
  "170894": {
@@ -10884,12 +10317,6 @@
    "kozmetikai"
   ]
  },
- "171413": {
-  "any": [
-   "olivaolaj",
-   "oliva olaj"
-  ]
- },
  "171421": {
   "any": [
    "kakaovaj"
@@ -10946,24 +10373,6 @@
    "zoldseg alaple",
    "zoldsegalaple",
    "alaple"
-  ]
- },
- "171595": {
-  "any": [
-   "chiliszosz",
-   "chili szosz",
-   "edes chili",
-   "sweet chili",
-   "paradicsomos chili",
-   "chili ketchup",
-   "csipos ketchup"
-  ],
-  "not": [
-   "sriracha",
-   "sambal",
-   "tabasco",
-   " por",
-   "granulatum"
   ]
  },
  "171597": {
@@ -12099,32 +11508,6 @@
    "olaj"
   ]
  },
- "172431": {
-  "any": [
-   "foldimogyoro",
-   "foldi mogyoro"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "chili",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas"
-  ]
- },
  "172432": {
   "any": [
    "foldimogyoro",
@@ -12151,32 +11534,6 @@
    "porkolt",
    "sult",
    "hejas"
-  ]
- },
- "172433": {
-  "any": [
-   "foldimogyoro",
-   "foldi mogyoro"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "chili",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas"
   ]
  },
  "172434": {
@@ -12215,26 +11572,6 @@
    "foldimogyoropor",
    "foldimogyoro por",
    "mogyoropor"
-  ]
- },
- "172440": {
-  "any": [
-   "szojabab",
-   "szoja bab"
-  ],
-  "not": [
-   "csira",
-   "liszt",
-   "ital",
-   "olaj",
-   "szosz",
-   "tofu",
-   "granulatum"
-  ],
-  "also": [
-   "porkolt",
-   "piritott",
-   "sos"
   ]
  },
  "172442": {
@@ -12843,12 +12180,6 @@
    "rozebor"
   ]
  },
- "173190": {
-  "any": [
-   "vorosbor",
-   "voros bor"
-  ]
- },
  "173191": {
   "any": [
    "barbera"
@@ -12985,35 +12316,6 @@
    "cirok liszt"
   ]
  },
- "173411": {
-  "any": [
-   " vaj ",
-   "teavaj",
-   "vaj 82",
-   "vaj 80"
-  ],
-  "also": [
-   "sos",
-   "sozott",
-   "tengeri so"
-  ],
-  "not": [
-   "mogyoro",
-   "mandula",
-   "kakao",
-   "shea",
-   "margarin",
-   "fokhagymas",
-   "vajas",
-   "kesu",
-   "dio",
-   "szezam",
-   "kokusz",
-   "vajbab",
-   "vajkrem",
-   "chilis"
-  ]
- },
  "173412": {
   "any": [
    "ghee",
@@ -13107,16 +12409,6 @@
   "any": [
    "parmezan",
    "parmigiano"
-  ]
- },
- "173436": {
-  "any": [
-   "tojassargaja",
-   "folyekony tojassargaja"
-  ],
-  "not": [
-   "por",
-   "szaritott"
   ]
  },
  "173442": {
@@ -13279,36 +12571,6 @@
    "halolaj",
    "omega 3",
    "lazacolaj"
-  ]
- },
- "173581": {
-  "any": [
-   " vaj ",
-   "teavaj",
-   "vaj 82",
-   "vaj 80"
-  ],
-  "also": [
-   "light",
-   "csokkentett",
-   "zsirszegeny",
-   "feles"
-  ],
-  "not": [
-   "mogyoro",
-   "mandula",
-   "kakao",
-   "shea",
-   "margarin",
-   "fokhagymas",
-   "vajas",
-   "kesu",
-   "dio",
-   "szezam",
-   "kokusz",
-   "vajbab",
-   "vajkrem",
-   "chilis"
   ]
  },
  "173663": {
@@ -14282,19 +13544,6 @@
    "oolong"
   ]
  },
- "174155": {
-  "any": [
-   "fekete tea",
-   "feketetea",
-   "earl grey",
-   "english breakfast",
-   "assam",
-   "ceylon"
-  ],
-  "not": [
-   "jeges"
-  ]
- },
  "174156": {
   "any": [
    "kamilla"
@@ -14328,19 +13577,6 @@
   "not": [
    "krem",
    "paszta"
-  ]
- },
- "174190": {
-  "any": [
-   "tokehal",
-   "baccala",
-   "bacalao"
-  ],
-  "also": [
-   "sozott",
-   "szaritott",
-   "baccala",
-   "bacalao"
   ]
  },
  "174191": {
@@ -14543,58 +13779,6 @@
    "fekete mungo"
   ]
  },
- "174261": {
-  "any": [
-   "foldimogyoro",
-   "foldi mogyoro"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "chili",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas"
-  ]
- },
- "174262": {
-  "any": [
-   "foldimogyoro",
-   "foldi mogyoro"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "chili",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas"
-  ]
- },
  "174263": {
   "any": [
    "foldimogyoro",
@@ -14621,70 +13805,6 @@
    "porkolt",
    "sult",
    "hejas"
-  ]
- },
- "174264": {
-  "any": [
-   "foldimogyoro",
-   "foldi mogyoro"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "chili",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas"
-  ]
- },
- "174265": {
-  "any": [
-   "foldimogyorokrem",
-   "foldimogyoro krem",
-   "foldimogyorovaj",
-   "foldimogyoro vaj",
-   "mogyorovaj",
-   "peanut butter"
-  ],
-  "also": [
-   "ropogos",
-   "darabos",
-   "crunchy",
-   "crunch"
-  ],
-  "not": [
-   "kakao",
-   "csoki"
-  ]
- },
- "174266": {
-  "any": [
-   "foldimogyorokrem",
-   "foldimogyoro krem",
-   "foldimogyorovaj",
-   "foldimogyoro vaj",
-   "mogyorovaj",
-   "peanut butter"
-  ],
-  "not": [
-   "kakao",
-   "csoki",
-   "ropogos",
-   "darabos",
-   "crunchy",
-   "crunch"
   ]
  },
  "174267": {
@@ -14750,23 +13870,6 @@
   ],
   "not": [
    "leveskocka"
-  ]
- },
- "174280": {
-  "any": [
-   "tofu",
-   "sufu",
-   "fuyu"
-  ],
-  "also": [
-   "fermentalt",
-   "erjesztett",
-   "sufu",
-   "fuyu"
-  ],
-  "not": [
-   "desszert",
-   "puding"
   ]
  },
  "174281": {
@@ -14930,23 +14033,6 @@
    "puding",
    "krem",
    "selyem"
-  ]
- },
- "174305": {
-  "any": [
-   "tofu",
-   "sufu",
-   "fuyu"
-  ],
-  "also": [
-   "fermentalt",
-   "erjesztett",
-   "sufu",
-   "fuyu"
-  ],
-  "not": [
-   "desszert",
-   "puding"
   ]
  },
  "174523": {
@@ -15409,16 +14495,6 @@
    "kakaos",
    "vajas kifli",
    "edes"
-  ]
- },
- "175036": {
-  "any": [
-   "kukorica tortilla",
-   "kukoricatortilla",
-   "taco"
-  ],
-  "not": [
-   "chips"
   ]
  },
  "175040": {
@@ -16736,37 +15812,6 @@
    "starch"
   ]
  },
- "2512380": {
-  "any": [
-   "barna rizs",
-   "barnarizs",
-   "barna basmati",
-   "teljes kiorlesu rizs",
-   "hantolt rizs"
-  ],
-  "not": [
-   "teszta",
-   "metelt",
-   "szelet",
-   "keksz",
-   "puffasztott",
-   "tej",
-   "ital",
-   "liszt",
-   "pehely",
-   "chips",
-   "korpa",
-   "ecet",
-   "olaj",
-   "krem",
-   "puding",
-   "zab",
-   "papir",
-   "ostya",
-   "tortilla",
-   "szosz"
-  ]
- },
  "2515373": {
   "any": [
    "brazil dio",
@@ -16985,24 +16030,6 @@
    "feta"
   ]
  },
- "2685568": {
-  "any": [
-   "cukkini",
-   "zold cukkini"
-  ],
-  "not": [
-   "sarga",
-   "chips",
-   "pure",
-   "krem",
-   "leves",
-   "savanyu",
-   "konzerv",
-   "fagyasztott",
-   "spagetti",
-   "teszta"
-  ]
- },
  "2685569": {
   "any": [
    "sarga cukkini",
@@ -17024,54 +16051,6 @@
    "pak choi",
    "pakchoi",
    "bok choy"
-  ]
- },
- "2685578": {
-  "any": [
-   "paradicsom"
-  ],
-  "also": [
-   "konzerv",
-   "hamozott",
-   "darabolt",
-   "apritott",
-   "zuzott",
-   "kockazott",
-   "paradicsomleben",
-   "paradicsomos leben",
-   "sajat leveben",
-   "polpa",
-   "pelati"
-  ],
-  "not": [
-   "koktel",
-   "ketchup",
-   "szaritott",
-   "pure",
-   "suritett",
-   "passata",
-   "szosz",
-   "leves",
-   "ital",
-   "paradicsomle",
-   "salsa",
-   "pesto",
-   "chips",
-   "olaj"
-  ]
- },
- "2685579": {
-  "any": [
-   "paradicsomszosz",
-   "paradicsom szosz",
-   "paradicsomos szosz",
-   "tesztaszosz",
-   "teszta szosz",
-   " sugo ",
-   "napoletana",
-   "pomodoro",
-   "arrabbiata",
-   "marinara"
   ]
  },
  "2710818": {
@@ -18559,6 +17538,13 @@
    "edes"
   ]
  },
+ "9000186": {
+  "any": [
+   "citromhej",
+   "reszelt citromhej",
+   "szaritott citromhej"
+  ]
+ },
  "81001002": {
   "any": [
    "koles"
@@ -20034,13 +19020,6 @@
    "batata kemenyito"
   ]
  },
- "81002035": {
-  "any": [
-   "kukoricakemenyito",
-   "kukorica kemenyito",
-   "maizena"
-  ]
- },
  "81002036": {
   "any": [
    "uvegteszta",
@@ -20615,9 +19594,6 @@
    "natto"
   ]
  },
- "81004049": {
-  "any": []
- },
  "81004051": {
   "any": [
    "okara"
@@ -20846,24 +19822,6 @@
    "krem"
   ]
  },
- "81004088": {
-  "any": [
-   "tofu"
-  ],
-  "not": [
-   "selyem",
-   "silken",
-   "puha",
-   "pastetom",
-   "krem",
-   "kolbasz",
-   "virsli",
-   "burger",
-   "fasirt",
-   "desszert",
-   "puding"
-  ]
- },
  "81004089": {
   "any": [
    "okara"
@@ -20997,11 +19955,6 @@
    "krem"
   ]
  },
- "81004114": {
-  "any": [
-   "natto"
-  ]
- },
  "81004115": {
   "any": [
    "natto"
@@ -21023,22 +19976,6 @@
   "any": [
    "perilla mag",
    "perillamag"
-  ]
- },
- "81005006": {
-  "any": [
-   "tokmag"
-  ],
-  "not": [
-   "olaj",
-   "liszt",
-   "feherje",
-   "csoki",
-   "krem"
-  ],
-  "also": [
-   "sos",
-   "sozott"
   ]
  },
  "81005007": {
@@ -21114,12 +20051,6 @@
    "tejszin"
   ]
  },
- "81005016": {
-  "any": [
-   "kokuszreszelek",
-   "kokuszpor"
-  ]
- },
  "81005018": {
   "any": [
    "szezammag",
@@ -21142,13 +20073,6 @@
  "81005020": {
   "any": []
  },
- "81005021": {
-  "any": [
-   "gorogdinnyemag",
-   "gorogdinnye mag",
-   "dinnyemag"
-  ]
- },
  "81005023": {
   "any": [
    "lotuszmag",
@@ -21161,41 +20085,6 @@
    "lotuszmag",
    "makhana",
    "lotusz mag"
-  ]
- },
- "81005026": {
-  "any": [
-   "pisztacia"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "csoki",
-   "fagylalt",
-   "pure",
-   "olaj",
-   "paszta",
-   "liszt",
-   "halva",
-   "izu"
-  ]
- },
- "81005031": {
-  "any": [
-   "makadamia",
-   "macadamia"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ],
-  "not": [
-   "olaj",
-   "krem",
-   "csoko"
   ]
  },
  "81005033": {
@@ -21305,20 +20194,6 @@
    "kenyer",
    "keksz",
    "zsemle"
-  ]
- },
- "81005042": {
-  "any": [
-   "tahini",
-   "szezamkrem",
-   "szezampaszta",
-   "szezamvaj",
-   "szezam krem"
-  ],
-  "not": [
-   "halva",
-   "szosz",
-   "humusz"
   ]
  },
  "81005044": {
@@ -21479,32 +20354,11 @@
    "edamame"
   ]
  },
- "81006018": {
-  "any": [
-   "endivia",
-   "frisee"
-  ]
- },
  "81006019": {
   "any": [
    "borsocsira",
    "borso csira",
    "borsohajtas"
-  ]
- },
- "81006020": {
-  "any": [
-   "cukorborso",
-   "mangetout",
-   "lapos borso",
-   "hoborso"
-  ],
-  "not": [
-   "fagyasztott",
-   "gyorsfagyasztott",
-   "melyhutott",
-   "mirelit",
-   "konzerv"
   ]
  },
  "81006022": {
@@ -21521,28 +20375,6 @@
    "melyhutott",
    "mirelit",
    "konzerv"
-  ]
- },
- "81006023": {
-  "any": [
-   "zoldborso",
-   "zold borso"
-  ],
-  "not": [
-   "konzerv",
-   "fagyasztott",
-   "gyorsfagyasztott",
-   "melyhutott",
-   "repa",
-   "kukorica",
-   "chips",
-   "snack",
-   "pure",
-   "liszt",
-   "csira",
-   "protein",
-   "wasabi",
-   "fozelek"
   ]
  },
  "81006026": {
@@ -21601,12 +20433,6 @@
    "konzerv",
    "fagyasztott",
    "gyorsfagyasztott"
-  ]
- },
- "81006034": {
-  "any": [
-   "repalevel",
-   "repa level"
   ]
  },
  "81006040": {
@@ -21680,31 +20506,8 @@
    "mirelit"
   ]
  },
- "81006052": {
-  "any": [
-   "mustarlevel",
-   "mustar level",
-   "mustarzold"
-  ]
- },
  "81006053": {
   "any": []
- },
- "81006054": {
-  "any": [
-   "karfiol"
-  ],
-  "not": [
-   "konzerv",
-   "fagyasztott",
-   "savanyu",
-   "pure",
-   "krem",
-   "leves",
-   "rizs",
-   "brokkoli",
-   "romanesco"
-  ]
  },
  "81006056": {
   "any": []
@@ -21714,25 +20517,6 @@
  },
  "81006060": {
   "any": []
- },
- "81006061": {
-  "any": [
-   "feher kaposzta",
-   "fejes kaposzta",
-   "kaposzta"
-  ],
-  "not": [
-   "savanyu",
-   "voros",
-   "lila",
-   "kelkaposzta",
-   "kinai",
-   "pekingi",
-   "salata",
-   "kelbimbo",
-   "ecetes",
-   "toltott"
-  ]
  },
  "81006063": {
   "any": [
@@ -21834,26 +20618,8 @@
    "gumo"
   ]
  },
- "81006077": {
-  "any": [
-   "vizitorma",
-   "vizi torma",
-   "watercress"
-  ]
- },
  "81006078": {
   "any": []
- },
- "81006080": {
-  "any": [
-   "fodros kel",
-   "fodroskel",
-   "kale ",
-   " kale"
-  ],
-  "not": [
-   "chips"
-  ]
  },
  "81006083": {
   "any": []
@@ -22032,27 +20798,6 @@
  },
  "81006117": {
   "any": []
- },
- "81006119": {
-  "any": [
-   "szarzeller",
-   "halvanyzeller",
-   "halvanyito zeller",
-   "zellerszar"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "szaritott",
-   "aszalt",
-   "pure",
-   "chips",
-   "gyumolcsle",
-   "nektar",
-   "100 ",
-   "befott",
-   "joghurt"
-  ]
  },
  "81006120": {
   "any": []
@@ -22473,40 +21218,6 @@
    "olaj"
   ]
  },
- "81006185": {
-  "any": [
-   "paradicsomle",
-   "paradicsom le ",
-   "paradicsomital",
-   "paradicsom ital",
-   "tomato juice"
-  ]
- },
- "81006186": {
-  "any": [
-   "zoldsegle",
-   "zoldseg le",
-   "vegyes zoldsegle",
-   "paradicsom es zoldseg",
-   "paradicsomle"
-  ],
-  "not": [
-   "szorp",
-   "nektar"
-  ],
-  "also": [
-   "zoldseg",
-   "multi",
-   "vegyes"
-  ]
- },
- "81006187": {
-  "any": [
-   "radicchio",
-   "radichio",
-   "voros cikoria"
-  ]
- },
  "81006189": {
   "any": [
    "kinai kel",
@@ -22688,25 +21399,6 @@
    "leves"
   ]
  },
- "81006227": {
-  "any": [
-   "ujhagyma",
-   "zoldhagyma",
-   "uj hagyma",
-   "zold hagyma"
-  ],
-  "not": [
-   " por ",
-   "hagymapor",
-   "granulatum",
-   "szaritott",
-   "krem",
-   "chips",
-   "martas",
-   "szosz",
-   "leves"
-  ]
- },
  "81006228": {
   "any": [
    "ujhagyma",
@@ -22738,15 +21430,6 @@
  "81006232": {
   "any": []
  },
- "81006233": {
-  "any": [
-   "kinai kel",
-   "kinaikel"
-  ],
-  "not": [
-   "kimchi"
-  ]
- },
  "81006235": {
   "any": [
    "kimchi"
@@ -22764,36 +21447,6 @@
    "pak choy",
    "bok choy",
    "bok choi"
-  ]
- },
- "81006238": {
-  "any": [
-   "bazsalikom"
-  ],
-  "not": [
-   "morzsolt",
-   "szaritott",
-   "orolt",
-   "pesto",
-   "olaj",
-   "pirospaprika",
-   "paradicsom",
-   "ecet",
-   "tea",
-   "fuszerkeverek"
-  ]
- },
- "81006239": {
-  "any": [
-   "petrezselyem"
-  ],
-  "not": [
-   "gyoker",
-   "szaritott",
-   "morzsolt",
-   "fagyasztott",
-   "petrezselyemmag",
-   "level orolt"
   ]
  },
  "81006240": {
@@ -22929,11 +21582,6 @@
    "fuji mame"
   ]
  },
- "81006261": {
-  "any": [
-   "mangold"
-  ]
- },
  "81006263": {
   "any": [
    "brokkoli"
@@ -23062,14 +21710,6 @@
  "81006295": {
   "any": []
  },
- "81006298": {
-  "any": [
-   "vizispenot",
-   "vizi spenot",
-   "kangkong",
-   "morning glory"
-  ]
- },
  "81006300": {
   "any": []
  },
@@ -23160,71 +21800,6 @@
    "mirelit"
   ]
  },
- "81006312": {
-  "any": [
-   "jegsalata"
-  ],
-  "not": [
-   "ontet",
-   "dresszing",
-   "vetomag"
-  ]
- },
- "81006313": {
-  "any": [
-   "fejes salata",
-   "vajsalata"
-  ],
-  "not": [
-   "ontet",
-   "dresszing",
-   "vetomag"
-  ]
- },
- "81006314": {
-  "any": [
-   "lollo bionda",
-   "levelsalata",
-   "fejes salata"
-  ],
-  "not": [
-   "ontet",
-   "dresszing",
-   "vetomag"
-  ]
- },
- "81006315": {
-  "any": [
-   "lollo rosso",
-   "voros salata",
-   "voros levelu"
-  ],
-  "not": [
-   "ontet",
-   "dresszing",
-   "vetomag"
-  ]
- },
- "81006316": {
-  "any": [
-   "romai salata",
-   "romai"
-  ],
-  "not": [
-   "ontet",
-   "dresszing",
-   "vetomag"
-  ]
- },
- "81006319": {
-  "any": [
-   "rukkola"
-  ],
-  "not": [
-   "pesto",
-   "krem"
-  ]
- },
  "81006320": {
   "any": [
    "ujhagyma",
@@ -23261,17 +21836,6 @@
  "81006326": {
   "any": []
  },
- "81006328": {
-  "any": [
-   "aloe vera"
-  ],
-  "not": [
-   "ital",
-   "krem",
-   "kapszula",
-   "gel"
-  ]
- },
  "81006329": {
   "any": [
    "borsocsira",
@@ -23300,6 +21864,18 @@
    "zoldseg juice",
    "paradicsomle",
    "paradicsom le "
+  ]
+ },
+ "81006347": {
+  "any": [
+   "sargarepa"
+  ],
+  "not": [
+   "konzerv",
+   "pure",
+   "le ",
+   "chips",
+   "lekvar"
   ]
  },
  "81006353": {
@@ -24168,20 +22744,6 @@
    "le "
   ]
  },
- "81007051": {
-  "any": [
-   "datolyaszilva",
-   "kaki ",
-   "kakiszilva"
-  ],
-  "also": [
-   "aszalt",
-   "szaritott"
-  ],
-  "not": [
-   "tea"
-  ]
- },
  "81007052": {
   "any": [
    "limele",
@@ -24350,26 +22912,6 @@
   ]
  },
  "81007070": {
-  "any": [
-   "cseresznye"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "szaritott",
-   "aszalt",
-   "pure",
-   "chips",
-   "gyumolcsle",
-   "nektar",
-   "100 ",
-   "befott",
-   "joghurt",
-   "csokolade",
-   "ize"
-  ]
- },
- "81007071": {
   "any": [
    "cseresznye"
   ],
@@ -24989,20 +23531,6 @@
    "szelet"
   ]
  },
- "81007118": {
-  "any": [
-   "szolole",
-   "szolo le",
-   "szololev"
-  ]
- },
- "81007119": {
-  "any": [
-   "szolole",
-   "szolo le",
-   "szololev"
-  ]
- },
  "81007122": {
   "any": [
    "szolo"
@@ -25348,27 +23876,6 @@
   "not": [
    "kapszula",
    "tabletta"
-  ]
- },
- "81007160": {
-  "any": [
-   "eper ",
-   "epres",
-   " eper",
-   "eperszem"
-  ],
-  "also": [
-   "szaritott",
-   "aszalt",
-   "liofilizalt",
-   "fagyasztva szaritott"
-  ],
-  "not": [
-   "joghurt",
-   "csoki",
-   "musli",
-   "izu",
-   "tea"
   ]
  },
  "81007161": {
@@ -25889,12 +24396,6 @@
    "leves"
   ]
  },
- "81008013": {
-  "any": [
-   "szaritott shiitake",
-   "shiitake szaritott"
-  ]
- },
  "81008015": {
   "any": [
    "shimeji",
@@ -25974,18 +24475,6 @@
   "any": [
    "maitake",
    "bokrosgomba"
-  ]
- },
- "81008031": {
-  "any": [
-   "csiperke"
-  ],
-  "not": [
-   "barna",
-   "konzerv",
-   "krem",
-   "szaritott",
-   "leves"
   ]
  },
  "81008033": {
@@ -26239,15 +24728,6 @@
    "kombucha"
   ]
  },
- "81009022": {
-  "any": [
-   "kombu",
-   "kelp"
-  ],
-  "not": [
-   "kombucha"
-  ]
- },
  "81009023": {
   "any": [
    "kombu",
@@ -26488,9 +24968,6 @@
    "tonhal"
   ]
  },
- "81010095": {
-  "any": []
- },
  "81010096": {
   "any": [
    "tonhal"
@@ -26628,9 +25105,6 @@
   "also": [
    "szaritott"
   ]
- },
- "81010364": {
-  "any": []
  },
  "81010377": {
   "any": [
@@ -26898,35 +25372,6 @@
   "not": [
    "margarin",
    "spray"
-  ]
- },
- "81014019": {
-  "any": [
-   " vaj ",
-   "teavaj",
-   "vaj 82",
-   "vaj 80"
-  ],
-  "also": [
-   "sos",
-   "sozott",
-   "tengeri so"
-  ],
-  "not": [
-   "mogyoro",
-   "mandula",
-   "kakao",
-   "shea",
-   "margarin",
-   "fokhagymas",
-   "vajas",
-   "kesu",
-   "dio",
-   "szezam",
-   "kokusz",
-   "vajbab",
-   "vajkrem",
-   "chilis"
   ]
  },
  "81014024": {
@@ -27260,11 +25705,6 @@
    "genmaicha"
   ]
  },
- "81016042": {
-  "any": [
-   "oolong"
-  ]
- },
  "81016043": {
   "any": [
    "fekete tea",
@@ -27277,29 +25717,6 @@
   "not": [
    "jeges",
    "citrom"
-  ]
- },
- "81016045": {
-  "any": [
-   "kave"
-  ],
-  "not": [
-   "kavetejszin",
-   "kaves",
-   "kavepotlo",
-   "cikoria",
-   "kavekrem",
-   "kavelikor"
-  ]
- },
- "81016048": {
-  "any": [
-   "kakaopor"
-  ],
-  "not": [
-   "cukros",
-   "instant",
-   "ital"
   ]
  },
  "81016051": {
@@ -28014,11 +26431,6 @@
    "szaraz eleszto"
   ]
  },
- "81017084": {
-  "any": [
-   "sutopor"
-  ]
- },
  "81017085": {
   "any": [
    "okonomiyaki"
@@ -28282,16 +26694,6 @@
    "furikake"
   ]
  },
- "81017128": {
-  "any": [
-   "fokhagyma"
-  ],
-  "also": [
-   "granulatum",
-   "por",
-   "orolt"
-  ]
- },
  "81017130": {
   "any": [
    "dashi"
@@ -28482,16 +26884,6 @@
    "koncentratum"
   ]
  },
- "82002006": {
-  "any": [
-   "sargarepale",
-   "repale",
-   "sargarepa le",
-   "repa le",
-   "carrot juice",
-   "repaital"
-  ]
- },
  "82002012": {
   "any": [
    "narancs"
@@ -28534,51 +26926,6 @@
    "tea"
   ]
  },
- "82002016": {
-  "any": [
-   "szolole",
-   "szolo le",
-   "szololev"
-  ]
- },
- "82002018": {
-  "any": [
-   "szilvale",
-   "aszalt szilva le",
-   "szilva le"
-  ],
-  "not": [
-   "lekvar",
-   "szorp",
-   "nektar"
-  ]
- },
- "82002026": {
-  "any": [
-   "paradicsomle",
-   "paradicsom le ",
-   "paradicsomital",
-   "paradicsom ital",
-   "tomato juice"
-  ]
- },
- "82002027": {
-  "any": [
-   "grapefruitle",
-   "grapefruit le",
-   "grapefruit 100",
-   "grapefruit juice"
-  ]
- },
- "82002032": {
-  "any": [
-   "paradicsomle",
-   "paradicsom le ",
-   "paradicsomital",
-   "paradicsom ital",
-   "tomato juice"
-  ]
- },
  "82002033": {
   "any": [
    "smoothie",
@@ -28587,13 +26934,6 @@
   "not": [
    "szorp",
    "tabletta"
-  ]
- },
- "82002034": {
-  "any": [
-   "mandarinle",
-   "mandarin le",
-   "klementinle"
   ]
  },
  "82002035": {
@@ -28662,28 +27002,6 @@
    "italpor"
   ]
  },
- "82002039": {
-  "any": [
-   "granatalmale",
-   "granatalma le",
-   "granatalma 100%",
-   "frissen facsart granatalma"
-  ],
-  "not": [
-   "szirup",
-   "melasz",
-   "mag ",
-   "magok",
-   "tokmag",
-   "dinnyemag",
-   "granatalmamag",
-   "lenmag",
-   "chiamag",
-   "tea ",
-   "filteres",
-   " tea"
-  ]
- },
  "82002048": {
   "any": [
    "multivitamin",
@@ -28734,65 +27052,6 @@
    "pezsgo",
    "vitamin c",
    "italpor"
-  ]
- },
- "82002070": {
-  "any": [
-   "narancs"
-  ],
-  "also": [
-   "le ",
-   "juice",
-   "100%",
-   "gyumolcsle",
-   "pres"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "dzsem",
-   "tea",
-   "izu",
-   "gumicukor",
-   "csoki",
-   " ital",
-   "suritmeny",
-   "koncentratum"
-  ]
- },
- "82002073": {
-  "any": [
-   "ananaszle",
-   "ananasz le",
-   "ananasz 100%"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "aszalt",
-   "tea ",
-   "filteres",
-   " tea"
-  ]
- },
- "82002074": {
-  "any": [
-   "almale",
-   "alma le",
-   "almaital",
-   "alma 100"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "aszalt",
-   "tea"
   ]
  },
  "82002377": {
@@ -29186,19 +27445,6 @@
   "not": [
    "teszta",
    "pehely"
-  ]
- },
- "82009230": {
-  "any": [
-   "pattogatott kukorica",
-   "popcorn"
-  ],
-  "not": [
-   "karamell",
-   "edes"
-  ],
-  "also": [
-   "sos"
   ]
  },
  "82009231": {
@@ -29731,20 +27977,6 @@
    "zelleres so"
   ]
  },
- "82011051": {
-  "any": [
-   "tartar",
-   "remulad"
-  ],
-  "not": [
-   "beefsteak",
-   "bifsztek",
-   "marha",
-   "lazac",
-   "tonhal",
-   "steak"
-  ]
- },
  "82011055": {
   "any": [
    "ecetes hagyma",
@@ -29852,100 +28084,9 @@
    "kapszula"
   ]
  },
- "82011093": {
-  "any": [
-   "kapor"
-  ],
-  "not": [
-   "morzsolt",
-   "szaritott",
-   "orolt"
-  ]
- },
- "82011101": {
-  "any": [
-   "besamel",
-   "bechamel"
-  ]
- },
- "82011102": {
-  "any": [
-   "bearnaise"
-  ]
- },
- "82011105": {
-  "any": [
-   "hollandi martas",
-   "hollandaise",
-   "hollandi szosz"
-  ]
- },
- "82011107": {
-  "any": [
-   "paradicsomszosz",
-   "paradicsom szosz",
-   "paradicsomos szosz",
-   "tesztaszosz",
-   "teszta szosz",
-   " sugo ",
-   "napoletana",
-   "pomodoro",
-   "arrabbiata",
-   "marinara"
-  ],
-  "also": [
-   "hagym",
-   "cipolla"
-  ]
- },
- "82011111": {
-  "any": [
-   "amerikai szosz",
-   "americaine"
-  ]
- },
  "82011112": {
   "any": [
    "harissa"
-  ]
- },
- "82011115": {
-  "any": [
-   "zoldborsos",
-   "zold borsos",
-   "zoldbors"
-  ],
-  "also": [
-   "szosz",
-   "martas"
-  ]
- },
- "82011120": {
-  "any": [
-   "burgundi szosz",
-   "bourguignon"
-  ]
- },
- "82011121": {
-  "any": [
-   "madeira martas",
-   "madeira szosz",
-   "barna martas"
-  ]
- },
- "82011122": {
-  "any": [
-   "tejszines szosz",
-   "tejszines martas"
-  ]
- },
- "82011129": {
-  "any": [
-   "vadasz martas",
-   "vadaszmartas",
-   "vadasz szosz",
-   "gombamartas",
-   "gombas martas"
   ]
  },
  "82011132": {
@@ -29962,32 +28103,11 @@
    "granulatum"
   ]
  },
- "82011140": {
-  "any": [
-   "beurre blanc",
-   "vajas martas",
-   "vajas szosz"
-  ]
- },
- "82011158": {
-  "any": [
-   "vajas szosz",
-   "beurre blanc",
-   "vajszosz"
-  ]
- },
  "82011159": {
   "any": [
    "tejszines szosz",
    "tejszines martas",
    "tejszinmartas"
-  ]
- },
- "82011164": {
-  "any": [
-   "vorosboros szosz",
-   "vorosboros martas",
-   "vorosbor szosz"
   ]
  },
  "82011166": {
@@ -30048,18 +28168,6 @@
    " mez"
   ]
  },
- "82011167": {
-  "any": [
-   "amerikai szosz",
-   "americaine"
-  ]
- },
- "82011168": {
-  "any": [
-   "aioli",
-   "fokhagymas majonez"
-  ]
- },
  "82011169": {
   "any": [
    "borju"
@@ -30090,13 +28198,6 @@
    "szuzpecsenye",
    "lapocka",
    "daralt"
-  ]
- },
- "82011170": {
-  "any": [
-   "paprikas paradicsomszosz",
-   "baszk szosz",
-   "piperade"
   ]
  },
  "82011171": {
@@ -30142,73 +28243,9 @@
    "alaplevek"
   ]
  },
- "82011177": {
-  "any": [
-   "paradicsomszosz",
-   "paradicsom szosz",
-   "paradicsomos szosz",
-   "tesztaszosz",
-   "teszta szosz",
-   " sugo ",
-   "napoletana",
-   "pomodoro",
-   "arrabbiata",
-   "marinara"
-  ],
-  "also": [
-   "gomba",
-   "funghi"
-  ]
- },
- "82011178": {
-  "any": [
-   "paradicsomszosz",
-   "paradicsom szosz",
-   "paradicsomos szosz",
-   "tesztaszosz",
-   "teszta szosz",
-   " sugo ",
-   "napoletana",
-   "pomodoro",
-   "arrabbiata",
-   "marinara",
-   "puttanesca"
-  ],
-  "also": [
-   "oliva",
-   "olajbogyo",
-   "puttanesca"
-  ]
- },
  "82011179": {
   "any": [
    "pesto"
-  ]
- },
- "82011182": {
-  "any": [
-   "borsos szosz",
-   "borsmartas",
-   "borsos martas",
-   "bors szosz",
-   "zoldborsos"
-  ]
- },
- "82011191": {
-  "any": [
-   "roquefort",
-   "kekssajtos szosz",
-   "kek sajtos szosz",
-   "gorgonzola szosz"
-  ]
- },
- "82011192": {
-  "any": [
-   "gombas"
-  ],
-  "also": [
-   "szosz",
-   "martas"
   ]
  },
  "82011194": {
@@ -30230,64 +28267,11 @@
    "hamburgerszosz"
   ]
  },
- "82011202": {
-  "any": [
-   "tikka masala",
-   "tandoori",
-   "korma",
-   "butter chicken",
-   "curryszosz",
-   "curry szosz"
-  ]
- },
  "82011205": {
   "any": [
    "rouille",
    "aioli",
    "fokhagymas majonez"
-  ]
- },
- "82011207": {
-  "any": [
-   "paradicsomszosz",
-   "paradicsom szosz",
-   "paradicsomos szosz",
-   "tesztaszosz",
-   "teszta szosz",
-   " sugo ",
-   "napoletana",
-   "pomodoro",
-   "arrabbiata",
-   "marinara"
-  ],
-  "also": [
-   "zoldseg",
-   "verdure",
-   "paprika",
-   "padlizsan",
-   "cukkini"
-  ]
- },
- "82011208": {
-  "any": [
-   "paradicsomszosz",
-   "paradicsom szosz",
-   "paradicsomos szosz",
-   "tesztaszosz",
-   "teszta szosz",
-   " sugo ",
-   "napoletana",
-   "pomodoro",
-   "arrabbiata",
-   "marinara"
-  ],
-  "also": [
-   "sajt",
-   "parmezan",
-   "pecorino",
-   "grana",
-   "ricotta",
-   "formaggi"
   ]
  },
  "82011210": {
@@ -30299,15 +28283,6 @@
    "voros",
    "piros",
    "paradicsom"
-  ]
- },
- "82011212": {
-  "any": [
-   "borsos szosz",
-   "borsmartas",
-   "borsos martas",
-   "bors szosz",
-   "zoldborsos"
   ]
  },
  "82011214": {
@@ -30340,36 +28315,10 @@
    "feher"
   ]
  },
- "82011240": {
-  "any": [
-   "algeri szosz",
-   "algerienne"
-  ]
- },
- "82011243": {
-  "any": [
-   "andaluz szosz",
-   "andalouse"
-  ]
- },
  "82011244": {
   "any": [
    "koktelszosz",
    "koktel szosz"
-  ]
- },
- "82011245": {
-  "any": [
-   "pommes frites szosz",
-   "krumpli szosz",
-   "sult krumpli szosz"
-  ]
- },
- "82011246": {
-  "any": [
-   "samurai",
-   "szamuraj",
-   "szamurai"
   ]
  },
  "82011247": {
@@ -30377,19 +28326,6 @@
    "curry szosz",
    "curryszosz",
    "curry martas"
-  ]
- },
- "82011302": {
-  "any": [
-   "soska"
-  ],
-  "not": [
-   "friss",
-   "fozelek"
-  ],
-  "also": [
-   "szosz",
-   "martas"
   ]
  },
  "82011303": {
@@ -30499,26 +28435,6 @@
    "guacamole",
    "fagyasztott",
    "chips"
-  ]
- },
- "82013008": {
-  "any": [
-   "cseresznye"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "szaritott",
-   "aszalt",
-   "pure",
-   "chips",
-   "gyumolcsle",
-   "nektar",
-   "100 ",
-   "befott",
-   "joghurt",
-   "csokolade",
-   "ize"
   ]
  },
  "82013009": {
@@ -31530,52 +29446,6 @@
    "erdei gyumolcs ontet"
   ]
  },
- "82015002": {
-  "any": [
-   "foldimogyoro",
-   "foldi mogyoro"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "chili",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas"
-  ]
- },
- "82015009": {
-  "any": [
-   "pisztacia"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "csoki",
-   "fagylalt",
-   "pure",
-   "olaj",
-   "paszta",
-   "liszt",
-   "halva",
-   "izu"
-  ]
- },
  "82015015": {
   "any": [
    "gesztenyepure",
@@ -31587,24 +29457,6 @@
    "fagyasztott",
    "sutemeny",
    "fagylalt"
-  ]
- },
- "82015019": {
-  "any": [
-   "kesudio",
-   "kesu"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ],
-  "not": [
-   "ital",
-   "krem",
-   "vaj",
-   "tej",
-   "sajt",
-   "mezes"
   ]
  },
  "82015021": {
@@ -31631,44 +29483,6 @@
    "liszt"
   ]
  },
- "82015042": {
-  "any": [
-   "mandula"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ],
-  "not": [
-   "ital",
-   "krem",
-   "vaj",
-   "tej",
-   "olaj",
-   "liszt",
-   "csoki",
-   "csokolade",
-   "pehely",
-   "sajt",
-   "mandulas",
-   "kesus"
-  ]
- },
- "82015043": {
-  "any": [
-   "makadamia",
-   "macadamia"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ],
-  "not": [
-   "olaj",
-   "krem",
-   "csoko"
-  ]
- },
  "82015044": {
   "any": [
    "pisztacia"
@@ -31687,96 +29501,6 @@
    "sozott"
   ]
  },
- "82015045": {
-  "any": [
-   "napraforgomag",
-   "napraforgo mag"
-  ],
-  "also": [
-   "sos",
-   "porkolt",
-   "piritott"
-  ],
-  "not": [
-   "olaj",
-   "kenyer",
-   "liszt",
-   "krem",
-   "vaj",
-   "pehely",
-   "kifli",
-   "zsemle",
-   "keksz",
-   "csoki",
-   "musli",
-   "szelet",
-   "halva",
-   "pogacsa",
-   "csira"
-  ]
- },
- "82015046": {
-  "any": [
-   "pekandio",
-   "pekan dio",
-   "pekan"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "csoki",
-   "mezes",
-   "karamell",
-   "pite"
-  ]
- },
- "82015050": {
-  "any": [
-   "torokmogyoro",
-   "mogyorobel",
-   "mogyoro"
-  ],
-  "also": [
-   "pirit",
-   "porkolt",
-   "sos"
-  ],
-  "not": [
-   "foldimogyoro",
-   "krem",
-   "vaj ",
-   "ital",
-   "drink",
-   "olaj",
-   "csokolade",
-   "csoki",
-   "szelet",
-   "nugat",
-   "tej ",
-   "ostya",
-   "keksz",
-   "liszt",
-   "muzli"
-  ]
- },
- "82015052": {
-  "any": [
-   "lenmag"
-  ],
-  "not": [
-   "olaj",
-   "orolt",
-   "daralt",
-   "liszt",
-   "por",
-   "kenyer",
-   "keksz",
-   "zsemle",
-   "pehely"
-  ]
- },
  "82015054": {
   "any": [
    "kesudio",
@@ -31792,31 +29516,6 @@
    "sos",
    "sozott",
    "csoki"
-  ]
- },
- "82015059": {
-  "any": [
-   "vegyes dio",
-   "dio mix",
-   "diomix",
-   "magkeverek",
-   "mogyorokeverek",
-   "vegyes mag",
-   "diofele keverek",
-   "nut mix",
-   "dio keverek"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "csoki",
-   "mezes",
-   "wasabi",
-   "chili",
-   "aszalt",
-   "gyumolcs"
   ]
  },
  "82016050": {
@@ -31887,64 +29586,6 @@
    "vajolaj"
   ]
  },
- "82016402": {
-  "any": [
-   " vaj ",
-   "teavaj",
-   "vaj 82",
-   "vaj 80"
-  ],
-  "also": [
-   "sos",
-   "sozott",
-   "tengeri so"
-  ],
-  "not": [
-   "mogyoro",
-   "mandula",
-   "kakao",
-   "shea",
-   "margarin",
-   "fokhagymas",
-   "vajas",
-   "kesu",
-   "dio",
-   "szezam",
-   "kokusz",
-   "vajbab",
-   "vajkrem",
-   "chilis"
-  ]
- },
- "82016403": {
-  "any": [
-   " vaj ",
-   "teavaj",
-   "vaj 82",
-   "vaj 80"
-  ],
-  "also": [
-   "sos",
-   "sozott",
-   "tengeri so"
-  ],
-  "not": [
-   "mogyoro",
-   "mandula",
-   "kakao",
-   "shea",
-   "margarin",
-   "fokhagymas",
-   "vajas",
-   "kesu",
-   "dio",
-   "szezam",
-   "kokusz",
-   "vajbab",
-   "vajkrem",
-   "chilis"
-  ]
- },
  "82016410": {
   "any": [
    " vaj ",
@@ -31975,67 +29616,7 @@
    "chilis"
   ]
  },
- "82016411": {
-  "any": [
-   " vaj ",
-   "teavaj",
-   "vaj 82",
-   "vaj 80"
-  ],
-  "also": [
-   "light",
-   "csokkentett",
-   "zsirszegeny",
-   "feles"
-  ],
-  "not": [
-   "mogyoro",
-   "mandula",
-   "kakao",
-   "shea",
-   "margarin",
-   "fokhagymas",
-   "vajas",
-   "kesu",
-   "dio",
-   "szezam",
-   "kokusz",
-   "vajbab",
-   "vajkrem",
-   "chilis"
-  ]
- },
  "82016415": {
-  "any": [
-   " vaj ",
-   "teavaj",
-   "vaj 82",
-   "vaj 80"
-  ],
-  "also": [
-   "light",
-   "csokkentett",
-   "zsirszegeny",
-   "feles"
-  ],
-  "not": [
-   "mogyoro",
-   "mandula",
-   "kakao",
-   "shea",
-   "margarin",
-   "fokhagymas",
-   "vajas",
-   "kesu",
-   "dio",
-   "szezam",
-   "kokusz",
-   "vajbab",
-   "vajkrem",
-   "chilis"
-  ]
- },
- "82016416": {
   "any": [
    " vaj ",
    "teavaj",
@@ -32125,35 +29706,6 @@
   "not": [
    "cukros",
    "instant",
-   "ital"
-  ]
- },
- "82018154": {
-  "any": [
-   "fekete tea",
-   "feketetea",
-   "earl grey",
-   "english breakfast",
-   "assam",
-   "ceylon"
-  ],
-  "not": [
-   "jeges",
-   "citrom"
-  ]
- },
- "82018155": {
-  "any": [
-   "zold tea",
-   "zoldtea",
-   "sencha",
-   "gyokuro",
-   "bancha",
-   "matcha tea"
-  ],
-  "not": [
-   "jeges",
-   "ice tea",
    "ital"
   ]
  },
@@ -32979,30 +30531,6 @@
    "olaj"
   ]
  },
- "82020056": {
-  "any": [
-   "csiperke",
-   "champignon"
-  ],
-  "not": [
-   "laska",
-   "shiitake",
-   "varganya",
-   "enoki",
-   "shimeji",
-   "krem",
-   "leves",
-   "szosz",
-   "kivonat",
-   "kapszula",
-   "por ",
-   "konzerv",
-   "leben",
-   "szaritott",
-   "fagyasztott",
-   "marinalt"
-  ]
- },
  "82020062": {
   "any": [
    "zoldbab",
@@ -33069,30 +30597,6 @@
    "100 ",
    "befott",
    "joghurt"
-  ]
- },
- "82020079": {
-  "any": [
-   "csiperke",
-   "gomba"
-  ],
-  "also": [
-   "leben",
-   "konzerv",
-   "uveg"
-  ],
-  "not": [
-   "laska",
-   "shiitake",
-   "varganya",
-   "enoki",
-   "shimeji",
-   "krem",
-   "leves",
-   "szosz",
-   "kivonat",
-   "kapszula",
-   "por "
   ]
  },
  "82020081": {
@@ -33230,31 +30734,6 @@
    "paradicsompassata",
    "paradicsom pure",
    "paradicsompure"
-  ]
- },
- "82020228": {
-  "any": [
-   "csiperke",
-   "gomba"
-  ],
-  "also": [
-   "fagyasztott",
-   "gyorsfagyasztott",
-   "melyhutott",
-   "mirelit"
-  ],
-  "not": [
-   "laska",
-   "shiitake",
-   "varganya",
-   "enoki",
-   "shimeji",
-   "krem",
-   "leves",
-   "szosz",
-   "kivonat",
-   "kapszula",
-   "por "
   ]
  },
  "82020230": {
@@ -34081,39 +31560,16 @@
    "puffasztott"
   ]
  },
- "82032140": {
-  "any": [
-   "zabpehely",
-   "zab pehely"
-  ],
-  "not": [
-   "kasa",
-   "szelet",
-   "keksz",
-   "muzli",
-   "granola"
-  ]
- },
  "82039220": {
   "any": []
  },
  "82051500": {
   "any": []
  },
- "82051502": {
-  "any": []
- },
  "82051510": {
   "any": [
    "freekeh",
    " frik "
-  ]
- },
- "83110001": {
-  "any": [
-   "arrowroot",
-   "nyilgyoker",
-   "maranta"
   ]
  },
  "83110023": {
@@ -34127,12 +31583,6 @@
   ],
   "also": [
    "gyongy"
-  ]
- },
- "83110027": {
-  "any": [
-   "tapioka",
-   "tapioca"
   ]
  },
  "83110715": {
@@ -34702,22 +32152,6 @@
    "ciabatta"
   ]
  },
- "83111045": {
-  "any": [
-   "kukoricaliszt",
-   "kukorica liszt",
-   "kukoricakemenyito",
-   "kukorica kemenyito",
-   "maizena",
-   "kukoricadara"
-  ],
-  "not": [
-   "pehely",
-   "chips",
-   "tortilla chips",
-   "pattogatott"
-  ]
- },
  "83120112": {
   "any": [
    "kavetejszin",
@@ -35142,19 +32576,6 @@
    "chayote"
   ]
  },
- "83130234": {
-  "any": [
-   "fodros kel",
-   "fodroskel",
-   "leveles kel",
-   "kale "
-  ],
-  "not": [
-   "chips",
-   "fagyasztott",
-   "mirelit"
-  ]
- },
  "83130241": {
   "any": [
    "edeskomeny"
@@ -35308,28 +32729,6 @@
   "any": [
    "fozobanan",
    "plantain"
-  ]
- },
- "83130293": {
-  "any": [
-   "laskagomba",
-   "laska gomba"
-  ],
-  "not": [
-   "konzerv",
-   "szaritott",
-   "fagyasztott",
-   "krem",
-   "szosz",
-   "leves",
-   "pastetom",
-   "por ",
-   "kapszula",
-   "ecetes",
-   "savanyu",
-   "marinalt",
-   "leben",
-   "kivonat"
   ]
  },
  "83130297": {
@@ -35510,15 +32909,6 @@
    "kapszula"
   ]
  },
- "83130340": {
-  "any": [
-   "nori"
-  ],
-  "not": [
-   "chips",
-   "snack"
-  ]
- },
  "83130341": {
   "any": [
    "wakame"
@@ -35565,28 +32955,6 @@
   "not": [
    "konzerv",
    "uveg"
-  ]
- },
- "83130438": {
-  "any": [
-   "zoldborso",
-   "zold borso"
-  ],
-  "not": [
-   "konzerv",
-   "fagyasztott",
-   "gyorsfagyasztott",
-   "melyhutott",
-   "repa",
-   "kukorica",
-   "chips",
-   "snack",
-   "pure",
-   "liszt",
-   "csira",
-   "protein",
-   "wasabi",
-   "fozelek"
   ]
  },
  "83130448": {
@@ -35652,20 +33020,6 @@
    "savanyu",
    "krem",
    "leves"
-  ]
- },
- "83130502": {
-  "any": [
-   "brokkoli"
-  ],
-  "not": [
-   "krem",
-   "leves",
-   "chips",
-   "pure",
-   "fagyasztott",
-   "csira",
-   "karfiol"
   ]
  },
  "83130510": {
@@ -35917,14 +33271,6 @@
    "paradicsomleben"
   ]
  },
- "83130531": {
-  "any": [
-   "paradicsompure",
-   "paradicsom pure",
-   "passata",
-   "szitalt paradicsom"
-  ]
- },
  "83130608": {
   "any": [
    "zoldbab",
@@ -36064,22 +33410,6 @@
    "olaj"
   ]
  },
- "83130853": {
-  "any": [
-   "zsalya"
-  ],
-  "not": [
-   "morzsolt",
-   "szaritott",
-   "orolt",
-   "tea"
-  ],
-  "also": [
-   "friss",
-   "cserepes",
-   "csomos"
-  ]
- },
  "83130855": {
   "any": []
  },
@@ -36155,22 +33485,6 @@
    "kompot",
    "tea",
    "muzli"
-  ]
- },
- "83140031": {
-  "any": [
-   "sargabarack",
-   "kajszi"
-  ],
-  "also": [
-   "aszalt",
-   "szaritott"
-  ],
-  "not": [
-   "lekvar",
-   "joghurt",
-   "szorp",
-   "ital"
   ]
  },
  "83140039": {
@@ -36671,9 +33985,6 @@
    "licsile"
   ]
  },
- "83140145": {
-  "any": []
- },
  "83140146": {
   "any": [
    "mandarin"
@@ -37143,34 +34454,6 @@
    "sajat leveben"
   ]
  },
- "83140252": {
-  "any": [
-   "rebarbara"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "szaritott",
-   "aszalt",
-   "gyumolcsle",
-   "100%",
-   "pure",
-   "chips",
-   "szorp",
-   "joghurt",
-   "dzsem",
-   "nektar",
-   "ital",
-   "sutemeny",
-   "csoki",
-   "befott",
-   "tea",
-   "fagyasztott",
-   "gyorsfagyasztott",
-   "melyhutott",
-   "mirelit"
-  ]
- },
  "83140259": {
   "any": [
    "sharon",
@@ -37390,48 +34673,6 @@
    "izu",
    "fagylalt",
    "jegkrem"
-  ]
- },
- "83140329": {
-  "any": [
-   "narancs"
-  ],
-  "also": [
-   "le ",
-   "juice",
-   "100%",
-   "gyumolcsle",
-   "pres"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "dzsem",
-   "tea",
-   "izu",
-   "gumicukor",
-   "csoki",
-   " ital",
-   "suritmeny",
-   "koncentratum"
-  ]
- },
- "83140331": {
-  "any": [
-   "almale",
-   "alma le",
-   "almaital",
-   "alma 100"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "aszalt",
-   "tea"
   ]
  },
  "83140336": {
@@ -37865,32 +35106,6 @@
    "palinka"
   ]
  },
- "83140369": {
-  "any": [
-   "narancs"
-  ],
-  "also": [
-   "le ",
-   "juice",
-   "100%",
-   "gyumolcsle",
-   "pres"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "dzsem",
-   "tea",
-   "izu",
-   "gumicukor",
-   "csoki",
-   " ital",
-   "suritmeny",
-   "koncentratum"
-  ]
- },
  "83140370": {
   "any": [
    "narancs"
@@ -38110,27 +35325,6 @@
    "csoki",
    "befott",
    "le "
-  ]
- },
- "83140382": {
-  "any": [
-   "cseresznye"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "szaritott",
-   "aszalt",
-   "pure",
-   "chips",
-   "gyumolcsle",
-   "nektar",
-   "100 ",
-   "befott",
-   "joghurt",
-   "csokolade",
-   "cseresznyes",
-   "ize"
   ]
  },
  "83140383": {
@@ -38396,26 +35590,6 @@
    "pite"
   ]
  },
- "83140841": {
-  "any": [
-   "pisztacia"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "csoki",
-   "fagylalt",
-   "pure",
-   "olaj",
-   "paszta",
-   "liszt",
-   "halva",
-   "izu"
-  ]
- },
  "83140846": {
   "any": [
    "napraforgomag",
@@ -38442,19 +35616,6 @@
    "halva",
    "pogacsa",
    "csira"
-  ]
- },
- "83140847": {
-  "any": [
-   "tahin",
-   "szezamkrem",
-   "szezampaszta",
-   "szezamvaj",
-   "szezam krem",
-   "szezam paszta"
-  ],
-  "not": [
-   "halva"
   ]
  },
  "83140848": {
@@ -38588,21 +35749,6 @@
    "csokkentett",
    "zsirszegeny",
    "sovany"
-  ]
- },
- "83140891": {
-  "any": [
-   "makadamia",
-   "macadamia"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ],
-  "not": [
-   "olaj",
-   "krem",
-   "csoko"
   ]
  },
  "83140898": {
@@ -38874,11 +36020,6 @@
   "any": [
    "relish",
    "chutney"
-  ]
- },
- "83170355": {
-  "any": [
-   "sutopor"
   ]
  },
  "83170363": {
@@ -39915,22 +37056,6 @@
    "uveg"
   ]
  },
- "84000144": {
-  "any": [
-   "articsoka"
-  ],
-  "not": [
-   "konzerv",
-   "sziv",
-   "krem",
-   "pesto",
-   "olaj",
-   "uveg",
-   "leben",
-   "marinalt",
-   "fagyasztott"
-  ]
- },
  "84000149": {
   "any": [
    "sparga"
@@ -39944,15 +37069,6 @@
    "spargabab",
    "krem",
    "leves"
-  ]
- },
- "84000155": {
-  "any": [
-   "sparga"
-  ],
-  "not": [
-   "konzerv",
-   "krem"
   ]
  },
  "84000162": {
@@ -40349,67 +37465,6 @@
    "karamell"
   ]
  },
- "84001267": {
-  "any": [
-   "szeder"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "dzsem",
-   "szaritott",
-   "aszalt",
-   "gyumolcsle",
-   "pure",
-   "chips",
-   "szorp",
-   "joghurt",
-   "nektar",
-   "ital",
-   "fagyasztott",
-   "befott",
-   "kompot",
-   "tea",
-   "muzli"
-  ]
- },
- "84001290": {
-  "any": [
-   "afonya"
-  ],
-  "not": [
-   "voros",
-   "tozeg",
-   "vorosafonya",
-   "tozegafonya",
-   "konzerv",
-   "lekvar",
-   "dzsem",
-   "szaritott",
-   "aszalt",
-   "gyumolcsle",
-   "pure",
-   "chips",
-   "szorp",
-   "joghurt",
-   "nektar",
-   "ital",
-   "fagyasztott",
-   "befott",
-   "kompot",
-   "tea",
-   "muzli"
-  ]
- },
- "84001301": {
-  "any": [
-   "pak choi",
-   "pakchoi",
-   "pak choy",
-   "bok choy",
-   "bok choi"
-  ]
- },
  "84001537": {
   "any": [
    "kovaszos kenyer",
@@ -40484,61 +37539,6 @@
    "sozott"
   ]
  },
- "84001972": {
-  "any": [
-   " vaj ",
-   "teavaj",
-   "vaj 82",
-   "vaj 80"
-  ],
-  "not": [
-   "mogyoro",
-   "mandula",
-   "kakao",
-   "shea",
-   "margarin",
-   "fokhagymas",
-   "vajas",
-   "kesu",
-   "dio",
-   "szezam",
-   "kokusz",
-   "vajbab",
-   "vajkrem",
-   "chilis",
-   "sos",
-   "sozott"
-  ]
- },
- "84001973": {
-  "any": [
-   " vaj ",
-   "teavaj",
-   "vaj 82",
-   "vaj 80"
-  ],
-  "also": [
-   "sos",
-   "sozott",
-   "tengeri so"
-  ],
-  "not": [
-   "mogyoro",
-   "mandula",
-   "kakao",
-   "shea",
-   "margarin",
-   "fokhagymas",
-   "vajas",
-   "kesu",
-   "dio",
-   "szezam",
-   "kokusz",
-   "vajbab",
-   "vajkrem",
-   "chilis"
-  ]
- },
  "84001990": {
   "any": [
    "choy sum",
@@ -40550,25 +37550,6 @@
    "mustarlevel",
    "mustar level",
    "mizuna"
-  ]
- },
- "84002015": {
-  "any": [
-   "feher kaposzta",
-   "fejes kaposzta",
-   "kaposzta"
-  ],
-  "not": [
-   "savanyu",
-   "voros",
-   "lila",
-   "kelkaposzta",
-   "kinai",
-   "pekingi",
-   "salata",
-   "kelbimbo",
-   "ecetes",
-   "toltott"
   ]
  },
  "84002239": {
@@ -40668,35 +37649,6 @@
   "any": [
    "halloumi",
    "grillsajt"
-  ]
- },
- "84002522": {
-  "any": [
-   "cseresznye"
-  ],
-  "not": [
-   "aszalt",
-   "szaritott",
-   "gyumolcsle",
-   "100%",
-   "lekvar",
-   "konzerv",
-   "befott",
-   "joghurt",
-   "fagyasztott",
-   "tea ",
-   "filteres",
-   " tea",
-   "szorp",
-   "izu",
-   "paradicsom",
-   "cherry",
-   "koktel",
-   "bonbon",
-   "csoki",
-   "sutemeny",
-   "likor",
-   "nektar"
   ]
  },
  "84002884": {
@@ -40803,12 +37755,6 @@
    "zsir"
   ]
  },
- "84002984": {
-  "any": [
-   "kokuszviz",
-   "kokusz viz"
-  ]
- },
  "84002985": {
   "any": [
    "fiatal kokusz",
@@ -40838,11 +37784,6 @@
   "any": [
    "kokuszviz",
    "kokusz viz"
-  ]
- },
- "84002987": {
-  "any": [
-   "kokuszreszelek"
   ]
  },
  "84002990": {
@@ -40886,17 +37827,6 @@
    "orolt",
    "szemes",
    "kave"
-  ]
- },
- "84003192": {
-  "any": [
-   "koriander"
-  ],
-  "not": [
-   "mag",
-   "orolt",
-   "morzsolt",
-   "szaritott"
   ]
  },
  "84003202": {
@@ -41053,15 +37983,6 @@
    "nyilgyokerliszt",
    "nyilgyoker",
    "arrowroot"
-  ]
- },
- "84003988": {
-  "any": [
-   "kukoricakemenyito",
-   "kukorica kemenyito",
-   "etkezesi kemenyito",
-   "maizena",
-   "solamyl"
   ]
  },
  "84003989": {
@@ -41597,36 +38518,6 @@
    "keszetel"
   ]
  },
- "84005293": {
-  "any": [
-   "mandarin",
-   "klementin"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "dzsem",
-   "szaritott",
-   "aszalt",
-   "pure",
-   "chips",
-   "gyumolcsle",
-   "nektar",
-   "szorp",
-   "joghurt",
-   " ital ",
-   " izu ",
-   "aroma",
-   " tea ",
-   "befott",
-   "smoothie",
-   "muzli",
-   "csoko",
-   "fagyasztott",
-   "mandarinle",
-   "mandarin le"
-  ]
- },
  "84005437": {
   "any": [
    "majonez"
@@ -41855,24 +38746,6 @@
    "instant"
   ]
  },
- "84005946": {
-  "any": [
-   "csiperke",
-   "champignon",
-   "sampinyon"
-  ],
-  "not": [
-   "konzerv",
-   "szeletelt sajat",
-   "marinalt",
-   "savanyu",
-   "szaritott",
-   "krem",
-   "leves",
-   "pastetom",
-   "fagyasztott"
-  ]
- },
  "84005972": {
   "any": [
    "mustarpor",
@@ -41979,32 +38852,6 @@
    "sozott"
   ]
  },
- "84006090": {
-  "any": [
-   "kesudio",
-   "kesu dio"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "chili",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas"
-  ]
- },
  "84006092": {
   "any": [
    "kesudio",
@@ -42033,27 +38880,6 @@
    "bundas",
    " sos ",
    "sozott"
-  ]
- },
- "84006096": {
-  "any": [
-   "gesztenye"
-  ],
-  "also": [
-   "sult",
-   "fott",
-   "piritott",
-   "vakuum"
-  ],
-  "not": [
-   "pure",
-   "krem",
-   "liszt",
-   "lekvar",
-   "mez",
-   "torta",
-   "csoki",
-   "vadgesztenye"
   ]
  },
  "84006099": {
@@ -42159,13 +38985,6 @@
    "pogacsa",
    "kenyer",
    "szappan"
-  ]
- },
- "84006183": {
-  "any": [
-   "foldimogyoro olaj",
-   "foldimogyoroolaj",
-   "mogyoroolaj"
   ]
  },
  "84006185": {
@@ -42329,32 +39148,6 @@
  "84006328": {
   "any": [
    "paszternak"
-  ]
- },
- "84006333": {
-  "any": [
-   "maracuja",
-   "passiogyumolcs"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "szaritott",
-   "aszalt",
-   "gyumolcsle",
-   "100%",
-   "pure",
-   "chips",
-   "szorp",
-   "joghurt",
-   "dzsem",
-   "nektar",
-   "ital",
-   "fagyasztott",
-   "sutemeny",
-   "csoki",
-   "befott",
-   "le "
   ]
  },
  "84006429": {
@@ -43389,34 +40182,6 @@
    "szirup"
   ]
  },
- "84007619": {
-  "any": [
-   "malna"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "szaritott",
-   "aszalt",
-   "gyumolcsle",
-   "100%",
-   "pure",
-   "chips",
-   "szorp",
-   "joghurt",
-   "dzsem",
-   "nektar",
-   "ital",
-   "sutemeny",
-   "csoki",
-   "befott",
-   "tea",
-   "fagyasztott",
-   "gyorsfagyasztott",
-   "melyhutott",
-   "mirelit"
-  ]
- },
  "84007648": {
   "any": [
    "barna rizs",
@@ -43730,22 +40495,6 @@
    "fagyasztott"
   ]
  },
- "84008373": {
-  "any": [
-   "cukorborso",
-   "hesborso",
-   "hes borso",
-   "mangetout",
-   "snap borso",
-   "snow pea",
-   "zoldborso huvely"
-  ],
-  "not": [
-   "konzerv",
-   "fagyasztott",
-   "lefejtett"
-  ]
- },
  "84008721": {
   "any": [
    "szojaital",
@@ -43782,13 +40531,6 @@
    "gyorsfagyasztott",
    "melyhutott",
    "mirelit"
-  ]
- },
- "84008763": {
-  "any": [
-   "vizispenot",
-   "vizi spenot",
-   "kangkong"
   ]
  },
  "84008806": {
@@ -43986,19 +40728,6 @@
    "taco tal"
   ]
  },
- "84009076": {
-  "any": [
-   "tahin",
-   "szezamkrem",
-   "szezampaszta",
-   "szezamvaj",
-   "szezam krem",
-   "szezam paszta"
-  ],
-  "not": [
-   "halva"
-  ]
- },
  "84009080": {
   "any": [
    "tamarillo",
@@ -44039,16 +40768,6 @@
    "lime"
   ]
  },
- "84009090": {
-  "any": [
-   "tapioka",
-   "tapioca"
-  ],
-  "not": [
-   "liszt",
-   "kemenyito"
-  ]
- },
  "84009115": {
   "any": [
    "fekete tea",
@@ -44062,27 +40781,6 @@
   "also": [
    "koffeinmentes",
    "decaf"
-  ],
-  "not": [
-   "jeges",
-   "ice tea",
-   "ital",
-   "szirup",
-   "kombucha",
-   "kapszula",
-   "keksz",
-   "izu"
-  ]
- },
- "84009125": {
-  "any": [
-   "fekete tea",
-   "feketetea",
-   "earl grey",
-   "english breakfast",
-   "ceylon",
-   "assam",
-   "darjeeling"
   ],
   "not": [
    "jeges",
@@ -44116,17 +40814,6 @@
    "tofu"
   ]
  },
- "84009190": {
-  "any": [
-   "koktelparadicsom",
-   "koktel paradicsom",
-   "cherry paradicsom"
-  ],
-  "not": [
-   "konzerv",
-   "szaritott"
-  ]
- },
  "84009193": {
   "any": [
    "paradicsom"
@@ -44156,17 +40843,6 @@
    "krem",
    "salsa",
    "zold paradicsom"
-  ]
- },
- "84009208": {
-  "any": [
-   "suritett paradicsom",
-   "paradicsomsuritmeny",
-   "paradicsom suritmeny",
-   "dupla suritett",
-   "tripla suritett",
-   "paradicsomkrem",
-   "tomato paste"
   ]
  },
  "84009217": {
@@ -44290,16 +40966,6 @@
   "any": [
    "buzakorpa",
    "buza korpa"
-  ]
- },
- "84009536": {
-  "any": [
-   "buzacsira",
-   "buza csira"
-  ],
-  "not": [
-   "olaj",
-   "kapszula"
   ]
  },
  "84009566": {
@@ -45948,28 +42614,6 @@
    "gombas szosz"
   ]
  },
- "85000742": {
-  "any": [
-   "kokuszchips",
-   "kokusz chips",
-   "kokuszpehely",
-   "kokusz pehely",
-   "kokuszreszelek",
-   "kokusz reszelek",
-   "reszelt kokusz"
-  ],
-  "not": [
-   "csoki",
-   "fagylalt",
-   "golyo",
-   "szelet",
-   "musli",
-   "olaj",
-   "tej",
-   "ital",
-   "bonbon"
-  ]
- },
  "85000749": {
   "any": [
    "rozsliszt",
@@ -46102,19 +42746,6 @@
    "cukros",
    "instant",
    "ital"
-  ]
- },
- "85000994": {
-  "any": [
-   "kave"
-  ],
-  "not": [
-   "kavetejszin",
-   "kaves",
-   "kavepotlo",
-   "cikoria",
-   "kavekrem",
-   "kavelikor"
   ]
  },
  "85001041": {
@@ -46631,36 +43262,6 @@
    "bivaly"
   ]
  },
- "85014238": {
-  "any": [
-   "foldimogyoro",
-   "foldi mogyoro"
-  ],
-  "also": [
-   "piritott",
-   "porkolt",
-   "sult",
-   "sotlan"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "chili",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas",
-   " sos ",
-   "sozott"
-  ]
- },
  "85014282": {
   "any": [
    "kapribogyo",
@@ -46823,41 +43424,6 @@
    "fustolt",
    "salata",
    "konzerv"
-  ]
- },
- "86000054": {
-  "any": [
-   "szolo"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "dzsem",
-   "szaritott",
-   "aszalt",
-   "pure",
-   "chips",
-   "gyumolcsle",
-   "nektar",
-   "szorp",
-   "joghurt",
-   " ital ",
-   " izu ",
-   "aroma",
-   " tea ",
-   "befott",
-   "smoothie",
-   "muzli",
-   "csoko",
-   "fagyasztott",
-   "szolole",
-   "mazsola",
-   "szolomag",
-   "szololevel",
-   " bor ",
-   "ecet",
-   "palinka",
-   "cukor"
   ]
  },
  "86000056": {
@@ -47323,20 +43889,6 @@
    "pacolt"
   ]
  },
- "86000344": {
-  "any": [
-   "sherry"
-  ],
-  "not": [
-   "ecet"
-  ],
-  "also": [
-   "sweet",
-   "edes",
-   "cream",
-   "pedro"
-  ]
- },
  "86000368": {
   "any": [
    "daikon",
@@ -47547,22 +44099,6 @@
    "30 "
   ]
  },
- "86000480": {
-  "any": [
-   "zabpehely",
-   "zab pehely"
-  ],
-  "not": [
-   "csoki",
-   "gyumolcs",
-   "granola",
-   "keksz",
-   "szelet",
-   "kasa",
-   "muzli",
-   "ital"
-  ]
- },
  "86000483": {
   "any": [
    "fozotejszin",
@@ -47728,33 +44264,6 @@
    "rantott"
   ]
  },
- "86000614": {
-  "any": [
-   "sutotok",
-   "hokkaido",
-   "butternut",
-   "kanadai tok",
-   "kabocha",
-   "muskotalytok",
-   "tok "
-  ],
-  "not": [
-   "mag",
-   "olaj",
-   "pure",
-   "leves",
-   "krem",
-   "chips",
-   "savanyu",
-   "cukkini",
-   "patisszon",
-   "spagetti",
-   "fagyasztott",
-   "gyorsfagyasztott",
-   "melyhutott",
-   "mirelit"
-  ]
- },
  "86000621": {
   "any": [
    "cekla"
@@ -47910,14 +44419,6 @@
    "folyekony tojas",
    "pasztorizalt tojas",
    "tojasle"
-  ]
- },
- "86000704": {
-  "any": [
-   "kokuszreszelek"
-  ],
-  "not": [
-   "cukrozott"
   ]
  },
  "86000711": {
@@ -48097,32 +44598,6 @@
    "edes"
   ]
  },
- "86000864": {
-  "any": [
-   "foldimogyoro",
-   "foldi mogyoro"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "chili",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas"
-  ]
- },
  "86000876": {
   "any": [
    "barna cukor",
@@ -48175,32 +44650,6 @@
    "mirelit"
   ]
  },
- "86000904": {
-  "any": [
-   "tonhal"
-  ],
-  "also": [
-   "steak",
-   "file",
-   "friss",
-   "fagyasztott",
-   "sashimi",
-   "filet"
-  ],
-  "not": [
-   "konzerv",
-   "olaj",
-   "sajat leveben",
-   "sajat leben",
-   "krem",
-   "salata",
-   "pastetom",
-   "szosz",
-   "kutya",
-   "macska",
-   "eledel"
-  ]
- },
  "86000927": {
   "any": [
    "csiperke",
@@ -48223,19 +44672,6 @@
    "ledig",
    "ecetes",
    "kapszula"
-  ]
- },
- "86000948": {
-  "any": [
-   "tokehal",
-   "baccala",
-   "bacalao"
-  ],
-  "also": [
-   "sozott",
-   "szaritott",
-   "baccala",
-   "bacalao"
   ]
  },
  "86000957": {
@@ -48310,21 +44746,6 @@
    "krem",
    "paszta",
    "szosz"
-  ]
- },
- "86001061": {
-  "any": [
-   "cukorborso",
-   "hesborso",
-   "hes borso",
-   "mangetout",
-   "snow pea",
-   "zoldborso huvely"
-  ],
-  "not": [
-   "konzerv",
-   "fagyasztott",
-   "lefejtett"
   ]
  },
  "86001075": {
@@ -48534,14 +44955,6 @@
  "86001235": {
   "any": [
    "camembert"
-  ]
- },
- "86001246": {
-  "any": [
-   "paradicsompure",
-   "paradicsom pure",
-   "passata",
-   "szitalt paradicsom"
   ]
  },
  "86001248": {
@@ -49774,78 +46187,9 @@
    "mirelit"
   ]
  },
- "86001858": {
-  "any": [
-   "kivi"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "dzsem",
-   "szaritott",
-   "aszalt",
-   "pure",
-   "chips",
-   "gyumolcsle",
-   "nektar",
-   "szorp",
-   "joghurt",
-   " ital ",
-   " izu ",
-   "aroma",
-   " tea ",
-   "befott",
-   "smoothie",
-   "muzli",
-   "csoko",
-   "fagyasztott",
-   "kivile"
-  ]
- },
  "86001860": {
   "any": [],
   "skip": true
- },
- "86001862": {
-  "any": [
-   "ananasz"
-  ],
-  "also": [
-   "le ",
-   "juice",
-   "100%",
-   "gyumolcsle"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "dzsem",
-   "tea",
-   "izu",
-   "gumicukor",
-   "csoki",
-   " ital",
-   "suritmeny",
-   "koncentratum"
-  ]
- },
- "86001866": {
-  "any": [
-   "almale",
-   "alma le",
-   "almaital",
-   "alma 100"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "aszalt",
-   "tea"
-  ]
  },
  "86001871": {
   "any": [
@@ -50028,12 +46372,6 @@
    "paprika"
   ]
  },
- "86001957": {
-  "any": [
-   "aioli",
-   "fokhagymas majonez"
-  ]
- },
  "86001958": {
   "any": [
    "pesto"
@@ -50098,15 +46436,6 @@
    "tojasmentes",
    "noveny",
    "plant"
-  ]
- },
- "86001968": {
-  "any": [
-   "remoulade",
-   "remulad",
-   "tartarmartas",
-   "tartar szosz",
-   "tartarszosz"
   ]
  },
  "86001969": {
@@ -50347,25 +46676,6 @@
    "angol muffin",
    "english muffin",
    "toast muffin"
-  ]
- },
- "87003997": {
-  "any": [
-   "tortilla",
-   "wrap"
-  ],
-  "also": [
-   "kukorica",
-   "corn",
-   "mais"
-  ],
-  "not": [
-   "chips",
-   "nachos",
-   "szosz",
-   "fuszer",
-   "kagylo",
-   " shell"
   ]
  },
  "87004065": {
@@ -51770,20 +48080,6 @@
    "izu"
   ]
  },
- "88004497": {
-  "any": [
-   "azuki",
-   "voros bab",
-   "vorosbab",
-   "kidney"
-  ],
-  "also": [
-   "konzerv",
-   "leben",
-   "sos leben",
-   "fott"
-  ]
- },
  "88004642": {
   "any": []
  },
@@ -51872,22 +48168,6 @@
  "88013217": {
   "any": []
  },
- "88013291": {
-  "any": [
-   "rizsteszta",
-   "rizs teszta",
-   "rizsmetelt",
-   "rizs metelt",
-   "rizsszalas",
-   "pho teszta",
-   "rizstagliatelle",
-   "rizsspagetti"
-  ],
-  "not": [
-   "leves",
-   "instant"
-  ]
- },
  "88013599": {
   "any": [
    "gorogdinnyemag",
@@ -51964,23 +48244,6 @@
    "jamszgyoker"
   ]
  },
- "88023229": {
-  "any": [
-   "maracuja",
-   "golgotavirag"
-  ],
-  "not": [
-   "gyumolcsle",
-   "100%",
-   "szorp",
-   "joghurt",
-   "tea ",
-   "filteres",
-   " tea",
-   "nektar",
-   "lekvar"
-  ]
- },
  "88023901": {
   "any": [
    "tofu teszta",
@@ -51999,9 +48262,6 @@
    "lopo tok",
    "kalabas"
   ]
- },
- "88026284": {
-  "any": []
  },
  "88026354": {
   "any": [
@@ -52096,23 +48356,6 @@
    "mirelit"
   ]
  },
- "88045317": {
-  "any": [
-   "gomba",
-   "vargany",
-   "shiitake"
-  ],
-  "also": [
-   "szaritott",
-   "aszalt"
-  ],
-  "not": [
-   "kapszula",
-   "kivonat",
-   "leves",
-   "por "
-  ]
- },
  "88045550": {
   "any": [
    "durian"
@@ -52151,12 +48394,6 @@
   "any": [
    "shaoxing",
    "rizsbor"
-  ]
- },
- "88060946": {
-  "any": [
-   "jujuba",
-   "kinai datolya"
   ]
  },
  "88061527": {
@@ -52216,15 +48453,6 @@
   ],
   "not": [
    "teszta"
-  ]
- },
- "88078894": {
-  "any": [
-   "fuge"
-  ],
-  "also": [
-   "szaritott",
-   "aszalt"
   ]
  },
  "88078982": {
@@ -52347,17 +48575,6 @@
    "lotusz"
   ]
  },
- "88091904": {
-  "any": [
-   "fafulgomba",
-   "faful gomba",
-   "judasfulgomba",
-   "mu err",
-   "muerr",
-   "feketegomba",
-   "fekete gomba"
-  ]
- },
  "88094896": {
   "any": []
  },
@@ -52428,17 +48645,6 @@
    "halaszle",
    "halleves",
    "tenger gyumolcsei leves"
-  ]
- },
- "88110403": {
-  "any": [
-   "aloe vera"
-  ],
-  "not": [
-   "ital",
-   "krem",
-   "kapszula",
-   "gel"
   ]
  },
  "88114737": {
@@ -52575,22 +48781,6 @@
    "jamszgyoker"
   ]
  },
- "88137134": {
-  "any": [
-   "szojaital",
-   "szoja ital",
-   "szojatej",
-   "szoja tej"
-  ],
-  "not": [
-   "csoki",
-   "kakao",
-   "vanilia",
-   "joghurt",
-   "kave",
-   "barista"
-  ]
- },
  "88140978": {
   "any": [
    "keseru dinnye",
@@ -52683,11 +48873,6 @@
    "tojas sargaja"
   ]
  },
- "88148816": {
-  "any": [
-   "kacsatojas"
-  ]
- },
  "88149237": {
   "any": [
    "toor dal",
@@ -52695,14 +48880,6 @@
    "toor ",
    "galambborso"
   ]
- },
- "88149454": {
-  "any": [
-   "libatojas"
-  ]
- },
- "88150367": {
-  "any": []
  },
  "88151677": {
   "any": [
@@ -52860,22 +49037,6 @@
    "ginkgo mag"
   ]
  },
- "88170788": {
-  "any": [
-   "almale",
-   "alma le",
-   "almaital",
-   "alma 100"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "aszalt",
-   "tea"
-  ]
- },
  "88171136": {
   "any": [
    "barna rizs",
@@ -52939,18 +49100,6 @@
    "libatojas",
    "furjtojas",
    "kacsatojas"
-  ]
- },
- "88182644": {
-  "any": [
-   "koriander"
-  ],
-  "not": [
-   "morzsolt",
-   "szaritott",
-   "orolt",
-   "egesz",
-   "szem"
   ]
  },
  "88182990": {
@@ -53057,11 +49206,6 @@
    "straw mushroom"
   ]
  },
- "88194227": {
-  "any": [
-   "wakame"
-  ]
- },
  "88196525": {
   "any": [
    "rizsliszt",
@@ -53101,16 +49245,6 @@
   "any": [
    "tojassargaja",
    "tojas sargaja"
-  ]
- },
- "88202068": {
-  "any": [
-   "goji"
-  ],
-  "not": [
-   "gojile",
-   " ital ",
-   " tea "
   ]
  },
  "88203448": {
@@ -53350,19 +49484,6 @@
    "pastetom"
   ]
  },
- "88247457": {
-  "any": [
-   "ananasz"
-  ],
-  "also": [
-   "aszalt",
-   "szaritott"
-  ],
-  "not": [
-   "tea",
-   "joghurt"
-  ]
- },
  "88248084": {
   "any": [
    "rozsabors",
@@ -53370,32 +49491,6 @@
   ],
   "not": [
    "orolt"
-  ]
- },
- "88251948": {
-  "any": [
-   "narancs"
-  ],
-  "also": [
-   "le ",
-   "juice",
-   "100%",
-   "gyumolcsle",
-   "pres"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "dzsem",
-   "tea",
-   "izu",
-   "gumicukor",
-   "csoki",
-   " ital",
-   "suritmeny",
-   "koncentratum"
   ]
  },
  "88253532": {
@@ -53459,30 +49554,11 @@
    "aszalt"
   ]
  },
- "88258108": {
-  "any": [
-   "petrezselyem"
-  ],
-  "not": [
-   "gyoker",
-   "szaritott",
-   "morzsolt",
-   "fagyasztott",
-   "petrezselyemmag",
-   "level orolt"
-  ]
- },
  "88258236": {
   "any": [
    "gyomberszosz",
    "gyomberes szosz",
    "gyomber szosz"
-  ]
- },
- "88261845": {
-  "any": [
-   "kokuszviz",
-   "kokusz viz"
   ]
  },
  "88265651": {
@@ -53749,11 +49825,6 @@
    "vanilia",
    "kalcium",
    "calcium"
-  ]
- },
- "88297664": {
-  "any": [
-   "kacsatojas"
   ]
  },
  "88300894": {
@@ -54133,33 +50204,6 @@
  "88359613": {
   "any": []
  },
- "88360581": {
-  "any": [
-   "eperfa",
-   "faeper",
-   "mulberry"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "szaritott",
-   "aszalt",
-   "gyumolcsle",
-   "100%",
-   "pure",
-   "chips",
-   "szorp",
-   "joghurt",
-   "dzsem",
-   "nektar",
-   "ital",
-   "fagyasztott",
-   "sutemeny",
-   "csoki",
-   "befott",
-   "le "
-  ]
- },
  "88361583": {
   "any": []
  },
@@ -54351,24 +50395,6 @@
   ],
   "not": [
    "kombucha"
-  ]
- },
- "88401676": {
-  "any": [
-   "vorosbab",
-   "voros bab",
-   "vesebab",
-   "kidney"
-  ],
-  "also": [
-   "konzerv",
-   "leben",
-   "befott",
-   "uveges"
-  ],
-  "not": [
-   "chili con",
-   "salata"
   ]
  },
  "88402212": {
@@ -54671,12 +50697,6 @@
    "kivonat"
   ]
  },
- "88466541": {
-  "any": [
-   "furjtojas",
-   "furj tojas"
-  ]
- },
  "88467653": {
   "any": [
    "tojas"
@@ -54751,28 +50771,6 @@
    "zsemle",
    "szelet",
    "ropi"
-  ]
- },
- "88474875": {
-  "any": [
-   "wasabi"
-  ],
-  "not": [
-   "mogyoro",
-   "borso",
-   "chips",
-   "kesudio",
-   "majonez",
-   "keksz",
-   "rizs",
-   "cracker"
-  ]
- },
- "88475693": {
-  "any": [
-   "foldimogyoro olaj",
-   "foldimogyoroolaj",
-   "mogyoroolaj"
   ]
  },
  "88477379": {
@@ -54928,56 +50926,6 @@
  "88494362": {
   "any": []
  },
- "88494691": {
-  "any": [
-   "ecet"
-  ],
-  "not": [
-   "uborka",
-   "savanyu",
-   "paprika",
-   "csalamade",
-   "mustar",
-   "majonez",
-   "salata",
-   "kaposzta",
-   "cekla",
-   "hagyma",
-   "chips",
-   "ontet",
-   "pesto",
-   "hering",
-   "szosz"
-  ]
- },
- "88494786": {
-  "any": [
-   "sos mogyoro",
-   "sozott mogyoro",
-   "foldimogyoro",
-   "porkolt mogyoro"
-  ],
-  "not": [
-   "vaj",
-   "krem",
-   "csoki",
-   "olaj",
-   "natur",
-   "nyers"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ]
- },
- "88495642": {
-  "any": [
-   "vizispenot",
-   "vizi spenot",
-   "kangkong",
-   "morning glory"
-  ]
- },
  "88497018": {
   "any": []
  },
@@ -55031,11 +50979,6 @@
    "fekete bab szosz",
    "black bean",
    "feketebabszosz"
-  ]
- },
- "88505316": {
-  "any": [
-   "kacsatojas"
   ]
  },
  "88505545": {
@@ -55235,33 +51178,6 @@
    "tremella",
    "hogomba",
    "ho gomba"
-  ]
- },
- "88552731": {
-  "any": [
-   "sutotok",
-   "hokkaido",
-   "butternut",
-   "kanadai tok",
-   "kabocha",
-   "muskotalytok",
-   "tok "
-  ],
-  "not": [
-   "mag",
-   "olaj",
-   "pure",
-   "leves",
-   "krem",
-   "chips",
-   "savanyu",
-   "cukkini",
-   "patisszon",
-   "spagetti",
-   "fagyasztott",
-   "gyorsfagyasztott",
-   "melyhutott",
-   "mirelit"
   ]
  },
  "88553650": {
@@ -55599,18 +51515,6 @@
    "aonori"
   ]
  },
- "88597952": {
-  "any": [
-   "lobab",
-   "fava bab",
-   "favabab"
-  ],
-  "not": [
-   "chips",
-   "pure",
-   "krem"
-  ]
- },
  "88605346": {
   "any": []
  },
@@ -55644,12 +51548,6 @@
   "not": [
    "teszta",
    "pehely"
-  ]
- },
- "88612640": {
-  "any": [
-   "retekszar",
-   "retek level"
   ]
  },
  "88613202": {
@@ -55826,23 +51724,6 @@
    " msg ",
    "izfokozo",
    "ajinomoto"
-  ]
- },
- "88627417": {
-  "any": [
-   "napraforgomag",
-   "napraforgo mag",
-   "napraforgobel"
-  ],
-  "not": [
-   "olaj",
-   "krem",
-   "liszt",
-   "csoki"
-  ],
-  "also": [
-   "sos",
-   "sozott"
   ]
  },
  "88628893": {
@@ -56042,11 +51923,6 @@
    "puding",
    "selyem",
    "silken"
-  ]
- },
- "88658229": {
-  "any": [
-   "oolong"
   ]
  },
  "88658850": {
@@ -56457,30 +52333,6 @@
    "csillag anizs"
   ]
  },
- "88714925": {
-  "any": [
-   "teljes kiorlesu buzaliszt",
-   "teljeskiorlesu buzaliszt",
-   "teljes kiorlesu liszt",
-   "grahamliszt",
-   "graham liszt",
-   "teljes kiorlesu buza liszt",
-   "buzaliszt teljes kiorlesu",
-   "graham"
-  ],
-  "not": [
-   "tonkoly",
-   "rozs",
-   "zab",
-   "teszta",
-   "kenyer",
-   "kifli",
-   "zsemle",
-   "keksz",
-   "pehely",
-   "tortilla"
-  ]
- },
  "88715421": {
   "any": [
    "daikon",
@@ -56685,9 +52537,6 @@
   "not": [
    "egesz"
   ]
- },
- "88757363": {
-  "any": []
  },
  "88759493": {
   "any": [
@@ -56928,9 +52777,6 @@
    "puding"
   ]
  },
- "88792967": {
-  "any": []
- },
  "88794124": {
   "any": [
    "rizsecet",
@@ -57095,12 +52941,6 @@
    "gombas szosz"
   ]
  },
- "88816399": {
-  "any": [
-   "mizuna",
-   "mibuna"
-  ]
- },
  "88816439": {
   "any": []
  },
@@ -57114,22 +52954,6 @@
   "not": [
    "voros",
    "lila"
-  ]
- },
- "88817015": {
-  "any": [
-   "rizsteszta",
-   "rizs teszta",
-   "rizsmetelt",
-   "rizs metelt",
-   "rizsszalas",
-   "pho teszta",
-   "rizstagliatelle",
-   "rizsspagetti"
-  ],
-  "not": [
-   "leves",
-   "instant"
   ]
  },
  "88818748": {
@@ -57163,12 +52987,6 @@
    "tej",
    "turmix",
    "keksz"
-  ]
- },
- "88820094": {
-  "any": [
-   "furjtojas",
-   "furj tojas"
   ]
  },
  "88826134": {
@@ -57332,24 +53150,6 @@
    "zold fokhagyma"
   ]
  },
- "88861012": {
-  "any": [
-   "tofu"
-  ],
-  "not": [
-   "selyem",
-   "silken",
-   "puha",
-   "pastetom",
-   "krem",
-   "kolbasz",
-   "virsli",
-   "burger",
-   "fasirt",
-   "desszert",
-   "puding"
-  ]
- },
  "88861057": {
   "any": [
    "sriracha",
@@ -57412,19 +53212,6 @@
    "muzli",
    "csoko",
    "fagyasztott"
-  ]
- },
- "88866534": {
-  "any": [
-   "bazsalikom"
-  ],
-  "not": [
-   "vagott",
-   "friss",
-   "cserepes",
-   "csomos",
-   "pesto",
-   "olaj"
   ]
  },
  "88866977": {
@@ -57603,16 +53390,6 @@
    "konzerv"
   ]
  },
- "88907935": {
-  "any": [
-   "tapioka",
-   "tapioca"
-  ],
-  "not": [
-   "liszt",
-   "kemenyito"
-  ]
- },
  "88911240": {
   "any": [
    "ecetes gomba",
@@ -57725,20 +53502,6 @@
  "88921638": {
   "any": [
    "szecsuani bors"
-  ]
- },
- "88922513": {
-  "any": [
-   "foldimogyoro",
-   "foldi mogyoro"
-  ],
-  "also": [
-   "hejas",
-   "heja"
-  ],
-  "not": [
-   " sos ",
-   "sozott"
   ]
  },
  "88922880": {
@@ -57952,15 +53715,6 @@
    "alaplevek"
   ]
  },
- "88950011": {
-  "any": [
-   "mustaros szosz",
-   "mustarszosz",
-   "mustar szosz",
-   "kapros mustar",
-   "mezes mustaros"
-  ]
- },
  "88953037": {
   "any": []
  },
@@ -57988,13 +53742,6 @@
  },
  "88956141": {
   "any": []
- },
- "88956190": {
-  "any": [
-   "lotuszmag",
-   "makhana",
-   "lotusz mag"
-  ]
  },
  "88958072": {
   "any": [
@@ -58213,14 +53960,6 @@
    "uveg"
   ]
  },
- "88986714": {
-  "any": [
-   "vizispenot",
-   "vizi spenot",
-   "kangkong",
-   "morning glory"
-  ]
- },
  "88989415": {
   "any": []
  },
@@ -58232,27 +53971,6 @@
  },
  "88991533": {
   "any": []
- },
- "88995097": {
-  "any": [
-   "borso"
-  ],
-  "not": [
-   "csicseri",
-   "cukorborso",
-   "konzerv",
-   "fagyasztott",
-   "csira",
-   "chips",
-   "liszt",
-   "protein",
-   "pure",
-   "snack",
-   "wasabi",
-   "fozelek",
-   "repa",
-   "kukorica"
-  ]
  },
  "89000001": {
   "any": [
@@ -58304,14 +54022,6 @@
    "szaraz",
    "pehely",
    "tabletta"
-  ]
- },
- "89000027": {
-  "any": [
-   "kukoricakemenyito",
-   "kukorica kemenyito",
-   "etkezesi kemenyito",
-   "maizena"
   ]
  },
  "89000029": {
@@ -58571,19 +54281,6 @@
    "arpa pehely"
   ]
  },
- "89000153": {
-  "any": [
-   "zabpehely",
-   "zab pehely"
-  ],
-  "not": [
-   "kasa",
-   "szelet",
-   "keksz",
-   "muzli",
-   "granola"
-  ]
- },
  "89000154": {
   "any": []
  },
@@ -58625,14 +54322,6 @@
   "any": [
    "hajdinaliszt",
    "hajdina liszt"
-  ]
- },
- "89000162": {
-  "any": [
-   "burgonyakemenyito",
-   "burgonya kemenyito",
-   "krumplikemenyito",
-   "burgonyaliszt"
   ]
  },
  "89000167": {
@@ -58922,34 +54611,12 @@
    "kivonat"
   ]
  },
- "89000343": {
-  "any": [
-   "rizike"
-  ],
-  "not": [
-   "kapszula"
-  ]
- },
  "89000344": {
   "any": [
    "ecetes gomba",
    "savanyu gomba",
    "marinalt gomba",
    "ecetes csiperke"
-  ]
- },
- "89000345": {
-  "any": [
-   "csiperke"
-  ],
-  "not": [
-   "konzerv",
-   "leben",
-   "szaritott",
-   "krem",
-   "leves",
-   "szosz",
-   "pastetom"
   ]
  },
  "89000347": {
@@ -59074,32 +54741,6 @@
    "krem"
   ]
  },
- "89000383": {
-  "any": [
-   "foldimogyoro",
-   "foldi mogyoro"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "chili",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas"
-  ]
- },
  "89000384": {
   "any": [
    "lucernacsira",
@@ -59169,30 +54810,6 @@
   "not": [
    "tea",
    "joghurt"
-  ]
- },
- "89000423": {
-  "any": [
-   "szolo"
-  ],
-  "not": [
-   "gyumolcsle",
-   "100%",
-   "must",
-   "bor",
-   "aszalt",
-   "mazsola",
-   "paradicsom",
-   "mag ",
-   "magok",
-   "tokmag",
-   "dinnyemag",
-   "granatalmamag",
-   "lenmag",
-   "chiamag",
-   "zsele",
-   "ecet",
-   "cukor"
   ]
  },
  "89000431": {
@@ -59340,25 +54957,6 @@
    "tozeg"
   ]
  },
- "89000441": {
-  "any": [
-   "tozegafonya"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "szaritott",
-   "aszalt",
-   "pure",
-   "chips",
-   "gyumolcsle",
-   "nektar",
-   "100 ",
-   "befott",
-   "joghurt",
-   "szorp"
-  ]
- },
  "89000442": {
   "any": [
    "fekete afonya",
@@ -59437,33 +55035,6 @@
    "filteres",
    " tea",
    "bor"
-  ]
- },
- "89000446": {
-  "any": [
-   "egres"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "dzsem",
-   "szaritott",
-   "aszalt",
-   "pure",
-   "chips",
-   "gyumolcsle",
-   "nektar",
-   "szorp",
-   "joghurt",
-   " ital ",
-   " izu ",
-   "aroma",
-   " tea ",
-   "befott",
-   "smoothie",
-   "muzli",
-   "csoko",
-   "fagyasztott"
   ]
  },
  "89000449": {
@@ -59730,35 +55301,6 @@
    "balance",
    "fit ",
    "zsirszegenyebb"
-  ]
- },
- "89000585": {
-  "any": [
-   " vaj ",
-   "teavaj",
-   "vaj 82",
-   "vaj 80"
-  ],
-  "also": [
-   "sos",
-   "sozott",
-   "tengeri so"
-  ],
-  "not": [
-   "mogyoro",
-   "mandula",
-   "kakao",
-   "shea",
-   "margarin",
-   "fokhagymas",
-   "vajas",
-   "kesu",
-   "dio",
-   "szezam",
-   "kokusz",
-   "vajbab",
-   "vajkrem",
-   "chilis"
   ]
  },
  "89000598": {
@@ -60315,19 +55857,6 @@
    "szosz"
   ]
  },
- "89000930": {
-  "any": [
-   "kave"
-  ],
-  "not": [
-   "kavetejszin",
-   "kaves",
-   "kavepotlo",
-   "cikoria",
-   "kavekrem",
-   "kavelikor"
-  ]
- },
  "89000934": {
   "any": [
    "almaecet",
@@ -60382,18 +55911,6 @@
   ],
   "not": [
    "alkoholmentes"
-  ]
- },
- "89000945": {
-  "any": [
-   "forralt bor",
-   "forraltbor",
-   "gluhwein"
-  ],
-  "not": [
-   "fuszer",
-   "tea",
-   "szirup"
   ]
  },
  "89000948": {
@@ -60466,11 +55983,6 @@
    "gyongyhagyma",
    "savanyu hagyma",
    "csemegehagyma"
-  ]
- },
- "89003323": {
-  "any": [
-   "pesto"
   ]
  },
  "89004421": {
@@ -60662,20 +56174,6 @@
   "not": [
    "salata",
    "kocka"
-  ]
- },
- "89011087": {
-  "any": [
-   "tahini",
-   "szezamkrem",
-   "szezampaszta",
-   "szezamvaj",
-   "szezam krem"
-  ],
-  "not": [
-   "halva",
-   "szosz",
-   "humusz"
   ]
  },
  "89011090": {
@@ -61297,15 +56795,6 @@
    "mandarin le"
   ]
  },
- "89028936": {
-  "any": [
-   "fuge"
-  ],
-  "also": [
-   "szaritott",
-   "aszalt"
-  ]
- },
  "89028937": {
   "any": [
    "datolya",
@@ -61595,15 +57084,6 @@
    "gluten free"
   ]
  },
- "89029769": {
-  "any": [
-   "sos keksz",
-   "kreker",
-   "cracker",
-   "soda keksz",
-   "sos kreker"
-  ]
- },
  "89030190": {
   "any": [
    "zabliszt",
@@ -61859,32 +57339,6 @@
    "tea"
   ]
  },
- "89030610": {
-  "any": [
-   " vaj ",
-   "teavaj",
-   "vaj 82",
-   "vaj 80"
-  ],
-  "not": [
-   "mogyoro",
-   "mandula",
-   "kakao",
-   "shea",
-   "margarin",
-   "fokhagymas",
-   "vajas",
-   "kesu",
-   "dio",
-   "szezam",
-   "kokusz",
-   "vajbab",
-   "vajkrem",
-   "chilis",
-   "sos",
-   "sozott"
-  ]
- },
  "89030636": {
   "any": [
    "cider"
@@ -61935,20 +57389,6 @@
    "rizs",
    "mandula",
    "tejszinhab"
-  ]
- },
- "89030728": {
-  "any": [
-   "paradicsomszosz",
-   "paradicsom szosz",
-   "paradicsomos szosz",
-   "tesztaszosz",
-   "teszta szosz",
-   " sugo ",
-   "napoletana",
-   "pomodoro",
-   "arrabbiata",
-   "marinara"
   ]
  },
  "89030799": {
@@ -62162,20 +57602,6 @@
    "napraforgoolaj",
    "repceolaj",
    "sutoolaj"
-  ]
- },
- "89031530": {
-  "any": [
-   "laktozmentes vaj",
-   "laktoz mentes vaj",
-   "vaj laktozmentes",
-   "laktozmentes teavaj"
-  ],
-  "not": [
-   "margarin",
-   "novenyi",
-   "vegan",
-   "kenheto zsir"
   ]
  },
  "89031532": {
@@ -62800,32 +58226,6 @@
    "gorog"
   ]
  },
- "89033130": {
-  "any": [
-   "kesudio",
-   "kesu dio"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "chili",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas"
-  ]
- },
  "89033162": {
   "any": [
    "joghurt"
@@ -63029,14 +58429,6 @@
    "mirelit"
   ]
  },
- "89033568": {
-  "any": [
-   "diakcsemege",
-   "studentenfutter",
-   "trail mix",
-   "studentkeverek"
-  ]
- },
  "89033569": {
   "any": [
    "vegyes dio",
@@ -63058,31 +58450,6 @@
    "gyumolcs",
    " sos ",
    "sozott"
-  ]
- },
- "89033579": {
-  "any": [
-   "vegyes dio",
-   "dio mix",
-   "diomix",
-   "magkeverek",
-   "mogyorokeverek",
-   "vegyes mag",
-   "diofele keverek",
-   "nut mix",
-   "dio keverek"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "csoki",
-   "mezes",
-   "wasabi",
-   "chili",
-   "aszalt",
-   "gyumolcs"
   ]
  },
  "89033697": {
@@ -63309,15 +58676,6 @@
    "savanyu",
    "csira",
    "szaritott"
-  ]
- },
- "89034236": {
-  "any": [
-   "borsocsira",
-   "borso csira",
-   "borsohajtas",
-   "borsolevel",
-   "mikrozold"
   ]
  },
  "89034239": {
@@ -64203,15 +59561,6 @@
    "mezes mustaros"
   ]
  },
- "91000025": {
-  "any": [
-   "remoulade",
-   "remulad",
-   "tartarmartas",
-   "tartar szosz",
-   "tartarszosz"
-  ]
- },
  "91000031": {
   "any": [
    " vaj ",
@@ -64236,35 +59585,6 @@
    "chilis",
    "sos",
    "sozott"
-  ]
- },
- "91000030": {
-  "any": [
-   " vaj ",
-   "teavaj",
-   "vaj 82",
-   "vaj 80"
-  ],
-  "also": [
-   "sos",
-   "sozott",
-   "tengeri so"
-  ],
-  "not": [
-   "mogyoro",
-   "mandula",
-   "kakao",
-   "shea",
-   "margarin",
-   "fokhagymas",
-   "vajas",
-   "kesu",
-   "dio",
-   "szezam",
-   "kokusz",
-   "vajbab",
-   "vajkrem",
-   "chilis"
   ]
  },
  "91000041": {
@@ -64502,30 +59822,6 @@
   "not": [
    "konzerv",
    "uveg"
-  ]
- },
- "91000333": {
-  "any": [
-   "csiperke",
-   "champignon"
-  ],
-  "not": [
-   "laska",
-   "shiitake",
-   "varganya",
-   "enoki",
-   "shimeji",
-   "krem",
-   "leves",
-   "szosz",
-   "kivonat",
-   "kapszula",
-   "por ",
-   "konzerv",
-   "leben",
-   "szaritott",
-   "fagyasztott",
-   "marinalt"
   ]
  },
  "91000344": {
@@ -65207,11 +60503,6 @@
    "kovaszos"
   ]
  },
- "91000525": {
-  "any": [
-   "moltebogyo"
-  ]
- },
  "91000535": {
   "any": [
    "zoldseg"
@@ -65347,66 +60638,6 @@
    "aszalt"
   ]
  },
- "91000570": {
-  "any": [
-   "meggy"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "szaritott",
-   "aszalt",
-   "gyumolcsle",
-   "100%",
-   "pure",
-   "chips",
-   "szorp",
-   "joghurt",
-   "dzsem",
-   "nektar",
-   "ital",
-   "sutemeny",
-   "csoki",
-   "befott",
-   "tea",
-   "fagyasztott",
-   "gyorsfagyasztott",
-   "melyhutott",
-   "mirelit",
-   "palinka",
-   "likor",
-   "bor"
-  ]
- },
- "91000573": {
-  "any": [
-   "voros afonya",
-   "vorosafonya"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "dzsem",
-   "szaritott",
-   "aszalt",
-   "pure",
-   "chips",
-   "gyumolcsle",
-   "nektar",
-   "szorp",
-   "joghurt",
-   " ital ",
-   " izu ",
-   "aroma",
-   " tea ",
-   "befott",
-   "smoothie",
-   "muzli",
-   "csoko",
-   "fagyasztott",
-   "tozeg"
-  ]
- },
  "91000575": {
   "any": [
    "fozobanan",
@@ -65415,31 +60646,6 @@
   "not": [
    "chips",
    "liszt"
-  ]
- },
- "91000588": {
-  "any": [
-   " alma ",
-   " almak "
-  ],
-  "not": [
-   "almale",
-   "szaritott",
-   "aszalt",
-   "chips",
-   "pure",
-   "kompot",
-   "befott",
-   "lekvar",
-   "szirup",
-   "ecet",
-   "ital",
-   "retes",
-   "pite",
-   "joghurt",
-   "tea",
-   "fagyasztott",
-   "sutemeny"
   ]
  },
  "91000589": {
@@ -65465,24 +60671,6 @@
    "tea",
    "fagyasztott",
    "sutemeny"
-  ]
- },
- "91000590": {
-  "any": [
-   "malna"
-  ],
-  "not": [
-   "lekvar",
-   "joghurt",
-   "szorp",
-   "tea",
-   " le "
-  ],
-  "also": [
-   "fagyasztott",
-   "gyorsfagyasztott",
-   "melyhutott",
-   "mirelit"
   ]
  },
  "91000597": {
@@ -65560,87 +60748,6 @@
    "gumicukor",
    "csoki",
    " ital"
-  ]
- },
- "91000643": {
-  "any": [
-   "narancs"
-  ],
-  "also": [
-   "le ",
-   "juice",
-   "100%",
-   "gyumolcsle",
-   "pres"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "dzsem",
-   "tea",
-   "izu",
-   "gumicukor",
-   "csoki",
-   " ital",
-   "suritmeny",
-   "koncentratum"
-  ]
- },
- "91000645": {
-  "any": [
-   "citromle",
-   "citrom le",
-   "citromlev"
-  ]
- },
- "91000658": {
-  "any": [
-   "szolole",
-   "szolo le",
-   "szololev"
-  ]
- },
- "91000659": {
-  "any": [
-   "almale",
-   "alma le",
-   "almaital",
-   "alma 100"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "aszalt",
-   "tea"
-  ]
- },
- "91000660": {
-  "any": [
-   "ananasz"
-  ],
-  "also": [
-   "le ",
-   "juice",
-   "100%",
-   "gyumolcsle"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "dzsem",
-   "tea",
-   "izu",
-   "gumicukor",
-   "csoki",
-   " ital",
-   "suritmeny",
-   "koncentratum"
   ]
  },
  "91000662": {
@@ -65886,16 +60993,6 @@
    "sos",
    "sozott",
    "csoki"
-  ]
- },
- "91001564": {
-  "any": [
-   "kokuszreszelek",
-   "kokusz reszelek"
-  ],
-  "not": [
-   "csoki",
-   "golyo"
   ]
  },
  "91001566": {
@@ -66458,38 +61555,9 @@
    "banan"
   ]
  },
- "91001946": {
-  "any": [
-   "burgonyakemenyito",
-   "burgonya kemenyito",
-   "burgonyaliszt",
-   "krumplikemenyito"
-  ]
- },
  "91001950": {
   "any": [],
   "skip": true
- },
- "91001962": {
-  "any": [
-   "fekete tea",
-   "feketetea",
-   "earl grey",
-   "english breakfast",
-   "ceylon",
-   "assam",
-   "darjeeling"
-  ],
-  "not": [
-   "jeges",
-   "ice tea",
-   "ital",
-   "szirup",
-   "kombucha",
-   "kapszula",
-   "keksz",
-   "izu"
-  ]
  },
  "91001963": {
   "any": [
@@ -66980,31 +62048,6 @@
    "gombas szosz"
   ]
  },
- "91003139": {
-  "any": [
-   "vegyes dio",
-   "dio mix",
-   "diomix",
-   "magkeverek",
-   "mogyorokeverek",
-   "vegyes mag",
-   "diofele keverek",
-   "nut mix",
-   "dio keverek"
-  ],
-  "also": [
-   " sos ",
-   "sozott"
-  ],
-  "not": [
-   "csoki",
-   "mezes",
-   "wasabi",
-   "chili",
-   "aszalt",
-   "gyumolcs"
-  ]
- },
  "91003140": {
   "any": [
    "vegyes dio",
@@ -67035,19 +62078,6 @@
    "napraforgoolaj",
    "repceolaj",
    "repce olaj"
-  ]
- },
- "91003602": {
-  "any": [
-   "tahin",
-   "szezamkrem",
-   "szezampaszta",
-   "szezamvaj",
-   "szezam krem",
-   "szezam paszta"
-  ],
-  "not": [
-   "halva"
   ]
  },
  "91003759": {
@@ -67399,30 +62429,6 @@
    "kifliburgonya"
   ]
  },
- "91004516": {
-  "any": [
-   "burgonya",
-   "krumpli"
-  ],
-  "not": [
-   "edes",
-   "chips",
-   "pehely",
-   "pure",
-   "hasab",
-   "kemenyito",
-   "szirom",
-   "liszt",
-   "rosti",
-   "kroket",
-   "gnocchi",
-   "fozelek",
-   "fagyasztott",
-   "gyorsfagyasztott",
-   "melyhutott",
-   "mirelit"
-  ]
- },
  "91004588": {
   "any": [
    "aronia"
@@ -67489,36 +62495,6 @@
    "konzerv",
    "leben",
    "szaritott"
-  ]
- },
- "91005132": {
-  "any": [
-   " vaj ",
-   "teavaj",
-   "vaj 82",
-   "vaj 80"
-  ],
-  "also": [
-   "light",
-   "csokkentett",
-   "zsirszegeny",
-   "feles"
-  ],
-  "not": [
-   "mogyoro",
-   "mandula",
-   "kakao",
-   "shea",
-   "margarin",
-   "fokhagymas",
-   "vajas",
-   "kesu",
-   "dio",
-   "szezam",
-   "kokusz",
-   "vajbab",
-   "vajkrem",
-   "chilis"
   ]
  },
  "91005135": {
@@ -67696,24 +62672,6 @@
  "91005979": {
   "any": [
    "kombucha"
-  ]
- },
- "91006053": {
-  "any": [
-   "kesudio",
-   "kesu"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ],
-  "not": [
-   "ital",
-   "krem",
-   "vaj",
-   "tej",
-   "sajt",
-   "mezes"
   ]
  },
  "91006087": {
@@ -69148,11 +64106,6 @@
    "pavlova"
   ]
  },
- "92005445": {
-  "any": [
-   "kokuszliszt"
-  ]
- },
  "92005501": {
   "any": [
    "brios",
@@ -69248,27 +64201,6 @@
    "vetomag"
   ]
  },
- "92006068": {
-  "any": [
-   "szarzeller",
-   "halvanyzeller",
-   "halvanyito zeller",
-   "zellerszar"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "szaritott",
-   "aszalt",
-   "pure",
-   "chips",
-   "gyumolcsle",
-   "nektar",
-   "100 ",
-   "befott",
-   "joghurt"
-  ]
- },
  "92006072": {
   "any": [
    "zoldsegkeverek",
@@ -69327,21 +64259,6 @@
    "gyorsfagyasztott",
    "melyhutott",
    "mirelit"
-  ]
- },
- "92006080": {
-  "any": [
-   "paradicsompure",
-   "paradicsom pure",
-   "paradicsomsuritmeny",
-   "suritett paradicsom",
-   "paradicsom suritmeny",
-   "passata"
-  ],
-  "not": [
-   "ketchup",
-   "szosz",
-   "leves"
   ]
  },
  "92006081": {
@@ -69599,15 +64516,6 @@
    "koriandermag",
    "koriander mag",
    "koriander egesz"
-  ]
- },
- "92006206": {
-  "any": [
-   "kapor"
-  ],
-  "also": [
-   "szaritott",
-   "morzsolt"
   ]
  },
  "92006214": {
@@ -69934,14 +64842,6 @@
    "le "
   ]
  },
- "92006554": {
-  "any": [
-   "kokuszreszelek"
-  ],
-  "not": [
-   "cukrozott"
-  ]
- },
  "92006588": {
   "any": [
    "eper ",
@@ -70009,24 +64909,6 @@
    "leben",
    "felbe vagott",
    "fel"
-  ]
- },
- "92006618": {
-  "any": [
-   "kesudio",
-   "kesu"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ],
-  "not": [
-   "ital",
-   "krem",
-   "vaj",
-   "tej",
-   "sajt",
-   "mezes"
   ]
  },
  "92006674": {
@@ -70183,126 +65065,6 @@
    "gyorsfagyasztott",
    "melyhutott",
    "mirelit"
-  ]
- },
- "92006748": {
-  "any": [
-   "brokkoli"
-  ],
-  "not": [
-   "krem",
-   "leves",
-   "chips",
-   "pure",
-   "fagyasztott",
-   "csira",
-   "karfiol"
-  ]
- },
- "92006752": {
-  "any": [
-   "koktelparadicsom",
-   "koktel paradicsom",
-   "cherry paradicsom",
-   "cherryparadicsom",
-   "paradicsom cherry",
-   "datolyaparadicsom",
-   "datolya paradicsom",
-   "mini paradicsom",
-   "snack paradicsom"
-  ],
-  "not": [
-   "konzerv",
-   "szaritott",
-   "szosz",
-   "pure",
-   "passata",
-   "aszalt",
-   "olaj"
-  ]
- },
- "92006754": {
-  "any": [
-   "paradicsom"
-  ],
-  "not": [
-   "konzerv",
-   "ketchup",
-   "szosz",
-   "pure",
-   "suritett",
-   "szaritott",
-   "passata",
-   "paradicsomle",
-   "chips",
-   "leves",
-   "pesto",
-   "apritott",
-   "darabolt",
-   "hamozott",
-   "paradicsomleben",
-   "koktel",
-   "cherry",
-   "datolya",
-   "mini",
-   "snack",
-   "ital",
-   "krem",
-   "salsa",
-   "zold paradicsom"
-  ]
- },
- "92006758": {
-  "any": [
-   " alma ",
-   " almak "
-  ],
-  "not": [
-   "almale",
-   "szaritott",
-   "aszalt",
-   "chips",
-   "pure",
-   "kompot",
-   "befott",
-   "lekvar",
-   "szirup",
-   "ecet",
-   "ital",
-   "retes",
-   "pite",
-   "joghurt",
-   "tea",
-   "fagyasztott",
-   "sutemeny"
-  ]
- },
- "92006760": {
-  "any": [
-   "korte"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "szaritott",
-   "aszalt",
-   "gyumolcsle",
-   "100%",
-   "pure",
-   "chips",
-   "szorp",
-   "joghurt",
-   "dzsem",
-   "nektar",
-   "ital",
-   "fagyasztott",
-   "sutemeny",
-   "csoki",
-   "befott",
-   "le ",
-   "tea",
-   "izu",
-   "palinka"
   ]
  },
  "92006791": {
@@ -70811,19 +65573,6 @@
    "barbecue"
   ]
  },
- "92010126": {
-  "any": [
-   "szojaszosz",
-   "szoja szosz",
-   "shoyu",
-   "tamari"
-  ],
-  "not": [
-   "edes",
-   "teriyaki",
-   "wok"
-  ]
- },
  "92010133": {
   "any": [
    "szodabikarbona",
@@ -70881,45 +65630,6 @@
    "virsli"
   ]
  },
- "92012018": {
-  "any": [
-   "sutopor"
-  ]
- },
- "92012022": {
-  "any": [
-   "tengeri so",
-   "himalaja so",
-   "asztali so",
-   "jodozott so",
-   "konyhaso",
-   "parajdi so",
-   "etkezesi so"
-  ],
-  "not": [
-   "jodozott ",
-   "fuszeres",
-   "bors",
-   "fokhagyma"
-  ]
- },
- "92012023": {
-  "any": [
-   "tengeri so",
-   "himalaja so",
-   "asztali so",
-   "jodozott so",
-   "konyhaso",
-   "parajdi so",
-   "etkezesi so"
-  ],
-  "not": [
-   "jodozott ",
-   "fuszeres",
-   "bors",
-   "fokhagyma"
-  ]
- },
  "92012024": {
   "any": [
    "fuszeres so",
@@ -70931,13 +65641,6 @@
    "gyogynovenyes so",
    "vegeta",
    "delikat"
-  ]
- },
- "92012025": {
-  "any": [
-   "jodozott so",
-   "jodos so",
-   "jodozott"
   ]
  },
  "92012026": {
@@ -70981,41 +65684,6 @@
    "malna"
   ]
  },
- "92013009": {
-  "any": [
-   "kave",
-   "espresso"
-  ],
-  "not": [
-   "kavetejszin",
-   "kaves",
-   "kavepotlo",
-   "cikoria",
-   "kavekrem",
-   "kavelikor"
-  ]
- },
- "92013010": {
-  "any": [
-   "fekete tea",
-   "feketetea",
-   "earl grey",
-   "english breakfast",
-   "ceylon",
-   "assam",
-   "darjeeling"
-  ],
-  "not": [
-   "jeges",
-   "ice tea",
-   "ital",
-   "szirup",
-   "kombucha",
-   "kapszula",
-   "keksz",
-   "izu"
-  ]
- },
  "92013011": {
   "any": [
    "palinka"
@@ -71053,47 +65721,6 @@
   "not": [
    "ecet",
    "aroma"
-  ]
- },
- "92013017": {
-  "any": [
-   "vorosbor",
-   "voros bor",
-   "kekfrankos",
-   "cabernet",
-   "merlot",
-   "pinot noir",
-   "syrah",
-   "shiraz",
-   "kadarka",
-   "portugieser",
-   "zweigelt",
-   "bikaver",
-   "kekoporto",
-   "egri bikaver",
-   "voros cuvee",
-   "sangiovese",
-   "chianti",
-   "rioja",
-   "primitivo",
-   "tempranillo",
-   "malbec",
-   "montepulciano",
-   "nero d avola",
-   "villanyi",
-   "szekszardi"
-  ],
-  "not": [
-   "alkoholmentes",
-   "ecet",
-   "pezsgo",
-   "habzo",
-   "froccs",
-   "szorp",
-   "szosz",
-   "mustar",
-   "zsele",
-   "leves"
   ]
  },
  "92013018": {
@@ -71276,30 +65903,6 @@
    "leves"
   ]
  },
- "92013042": {
-  "any": [
-   "zold tea",
-   "zoldtea",
-   "sencha",
-   "gyokuro",
-   "bancha",
-   "jazmin tea",
-   "jazmintea",
-   "matcha"
-  ],
-  "not": [
-   "jeges",
-   "ice tea",
-   "ital",
-   "szirup",
-   "kombucha",
-   "kapszula",
-   "keksz",
-   "izu",
-   "kivonat",
-   "krem"
-  ]
- },
  "92013049": {
   "any": [
    "barna sor",
@@ -71450,47 +66053,6 @@
    "alkoholmentes",
    "gyumolcs ital",
    "ecet"
-  ]
- },
- "92013060": {
-  "any": [
-   "vorosbor",
-   "voros bor",
-   "kekfrankos",
-   "cabernet",
-   "merlot",
-   "pinot noir",
-   "syrah",
-   "shiraz",
-   "kadarka",
-   "portugieser",
-   "zweigelt",
-   "bikaver",
-   "kekoporto",
-   "egri bikaver",
-   "voros cuvee",
-   "sangiovese",
-   "chianti",
-   "rioja",
-   "primitivo",
-   "tempranillo",
-   "malbec",
-   "montepulciano",
-   "nero d avola",
-   "villanyi",
-   "szekszardi"
-  ],
-  "not": [
-   "alkoholmentes",
-   "ecet",
-   "pezsgo",
-   "habzo",
-   "froccs",
-   "szorp",
-   "szosz",
-   "mustar",
-   "zsele",
-   "leves"
   ]
  },
  "92013062": {
@@ -72052,33 +66614,6 @@
    "olaj"
   ]
  },
- "93000065": {
-  "any": [
-   "sutotok",
-   "hokkaido",
-   "butternut",
-   "kanadai tok",
-   "kabocha",
-   "muskotalytok",
-   "tok "
-  ],
-  "not": [
-   "mag",
-   "olaj",
-   "pure",
-   "leves",
-   "krem",
-   "chips",
-   "savanyu",
-   "cukkini",
-   "patisszon",
-   "spagetti",
-   "fagyasztott",
-   "gyorsfagyasztott",
-   "melyhutott",
-   "mirelit"
-  ]
- },
  "93000066": {
   "any": [
    "sutotok",
@@ -72402,18 +66937,6 @@
  },
  "93000166": {
   "any": []
- },
- "93000168": {
-  "any": [
-   "acai"
-  ],
-  "not": [
-   "ital",
-   "joghurt",
-   "musli",
-   "muzli",
-   "tea"
-  ]
  },
  "93000170": {
   "any": [
@@ -73615,27 +68138,6 @@
    " mate "
   ]
  },
- "93000477": {
-  "any": [
-   "fekete tea",
-   "feketetea",
-   "earl grey",
-   "english breakfast",
-   "ceylon",
-   "assam",
-   "darjeeling"
-  ],
-  "not": [
-   "jeges",
-   "ice tea",
-   "ital",
-   "szirup",
-   "kombucha",
-   "kapszula",
-   "keksz",
-   "izu"
-  ]
- },
  "93000493": {
   "any": [
    "muscovado",
@@ -73937,48 +68439,8 @@
    "lupini"
   ]
  },
- "93000587": {
-  "any": [
-   "mandula"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ],
-  "not": [
-   "ital",
-   "krem",
-   "vaj",
-   "tej",
-   "olaj",
-   "liszt",
-   "csoki",
-   "csokolade",
-   "pehely",
-   "sajt",
-   "mandulas",
-   "kesus"
-  ]
- },
  "93000592": {
   "any": []
- },
- "94008267": {
-  "any": [
-   "gyogytea",
-   "gyogynoveny",
-   "kamillatea",
-   "kamilla tea",
-   "borsmenta",
-   "citromfu",
-   "csipkebogyo",
-   "herbal tea",
-   "krauter"
-  ],
-  "not": [
-   "jeges",
-   "ice tea"
-  ]
  },
  "94008896": {
   "any": [
@@ -74069,9 +68531,6 @@
    "krem"
   ]
  },
- "94018342": {
-  "any": []
- },
  "94019175": {
   "any": [
    "fokhagymas vaj",
@@ -74112,20 +68571,6 @@
   "not": [
    "paradicsom",
    "fozelek"
-  ]
- },
- "94028485": {
-  "any": [
-   "tojasos"
-  ],
-  "also": [
-   "teszta",
-   "tagliatelle",
-   "metelt",
-   "spagetti",
-   "orso",
-   "csiga",
-   "fodros"
   ]
  },
  "94034164": {
@@ -74207,21 +68652,6 @@
    "csemege"
   ]
  },
- "94041453": {
-  "any": [
-   "majonez"
-  ],
-  "not": [
-   "light",
-   "csokkentett",
-   "zsirszegeny",
-   "vegan",
-   "tojasmentes",
-   "chili",
-   "wasabi",
-   "sriracha"
-  ]
- },
  "94041507": {
   "any": [
    "schupfnudel",
@@ -74254,31 +68684,6 @@
    "aszalt",
    "tea",
    "szirup"
-  ]
- },
- "94044946": {
-  "any": [
-   "ceklale",
-   "cekla le",
-   "cekla juice",
-   "ceklaital"
-  ]
- },
- "94045065": {
-  "any": [
-   "tojas"
-  ],
-  "not": [
-   "tojasteszta",
-   "teszta",
-   "tojasos",
-   "fozott",
-   "tojasfeherje",
-   "tojassargaja",
-   "furj",
-   "kacsa",
-   "csoko",
-   "likor"
   ]
  },
  "94046154": {
@@ -74362,14 +68767,6 @@
    "alma befott"
   ]
  },
- "94063173": {
-  "any": [
-   "grapefruitle",
-   "grapefruit le",
-   "grapefruit 100",
-   "grapefruit juice"
-  ]
- },
  "94063541": {
   "any": [
    " sor ",
@@ -74439,20 +68836,6 @@
   "any": [
    "paradicsompor",
    "paradicsom por "
-  ]
- },
- "94068091": {
-  "any": [
-   "tojasos"
-  ],
-  "also": [
-   "teszta",
-   "tagliatelle",
-   "metelt",
-   "spagetti",
-   "orso",
-   "csiga",
-   "fodros"
   ]
  },
  "94070055": {
@@ -74530,12 +68913,6 @@
    "szaritott",
    "morzsolt",
    "petrezselyemmag"
-  ]
- },
- "94075818": {
-  "any": [
-   "salatakrem",
-   "majonez"
   ]
  },
  "94078037": {
@@ -74732,39 +69109,6 @@
    "foldimogyoro"
   ]
  },
- "94118208": {
-  "any": [
-   "tojas"
-  ],
-  "not": [
-   "tojasteszta",
-   "teszta",
-   "tojasos",
-   "fozott",
-   "tojasfeherje",
-   "tojassargaja",
-   "furj",
-   "kacsa",
-   "csoko",
-   "likor"
-  ]
- },
- "94118662": {
-  "any": [
-   "sargabarack",
-   "kajszi"
-  ],
-  "also": [
-   "aszalt",
-   "szaritott"
-  ],
-  "not": [
-   "lekvar",
-   "joghurt",
-   "szorp",
-   "ital"
-  ]
- },
  "94119124": {
   "any": [
    "palmamagolaj",
@@ -74806,20 +69150,6 @@
    "humusz",
    "chips",
    "snack"
-  ]
- },
- "94125777": {
-  "any": [
-   "tojasos"
-  ],
-  "also": [
-   "teszta",
-   "tagliatelle",
-   "metelt",
-   "spagetti",
-   "orso",
-   "csiga",
-   "fodros"
   ]
  },
  "94128345": {
@@ -75358,18 +69688,6 @@
    "cukorka"
   ]
  },
- "94192529": {
-  "any": [
-   "sonkas felvagott",
-   "bierschinken",
-   "sonka"
-  ],
-  "not": [
-   "serrano",
-   "prosciutto",
-   "parmai"
-  ]
- },
  "94192723": {
   "any": [
    "kelbimbo"
@@ -75389,21 +69707,6 @@
   ],
   "not": [
    "jeges"
-  ]
- },
- "94194847": {
-  "any": [
-   "majonez"
-  ],
-  "not": [
-   "light",
-   "csokkentett",
-   "zsirszegeny",
-   "vegan",
-   "tojasmentes",
-   "chili",
-   "wasabi",
-   "sriracha"
   ]
  },
  "94196707": {
@@ -75478,19 +69781,6 @@
    "gyorsfagyasztott",
    "melyhutott",
    "mirelit"
-  ]
- },
- "94202229": {
-  "any": [
-   "kave"
-  ],
-  "not": [
-   "kavetejszin",
-   "kaves",
-   "kavepotlo",
-   "cikoria",
-   "kavekrem",
-   "kavelikor"
   ]
  },
  "94202570": {
@@ -75759,52 +70049,6 @@
    "karalabe"
   ]
  },
- "94229457": {
-  "any": [
-   "feherbor",
-   "feher bor",
-   "chardonnay",
-   "sauvignon blanc",
-   "olaszrizling",
-   "irsai oliver",
-   "irsai",
-   "furmint",
-   "harslevelu",
-   "riesling",
-   "rizling",
-   "cserszegi",
-   "juhfark",
-   "leanyka",
-   "muskotaly",
-   "pinot grigio",
-   "pinot blanc",
-   "szurkebarat",
-   "zold veltelini",
-   "tramini",
-   "kiralyleanyka",
-   "ezerjo",
-   "chenin",
-   "semillon",
-   "viognier",
-   "gruner",
-   "etyeki",
-   "badacsonyi",
-   "somloi",
-   "feher cuvee"
-  ],
-  "not": [
-   "alkoholmentes",
-   "ecet",
-   "pezsgo",
-   "habzo",
-   "froccs",
-   "szorp",
-   "szosz",
-   "mustar",
-   "zsele",
-   "leves"
-  ]
- },
  "94233731": {
   "any": [
    "cukkini"
@@ -75970,13 +70214,6 @@
  "94259126": {
   "any": [],
   "skip": true
- },
- "94260907": {
-  "any": [
-   "szolole",
-   "szolo le",
-   "szololev"
-  ]
  },
  "94260981": {
   "any": [
@@ -76202,23 +70439,6 @@
    "csira"
   ]
  },
- "94270931": {
-  "any": [
-   "tojas"
-  ],
-  "not": [
-   "tojasteszta",
-   "teszta",
-   "tojasos",
-   "fozott",
-   "tojasfeherje",
-   "tojassargaja",
-   "furj",
-   "kacsa",
-   "csoko",
-   "likor"
-  ]
- },
  "94272677": {
   "any": [
    "szeder"
@@ -76308,30 +70528,6 @@
    "kavelikor"
   ]
  },
- "94286982": {
-  "any": [
-   "tojasos"
-  ],
-  "also": [
-   "teszta",
-   "tagliatelle",
-   "metelt",
-   "spagetti",
-   "orso",
-   "csiga",
-   "fodros"
-  ]
- },
- "94287292": {
-  "any": [
-   "sargarepale",
-   "repale",
-   "sargarepa le",
-   "repa le",
-   "carrot juice",
-   "repaital"
-  ]
- },
  "94288078": {
   "any": [
    "brokkoli"
@@ -76348,16 +70544,6 @@
    "karfiol",
    "keverek"
   ]
- },
- "94292196": {
-  "any": [
-   "vaniliaszosz",
-   "vanilia szosz",
-   "rumos szosz"
-  ]
- },
- "94294990": {
-  "any": []
  },
  "94295455": {
   "any": [
@@ -76478,23 +70664,6 @@
    "macska"
   ]
  },
- "94310583": {
-  "any": [
-   "tojas"
-  ],
-  "not": [
-   "tojasteszta",
-   "teszta",
-   "tojasos",
-   "fozott",
-   "tojasfeherje",
-   "tojassargaja",
-   "furj",
-   "kacsa",
-   "csoko",
-   "likor"
-  ]
- },
  "94311590": {
   "any": [
    "tonkoly"
@@ -76522,20 +70691,6 @@
   "not": [
    "chips",
    "teszta"
-  ]
- },
- "94320770": {
-  "any": [
-   "fekete tea",
-   "feketetea",
-   "earl grey",
-   "english breakfast",
-   "assam",
-   "ceylon"
-  ],
-  "not": [
-   "jeges",
-   "citrom"
   ]
  },
  "94320816": {
@@ -76911,22 +71066,6 @@
    "toltott"
   ]
  },
- "94366841": {
-  "any": [
-   "mandarinle",
-   "mandarin le",
-   "mandarin 100%"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "aszalt",
-   "tea",
-   "szirup"
-  ]
- },
  "94368514": {
   "any": [
    "oliva",
@@ -76980,13 +71119,6 @@
    "cikoria",
    "kavekrem",
    "kavelikor"
-  ]
- },
- "94381581": {
-  "any": [
-   "yerba mate",
-   "mate tea",
-   " mate "
   ]
  },
  "94382440": {
@@ -77090,9 +71222,6 @@
    "por "
   ]
  },
- "94391711": {
-  "any": []
- },
  "94398114": {
   "any": [
    "kremsajt",
@@ -77171,55 +71300,6 @@
    "dioorlemeny"
   ]
  },
- "94414937": {
-  "any": []
- },
- "94415706": {
-  "any": [
-   "feherbor",
-   "feher bor",
-   "chardonnay",
-   "sauvignon blanc",
-   "olaszrizling",
-   "irsai oliver",
-   "irsai",
-   "furmint",
-   "harslevelu",
-   "riesling",
-   "rizling",
-   "cserszegi",
-   "juhfark",
-   "leanyka",
-   "muskotaly",
-   "pinot grigio",
-   "pinot blanc",
-   "szurkebarat",
-   "zold veltelini",
-   "tramini",
-   "kiralyleanyka",
-   "ezerjo",
-   "chenin",
-   "semillon",
-   "viognier",
-   "gruner",
-   "etyeki",
-   "badacsonyi",
-   "somloi",
-   "feher cuvee"
-  ],
-  "not": [
-   "alkoholmentes",
-   "ecet",
-   "pezsgo",
-   "habzo",
-   "froccs",
-   "szorp",
-   "szosz",
-   "mustar",
-   "zsele",
-   "leves"
-  ]
- },
  "94416866": {
   "any": [
    "csalamade",
@@ -77235,23 +71315,6 @@
   "any": [
    "mimosa",
    "narancsos pezsgo"
-  ]
- },
- "94419034": {
-  "any": [
-   "tojas"
-  ],
-  "not": [
-   "tojasteszta",
-   "teszta",
-   "tojasos",
-   "fozott",
-   "tojasfeherje",
-   "tojassargaja",
-   "furj",
-   "kacsa",
-   "csoko",
-   "likor"
   ]
  },
  "94419884": {
@@ -77336,12 +71399,6 @@
   "any": [
    "buzakorpa",
    "buza korpa"
-  ]
- },
- "94429084": {
-  "any": [
-   "tojassalata",
-   "tojaskrem"
   ]
  },
  "94430625": {
@@ -77607,11 +71664,6 @@
    "nudli",
    "krumplinudli",
    "spatzle"
-  ]
- },
- "94458793": {
-  "any": [
-   "kokuszreszelek"
   ]
  },
  "94461627": {
@@ -77925,13 +71977,6 @@
    "keksz"
   ]
  },
- "94495419": {
-  "any": [
-   "madeira martas",
-   "madeira szosz",
-   "barna martas"
-  ]
- },
  "94499800": {
   "any": [
    "szojacsira",
@@ -78115,9 +72160,6 @@
    "mak olaj"
   ]
  },
- "94533788": {
-  "any": []
- },
  "94538426": {
   "any": [
    "rozsliszt",
@@ -78297,31 +72339,6 @@
    "pacolt"
   ]
  },
- "94557469": {
-  "any": [
-   "cseresznye"
-  ],
-  "also": [
-   "szaritott",
-   "aszalt",
-   "liofilizalt",
-   "fagyasztva szaritott"
-  ],
-  "not": [
-   "meggy",
-   "lekvar",
-   "joghurt",
-   "szorp",
-   "likor",
-   "palinka",
-   "tea",
-   "izu",
-   "csoki",
-   "paradicsom",
-   "cukorka",
-   "bonbon"
-  ]
- },
  "94559570": {
   "any": [
    "tortazsele",
@@ -78478,20 +72495,6 @@
    "olaj"
   ]
  },
- "94579639": {
-  "any": [
-   "tojasos"
-  ],
-  "also": [
-   "teszta",
-   "tagliatelle",
-   "metelt",
-   "spagetti",
-   "orso",
-   "csiga",
-   "fodros"
-  ]
- },
  "94582357": {
   "any": [
    "buzasor",
@@ -78554,9 +72557,6 @@
    "banan"
   ]
  },
- "94584157": {
-  "any": []
- },
  "94584277": {
   "any": [
    "mandula"
@@ -78584,20 +72584,6 @@
    "kifli",
    "tea",
    "izu"
-  ]
- },
- "94592910": {
-  "any": [
-   "tojasos"
-  ],
-  "also": [
-   "teszta",
-   "tagliatelle",
-   "metelt",
-   "spagetti",
-   "orso",
-   "csiga",
-   "fodros"
   ]
  },
  "94594651": {
@@ -78681,24 +72667,6 @@
    "szaritott",
    "aszalt",
    "porcini"
-  ]
- },
- "94600654": {
-  "any": [
-   "kesudio",
-   "kesu"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ],
-  "not": [
-   "ital",
-   "krem",
-   "vaj",
-   "tej",
-   "sajt",
-   "mezes"
   ]
  },
  "94600995": {
@@ -79118,40 +73086,6 @@
    "fozomargarin"
   ]
  },
- "94643754": {
-  "any": [
-   "mandula"
-  ],
-  "also": [
-   "sos",
-   "porkolt",
-   "piritott"
-  ],
-  "not": [
-   "ital",
-   " tej ",
-   "tejital",
-   "krem",
-   "vaj",
-   "liszt",
-   "olaj",
-   "csoki",
-   "joghurt",
-   "tejszin",
-   "sajt",
-   "szelet",
-   "keksz",
-   "gurt",
-   "likor",
-   "musli",
-   "marcipan",
-   "aroma",
-   "tortilla",
-   "kifli",
-   "tea",
-   "izu"
-  ]
- },
  "94644101": {
   "any": [
    "friss"
@@ -79329,20 +73263,6 @@
    "uveg"
   ]
  },
- "94676356": {
-  "any": [
-   "afonyale",
-   "afonya le",
-   "afonya nektar",
-   "afonyaital"
-  ],
-  "not": [
-   "voros",
-   "tozeg",
-   "vorosafonya",
-   "tozegafonya"
-  ]
- },
  "94677554": {
   "any": [
    "feketegyoker",
@@ -79428,21 +73348,6 @@
    "csoki"
   ]
  },
- "94683047": {
-  "any": [
-   "zold tea",
-   "zoldtea",
-   "sencha",
-   "gyokuro",
-   "bancha",
-   "matcha tea"
-  ],
-  "not": [
-   "jeges",
-   "ice tea",
-   "ital"
-  ]
- },
  "94685931": {
   "any": [
    "torma"
@@ -79450,20 +73355,6 @@
   "not": [
    "mustar",
    "wasabi"
-  ]
- },
- "94686189": {
-  "any": [
-   "tojasos"
-  ],
-  "also": [
-   "teszta",
-   "tagliatelle",
-   "metelt",
-   "spagetti",
-   "orso",
-   "csiga",
-   "fodros"
   ]
  },
  "94686916": {
@@ -79636,18 +73527,6 @@
    "bab teszta"
   ]
  },
- "94708881": {
-  "any": [
-   "szaritott paradicsom",
-   "aszalt paradicsom",
-   "napon szaritott",
-   "paradicsom szaritott",
-   "paradicsom aszalt"
-  ],
-  "not": [
-   "olaj"
-  ]
- },
  "94710221": {
   "any": [
    "amarant"
@@ -79749,21 +73628,6 @@
    "pizza"
   ]
  },
- "94720981": {
-  "any": [
-   "majonez"
-  ],
-  "not": [
-   "light",
-   "csokkentett",
-   "zsirszegeny",
-   "vegan",
-   "tojasmentes",
-   "chili",
-   "wasabi",
-   "sriracha"
-  ]
- },
  "94730030": {
   "any": [
    "mandarin"
@@ -79812,20 +73676,6 @@
    "zoldfuszeres ecet",
    "tarkonyecet",
    "tarkonyos ecet"
-  ]
- },
- "94743468": {
-  "any": [
-   "tojasos"
-  ],
-  "also": [
-   "teszta",
-   "tagliatelle",
-   "metelt",
-   "spagetti",
-   "orso",
-   "csiga",
-   "fodros"
   ]
  },
  "94743579": {
@@ -80012,20 +73862,6 @@
    "uveg"
   ]
  },
- "94775166": {
-  "any": [
-   "tojasos"
-  ],
-  "also": [
-   "teszta",
-   "tagliatelle",
-   "metelt",
-   "spagetti",
-   "orso",
-   "csiga",
-   "fodros"
-  ]
- },
  "94775277": {
   "any": [
    "korte"
@@ -80097,21 +73933,6 @@
    "croissant",
    "rud",
    "pite"
-  ]
- },
- "94783263": {
-  "any": [
-   "majonez"
-  ],
-  "not": [
-   "light",
-   "csokkentett",
-   "zsirszegeny",
-   "vegan",
-   "tojasmentes",
-   "chili",
-   "wasabi",
-   "sriracha"
   ]
  },
  "94793608": {
@@ -80213,28 +74034,6 @@
   ],
   "also": [
    "feledes"
-  ]
- },
- "94810595": {
-  "any": [
-   "palmasziv",
-   "palma sziv",
-   "palmito"
-  ]
- },
- "94814732": {
-  "any": [
-   "makadamia",
-   "macadamia"
-  ],
-  "also": [
-   "sos",
-   "sozott"
-  ],
-  "not": [
-   "olaj",
-   "krem",
-   "csoko"
   ]
  },
  "94815496": {
@@ -80549,20 +74348,6 @@
    "eper",
    "malna",
    "kecske"
-  ]
- },
- "94857075": {
-  "any": [
-   "tojasos"
-  ],
-  "also": [
-   "teszta",
-   "tagliatelle",
-   "metelt",
-   "spagetti",
-   "orso",
-   "csiga",
-   "fodros"
   ]
  },
  "94860438": {
@@ -80888,19 +74673,6 @@
    "tartarszosz"
   ]
  },
- "94913953": {
-  "any": [
-   "fekete tea",
-   "feketetea",
-   "earl grey",
-   "english breakfast",
-   "assam",
-   "ceylon"
-  ],
-  "not": [
-   "jeges"
-  ]
- },
  "94915837": {
   "any": [
    "szaritott paradicsom",
@@ -81022,14 +74794,6 @@
    "mirelit"
   ]
  },
- "94939477": {
-  "any": [
-   "paradicsompure",
-   "paradicsom pure",
-   "passata",
-   "szitalt paradicsom"
-  ]
- },
  "94942504": {
   "any": [
    "teljes kiorlesu",
@@ -81046,13 +74810,6 @@
    "kenyer szelet",
    "keksz",
    "liszt"
-  ]
- },
- "94950418": {
-  "any": [
-   "mandarinle",
-   "mandarin le",
-   "klementinle"
   ]
  },
  "94950723": {
@@ -81143,21 +74900,6 @@
    "keksz",
    "liszt",
    "muzli"
-  ]
- },
- "94970454": {
-  "any": [
-   "majonez"
-  ],
-  "not": [
-   "light",
-   "csokkentett",
-   "zsirszegeny",
-   "vegan",
-   "tojasmentes",
-   "chili",
-   "wasabi",
-   "sriracha"
   ]
  },
  "94974885": {
@@ -81381,19 +75123,6 @@
   "any": [
    "tojaskrem",
    "tojassalata"
-  ]
- },
- "94999175": {
-  "any": []
- },
- "95009709": {
-  "any": [
-   "kakukkfu"
-  ],
-  "not": [
-   "morzsolt",
-   "szaritott",
-   "orolt"
   ]
  },
  "95021788": {
@@ -81726,16 +75455,6 @@
    "sriracha"
   ]
  },
- "95137805": {
-  "any": [
-   "turbolya"
-  ],
-  "not": [
-   "morzsolt",
-   "szaritott",
-   "orolt"
-  ]
- },
  "95139041": {
   "any": [
    "tejfol"
@@ -81942,30 +75661,6 @@
    "keksz"
   ]
  },
- "95243015": {
-  "any": [
-   "fokhagyma"
-  ],
-  "not": [
-   "granulatum",
-   "por",
-   "orolt",
-   "krem",
-   "olaj",
-   "szarit",
-   "pasta",
-   "chips",
-   "szosz",
-   "medvehagyma",
-   "zoldfokhagyma",
-   "savanyu",
-   "ecetes",
-   "pacolt",
-   "fagyasztott",
-   " so ",
-   "vaj"
-  ]
- },
  "95244032": {
   "any": [
    "langusztin",
@@ -82051,11 +75746,6 @@
    "tortilla",
    "szosz",
    "barna"
-  ]
- },
- "95287508": {
-  "any": [
-   "gruyere"
   ]
  },
  "95290102": {
@@ -82809,15 +76499,6 @@
    " mez"
   ]
  },
- "95545101": {
-  "any": [
-   "paradicsomle",
-   "paradicsom le ",
-   "paradicsomital",
-   "paradicsom ital",
-   "tomato juice"
-  ]
- },
  "95548427": {
   "any": [
    "kefir"
@@ -82878,19 +76559,6 @@
   ],
   "not": [
    "kapszula"
-  ]
- },
- "95579158": {
-  "any": [
-   "tahin",
-   "szezamkrem",
-   "szezampaszta",
-   "szezamvaj",
-   "szezam krem",
-   "szezam paszta"
-  ],
-  "not": [
-   "halva"
   ]
  },
  "95582829": {
@@ -83070,27 +76738,6 @@
    "pehely"
   ]
  },
- "95637675": {
-  "any": [
-   "eper ",
-   "epres",
-   " eper",
-   "eperszem"
-  ],
-  "also": [
-   "szaritott",
-   "aszalt",
-   "liofilizalt",
-   "fagyasztva szaritott"
-  ],
-  "not": [
-   "joghurt",
-   "csoki",
-   "musli",
-   "izu",
-   "tea"
-  ]
- },
  "95639039": {
   "any": [
    "omlos teszta",
@@ -83184,18 +76831,6 @@
    "daralt"
   ]
  },
- "95679531": {
-  "any": [
-   "paradio",
-   "brazil dio",
-   "brazildio",
-   "paradi dio"
-  ],
-  "not": [
-   "csoki",
-   "krem"
-  ]
- },
  "95679752": {
   "any": [
    "szardinia"
@@ -83206,31 +76841,6 @@
    "paradicsom",
    "krem",
    "sajat leveben"
-  ]
- },
- "95680203": {
-  "any": [
-   "ananasz"
-  ],
-  "also": [
-   "le ",
-   "juice",
-   "100%",
-   "gyumolcsle"
-  ],
-  "not": [
-   "szorp",
-   "nektar",
-   "joghurt",
-   "lekvar",
-   "dzsem",
-   "tea",
-   "izu",
-   "gumicukor",
-   "csoki",
-   " ital",
-   "suritmeny",
-   "koncentratum"
   ]
  },
  "95682858": {
@@ -83290,12 +76900,6 @@
   "any": [
    "tokehal",
    "molva"
-  ]
- },
- "95690650": {
-  "any": [
-   "kreker",
-   "vizes keksz"
   ]
  },
  "95694279": {
@@ -83408,46 +77012,6 @@
    "gorog"
   ]
  },
- "95712507": {
-  "any": [
-   "kave"
-  ],
-  "not": [
-   "kavetejszin",
-   "kaves",
-   "kavepotlo",
-   "cikoria",
-   "kavekrem",
-   "kavelikor"
-  ]
- },
- "95723239": {
-  "any": [
-   "kardamom"
-  ]
- },
- "95724603": {
-  "any": [
-   "pisztrang",
-   "szivarvanyos pisztrang"
-  ],
-  "not": [
-   "fustolt",
-   "konzerv",
-   "krem",
-   "pastetom",
-   "salata",
-   "szosz",
-   "olaj",
-   "sajat leveben",
-   "halrud",
-   "panirozott",
-   "rantott",
-   "kutya",
-   "macska",
-   "eledel"
-  ]
- },
  "95729662": {
   "any": [
    "kurkuma"
@@ -83464,12 +77028,6 @@
  "95732270": {
   "any": [
    "mascarpone"
-  ]
- },
- "95733889": {
-  "any": [
-   "bambuszrugy",
-   "bambusz rugy"
   ]
  },
  "95734864": {
@@ -83649,23 +77207,6 @@
    " ital"
   ]
  },
- "95786134": {
-  "any": [
-   "gyogytea",
-   "gyogynoveny",
-   "kamillatea",
-   "kamilla tea",
-   "borsmenta",
-   "citromfu",
-   "csipkebogyo",
-   "herbal tea",
-   "krauter"
-  ],
-  "not": [
-   "jeges",
-   "ice tea"
-  ]
- },
  "95799407": {
   "any": [
    "pita ",
@@ -83714,21 +77255,6 @@
   "any": [
    "szamocafa",
    "medronho"
-  ]
- },
- "95830156": {
-  "any": [
-   "gesztenye"
-  ],
-  "also": [
-   "sutott",
-   "porkolt",
-   "sos"
-  ],
-  "not": [
-   "vizigesztenye",
-   "pure",
-   "krem"
   ]
  },
  "95833613": {
@@ -83904,41 +77430,6 @@
    "zold"
   ]
  },
- "95894116": {
-  "any": [
-   "szolo"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "dzsem",
-   "szaritott",
-   "aszalt",
-   "pure",
-   "chips",
-   "gyumolcsle",
-   "nektar",
-   "szorp",
-   "joghurt",
-   " ital ",
-   " izu ",
-   "aroma",
-   " tea ",
-   "befott",
-   "smoothie",
-   "muzli",
-   "csoko",
-   "fagyasztott",
-   "szolole",
-   "mazsola",
-   "szolomag",
-   "szololevel",
-   " bor ",
-   "ecet",
-   "palinka",
-   "cukor"
-  ]
- },
  "95896610": {
   "any": [
    "ketchup"
@@ -84103,17 +77594,6 @@
    "oliva olaj"
   ]
  },
- "95987495": {
-  "any": [
-   "szojaliszt",
-   "szoja liszt",
-   "szojapor"
-  ],
-  "not": [
-   "feherje",
-   "protein"
-  ]
- },
  "95992686": {
   "any": [
    "malna"
@@ -84152,38 +77632,6 @@
    "spagetti",
    "spaghetti",
    "penne"
-  ]
- },
- "96000060": {
-  "any": [
-   "kukoricaszem",
-   "kukorica szem",
-   "takarmanykukorica",
-   "pattogatni valo kukorica",
-   "pattogatni valo",
-   "popcorn kukorica",
-   "pattogatott kukorica szem",
-   "kukorica pattogatni",
-   "szaritott kukorica",
-   "kukorica morzsolt szaraz",
-   "szemes kukorica",
-   "szaraz kukorica"
-  ],
-  "not": [
-   "konzerv",
-   "fagyasztott",
-   "chips",
-   "pehely",
-   "liszt",
-   "dara",
-   "csemege",
-   "sos",
-   "vajas",
-   "karamell",
-   "sajtos",
-   "mikro",
-   "tortilla",
-   "olaj"
   ]
  },
  "96000081": {
@@ -84338,15 +77786,6 @@
    "ravioli",
    "gnocchi",
    "lasagne"
-  ]
- },
- "96001020": {
-  "any": [
-   "kreker",
-   "sos keksz"
-  ],
-  "also": [
-   "sos"
   ]
  },
  "96002000": {
@@ -84595,12 +78034,6 @@
    "cukkinivirag"
   ]
  },
- "96005400": {
-  "any": [
-   "endivia",
-   "frisee"
-  ]
- },
  "96005440": {
   "any": [
    "radicchio",
@@ -84617,151 +78050,6 @@
   "any": [
    "endivia",
    "escariol"
-  ]
- },
- "96005620": {
-  "any": [
-   "paprika"
-  ],
-  "also": [
-   "sarga"
-  ],
-  "not": [
-   "orolt",
-   "por ",
-   "nemes",
-   "csemege",
-   "fustolt",
-   "krem",
-   "szosz",
-   "chips",
-   "konzerv",
-   "savanyu",
-   "ecetes",
-   "pure",
-   "paszta",
-   "arany",
-   "rud",
-   "csipos",
-   "eros",
-   "chili",
-   "pehely",
-   "fuszer",
-   "szaritott",
-   "toltott",
-   "sajt",
-   "szalami",
-   "kolbasz",
-   "izu",
-   "paprikas",
-   "fagyasztott",
-   "sult",
-   "grillezett",
-   "sargarepa"
-  ]
- },
- "96005630": {
-  "any": [
-   "paprika"
-  ],
-  "also": [
-   "piros",
-   "voros"
-  ],
-  "not": [
-   "orolt",
-   "por ",
-   "nemes",
-   "csemege",
-   "fustolt",
-   "krem",
-   "szosz",
-   "chips",
-   "konzerv",
-   "savanyu",
-   "ecetes",
-   "pure",
-   "paszta",
-   "arany",
-   "rud",
-   "csipos",
-   "eros",
-   "chili",
-   "pehely",
-   "fuszer",
-   "szaritott",
-   "toltott",
-   "sajt",
-   "szalami",
-   "kolbasz",
-   "izu",
-   "paprikas",
-   "fagyasztott",
-   "sult",
-   "grillezett",
-   "sargarepa"
-  ]
- },
- "96005640": {
-  "any": [
-   "paprika"
-  ],
-  "also": [
-   "zold"
-  ],
-  "not": [
-   "orolt",
-   "por ",
-   "nemes",
-   "csemege",
-   "fustolt",
-   "krem",
-   "szosz",
-   "chips",
-   "konzerv",
-   "savanyu",
-   "ecetes",
-   "pure",
-   "paszta",
-   "arany",
-   "rud",
-   "csipos",
-   "eros",
-   "chili",
-   "pehely",
-   "fuszer",
-   "szaritott",
-   "toltott",
-   "sajt",
-   "szalami",
-   "kolbasz",
-   "izu",
-   "paprikas",
-   "fagyasztott",
-   "sult",
-   "grillezett",
-   "sargarepa"
-  ]
- },
- "96005680": {
-  "any": [
-   "szarzeller",
-   "halvanyzeller",
-   "halvanyito zeller",
-   "zellerszar"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "szaritott",
-   "aszalt",
-   "pure",
-   "chips",
-   "gyumolcsle",
-   "nektar",
-   "100 ",
-   "befott",
-   "joghurt"
   ]
  },
  "96006020": {
@@ -84874,13 +78162,6 @@
    "krem",
    "salsa",
    "zold paradicsom"
-  ]
- },
- "96006670": {
-  "any": [
-   "passata",
-   "szitalt paradicsom",
-   "paradicsom passata"
   ]
  },
  "96006680": {
@@ -85182,13 +78463,6 @@
    "cukor"
   ]
  },
- "96007420": {
-  "any": [
-   "szolole",
-   "szolo le",
-   "szololev"
-  ]
- },
  "96007500": {
   "any": []
  },
@@ -85220,61 +78494,6 @@
    "kivile"
   ]
  },
- "96007700": {
-  "any": [
-   "meggy"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "szaritott",
-   "aszalt",
-   "gyumolcsle",
-   "100%",
-   "pure",
-   "chips",
-   "szorp",
-   "joghurt",
-   "dzsem",
-   "nektar",
-   "ital",
-   "sutemeny",
-   "csoki",
-   "befott",
-   "tea",
-   "fagyasztott",
-   "gyorsfagyasztott",
-   "melyhutott",
-   "mirelit",
-   "palinka",
-   "likor",
-   "bor"
-  ]
- },
- "96007750": {
-  "any": [
-   "szeder"
-  ],
-  "not": [
-   "konzerv",
-   "lekvar",
-   "dzsem",
-   "szaritott",
-   "aszalt",
-   "gyumolcsle",
-   "pure",
-   "chips",
-   "szorp",
-   "joghurt",
-   "nektar",
-   "ital",
-   "fagyasztott",
-   "befott",
-   "kompot",
-   "tea",
-   "muzli"
-  ]
- },
  "96008004": {
   "any": [
    "vernarancs"
@@ -85300,36 +78519,6 @@
    "le "
   ]
  },
- "96008500": {
-  "any": [
-   "foldimogyoro",
-   "foldi mogyoro"
-  ],
-  "also": [
-   "piritott",
-   "porkolt",
-   "sult",
-   "sotlan"
-  ],
-  "not": [
-   "krem",
-   "vaj",
-   "csoki",
-   "mezes",
-   "joghurt",
-   "karamell",
-   "chili",
-   "wasabi",
-   "liszt",
-   "olaj",
-   "ital",
-   "pure",
-   "paszta",
-   "bundas",
-   " sos ",
-   "sozott"
-  ]
- },
  "96008510": {
   "any": [
    "szentjanoskenyer",
@@ -85339,18 +78528,6 @@
   "not": [
    "szirup",
    "csoki"
-  ]
- },
- "96008530": {
-  "any": [
-   "gesztenye"
-  ],
-  "also": [
-   "szaritott",
-   "aszalt"
-  ],
-  "not": [
-   "vizigesztenye"
   ]
  },
  "96008590": {
@@ -85427,46 +78604,6 @@
    "szosz"
   ]
  },
- "96120030": {
-  "any": [
-   "szardella",
-   "ancsovis",
-   "anchovy",
-   "acciughe"
-  ],
-  "not": [
-   "krem",
-   "paszta",
-   "szosz"
-  ]
- },
- "96120320": {
-  "any": [
-   "hering"
-  ],
-  "also": [
-   "pacolt",
-   "ecetes",
-   "marinalt",
-   "bismarck",
-   "rollmops"
-  ],
-  "not": [
-   "salata"
-  ]
- },
- "96120330": {
-  "any": [
-   "hering"
-  ],
-  "also": [
-   "sozott",
-   "sos "
-  ],
-  "not": [
-   "salata"
-  ]
- },
  "96120500": {
   "any": [
    "ponty"
@@ -85502,32 +78639,6 @@
   "any": [
    "laposhal",
    "halibut"
-  ]
- },
- "96121440": {
-  "any": [
-   "tokehal",
-   "baccala",
-   "bacalao"
-  ],
-  "also": [
-   "sozott",
-   "szaritott",
-   "baccala",
-   "bacalao"
-  ]
- },
- "96121450": {
-  "any": [
-   "tokehal",
-   "baccala",
-   "bacalao"
-  ],
-  "also": [
-   "sozott",
-   "szaritott",
-   "baccala",
-   "bacalao"
   ]
  },
  "96122000": {
@@ -86227,11 +79338,6 @@
    "bivaly"
   ]
  },
- "96160410": {
-  "any": [
-   "brie"
-  ]
- },
  "96160800": {
   "any": [
    "caciocavallo",
@@ -86572,67 +79678,6 @@
    "joghurt",
    "kave",
    "barista"
-  ]
- },
- "96509030": {
-  "any": [
-   "szojagurt",
-   "szoja joghurt",
-   "szojajoghurt"
-  ],
-  "not": [
-   "eper",
-   "vanilia",
-   "gyumolcs",
-   "barack",
-   "meggy",
-   "malna"
-  ]
- },
- "167749": {
-  "any": [
-   "citrom"
-  ],
-  "not": [
-   "le ",
-   "citromle",
-   "ital",
-   "szorp",
-   "aroma",
-   "tea",
-   "fu"
-  ]
- },
- "9000186": {
-  "any": [
-   "citromhej",
-   "reszelt citromhej",
-   "szaritott citromhej"
-  ]
- },
- "81006347": {
-  "any": [
-   "sargarepa"
-  ],
-  "not": [
-   "konzerv",
-   "pure",
-   "le ",
-   "chips",
-   "lekvar"
-  ]
- },
- "88107668": {
-  "any": [
-   "gomba",
-   "csiperke"
-  ],
-  "not": [
-   "konzerv",
-   "krem",
-   "szaritott",
-   "leves",
-   "laska"
   ]
  }
 }
